@@ -1,0 +1,1105 @@
+{
+  "id": "WI_ALTERA_CORE_STAGE1_MIDDLE",
+  "referenceOnly": true,
+  "pixelSceneryApproved": false,
+  "sourceWorldSha256": "0964f509e2436e0bb6471485a7798a23d7191d6493d773e2837986681a452e0a",
+  "sourceScene": "Altera_Core_Stage1_Middle.lua",
+  "sourceLineMap": "Altera_Core_Stage1_Middle_Linemap.lua",
+  "binary": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\native-altera-v16\\WI_ALTERA_CORE_STAGE1_MIDDLE\\geometry.bin",
+  "binarySha256": "b5eb439dd1ca8281fa1ebe2ed3cfbead23d5e899ccbd4410a781c2e207b41fd4",
+  "parts": [
+    {
+      "name": "Altera_core_S2_G01.Y",
+      "sourceObject": "object-8",
+      "sourceMeshSha256": "a5814b79b4399a418fdbe1d1c76774ef482f693e617a30447866609215077ff4",
+      "offset": 0,
+      "count": 24,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\native-altera-v16\\textures\\Altera_Nasode_King_elevatorlight.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 1000000000.0,
+      "fogFar": 1000000001.0,
+      "fogHeightStart": 100000,
+      "fogHeightEnd": -100000,
+      "fogColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "fogBias": 0
+    },
+    {
+      "name": "Altera_core_S2_G01.Y",
+      "sourceObject": "object-8",
+      "sourceMeshSha256": "a5814b79b4399a418fdbe1d1c76774ef482f693e617a30447866609215077ff4",
+      "offset": 480,
+      "count": 12,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\native-altera-v16\\textures\\Altera_Nasode_King_elevatorlight2.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 1000000000.0,
+      "fogFar": 1000000001.0,
+      "fogHeightStart": 100000,
+      "fogHeightEnd": -100000,
+      "fogColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "fogBias": 0
+    },
+    {
+      "name": "Altera_core_S2_G01.Y",
+      "sourceObject": "object-8",
+      "sourceMeshSha256": "a5814b79b4399a418fdbe1d1c76774ef482f693e617a30447866609215077ff4",
+      "offset": 720,
+      "count": 390,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\native-altera-v16\\textures\\Altera_Nasode_King_elevatorlight2.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 1000000000.0,
+      "fogFar": 1000000001.0,
+      "fogHeightStart": 100000,
+      "fogHeightEnd": -100000,
+      "fogColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "fogBias": 0
+    },
+    {
+      "name": "Altera_core_S2_G01.Y",
+      "sourceObject": "object-8",
+      "sourceMeshSha256": "a5814b79b4399a418fdbe1d1c76774ef482f693e617a30447866609215077ff4",
+      "offset": 8520,
+      "count": 648,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\native-altera-v16\\textures\\Altera_Nasode_King_elevatorlight.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 1000000000.0,
+      "fogFar": 1000000001.0,
+      "fogHeightStart": 100000,
+      "fogHeightEnd": -100000,
+      "fogColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "fogBias": 0
+    }
+  ],
+  "collision": {
+    "schemaVersion": 1,
+    "sceneId": "WI_ALTERA_CORE_STAGE1_MIDDLE",
+    "coordinateSystem": "nativeXYZ",
+    "source": {
+      "name": "Altera_Core_Stage1_Middle_Linemap.lua"
+    },
+    "lines": [
+      {
+        "lineId": 0,
+        "start": [
+          2841.1,
+          7926.13,
+          -6615.52
+        ],
+        "end": [
+          3348.23,
+          7926.13,
+          -6417.08
+        ],
+        "type": "LINE_TYPE.LT_NORMAL",
+        "beforeLine": -1,
+        "nextLine": 1,
+        "lineSet": 0,
+        "nativeFields": {
+          "LINE_SET": 0,
+          "NEXT_LINE": 1,
+          "JUMP_REL_UP_KEYSTOP_TIME": 0,
+          "LINE_NUM": 0,
+          "BEFORE_LINE": -1,
+          "POTAL_GROUP": 0,
+          "LINE_TYPE": {
+            "symbol": "LINE_TYPE.LT_NORMAL",
+            "resolved": false
+          },
+          "LINEMAP_DIRECTION_OPTION": {
+            "symbol": "LINEMAP_DIRECTION_OPTION.LDO_NONE",
+            "resolved": false
+          },
+          "START_POS": [
+            2841.1,
+            7926.13,
+            -6615.52
+          ],
+          "END_POS": [
+            3348.23,
+            7926.13,
+            -6417.08
+          ]
+        },
+        "sourcePc": 159
+      },
+      {
+        "lineId": 1,
+        "start": [
+          3348.23,
+          7926.13,
+          -6417.08
+        ],
+        "end": [
+          3837.28,
+          7926.13,
+          -6138.23
+        ],
+        "type": "LINE_TYPE.LT_NORMAL",
+        "beforeLine": 0,
+        "nextLine": 2,
+        "lineSet": 0,
+        "nativeFields": {
+          "LINE_SET": 0,
+          "NEXT_LINE": 2,
+          "JUMP_REL_UP_KEYSTOP_TIME": 0,
+          "LINE_NUM": 1,
+          "BEFORE_LINE": 0,
+          "POTAL_GROUP": 0,
+          "LINE_TYPE": {
+            "symbol": "LINE_TYPE.LT_NORMAL",
+            "resolved": false
+          },
+          "LINEMAP_DIRECTION_OPTION": {
+            "symbol": "LINEMAP_DIRECTION_OPTION.LDO_NONE",
+            "resolved": false
+          },
+          "START_POS": [
+            3348.23,
+            7926.13,
+            -6417.08
+          ],
+          "END_POS": [
+            3837.28,
+            7926.13,
+            -6138.23
+          ]
+        },
+        "sourcePc": 182
+      },
+      {
+        "lineId": 2,
+        "start": [
+          3837.28,
+          7926.13,
+          -6138.23
+        ],
+        "end": [
+          4356.31,
+          7926.13,
+          -5732.57
+        ],
+        "type": "LINE_TYPE.LT_NORMAL",
+        "beforeLine": 1,
+        "nextLine": -1,
+        "lineSet": 0,
+        "nativeFields": {
+          "LINE_SET": 0,
+          "NEXT_LINE": -1,
+          "JUMP_REL_UP_KEYSTOP_TIME": 0,
+          "LINE_NUM": 2,
+          "BEFORE_LINE": 1,
+          "POTAL_GROUP": 0,
+          "LINE_TYPE": {
+            "symbol": "LINE_TYPE.LT_NORMAL",
+            "resolved": false
+          },
+          "LINEMAP_DIRECTION_OPTION": {
+            "symbol": "LINEMAP_DIRECTION_OPTION.LDO_NONE",
+            "resolved": false
+          },
+          "START_POS": [
+            3837.28,
+            7926.13,
+            -6138.23
+          ],
+          "END_POS": [
+            4356.31,
+            7926.13,
+            -5732.57
+          ]
+        },
+        "sourcePc": 205
+      }
+    ],
+    "starts": [
+      {
+        "kind": "SetTeamStartPos",
+        "index": 0,
+        "position": [
+          3248.38,
+          7926.13,
+          -6456.15
+        ],
+        "facingRight": true,
+        "lineId": 0,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": true,
+        "spawnNumber": null,
+        "arguments": [
+          true,
+          [
+            3248.38,
+            7926.13,
+            -6456.15
+          ],
+          true,
+          0
+        ],
+        "sourcePc": 16
+      },
+      {
+        "kind": "SetTeamStartPos",
+        "index": 1,
+        "position": [
+          3118.64,
+          7926.13,
+          -6506.92
+        ],
+        "facingRight": true,
+        "lineId": 0,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": true,
+        "spawnNumber": null,
+        "arguments": [
+          true,
+          [
+            3118.64,
+            7926.13,
+            -6506.92
+          ],
+          true,
+          0
+        ],
+        "sourcePc": 28
+      },
+      {
+        "kind": "SetTeamStartPos",
+        "index": 2,
+        "position": [
+          3005.04,
+          7926.13,
+          -6551.37
+        ],
+        "facingRight": true,
+        "lineId": 0,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": true,
+        "spawnNumber": null,
+        "arguments": [
+          true,
+          [
+            3005.04,
+            7926.13,
+            -6551.37
+          ],
+          true,
+          0
+        ],
+        "sourcePc": 40
+      },
+      {
+        "kind": "SetTeamStartPos",
+        "index": 3,
+        "position": [
+          2887.36,
+          7926.13,
+          -6597.42
+        ],
+        "facingRight": true,
+        "lineId": 0,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": true,
+        "spawnNumber": null,
+        "arguments": [
+          true,
+          [
+            2887.36,
+            7926.13,
+            -6597.42
+          ],
+          true,
+          0
+        ],
+        "sourcePc": 52
+      },
+      {
+        "kind": "AddStartPos",
+        "index": 4,
+        "position": [
+          3478.54,
+          7926.13,
+          -6342.78
+        ],
+        "facingRight": false,
+        "lineId": 1,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": null,
+        "spawnNumber": 1,
+        "arguments": [
+          1,
+          [
+            3478.54,
+            7926.13,
+            -6342.78
+          ],
+          false,
+          1
+        ],
+        "sourcePc": 64
+      },
+      {
+        "kind": "AddStartPos",
+        "index": 5,
+        "position": [
+          3608.84,
+          7926.13,
+          -6268.48
+        ],
+        "facingRight": false,
+        "lineId": 1,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": null,
+        "spawnNumber": 2,
+        "arguments": [
+          2,
+          [
+            3608.84,
+            7926.13,
+            -6268.48
+          ],
+          false,
+          1
+        ],
+        "sourcePc": 76
+      },
+      {
+        "kind": "AddStartPos",
+        "index": 6,
+        "position": [
+          3739.15,
+          7926.13,
+          -6194.18
+        ],
+        "facingRight": false,
+        "lineId": 1,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": null,
+        "spawnNumber": 3,
+        "arguments": [
+          3,
+          [
+            3739.15,
+            7926.13,
+            -6194.18
+          ],
+          false,
+          1
+        ],
+        "sourcePc": 88
+      },
+      {
+        "kind": "AddStartPos",
+        "index": 7,
+        "position": [
+          3955.47,
+          7926.13,
+          -6045.86
+        ],
+        "facingRight": false,
+        "lineId": 2,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": null,
+        "spawnNumber": 4,
+        "arguments": [
+          4,
+          [
+            3955.47,
+            7926.13,
+            -6045.86
+          ],
+          false,
+          2
+        ],
+        "sourcePc": 100
+      },
+      {
+        "kind": "AddStartPos",
+        "index": 8,
+        "position": [
+          4073.65,
+          7926.13,
+          -5953.49
+        ],
+        "facingRight": false,
+        "lineId": 2,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": null,
+        "spawnNumber": 5,
+        "arguments": [
+          5,
+          [
+            4073.65,
+            7926.13,
+            -5953.49
+          ],
+          false,
+          2
+        ],
+        "sourcePc": 112
+      },
+      {
+        "kind": "AddStartPos",
+        "index": 9,
+        "position": [
+          4191.84,
+          7926.13,
+          -5861.12
+        ],
+        "facingRight": false,
+        "lineId": 2,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": null,
+        "spawnNumber": 6,
+        "arguments": [
+          6,
+          [
+            4191.84,
+            7926.13,
+            -5861.12
+          ],
+          false,
+          2
+        ],
+        "sourcePc": 124
+      },
+      {
+        "kind": "AddStartPos",
+        "index": 10,
+        "position": [
+          4310.02,
+          7926.13,
+          -5768.75
+        ],
+        "facingRight": false,
+        "lineId": 2,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": null,
+        "spawnNumber": 7,
+        "arguments": [
+          7,
+          [
+            4310.02,
+            7926.13,
+            -5768.75
+          ],
+          false,
+          2
+        ],
+        "sourcePc": 136
+      }
+    ],
+    "spawns": [
+      {
+        "kind": "SetTeamStartPos",
+        "index": 0,
+        "position": [
+          3248.38,
+          7926.13,
+          -6456.15
+        ],
+        "facingRight": true,
+        "lineId": 0,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": true,
+        "spawnNumber": null,
+        "arguments": [
+          true,
+          [
+            3248.38,
+            7926.13,
+            -6456.15
+          ],
+          true,
+          0
+        ],
+        "sourcePc": 16
+      },
+      {
+        "kind": "SetTeamStartPos",
+        "index": 1,
+        "position": [
+          3118.64,
+          7926.13,
+          -6506.92
+        ],
+        "facingRight": true,
+        "lineId": 0,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": true,
+        "spawnNumber": null,
+        "arguments": [
+          true,
+          [
+            3118.64,
+            7926.13,
+            -6506.92
+          ],
+          true,
+          0
+        ],
+        "sourcePc": 28
+      },
+      {
+        "kind": "SetTeamStartPos",
+        "index": 2,
+        "position": [
+          3005.04,
+          7926.13,
+          -6551.37
+        ],
+        "facingRight": true,
+        "lineId": 0,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": true,
+        "spawnNumber": null,
+        "arguments": [
+          true,
+          [
+            3005.04,
+            7926.13,
+            -6551.37
+          ],
+          true,
+          0
+        ],
+        "sourcePc": 40
+      },
+      {
+        "kind": "SetTeamStartPos",
+        "index": 3,
+        "position": [
+          2887.36,
+          7926.13,
+          -6597.42
+        ],
+        "facingRight": true,
+        "lineId": 0,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": true,
+        "spawnNumber": null,
+        "arguments": [
+          true,
+          [
+            2887.36,
+            7926.13,
+            -6597.42
+          ],
+          true,
+          0
+        ],
+        "sourcePc": 52
+      },
+      {
+        "kind": "AddStartPos",
+        "index": 4,
+        "position": [
+          3478.54,
+          7926.13,
+          -6342.78
+        ],
+        "facingRight": false,
+        "lineId": 1,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": null,
+        "spawnNumber": 1,
+        "arguments": [
+          1,
+          [
+            3478.54,
+            7926.13,
+            -6342.78
+          ],
+          false,
+          1
+        ],
+        "sourcePc": 64
+      },
+      {
+        "kind": "AddStartPos",
+        "index": 5,
+        "position": [
+          3608.84,
+          7926.13,
+          -6268.48
+        ],
+        "facingRight": false,
+        "lineId": 1,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": null,
+        "spawnNumber": 2,
+        "arguments": [
+          2,
+          [
+            3608.84,
+            7926.13,
+            -6268.48
+          ],
+          false,
+          1
+        ],
+        "sourcePc": 76
+      },
+      {
+        "kind": "AddStartPos",
+        "index": 6,
+        "position": [
+          3739.15,
+          7926.13,
+          -6194.18
+        ],
+        "facingRight": false,
+        "lineId": 1,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": null,
+        "spawnNumber": 3,
+        "arguments": [
+          3,
+          [
+            3739.15,
+            7926.13,
+            -6194.18
+          ],
+          false,
+          1
+        ],
+        "sourcePc": 88
+      },
+      {
+        "kind": "AddStartPos",
+        "index": 7,
+        "position": [
+          3955.47,
+          7926.13,
+          -6045.86
+        ],
+        "facingRight": false,
+        "lineId": 2,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": null,
+        "spawnNumber": 4,
+        "arguments": [
+          4,
+          [
+            3955.47,
+            7926.13,
+            -6045.86
+          ],
+          false,
+          2
+        ],
+        "sourcePc": 100
+      },
+      {
+        "kind": "AddStartPos",
+        "index": 8,
+        "position": [
+          4073.65,
+          7926.13,
+          -5953.49
+        ],
+        "facingRight": false,
+        "lineId": 2,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": null,
+        "spawnNumber": 5,
+        "arguments": [
+          5,
+          [
+            4073.65,
+            7926.13,
+            -5953.49
+          ],
+          false,
+          2
+        ],
+        "sourcePc": 112
+      },
+      {
+        "kind": "AddStartPos",
+        "index": 9,
+        "position": [
+          4191.84,
+          7926.13,
+          -5861.12
+        ],
+        "facingRight": false,
+        "lineId": 2,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": null,
+        "spawnNumber": 6,
+        "arguments": [
+          6,
+          [
+            4191.84,
+            7926.13,
+            -5861.12
+          ],
+          false,
+          2
+        ],
+        "sourcePc": 124
+      },
+      {
+        "kind": "AddStartPos",
+        "index": 10,
+        "position": [
+          4310.02,
+          7926.13,
+          -5768.75
+        ],
+        "facingRight": false,
+        "lineId": 2,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": null,
+        "spawnNumber": 7,
+        "arguments": [
+          7,
+          [
+            4310.02,
+            7926.13,
+            -5768.75
+          ],
+          false,
+          2
+        ],
+        "sourcePc": 136
+      }
+    ],
+    "cameraSlots": [],
+    "worldSettings": [
+      {
+        "callee": "SetLandHeight",
+        "arguments": [
+          7826
+        ],
+        "sourcePc": 4
+      }
+    ],
+    "bounds": {
+      "min": [
+        2841.1,
+        7926.13,
+        -6615.52
+      ],
+      "max": [
+        4356.31,
+        7926.13,
+        -5732.57
+      ]
+    },
+    "unknownSemantics": [
+      "2016 native platform collision algorithm and tolerances",
+      "LT_JUMP_UP_REL activation/velocity/input semantics",
+      "native defaults for omitted line fields",
+      "teamFlag false/true mapping to red/blue names"
+    ],
+    "evidence": "original KL82 declaration recovery; client unmeasured",
+    "nativeExecuted": false
+  },
+  "encounters": [
+    {
+      "dungeonFile": "Dungeon_Altera_Core_Normal.lua",
+      "stage": "STAGE1",
+      "substage": "SUB_STAGE0",
+      "declaration": {
+        "MAIN_LINE_SET": 0,
+        "START_LINE_SET": -1,
+        "END_LINE_SET": -1,
+        "GO_TYPE": {
+          "$symbol": "GO_TYPE.GT_RIGHT",
+          "$unsupported": "native/global value not resolved"
+        },
+        "CLEAR_COND0": {
+          "1": {
+            "$symbol": "CLEAR_CONDITION.CC_KILL_ALL_ACTIVE_NPC",
+            "$unsupported": "native/global value not resolved"
+          },
+          "NEXT_STAGE0": {
+            "2": 2,
+            "3": 0,
+            "4": 100,
+            "1": {
+              "$symbol": "CLEAR_TYPE.CT_STAGE",
+              "$unsupported": "native/global value not resolved"
+            }
+          }
+        },
+        "NPC_GROUP_RATE": {
+          "NPC_GROUP_RATE0": {
+            "1": 33
+          },
+          "NPC_GROUP_RATE1": {
+            "1": 33
+          },
+          "NPC_GROUP_RATE2": {
+            "1": 34
+          }
+        },
+        "NPC_REWARD_RATE": {
+          "1": {
+            "REWARD_RATE": 0.3,
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_NASOD_WATCH",
+              "$unsupported": "native/global value not resolved"
+            }
+          },
+          "2": {
+            "REWARD_RATE": 0.3,
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_NASOD_HEALER_BLADER",
+              "$unsupported": "native/global value not resolved"
+            }
+          },
+          "3": {
+            "REWARD_RATE": 0.5,
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_NASOD_ELITE_SHERIFF",
+              "$unsupported": "native/global value not resolved"
+            }
+          },
+          "4": {
+            "REWARD_RATE": 2,
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_NASOD_ELITE_GUARD",
+              "$unsupported": "native/global value not resolved"
+            }
+          },
+          "5": {
+            "REWARD_RATE": 1.5,
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_WALLY_9TH_TYPE2",
+              "$unsupported": "native/global value not resolved"
+            }
+          }
+        },
+        "NPC_GROUP0": {
+          "1": {
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_NASOD_ELITE_GUARD",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 4
+            }
+          },
+          "2": {
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_NASOD_ELITE_GUARD",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 6
+            }
+          }
+        },
+        "NPC_GROUP1": {
+          "1": {
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_WALLY_9TH_TYPE2",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 4
+            }
+          },
+          "2": {
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_WALLY_9TH_TYPE2",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 6
+            }
+          }
+        },
+        "NPC_GROUP2": {
+          "1": {
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_NASOD_ELITE_SHERIFF",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 3
+            }
+          },
+          "2": {
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_NASOD_ELITE_SHERIFF",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 4
+            }
+          },
+          "3": {
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_NASOD_ELITE_SHERIFF",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 6
+            }
+          }
+        },
+        "TRIGGER_LIST": {}
+      },
+      "spawns": []
+    }
+  ],
+  "cameraSamples": [
+    {
+      "id": "entry",
+      "position": [
+        3248.38,
+        7926.13,
+        -6456.15
+      ],
+      "lineId": 0,
+      "lineSet": 0,
+      "tangent": [
+        0.9312441343487727,
+        0.0,
+        0.36439588669605605
+      ]
+    },
+    {
+      "id": "line-0",
+      "position": [
+        3094.665,
+        7926.13,
+        -6516.3
+      ],
+      "lineId": 0,
+      "lineSet": 0,
+      "tangent": [
+        0.9312441343487727,
+        0.0,
+        0.36439588669605605
+      ]
+    },
+    {
+      "id": "line-1",
+      "position": [
+        3592.755,
+        7926.13,
+        -6277.655
+      ],
+      "lineId": 1,
+      "lineSet": 0,
+      "tangent": [
+        0.8687073364347596,
+        0.0,
+        0.4953257146811838
+      ]
+    },
+    {
+      "id": "line-2",
+      "position": [
+        4096.795,
+        7926.13,
+        -5935.4
+      ],
+      "lineId": 2,
+      "lineSet": 0,
+      "tangent": [
+        0.7879007708712858,
+        0.0,
+        0.6158022208959898
+      ]
+    }
+  ],
+  "music": [
+    "Music012_Stage.ogg"
+  ],
+  "ambience": [
+    "Amb_KingNasod_Mechanic1.ogg",
+    "Amb_KingNasod_Mechanic2.ogg",
+    "Amb_KingNasod_Mechanic3.ogg",
+    "Amb_KingNasod_Elevator.ogg"
+  ],
+  "unrenderedObjects": [],
+  "meshGaps": [
+    {
+      "world": "WI_ALTERA_CORE_STAGE1_MIDDLE",
+      "object": "object-21",
+      "mesh": "ALTERA_CORE_S2_X03.X",
+      "error": "Invalid DirectX header"
+    },
+    {
+      "world": "WI_ALTERA_CORE_STAGE1_MIDDLE",
+      "object": "object-37",
+      "mesh": "ALTERA_CORE_S2_X03_1.X",
+      "error": "Invalid DirectX header"
+    },
+    {
+      "world": "WI_ALTERA_CORE_STAGE1_MIDDLE",
+      "object": "object-54",
+      "mesh": "ALTERA_CORE_S2_X03_BACK.X",
+      "error": "Invalid DirectX header"
+    },
+    {
+      "world": "WI_ALTERA_CORE_STAGE1_MIDDLE",
+      "object": "object-70",
+      "mesh": "ALTERA_CORE_S2_X01.X",
+      "error": "Invalid DirectX header"
+    },
+    {
+      "world": "WI_ALTERA_CORE_STAGE1_MIDDLE",
+      "object": "object-86",
+      "mesh": "ALTERA_CORE_S2_X02.X",
+      "error": "Invalid DirectX header"
+    }
+  ],
+  "renderEvidence": "Original static geometry. Camera samples use source ground tangents; original client camera and world-layer composition are not verified."
+}

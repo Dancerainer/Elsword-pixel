@@ -16,10 +16,7 @@ namespace ElswordPixel {
             EditorApplication.isPlaying = true;
         }
 
-#if UNITY_EDITOR
         [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)]
-#endif
-        
         static void BeginPeitaPostcardCapture() {
             var args=Environment.GetCommandLineArgs();
             int flag=Array.IndexOf(args,"--region-card-scenes");

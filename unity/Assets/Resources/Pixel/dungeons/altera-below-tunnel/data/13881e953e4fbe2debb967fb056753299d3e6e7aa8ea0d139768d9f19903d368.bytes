@@ -1,0 +1,3644 @@
+{
+  "id": "WI_ALTERA_BELOW_TUNNEL_STAGE1",
+  "unit": 0.28,
+  "offsetX": 32,
+  "offsetY": 54.00028,
+  "width": 3705,
+  "height": 6356,
+  "path": [
+    {
+      "lineId": 0,
+      "s": 0,
+      "length": 1000.0,
+      "start": [
+        0,
+        19200,
+        -0.001
+      ],
+      "end": [
+        1000,
+        19200,
+        -0.001
+      ],
+      "lineSet": 0
+    },
+    {
+      "lineId": 3,
+      "s": 1000.0,
+      "length": 1500.0,
+      "start": [
+        1000,
+        10200,
+        0
+      ],
+      "end": [
+        2500,
+        10200,
+        0
+      ],
+      "lineSet": 0
+    },
+    {
+      "lineId": 4,
+      "s": 2500.0,
+      "length": 500.0,
+      "start": [
+        2500,
+        9960,
+        0
+      ],
+      "end": [
+        3000,
+        9960,
+        0
+      ],
+      "lineSet": 0
+    },
+    {
+      "lineId": 5,
+      "s": 3000.0,
+      "length": 1000.0,
+      "start": [
+        3000,
+        9720,
+        0
+      ],
+      "end": [
+        4000,
+        9720,
+        0
+      ],
+      "lineSet": 0
+    },
+    {
+      "lineId": 7,
+      "s": 4000.0,
+      "length": 500.0,
+      "start": [
+        4000,
+        9480,
+        0
+      ],
+      "end": [
+        4500,
+        9480,
+        0
+      ],
+      "lineSet": 0
+    },
+    {
+      "lineId": 8,
+      "s": 4500.0,
+      "length": 1000.0,
+      "start": [
+        4500,
+        9720,
+        0
+      ],
+      "end": [
+        5500,
+        9720,
+        0
+      ],
+      "lineSet": 0
+    },
+    {
+      "lineId": 11,
+      "s": 5500.0,
+      "length": 1000.0,
+      "start": [
+        5500,
+        9480,
+        0
+      ],
+      "end": [
+        6500,
+        9480,
+        0
+      ],
+      "lineSet": 1
+    },
+    {
+      "lineId": 14,
+      "s": 6500.0,
+      "length": 1500.0,
+      "start": [
+        6500,
+        480.001,
+        0
+      ],
+      "end": [
+        8000,
+        480,
+        0
+      ],
+      "lineSet": 2
+    },
+    {
+      "lineId": 15,
+      "s": 8000.0,
+      "length": 500.0,
+      "start": [
+        8000,
+        240,
+        0
+      ],
+      "end": [
+        8500,
+        240,
+        0
+      ],
+      "lineSet": 2
+    },
+    {
+      "lineId": 16,
+      "s": 8500.0,
+      "length": 1000.0,
+      "start": [
+        8500,
+        480,
+        0
+      ],
+      "end": [
+        9500,
+        480,
+        0
+      ],
+      "lineSet": 2
+    },
+    {
+      "lineId": 18,
+      "s": 9500.0,
+      "length": 500.0,
+      "start": [
+        9500,
+        240,
+        0
+      ],
+      "end": [
+        10000,
+        240,
+        0
+      ],
+      "lineSet": 2
+    },
+    {
+      "lineId": 19,
+      "s": 10000.0,
+      "length": 500.0,
+      "start": [
+        10000,
+        480,
+        0
+      ],
+      "end": [
+        10500,
+        480,
+        0
+      ],
+      "lineSet": 2
+    },
+    {
+      "lineId": 20,
+      "s": 10500.0,
+      "length": 500.0,
+      "start": [
+        10500,
+        240,
+        0
+      ],
+      "end": [
+        11000,
+        240,
+        0
+      ],
+      "lineSet": 2
+    },
+    {
+      "lineId": 24,
+      "s": 11000.0,
+      "length": 900.0,
+      "start": [
+        11000,
+        0,
+        0
+      ],
+      "end": [
+        11900,
+        -0.001,
+        0
+      ],
+      "lineSet": 2
+    },
+    {
+      "lineId": 25,
+      "s": 11900.0,
+      "length": 200.0,
+      "start": [
+        11900,
+        239.999,
+        0
+      ],
+      "end": [
+        12100,
+        239.999,
+        0
+      ],
+      "lineSet": 2
+    },
+    {
+      "lineId": 26,
+      "s": 12100.0,
+      "length": 900.0,
+      "start": [
+        12100,
+        479.999,
+        0
+      ],
+      "end": [
+        13000,
+        479.999,
+        0
+      ],
+      "lineSet": 2
+    }
+  ],
+  "surfaces": [
+    {
+      "id": 0,
+      "lineSet": 0,
+      "x1": 32.0,
+      "y1": 5430.000280000001,
+      "x2": 312.0,
+      "y2": 5430.000280000001,
+      "sourceStartX": 32.0,
+      "sourceEndX": 312.0,
+      "platform": false
+    },
+    {
+      "id": 1,
+      "lineSet": 0,
+      "x1": 457.9220000000001,
+      "y1": 3931.9722800000004,
+      "x2": 597.922,
+      "y2": 3931.9722800000004,
+      "sourceStartX": 457.9220000000001,
+      "sourceEndX": 597.922,
+      "platform": true
+    },
+    {
+      "id": 2,
+      "lineSet": 0,
+      "x1": 457.9220000000001,
+      "y1": 2982.5482800000004,
+      "x2": 597.922,
+      "y2": 2982.5482800000004,
+      "sourceStartX": 457.9220000000001,
+      "sourceEndX": 597.922,
+      "platform": true
+    },
+    {
+      "id": 3,
+      "lineSet": 0,
+      "x1": 312.0,
+      "y1": 2910.0002800000007,
+      "x2": 732.0000000000001,
+      "y2": 2910.0002800000007,
+      "sourceStartX": 312.0,
+      "sourceEndX": 732.0000000000001,
+      "platform": false
+    },
+    {
+      "id": 4,
+      "lineSet": 0,
+      "x1": 732.0000000000001,
+      "y1": 2842.8002800000004,
+      "x2": 872.0000000000001,
+      "y2": 2842.8002800000004,
+      "sourceStartX": 732.0000000000001,
+      "sourceEndX": 872.0000000000001,
+      "platform": false
+    },
+    {
+      "id": 5,
+      "lineSet": 0,
+      "x1": 872.0000000000001,
+      "y1": 2775.6002800000006,
+      "x2": 1152.0,
+      "y2": 2775.6002800000006,
+      "sourceStartX": 872.0000000000001,
+      "sourceEndX": 1152.0,
+      "platform": false
+    },
+    {
+      "id": 6,
+      "lineSet": 0,
+      "x1": 1040.0,
+      "y1": 2842.8002800000004,
+      "x2": 1152.0,
+      "y2": 2842.8002800000004,
+      "sourceStartX": 1040.0,
+      "sourceEndX": 1152.0,
+      "platform": true
+    },
+    {
+      "id": 7,
+      "lineSet": 0,
+      "x1": 1152.0,
+      "y1": 2708.4002800000003,
+      "x2": 1292.0000000000002,
+      "y2": 2708.4002800000003,
+      "sourceStartX": 1152.0,
+      "sourceEndX": 1292.0000000000002,
+      "platform": false
+    },
+    {
+      "id": 8,
+      "lineSet": 0,
+      "x1": 1292.0000000000002,
+      "y1": 2775.6002800000006,
+      "x2": 1572.0000000000002,
+      "y2": 2775.6002800000006,
+      "sourceStartX": 1292.0000000000002,
+      "sourceEndX": 1572.0000000000002,
+      "platform": false
+    },
+    {
+      "id": 9,
+      "lineSet": 0,
+      "x1": 1292.0000000000002,
+      "y1": 2842.8002800000004,
+      "x2": 1404.0000000000002,
+      "y2": 2842.8002800000004,
+      "sourceStartX": 1292.0000000000002,
+      "sourceEndX": 1404.0000000000002,
+      "platform": true
+    },
+    {
+      "id": 10,
+      "lineSet": 1,
+      "x1": 1656.0000000000002,
+      "y1": 2775.6002800000006,
+      "x2": 1768.0000000000002,
+      "y2": 2775.6002800000006,
+      "sourceStartX": 1656.0000000000002,
+      "sourceEndX": 1768.0000000000002,
+      "platform": true
+    },
+    {
+      "id": 11,
+      "lineSet": 1,
+      "x1": 1572.0000000000002,
+      "y1": 2708.4002800000003,
+      "x2": 1852.0000000000002,
+      "y2": 2708.4002800000003,
+      "sourceStartX": 1572.0000000000002,
+      "sourceEndX": 1852.0000000000002,
+      "platform": false
+    },
+    {
+      "id": 12,
+      "lineSet": 2,
+      "x1": 2009.5000000000002,
+      "y1": 959.5510800000001,
+      "x2": 2114.5,
+      "y2": 959.5510800000001,
+      "sourceStartX": 2009.5000000000002,
+      "sourceEndX": 2114.5,
+      "platform": true
+    },
+    {
+      "id": 13,
+      "lineSet": 2,
+      "x1": 1992.14,
+      "y1": 255.60056000000003,
+      "x2": 2132.1400000000003,
+      "y2": 255.60028000000003,
+      "sourceStartX": 1992.14,
+      "sourceEndX": 2132.1400000000003,
+      "platform": true
+    },
+    {
+      "id": 14,
+      "lineSet": 2,
+      "x1": 1852.0000000000002,
+      "y1": 188.40056,
+      "x2": 2272.0,
+      "y2": 188.40028,
+      "sourceStartX": 1852.0000000000002,
+      "sourceEndX": 2272.0,
+      "platform": false
+    },
+    {
+      "id": 15,
+      "lineSet": 2,
+      "x1": 2272.0,
+      "y1": 121.20027999999999,
+      "x2": 2412.0,
+      "y2": 121.20027999999999,
+      "sourceStartX": 2272.0,
+      "sourceEndX": 2412.0,
+      "platform": false
+    },
+    {
+      "id": 16,
+      "lineSet": 2,
+      "x1": 2412.0,
+      "y1": 188.40028,
+      "x2": 2692.0000000000005,
+      "y2": 188.40028,
+      "sourceStartX": 2412.0,
+      "sourceEndX": 2692.0000000000005,
+      "platform": false
+    },
+    {
+      "id": 17,
+      "lineSet": 2,
+      "x1": 2496.0000000000005,
+      "y1": 255.60028000000003,
+      "x2": 2608.0000000000005,
+      "y2": 255.60028000000003,
+      "sourceStartX": 2496.0000000000005,
+      "sourceEndX": 2608.0000000000005,
+      "platform": true
+    },
+    {
+      "id": 18,
+      "lineSet": 2,
+      "x1": 2692.0000000000005,
+      "y1": 121.20027999999999,
+      "x2": 2832.0000000000005,
+      "y2": 121.20027999999999,
+      "sourceStartX": 2692.0000000000005,
+      "sourceEndX": 2832.0000000000005,
+      "platform": false
+    },
+    {
+      "id": 19,
+      "lineSet": 2,
+      "x1": 2832.0000000000005,
+      "y1": 188.40028,
+      "x2": 2972.0000000000005,
+      "y2": 188.40028,
+      "sourceStartX": 2832.0000000000005,
+      "sourceEndX": 2972.0000000000005,
+      "platform": false
+    },
+    {
+      "id": 20,
+      "lineSet": 2,
+      "x1": 2972.0000000000005,
+      "y1": 121.20027999999999,
+      "x2": 3112.0000000000005,
+      "y2": 121.20027999999999,
+      "sourceStartX": 2972.0000000000005,
+      "sourceEndX": 3112.0000000000005,
+      "platform": false
+    },
+    {
+      "id": 21,
+      "lineSet": 2,
+      "x1": 2972.0000000000005,
+      "y1": 255.60028000000003,
+      "x2": 3070.0000000000005,
+      "y2": 255.60028000000003,
+      "sourceStartX": 2972.0000000000005,
+      "sourceEndX": 3070.0000000000005,
+      "platform": true
+    },
+    {
+      "id": 22,
+      "lineSet": 2,
+      "x1": 2972.0000000000005,
+      "y1": 322.80028,
+      "x2": 3070.0000000000005,
+      "y2": 322.80028,
+      "sourceStartX": 2972.0000000000005,
+      "sourceEndX": 3070.0000000000005,
+      "platform": true
+    },
+    {
+      "id": 23,
+      "lineSet": 2,
+      "x1": 2771.6376000000005,
+      "y1": 390.00028000000003,
+      "x2": 2967.632,
+      "y2": 390.00028000000003,
+      "sourceStartX": 2771.6376000000005,
+      "sourceEndX": 2967.632,
+      "platform": true
+    },
+    {
+      "id": 24,
+      "lineSet": 2,
+      "x1": 3112.0000000000005,
+      "y1": 54.00028,
+      "x2": 3364.0000000000005,
+      "y2": 54.0,
+      "sourceStartX": 3112.0000000000005,
+      "sourceEndX": 3364.0000000000005,
+      "platform": false
+    },
+    {
+      "id": 25,
+      "lineSet": 2,
+      "x1": 3364.0000000000005,
+      "y1": 121.19999999999999,
+      "x2": 3420.0000000000005,
+      "y2": 121.19999999999999,
+      "sourceStartX": 3364.0000000000005,
+      "sourceEndX": 3420.0000000000005,
+      "platform": false
+    },
+    {
+      "id": 26,
+      "lineSet": 2,
+      "x1": 3420.0000000000005,
+      "y1": 188.40000000000003,
+      "x2": 3672.0000000000005,
+      "y2": 188.40000000000003,
+      "sourceStartX": 3420.0000000000005,
+      "sourceEndX": 3672.0000000000005,
+      "platform": false
+    },
+    {
+      "id": 27,
+      "lineSet": 0,
+      "x1": 855.956,
+      "y1": 6115.80428,
+      "x2": 861.9368000000001,
+      "y2": 5119.032280000001,
+      "sourceStartX": 855.956,
+      "sourceEndX": 861.9368000000001,
+      "platform": true
+    },
+    {
+      "id": 28,
+      "lineSet": 0,
+      "x1": 861.9368000000001,
+      "y1": 5119.032280000001,
+      "x2": 953.4688000000001,
+      "y2": 4786.7562800000005,
+      "sourceStartX": 861.9368000000001,
+      "sourceEndX": 953.4688000000001,
+      "platform": true
+    },
+    {
+      "id": 29,
+      "lineSet": 0,
+      "x1": 953.3820000000001,
+      "y1": 4454.508280000001,
+      "x2": 953.4688000000001,
+      "y2": 4786.7562800000005,
+      "sourceStartX": 953.4688000000001,
+      "sourceEndX": 953.3820000000001,
+      "platform": true
+    },
+    {
+      "id": 30,
+      "lineSet": 0,
+      "x1": 953.3820000000001,
+      "y1": 4454.508280000001,
+      "x2": 958.5312000000001,
+      "y2": 4122.23228,
+      "sourceStartX": 953.3820000000001,
+      "sourceEndX": 958.5312000000001,
+      "platform": true
+    },
+    {
+      "id": 31,
+      "lineSet": 0,
+      "x1": 958.5312000000001,
+      "y1": 4122.23228,
+      "x2": 997.5912000000001,
+      "y2": 3789.9842800000006,
+      "sourceStartX": 958.5312000000001,
+      "sourceEndX": 997.5912000000001,
+      "platform": true
+    },
+    {
+      "id": 32,
+      "lineSet": 0,
+      "x1": 997.5912000000001,
+      "y1": 3789.9842800000006,
+      "x2": 1017.4852000000002,
+      "y2": 3457.7082800000007,
+      "sourceStartX": 997.5912000000001,
+      "sourceEndX": 1017.4852000000002,
+      "platform": true
+    },
+    {
+      "id": 33,
+      "lineSet": 2,
+      "x1": 2565.398,
+      "y1": 3326.7802800000004,
+      "x2": 2565.398,
+      "y2": 2662.2534800000008,
+      "sourceStartX": 2565.398,
+      "sourceEndX": 2565.398,
+      "platform": true
+    },
+    {
+      "id": 34,
+      "lineSet": 2,
+      "x1": 2565.398,
+      "y1": 2662.2534800000008,
+      "x2": 2571.3816,
+      "y2": 2329.9914800000006,
+      "sourceStartX": 2565.398,
+      "sourceEndX": 2571.3816,
+      "platform": true
+    },
+    {
+      "id": 35,
+      "lineSet": 2,
+      "x1": 2571.3816,
+      "y1": 2329.9914800000006,
+      "x2": 2662.9108000000006,
+      "y2": 1997.7294800000002,
+      "sourceStartX": 2571.3816,
+      "sourceEndX": 2662.9108000000006,
+      "platform": true
+    },
+    {
+      "id": 36,
+      "lineSet": 2,
+      "x1": 2662.9108000000006,
+      "y1": 1997.7294800000002,
+      "x2": 2686.9936000000007,
+      "y2": 1665.46748,
+      "sourceStartX": 2662.9108000000006,
+      "sourceEndX": 2686.9936000000007,
+      "platform": true
+    },
+    {
+      "id": 37,
+      "lineSet": 2,
+      "x1": 2686.9936000000007,
+      "y1": 1665.46748,
+      "x2": 2711.9304,
+      "y2": 1333.20548,
+      "sourceStartX": 2686.9936000000007,
+      "sourceEndX": 2711.9304,
+      "platform": true
+    },
+    {
+      "id": 38,
+      "lineSet": 2,
+      "x1": 2711.9304,
+      "y1": 1333.20548,
+      "x2": 2711.9304,
+      "y2": 1000.9434800000001,
+      "sourceStartX": 2711.9304,
+      "sourceEndX": 2711.9304,
+      "platform": true
+    },
+    {
+      "id": 39,
+      "lineSet": 2,
+      "x1": 2711.9304,
+      "y1": 1000.9434800000001,
+      "x2": 2711.9304,
+      "y2": 831.8766800000001,
+      "sourceStartX": 2711.9304,
+      "sourceEndX": 2711.9304,
+      "platform": true
+    }
+  ],
+  "groundNodes": [
+    {
+      "x": 32.0,
+      "y": 5430.000280000001
+    },
+    {
+      "x": 312.0,
+      "y": 5430.000280000001
+    },
+    {
+      "x": 312.0,
+      "y": 2910.0002800000007
+    },
+    {
+      "x": 457.9220000000001,
+      "y": 2910.0002800000007
+    },
+    {
+      "x": 457.9220000000001,
+      "y": 2910.0002800000007
+    },
+    {
+      "x": 597.922,
+      "y": 2910.0002800000007
+    },
+    {
+      "x": 597.922,
+      "y": 2910.0002800000007
+    },
+    {
+      "x": 732.0000000000001,
+      "y": 2910.0002800000007
+    },
+    {
+      "x": 732.0000000000001,
+      "y": 2842.8002800000004
+    },
+    {
+      "x": 855.956,
+      "y": 2842.8002800000004
+    },
+    {
+      "x": 855.956,
+      "y": 2842.8002800000004
+    },
+    {
+      "x": 861.9368000000001,
+      "y": 2842.8002800000004
+    },
+    {
+      "x": 861.9368000000001,
+      "y": 2842.8002800000004
+    },
+    {
+      "x": 872.0000000000001,
+      "y": 2842.8002800000004
+    },
+    {
+      "x": 872.0000000000001,
+      "y": 2775.6002800000006
+    },
+    {
+      "x": 953.3820000000001,
+      "y": 2775.6002800000006
+    },
+    {
+      "x": 953.3820000000001,
+      "y": 2775.6002800000006
+    },
+    {
+      "x": 953.4688000000001,
+      "y": 2775.6002800000006
+    },
+    {
+      "x": 953.4688000000001,
+      "y": 2775.6002800000006
+    },
+    {
+      "x": 958.5312000000001,
+      "y": 2775.6002800000006
+    },
+    {
+      "x": 958.5312000000001,
+      "y": 2775.6002800000006
+    },
+    {
+      "x": 997.5912000000001,
+      "y": 2775.6002800000006
+    },
+    {
+      "x": 997.5912000000001,
+      "y": 2775.6002800000006
+    },
+    {
+      "x": 1017.4852000000002,
+      "y": 2775.6002800000006
+    },
+    {
+      "x": 1017.4852000000002,
+      "y": 2775.6002800000006
+    },
+    {
+      "x": 1040.0,
+      "y": 2775.6002800000006
+    },
+    {
+      "x": 1040.0,
+      "y": 2775.6002800000006
+    },
+    {
+      "x": 1152.0,
+      "y": 2775.6002800000006
+    },
+    {
+      "x": 1152.0,
+      "y": 2708.4002800000003
+    },
+    {
+      "x": 1292.0000000000002,
+      "y": 2708.4002800000003
+    },
+    {
+      "x": 1292.0000000000002,
+      "y": 2775.6002800000006
+    },
+    {
+      "x": 1404.0000000000002,
+      "y": 2775.6002800000006
+    },
+    {
+      "x": 1404.0000000000002,
+      "y": 2775.6002800000006
+    },
+    {
+      "x": 1572.0000000000002,
+      "y": 2775.6002800000006
+    },
+    {
+      "x": 1572.0000000000002,
+      "y": 2708.4002800000003
+    },
+    {
+      "x": 1656.0000000000002,
+      "y": 2708.4002800000003
+    },
+    {
+      "x": 1656.0000000000002,
+      "y": 2708.4002800000003
+    },
+    {
+      "x": 1768.0000000000002,
+      "y": 2708.4002800000003
+    },
+    {
+      "x": 1768.0000000000002,
+      "y": 2708.4002800000003
+    },
+    {
+      "x": 1852.0000000000002,
+      "y": 2708.4002800000003
+    },
+    {
+      "x": 1852.0000000000002,
+      "y": 188.40056
+    },
+    {
+      "x": 1992.14,
+      "y": 188.40046657333335
+    },
+    {
+      "x": 1992.14,
+      "y": 188.40046657333335
+    },
+    {
+      "x": 2009.5000000000002,
+      "y": 188.40045500000002
+    },
+    {
+      "x": 2009.5000000000002,
+      "y": 188.40045500000002
+    },
+    {
+      "x": 2114.5,
+      "y": 188.400385
+    },
+    {
+      "x": 2114.5,
+      "y": 188.400385
+    },
+    {
+      "x": 2132.1400000000003,
+      "y": 188.40037324000002
+    },
+    {
+      "x": 2132.1400000000003,
+      "y": 188.40037324000002
+    },
+    {
+      "x": 2272.0,
+      "y": 188.40028
+    },
+    {
+      "x": 2272.0,
+      "y": 121.20027999999999
+    },
+    {
+      "x": 2412.0,
+      "y": 121.20027999999999
+    },
+    {
+      "x": 2412.0,
+      "y": 188.40028
+    },
+    {
+      "x": 2496.0000000000005,
+      "y": 188.40028
+    },
+    {
+      "x": 2496.0000000000005,
+      "y": 188.40028
+    },
+    {
+      "x": 2565.398,
+      "y": 188.40028
+    },
+    {
+      "x": 2565.398,
+      "y": 188.40028
+    },
+    {
+      "x": 2571.3816,
+      "y": 188.40028
+    },
+    {
+      "x": 2571.3816,
+      "y": 188.40028
+    },
+    {
+      "x": 2608.0000000000005,
+      "y": 188.40028
+    },
+    {
+      "x": 2608.0000000000005,
+      "y": 188.40028
+    },
+    {
+      "x": 2662.9108000000006,
+      "y": 188.40028
+    },
+    {
+      "x": 2662.9108000000006,
+      "y": 188.40028
+    },
+    {
+      "x": 2686.9936000000007,
+      "y": 188.40028
+    },
+    {
+      "x": 2686.9936000000007,
+      "y": 188.40028
+    },
+    {
+      "x": 2692.0000000000005,
+      "y": 188.40028
+    },
+    {
+      "x": 2692.0000000000005,
+      "y": 121.20027999999999
+    },
+    {
+      "x": 2711.9304,
+      "y": 121.20027999999999
+    },
+    {
+      "x": 2711.9304,
+      "y": 121.20027999999999
+    },
+    {
+      "x": 2771.6376000000005,
+      "y": 121.20027999999999
+    },
+    {
+      "x": 2771.6376000000005,
+      "y": 121.20027999999999
+    },
+    {
+      "x": 2832.0000000000005,
+      "y": 121.20027999999999
+    },
+    {
+      "x": 2832.0000000000005,
+      "y": 188.40028
+    },
+    {
+      "x": 2967.632,
+      "y": 188.40028
+    },
+    {
+      "x": 2967.632,
+      "y": 188.40028
+    },
+    {
+      "x": 2972.0000000000005,
+      "y": 188.40028
+    },
+    {
+      "x": 2972.0000000000005,
+      "y": 121.20027999999999
+    },
+    {
+      "x": 3070.0000000000005,
+      "y": 121.20027999999999
+    },
+    {
+      "x": 3070.0000000000005,
+      "y": 121.20027999999999
+    },
+    {
+      "x": 3112.0000000000005,
+      "y": 121.20027999999999
+    },
+    {
+      "x": 3112.0000000000005,
+      "y": 54.00028
+    },
+    {
+      "x": 3364.0000000000005,
+      "y": 54.0
+    },
+    {
+      "x": 3364.0000000000005,
+      "y": 121.19999999999999
+    },
+    {
+      "x": 3420.0000000000005,
+      "y": 121.19999999999999
+    },
+    {
+      "x": 3420.0000000000005,
+      "y": 188.40000000000003
+    },
+    {
+      "x": 3672.0000000000005,
+      "y": 188.40000000000003
+    }
+  ],
+  "spawnX": 215.34428,
+  "spawnY": 5430.000280000001,
+  "spawnLineId": 0,
+  "hasSpawnY": true,
+  "encounters": [
+    {
+      "dungeonFile": "Dungeon_Altera_Below_Tunnel_Normal.lua",
+      "stage": "STAGE0",
+      "substage": "SUB_STAGE0",
+      "declaration": {
+        "MAIN_LINE_SET": 0,
+        "START_LINE_SET": -1,
+        "END_LINE_SET": 1,
+        "GO_TYPE": {
+          "$symbol": "GO_TYPE.GT_RIGHT",
+          "$unsupported": "native/global value not resolved"
+        },
+        "CLEAR_COND0": {
+          "1": {
+            "$symbol": "CLEAR_CONDITION.CC_KILL_ALL_ACTIVE_NPC",
+            "$unsupported": "native/global value not resolved"
+          },
+          "NEXT_STAGE0": {
+            "2": 0,
+            "3": 1,
+            "4": 100,
+            "1": {
+              "$symbol": "CLEAR_TYPE.CT_SUB_STAGE",
+              "$unsupported": "native/global value not resolved"
+            }
+          }
+        },
+        "CURTAIN_GROUP": {
+          "1": {
+            "LINE_INDEX": 11,
+            "AT_START": {
+              "$symbol": "FALSE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "LOOK_LEFT": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            }
+          }
+        },
+        "NPC_REWARD_RATE": {
+          "1": {
+            "REWARD_RATE": 0.3,
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_BAT_SONIC",
+              "$unsupported": "native/global value not resolved"
+            }
+          },
+          "2": {
+            "REWARD_RATE": 0.8,
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_ARMADILLO_EARTH",
+              "$unsupported": "native/global value not resolved"
+            }
+          },
+          "3": {
+            "REWARD_RATE": 1.5,
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_NASOD_MINER_FAT_C_DEFECT_DIE",
+              "$unsupported": "native/global value not resolved"
+            }
+          },
+          "4": {
+            "REWARD_RATE": 1.5,
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_NASOD_MINER_FAT_C_DEFECT",
+              "$unsupported": "native/global value not resolved"
+            }
+          },
+          "5": {
+            "REWARD_RATE": 1.5,
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_PARASITE_HOUSE",
+              "$unsupported": "native/global value not resolved"
+            }
+          }
+        },
+        "NPC_GROUP": {
+          "1": {
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_BOX_ALTERA",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 1
+            },
+            "ACTIVE": {
+              "$symbol": "FALSE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "GAGE_BAR": {
+              "$symbol": "FALSE",
+              "$unsupported": "native/global value not resolved"
+            }
+          },
+          "2": {
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_PARASITE_HOUSE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 3
+            }
+          },
+          "3": {
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_PARASITE_HOUSE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 24
+            }
+          },
+          "4": {
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_PARASITE_HOUSE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 34
+            }
+          },
+          "5": {
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_PARASITE_HOUSE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 35
+            }
+          },
+          "6": {
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_NASOD_MINER_THIN_DEFECT_DIE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 6
+            }
+          },
+          "7": {
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_NASOD_MINER_FAT_C_DEFECT_DIE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 9
+            }
+          },
+          "8": {
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_NASOD_MINER_THIN_DEFECT_DIE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 12
+            }
+          },
+          "9": {
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_NASOD_MINER_THIN_DEFECT_DIE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 20
+            }
+          },
+          "10": {
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_NASOD_MINER_FAT_C_DEFECT_DIE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 26
+            }
+          },
+          "11": {
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_STEAM_TRAP",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 26
+            },
+            "ACTIVE": {
+              "$symbol": "FALSE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "NO_DROP": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "GAGE_BAR": {
+              "$symbol": "FALSE",
+              "$unsupported": "native/global value not resolved"
+            }
+          },
+          "12": {
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_NASOD_MINER_THIN_DEFECT_DIE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 29
+            }
+          },
+          "13": {
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_NASOD_MINER_FAT_C_DEFECT_DIE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 31
+            }
+          },
+          "14": {
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_NASOD_MINER_FAT_C_DEFECT_DIE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 37
+            }
+          }
+        },
+        "TRIGGER_LIST": {
+          "TRIGGER0": {
+            "INTERVAL": 1,
+            "CONDITION_FUNC": "CF_STAGE0_SUB0_TRIGGER0",
+            "REACT_FUNG": "RF_STAGE0_SUB0_TRIGGER0",
+            "HOST": {
+              "$symbol": "FALSE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "ONE_TIME": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            }
+          },
+          "TRIGGER1": {
+            "INTERVAL": 1,
+            "CONDITION_FUNC": "CF_STAGE0_SUB0_TRIGGER1",
+            "REACT_FUNG": "RF_STAGE0_SUB0_TRIGGER1",
+            "HOST": {
+              "$symbol": "FALSE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "ONE_TIME": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            }
+          }
+        }
+      },
+      "spawns": [
+        {
+          "sourceOrder": "1",
+          "npc": "NPC_UNIT_ID.NUI_BOX_ALTERA",
+          "declaration": {
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_BOX_ALTERA",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 1
+            },
+            "ACTIVE": {
+              "$symbol": "FALSE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "GAGE_BAR": {
+              "$symbol": "FALSE",
+              "$unsupported": "native/global value not resolved"
+            }
+          },
+          "positions": [
+            {
+              "choice": "1",
+              "kind": "AddStartPos",
+              "index": 4,
+              "position": [
+                1778.32,
+                13849.9,
+                0
+              ],
+              "facingRight": false,
+              "lineId": 1,
+              "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+              "teamFlag": null,
+              "spawnNumber": 1,
+              "arguments": [
+                1,
+                [
+                  1778.32,
+                  13849.9,
+                  0
+                ],
+                false,
+                1
+              ],
+              "sourcePc": 64,
+              "x": 529.9296000000002,
+              "y": 3931.9722800000004,
+              "nativeDepth": 0.0,
+              "railDistance": 2.2737367544323206e-13
+            }
+          ]
+        },
+        {
+          "sourceOrder": "2",
+          "npc": "NPC_UNIT_ID.NUI_PARASITE_HOUSE",
+          "declaration": {
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_PARASITE_HOUSE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 3
+            }
+          },
+          "positions": [
+            {
+              "choice": "1",
+              "kind": "AddStartPos",
+              "index": 6,
+              "position": [
+                1821.15,
+                10459.1,
+                0
+              ],
+              "facingRight": false,
+              "lineId": 2,
+              "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+              "teamFlag": null,
+              "spawnNumber": 3,
+              "arguments": [
+                3,
+                [
+                  1821.15,
+                  10459.1,
+                  0
+                ],
+                false,
+                2
+              ],
+              "sourcePc": 88,
+              "x": 541.922,
+              "y": 2982.5482800000004,
+              "nativeDepth": 0.0,
+              "railDistance": 0.0
+            }
+          ]
+        },
+        {
+          "sourceOrder": "3",
+          "npc": "NPC_UNIT_ID.NUI_PARASITE_HOUSE",
+          "declaration": {
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_PARASITE_HOUSE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 24
+            }
+          },
+          "positions": [
+            {
+              "choice": "1",
+              "kind": "AddStartPos",
+              "index": 27,
+              "position": [
+                3840,
+                9960,
+                0
+              ],
+              "facingRight": false,
+              "lineId": 6,
+              "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+              "teamFlag": null,
+              "spawnNumber": 24,
+              "arguments": [
+                24,
+                [
+                  3840,
+                  9960,
+                  0
+                ],
+                false,
+                6
+              ],
+              "sourcePc": 340,
+              "x": 1107.2,
+              "y": 2842.8002800000004,
+              "nativeDepth": 0.0,
+              "railDistance": 0.0
+            }
+          ]
+        },
+        {
+          "sourceOrder": "4",
+          "npc": "NPC_UNIT_ID.NUI_PARASITE_HOUSE",
+          "declaration": {
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_PARASITE_HOUSE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 34
+            }
+          },
+          "positions": [
+            {
+              "choice": "1",
+              "kind": "AddStartPos",
+              "index": 37,
+              "position": [
+                4740,
+                9960,
+                0
+              ],
+              "facingRight": false,
+              "lineId": 9,
+              "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+              "teamFlag": null,
+              "spawnNumber": 34,
+              "arguments": [
+                34,
+                [
+                  4740,
+                  9960,
+                  0
+                ],
+                false,
+                9
+              ],
+              "sourcePc": 460,
+              "x": 1359.2,
+              "y": 2842.8002800000004,
+              "nativeDepth": 0.0,
+              "railDistance": 0.0
+            }
+          ]
+        },
+        {
+          "sourceOrder": "5",
+          "npc": "NPC_UNIT_ID.NUI_PARASITE_HOUSE",
+          "declaration": {
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_PARASITE_HOUSE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 35
+            }
+          },
+          "positions": [
+            {
+              "choice": "1",
+              "kind": "AddStartPos",
+              "index": 38,
+              "position": [
+                6040,
+                9720,
+                0
+              ],
+              "facingRight": false,
+              "lineId": 10,
+              "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+              "teamFlag": null,
+              "spawnNumber": 35,
+              "arguments": [
+                35,
+                [
+                  6040,
+                  9720,
+                  0
+                ],
+                false,
+                10
+              ],
+              "sourcePc": 472,
+              "x": 1723.2000000000003,
+              "y": 2775.6002800000006,
+              "nativeDepth": 0.0,
+              "railDistance": 0.0
+            }
+          ]
+        },
+        {
+          "sourceOrder": "6",
+          "npc": "NPC_UNIT_ID.NUI_NASOD_MINER_THIN_DEFECT_DIE",
+          "declaration": {
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_NASOD_MINER_THIN_DEFECT_DIE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 6
+            }
+          },
+          "positions": [
+            {
+              "choice": "1",
+              "kind": "AddStartPos",
+              "index": 9,
+              "position": [
+                1300,
+                10200,
+                0
+              ],
+              "facingRight": false,
+              "lineId": 3,
+              "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+              "teamFlag": null,
+              "spawnNumber": 6,
+              "arguments": [
+                6,
+                [
+                  1300,
+                  10200,
+                  0
+                ],
+                false,
+                3
+              ],
+              "sourcePc": 124,
+              "x": 396.00000000000006,
+              "y": 2910.0002800000007,
+              "nativeDepth": 0.0,
+              "railDistance": 0.0
+            }
+          ]
+        },
+        {
+          "sourceOrder": "7",
+          "npc": "NPC_UNIT_ID.NUI_NASOD_MINER_FAT_C_DEFECT_DIE",
+          "declaration": {
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_NASOD_MINER_FAT_C_DEFECT_DIE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 9
+            }
+          },
+          "positions": [
+            {
+              "choice": "1",
+              "kind": "AddStartPos",
+              "index": 12,
+              "position": [
+                1750,
+                10200,
+                0
+              ],
+              "facingRight": false,
+              "lineId": 3,
+              "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+              "teamFlag": null,
+              "spawnNumber": 9,
+              "arguments": [
+                9,
+                [
+                  1750,
+                  10200,
+                  0
+                ],
+                false,
+                3
+              ],
+              "sourcePc": 160,
+              "x": 522.0,
+              "y": 2910.0002800000007,
+              "nativeDepth": 0.0,
+              "railDistance": 0.0
+            }
+          ]
+        },
+        {
+          "sourceOrder": "8",
+          "npc": "NPC_UNIT_ID.NUI_NASOD_MINER_THIN_DEFECT_DIE",
+          "declaration": {
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_NASOD_MINER_THIN_DEFECT_DIE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 12
+            }
+          },
+          "positions": [
+            {
+              "choice": "1",
+              "kind": "AddStartPos",
+              "index": 15,
+              "position": [
+                2200,
+                10200,
+                0
+              ],
+              "facingRight": false,
+              "lineId": 3,
+              "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+              "teamFlag": null,
+              "spawnNumber": 12,
+              "arguments": [
+                12,
+                [
+                  2200,
+                  10200,
+                  0
+                ],
+                false,
+                3
+              ],
+              "sourcePc": 196,
+              "x": 648.0000000000001,
+              "y": 2910.0002800000007,
+              "nativeDepth": 0.0,
+              "railDistance": 0.0
+            }
+          ]
+        },
+        {
+          "sourceOrder": "9",
+          "npc": "NPC_UNIT_ID.NUI_NASOD_MINER_THIN_DEFECT_DIE",
+          "declaration": {
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_NASOD_MINER_THIN_DEFECT_DIE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 20
+            }
+          },
+          "positions": [
+            {
+              "choice": "1",
+              "kind": "AddStartPos",
+              "index": 23,
+              "position": [
+                3450,
+                9720,
+                0
+              ],
+              "facingRight": false,
+              "lineId": 5,
+              "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+              "teamFlag": null,
+              "spawnNumber": 20,
+              "arguments": [
+                20,
+                [
+                  3450,
+                  9720,
+                  0
+                ],
+                false,
+                5
+              ],
+              "sourcePc": 292,
+              "x": 998.0000000000001,
+              "y": 2775.6002800000006,
+              "nativeDepth": 0.0,
+              "railDistance": 0.0
+            }
+          ]
+        },
+        {
+          "sourceOrder": "10",
+          "npc": "NPC_UNIT_ID.NUI_NASOD_MINER_FAT_C_DEFECT_DIE",
+          "declaration": {
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_NASOD_MINER_FAT_C_DEFECT_DIE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 26
+            }
+          },
+          "positions": [
+            {
+              "choice": "1",
+              "kind": "AddStartPos",
+              "index": 29,
+              "position": [
+                4243.63,
+                9480,
+                0
+              ],
+              "facingRight": false,
+              "lineId": 7,
+              "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+              "teamFlag": null,
+              "spawnNumber": 26,
+              "arguments": [
+                26,
+                [
+                  4243.63,
+                  9480,
+                  0
+                ],
+                false,
+                7
+              ],
+              "sourcePc": 364,
+              "x": 1220.2164000000002,
+              "y": 2708.4002800000003,
+              "nativeDepth": 0.0,
+              "railDistance": 0.0
+            }
+          ]
+        },
+        {
+          "sourceOrder": "11",
+          "npc": "NPC_UNIT_ID.NUI_STEAM_TRAP",
+          "declaration": {
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_STEAM_TRAP",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 26
+            },
+            "ACTIVE": {
+              "$symbol": "FALSE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "NO_DROP": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "GAGE_BAR": {
+              "$symbol": "FALSE",
+              "$unsupported": "native/global value not resolved"
+            }
+          },
+          "positions": [
+            {
+              "choice": "1",
+              "kind": "AddStartPos",
+              "index": 29,
+              "position": [
+                4243.63,
+                9480,
+                0
+              ],
+              "facingRight": false,
+              "lineId": 7,
+              "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+              "teamFlag": null,
+              "spawnNumber": 26,
+              "arguments": [
+                26,
+                [
+                  4243.63,
+                  9480,
+                  0
+                ],
+                false,
+                7
+              ],
+              "sourcePc": 364,
+              "x": 1220.2164000000002,
+              "y": 2708.4002800000003,
+              "nativeDepth": 0.0,
+              "railDistance": 0.0
+            }
+          ]
+        },
+        {
+          "sourceOrder": "12",
+          "npc": "NPC_UNIT_ID.NUI_NASOD_MINER_THIN_DEFECT_DIE",
+          "declaration": {
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_NASOD_MINER_THIN_DEFECT_DIE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 29
+            }
+          },
+          "positions": [
+            {
+              "choice": "1",
+              "kind": "AddStartPos",
+              "index": 32,
+              "position": [
+                4800,
+                9720,
+                0
+              ],
+              "facingRight": false,
+              "lineId": 8,
+              "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+              "teamFlag": null,
+              "spawnNumber": 29,
+              "arguments": [
+                29,
+                [
+                  4800,
+                  9720,
+                  0
+                ],
+                false,
+                8
+              ],
+              "sourcePc": 400,
+              "x": 1376.0000000000002,
+              "y": 2775.6002800000006,
+              "nativeDepth": 0.0,
+              "railDistance": 0.0
+            }
+          ]
+        },
+        {
+          "sourceOrder": "13",
+          "npc": "NPC_UNIT_ID.NUI_NASOD_MINER_FAT_C_DEFECT_DIE",
+          "declaration": {
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_NASOD_MINER_FAT_C_DEFECT_DIE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 31
+            }
+          },
+          "positions": [
+            {
+              "choice": "1",
+              "kind": "AddStartPos",
+              "index": 34,
+              "position": [
+                5100,
+                9720,
+                0
+              ],
+              "facingRight": false,
+              "lineId": 8,
+              "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+              "teamFlag": null,
+              "spawnNumber": 31,
+              "arguments": [
+                31,
+                [
+                  5100,
+                  9720,
+                  0
+                ],
+                false,
+                8
+              ],
+              "sourcePc": 424,
+              "x": 1460.0000000000002,
+              "y": 2775.6002800000006,
+              "nativeDepth": 0.0,
+              "railDistance": 0.0
+            }
+          ]
+        },
+        {
+          "sourceOrder": "14",
+          "npc": "NPC_UNIT_ID.NUI_NASOD_MINER_FAT_C_DEFECT_DIE",
+          "declaration": {
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_NASOD_MINER_FAT_C_DEFECT_DIE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 37
+            }
+          },
+          "positions": [
+            {
+              "choice": "1",
+              "kind": "AddStartPos",
+              "index": 40,
+              "position": [
+                5800,
+                9480,
+                0
+              ],
+              "facingRight": false,
+              "lineId": 11,
+              "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+              "teamFlag": null,
+              "spawnNumber": 37,
+              "arguments": [
+                37,
+                [
+                  5800,
+                  9480,
+                  0
+                ],
+                false,
+                11
+              ],
+              "sourcePc": 496,
+              "x": 1656.0000000000002,
+              "y": 2708.4002800000003,
+              "nativeDepth": 0.0,
+              "railDistance": 0.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "dungeonFile": "Dungeon_Altera_Below_Tunnel_Normal.lua",
+      "stage": "STAGE0",
+      "substage": "SUB_STAGE1",
+      "declaration": {
+        "MAIN_LINE_SET": 2,
+        "START_LINE_SET": 1,
+        "END_LINE_SET": 3,
+        "GO_TYPE": {
+          "$symbol": "GO_TYPE.GT_RIGHT",
+          "$unsupported": "native/global value not resolved"
+        },
+        "CLEAR_COND0": {
+          "1": {
+            "$symbol": "CLEAR_CONDITION.CC_KILL_KEYCODE_NPC",
+            "$unsupported": "native/global value not resolved"
+          },
+          "NPC_KEYCODE": {
+            "1": 1
+          },
+          "NEXT_STAGE0": {
+            "2": 1,
+            "3": 0,
+            "4": 100,
+            "1": {
+              "$symbol": "CLEAR_TYPE.CT_STAGE",
+              "$unsupported": "native/global value not resolved"
+            }
+          }
+        },
+        "CURTAIN_GROUP": {
+          "1": {
+            "LINE_INDEX": 11,
+            "AT_START": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "LOOK_LEFT": {
+              "$symbol": "FALSE",
+              "$unsupported": "native/global value not resolved"
+            }
+          }
+        },
+        "NPC_REWARD_RATE": {
+          "1": {
+            "REWARD_RATE": 0.3,
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_BAT_SONIC",
+              "$unsupported": "native/global value not resolved"
+            }
+          },
+          "2": {
+            "REWARD_RATE": 0.8,
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_ARMADILLO_EARTH",
+              "$unsupported": "native/global value not resolved"
+            }
+          },
+          "3": {
+            "REWARD_RATE": 1.5,
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_NASOD_MINER_FAT_C_DEFECT_DIE",
+              "$unsupported": "native/global value not resolved"
+            }
+          },
+          "4": {
+            "REWARD_RATE": 1.5,
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_NASOD_MINER_FAT_C_DEFECT",
+              "$unsupported": "native/global value not resolved"
+            }
+          },
+          "5": {
+            "REWARD_RATE": 1.5,
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_PARASITE_HOUSE",
+              "$unsupported": "native/global value not resolved"
+            }
+          }
+        },
+        "NPC_GROUP": {
+          "1": {
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_BOX_ALTERA",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 42
+            },
+            "ACTIVE": {
+              "$symbol": "FALSE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "GAGE_BAR": {
+              "$symbol": "FALSE",
+              "$unsupported": "native/global value not resolved"
+            }
+          },
+          "2": {
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_PARASITE_HOUSE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 43
+            }
+          },
+          "3": {
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_PARASITE_HOUSE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 64
+            }
+          },
+          "4": {
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_NASOD_MINER_THIN_DEFECT_DIE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 46
+            }
+          },
+          "5": {
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_NASOD_MINER_FAT_C_DEFECT_DIE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 52
+            }
+          },
+          "6": {
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_NASOD_MINER_THIN_DEFECT_DIE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 56
+            }
+          },
+          "7": {
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_STEAM_TRAP",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 56
+            },
+            "ACTIVE": {
+              "$symbol": "FALSE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "NO_DROP": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "GAGE_BAR": {
+              "$symbol": "FALSE",
+              "$unsupported": "native/global value not resolved"
+            }
+          },
+          "8": {
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_NASOD_MINER_THIN_DEFECT_DIE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 59
+            }
+          },
+          "9": {
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_NASOD_MINER_THIN_DEFECT_DIE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 62
+            }
+          },
+          "10": {
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_STEAM_TRAP",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 66
+            },
+            "ACTIVE": {
+              "$symbol": "FALSE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "NO_DROP": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "GAGE_BAR": {
+              "$symbol": "FALSE",
+              "$unsupported": "native/global value not resolved"
+            }
+          },
+          "11": {
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_NASOD_MINER_FAT_C_DEFECT_DIE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 66
+            }
+          },
+          "12": {
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_BAT_SONIC",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 74
+            }
+          },
+          "13": {
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_BAT_SONIC",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 72
+            }
+          },
+          "14": {
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_BAT_SONIC",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 83
+            }
+          },
+          "15": {
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_BAT_SONIC",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 84
+            }
+          },
+          "16": {
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_STEAM_CONTROLER",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 79
+            },
+            "ACTIVE": {
+              "$symbol": "FALSE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "GAGE_BAR": {
+              "$symbol": "FALSE",
+              "$unsupported": "native/global value not resolved"
+            }
+          },
+          "17": {
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_BOX_ALTERA",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 76
+            },
+            "ACTIVE": {
+              "$symbol": "FALSE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "GAGE_BAR": {
+              "$symbol": "FALSE",
+              "$unsupported": "native/global value not resolved"
+            }
+          },
+          "18": {
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_STEAM_TRAP_DOWN",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 86
+            },
+            "ACTIVE": {
+              "$symbol": "FALSE",
+              "$unsupported": "native/global value not resolved"
+            }
+          },
+          "19": {
+            "ADD_POS_X": 50,
+            "ADD_POS_Y": 100,
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_STEAM_TRAP_SIDE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 88
+            },
+            "ACTIVE": {
+              "$symbol": "FALSE",
+              "$unsupported": "native/global value not resolved"
+            }
+          },
+          "20": {
+            "KEY_CODE": 1,
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_SMALLGATE_BESMA_MINE_A",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 94
+            },
+            "ACTIVE": {
+              "$symbol": "FALSE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "NO_DROP": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "GAGE_BAR": {
+              "$symbol": "FALSE",
+              "$unsupported": "native/global value not resolved"
+            }
+          },
+          "21": {
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_SMALLGATE_POST_BESMA_MINE_A",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 94
+            },
+            "ACTIVE": {
+              "$symbol": "FALSE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "NO_DROP": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "GAGE_BAR": {
+              "$symbol": "FALSE",
+              "$unsupported": "native/global value not resolved"
+            }
+          }
+        },
+        "TRIGGER_LIST": {}
+      },
+      "spawns": [
+        {
+          "sourceOrder": "1",
+          "npc": "NPC_UNIT_ID.NUI_BOX_ALTERA",
+          "declaration": {
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_BOX_ALTERA",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 42
+            },
+            "ACTIVE": {
+              "$symbol": "FALSE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "GAGE_BAR": {
+              "$symbol": "FALSE",
+              "$unsupported": "native/global value not resolved"
+            }
+          },
+          "positions": [
+            {
+              "choice": "1",
+              "kind": "AddStartPos",
+              "index": 45,
+              "position": [
+                7261.47,
+                3234.11,
+                0
+              ],
+              "facingRight": false,
+              "lineId": 12,
+              "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+              "teamFlag": null,
+              "spawnNumber": 42,
+              "arguments": [
+                42,
+                [
+                  7261.47,
+                  3234.11,
+                  0
+                ],
+                false,
+                12
+              ],
+              "sourcePc": 556,
+              "x": 2065.2116000000005,
+              "y": 959.5510800000001,
+              "nativeDepth": 0.0,
+              "railDistance": 0.0
+            }
+          ]
+        },
+        {
+          "sourceOrder": "2",
+          "npc": "NPC_UNIT_ID.NUI_PARASITE_HOUSE",
+          "declaration": {
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_PARASITE_HOUSE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 43
+            }
+          },
+          "positions": [
+            {
+              "choice": "1",
+              "kind": "AddStartPos",
+              "index": 46,
+              "position": [
+                7287.02,
+                720,
+                0
+              ],
+              "facingRight": false,
+              "lineId": 13,
+              "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+              "teamFlag": null,
+              "spawnNumber": 43,
+              "arguments": [
+                43,
+                [
+                  7287.02,
+                  720,
+                  0
+                ],
+                false,
+                13
+              ],
+              "sourcePc": 568,
+              "x": 2072.3656,
+              "y": 255.60028000000003,
+              "nativeDepth": 0.0,
+              "railDistance": 0.0
+            }
+          ]
+        },
+        {
+          "sourceOrder": "3",
+          "npc": "NPC_UNIT_ID.NUI_PARASITE_HOUSE",
+          "declaration": {
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_PARASITE_HOUSE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 64
+            }
+          },
+          "positions": [
+            {
+              "choice": "1",
+              "kind": "AddStartPos",
+              "index": 67,
+              "position": [
+                9040,
+                720,
+                0
+              ],
+              "facingRight": false,
+              "lineId": 17,
+              "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+              "teamFlag": null,
+              "spawnNumber": 64,
+              "arguments": [
+                64,
+                [
+                  9040,
+                  720,
+                  0
+                ],
+                false,
+                17
+              ],
+              "sourcePc": 820,
+              "x": 2563.2000000000003,
+              "y": 255.60028000000003,
+              "nativeDepth": 0.0,
+              "railDistance": 0.0
+            }
+          ]
+        },
+        {
+          "sourceOrder": "4",
+          "npc": "NPC_UNIT_ID.NUI_NASOD_MINER_THIN_DEFECT_DIE",
+          "declaration": {
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_NASOD_MINER_THIN_DEFECT_DIE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 46
+            }
+          },
+          "positions": [
+            {
+              "choice": "1",
+              "kind": "AddStartPos",
+              "index": 49,
+              "position": [
+                6800,
+                480.001,
+                0
+              ],
+              "facingRight": false,
+              "lineId": 14,
+              "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+              "teamFlag": null,
+              "spawnNumber": 46,
+              "arguments": [
+                46,
+                [
+                  6800,
+                  480.001,
+                  0
+                ],
+                false,
+                14
+              ],
+              "sourcePc": 604,
+              "x": 1936.0000000000002,
+              "y": 188.40056,
+              "nativeDepth": 0.0,
+              "railDistance": 0.0
+            }
+          ]
+        },
+        {
+          "sourceOrder": "5",
+          "npc": "NPC_UNIT_ID.NUI_NASOD_MINER_FAT_C_DEFECT_DIE",
+          "declaration": {
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_NASOD_MINER_FAT_C_DEFECT_DIE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 52
+            }
+          },
+          "positions": [
+            {
+              "choice": "1",
+              "kind": "AddStartPos",
+              "index": 55,
+              "position": [
+                7700,
+                480,
+                0
+              ],
+              "facingRight": false,
+              "lineId": 14,
+              "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+              "teamFlag": null,
+              "spawnNumber": 52,
+              "arguments": [
+                52,
+                [
+                  7700,
+                  480,
+                  0
+                ],
+                false,
+                14
+              ],
+              "sourcePc": 676,
+              "x": 2188.0,
+              "y": 188.40028,
+              "nativeDepth": 0.0,
+              "railDistance": 0.0
+            }
+          ]
+        },
+        {
+          "sourceOrder": "6",
+          "npc": "NPC_UNIT_ID.NUI_NASOD_MINER_THIN_DEFECT_DIE",
+          "declaration": {
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_NASOD_MINER_THIN_DEFECT_DIE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 56
+            }
+          },
+          "positions": [
+            {
+              "choice": "1",
+              "kind": "AddStartPos",
+              "index": 59,
+              "position": [
+                8282.23,
+                240,
+                0
+              ],
+              "facingRight": false,
+              "lineId": 15,
+              "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+              "teamFlag": null,
+              "spawnNumber": 56,
+              "arguments": [
+                56,
+                [
+                  8282.23,
+                  240,
+                  0
+                ],
+                false,
+                15
+              ],
+              "sourcePc": 724,
+              "x": 2351.0244000000002,
+              "y": 121.20027999999999,
+              "nativeDepth": 0.0,
+              "railDistance": 0.0
+            }
+          ]
+        },
+        {
+          "sourceOrder": "7",
+          "npc": "NPC_UNIT_ID.NUI_STEAM_TRAP",
+          "declaration": {
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_STEAM_TRAP",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 56
+            },
+            "ACTIVE": {
+              "$symbol": "FALSE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "NO_DROP": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "GAGE_BAR": {
+              "$symbol": "FALSE",
+              "$unsupported": "native/global value not resolved"
+            }
+          },
+          "positions": [
+            {
+              "choice": "1",
+              "kind": "AddStartPos",
+              "index": 59,
+              "position": [
+                8282.23,
+                240,
+                0
+              ],
+              "facingRight": false,
+              "lineId": 15,
+              "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+              "teamFlag": null,
+              "spawnNumber": 56,
+              "arguments": [
+                56,
+                [
+                  8282.23,
+                  240,
+                  0
+                ],
+                false,
+                15
+              ],
+              "sourcePc": 724,
+              "x": 2351.0244000000002,
+              "y": 121.20027999999999,
+              "nativeDepth": 0.0,
+              "railDistance": 0.0
+            }
+          ]
+        },
+        {
+          "sourceOrder": "8",
+          "npc": "NPC_UNIT_ID.NUI_NASOD_MINER_THIN_DEFECT_DIE",
+          "declaration": {
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_NASOD_MINER_THIN_DEFECT_DIE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 59
+            }
+          },
+          "positions": [
+            {
+              "choice": "1",
+              "kind": "AddStartPos",
+              "index": 62,
+              "position": [
+                8800,
+                480,
+                0
+              ],
+              "facingRight": false,
+              "lineId": 16,
+              "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+              "teamFlag": null,
+              "spawnNumber": 59,
+              "arguments": [
+                59,
+                [
+                  8800,
+                  480,
+                  0
+                ],
+                false,
+                16
+              ],
+              "sourcePc": 760,
+              "x": 2496.0000000000005,
+              "y": 188.40028,
+              "nativeDepth": 0.0,
+              "railDistance": 0.0
+            }
+          ]
+        },
+        {
+          "sourceOrder": "9",
+          "npc": "NPC_UNIT_ID.NUI_NASOD_MINER_THIN_DEFECT_DIE",
+          "declaration": {
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_NASOD_MINER_THIN_DEFECT_DIE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 62
+            }
+          },
+          "positions": [
+            {
+              "choice": "1",
+              "kind": "AddStartPos",
+              "index": 65,
+              "position": [
+                9250,
+                480,
+                0
+              ],
+              "facingRight": false,
+              "lineId": 16,
+              "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+              "teamFlag": null,
+              "spawnNumber": 62,
+              "arguments": [
+                62,
+                [
+                  9250,
+                  480,
+                  0
+                ],
+                false,
+                16
+              ],
+              "sourcePc": 796,
+              "x": 2622.0000000000005,
+              "y": 188.40028,
+              "nativeDepth": 0.0,
+              "railDistance": 0.0
+            }
+          ]
+        },
+        {
+          "sourceOrder": "10",
+          "npc": "NPC_UNIT_ID.NUI_STEAM_TRAP",
+          "declaration": {
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_STEAM_TRAP",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 66
+            },
+            "ACTIVE": {
+              "$symbol": "FALSE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "NO_DROP": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "GAGE_BAR": {
+              "$symbol": "FALSE",
+              "$unsupported": "native/global value not resolved"
+            }
+          },
+          "positions": [
+            {
+              "choice": "1",
+              "kind": "AddStartPos",
+              "index": 69,
+              "position": [
+                9761.19,
+                240,
+                0
+              ],
+              "facingRight": false,
+              "lineId": 18,
+              "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+              "teamFlag": null,
+              "spawnNumber": 66,
+              "arguments": [
+                66,
+                [
+                  9761.19,
+                  240,
+                  0
+                ],
+                false,
+                18
+              ],
+              "sourcePc": 844,
+              "x": 2765.1332,
+              "y": 121.20027999999999,
+              "nativeDepth": 0.0,
+              "railDistance": 0.0
+            }
+          ]
+        },
+        {
+          "sourceOrder": "11",
+          "npc": "NPC_UNIT_ID.NUI_NASOD_MINER_FAT_C_DEFECT_DIE",
+          "declaration": {
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_NASOD_MINER_FAT_C_DEFECT_DIE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 66
+            }
+          },
+          "positions": [
+            {
+              "choice": "1",
+              "kind": "AddStartPos",
+              "index": 69,
+              "position": [
+                9761.19,
+                240,
+                0
+              ],
+              "facingRight": false,
+              "lineId": 18,
+              "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+              "teamFlag": null,
+              "spawnNumber": 66,
+              "arguments": [
+                66,
+                [
+                  9761.19,
+                  240,
+                  0
+                ],
+                false,
+                18
+              ],
+              "sourcePc": 844,
+              "x": 2765.1332,
+              "y": 121.20027999999999,
+              "nativeDepth": 0.0,
+              "railDistance": 0.0
+            }
+          ]
+        },
+        {
+          "sourceOrder": "12",
+          "npc": "NPC_UNIT_ID.NUI_BAT_SONIC",
+          "declaration": {
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_BAT_SONIC",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 74
+            }
+          },
+          "positions": [
+            {
+              "choice": "1",
+              "kind": "AddStartPos",
+              "index": 77,
+              "position": [
+                10650,
+                720,
+                0
+              ],
+              "facingRight": false,
+              "lineId": 21,
+              "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+              "teamFlag": null,
+              "spawnNumber": 74,
+              "arguments": [
+                74,
+                [
+                  10650,
+                  720,
+                  0
+                ],
+                false,
+                21
+              ],
+              "sourcePc": 940,
+              "x": 3014.0000000000005,
+              "y": 255.60028000000003,
+              "nativeDepth": 0.0,
+              "railDistance": 0.0
+            }
+          ]
+        },
+        {
+          "sourceOrder": "13",
+          "npc": "NPC_UNIT_ID.NUI_BAT_SONIC",
+          "declaration": {
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_BAT_SONIC",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 72
+            }
+          },
+          "positions": [
+            {
+              "choice": "1",
+              "kind": "AddStartPos",
+              "index": 75,
+              "position": [
+                10800,
+                240,
+                0
+              ],
+              "facingRight": false,
+              "lineId": 20,
+              "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+              "teamFlag": null,
+              "spawnNumber": 72,
+              "arguments": [
+                72,
+                [
+                  10800,
+                  240,
+                  0
+                ],
+                false,
+                20
+              ],
+              "sourcePc": 916,
+              "x": 3056.0000000000005,
+              "y": 121.20027999999999,
+              "nativeDepth": 0.0,
+              "railDistance": 0.0
+            }
+          ]
+        },
+        {
+          "sourceOrder": "14",
+          "npc": "NPC_UNIT_ID.NUI_BAT_SONIC",
+          "declaration": {
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_BAT_SONIC",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 83
+            }
+          },
+          "positions": [
+            {
+              "choice": "1",
+              "kind": "AddStartPos",
+              "index": 86,
+              "position": [
+                11300,
+                -0.000333333,
+                0
+              ],
+              "facingRight": false,
+              "lineId": 24,
+              "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+              "teamFlag": null,
+              "spawnNumber": 83,
+              "arguments": [
+                83,
+                [
+                  11300,
+                  -0.000333333,
+                  0
+                ],
+                false,
+                24
+              ],
+              "sourcePc": 1048,
+              "x": 3196.0000000000005,
+              "y": 54.000186666759994,
+              "nativeDepth": 0.0,
+              "railDistance": 0.0
+            }
+          ]
+        },
+        {
+          "sourceOrder": "15",
+          "npc": "NPC_UNIT_ID.NUI_BAT_SONIC",
+          "declaration": {
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_BAT_SONIC",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 84
+            }
+          },
+          "positions": [
+            {
+              "choice": "1",
+              "kind": "AddStartPos",
+              "index": 87,
+              "position": [
+                11450,
+                -0.0005,
+                0
+              ],
+              "facingRight": false,
+              "lineId": 24,
+              "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+              "teamFlag": null,
+              "spawnNumber": 84,
+              "arguments": [
+                84,
+                [
+                  11450,
+                  -0.0005,
+                  0
+                ],
+                false,
+                24
+              ],
+              "sourcePc": 1060,
+              "x": 3238.0000000000005,
+              "y": 54.000139999999995,
+              "nativeDepth": 0.0,
+              "railDistance": 0.0
+            }
+          ]
+        },
+        {
+          "sourceOrder": "16",
+          "npc": "NPC_UNIT_ID.NUI_STEAM_CONTROLER",
+          "declaration": {
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_STEAM_CONTROLER",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 79
+            },
+            "ACTIVE": {
+              "$symbol": "FALSE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "GAGE_BAR": {
+              "$symbol": "FALSE",
+              "$unsupported": "native/global value not resolved"
+            }
+          },
+          "positions": [
+            {
+              "choice": "1",
+              "kind": "AddStartPos",
+              "index": 82,
+              "position": [
+                10084.4,
+                1200,
+                0
+              ],
+              "facingRight": false,
+              "lineId": 23,
+              "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+              "teamFlag": null,
+              "spawnNumber": 79,
+              "arguments": [
+                79,
+                [
+                  10084.4,
+                  1200,
+                  0
+                ],
+                false,
+                23
+              ],
+              "sourcePc": 1000,
+              "x": 2855.632,
+              "y": 390.00028000000003,
+              "nativeDepth": 0.0,
+              "railDistance": 0.0
+            }
+          ]
+        },
+        {
+          "sourceOrder": "17",
+          "npc": "NPC_UNIT_ID.NUI_BOX_ALTERA",
+          "declaration": {
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_BOX_ALTERA",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 76
+            },
+            "ACTIVE": {
+              "$symbol": "FALSE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "GAGE_BAR": {
+              "$symbol": "FALSE",
+              "$unsupported": "native/global value not resolved"
+            }
+          },
+          "positions": [
+            {
+              "choice": "1",
+              "kind": "AddStartPos",
+              "index": 79,
+              "position": [
+                10650,
+                960,
+                0
+              ],
+              "facingRight": false,
+              "lineId": 22,
+              "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+              "teamFlag": null,
+              "spawnNumber": 76,
+              "arguments": [
+                76,
+                [
+                  10650,
+                  960,
+                  0
+                ],
+                false,
+                22
+              ],
+              "sourcePc": 964,
+              "x": 3014.0000000000005,
+              "y": 322.80028,
+              "nativeDepth": 0.0,
+              "railDistance": 0.0
+            }
+          ]
+        },
+        {
+          "sourceOrder": "18",
+          "npc": "NPC_UNIT_ID.NUI_STEAM_TRAP_DOWN",
+          "declaration": {
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_STEAM_TRAP_DOWN",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 86
+            },
+            "ACTIVE": {
+              "$symbol": "FALSE",
+              "$unsupported": "native/global value not resolved"
+            }
+          },
+          "positions": [
+            {
+              "choice": "1",
+              "kind": "AddStartPos",
+              "index": 89,
+              "position": [
+                11794.1,
+                -0.000882333,
+                0
+              ],
+              "facingRight": false,
+              "lineId": 24,
+              "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+              "teamFlag": null,
+              "spawnNumber": 86,
+              "arguments": [
+                86,
+                [
+                  11794.1,
+                  -0.000882333,
+                  0
+                ],
+                false,
+                24
+              ],
+              "sourcePc": 1084,
+              "x": 3334.3480000000004,
+              "y": 54.000032946759994,
+              "nativeDepth": 0.0,
+              "railDistance": 0.0
+            }
+          ]
+        },
+        {
+          "sourceOrder": "19",
+          "npc": "NPC_UNIT_ID.NUI_STEAM_TRAP_SIDE",
+          "declaration": {
+            "ADD_POS_X": 50,
+            "ADD_POS_Y": 100,
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_STEAM_TRAP_SIDE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 88
+            },
+            "ACTIVE": {
+              "$symbol": "FALSE",
+              "$unsupported": "native/global value not resolved"
+            }
+          },
+          "positions": [
+            {
+              "choice": "1",
+              "kind": "AddStartPos",
+              "index": 91,
+              "position": [
+                12050,
+                239.999,
+                0
+              ],
+              "facingRight": false,
+              "lineId": 25,
+              "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+              "teamFlag": null,
+              "spawnNumber": 88,
+              "arguments": [
+                88,
+                [
+                  12050,
+                  239.999,
+                  0
+                ],
+                false,
+                25
+              ],
+              "sourcePc": 1108,
+              "x": 3406.0000000000005,
+              "y": 121.19999999999999,
+              "nativeDepth": 0.0,
+              "railDistance": 0.0
+            }
+          ]
+        },
+        {
+          "sourceOrder": "20",
+          "npc": "NPC_UNIT_ID.NUI_SMALLGATE_BESMA_MINE_A",
+          "declaration": {
+            "KEY_CODE": 1,
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_SMALLGATE_BESMA_MINE_A",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 94
+            },
+            "ACTIVE": {
+              "$symbol": "FALSE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "NO_DROP": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "GAGE_BAR": {
+              "$symbol": "FALSE",
+              "$unsupported": "native/global value not resolved"
+            }
+          },
+          "positions": [
+            {
+              "choice": "1",
+              "kind": "AddStartPos",
+              "index": 97,
+              "position": [
+                13000,
+                479.999,
+                0
+              ],
+              "facingRight": false,
+              "lineId": 26,
+              "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+              "teamFlag": null,
+              "spawnNumber": 94,
+              "arguments": [
+                94,
+                [
+                  13000,
+                  479.999,
+                  0
+                ],
+                false,
+                26
+              ],
+              "sourcePc": 1180,
+              "x": 3672.0000000000005,
+              "y": 188.40000000000003,
+              "nativeDepth": 0.0,
+              "railDistance": 0.0
+            }
+          ]
+        },
+        {
+          "sourceOrder": "21",
+          "npc": "NPC_UNIT_ID.NUI_SMALLGATE_POST_BESMA_MINE_A",
+          "declaration": {
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_SMALLGATE_POST_BESMA_MINE_A",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 94
+            },
+            "ACTIVE": {
+              "$symbol": "FALSE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "NO_DROP": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "GAGE_BAR": {
+              "$symbol": "FALSE",
+              "$unsupported": "native/global value not resolved"
+            }
+          },
+          "positions": [
+            {
+              "choice": "1",
+              "kind": "AddStartPos",
+              "index": 97,
+              "position": [
+                13000,
+                479.999,
+                0
+              ],
+              "facingRight": false,
+              "lineId": 26,
+              "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+              "teamFlag": null,
+              "spawnNumber": 94,
+              "arguments": [
+                94,
+                [
+                  13000,
+                  479.999,
+                  0
+                ],
+                false,
+                26
+              ],
+              "sourcePc": 1180,
+              "x": 3672.0000000000005,
+              "y": 188.40000000000003,
+              "nativeDepth": 0.0,
+              "railDistance": 0.0
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "cameraConnectors": [],
+  "projectionDeviations": [
+    {
+      "lineId": 0,
+      "nativeXZLength": 1000.0,
+      "projectedNativeLength": 1000.0,
+      "relativeLengthError": 0.0,
+      "maxNativeRailDistance": 0.0
+    },
+    {
+      "lineId": 1,
+      "nativeXZLength": 500.0,
+      "projectedNativeLength": 500.0,
+      "relativeLengthError": 0.0,
+      "maxNativeRailDistance": 0.0
+    },
+    {
+      "lineId": 2,
+      "nativeXZLength": 500.0,
+      "projectedNativeLength": 500.0,
+      "relativeLengthError": 0.0,
+      "maxNativeRailDistance": 0.0
+    },
+    {
+      "lineId": 3,
+      "nativeXZLength": 1500.0,
+      "projectedNativeLength": 1500.0,
+      "relativeLengthError": 0.0,
+      "maxNativeRailDistance": 0.0
+    },
+    {
+      "lineId": 4,
+      "nativeXZLength": 500.0,
+      "projectedNativeLength": 500.0,
+      "relativeLengthError": 0.0,
+      "maxNativeRailDistance": 0.0
+    },
+    {
+      "lineId": 5,
+      "nativeXZLength": 1000.0,
+      "projectedNativeLength": 1000.0,
+      "relativeLengthError": 0.0,
+      "maxNativeRailDistance": 0.0
+    },
+    {
+      "lineId": 6,
+      "nativeXZLength": 400.0,
+      "projectedNativeLength": 400.0,
+      "relativeLengthError": 0.0,
+      "maxNativeRailDistance": 0.0
+    },
+    {
+      "lineId": 7,
+      "nativeXZLength": 500.0,
+      "projectedNativeLength": 500.0,
+      "relativeLengthError": 0.0,
+      "maxNativeRailDistance": 0.0
+    },
+    {
+      "lineId": 8,
+      "nativeXZLength": 1000.0,
+      "projectedNativeLength": 1000.0,
+      "relativeLengthError": 0.0,
+      "maxNativeRailDistance": 0.0
+    },
+    {
+      "lineId": 9,
+      "nativeXZLength": 400.0,
+      "projectedNativeLength": 400.0,
+      "relativeLengthError": 0.0,
+      "maxNativeRailDistance": 0.0
+    },
+    {
+      "lineId": 10,
+      "nativeXZLength": 400.0,
+      "projectedNativeLength": 400.0,
+      "relativeLengthError": 0.0,
+      "maxNativeRailDistance": 0.0
+    },
+    {
+      "lineId": 11,
+      "nativeXZLength": 1000.0,
+      "projectedNativeLength": 1000.0,
+      "relativeLengthError": 0.0,
+      "maxNativeRailDistance": 0.0
+    },
+    {
+      "lineId": 12,
+      "nativeXZLength": 375.0,
+      "projectedNativeLength": 375.0,
+      "relativeLengthError": 0.0,
+      "maxNativeRailDistance": 0.0
+    },
+    {
+      "lineId": 13,
+      "nativeXZLength": 500.0,
+      "projectedNativeLength": 500.0,
+      "relativeLengthError": 0.0,
+      "maxNativeRailDistance": 0.0
+    },
+    {
+      "lineId": 14,
+      "nativeXZLength": 1500.0,
+      "projectedNativeLength": 1500.0,
+      "relativeLengthError": 0.0,
+      "maxNativeRailDistance": 0.0
+    },
+    {
+      "lineId": 15,
+      "nativeXZLength": 500.0,
+      "projectedNativeLength": 500.0,
+      "relativeLengthError": 0.0,
+      "maxNativeRailDistance": 0.0
+    },
+    {
+      "lineId": 16,
+      "nativeXZLength": 1000.0,
+      "projectedNativeLength": 1000.0,
+      "relativeLengthError": 0.0,
+      "maxNativeRailDistance": 0.0
+    },
+    {
+      "lineId": 17,
+      "nativeXZLength": 400.0,
+      "projectedNativeLength": 400.0,
+      "relativeLengthError": 0.0,
+      "maxNativeRailDistance": 0.0
+    },
+    {
+      "lineId": 18,
+      "nativeXZLength": 500.0,
+      "projectedNativeLength": 500.0,
+      "relativeLengthError": 0.0,
+      "maxNativeRailDistance": 0.0
+    },
+    {
+      "lineId": 19,
+      "nativeXZLength": 500.0,
+      "projectedNativeLength": 500.0,
+      "relativeLengthError": 0.0,
+      "maxNativeRailDistance": 0.0
+    },
+    {
+      "lineId": 20,
+      "nativeXZLength": 500.0,
+      "projectedNativeLength": 500.0,
+      "relativeLengthError": 0.0,
+      "maxNativeRailDistance": 0.0
+    },
+    {
+      "lineId": 21,
+      "nativeXZLength": 350.0,
+      "projectedNativeLength": 350.0,
+      "relativeLengthError": 0.0,
+      "maxNativeRailDistance": 0.0
+    },
+    {
+      "lineId": 22,
+      "nativeXZLength": 350.0,
+      "projectedNativeLength": 350.0,
+      "relativeLengthError": 0.0,
+      "maxNativeRailDistance": 0.0
+    },
+    {
+      "lineId": 23,
+      "nativeXZLength": 699.9799999999996,
+      "projectedNativeLength": 699.9799999999996,
+      "relativeLengthError": 0.0,
+      "maxNativeRailDistance": 0.0
+    },
+    {
+      "lineId": 24,
+      "nativeXZLength": 900.0,
+      "projectedNativeLength": 900.0,
+      "relativeLengthError": 0.0,
+      "maxNativeRailDistance": 0.0
+    },
+    {
+      "lineId": 25,
+      "nativeXZLength": 200.0,
+      "projectedNativeLength": 200.0,
+      "relativeLengthError": 0.0,
+      "maxNativeRailDistance": 0.0
+    },
+    {
+      "lineId": 26,
+      "nativeXZLength": 900.0,
+      "projectedNativeLength": 900.0,
+      "relativeLengthError": 0.0,
+      "maxNativeRailDistance": 0.0
+    },
+    {
+      "lineId": 27,
+      "nativeXZLength": 21.360000000000127,
+      "projectedNativeLength": 21.360000000000127,
+      "relativeLengthError": 0.0,
+      "maxNativeRailDistance": 0.001
+    },
+    {
+      "lineId": 28,
+      "nativeXZLength": 326.9000000000001,
+      "projectedNativeLength": 326.9000000000001,
+      "relativeLengthError": 0.0,
+      "maxNativeRailDistance": 0.001
+    },
+    {
+      "lineId": 29,
+      "nativeXZLength": 0.30999999999994543,
+      "projectedNativeLength": 0.30999999999994543,
+      "relativeLengthError": 0.0,
+      "maxNativeRailDistance": 0.001
+    },
+    {
+      "lineId": 30,
+      "nativeXZLength": 18.389999999999873,
+      "projectedNativeLength": 18.389999999999873,
+      "relativeLengthError": 0.0,
+      "maxNativeRailDistance": 0.001
+    },
+    {
+      "lineId": 31,
+      "nativeXZLength": 139.5,
+      "projectedNativeLength": 139.5,
+      "relativeLengthError": 0.0,
+      "maxNativeRailDistance": 0.001
+    },
+    {
+      "lineId": 32,
+      "nativeXZLength": 71.05000000000018,
+      "projectedNativeLength": 71.05000000000018,
+      "relativeLengthError": 0.0,
+      "maxNativeRailDistance": 0.001
+    },
+    {
+      "lineId": 33,
+      "nativeXZLength": 0.001,
+      "projectedNativeLength": 0.0,
+      "relativeLengthError": 1.0,
+      "maxNativeRailDistance": 0.001
+    },
+    {
+      "lineId": 34,
+      "nativeXZLength": 21.36999999999898,
+      "projectedNativeLength": 21.36999999999898,
+      "relativeLengthError": 0.0,
+      "maxNativeRailDistance": 0.0
+    },
+    {
+      "lineId": 35,
+      "nativeXZLength": 326.89000000000124,
+      "projectedNativeLength": 326.89000000000124,
+      "relativeLengthError": 0.0,
+      "maxNativeRailDistance": 0.0
+    },
+    {
+      "lineId": 36,
+      "nativeXZLength": 86.01000000000022,
+      "projectedNativeLength": 86.01000000000022,
+      "relativeLengthError": 0.0,
+      "maxNativeRailDistance": 0.0
+    },
+    {
+      "lineId": 37,
+      "nativeXZLength": 89.05999999999949,
+      "projectedNativeLength": 89.05999999999949,
+      "relativeLengthError": 0.0,
+      "maxNativeRailDistance": 0.0
+    },
+    {
+      "lineId": 38,
+      "nativeXZLength": 0.0,
+      "projectedNativeLength": 0.0,
+      "relativeLengthError": 0.0,
+      "maxNativeRailDistance": 0.0
+    },
+    {
+      "lineId": 39,
+      "nativeXZLength": 0.0,
+      "projectedNativeLength": 0.0,
+      "relativeLengthError": 0.0,
+      "maxNativeRailDistance": 0.0
+    }
+  ],
+  "policy": "Authored line-set primary rails, extended only in camera XZ where disconnected supports reach beyond them. Only original supports are collision surfaces. Lowest support defines the base-floor/upper-one-way adaptation; original native line type is retained in the source scene.",
+  "sourceScene": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\WI_ALTERA_BELOW_TUNNEL_STAGE1\\scene.json",
+  "runtimeAdmitted": false,
+  "sourceV16Projection": {
+    "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v16\\projection\\WI_ALTERA_BELOW_TUNNEL_STAGE1.json",
+    "sha256": "3df88c8463a322d8f063d417eb380cca5206cee35d0c1654169c22349c7aeabc"
+  }
+}

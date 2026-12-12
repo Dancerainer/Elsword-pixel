@@ -23,10 +23,7 @@ namespace ElswordPixel {
    public string scope="Diagnostic actual main Ruins/Cave births and source encounters. Player support is explicitly located; model Step alone advances phases. Every Capture clears only diagnostic roomBanner UI; it does not advance model time or change enemy flags/HP. Completed idle uses native source-flight/source-idle; completed walk uses native source-walk, with the actual final render clock recorded separately from model time. Not a natural route/clear, art approval or full-NPC-mechanism proof.";
    public FeedbackNpcObservationV25[] observations;
   }
-#if UNITY_EDITOR
-  [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)]
-#endif
-  static void StartFeedbackNpcReviewV25(){
+  [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)] static void StartFeedbackNpcReviewV25(){
    if(Array.IndexOf(Environment.GetCommandLineArgs(),"--feedback-v25-npc-review")<0)return;
    var scene=FindObjectOfType<DemoScene>();if(!scene)throw new InvalidOperationException("NPC review needs real DemoScene");
    scene.StartCoroutine(scene.RunFeedbackNpcReviewGuardedV25());

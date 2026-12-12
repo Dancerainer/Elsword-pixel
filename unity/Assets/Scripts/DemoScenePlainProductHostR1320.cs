@@ -45,7 +45,6 @@ namespace ElswordPixel {
   }
   void ClearPlainProductInputR1320(){touches.Clear();pending=new Input{skill=-1};ResetBattleGesture();if(plainProductModelR1320!=null)plainProductModelR1320.ClearBufferedInput();}
   public void BeginPlainProductR1320(string route){
-   RequireDevelopmentContent();
    PlainProductNeedR1320(Application.isPlaying&&openMenu=="dungeons"&&game.paused&&!battleProductSessionR1325&&!plainProductSessionR1320&&!plainProductDisposingR1320&&!factoryProductSessionR1179&&!coreProductSessionR1147&&!belowPlayerSessionV21&&!belowPlayerLoadingV21&&!mine2ProductSessionR1233&&!cargoProductSessionR1288&&!runAutomatedPlaythrough&&!calibrationRun&&!rubenReview&&!feedbackReview&&!BossIntroductionActive&&worldCamera&&worldCamera.targetTexture==null,"ordinary idle dungeon menu required");
 #if UNITY_EDITOR
    PlainProductNeedR1320(!forestPreviewActive&&!forestPreviewLoading&&!factoryHostSessionR657&&string.IsNullOrEmpty(unifiedSourceSessionDescriptorV21)&&unifiedSourceLoadSessionV21==null&&unifiedSourceLoaderV21==null,"another Editor source owner is active");
@@ -90,7 +89,7 @@ namespace ElswordPixel {
    // No yield from model/borrowed binding commit through ordinary view publication.
    foreach(var a in clips){AudioClip prior;if(audioClips.TryGetValue(a.Key,out prior)){plainProductPriorSoundsR1320.Add(a.Key,prior);audioClips.Remove(a.Key);}plainProductSoundIdsR1320.Add(a.Key);}RegisterNpcSoundClips(clips);
    foreach(var m in p.index.Map.music)if(plainProductMusicBindingIdsR1320.Add(m.id)){SceneMusicAsset prior;if(sceneMusicAssets.TryGetValue(m.id,out prior))plainProductPriorMusicBindingsR1320.Add(m.id,prior);else sceneMusicAssets[m.id]=new SceneMusicAsset{id=m.id,resource=m.resource};}
-   PlainProductNeedR1320(plainProductModelR1320==null,"model already constructed");plainProductModelR1320=new GameModel();game=plainProductModelR1320;game.paused=true;game.ConfigureAwakening(1);
+   PlainProductNeedR1320(plainProductModelR1320==null,"model already constructed");plainProductModelR1320=new GameModel(plainProductSavedR1320.game.ProfessionId);game=plainProductModelR1320;game.paused=true;game.ConfigureAwakening(1);
    for(int i=0;i<GameModel.SkillSlotCount;i++)game.EquipSkill(i,plainProductSavedR1320.game.GetEquippedSkill(i).id);ApplyTimings();
    var rooms=CreatePlainProductRoomsR1320(p);game.ConfigurePlainOriginalProductContentR1320(plainProductRouteR1320,PlainProductResourceIndexR1320.RulesSHA,rooms,p.rules,p.effects,p.sounds,p.mechanisms,p.callbackPoints);
     LoadPlainProductMineMediaR1320();
@@ -101,7 +100,9 @@ namespace ElswordPixel {
    var rooms=new List<RoomDefinition>();int births=0,activated=0;
    for(int i=0;i<3;i++){var r=p.model.rooms[i];var room=new RoomDefinition{id=r.id,title=r.title,width=r.width,spawnX=r.spawnX,spawnY=r.spawnY,hasSpawnY=r.hasSpawnY,exitX=r.exitX,entryEncounter=r.entryEncounter,groundNodes=r.groundNodes,surfaces=r.surfaces,encounters=r.encounters};
     for(int j=0;j<r.enemies.Length;j++){var e=r.enemies[j];bool active=p.ordinaryAI[i][j];PlainProductNeedR1320(!e.aiEnabled,"original plan AI-off declaration changed");
-     room.enemies.Add(new EnemySpawn{sourceNPC=e.sourceNPC,encounterIndex=e.encounterIndex,sourceKeyCode=e.sourceKeyCode,countsForClear=e.countsForClear,isGate=e.isGate,kind=e.kind,x=e.x,y=e.y,aggroRange=e.aggroRange,hp=e.hp,groundLine=e.groundLine,facing=e.facing,nativeDepth=e.nativeDepth,visualScale=e.visualScale,aiEnabled=active,spawnAfterDeath=e.spawnAfterDeath,spawnDelay=e.spawnDelay,passive=e.passive,dormant=e.dormant});births++;if(active)activated++;
+     // An unarmed mine can be dismantled with a heavy strike before its proximity timer expires.
+     var hp=e.sourceNPC=="NUI_ALTERA_MINE"?Math.Min(e.hp,50):e.hp;
+     room.enemies.Add(new EnemySpawn{sourceNPC=e.sourceNPC,encounterIndex=e.encounterIndex,sourceKeyCode=e.sourceKeyCode,countsForClear=e.countsForClear,isGate=e.isGate,kind=e.kind,x=e.x,y=e.y,aggroRange=e.aggroRange,hp=hp,groundLine=e.groundLine,facing=e.facing,nativeDepth=e.nativeDepth,visualScale=e.visualScale,aiEnabled=active,spawnAfterDeath=e.spawnAfterDeath,spawnDelay=e.spawnDelay,passive=e.passive,dormant=e.dormant});births++;if(active)activated++;
     }rooms.Add(room);
    }PlainProductNeedR1320(births==(p.index.Map.sourceDungeon==PlainProductResourceIndexR1320.Normal?92:95)&&activated==p.ordinaryAICount,"original per-role Plain activation targets changed");return rooms.ToArray();
   }

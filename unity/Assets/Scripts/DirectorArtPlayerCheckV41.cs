@@ -24,10 +24,7 @@ namespace ElswordPixel {
             internal Renderer target;internal Material[] selected,source;internal bool enabled;
         }
         string output,mode;Report result=new Report();DemoScene scene;
-#if UNITY_EDITOR
         [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)]
-#endif
-        
         static void Attach(){
             string[] args=Environment.GetCommandLineArgs();int n=Array.IndexOf(args,Flag);if(n<0)return;
             try{

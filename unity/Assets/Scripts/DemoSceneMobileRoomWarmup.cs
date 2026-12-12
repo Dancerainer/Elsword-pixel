@@ -163,7 +163,7 @@ namespace ElswordPixel {
                 var renderer=CreateNativeRoomRenderer(job.scene,p,i,job.meshes[i],shader,texture,job.stagingRoot);
                 job.renderers[i]=renderer;
                 job.cameraBlocks[i]=BuildCameraGeometryBlocksV25(job.vertices[i],p.name);
-                if(IsRevealArchitecture(p.name)&&NativeSceneSolidOccluderShaderR1461(renderer.sharedMaterial.shader))
+                if(IsRevealArchitecture(NativeRevealGroup(p))&&NativeSceneSolidOccluderShaderR1461(renderer.sharedMaterial.shader))
                     job.walkingFaces[i]=ProtectWalkingFaces(job.meshes[i],job.vertices[i],job.scene,job.room);
                 if(Stopwatch.GetTimestamp()-start>=WarmFrameTicks){yield return null;start=Stopwatch.GetTimestamp();}
             }

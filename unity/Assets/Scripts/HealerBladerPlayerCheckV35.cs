@@ -52,10 +52,7 @@ namespace ElswordPixel {
         static object Call(object obj,string key,params object[] args) {
             var m=obj?.GetType().GetMethod(key,Instance); Need(m!=null,"Missing method "+key); return m.Invoke(obj,args);
         }
-#if UNITY_EDITOR
         [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)]
-#endif
-        
         static void Attach() {
             var args=Environment.GetCommandLineArgs();
             if(Array.IndexOf(args,Flag)<0) return;
@@ -71,7 +68,7 @@ namespace ElswordPixel {
                 Need(n==1 && o==1 && r<=1 && (route=="core"||route=="factory"),"One flag/output, route core or factory");
                 Need(SystemInfo.graphicsDeviceType!=UnityEngine.Rendering.GraphicsDeviceType.Null,"Actual Standalone GPU required");
                 string full=Path.GetFullPath(path);
-                Need(full.StartsWith(System.Environment.GetFolderPath(System.Environment.SpecialFolder.UserProfile) + @"\.codex\runtime-drafts\",StringComparison.OrdinalIgnoreCase)&&
+                Need(full.StartsWith(@"ProjectInputs/runtime-drafts\",StringComparison.OrdinalIgnoreCase)&&
                     !Directory.Exists(full)&&!File.Exists(full),"Fresh owned output directory");
                 Directory.CreateDirectory(full);
                 var c=new GameObject("Explicit Healer Blader GPU check V35").AddComponent<HealerBladerPlayerCheckV35>();

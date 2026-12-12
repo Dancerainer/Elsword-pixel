@@ -1,0 +1,871 @@
+{
+  "schema": "source-phase-whole-library-candidate-v21-r1",
+  "id": "el-power-plant",
+  "sourceNPC": "NUI_EL_POWER_PLANT",
+  "sourceRulesSha256": "863c195c11bd11aef5c7a57bddbf0e05a27590369b7fbcf5e7b9d72675f5ae72",
+  "fixedSourceFacing": "+X",
+  "automaticSpawnFacingMirror": false,
+  "logicalScale": 1,
+  "expectedModelVisualScale": 1,
+  "sourceVisualSampleEpsilon": 9.999999974752427e-07,
+  "sourceOriginAlreadyRegistered": true,
+  "sourceClockChanged": false,
+  "paintedWholeKeys": 7,
+  "sourceMotionCount": 6,
+  "sourceStateCount": 7,
+  "sourcePoseSamples": 21,
+  "artApproved": true,
+  "sampledPhaseSequenceApproved": true,
+  "animationLibraryComplete": true,
+  "animationLibraryApproved": false,
+  "nativeEquivalent": false,
+  "runtimeAdmitted": false,
+  "artAndSampledPhaseReview": {
+    "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-core-remaining-bodies-art-v21\\plant-motion-independent-root-r1\\review.json",
+    "sha256": "b526ec085284cbfb8669bfe255bbd1c05e5399376a3b5e42a2c68bcc6b311671"
+  },
+  "keys": [
+    {
+      "key": "approved-neutral",
+      "file": "whole/approved-neutral.png",
+      "png": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-core-remaining-bodies-art-v21\\library-r1\\whole\\approved-neutral.png",
+        "sha256": "02d0a31ff0ee0016032a448b92afb00166489833d2ac1c1334fd245007a1d635"
+      },
+      "rgbaSha256": "d1d8dc8935ffd2b418cdb3967cae35b44956b8c8bdab043c5e752fedb043b7e0",
+      "width": 512,
+      "height": 512,
+      "anchor": [
+        256,
+        448
+      ],
+      "approvedOriginalPNG": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-core-remaining-bodies-art-v21\\plant-neutral-initial-r1\\neutral-whole-candidate.png",
+        "sha256": "02d0a31ff0ee0016032a448b92afb00166489833d2ac1c1334fd245007a1d635"
+      },
+      "sourceArtHandoff": null,
+      "approvedNeutralOwn512ByteExact": true
+    },
+    {
+      "key": "bank-01-collapsed",
+      "file": "whole/bank-01-collapsed.png",
+      "png": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-core-remaining-bodies-art-v21\\library-r1\\whole\\bank-01-collapsed.png",
+        "sha256": "32d9992328ae7ff8b23c0e24c0e37e480382c7300db9a88b5d87477bf4e7dcdd"
+      },
+      "rgbaSha256": "6f7ab59704a48bddb8fc666e8522e2a1beb6c6093fe7c0a8e06240c2891fe2d0",
+      "width": 1024,
+      "height": 1024,
+      "anchor": [
+        512,
+        512
+      ],
+      "approvedOriginalPNG": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-core-remaining-bodies-art-v21\\plant-motion-initial-r1\\bank-01-collapsed\\whole-candidate.png",
+        "sha256": "32d9992328ae7ff8b23c0e24c0e37e480382c7300db9a88b5d87477bf4e7dcdd"
+      },
+      "sourceArtHandoff": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-core-remaining-bodies-art-v21\\plant-motion-initial-r1\\bank-01-collapsed\\handoff.json",
+        "sha256": "a20dd4de4333bd1b2258798c2512763ad45f88c0895db261e1a4c97fbba68928"
+      },
+      "approvedNeutralOwn512ByteExact": false
+    },
+    {
+      "key": "bank-02-down-entry",
+      "file": "whole/bank-02-down-entry.png",
+      "png": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-core-remaining-bodies-art-v21\\library-r1\\whole\\bank-02-down-entry.png",
+        "sha256": "05f73659dc5c4498f6ea9610e1b69ce92a7b2b3deca12f126220b21c89e209fa"
+      },
+      "rgbaSha256": "6eb936e6efaee590291a704952929d9a1c3d6cb50e72ac9569a089d3d5c488c7",
+      "width": 1024,
+      "height": 1024,
+      "anchor": [
+        512,
+        512
+      ],
+      "approvedOriginalPNG": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-core-remaining-bodies-art-v21\\plant-motion-initial-r1\\bank-02-down-entry\\whole-candidate.png",
+        "sha256": "05f73659dc5c4498f6ea9610e1b69ce92a7b2b3deca12f126220b21c89e209fa"
+      },
+      "sourceArtHandoff": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-core-remaining-bodies-art-v21\\plant-motion-initial-r1\\bank-02-down-entry\\handoff.json",
+        "sha256": "1306ffd508ef66391bc4a7cf239b8c4a8a0c12b8617253dfa1e55157cf7a1c8d"
+      },
+      "approvedNeutralOwn512ByteExact": false
+    },
+    {
+      "key": "bank-03-down-compress",
+      "file": "whole/bank-03-down-compress.png",
+      "png": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-core-remaining-bodies-art-v21\\library-r1\\whole\\bank-03-down-compress.png",
+        "sha256": "5cf0407e4b3cf7819e15172845d8a0aee1519ba14afceb5abdd27b16e4ebe406"
+      },
+      "rgbaSha256": "5183ff7457a4cda206ed591fe0751642a7f2879fa2f71aa677289f341b910c0b",
+      "width": 1024,
+      "height": 1024,
+      "anchor": [
+        512,
+        512
+      ],
+      "approvedOriginalPNG": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-core-remaining-bodies-art-v21\\plant-motion-initial-r1\\bank-03-down-compress\\whole-candidate.png",
+        "sha256": "5cf0407e4b3cf7819e15172845d8a0aee1519ba14afceb5abdd27b16e4ebe406"
+      },
+      "sourceArtHandoff": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-core-remaining-bodies-art-v21\\plant-motion-initial-r1\\bank-03-down-compress\\handoff.json",
+        "sha256": "c5daff8728119ae950d78402ae1b414282399c69a73afd43af49c27c5b00d323"
+      },
+      "approvedNeutralOwn512ByteExact": false
+    },
+    {
+      "key": "bank-04-down-lowered",
+      "file": "whole/bank-04-down-lowered.png",
+      "png": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-core-remaining-bodies-art-v21\\library-r1\\whole\\bank-04-down-lowered.png",
+        "sha256": "30c3fc342c89c824ff65d3d769c0b478cd45e973f2ab18ee2cfad87fc4b0afdb"
+      },
+      "rgbaSha256": "b7d813e034ec08084a96af4723d70bdd8f2c7992c6f7f1f6c42ecc7266a21011",
+      "width": 1024,
+      "height": 1024,
+      "anchor": [
+        512,
+        512
+      ],
+      "approvedOriginalPNG": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-core-remaining-bodies-art-v21\\plant-motion-initial-r1\\bank-04-down-lowered\\whole-candidate.png",
+        "sha256": "30c3fc342c89c824ff65d3d769c0b478cd45e973f2ab18ee2cfad87fc4b0afdb"
+      },
+      "sourceArtHandoff": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-core-remaining-bodies-art-v21\\plant-motion-initial-r1\\bank-04-down-lowered\\handoff.json",
+        "sha256": "a6183da7ff42b1dfae5f5447e835b593366b92ee93173bb6253c6f5f6390beea"
+      },
+      "approvedNeutralOwn512ByteExact": false
+    },
+    {
+      "key": "bank-05-up-start",
+      "file": "whole/bank-05-up-start.png",
+      "png": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-core-remaining-bodies-art-v21\\library-r1\\whole\\bank-05-up-start.png",
+        "sha256": "ba8c8dfd430336c8ecdfbd178c6f74f313bd2b89c9eac0ba1222c0bf45240add"
+      },
+      "rgbaSha256": "8240b9fbe8acb8b0e97f1868d24b4efa2fd7db416b939468f3a4e4ff3da24053",
+      "width": 1024,
+      "height": 1024,
+      "anchor": [
+        512,
+        512
+      ],
+      "approvedOriginalPNG": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-core-remaining-bodies-art-v21\\plant-motion-initial-r1\\bank-05-up-start\\whole-candidate.png",
+        "sha256": "ba8c8dfd430336c8ecdfbd178c6f74f313bd2b89c9eac0ba1222c0bf45240add"
+      },
+      "sourceArtHandoff": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-core-remaining-bodies-art-v21\\plant-motion-initial-r1\\bank-05-up-start\\handoff.json",
+        "sha256": "8b934fd3bc9a525ec4af5f4ca42d7bcb9e633e8bf32f6de149fb6aa6fce94cea"
+      },
+      "approvedNeutralOwn512ByteExact": false
+    },
+    {
+      "key": "bank-07-up-overshoot",
+      "file": "whole/bank-07-up-overshoot.png",
+      "png": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-core-remaining-bodies-art-v21\\library-r1\\whole\\bank-07-up-overshoot.png",
+        "sha256": "72c3faa2d3a67abab30dae40bb0e7564b46fd98d2da5805d2deccb879846a727"
+      },
+      "rgbaSha256": "f175f396da67a230780e4cd047760734ff7843f6bb33756df57497fedc22d2bc",
+      "width": 1024,
+      "height": 1024,
+      "anchor": [
+        512,
+        512
+      ],
+      "approvedOriginalPNG": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-core-remaining-bodies-art-v21\\plant-motion-initial-r1\\bank-07-up-overshoot\\whole-candidate.png",
+        "sha256": "72c3faa2d3a67abab30dae40bb0e7564b46fd98d2da5805d2deccb879846a727"
+      },
+      "sourceArtHandoff": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-core-remaining-bodies-art-v21\\plant-motion-initial-r1\\bank-07-up-overshoot\\handoff.json",
+        "sha256": "48c7c74721a94983a02caa1eadeb098846988b80129ffd5cfbbc3c7948665898"
+      },
+      "approvedNeutralOwn512ByteExact": false
+    }
+  ],
+  "motions": [
+    {
+      "id": "Wait",
+      "sourceMotionDuration": 1.0,
+      "sourceMotionDurationOriginal": 1.0,
+      "phases": [
+        {
+          "sourcePose": "pose-000",
+          "paintedWholeKey": "approved-neutral",
+          "sourceTimeOriginal": 0.0,
+          "sourcePhaseClock": 0.0,
+          "anchor": [
+            256,
+            448
+          ],
+          "wholeDisplayOffsetXY": [
+            0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "reuseBasis": "exact-original-source-Wait",
+          "sourceGeometryOffset": 0,
+          "sourceRootInReferenceCanvas": [
+            256,
+            309.3350877326203
+          ]
+        }
+      ]
+    },
+    {
+      "id": "WaitStart",
+      "sourceMotionDuration": 1.0,
+      "sourceMotionDurationOriginal": 1.0,
+      "phases": [
+        {
+          "sourcePose": "pose-017",
+          "paintedWholeKey": "bank-01-collapsed",
+          "sourceTimeOriginal": 0.0,
+          "sourcePhaseClock": 0.0,
+          "anchor": [
+            512,
+            512
+          ],
+          "wholeDisplayOffsetXY": [
+            0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "reuseBasis": "exact-source-XYZ-and-RGBA-equal-to-Death0",
+          "sourceGeometryOffset": 1871496,
+          "sourceRootInReferenceCanvas": [
+            256,
+            309.3350877326203
+          ]
+        },
+        {
+          "sourcePose": "pose-018",
+          "paintedWholeKey": "bank-01-collapsed",
+          "sourceTimeOriginal": 0.33,
+          "sourcePhaseClock": 0.33000001311302185,
+          "anchor": [
+            512,
+            512
+          ],
+          "wholeDisplayOffsetXY": [
+            0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "reuseBasis": "source-RGBA-equal-at-same-root; Float32XYZnoise<=3.0517578125e-5",
+          "sourceGeometryOffset": 1981584,
+          "sourceRootInReferenceCanvas": [
+            256,
+            309.3350877326203
+          ]
+        },
+        {
+          "sourcePose": "pose-019",
+          "paintedWholeKey": "bank-01-collapsed",
+          "sourceTimeOriginal": 0.66,
+          "sourcePhaseClock": 0.6600000262260437,
+          "anchor": [
+            512,
+            512
+          ],
+          "wholeDisplayOffsetXY": [
+            0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "reuseBasis": "exact-source-XYZ-and-RGBA-equal-to-Death0",
+          "sourceGeometryOffset": 2091672,
+          "sourceRootInReferenceCanvas": [
+            256,
+            309.3350877326203
+          ]
+        },
+        {
+          "sourcePose": "pose-020",
+          "paintedWholeKey": "bank-01-collapsed",
+          "sourceTimeOriginal": 1.0,
+          "sourcePhaseClock": 1.0,
+          "anchor": [
+            512,
+            512
+          ],
+          "wholeDisplayOffsetXY": [
+            0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "reuseBasis": "exact-source-XYZ-and-RGBA-equal-to-Death0",
+          "sourceGeometryOffset": 2201760,
+          "sourceRootInReferenceCanvas": [
+            256,
+            309.3350877326203
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Up",
+      "sourceMotionDuration": 4.599999904632568,
+      "sourceMotionDurationOriginal": 4.6,
+      "phases": [
+        {
+          "sourcePose": "pose-013",
+          "paintedWholeKey": "bank-05-up-start",
+          "sourceTimeOriginal": 0.0,
+          "sourcePhaseClock": 0.0,
+          "anchor": [
+            512,
+            512
+          ],
+          "wholeDisplayOffsetXY": [
+            0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "reuseBasis": "separate-collapsed-start-phase",
+          "sourceGeometryOffset": 1431144,
+          "sourceRootInReferenceCanvas": [
+            256,
+            309.3350877326203
+          ]
+        },
+        {
+          "sourcePose": "pose-014",
+          "paintedWholeKey": "bank-05-up-start",
+          "sourceTimeOriginal": 1.518,
+          "sourcePhaseClock": 1.5180000066757202,
+          "anchor": [
+            512,
+            683.3236389160156
+          ],
+          "wholeDisplayOffsetXY": [
+            0,
+            171.32363891601562
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "reuseBasis": "Root-authorized approximate2D wholehold with exact original lower-casing/source wholeY shift; maxremainingXYZresidual disclosed in proof, not nativeequivalence.",
+          "sourceGeometryOffset": 1541232,
+          "sourceRootInReferenceCanvas": [
+            256,
+            309.3350877326203
+          ]
+        },
+        {
+          "sourcePose": "pose-015",
+          "paintedWholeKey": "bank-07-up-overshoot",
+          "sourceTimeOriginal": 3.036,
+          "sourcePhaseClock": 3.0360000133514404,
+          "anchor": [
+            512,
+            512
+          ],
+          "wholeDisplayOffsetXY": [
+            0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "reuseBasis": "separate-open-overshoot-phase; neutralpipesstilloccluded",
+          "sourceGeometryOffset": 1651320,
+          "sourceRootInReferenceCanvas": [
+            256,
+            309.3350877326203
+          ]
+        },
+        {
+          "sourcePose": "pose-016",
+          "paintedWholeKey": "approved-neutral",
+          "sourceTimeOriginal": 4.6,
+          "sourcePhaseClock": 4.599999904632568,
+          "anchor": [
+            256,
+            448
+          ],
+          "wholeDisplayOffsetXY": [
+            0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "reuseBasis": "exact-source-XYZ-and-RGBA-equal-to-Wait",
+          "sourceGeometryOffset": 1761408,
+          "sourceRootInReferenceCanvas": [
+            256,
+            309.3350877326203
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Down",
+      "sourceMotionDuration": 2.5999999046325684,
+      "sourceMotionDurationOriginal": 2.6,
+      "phases": [
+        {
+          "sourcePose": "pose-009",
+          "paintedWholeKey": "bank-02-down-entry",
+          "sourceTimeOriginal": 0.0,
+          "sourcePhaseClock": 0.0,
+          "anchor": [
+            512,
+            512
+          ],
+          "wholeDisplayOffsetXY": [
+            0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "reuseBasis": "separate-readable-crown-preload-phase",
+          "sourceGeometryOffset": 990792,
+          "sourceRootInReferenceCanvas": [
+            256,
+            309.3350877326203
+          ]
+        },
+        {
+          "sourcePose": "pose-010",
+          "paintedWholeKey": "bank-03-down-compress",
+          "sourceTimeOriginal": 0.8580000000000001,
+          "sourcePhaseClock": 0.8579999804496765,
+          "anchor": [
+            512,
+            512
+          ],
+          "wholeDisplayOffsetXY": [
+            0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "reuseBasis": "separate-compressed-tank-phase",
+          "sourceGeometryOffset": 1100880,
+          "sourceRootInReferenceCanvas": [
+            256,
+            309.3350877326203
+          ]
+        },
+        {
+          "sourcePose": "pose-011",
+          "paintedWholeKey": "bank-04-down-lowered",
+          "sourceTimeOriginal": 1.7160000000000002,
+          "sourcePhaseClock": 1.715999960899353,
+          "anchor": [
+            512,
+            512
+          ],
+          "wholeDisplayOffsetXY": [
+            0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "reuseBasis": "separate-lowered-collapsed-phase",
+          "sourceGeometryOffset": 1210968,
+          "sourceRootInReferenceCanvas": [
+            256,
+            309.3350877326203
+          ]
+        },
+        {
+          "sourcePose": "pose-012",
+          "paintedWholeKey": "bank-01-collapsed",
+          "sourceTimeOriginal": 2.6,
+          "sourcePhaseClock": 2.5999999046325684,
+          "anchor": [
+            512,
+            512
+          ],
+          "wholeDisplayOffsetXY": [
+            0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "reuseBasis": "exact2D-source-RGBA-equal-at-same-root; hiddenXYZdelta0.62541199 disclosed, no nativegeometry-equivalence",
+          "sourceGeometryOffset": 1321056,
+          "sourceRootInReferenceCanvas": [
+            256,
+            309.3350877326203
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Damage",
+      "sourceMotionDuration": 0.699999988079071,
+      "sourceMotionDurationOriginal": 0.7,
+      "phases": [
+        {
+          "sourcePose": "pose-001",
+          "paintedWholeKey": "approved-neutral",
+          "sourceTimeOriginal": 0.0,
+          "sourcePhaseClock": 0.0,
+          "anchor": [
+            256,
+            448
+          ],
+          "wholeDisplayOffsetXY": [
+            0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "reuseBasis": "exact-source-XYZ-and-RGBA-equal-to-Wait",
+          "sourceGeometryOffset": 110088,
+          "sourceRootInReferenceCanvas": [
+            256,
+            309.3350877326203
+          ]
+        },
+        {
+          "sourcePose": "pose-002",
+          "paintedWholeKey": "approved-neutral",
+          "sourceTimeOriginal": 0.23099999999999998,
+          "sourcePhaseClock": 0.23100000619888306,
+          "anchor": [
+            256,
+            448
+          ],
+          "wholeDisplayOffsetXY": [
+            0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "reuseBasis": "finite-subpixel-damage-whole-hold; maxXYZdelta0.28313446, no clock change",
+          "sourceGeometryOffset": 220176,
+          "sourceRootInReferenceCanvas": [
+            256,
+            309.3350877326203
+          ]
+        },
+        {
+          "sourcePose": "pose-003",
+          "paintedWholeKey": "approved-neutral",
+          "sourceTimeOriginal": 0.46199999999999997,
+          "sourcePhaseClock": 0.4620000123977661,
+          "anchor": [
+            256,
+            448
+          ],
+          "wholeDisplayOffsetXY": [
+            0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "reuseBasis": "finite-subpixel-damage-whole-hold; maxXYZdelta0.18803024, no clock change",
+          "sourceGeometryOffset": 330264,
+          "sourceRootInReferenceCanvas": [
+            256,
+            309.3350877326203
+          ]
+        },
+        {
+          "sourcePose": "pose-004",
+          "paintedWholeKey": "approved-neutral",
+          "sourceTimeOriginal": 0.7,
+          "sourcePhaseClock": 0.699999988079071,
+          "anchor": [
+            256,
+            448
+          ],
+          "wholeDisplayOffsetXY": [
+            0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "reuseBasis": "exact-source-XYZ-and-RGBA-equal-to-Wait",
+          "sourceGeometryOffset": 440352,
+          "sourceRootInReferenceCanvas": [
+            256,
+            309.3350877326203
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Death",
+      "sourceMotionDuration": 11.066666603088379,
+      "sourceMotionDurationOriginal": 11.066666666666666,
+      "phases": [
+        {
+          "sourcePose": "pose-005",
+          "paintedWholeKey": "bank-01-collapsed",
+          "sourceTimeOriginal": 0.0,
+          "sourcePhaseClock": 0.0,
+          "anchor": [
+            512,
+            512
+          ],
+          "wholeDisplayOffsetXY": [
+            0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "reuseBasis": "source-complete-collapsed-body",
+          "sourceGeometryOffset": 550440,
+          "sourceRootInReferenceCanvas": [
+            256,
+            309.3350877326203
+          ]
+        },
+        {
+          "sourcePose": "pose-006",
+          "paintedWholeKey": "bank-01-collapsed",
+          "sourceTimeOriginal": 3.652,
+          "sourcePhaseClock": 3.6519999504089355,
+          "anchor": [
+            512,
+            512
+          ],
+          "wholeDisplayOffsetXY": [
+            0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "reuseBasis": "exact-source-XYZ-and-RGBA-equal-to-Death0",
+          "sourceGeometryOffset": 660528,
+          "sourceRootInReferenceCanvas": [
+            256,
+            309.3350877326203
+          ]
+        },
+        {
+          "sourcePose": "pose-007",
+          "paintedWholeKey": "bank-01-collapsed",
+          "sourceTimeOriginal": 7.304,
+          "sourcePhaseClock": 7.303999900817871,
+          "anchor": [
+            512,
+            512
+          ],
+          "wholeDisplayOffsetXY": [
+            0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "reuseBasis": "exact-source-XYZ-and-RGBA-equal-to-Death0",
+          "sourceGeometryOffset": 770616,
+          "sourceRootInReferenceCanvas": [
+            256,
+            309.3350877326203
+          ]
+        },
+        {
+          "sourcePose": "pose-008",
+          "paintedWholeKey": "bank-01-collapsed",
+          "sourceTimeOriginal": 11.066666666666666,
+          "sourcePhaseClock": 11.066666603088379,
+          "anchor": [
+            512,
+            512
+          ],
+          "wholeDisplayOffsetXY": [
+            0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "reuseBasis": "exact-source-XYZ-and-RGBA-equal-to-Death0",
+          "sourceGeometryOffset": 880704,
+          "sourceRootInReferenceCanvas": [
+            256,
+            309.3350877326203
+          ]
+        }
+      ]
+    }
+  ],
+  "states": [
+    {
+      "state": "EL_POWER_PLANT_START",
+      "modelClip": "start",
+      "sourceAnimation": "WaitStart",
+      "nextState": "EL_POWER_PLANT_WAIT_DOWN",
+      "sourceStateDuration": 1.0,
+      "sourceStateDurationOriginal": 1.0,
+      "sourceMotionDuration": 1.0,
+      "sourceAnimSpeed": 1.0,
+      "sourceLoop": false,
+      "hasSourceShow": true,
+      "sourceShow": false,
+      "sourceMotionPlaybackSeconds": 1.0,
+      "sourceStateExpirySeparateFromMotion": true,
+      "holdAfterNonLoopMotionEnd": true,
+      "useExistingNpcStateAndNpcTime": true,
+      "sourceClockChanged": false
+    },
+    {
+      "state": "EL_POWER_PLANT_WAIT_UP",
+      "modelClip": "idle",
+      "sourceAnimation": "Wait",
+      "nextState": "EL_POWER_PLANT_START",
+      "sourceStateDuration": 1.0,
+      "sourceStateDurationOriginal": 1.0,
+      "sourceMotionDuration": 1.0,
+      "sourceAnimSpeed": 1.0,
+      "sourceLoop": true,
+      "hasSourceShow": true,
+      "sourceShow": true,
+      "sourceMotionPlaybackSeconds": 1.0,
+      "sourceStateExpirySeparateFromMotion": true,
+      "holdAfterNonLoopMotionEnd": false,
+      "useExistingNpcStateAndNpcTime": true,
+      "sourceClockChanged": false
+    },
+    {
+      "state": "EL_POWER_PLANT_WAIT_DOWN",
+      "modelClip": "start",
+      "sourceAnimation": "WaitStart",
+      "nextState": "EL_POWER_PLANT_START",
+      "sourceStateDuration": 1.0,
+      "sourceStateDurationOriginal": 1.0,
+      "sourceMotionDuration": 1.0,
+      "sourceAnimSpeed": 1.0,
+      "sourceLoop": true,
+      "hasSourceShow": true,
+      "sourceShow": false,
+      "sourceMotionPlaybackSeconds": 1.0,
+      "sourceStateExpirySeparateFromMotion": true,
+      "holdAfterNonLoopMotionEnd": false,
+      "useExistingNpcStateAndNpcTime": true,
+      "sourceClockChanged": false
+    },
+    {
+      "state": "EL_POWER_PLANT_UP",
+      "modelClip": "source-up",
+      "sourceAnimation": "Up",
+      "nextState": "EL_POWER_PLANT_WAIT_UP",
+      "sourceStateDuration": 4.599999904632568,
+      "sourceStateDurationOriginal": 4.6,
+      "sourceMotionDuration": 4.599999904632568,
+      "sourceAnimSpeed": 1.0,
+      "sourceLoop": false,
+      "hasSourceShow": true,
+      "sourceShow": true,
+      "sourceMotionPlaybackSeconds": 4.599999904632568,
+      "sourceStateExpirySeparateFromMotion": true,
+      "holdAfterNonLoopMotionEnd": true,
+      "useExistingNpcStateAndNpcTime": true,
+      "sourceClockChanged": false
+    },
+    {
+      "state": "EL_POWER_PLANT_DOWN",
+      "modelClip": "source-down",
+      "sourceAnimation": "Down",
+      "nextState": "EL_POWER_PLANT_WAIT_DOWN",
+      "sourceStateDuration": 20.0,
+      "sourceStateDurationOriginal": 20,
+      "sourceMotionDuration": 2.5999999046325684,
+      "sourceAnimSpeed": 1.0,
+      "sourceLoop": false,
+      "hasSourceShow": true,
+      "sourceShow": true,
+      "sourceMotionPlaybackSeconds": 2.5999999046325684,
+      "sourceStateExpirySeparateFromMotion": true,
+      "holdAfterNonLoopMotionEnd": true,
+      "useExistingNpcStateAndNpcTime": true,
+      "sourceClockChanged": false
+    },
+    {
+      "state": "EL_POWER_PLANT_DAMAGE",
+      "modelClip": "hurt",
+      "sourceAnimation": "Damage",
+      "nextState": "EL_POWER_PLANT_WAIT_UP",
+      "sourceStateDuration": 0.699999988079071,
+      "sourceStateDurationOriginal": 0.7,
+      "sourceMotionDuration": 0.699999988079071,
+      "sourceAnimSpeed": 1.0,
+      "sourceLoop": false,
+      "hasSourceShow": true,
+      "sourceShow": true,
+      "sourceMotionPlaybackSeconds": 0.699999988079071,
+      "sourceStateExpirySeparateFromMotion": true,
+      "holdAfterNonLoopMotionEnd": true,
+      "useExistingNpcStateAndNpcTime": true,
+      "sourceClockChanged": false
+    },
+    {
+      "state": "EL_POWER_PLANT_DYING",
+      "modelClip": "source-death",
+      "sourceAnimation": "Death",
+      "nextState": "EL_POWER_PLANT_START",
+      "sourceStateDuration": 11.066666603088379,
+      "sourceStateDurationOriginal": 11.066666666666666,
+      "sourceMotionDuration": 11.066666603088379,
+      "sourceAnimSpeed": 1.0,
+      "sourceLoop": false,
+      "hasSourceShow": true,
+      "sourceShow": true,
+      "sourceMotionPlaybackSeconds": 11.066666603088379,
+      "sourceStateExpirySeparateFromMotion": true,
+      "holdAfterNonLoopMotionEnd": true,
+      "useExistingNpcStateAndNpcTime": true,
+      "sourceClockChanged": false
+    }
+  ],
+  "sourceOriginEvidence": {
+    "identity": {
+      "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\remaining-art-v21\\geometry\\NUI_EL_POWER_PLANT\\identity.json",
+      "sha256": "50598edd2d9890be32f1087a2899951bc59da582e19e73280cace41257e67ec9"
+    },
+    "sourceReferenceTranslation": {
+      "x": 0,
+      "y": 122.96316206239047,
+      "z": 0,
+      "allPosesAndMeshesSameTranslation": true,
+      "reason": "Original directed-scene downward motion extends below fixed baker camera. Shift the complete reference ensemble into view; no per-actor or per-pose recentering.",
+      "boundary": "Reference camera adapter only, never source/gameplay root position, scale or original-client camera evidence."
+    },
+    "sourceWaitFloorNative": -56.07767930353313,
+    "sourceWaitFloorLogical": -15.701750204989278,
+    "sourceCommonReferenceOffset": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "sourceRootInReferenceCanvas": [
+      256,
+      309.3350877326203
+    ],
+    "newWholeAnchor": [
+      512,
+      512
+    ],
+    "approvedNeutralOwnAnchor": [
+      256,
+      448
+    ],
+    "runtimeMustNotAddFloorOrReferenceTranslationAgain": true
+  },
+  "playbackPolicy": "Existing float npcTime times original sourceAnimSpeed, same source-view float modulo/clamp and +1e-6f causal phase epsilon. Per-state loop flag; model expiry never enters/changes a state here. Original sourceTime retained plus exactFloat32 phase threshold.",
+  "drawingCountPolicy": "Seven different approved complete wholes,21source phase records. No repeated60fps exposure inflation.",
+  "belowRootPolicy": "Lowered body is intentionally below source actor root; retain signed/tall anchors and original SHOW/hide, never bottom-align.",
+  "upApproximate2DWholeHold": {
+    "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-core-remaining-bodies-art-v21\\plant-motion-banks-r2\\up-collapsed-whole-hold-proof.json",
+    "sha256": "11fb333db874a80a15021bbaf136df44418358b2465e9919ef1629ed73b7ae94"
+  },
+  "sourceStateExpiryBoundary": "DOWN sourceStateDuration20 versus sourceMotionDuration2.6; final body holds17.4s if model stays DOWN.",
+  "sourceStateShowConsumerPolicy": "Only hasSourceShow=true is authored. Apply base model/activation visibility AND sourceShow. Absence is a no-op and is never interpreted as FALSE."
+}

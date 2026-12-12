@@ -5,9 +5,10 @@ namespace ElswordPixel {
         float displayWorldAspect=CameraFramingPolicyV25.Aspect;
         bool mobileSurfacePaused,mobileSurfaceUnfocused,mobileSurfaceNeedsRestore;
 
-        void SetWorldSurface(Rect pixels,bool mobile){
+        void SetWorldSurface(Rect pixels,bool fullWidth){
             worldCamera.pixelRect=pixels;
-            float aspect=mobile?pixels.width/pixels.height:CameraFramingPolicyV25.Aspect;
+            bool mobile=Application.isMobilePlatform;
+            float aspect=fullWidth?pixels.width/pixels.height:CameraFramingPolicyV25.Aspect;
             if(!Mathf.Approximately(aspect,displayWorldAspect)){
                 mobileSceneryTargetDirty=true;
                 if(mobile)mobileSurfaceNeedsRestore=true;
@@ -15,8 +16,9 @@ namespace ElswordPixel {
                 InvalidateCameraGeometryV25();
             }
             displayWorldAspect=aspect;
-            if(mobile){worldCamera.aspect=aspect;worldCamera.backgroundColor=Color.black;}
+            if(fullWidth)worldCamera.aspect=aspect;
             else worldCamera.ResetAspect();
+            if(mobile)worldCamera.backgroundColor=Color.black;
         }
 
         void MarkMobileSurface(bool pauseEvent,bool unavailable){

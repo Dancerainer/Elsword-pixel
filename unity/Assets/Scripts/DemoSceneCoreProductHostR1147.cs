@@ -41,7 +41,6 @@ namespace ElswordPixel {
    return b;
   }
   public void BeginCoreHardProductR1147(){
-   RequireDevelopmentContent();
    PreviewRequire(Application.isPlaying&&!plainProductSessionR1320&&openMenu=="dungeons"&&game.paused&&!mine2ProductSessionR1233&&!battleProductSessionR1325&&!cargoProductSessionR1288&&!factoryProductSessionR1179&&!coreProductSessionR1147&&!CoreProductResourcesActiveR1147&&!belowPlayerSessionV21&&!belowPlayerLoadingV21&&!runAutomatedPlaythrough&&!calibrationRun&&!rubenReview&&!feedbackReview,"Core normal entry needs the ordinary paused dungeon menu without another owned session");
 #if UNITY_EDITOR
    PreviewRequire(!forestPreviewActive&&!forestPreviewLoading&&!factoryHostSessionR657,"Another source session owns the scene");

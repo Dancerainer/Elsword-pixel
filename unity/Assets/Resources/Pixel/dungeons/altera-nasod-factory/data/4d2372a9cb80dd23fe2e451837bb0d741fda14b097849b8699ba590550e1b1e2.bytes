@@ -1,0 +1,257 @@
+{
+  "schema": "source-reference-diagnostic-library-r718-v1",
+  "id": "smallgate-post-besma-air-ship-original-reference-r718",
+  "sourceNPC": "NUI_SMALLGATE_POST_BESMA_AIR_SHIP",
+  "sourceRulesSha256": "087c43182d0eb4afc82eff88fcd41162e42c58aede057bbf6b635f54d80ea159",
+  "fixedSourceFacing": "reference-model-yaw-90-fixed-no-spawn-mirror",
+  "logicalScale": 1,
+  "expectedModelVisualScale": 1,
+  "sourceVisualSampleEpsilon": 1e-06,
+  "paintedWholeKeys": 1,
+  "sourceMotionCount": 3,
+  "sourceStateCount": 5,
+  "sourcePoseSamples": 7,
+  "automaticSpawnFacingMirror": false,
+  "sourceOriginAlreadyRegistered": true,
+  "sourceClockChanged": false,
+  "artApproved": false,
+  "sampledPhaseSequenceApproved": false,
+  "animationLibraryComplete": false,
+  "animationLibraryApproved": false,
+  "nativeEquivalent": false,
+  "runtimeAdmitted": false,
+  "artAndSampledPhaseReview": null,
+  "originalSourceReferenceDiagnostic": true,
+  "sourceReferenceEvidence": {
+    "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\factory-nine-original-reference-library-r718\\banks\\NUI_SMALLGATE_POST_BESMA_AIR_SHIP\\source-reference-evidence-r718.json",
+    "sha256": "afbcd8e55add98e04603fe93bec96c43de068e9a00a543929afa86996df99326",
+    "bytes": 17919
+  },
+  "keys": [
+    {
+      "key": "ref-000",
+      "file": "whole/ref-000.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\factory-nine-original-reference-library-r718\\banks\\NUI_SMALLGATE_POST_BESMA_AIR_SHIP\\whole\\ref-000.png",
+        "sha256": "f5c5221e85dac8c8c39980d4ea3b7f83d617541b942605d997720b73e4b751a9",
+        "bytes": 3759
+      },
+      "rgbaSha256": "ef1db9e2f88577e72f0014ec6189a135ecd722d657b56cd19eaee752515b6c86",
+      "width": 76,
+      "height": 104,
+      "anchor": [
+        38.0,
+        103
+      ]
+    }
+  ],
+  "motions": [
+    {
+      "id": "Wait",
+      "sourceMotionDuration": 1.4333332777023315,
+      "sourceMotionDurationOriginal": 1.4333333333333333,
+      "phases": [
+        {
+          "sourcePose": "NUI_SMALLGATE_POST_BESMA_AIR_SHIP/pose-000",
+          "paintedWholeKey": "ref-000",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 0.0,
+          "sourcePhaseClock": 0.0,
+          "anchor": [
+            38.0,
+            103
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        }
+      ]
+    },
+    {
+      "id": "Broken",
+      "sourceMotionDuration": 1.4333332777023315,
+      "sourceMotionDurationOriginal": 1.4333333333333333,
+      "phases": [
+        {
+          "sourcePose": "NUI_SMALLGATE_POST_BESMA_AIR_SHIP/pose-001",
+          "paintedWholeKey": "ref-000",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 0.0,
+          "sourcePhaseClock": 0.0,
+          "anchor": [
+            38.0,
+            103
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_SMALLGATE_POST_BESMA_AIR_SHIP/pose-002",
+          "paintedWholeKey": "ref-000",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 1.4333333333333333,
+          "sourcePhaseClock": 1.4333332777023315,
+          "anchor": [
+            38.0,
+            103
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        }
+      ]
+    },
+    {
+      "id": "Damage",
+      "sourceMotionDuration": 0.5666666626930237,
+      "sourceMotionDurationOriginal": 0.5666666666666667,
+      "phases": [
+        {
+          "sourcePose": "NUI_SMALLGATE_POST_BESMA_AIR_SHIP/pose-003",
+          "paintedWholeKey": "ref-000",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 0.0,
+          "sourcePhaseClock": 0.0,
+          "anchor": [
+            38.0,
+            103
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_SMALLGATE_POST_BESMA_AIR_SHIP/pose-004",
+          "paintedWholeKey": "ref-000",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 0.2,
+          "sourcePhaseClock": 0.20000000298023224,
+          "anchor": [
+            38.0,
+            103
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_SMALLGATE_POST_BESMA_AIR_SHIP/pose-005",
+          "paintedWholeKey": "ref-000",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 0.26666666666666666,
+          "sourcePhaseClock": 0.2666666805744171,
+          "anchor": [
+            38.0,
+            103
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_SMALLGATE_POST_BESMA_AIR_SHIP/pose-006",
+          "paintedWholeKey": "ref-000",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 0.5666666666666667,
+          "sourcePhaseClock": 0.5666666626930237,
+          "anchor": [
+            38.0,
+            103
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        }
+      ]
+    }
+  ],
+  "states": [
+    {
+      "state": "SMALL_GATE_POST_WAIT_INVINCIBLE",
+      "modelClip": "idle",
+      "sourceAnimation": "Wait",
+      "nextState": "",
+      "sourceStateDuration": 1.4333332777023315,
+      "sourceStateDurationOriginal": 1.4333333333333333,
+      "sourceMotionDuration": 1.4333332777023315,
+      "sourceAnimSpeed": 1.0,
+      "sourceLoop": false,
+      "hasSourceShow": false,
+      "sourceShow": false
+    },
+    {
+      "state": "SMALL_GATE_POST_WAIT",
+      "modelClip": "idle",
+      "sourceAnimation": "Wait",
+      "nextState": "",
+      "sourceStateDuration": 1.4333332777023315,
+      "sourceStateDurationOriginal": 1.4333333333333333,
+      "sourceMotionDuration": 1.4333332777023315,
+      "sourceAnimSpeed": 1.0,
+      "sourceLoop": false,
+      "hasSourceShow": false,
+      "sourceShow": false
+    },
+    {
+      "state": "SMALL_GATE_POST_DAMAGE",
+      "modelClip": "hurt",
+      "sourceAnimation": "Damage",
+      "nextState": "",
+      "sourceStateDuration": 0.5666666626930237,
+      "sourceStateDurationOriginal": 0.5666666666666667,
+      "sourceMotionDuration": 0.5666666626930237,
+      "sourceAnimSpeed": 1.0,
+      "sourceLoop": false,
+      "hasSourceShow": false,
+      "sourceShow": false
+    },
+    {
+      "state": "SMALL_GATE_POST_BROKEN",
+      "modelClip": "broken",
+      "sourceAnimation": "Broken",
+      "nextState": "",
+      "sourceStateDuration": 1.4333332777023315,
+      "sourceStateDurationOriginal": 1.4333333333333333,
+      "sourceMotionDuration": 1.4333332777023315,
+      "sourceAnimSpeed": 1.0,
+      "sourceLoop": false,
+      "hasSourceShow": false,
+      "sourceShow": false
+    },
+    {
+      "state": "SMALL_GATE_POST_DYING",
+      "modelClip": "broken",
+      "sourceAnimation": "Broken",
+      "nextState": "",
+      "sourceStateDuration": 1.4333332777023315,
+      "sourceStateDurationOriginal": 1.4333333333333333,
+      "sourceMotionDuration": 1.4333332777023315,
+      "sourceAnimSpeed": 1.0,
+      "sourceLoop": false,
+      "hasSourceShow": false,
+      "sourceShow": false
+    }
+  ]
+}

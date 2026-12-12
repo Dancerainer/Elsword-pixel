@@ -1,0 +1,1464 @@
+{
+  "schema": "PLAIN_SHOCK_ORIGINAL_PARTICLE_DISPLAY_R1480",
+  "nativeEquivalent": false,
+  "unit": 0.28,
+  "npc": "NUI_SHOCK_STICK",
+  "sourceLua": {
+    "path": "C:/Users/shiry/.codex/runtime-drafts/plains-exact-original-kl82-freeze-root-r1253/parsed/SHOCK_STICK.LUA.declarations.json",
+    "sha256": "4cbf96d0a909725d322076b4b998e3805f9e295f32fa3345bf0d6945775e2cd2",
+    "bytes": 18106
+  },
+  "sourceDeathPrototype": {
+    "path": "C:/Users/shiry/.codex/runtime-drafts/plains-exact-original-kl82-freeze-root-r1253/parsed/SHOCK_STICK.LUA.prototypes.json",
+    "sha256": "b25ac39d200063ac766cc3664d804576de287a13662405b8517318eac5203fed",
+    "bytes": 16533
+  },
+  "originalMotion": {
+    "path": "C:/Users/shiry/.codex/runtime-drafts/core-user-playtest-corrections-r1417/Plain-ShockStick-Dummy01-original-motion-and-point-actual-r1477-r1/8e23baa922f0833ee097abfb0c9f5d6e7400ff3d4ff11fa3d55396b60e29a8ec.x",
+    "sha256": "8e23baa922f0833ee097abfb0c9f5d6e7400ff3d4ff11fa3d55396b60e29a8ec",
+    "bytes": 76743
+  },
+  "boneTrack": [
+    {
+      "time": 0.0,
+      "x": -0.041039915267157716,
+      "y": 37.142361336342006,
+      "z": -1.3037146586493189e-05
+    },
+    {
+      "time": 0.016666666666666666,
+      "x": 0.12648340768543406,
+      "y": 37.14081392881935,
+      "z": 3.930076184306698e-06
+    },
+    {
+      "time": 0.03333333333333333,
+      "x": 0.293955160241918,
+      "y": 37.13550074682168,
+      "z": 3.8458650997757176e-05
+    },
+    {
+      "time": 0.05,
+      "x": -0.33064830797572803,
+      "y": 37.139506849984606,
+      "z": 3.878780480411941e-05
+    },
+    {
+      "time": 0.06666666666666667,
+      "x": -0.9552287336664587,
+      "y": 37.12938930515723,
+      "z": 3.955547821300361e-05
+    },
+    {
+      "time": 0.08333333333333333,
+      "x": 0.03886653586914668,
+      "y": 37.141508469640996,
+      "z": -3.5194272130719586e-05
+    },
+    {
+      "time": 0.1,
+      "x": 1.0327817525621366,
+      "y": 37.121305502277195,
+      "z": -9.298773547089584e-05
+    },
+    {
+      "time": 0.11666666666666667,
+      "x": -0.3148683026642647,
+      "y": 37.14086101282983,
+      "z": 1.4284666246140515e-05
+    },
+    {
+      "time": 0.13333333333333333,
+      "x": -1.6617247853198989,
+      "y": 37.09264652076355,
+      "z": 0.00016016895950110813
+    },
+    {
+      "time": 0.15,
+      "x": -0.10890433323880438,
+      "y": 37.142274905257786,
+      "z": -1.0756346905954031e-05
+    },
+    {
+      "time": 0.16666666666666666,
+      "x": 1.444068299958804,
+      "y": 37.098388035531,
+      "z": -0.00013280179326363142
+    },
+    {
+      "time": 0.18333333333333332,
+      "x": -0.05410845855950895,
+      "y": 37.142189893156406,
+      "z": -2.0290532563851892e-05
+    },
+    {
+      "time": 0.2,
+      "x": -1.5524366532604046,
+      "y": 37.10127261921572,
+      "z": 0.00013659737201751794
+    },
+    {
+      "time": 0.21666666666666667,
+      "x": -0.06483424056709634,
+      "y": 37.14232848738992,
+      "z": -6.400418813519721e-06
+    },
+    {
+      "time": 0.233,
+      "x": 1.3931906335131383,
+      "y": 37.10732332026847,
+      "z": -0.0001118238907772521
+    },
+    {
+      "time": 0.23333333333333334,
+      "x": 1.4229142986646062,
+      "y": 37.10583401520099,
+      "z": -0.00011361548566161379
+    },
+    {
+      "time": 0.25,
+      "x": 0.2727042899633941,
+      "y": 37.14084529383315,
+      "z": -1.969565450181389e-05
+    },
+    {
+      "time": 0.26666666666666666,
+      "x": -0.8778813452750521,
+      "y": 37.123908461759655,
+      "z": 0.00011089596502115679
+    },
+    {
+      "time": 0.2833333333333333,
+      "x": -0.08652556434779074,
+      "y": 37.14232903494226,
+      "z": -8.013555219394631e-06
+    },
+    {
+      "time": 0.3,
+      "x": 0.7048988002009554,
+      "y": 37.12713670723678,
+      "z": -8.734007892435417e-05
+    },
+    {
+      "time": 0.31666666666666665,
+      "x": -0.06327934447477232,
+      "y": 37.14236246610341,
+      "z": -1.0920912464780826e-05
+    },
+    {
+      "time": 0.3333333333333333,
+      "x": -0.8314324028968747,
+      "y": 37.12592009646144,
+      "z": 0.00010392262416345792
+    },
+    {
+      "time": 0.35,
+      "x": -0.41580618313216666,
+      "y": 37.13874935420088,
+      "z": 3.3168179758538856e-05
+    },
+    {
+      "time": 0.36666666666666664,
+      "x": 2.7933996004003705e-06,
+      "y": 37.14230469448292,
+      "z": -1.6811268184430706e-05
+    },
+    {
+      "time": 0.38333333333333336,
+      "x": 2.7933996004003705e-06,
+      "y": 37.14230469448292,
+      "z": -1.6811268184430706e-05
+    },
+    {
+      "time": 0.4,
+      "x": 2.7933996004003705e-06,
+      "y": 37.14230469448292,
+      "z": -1.6811268184430706e-05
+    },
+    {
+      "time": 0.4166666666666667,
+      "x": 2.7933996004003705e-06,
+      "y": 37.14230469448292,
+      "z": -1.6811268184430706e-05
+    },
+    {
+      "time": 0.43333333333333335,
+      "x": 2.7933996004003705e-06,
+      "y": 37.14230469448292,
+      "z": -1.6811268184430706e-05
+    },
+    {
+      "time": 0.45,
+      "x": 2.7933996004003705e-06,
+      "y": 37.14230469448292,
+      "z": -1.6811268184430706e-05
+    },
+    {
+      "time": 0.4666666666666667,
+      "x": 2.7933996004003705e-06,
+      "y": 37.14230469448292,
+      "z": -1.6811268184430706e-05
+    }
+  ],
+  "particles": [
+    {
+      "key": "Major/Light_Lightning_Shock02",
+      "particleJson": "{\"billboardType\":\"BT_ALL\",\"capacity\":100,\"curves\":[{\"end\":0.0,\"fade\":false,\"property\":\"Color\",\"ranges\":[0.6,0.6,1.0,1.0,0.6,0.6,0.0,0.0],\"start\":0.0},{\"end\":0.1,\"fade\":true,\"property\":\"Color\",\"ranges\":[0.6,0.6,1.0,1.0,0.6,0.6,0.5,0.5],\"start\":0.01},{\"end\":0.2,\"fade\":true,\"property\":\"Color\",\"ranges\":[0.6,0.6,1.0,1.0,0.6,0.6,0.0,0.0],\"start\":0.15},{\"end\":0.0,\"fade\":false,\"property\":\"Size\",\"ranges\":[0.0,0.0,0.0,0.0,1.0,1.0],\"start\":0.0},{\"end\":0.2,\"fade\":true,\"property\":\"Size\",\"ranges\":[350.0,350.0,350.0,350.0,1.0,1.0],\"start\":0.0},{\"end\":0.0,\"fade\":false,\"property\":\"Rotate\",\"ranges\":[0.0,0.0,0.0,0.0,0.0,360.0],\"start\":0.0}],\"destinationBlend\":\"D3DBLEND_DESTALPHA\",\"drawCount\":2,\"gravity\":[0,0,0],\"gravityRanges\":[0,0,0,0,0,0],\"id\":\"Major/Light_Lightning_Shock02\",\"layer\":14,\"lifetime\":[0.2,0.2],\"particleType\":\"PT_3D_PLANE\",\"radius\":[0,0,0,0,0,0],\"rate\":[60.0,60.0],\"sourceBlend\":\"D3DBLEND_SRCALPHA\",\"texture\":\"Arme_Critical2.dds\",\"triggerCount\":1,\"triggerTime\":0.3,\"useLand\":false}",
+      "particleJsonSHA256": "5fb3aefd83e9e78cd3893a01ac23177a3139a16fb89a001b71378e780ce72d9d",
+      "sourceDeclaration": {
+        "fields": {
+          "particleType": "PT_3D_PLANE",
+          "Emitrate": 60.0,
+          "Lifetime": 0.2,
+          "NumParticles": 100.0,
+          "TriggerTime": 0.3,
+          "DrawCount": 2.0,
+          "Layer": 14.0,
+          "BillBoardType": "BT_ALL",
+          "SourceBlendMode": "D3DBLEND_SRCALPHA",
+          "DestBlendMode": "D3DBLEND_DESTALPHA",
+          "Trace": true
+        },
+        "events": [
+          {
+            "property": "Texture",
+            "start": 0.0,
+            "end": 0.0,
+            "fade": false,
+            "value": "Arme_Critical2.dds"
+          },
+          {
+            "property": "Color",
+            "start": 0.0,
+            "end": 0.0,
+            "fade": false,
+            "value": [
+              0.6,
+              1.0,
+              0.6,
+              0.0
+            ]
+          },
+          {
+            "property": "Color",
+            "start": 0.01,
+            "end": 0.1,
+            "fade": true,
+            "value": [
+              0.6,
+              1.0,
+              0.6,
+              0.5
+            ]
+          },
+          {
+            "property": "Color",
+            "start": 0.15,
+            "end": 0.2,
+            "fade": true,
+            "value": [
+              0.6,
+              1.0,
+              0.6,
+              0.0
+            ]
+          },
+          {
+            "property": "Size",
+            "start": 0.0,
+            "end": 0.0,
+            "fade": false,
+            "value": [
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "property": "Size",
+            "start": 0.0,
+            "end": 0.2,
+            "fade": true,
+            "value": [
+              350.0,
+              350.0,
+              1.0
+            ]
+          },
+          {
+            "property": "Rotate",
+            "start": 0.0,
+            "end": 0.0,
+            "fade": false,
+            "value": [
+              0.0,
+              0.0,
+              {
+                "random": [
+                  0.0,
+                  360.0
+                ]
+              }
+            ]
+          }
+        ],
+        "repeated": {},
+        "unsupported": []
+      },
+      "texture": {
+        "resource": "Pixel/dungeons/altera-plain/shock-r1480/data/428f55c6ba3211276d1218591b19a74a9791b86dc4da755463a0a7011812bb9b",
+        "sha256": "428f55c6ba3211276d1218591b19a74a9791b86dc4da755463a0a7011812bb9b",
+        "bytes": 65536,
+        "encoding": "RGBA32_TOP_DOWN",
+        "width": 128,
+        "height": 128,
+        "rgbaSHA256": "428f55c6ba3211276d1218591b19a74a9791b86dc4da755463a0a7011812bb9b"
+      }
+    },
+    {
+      "key": "Major/Counter_Particle02",
+      "particleJson": "{\"billboardType\":\"BT_ALL\",\"capacity\":100,\"curves\":[{\"end\":0.0,\"fade\":false,\"property\":\"Color\",\"ranges\":[1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0],\"start\":0.0},{\"end\":0.2,\"fade\":true,\"property\":\"Color\",\"ranges\":[1.0,1.0,1.0,1.0,1.0,1.0,0.6,0.6],\"start\":0.1},{\"end\":0.45,\"fade\":true,\"property\":\"Color\",\"ranges\":[1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0],\"start\":0.3},{\"end\":0.0,\"fade\":false,\"property\":\"Size\",\"ranges\":[10.0,20.0,10.0,20.0,1.0,1.0],\"start\":0.0},{\"end\":0.5,\"fade\":true,\"property\":\"Size\",\"ranges\":[1.0,5.0,1.0,5.0,1.0,1.0],\"start\":0.2},{\"end\":0.0,\"fade\":false,\"property\":\"Rotate\",\"ranges\":[0.0,0.0,0.0,0.0,-90.0,90.0],\"start\":0.0},{\"end\":0.5,\"fade\":true,\"property\":\"Rotate\",\"ranges\":[0.0,0.0,0.0,0.0,-90.0,90.0],\"start\":0.0},{\"end\":0.0,\"fade\":false,\"property\":\"Velocity\",\"ranges\":[-600.0,600.0,-600.0,600.0,-600.0,600.0],\"start\":0.0},{\"end\":0.5,\"fade\":true,\"property\":\"Velocity\",\"ranges\":[0.0,0.0,0.0,0.0,0.0,0.0],\"start\":0.2}],\"destinationBlend\":\"D3DBLEND_DESTALPHA\",\"drawCount\":2,\"gravity\":[0.0,-50.0,0.0],\"gravityRanges\":[0.0,0.0,-50.0,-100.0,0.0,0.0],\"id\":\"Major/Counter_Particle02\",\"layer\":14,\"lifetime\":[0.5,0.5],\"particleType\":\"PT_3D_PLANE\",\"radius\":[0,0,0,0,0,0],\"rate\":[200.0,200.0],\"sourceBlend\":\"D3DBLEND_SRCALPHA\",\"texture\":\"ColorBallGray.dds\",\"triggerCount\":1,\"triggerTime\":0.15,\"useLand\":true}",
+      "particleJsonSHA256": "084447311cef57fc04365e0562a5502413a100bc0e6f50f43d91f7a30a59adbb",
+      "sourceDeclaration": {
+        "fields": {
+          "particleType": "PT_3D_PLANE",
+          "Emitrate": 200.0,
+          "Lifetime": 0.5,
+          "NumParticles": 100.0,
+          "TriggerTime": 0.15,
+          "DrawCount": 2.0,
+          "Layer": 14.0,
+          "Gravity": [
+            0.0,
+            {
+              "random": [
+                -50.0,
+                -100.0
+              ]
+            },
+            0.0
+          ],
+          "BillBoardType": "BT_ALL",
+          "SourceBlendMode": "D3DBLEND_SRCALPHA",
+          "DestBlendMode": "D3DBLEND_DESTALPHA",
+          "UseLand": true
+        },
+        "events": [
+          {
+            "property": "Texture",
+            "start": 0.0,
+            "end": 0.0,
+            "fade": false,
+            "value": "ColorBallGray.dds"
+          },
+          {
+            "property": "Color",
+            "start": 0.0,
+            "end": 0.0,
+            "fade": false,
+            "value": [
+              1.0,
+              1.0,
+              1.0,
+              0.0
+            ]
+          },
+          {
+            "property": "Color",
+            "start": 0.1,
+            "end": 0.2,
+            "fade": true,
+            "value": [
+              1.0,
+              1.0,
+              1.0,
+              0.6
+            ]
+          },
+          {
+            "property": "Color",
+            "start": 0.3,
+            "end": 0.45,
+            "fade": true,
+            "value": [
+              1.0,
+              1.0,
+              1.0,
+              0.0
+            ]
+          },
+          {
+            "property": "Size",
+            "start": 0.0,
+            "end": 0.0,
+            "fade": false,
+            "value": [
+              {
+                "random": [
+                  10.0,
+                  20.0
+                ]
+              },
+              {
+                "random": [
+                  10.0,
+                  20.0
+                ]
+              },
+              1.0
+            ]
+          },
+          {
+            "property": "Size",
+            "start": 0.2,
+            "end": 0.5,
+            "fade": true,
+            "value": [
+              {
+                "random": [
+                  1.0,
+                  5.0
+                ]
+              },
+              {
+                "random": [
+                  1.0,
+                  5.0
+                ]
+              },
+              1.0
+            ]
+          },
+          {
+            "property": "Rotate",
+            "start": 0.0,
+            "end": 0.0,
+            "fade": false,
+            "value": [
+              0.0,
+              0.0,
+              {
+                "random": [
+                  -90.0,
+                  90.0
+                ]
+              }
+            ]
+          },
+          {
+            "property": "Rotate",
+            "start": 0.0,
+            "end": 0.5,
+            "fade": true,
+            "value": [
+              0.0,
+              0.0,
+              {
+                "random": [
+                  -90.0,
+                  90.0
+                ]
+              }
+            ]
+          },
+          {
+            "property": "Velocity",
+            "start": 0.0,
+            "end": 0.0,
+            "fade": false,
+            "value": [
+              {
+                "random": [
+                  -600.0,
+                  600.0
+                ]
+              },
+              {
+                "random": [
+                  -600.0,
+                  600.0
+                ]
+              },
+              {
+                "random": [
+                  -600.0,
+                  600.0
+                ]
+              }
+            ]
+          },
+          {
+            "property": "Velocity",
+            "start": 0.2,
+            "end": 0.5,
+            "fade": true,
+            "value": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        ],
+        "repeated": {},
+        "unsupported": []
+      },
+      "texture": {
+        "resource": "Pixel/dungeons/altera-plain/shock-r1480/data/fcebc50c392cfca99a1fd61b1f22d7f1193ece880826296386e3f8ce98310ba1",
+        "sha256": "fcebc50c392cfca99a1fd61b1f22d7f1193ece880826296386e3f8ce98310ba1",
+        "bytes": 65536,
+        "encoding": "RGBA32_TOP_DOWN",
+        "width": 128,
+        "height": 128,
+        "rgbaSHA256": "fcebc50c392cfca99a1fd61b1f22d7f1193ece880826296386e3f8ce98310ba1"
+      }
+    },
+    {
+      "key": "Major/Lightning_Shock01",
+      "particleJson": "{\"billboardType\":\"BT_ALL\",\"capacity\":100,\"curves\":[{\"end\":0.0,\"fade\":false,\"property\":\"Color\",\"ranges\":[1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0],\"start\":0.0},{\"end\":0.033,\"fade\":true,\"property\":\"Color\",\"ranges\":[1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0],\"start\":0.01},{\"end\":0.4,\"fade\":true,\"property\":\"Color\",\"ranges\":[1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0],\"start\":0.1},{\"end\":0.0,\"fade\":false,\"property\":\"Size\",\"ranges\":[450.0,450.0,250.0,250.0,1.0,1.0],\"start\":0.0},{\"end\":0.0,\"fade\":false,\"property\":\"Rotate\",\"ranges\":[0.0,0.0,0.0,0.0,0.0,0.0],\"start\":0.0},{\"end\":0.0,\"fade\":false,\"property\":\"Velocity\",\"ranges\":[0.0,0.0,0.0,0.0,0.0,0.0],\"start\":0.0}],\"destinationBlend\":\"D3DBLEND_DESTALPHA\",\"drawCount\":2,\"gravity\":[0,0,0],\"gravityRanges\":[0,0,0,0,0,0],\"id\":\"Major/Lightning_Shock01\",\"layer\":14,\"lifetime\":[0.4,0.4],\"particleType\":\"PT_3D_PLANE\",\"radius\":[0,0,0,0,0,0],\"rate\":[60.0,60.0],\"sourceBlend\":\"D3DBLEND_SRCALPHA\",\"texture\":\"Lightning_Shock01.dds\",\"triggerCount\":1,\"triggerTime\":0,\"useLand\":true}",
+      "particleJsonSHA256": "0367882e4d055496ba345764d906ff9fc33ae306606a02268a23669a4d80acec",
+      "sourceDeclaration": {
+        "fields": {
+          "particleType": "PT_3D_PLANE",
+          "Emitrate": 60.0,
+          "Lifetime": 0.4,
+          "NumParticles": 100.0,
+          "TriggerCount": 1.0,
+          "DrawCount": 2.0,
+          "Layer": 14.0,
+          "BillBoardType": "BT_ALL",
+          "SourceBlendMode": "D3DBLEND_SRCALPHA",
+          "DestBlendMode": "D3DBLEND_DESTALPHA",
+          "UseLand": true
+        },
+        "events": [
+          {
+            "property": "Texture",
+            "start": 0.0,
+            "end": 0.0,
+            "fade": false,
+            "value": "Lightning_Shock01.dds"
+          },
+          {
+            "property": "Color",
+            "start": 0.0,
+            "end": 0.0,
+            "fade": false,
+            "value": [
+              1.0,
+              1.0,
+              1.0,
+              0.0
+            ]
+          },
+          {
+            "property": "Color",
+            "start": 0.01,
+            "end": 0.033,
+            "fade": true,
+            "value": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          {
+            "property": "Color",
+            "start": 0.1,
+            "end": 0.4,
+            "fade": true,
+            "value": [
+              1.0,
+              1.0,
+              1.0,
+              0.0
+            ]
+          },
+          {
+            "property": "Size",
+            "start": 0.0,
+            "end": 0.0,
+            "fade": false,
+            "value": [
+              450.0,
+              250.0,
+              1.0
+            ]
+          },
+          {
+            "property": "Rotate",
+            "start": 0.0,
+            "end": 0.0,
+            "fade": false,
+            "value": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "property": "Velocity",
+            "start": 0.0,
+            "end": 0.0,
+            "fade": false,
+            "value": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        ],
+        "repeated": {},
+        "unsupported": []
+      },
+      "texture": {
+        "resource": "Pixel/dungeons/altera-plain/shock-r1480/data/10930bc3e24ccecdf1bd6bc434101ef6682242baa2e53f72aa38a1fd9f9b880f",
+        "sha256": "10930bc3e24ccecdf1bd6bc434101ef6682242baa2e53f72aa38a1fd9f9b880f",
+        "bytes": 262144,
+        "encoding": "RGBA32_TOP_DOWN",
+        "width": 256,
+        "height": 256,
+        "rgbaSHA256": "10930bc3e24ccecdf1bd6bc434101ef6682242baa2e53f72aa38a1fd9f9b880f"
+      }
+    },
+    {
+      "key": "Major/Nasod_ExplodeSmoke",
+      "particleJson": "{\"billboardType\":\"BT_ALL\",\"capacity\":200,\"curves\":[{\"end\":0.0,\"fade\":false,\"property\":\"Color\",\"ranges\":[1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0],\"start\":0.0},{\"end\":0.2,\"fade\":true,\"property\":\"Color\",\"ranges\":[1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0],\"start\":0.01},{\"end\":1.0,\"fade\":true,\"property\":\"Color\",\"ranges\":[1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0],\"start\":0.6},{\"end\":0.0,\"fade\":false,\"property\":\"Size\",\"ranges\":[50.0,50.0,50.0,50.0,1.0,1.0],\"start\":0.0},{\"end\":0.15,\"fade\":true,\"property\":\"Size\",\"ranges\":[100.0,100.0,100.0,100.0,1.0,1.0],\"start\":0.01},{\"end\":1.2,\"fade\":true,\"property\":\"Size\",\"ranges\":[130.0,140.0,130.0,140.0,1.0,1.0],\"start\":0.0},{\"end\":0.0,\"fade\":false,\"property\":\"Rotate\",\"ranges\":[0.0,0.0,0.0,0.0,-45.0,45.0],\"start\":0.0},{\"end\":0.0,\"fade\":false,\"property\":\"Velocity\",\"ranges\":[-70.0,70.0,-70.0,70.0,-70.0,70.0],\"start\":0.0}],\"destinationBlend\":\"D3DBLEND_INVSRCALPHA\",\"drawCount\":1,\"gravity\":[0.0,70.0,0.0],\"gravityRanges\":[0.0,0.0,70.0,70.0,0.0,0.0],\"id\":\"Major/Nasod_ExplodeSmoke\",\"layer\":14,\"lifetime\":[1.2,1.2],\"particleType\":\"PT_3D_PLANE\",\"radius\":[-130.0,130.0,10.0,250.0,-130.0,130.0],\"rate\":[120.0,120.0],\"sourceBlend\":\"D3DBLEND_SRCALPHA\",\"texture\":\"textures/Arme_smoke-d106bc56cc.png\",\"triggerCount\":1,\"triggerTime\":0.4,\"useLand\":true}",
+      "particleJsonSHA256": "5be730d4d3703f38cd7500ad131429b9c5a6439931b0da12bf52e968ef94e2da",
+      "sourceDeclaration": {
+        "fields": {
+          "particleType": "PT_3D_PLANE",
+          "Emitrate": 120.0,
+          "Lifetime": 1.2,
+          "NumParticles": 200.0,
+          "TriggerTime": 0.4,
+          "Layer": 14.0,
+          "Emitradius": [
+            {
+              "random": [
+                -130.0,
+                130.0
+              ]
+            },
+            {
+              "random": [
+                10.0,
+                250.0
+              ]
+            },
+            {
+              "random": [
+                -130.0,
+                130.0
+              ]
+            }
+          ],
+          "Gravity": [
+            0.0,
+            70.0,
+            0.0
+          ],
+          "BillBoardType": "BT_ALL",
+          "SourceBlendMode": "D3DBLEND_SRCALPHA",
+          "DestBlendMode": "D3DBLEND_INVSRCALPHA",
+          "UseLand": true
+        },
+        "events": [
+          {
+            "property": "Texture",
+            "start": 0.0,
+            "end": 0.0,
+            "fade": false,
+            "value": "Arme_smoke.dds"
+          },
+          {
+            "property": "Color",
+            "start": 0.0,
+            "end": 0.0,
+            "fade": false,
+            "value": [
+              1.0,
+              1.0,
+              1.0,
+              0.0
+            ]
+          },
+          {
+            "property": "Color",
+            "start": 0.01,
+            "end": 0.2,
+            "fade": true,
+            "value": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          {
+            "property": "Color",
+            "start": 0.6,
+            "end": 1.0,
+            "fade": true,
+            "value": [
+              1.0,
+              1.0,
+              1.0,
+              0.0
+            ]
+          },
+          {
+            "property": "Size",
+            "start": 0.0,
+            "end": 0.0,
+            "fade": false,
+            "value": [
+              50.0,
+              50.0,
+              1.0
+            ]
+          },
+          {
+            "property": "Size",
+            "start": 0.01,
+            "end": 0.15,
+            "fade": true,
+            "value": [
+              100.0,
+              100.0,
+              1.0
+            ]
+          },
+          {
+            "property": "Size",
+            "start": 0.0,
+            "end": 1.2,
+            "fade": true,
+            "value": [
+              {
+                "random": [
+                  130.0,
+                  140.0
+                ]
+              },
+              {
+                "random": [
+                  130.0,
+                  140.0
+                ]
+              },
+              1.0
+            ]
+          },
+          {
+            "property": "Rotate",
+            "start": 0.0,
+            "end": 0.0,
+            "fade": false,
+            "value": [
+              0.0,
+              0.0,
+              {
+                "random": [
+                  -45.0,
+                  45.0
+                ]
+              }
+            ]
+          },
+          {
+            "property": "Velocity",
+            "start": 0.0,
+            "end": 0.0,
+            "fade": false,
+            "value": [
+              {
+                "random": [
+                  -70.0,
+                  70.0
+                ]
+              },
+              {
+                "random": [
+                  -70.0,
+                  70.0
+                ]
+              },
+              {
+                "random": [
+                  -70.0,
+                  70.0
+                ]
+              }
+            ]
+          }
+        ],
+        "repeated": {},
+        "unsupported": []
+      },
+      "texture": {
+        "resource": "Pixel/dungeons/altera-below-tunnel/data/343cf5322c8448cf4a24e502fca390e1bf5017e9489b212db79115f348751706",
+        "sha256": "343cf5322c8448cf4a24e502fca390e1bf5017e9489b212db79115f348751706",
+        "bytes": 2703,
+        "encoding": "PNG_EXISTING_ORIGINAL",
+        "width": 0,
+        "height": 0,
+        "rgbaSHA256": "70fa92b257a7969676d8d5066372bcf16ca918ec28ec58a80aa3fb994b6b6a87"
+      },
+      "inheritedNormalizedDocument": {
+        "path": "C:/Users/shiry/.codex/runtime-drafts/below-finite-tail-source-r294/visual-candidate-r294.json",
+        "sha256": "6a1f1fa3246be011382aede4c5e51367f8a75403e04d0be11a9b73457cb9897b",
+        "bytes": 116338
+      },
+      "inheritedSourceTextSHA256": "3c1adfe822c344982d99086b6418bb68c535c1b1235d5d8701d2e5bdd1e60635"
+    },
+    {
+      "key": "Major/Nasod_ExplodeTail",
+      "particleJson": "{\"billboardType\":\"BT_ALL\",\"capacity\":70,\"curves\":[{\"end\":0.0,\"fade\":false,\"property\":\"Size\",\"ranges\":[40.0,40.0,40.0,40.0,1.0,1.0],\"start\":0.0},{\"end\":2.5,\"fade\":true,\"property\":\"Size\",\"ranges\":[20.0,20.0,20.0,20.0,1.0,1.0],\"start\":0.0},{\"end\":0.0,\"fade\":false,\"property\":\"Velocity\",\"ranges\":[-200.0,200.0,700.0,1000.0,-200.0,200.0],\"start\":0.0}],\"destinationBlend\":\"D3DBLEND_INVSRCALPHA\",\"drawCount\":1,\"gravity\":[0.0,-1500.0,0.0],\"gravityRanges\":[0.0,0.0,-1500.0,-1500.0,0.0,0.0],\"id\":\"Major/Nasod_ExplodeTail\",\"layer\":14,\"lifetime\":[2.5,2.5],\"particleType\":\"PT_3D_PLANE\",\"radius\":[-30.0,30.0,-30.0,30.0,-30.0,30.0],\"rate\":[50.0,100.0],\"sourceBlend\":\"D3DBLEND_SRCALPHA\",\"texture\":\"textures/stone-5043309909.png\",\"triggerCount\":1,\"triggerTime\":0,\"useLand\":true}",
+      "particleJsonSHA256": "94f4351e45e9106246ceb85bd9b556536defcb99db59f1cd1f533b7431de6fc4",
+      "sourceDeclaration": {
+        "fields": {
+          "particleType": "PT_3D_PLANE",
+          "Emitrate": {
+            "random": [
+              50.0,
+              100.0
+            ]
+          },
+          "Lifetime": 2.5,
+          "NumParticles": 70.0,
+          "Layer": 14.0,
+          "Emitradius": [
+            {
+              "random": [
+                -30.0,
+                30.0
+              ]
+            },
+            {
+              "random": [
+                -30.0,
+                30.0
+              ]
+            },
+            {
+              "random": [
+                -30.0,
+                30.0
+              ]
+            }
+          ],
+          "Gravity": [
+            0.0,
+            -1500.0,
+            0.0
+          ],
+          "BillBoardType": "BT_ALL",
+          "SourceBlendMode": "D3DBLEND_SRCALPHA",
+          "DestBlendMode": "D3DBLEND_INVSRCALPHA",
+          "UseLand": true,
+          "TraceParticleList": "ExplodeTailSmoke"
+        },
+        "events": [
+          {
+            "property": "Texture",
+            "start": 0.0,
+            "end": 0.0,
+            "fade": false,
+            "value": "stone.dds"
+          },
+          {
+            "property": "Size",
+            "start": 0.0,
+            "end": 0.0,
+            "fade": false,
+            "value": [
+              40.0,
+              40.0,
+              1.0
+            ]
+          },
+          {
+            "property": "Size",
+            "start": 0.0,
+            "end": 2.5,
+            "fade": true,
+            "value": [
+              20.0,
+              20.0,
+              1.0
+            ]
+          },
+          {
+            "property": "Velocity",
+            "start": 0.0,
+            "end": 0.0,
+            "fade": false,
+            "value": [
+              {
+                "random": [
+                  -200.0,
+                  200.0
+                ]
+              },
+              {
+                "random": [
+                  700.0,
+                  1000.0
+                ]
+              },
+              {
+                "random": [
+                  -200.0,
+                  200.0
+                ]
+              }
+            ]
+          }
+        ],
+        "repeated": {},
+        "unsupported": []
+      },
+      "texture": {
+        "resource": "Pixel/dungeons/altera-below-tunnel/data/fb526d2ce58479ef9321c578a289089fabd01528fa3cd3fc7e5cef4d53e7ba16",
+        "sha256": "fb526d2ce58479ef9321c578a289089fabd01528fa3cd3fc7e5cef4d53e7ba16",
+        "bytes": 1479,
+        "encoding": "PNG_EXISTING_ORIGINAL",
+        "width": 0,
+        "height": 0,
+        "rgbaSHA256": "89f9d44170a3320d9d8e2422015cc3fa1daac782399b54b3def98566e0d75e6c"
+      },
+      "inheritedNormalizedDocument": {
+        "path": "C:/Users/shiry/.codex/runtime-drafts/below-finite-tail-source-r294/visual-candidate-r294.json",
+        "sha256": "6a1f1fa3246be011382aede4c5e51367f8a75403e04d0be11a9b73457cb9897b",
+        "bytes": 116338
+      },
+      "inheritedSourceTextSHA256": "24602cb8b00c67a36b5a1b21a26e657fc009da9e9930e7a0a015063f85757c5d"
+    },
+    {
+      "key": "Major/ExplodeImpactRingRed",
+      "particleJson": "{\"billboardType\":\"BT_NONE\",\"capacity\":10,\"curves\":[{\"end\":0.0,\"fade\":false,\"property\":\"Color\",\"ranges\":[1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0],\"start\":0.0},{\"end\":0.5,\"fade\":true,\"property\":\"Color\",\"ranges\":[1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0],\"start\":0.0},{\"end\":0.0,\"fade\":false,\"property\":\"Size\",\"ranges\":[0.0,0.0,0.0,0.0,1.0,1.0],\"start\":0.0},{\"end\":0.5,\"fade\":true,\"property\":\"Size\",\"ranges\":[1000.0,1000.0,1000.0,1000.0,1.0,1.0],\"start\":0.0},{\"end\":0.0,\"fade\":false,\"property\":\"Rotate\",\"ranges\":[0.0,360.0,0.0,360.0,0.0,360.0],\"start\":0.0}],\"destinationBlend\":\"D3DBLEND_DESTALPHA\",\"drawCount\":1,\"gravity\":[0.0,0.0,0.0],\"gravityRanges\":[0,0,0,0,0,0],\"id\":\"Major/ExplodeImpactRingRed\",\"layer\":14,\"lifetime\":[0.5,0.5],\"particleType\":\"PT_3D_PLANE\",\"radius\":[0,0,0,0,0,0],\"rate\":[100.0,200.0],\"sourceBlend\":\"D3DBLEND_SRCALPHA\",\"texture\":\"textures/Arme_Damage_Ring-38fda3a9ec.png\",\"triggerCount\":1,\"triggerTime\":0,\"useLand\":false}",
+      "particleJsonSHA256": "80b0c931d579c714aa61fb17d6257217ec7736f64aea6a1963427efc9d104e1a",
+      "sourceDeclaration": {
+        "fields": {
+          "particleType": "PT_3D_PLANE",
+          "Emitrate": {
+            "random": [
+              100.0,
+              200.0
+            ]
+          },
+          "Lifetime": 0.5,
+          "NumParticles": 10.0,
+          "Layer": 14.0,
+          "BillBoardType": "BT_NONE",
+          "SourceBlendMode": "D3DBLEND_SRCALPHA",
+          "DestBlendMode": "D3DBLEND_DESTALPHA"
+        },
+        "events": [
+          {
+            "property": "Texture",
+            "start": 0.0,
+            "end": 0.0,
+            "fade": false,
+            "value": "Arme_Damage_Ring.dds"
+          },
+          {
+            "property": "Color",
+            "start": 0.0,
+            "end": 0.0,
+            "fade": false,
+            "value": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          {
+            "property": "Color",
+            "start": 0.0,
+            "end": 0.5,
+            "fade": true,
+            "value": [
+              1.0,
+              1.0,
+              1.0,
+              0.0
+            ]
+          },
+          {
+            "property": "Size",
+            "start": 0.0,
+            "end": 0.0,
+            "fade": false,
+            "value": [
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "property": "Size",
+            "start": 0.0,
+            "end": 0.5,
+            "fade": true,
+            "value": [
+              1000.0,
+              1000.0,
+              1.0
+            ]
+          },
+          {
+            "property": "Rotate",
+            "start": 0.0,
+            "end": 0.0,
+            "fade": false,
+            "value": [
+              {
+                "random": [
+                  0.0,
+                  360.0
+                ]
+              },
+              {
+                "random": [
+                  0.0,
+                  360.0
+                ]
+              },
+              {
+                "random": [
+                  0.0,
+                  360.0
+                ]
+              }
+            ]
+          }
+        ],
+        "repeated": {},
+        "unsupported": []
+      },
+      "texture": {
+        "resource": "Pixel/dungeons/altera-below-tunnel/data/0a99409c1b48172763b872f7ad1881efd8341dfb6a8772e88c7eb8ad792b4104",
+        "sha256": "0a99409c1b48172763b872f7ad1881efd8341dfb6a8772e88c7eb8ad792b4104",
+        "bytes": 63631,
+        "encoding": "PNG_EXISTING_ORIGINAL",
+        "width": 0,
+        "height": 0,
+        "rgbaSHA256": "eb2ed17ce805184b2580355af694644977b7141dba63d7ce09080a3243cb3043"
+      },
+      "inheritedNormalizedDocument": {
+        "path": "C:/Users/shiry/.codex/runtime-drafts/below-finite-tail-source-r294/visual-candidate-r294.json",
+        "sha256": "6a1f1fa3246be011382aede4c5e51367f8a75403e04d0be11a9b73457cb9897b",
+        "bytes": 116338
+      },
+      "inheritedSourceTextSHA256": "5edca278f9d260df20128a9a2449db11f2b400e9f57609b6a81e5d462197444b"
+    },
+    {
+      "key": "Major/ExplodeImpactSlashRed",
+      "particleJson": "{\"billboardType\":\"BT_ALL\",\"capacity\":20,\"curves\":[{\"end\":0.0,\"fade\":false,\"property\":\"Color\",\"ranges\":[1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0],\"start\":0.0},{\"end\":0.5,\"fade\":true,\"property\":\"Color\",\"ranges\":[1.0,1.0,1.0,1.0,1.0,1.0,0.6,0.6],\"start\":0.0},{\"end\":0.0,\"fade\":false,\"property\":\"Size\",\"ranges\":[1000.0,1500.0,1000.0,1500.0,1.0,1.0],\"start\":0.0},{\"end\":0.5,\"fade\":true,\"property\":\"Size\",\"ranges\":[500.0,1000.0,500.0,1000.0,1.0,1.0],\"start\":0.0},{\"end\":0.0,\"fade\":false,\"property\":\"Rotate\",\"ranges\":[0.0,0.0,0.0,0.0,0.0,120.0],\"start\":0.0}],\"destinationBlend\":\"D3DBLEND_ONE\",\"drawCount\":2,\"gravity\":[0.0,0.0,0.0],\"gravityRanges\":[0,0,0,0,0,0],\"id\":\"Major/ExplodeImpactSlashRed\",\"layer\":14,\"lifetime\":[0.5,0.5],\"particleType\":\"PT_3D_PLANE\",\"radius\":[0,0,0,0,0,0],\"rate\":[50.0,50.0],\"sourceBlend\":\"D3DBLEND_SRCALPHA\",\"texture\":\"textures/Arme_Critical-ab54b7572e.png\",\"triggerCount\":1,\"triggerTime\":0,\"useLand\":false}",
+      "particleJsonSHA256": "a644fa6decf67638988d9e1886c3ed0bab243f0b00a0266e339d0112429983a7",
+      "sourceDeclaration": {
+        "fields": {
+          "particleType": "PT_3D_PLANE",
+          "Emitrate": 50.0,
+          "Lifetime": 0.5,
+          "NumParticles": 20.0,
+          "DrawCount": 2.0,
+          "Layer": 14.0,
+          "BillBoardType": "BT_ALL",
+          "SourceBlendMode": "D3DBLEND_SRCALPHA",
+          "DestBlendMode": "D3DBLEND_ONE"
+        },
+        "events": [
+          {
+            "property": "Texture",
+            "start": 0.0,
+            "end": 0.0,
+            "fade": false,
+            "value": "Arme_Critical.dds"
+          },
+          {
+            "property": "Color",
+            "start": 0.0,
+            "end": 0.0,
+            "fade": false,
+            "value": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          {
+            "property": "Color",
+            "start": 0.0,
+            "end": 0.5,
+            "fade": true,
+            "value": [
+              1.0,
+              1.0,
+              1.0,
+              0.6
+            ]
+          },
+          {
+            "property": "Size",
+            "start": 0.0,
+            "end": 0.0,
+            "fade": false,
+            "value": [
+              {
+                "random": [
+                  1000.0,
+                  1500.0
+                ]
+              },
+              {
+                "random": [
+                  1000.0,
+                  1500.0
+                ]
+              },
+              1.0
+            ]
+          },
+          {
+            "property": "Size",
+            "start": 0.0,
+            "end": 0.5,
+            "fade": true,
+            "value": [
+              {
+                "random": [
+                  500.0,
+                  1000.0
+                ]
+              },
+              {
+                "random": [
+                  500.0,
+                  1000.0
+                ]
+              },
+              1.0
+            ]
+          },
+          {
+            "property": "Rotate",
+            "start": 0.0,
+            "end": 0.0,
+            "fade": false,
+            "value": [
+              0.0,
+              0.0,
+              {
+                "random": [
+                  0.0,
+                  120.0
+                ]
+              }
+            ]
+          }
+        ],
+        "repeated": {},
+        "unsupported": []
+      },
+      "texture": {
+        "resource": "Pixel/dungeons/altera-below-tunnel/data/2f84fdb0b55dd558af8170eaef15174be6a8fbd3e70a91518656be42d2d0b0ec",
+        "sha256": "2f84fdb0b55dd558af8170eaef15174be6a8fbd3e70a91518656be42d2d0b0ec",
+        "bytes": 10548,
+        "encoding": "PNG_EXISTING_ORIGINAL",
+        "width": 0,
+        "height": 0,
+        "rgbaSHA256": "63d7ac4243562478ab259d8a7530dfbfcad0d7c671ea59f67f87842e56e76311"
+      },
+      "inheritedNormalizedDocument": {
+        "path": "C:/Users/shiry/.codex/runtime-drafts/below-finite-tail-source-r294/visual-candidate-r294.json",
+        "sha256": "6a1f1fa3246be011382aede4c5e51367f8a75403e04d0be11a9b73457cb9897b",
+        "bytes": 116338
+      },
+      "inheritedSourceTextSHA256": "c734f4e46bd049283537af9430829bccb17854a478cbabe64ef6b7cb2a421aed"
+    },
+    {
+      "key": "Major/ExplodeTailSmoke",
+      "particleJson": "{\"billboardType\":\"BT_ALL\",\"capacity\":30,\"curves\":[{\"end\":0.6,\"fade\":true,\"property\":\"Color\",\"ranges\":[1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0],\"start\":0.0},{\"end\":0.0,\"fade\":false,\"property\":\"Size\",\"ranges\":[30.0,30.0,30.0,30.0,1.0,1.0],\"start\":0.0},{\"end\":0.6,\"fade\":true,\"property\":\"Size\",\"ranges\":[10.0,10.0,10.0,10.0,1.0,1.0],\"start\":0.0},{\"end\":0.0,\"fade\":false,\"property\":\"Rotate\",\"ranges\":[0.0,0.0,0.0,0.0,0.0,100.0],\"start\":0.0},{\"end\":0.6,\"fade\":true,\"property\":\"Rotate\",\"ranges\":[0.0,0.0,0.0,0.0,220.0,240.0],\"start\":0.0},{\"end\":0.0,\"fade\":false,\"property\":\"Velocity\",\"ranges\":[-50.0,50.0,-50.0,50.0,-50.0,50.0],\"start\":0.0}],\"destinationBlend\":\"D3DBLEND_INVSRCALPHA\",\"drawCount\":1,\"gravity\":[0.0,0.0,0.0],\"gravityRanges\":[0.0,0.0,0.0,0.0,0.0,0.0],\"id\":\"Major/ExplodeTailSmoke\",\"layer\":14,\"lifetime\":[0.6,0.6],\"particleType\":\"PT_3D_PLANE\",\"radius\":[-10.0,10.0,-10.0,10.0,-10.0,10.0],\"rate\":[20.0,40.0],\"sourceBlend\":\"D3DBLEND_SRCALPHA\",\"texture\":\"textures/Arme_smoke-d106bc56cc.png\",\"triggerCount\":1,\"triggerTime\":0,\"useLand\":false}",
+      "particleJsonSHA256": "f3c4741196e3bdf9a71abfda20015a005a2993d28fb17daa3cbb6831f40ae0f9",
+      "sourceDeclaration": {
+        "fields": {
+          "particleType": "PT_3D_PLANE",
+          "Emitrate": {
+            "random": [
+              20.0,
+              40.0
+            ]
+          },
+          "Lifetime": 0.6,
+          "NumParticles": 30.0,
+          "Layer": 14.0,
+          "Emitradius": [
+            {
+              "random": [
+                -10.0,
+                10.0
+              ]
+            },
+            {
+              "random": [
+                -10.0,
+                10.0
+              ]
+            },
+            {
+              "random": [
+                -10.0,
+                10.0
+              ]
+            }
+          ],
+          "BillBoardType": "BT_ALL",
+          "SourceBlendMode": "D3DBLEND_SRCALPHA",
+          "DestBlendMode": "D3DBLEND_INVSRCALPHA"
+        },
+        "events": [
+          {
+            "property": "Texture",
+            "start": 0.0,
+            "end": 0.0,
+            "fade": false,
+            "value": "Arme_smoke.dds"
+          },
+          {
+            "property": "Color",
+            "start": 0.0,
+            "end": 0.6,
+            "fade": true,
+            "value": [
+              1.0,
+              1.0,
+              1.0,
+              0.0
+            ]
+          },
+          {
+            "property": "Size",
+            "start": 0.0,
+            "end": 0.0,
+            "fade": false,
+            "value": [
+              30.0,
+              30.0,
+              1.0
+            ]
+          },
+          {
+            "property": "Size",
+            "start": 0.0,
+            "end": 0.6,
+            "fade": true,
+            "value": [
+              10.0,
+              10.0,
+              1.0
+            ]
+          },
+          {
+            "property": "Rotate",
+            "start": 0.0,
+            "end": 0.0,
+            "fade": false,
+            "value": [
+              0.0,
+              0.0,
+              {
+                "random": [
+                  0.0,
+                  100.0
+                ]
+              }
+            ]
+          },
+          {
+            "property": "Rotate",
+            "start": 0.0,
+            "end": 0.6,
+            "fade": true,
+            "value": [
+              0.0,
+              0.0,
+              {
+                "random": [
+                  220.0,
+                  240.0
+                ]
+              }
+            ]
+          },
+          {
+            "property": "Velocity",
+            "start": 0.0,
+            "end": 0.0,
+            "fade": false,
+            "value": [
+              {
+                "random": [
+                  -50.0,
+                  50.0
+                ]
+              },
+              {
+                "random": [
+                  -50.0,
+                  50.0
+                ]
+              },
+              {
+                "random": [
+                  -50.0,
+                  50.0
+                ]
+              }
+            ]
+          }
+        ],
+        "repeated": {},
+        "unsupported": []
+      },
+      "texture": {
+        "resource": "Pixel/dungeons/altera-below-tunnel/data/343cf5322c8448cf4a24e502fca390e1bf5017e9489b212db79115f348751706",
+        "sha256": "343cf5322c8448cf4a24e502fca390e1bf5017e9489b212db79115f348751706",
+        "bytes": 2703,
+        "encoding": "PNG_EXISTING_ORIGINAL",
+        "width": 0,
+        "height": 0,
+        "rgbaSHA256": "70fa92b257a7969676d8d5066372bcf16ca918ec28ec58a80aa3fb994b6b6a87"
+      },
+      "inheritedNormalizedDocument": {
+        "path": "C:/Users/shiry/.codex/runtime-drafts/below-finite-tail-source-r294/visual-candidate-r294.json",
+        "sha256": "6a1f1fa3246be011382aede4c5e51367f8a75403e04d0be11a9b73457cb9897b",
+        "bytes": 116338
+      },
+      "inheritedSourceTextSHA256": "09f77de9f770388f7f0771d5c2ebb8fc5b1f1914319882b17f45019c511b811a"
+    }
+  ],
+  "attackSourceTuples": [
+    {
+      "2": 0.1,
+      "3": "Light_Lightning_Shock02",
+      "5": "Dummy01",
+      "8": 0,
+      "9": 0,
+      "10": -15,
+      "12": 0,
+      "13": 0,
+      "14": 0,
+      "1": {
+        "$symbol": "TRUE",
+        "$unsupported": "native/global value not resolved"
+      },
+      "4": {
+        "$symbol": "FALSE",
+        "$unsupported": "native/global value not resolved"
+      },
+      "6": {
+        "$symbol": "FALSE",
+        "$unsupported": "native/global value not resolved"
+      },
+      "7": {
+        "$symbol": "FALSE",
+        "$unsupported": "native/global value not resolved"
+      },
+      "11": {
+        "$symbol": "FALSE",
+        "$unsupported": "native/global value not resolved"
+      }
+    },
+    {
+      "2": 0.1,
+      "3": "Counter_Particle02",
+      "5": "Dummy01",
+      "8": 0,
+      "9": 0,
+      "10": 0,
+      "12": 0,
+      "13": 0,
+      "14": 0,
+      "1": {
+        "$symbol": "TRUE",
+        "$unsupported": "native/global value not resolved"
+      },
+      "4": {
+        "$symbol": "FALSE",
+        "$unsupported": "native/global value not resolved"
+      },
+      "6": {
+        "$symbol": "FALSE",
+        "$unsupported": "native/global value not resolved"
+      },
+      "7": {
+        "$symbol": "FALSE",
+        "$unsupported": "native/global value not resolved"
+      },
+      "11": {
+        "$symbol": "FALSE",
+        "$unsupported": "native/global value not resolved"
+      }
+    },
+    {
+      "2": 0.233,
+      "3": "Lightning_Shock01",
+      "5": "Dummy01",
+      "8": 0,
+      "9": 0,
+      "10": 0,
+      "12": 0,
+      "13": 0,
+      "14": 0,
+      "1": {
+        "$symbol": "TRUE",
+        "$unsupported": "native/global value not resolved"
+      },
+      "4": {
+        "$symbol": "FALSE",
+        "$unsupported": "native/global value not resolved"
+      },
+      "6": {
+        "$symbol": "FALSE",
+        "$unsupported": "native/global value not resolved"
+      },
+      "7": {
+        "$symbol": "FALSE",
+        "$unsupported": "native/global value not resolved"
+      },
+      "11": {
+        "$symbol": "FALSE",
+        "$unsupported": "native/global value not resolved"
+      }
+    }
+  ],
+  "deathSourceCounts": [
+    40,
+    3,
+    1,
+    1
+  ],
+  "deathNativeOffset": [
+    0,
+    -50,
+    5
+  ],
+  "displayPolicy": {
+    "kind": "SOURCE_CONSTRAINED_FINITE_2_5D",
+    "nativeCountRatePriorityProved": false,
+    "sourceTupleFlagABIProved": false,
+    "sourceTupleOffsets8to10UsedAsNativeXYZ": true,
+    "sourceBillboardProjection": "BT_ALL screen plane; BT_NONE original XYZ Euler in existing 2.5D sprite coordinate convention",
+    "drawCount": "retain original DrawCount and draw that many coincident plane passes",
+    "smokeCount": "exact callback 40 particles over original120/s, bounded by original .4 TriggerTime",
+    "tail": "exact callback3 parents; original2.5s trajectory and .6s trace child",
+    "attackTrace": "sample complete original Dummy01 short track at each source emitter birth; Trace plane follows current original bone until AttackA_Fire ends",
+    "BelowSpecificReadabilityPolicyApplied": false,
+    "gameplayWrites": false
+  }
+}

@@ -1,6 +1,17 @@
 using System;
 namespace ElswordPixel {
     public sealed partial class GameModel {
+        internal const string CactusThorn="DamageEffect_CACTUS_ATTACK_A";
+        static bool CactusCasting(Enemy owner){
+            return owner!=null&&owner.active&&!owner.dormant&&owner.hp>0&&
+                (owner.npcState=="CACTUS_ATTACK_A_READY"||owner.npcState=="CACTUS_ATTACK_A");
+        }
+        // The moving thorn is above its root from frame 105 to 155.
+        // The source helper keeps its full radius while buried on the way out.
+        const float ThornEmergence=105f/60;
+        static bool ThornExposed(NpcEffectInstance effect){
+            return effect.age>=ThornEmergence&&effect.age<156f/60;
+        }
         bool ReflectNpcEffect(NpcEffectInstance effect,EffectPose pose){
             if(effect.reflected||!effect.definition.reflectable||actionCommand==null||actionTiming==null||actionTiming.command==null||charging||player.hp<=0)return false;
             foreach(var window in actionTiming.hitWindows){
@@ -36,6 +47,8 @@ namespace ElswordPixel {
             }
 #endif
             
+            if(effect.id==CactusThorn&&(!ThornExposed(effect)||player.y+PlayerHurtboxHeight<=effect.y||
+                player.y>=effect.y+50*effect.ownerScale))return;
             if(effect.age<damage.damageFrom)
 #if UNITY_EDITOR
             { BelowCannonContactDiagnosticR786(effect,"before-damage-window",at,damage.physical,damage.magic);
@@ -140,7 +153,12 @@ namespace ElswordPixel {
             FlushNpcSummonRequests();
             for(int i=npcAttachedSets.Count-1;i>=0;i--){
                 var set=npcAttachedSets[i];float age=elapsed-set.bornAt;
-                while(set.next<set.definition.emissions.Length&&set.definition.emissions[set.next].start<=age+1e-6f){var e=set.definition.emissions[set.next++];if(!string.IsNullOrEmpty(e.ownerState)&&(set.owner.hp<=0||set.owner.npcState!=e.ownerState))continue;SpawnNpcEffect(set.owner,npcEffectDefinitions[e.effect],e,set.bornAt+e.start);}
+                while(set.next<set.definition.emissions.Length&&set.definition.emissions[set.next].start<=age+1e-6f){
+                    var e=set.definition.emissions[set.next++];
+                    if(e.effect==CactusThorn&&!CactusCasting(set.owner))continue;
+                    if(!string.IsNullOrEmpty(e.ownerState)&&(set.owner.hp<=0||set.owner.npcState!=e.ownerState))continue;
+                    SpawnNpcEffect(set.owner,npcEffectDefinitions[e.effect],e,set.bornAt+e.start);
+                }
                 if(set.next>=set.definition.emissions.Length)npcAttachedSets.RemoveAt(i);
             }
             // A child added by contact/expiry runs in this same packet only
@@ -150,7 +168,8 @@ namespace ElswordPixel {
                 // BAT declares all three DELETE_EFFECT_SET flags. Cancel its
                 // attached contact volume on motion exit, reaction or death;
                 // cancellation is disposal, so it does not emit a death child.
-                if(effect.emission!=null&&!string.IsNullOrEmpty(effect.emission.ownerState)&&(effect.owner.hp<=0||effect.owner.npcState!=effect.emission.ownerState)){
+                bool interruptedThorn=effect.id==CactusThorn&&effect.age<ThornEmergence&&!CactusCasting(effect.owner);
+                if(interruptedThorn||(effect.emission!=null&&!string.IsNullOrEmpty(effect.emission.ownerState)&&(effect.owner.hp<=0||effect.owner.npcState!=effect.emission.ownerState))){
                     effect.ended=true;npcEffectLiveCount--;EndNpcEffectSounds(effect);TraceNpcEffect("owner-state-end",effect);continue;
                 }
                 float targetAge=Math.Min(effect.lifetime,Math.Max(0,elapsed-effect.bornAt));

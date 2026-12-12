@@ -1,0 +1,38 @@
+{
+  "schema": "altera-cannon-deferred-adapter-v17",
+  "sourceDungeon": "Dungeon_Altera_Battle_Air_Ship_Normal.lua",
+  "sourceEvidence": {
+    "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\cannon-gate-deferred-source.json",
+    "sha256": "15500d901488d957c40abdbfd3341768dabb251303309cb0ff4ab0a9dfac16ee"
+  },
+  "definitions": [
+    {
+      "roomId": "Dungeon_Altera_Battle_Air_Ship_Normal-2",
+      "roomIndex": 2,
+      "encounterIndex": 0,
+      "parentKeyCode": 2,
+      "targetKeyCode": 1,
+      "originalMissingStart": 33,
+      "kind": "cannon-big-down",
+      "hp": 3000
+    }
+  ],
+  "hpBasis": "Original CANNON_BIG_DOWN MAX_HP literal3000; caller may provide explicit playtest-only HP when authoring normal balance.",
+  "initialActor": {
+    "position": null,
+    "sourceActive": false,
+    "state": "CANNON_BIG_GATE_DISABLED",
+    "hidden": true
+  },
+  "runtimeHooks": [
+    "ConfigureAlteraDeferredCannonGates after SetRooms",
+    "NotifyAlteraCannonDeathStarted at original state-start",
+    "AdvanceAlteraCannonDeath with previous/current source dying animation clock",
+    "FlushAlteraDeferredCannonGates outside enemy loop before TickEncounters"
+  ],
+  "sourceMissingInitialStartStillRecorded": true,
+  "deferredPositionResolvedFromOriginalCallback": true,
+  "coordinateInvented": false,
+  "runtimeAdmitted": false,
+  "pixelArtAdmitted": false
+}

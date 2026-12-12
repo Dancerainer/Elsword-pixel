@@ -63,7 +63,7 @@ namespace ElswordPixel {
   readonly Dictionary<string,AudioClip> factoryHostPriorSoundsR657=new Dictionary<string,AudioClip>(StringComparer.Ordinal);
   readonly List<string> factoryHostLibrariesR657=new List<string>(),factoryHostSoundsR657=new List<string>();
   string factoryHostMenuPathR657="",factoryHostMenuHashR657="";bool factoryHostMenuReadyR657;
-  static readonly string FactoryHostDefaultPathR657=System.Environment.GetFolderPath(System.Environment.SpecialFolder.UserProfile).Replace('\\','/') + "/.codex/runtime-drafts/factory-private-original-bgm-host-source-r742/factory-eleven-bank-default-unbound-r742.json",FactoryHostDefaultHashR657="4aa488a4496273c9f9096847b5c2d991d7c1edcf43dc004121cc3ea7f971509f";
+  const string FactoryHostDefaultPathR657="ProjectInputs/runtime-drafts/factory-private-original-bgm-host-source-r742/factory-eleven-bank-default-unbound-r742.json",FactoryHostDefaultHashR657="4aa488a4496273c9f9096847b5c2d991d7c1edcf43dc004121cc3ea7f971509f";
   static readonly string[] FactoryHostNPCsR657=new[]{"NUI_BOX_ALTERA","NUI_FACTORY_PRESS","NUI_FACTORY_PRESS3","NUI_NASOD_GUARD","NUI_NASOD_HEALER_BLADER","NUI_NASOD_MAKER","NUI_NASOD_SHERIFF","NUI_RAVEN_CLONE","NUI_SMALLGATE_BESMA_AIR_SHIP","NUI_SMALLGATE_POST_BESMA_AIR_SHIP","NUI_WALLY_9TH_TYPE2"},FactoryHostKindsR657=new[]{"box-altera","factory-press","factory-press3","nasod-guard","nasod-healer-blader","nasod-maker","nasod-sheriff","raven-clone","smallgate-besma-air-ship","smallgate-post-besma-air-ship","wally-9th-type2"};
   public bool FactoryPreparedHostActiveR657 {get{return factoryHostSessionR657&&factoryHostComponentR657!=null&&!factoryHostComponentR657.IsDisposed&&ReferenceEquals(game,factoryHostComponentR657.Model);}}
   FactoryHostBindingsR657 ReadFactoryHostBindingsR657(string path,string sha,bool requireBound){
@@ -100,7 +100,7 @@ namespace ElswordPixel {
   IEnumerator LoadFactoryPreparedHostR657(){
    var b=factoryHostBindingsR657;PreviewRequire(factoryHostSessionR657&&b!=null&&b.bound,"Factory bound session missing");FactoryPreparedComponentV21 component=null;bool mounted=false;
    try{
-    component=FactoryPreparedComponentV21.CreateFullIndependentComponent(PreviewRead(b.sourceModel),PreviewRead(b.fullRules),PreviewRead(b.fullMechanisms),PreviewRead(b.populationPolicy),PreviewRead(b.eventBinding),PreviewRead(b.entryActivation),PreviewRead(b.sourceController),PreviewRead(b.pressPolicy));
+    component=FactoryPreparedComponentV21.CreateFullIndependentComponent(PreviewRead(b.sourceModel),PreviewRead(b.fullRules),PreviewRead(b.fullMechanisms),PreviewRead(b.populationPolicy),PreviewRead(b.eventBinding),PreviewRead(b.entryActivation),PreviewRead(b.sourceController),PreviewRead(b.pressPolicy),factoryHostSnapshotR657.game.ProfessionId);
     ConfigureFactoryWholeBanksR684(b.wholeBanks,b.fullRules);ConfigureFactoryReferenceBanksR725(b.nineReferenceBanks,b.fullRules);
     var v=b.presentation;var rawLibraries=new Dictionary<string,PreviewLibrary>();foreach(var e in v.sprites){var raw=PreviewJson<PreviewLibrary>(e.animations);PreviewRequire(raw!=null&&raw.sourceNPC==e.sourceNPC&&raw.id==e.id,"Factory explicit view identity mismatch");rawLibraries.Add(e.id,raw);PreviewTextureFile(e.atlas);}
     var effects=PreviewJson<NpcEffectDocument>(v.effects);var sounds=PreviewJson<NpcSoundDocument>(v.sounds);PreviewRead(v.soundMap);component.Model.SetNpcEffectDefinitions(effects);component.Model.SetNpcSoundDefinitions(sounds);
@@ -121,7 +121,7 @@ namespace ElswordPixel {
   // Only the existing Factory model's state ID/npcTime are read. No Core AI/FSM is installed.
   const string FactoryWholeBindingShaR684="ad1a5901172132b5f73af8b4692e3cf6a77a5ea4acd733338d63e47f7a08a299";
   const string FactoryWholeRulesShaR684="087c43182d0eb4afc82eff88fcd41162e42c58aede057bbf6b635f54d80ea159";
-  static readonly string FactoryWholeFrozenRootR684=System.Environment.GetFolderPath(System.Environment.SpecialFolder.UserProfile).Replace('\\','/') + "/.codex/runtime-drafts/factory-two-family-finite-bank-adapter-source-r684/frozen";
+  const string FactoryWholeFrozenRootR684="ProjectInputs/runtime-drafts/factory-two-family-finite-bank-adapter-source-r684/frozen";
 #pragma warning disable 0649 // Exact pinned JSON transport; required sentinels/counts are validated.
   [Serializable] sealed class FactoryWholeFileR684 {public string path,sha256;public long bytes;}
   [Serializable] sealed class FactoryWholeKeyBindingR684 {public string npc,key,originalPath,rgbaSha256;public FactoryWholeFileR684 file;public int width,height;}
@@ -207,7 +207,7 @@ namespace ElswordPixel {
   // Explicit original-reference diagnostics, separate from the two R684 pixel banks.
   // No reference document is passed to PreviewLibrary or its approved-art constructor.
   const string FactoryNineBindingShaR725="768d7514c54723f75305f14ad9780951d1c7898fb207d5704d652869ec9da4f2";
-  static readonly string FactoryNineRootR725=System.Environment.GetFolderPath(System.Environment.SpecialFolder.UserProfile).Replace('\\','/') + "/.codex/runtime-drafts/factory-nine-original-reference-library-r718";
+  const string FactoryNineRootR725="ProjectInputs/runtime-drafts/factory-nine-original-reference-library-r718";
 #pragma warning disable 0649 // Exact pinned source-reference transport, no art approval.
   [Serializable] sealed class FactoryReferenceBankR725 {
    public string npc,kind,id;public FactoryWholeFileR684 document,sourceReferenceEvidence;
@@ -419,7 +419,7 @@ namespace ElswordPixel {
 
   // Private mapping to two already frozen original files; not manifest/Resources IDs.
   const string FactoryStageMusicIdR742="factory-private-original-stage-r742",FactoryBossMusicIdR742="factory-private-original-boss-r742";
-  static readonly string FactoryStageMusicPathR742=System.Environment.GetFolderPath(System.Environment.SpecialFolder.UserProfile).Replace('\\','/') + "/.codex/runtime-drafts/factory-native-scene-lookup-r676/original-audio/music020_stage.ogg",FactoryBossMusicPathR742=System.Environment.GetFolderPath(System.Environment.SpecialFolder.UserProfile).Replace('\\','/') + "/.codex/runtime-drafts/factory-native-scene-lookup-r676/original-audio/music011_boss.ogg";
+  const string FactoryStageMusicPathR742="ProjectInputs/runtime-drafts/factory-native-scene-lookup-r676/original-audio/music020_stage.ogg",FactoryBossMusicPathR742="ProjectInputs/runtime-drafts/factory-native-scene-lookup-r676/original-audio/music011_boss.ogg";
   const string FactoryStageMusicShaR742="2aaee411a3f051bb88375b3996dca5228c8c3e33abbcb1c779459b9aaec47d31",FactoryBossMusicShaR742="85123135e880f97f1a5f1a7c42433eb91241fcc776bd41b4395a4e320083f068";
   sealed class FactoryMusicSnapshotR742 {
    internal bool engaged,detached,initialized,ready,paused,mapOwned;internal int active,trackChanges;internal float fade,mapVolume;internal string id;

@@ -1,0 +1,1278 @@
+{
+  "id": "WI_BESMA_AIRSHIP_STAGE5",
+  "unit": 0.28,
+  "offsetX": 32,
+  "offsetY": 44.76,
+  "width": 1184,
+  "height": 429,
+  "path": [
+    {
+      "lineId": 1,
+      "s": 0,
+      "length": 500.0,
+      "start": [
+        498,
+        273,
+        0
+      ],
+      "end": [
+        998,
+        273,
+        0
+      ],
+      "lineSet": 0
+    },
+    {
+      "lineId": 2,
+      "s": 500.0,
+      "length": 900.0,
+      "start": [
+        998,
+        33,
+        0
+      ],
+      "end": [
+        1898,
+        33,
+        0
+      ],
+      "lineSet": 0
+    },
+    {
+      "lineId": 3,
+      "s": 1400.0,
+      "length": 200.0,
+      "start": [
+        1898,
+        33,
+        0
+      ],
+      "end": [
+        2098,
+        133,
+        0
+      ],
+      "lineSet": 0
+    },
+    {
+      "lineId": 4,
+      "s": 1600.0,
+      "length": 800.0,
+      "start": [
+        2098,
+        133,
+        0
+      ],
+      "end": [
+        2898,
+        133,
+        0
+      ],
+      "lineSet": 0
+    },
+    {
+      "lineId": 5,
+      "s": 2400.0,
+      "length": 200.0,
+      "start": [
+        2898,
+        133,
+        0
+      ],
+      "end": [
+        3098,
+        33,
+        0
+      ],
+      "lineSet": 0
+    },
+    {
+      "lineId": 6,
+      "s": 2600.0,
+      "length": 900.0,
+      "start": [
+        3098,
+        33,
+        0
+      ],
+      "end": [
+        3998,
+        33,
+        0
+      ],
+      "lineSet": 0
+    },
+    {
+      "lineId": 7,
+      "s": 3500.0,
+      "length": 500.0,
+      "start": [
+        3998,
+        273,
+        0
+      ],
+      "end": [
+        4498,
+        273,
+        0
+      ],
+      "lineSet": 0
+    }
+  ],
+  "surfaces": [
+    {
+      "id": 0,
+      "lineSet": 0,
+      "x1": 172.0,
+      "y1": 188.4,
+      "x2": 312.0,
+      "y2": 188.4,
+      "sourceStartX": 172.0,
+      "sourceEndX": 312.0,
+      "platform": true
+    },
+    {
+      "id": 1,
+      "lineSet": 0,
+      "x1": 32.0,
+      "y1": 121.20000000000002,
+      "x2": 172.0,
+      "y2": 121.20000000000002,
+      "sourceStartX": 32.0,
+      "sourceEndX": 172.0,
+      "platform": false
+    },
+    {
+      "id": 2,
+      "lineSet": 0,
+      "x1": 172.0,
+      "y1": 54.0,
+      "x2": 424.00000000000006,
+      "y2": 54.0,
+      "sourceStartX": 172.0,
+      "sourceEndX": 424.00000000000006,
+      "platform": false
+    },
+    {
+      "id": 3,
+      "lineSet": 0,
+      "x1": 424.00000000000006,
+      "y1": 54.0,
+      "x2": 480.00000000000006,
+      "y2": 82.0,
+      "sourceStartX": 424.00000000000006,
+      "sourceEndX": 480.00000000000006,
+      "platform": false
+    },
+    {
+      "id": 4,
+      "lineSet": 0,
+      "x1": 480.00000000000006,
+      "y1": 82.0,
+      "x2": 704.0000000000001,
+      "y2": 82.0,
+      "sourceStartX": 480.00000000000006,
+      "sourceEndX": 704.0000000000001,
+      "platform": false
+    },
+    {
+      "id": 5,
+      "lineSet": 0,
+      "x1": 704.0000000000001,
+      "y1": 82.0,
+      "x2": 760.0000000000001,
+      "y2": 54.0,
+      "sourceStartX": 704.0000000000001,
+      "sourceEndX": 760.0000000000001,
+      "platform": false
+    },
+    {
+      "id": 6,
+      "lineSet": 0,
+      "x1": 760.0000000000001,
+      "y1": 54.0,
+      "x2": 1012.0000000000001,
+      "y2": 54.0,
+      "sourceStartX": 760.0000000000001,
+      "sourceEndX": 1012.0000000000001,
+      "platform": false
+    },
+    {
+      "id": 7,
+      "lineSet": 0,
+      "x1": 1012.0000000000001,
+      "y1": 121.20000000000002,
+      "x2": 1152.0,
+      "y2": 121.20000000000002,
+      "sourceStartX": 1012.0000000000001,
+      "sourceEndX": 1152.0,
+      "platform": false
+    },
+    {
+      "id": 8,
+      "lineSet": 0,
+      "x1": 872.0000000000001,
+      "y1": 188.4,
+      "x2": 1012.0000000000001,
+      "y2": 188.4,
+      "sourceStartX": 872.0000000000001,
+      "sourceEndX": 1012.0000000000001,
+      "platform": true
+    }
+  ],
+  "groundNodes": [
+    {
+      "x": 32.0,
+      "y": 121.20000000000002
+    },
+    {
+      "x": 172.0,
+      "y": 121.20000000000002
+    },
+    {
+      "x": 172.0,
+      "y": 54.0
+    },
+    {
+      "x": 312.0,
+      "y": 54.0
+    },
+    {
+      "x": 312.0,
+      "y": 54.0
+    },
+    {
+      "x": 424.00000000000006,
+      "y": 54.0
+    },
+    {
+      "x": 424.00000000000006,
+      "y": 54.0
+    },
+    {
+      "x": 480.00000000000006,
+      "y": 82.0
+    },
+    {
+      "x": 480.00000000000006,
+      "y": 82.0
+    },
+    {
+      "x": 704.0000000000001,
+      "y": 82.0
+    },
+    {
+      "x": 704.0000000000001,
+      "y": 82.0
+    },
+    {
+      "x": 760.0000000000001,
+      "y": 54.0
+    },
+    {
+      "x": 760.0000000000001,
+      "y": 54.0
+    },
+    {
+      "x": 872.0000000000001,
+      "y": 54.0
+    },
+    {
+      "x": 872.0000000000001,
+      "y": 54.0
+    },
+    {
+      "x": 1012.0000000000001,
+      "y": 54.0
+    },
+    {
+      "x": 1012.0000000000001,
+      "y": 121.20000000000002
+    },
+    {
+      "x": 1152.0,
+      "y": 121.20000000000002
+    }
+  ],
+  "spawnX": 94.9328,
+  "spawnY": 121.20000000000002,
+  "spawnLineId": 1,
+  "hasSpawnY": true,
+  "encounters": [
+    {
+      "dungeonFile": "Dungeon_Besma_Air_Ship_Expert.lua",
+      "stage": "STAGE2",
+      "substage": "SUB_STAGE0",
+      "declaration": {
+        "MAIN_LINE_SET": 0,
+        "START_LINE_SET": -1,
+        "END_LINE_SET": -1,
+        "GO_TYPE": {
+          "$symbol": "GO_TYPE.GT_NONE",
+          "$unsupported": "native/global value not resolved"
+        },
+        "CLEAR_COND0": {
+          "1": {
+            "$symbol": "CLEAR_CONDITION.CC_KILL_NPC_TYPE",
+            "$unsupported": "native/global value not resolved"
+          },
+          "NPC_ID": {
+            "1": {
+              "$symbol": "NPC_UNIT_ID.NUI_WALLY_9TH",
+              "$unsupported": "native/global value not resolved"
+            }
+          },
+          "NEXT_STAGE0": {
+            "2": 0,
+            "3": 0,
+            "4": 100,
+            "1": {
+              "$symbol": "CLEAR_TYPE.CT_GAME",
+              "$unsupported": "native/global value not resolved"
+            }
+          }
+        },
+        "NPC_GROUP": {
+          "1": {
+            "MONSTER_GRADE": 1,
+            "BOSS_GAUGE_HP_LINES": 3,
+            "SHOW_BOSS_NAME_DELAY_TIME": 11,
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_WALLY_9TH_ARMOR",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 6,
+              "2": 7
+            },
+            "HAVE_BOSS_GAGE": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "STOP_AT_START_STATE": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "SHOW_BOSS_NAME": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            }
+          },
+          "2": {
+            "BOSS_GAUGE_HP_LINES": 2,
+            "MONSTER_GRADE": 1,
+            "KEY_CODE": 1,
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_WALLY_9TH",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 1
+            },
+            "HAVE_BOSS_GAGE": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            }
+          },
+          "3": {
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_EVENT_NPC_WALLY_9TH_ARMOR",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 1
+            },
+            "ACTIVE": {
+              "$symbol": "FALSE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "GAGE_BAR": {
+              "$symbol": "FALSE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "NO_DROP": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            }
+          }
+        },
+        "TRIGGER_LIST": {
+          "TRIGGER0": {
+            "INTERVAL": 0,
+            "CONDITION_FUNC": "CF_STAGE4_SUB0_TRIGGER0",
+            "REACT_FUNG": "RF_STAGE4_SUB0_TRIGGER0",
+            "HOST": {
+              "$symbol": "FALSE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "ONE_TIME": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            }
+          },
+          "TRIGGER1": {
+            "INTERVAL": 0,
+            "CONDITION_FUNC": "CF_STAGE4_SUB0_TRIGGER1",
+            "REACT_FUNG": "RF_STAGE4_SUB0_TRIGGER1",
+            "HOST": {
+              "$symbol": "FALSE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "ONE_TIME": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            }
+          }
+        }
+      },
+      "spawns": [
+        {
+          "sourceOrder": "1",
+          "npc": "NPC_UNIT_ID.NUI_WALLY_9TH_ARMOR",
+          "declaration": {
+            "MONSTER_GRADE": 1,
+            "BOSS_GAUGE_HP_LINES": 3,
+            "SHOW_BOSS_NAME_DELAY_TIME": 11,
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_WALLY_9TH_ARMOR",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 6,
+              "2": 7
+            },
+            "HAVE_BOSS_GAGE": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "STOP_AT_START_STATE": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "SHOW_BOSS_NAME": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            }
+          },
+          "positions": [
+            {
+              "choice": "1",
+              "kind": "AddStartPos",
+              "index": 13,
+              "position": [
+                2476,
+                133,
+                0
+              ],
+              "facingRight": false,
+              "lineId": 4,
+              "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+              "teamFlag": null,
+              "spawnNumber": 6,
+              "arguments": [
+                6,
+                [
+                  2476,
+                  133,
+                  0
+                ],
+                false,
+                4
+              ],
+              "sourcePc": 172,
+              "x": 585.84,
+              "y": 82.0,
+              "nativeDepth": 0.0,
+              "railDistance": 0.0
+            },
+            {
+              "choice": "2",
+              "kind": "AddStartPos",
+              "index": 14,
+              "position": [
+                2589.79,
+                133,
+                0
+              ],
+              "facingRight": true,
+              "lineId": 4,
+              "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+              "teamFlag": null,
+              "spawnNumber": 7,
+              "arguments": [
+                7,
+                [
+                  2589.79,
+                  133,
+                  0
+                ],
+                true,
+                4
+              ],
+              "sourcePc": 184,
+              "x": 617.7012000000001,
+              "y": 82.0,
+              "nativeDepth": 0.0,
+              "railDistance": 0.0
+            }
+          ]
+        },
+        {
+          "sourceOrder": "2",
+          "npc": "NPC_UNIT_ID.NUI_WALLY_9TH",
+          "declaration": {
+            "BOSS_GAUGE_HP_LINES": 2,
+            "MONSTER_GRADE": 1,
+            "KEY_CODE": 1,
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_WALLY_9TH",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 1
+            },
+            "HAVE_BOSS_GAGE": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            }
+          },
+          "positions": [
+            {
+              "choice": "1",
+              "kind": "AddStartPos",
+              "index": 8,
+              "position": [
+                1193.36,
+                513,
+                0
+              ],
+              "facingRight": false,
+              "lineId": 0,
+              "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+              "teamFlag": null,
+              "spawnNumber": 1,
+              "arguments": [
+                1,
+                [
+                  1193.36,
+                  513,
+                  0
+                ],
+                false,
+                0
+              ],
+              "sourcePc": 112,
+              "x": 226.7008,
+              "y": 188.4,
+              "nativeDepth": 0.0,
+              "railDistance": 0.0
+            }
+          ]
+        },
+        {
+          "sourceOrder": "3",
+          "npc": "NPC_UNIT_ID.NUI_EVENT_NPC_WALLY_9TH_ARMOR",
+          "declaration": {
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_EVENT_NPC_WALLY_9TH_ARMOR",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 1
+            },
+            "ACTIVE": {
+              "$symbol": "FALSE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "GAGE_BAR": {
+              "$symbol": "FALSE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "NO_DROP": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            }
+          },
+          "positions": [
+            {
+              "choice": "1",
+              "kind": "AddStartPos",
+              "index": 8,
+              "position": [
+                1193.36,
+                513,
+                0
+              ],
+              "facingRight": false,
+              "lineId": 0,
+              "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+              "teamFlag": null,
+              "spawnNumber": 1,
+              "arguments": [
+                1,
+                [
+                  1193.36,
+                  513,
+                  0
+                ],
+                false,
+                0
+              ],
+              "sourcePc": 112,
+              "x": 226.7008,
+              "y": 188.4,
+              "nativeDepth": 0.0,
+              "railDistance": 0.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "dungeonFile": "Dungeon_Besma_Air_Ship_Hard.lua",
+      "stage": "STAGE2",
+      "substage": "SUB_STAGE0",
+      "declaration": {
+        "MAIN_LINE_SET": 0,
+        "START_LINE_SET": -1,
+        "END_LINE_SET": -1,
+        "GO_TYPE": {
+          "$symbol": "GO_TYPE.GT_NONE",
+          "$unsupported": "native/global value not resolved"
+        },
+        "CLEAR_COND0": {
+          "1": {
+            "$symbol": "CLEAR_CONDITION.CC_KILL_NPC_TYPE",
+            "$unsupported": "native/global value not resolved"
+          },
+          "NPC_ID": {
+            "1": {
+              "$symbol": "NPC_UNIT_ID.NUI_WALLY_9TH",
+              "$unsupported": "native/global value not resolved"
+            }
+          },
+          "NEXT_STAGE0": {
+            "2": 0,
+            "3": 0,
+            "4": 100,
+            "1": {
+              "$symbol": "CLEAR_TYPE.CT_GAME",
+              "$unsupported": "native/global value not resolved"
+            }
+          }
+        },
+        "NPC_GROUP": {
+          "1": {
+            "MONSTER_GRADE": 1,
+            "BOSS_GAUGE_HP_LINES": 3,
+            "SHOW_BOSS_NAME_DELAY_TIME": 11,
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_WALLY_9TH_ARMOR",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 6,
+              "2": 7
+            },
+            "HAVE_BOSS_GAGE": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "STOP_AT_START_STATE": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "SHOW_BOSS_NAME": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            }
+          },
+          "2": {
+            "BOSS_GAUGE_HP_LINES": 2,
+            "MONSTER_GRADE": 1,
+            "KEY_CODE": 1,
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_WALLY_9TH",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 1
+            },
+            "HAVE_BOSS_GAGE": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            }
+          },
+          "3": {
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_EVENT_NPC_WALLY_9TH_ARMOR",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 1
+            },
+            "ACTIVE": {
+              "$symbol": "FALSE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "GAGE_BAR": {
+              "$symbol": "FALSE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "NO_DROP": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            }
+          }
+        },
+        "TRIGGER_LIST": {
+          "TRIGGER0": {
+            "INTERVAL": 0,
+            "CONDITION_FUNC": "CF_STAGE4_SUB0_TRIGGER0",
+            "REACT_FUNG": "RF_STAGE4_SUB0_TRIGGER0",
+            "HOST": {
+              "$symbol": "FALSE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "ONE_TIME": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            }
+          },
+          "TRIGGER1": {
+            "INTERVAL": 0,
+            "CONDITION_FUNC": "CF_STAGE4_SUB0_TRIGGER1",
+            "REACT_FUNG": "RF_STAGE4_SUB0_TRIGGER1",
+            "HOST": {
+              "$symbol": "FALSE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "ONE_TIME": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            }
+          }
+        }
+      },
+      "spawns": [
+        {
+          "sourceOrder": "1",
+          "npc": "NPC_UNIT_ID.NUI_WALLY_9TH_ARMOR",
+          "declaration": {
+            "MONSTER_GRADE": 1,
+            "BOSS_GAUGE_HP_LINES": 3,
+            "SHOW_BOSS_NAME_DELAY_TIME": 11,
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_WALLY_9TH_ARMOR",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 6,
+              "2": 7
+            },
+            "HAVE_BOSS_GAGE": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "STOP_AT_START_STATE": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "SHOW_BOSS_NAME": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            }
+          },
+          "positions": [
+            {
+              "choice": "1",
+              "kind": "AddStartPos",
+              "index": 13,
+              "position": [
+                2476,
+                133,
+                0
+              ],
+              "facingRight": false,
+              "lineId": 4,
+              "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+              "teamFlag": null,
+              "spawnNumber": 6,
+              "arguments": [
+                6,
+                [
+                  2476,
+                  133,
+                  0
+                ],
+                false,
+                4
+              ],
+              "sourcePc": 172,
+              "x": 585.84,
+              "y": 82.0,
+              "nativeDepth": 0.0,
+              "railDistance": 0.0
+            },
+            {
+              "choice": "2",
+              "kind": "AddStartPos",
+              "index": 14,
+              "position": [
+                2589.79,
+                133,
+                0
+              ],
+              "facingRight": true,
+              "lineId": 4,
+              "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+              "teamFlag": null,
+              "spawnNumber": 7,
+              "arguments": [
+                7,
+                [
+                  2589.79,
+                  133,
+                  0
+                ],
+                true,
+                4
+              ],
+              "sourcePc": 184,
+              "x": 617.7012000000001,
+              "y": 82.0,
+              "nativeDepth": 0.0,
+              "railDistance": 0.0
+            }
+          ]
+        },
+        {
+          "sourceOrder": "2",
+          "npc": "NPC_UNIT_ID.NUI_WALLY_9TH",
+          "declaration": {
+            "BOSS_GAUGE_HP_LINES": 2,
+            "MONSTER_GRADE": 1,
+            "KEY_CODE": 1,
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_WALLY_9TH",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 1
+            },
+            "HAVE_BOSS_GAGE": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            }
+          },
+          "positions": [
+            {
+              "choice": "1",
+              "kind": "AddStartPos",
+              "index": 8,
+              "position": [
+                1193.36,
+                513,
+                0
+              ],
+              "facingRight": false,
+              "lineId": 0,
+              "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+              "teamFlag": null,
+              "spawnNumber": 1,
+              "arguments": [
+                1,
+                [
+                  1193.36,
+                  513,
+                  0
+                ],
+                false,
+                0
+              ],
+              "sourcePc": 112,
+              "x": 226.7008,
+              "y": 188.4,
+              "nativeDepth": 0.0,
+              "railDistance": 0.0
+            }
+          ]
+        },
+        {
+          "sourceOrder": "3",
+          "npc": "NPC_UNIT_ID.NUI_EVENT_NPC_WALLY_9TH_ARMOR",
+          "declaration": {
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_EVENT_NPC_WALLY_9TH_ARMOR",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 1
+            },
+            "ACTIVE": {
+              "$symbol": "FALSE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "GAGE_BAR": {
+              "$symbol": "FALSE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "NO_DROP": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            }
+          },
+          "positions": [
+            {
+              "choice": "1",
+              "kind": "AddStartPos",
+              "index": 8,
+              "position": [
+                1193.36,
+                513,
+                0
+              ],
+              "facingRight": false,
+              "lineId": 0,
+              "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+              "teamFlag": null,
+              "spawnNumber": 1,
+              "arguments": [
+                1,
+                [
+                  1193.36,
+                  513,
+                  0
+                ],
+                false,
+                0
+              ],
+              "sourcePc": 112,
+              "x": 226.7008,
+              "y": 188.4,
+              "nativeDepth": 0.0,
+              "railDistance": 0.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "dungeonFile": "Dungeon_Besma_Air_Ship_Normal.lua",
+      "stage": "STAGE2",
+      "substage": "SUB_STAGE0",
+      "declaration": {
+        "MAIN_LINE_SET": 0,
+        "START_LINE_SET": -1,
+        "END_LINE_SET": -1,
+        "GO_TYPE": {
+          "$symbol": "GO_TYPE.GT_NONE",
+          "$unsupported": "native/global value not resolved"
+        },
+        "CLEAR_COND0": {
+          "1": {
+            "$symbol": "CLEAR_CONDITION.CC_KILL_NPC_TYPE",
+            "$unsupported": "native/global value not resolved"
+          },
+          "NPC_ID": {
+            "1": {
+              "$symbol": "NPC_UNIT_ID.NUI_WALLY_9TH_ARMOR",
+              "$unsupported": "native/global value not resolved"
+            }
+          },
+          "NEXT_STAGE0": {
+            "2": 0,
+            "3": 0,
+            "4": 100,
+            "1": {
+              "$symbol": "CLEAR_TYPE.CT_GAME",
+              "$unsupported": "native/global value not resolved"
+            }
+          }
+        },
+        "NPC_GROUP": {
+          "1": {
+            "MONSTER_GRADE": 1,
+            "BOSS_GAUGE_HP_LINES": 3,
+            "SHOW_BOSS_NAME_DELAY_TIME": 11,
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_WALLY_9TH_ARMOR",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 6,
+              "2": 7
+            },
+            "HAVE_BOSS_GAGE": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "STOP_AT_START_STATE": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "SHOW_BOSS_NAME": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            }
+          },
+          "2": {
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_EVENT_NPC_WALLY_9TH_ARMOR",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 1
+            },
+            "ACTIVE": {
+              "$symbol": "FALSE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "GAGE_BAR": {
+              "$symbol": "FALSE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "NO_DROP": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            }
+          }
+        },
+        "TRIGGER_LIST": {
+          "TRIGGER0": {
+            "INTERVAL": 0,
+            "CONDITION_FUNC": "CF_STAGE4_SUB0_TRIGGER0",
+            "REACT_FUNG": "RF_STAGE4_SUB0_TRIGGER0",
+            "HOST": {
+              "$symbol": "FALSE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "ONE_TIME": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            }
+          }
+        }
+      },
+      "spawns": [
+        {
+          "sourceOrder": "1",
+          "npc": "NPC_UNIT_ID.NUI_WALLY_9TH_ARMOR",
+          "declaration": {
+            "MONSTER_GRADE": 1,
+            "BOSS_GAUGE_HP_LINES": 3,
+            "SHOW_BOSS_NAME_DELAY_TIME": 11,
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_WALLY_9TH_ARMOR",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 6,
+              "2": 7
+            },
+            "HAVE_BOSS_GAGE": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "STOP_AT_START_STATE": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "SHOW_BOSS_NAME": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            }
+          },
+          "positions": [
+            {
+              "choice": "1",
+              "kind": "AddStartPos",
+              "index": 13,
+              "position": [
+                2476,
+                133,
+                0
+              ],
+              "facingRight": false,
+              "lineId": 4,
+              "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+              "teamFlag": null,
+              "spawnNumber": 6,
+              "arguments": [
+                6,
+                [
+                  2476,
+                  133,
+                  0
+                ],
+                false,
+                4
+              ],
+              "sourcePc": 172,
+              "x": 585.84,
+              "y": 82.0,
+              "nativeDepth": 0.0,
+              "railDistance": 0.0
+            },
+            {
+              "choice": "2",
+              "kind": "AddStartPos",
+              "index": 14,
+              "position": [
+                2589.79,
+                133,
+                0
+              ],
+              "facingRight": true,
+              "lineId": 4,
+              "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+              "teamFlag": null,
+              "spawnNumber": 7,
+              "arguments": [
+                7,
+                [
+                  2589.79,
+                  133,
+                  0
+                ],
+                true,
+                4
+              ],
+              "sourcePc": 184,
+              "x": 617.7012000000001,
+              "y": 82.0,
+              "nativeDepth": 0.0,
+              "railDistance": 0.0
+            }
+          ]
+        },
+        {
+          "sourceOrder": "2",
+          "npc": "NPC_UNIT_ID.NUI_EVENT_NPC_WALLY_9TH_ARMOR",
+          "declaration": {
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_EVENT_NPC_WALLY_9TH_ARMOR",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 1
+            },
+            "ACTIVE": {
+              "$symbol": "FALSE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "GAGE_BAR": {
+              "$symbol": "FALSE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "NO_DROP": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            }
+          },
+          "positions": [
+            {
+              "choice": "1",
+              "kind": "AddStartPos",
+              "index": 8,
+              "position": [
+                1193.36,
+                513,
+                0
+              ],
+              "facingRight": false,
+              "lineId": 0,
+              "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+              "teamFlag": null,
+              "spawnNumber": 1,
+              "arguments": [
+                1,
+                [
+                  1193.36,
+                  513,
+                  0
+                ],
+                false,
+                0
+              ],
+              "sourcePc": 112,
+              "x": 226.7008,
+              "y": 188.4,
+              "nativeDepth": 0.0,
+              "railDistance": 0.0
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "cameraConnectors": [],
+  "projectionDeviations": [
+    {
+      "lineId": 0,
+      "nativeXZLength": 500.0,
+      "projectedNativeLength": 500.0,
+      "relativeLengthError": 0.0,
+      "maxNativeRailDistance": 0.0
+    },
+    {
+      "lineId": 1,
+      "nativeXZLength": 500.0,
+      "projectedNativeLength": 500.0,
+      "relativeLengthError": 0.0,
+      "maxNativeRailDistance": 0.0
+    },
+    {
+      "lineId": 2,
+      "nativeXZLength": 900.0,
+      "projectedNativeLength": 900.0,
+      "relativeLengthError": 0.0,
+      "maxNativeRailDistance": 0.0
+    },
+    {
+      "lineId": 3,
+      "nativeXZLength": 200.0,
+      "projectedNativeLength": 200.0,
+      "relativeLengthError": 0.0,
+      "maxNativeRailDistance": 0.0
+    },
+    {
+      "lineId": 4,
+      "nativeXZLength": 800.0,
+      "projectedNativeLength": 800.0,
+      "relativeLengthError": 0.0,
+      "maxNativeRailDistance": 0.0
+    },
+    {
+      "lineId": 5,
+      "nativeXZLength": 200.0,
+      "projectedNativeLength": 200.0,
+      "relativeLengthError": 0.0,
+      "maxNativeRailDistance": 0.0
+    },
+    {
+      "lineId": 6,
+      "nativeXZLength": 900.0,
+      "projectedNativeLength": 900.0,
+      "relativeLengthError": 0.0,
+      "maxNativeRailDistance": 0.0
+    },
+    {
+      "lineId": 7,
+      "nativeXZLength": 500.0,
+      "projectedNativeLength": 500.0,
+      "relativeLengthError": 0.0,
+      "maxNativeRailDistance": 0.0
+    },
+    {
+      "lineId": 8,
+      "nativeXZLength": 500.0,
+      "projectedNativeLength": 500.0,
+      "relativeLengthError": 0.0,
+      "maxNativeRailDistance": 0.0
+    }
+  ],
+  "policy": "Authored line-set primary rails, extended only in camera XZ where disconnected supports reach beyond them. Only original supports are collision surfaces. Lowest support defines the base-floor/upper-one-way adaptation; original native line type is retained in the source scene.",
+  "sourceScene": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\WI_BESMA_AIRSHIP_STAGE5\\scene.json",
+  "runtimeAdmitted": false
+}

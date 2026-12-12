@@ -89,18 +89,30 @@ namespace ElswordPixel {
    string[] names={"Smoke_Nasod_Factory_Press04","Flare_Nasod_Factory_Press01","Flare_Nasod_Factory_Press01","Flare_Nasod_Factory_Press01","Flare_Nasod_Factory_Press01","Flare_Nasod_Factory_Press02","Steam_Nasod_Factory_Press05","Steam_Nasod_Factory_Press05","Steam_Nasod_Factory_Press05"};
    for(int i=0;i<9;i++)if(from<at[i]&&at[i]<=to)FactoryPressRequestV569(e,a,"source-particle-request",names[i],at[i],packetAt+(float)(at[i]-from),field:"PARTICLE_SEQ/"+(i+1));
   }
+  // The attack helpers are relative to the raised housing. Their excursion
+  // drives the painted piston even between the sparse whole-pose keys.
+  internal const float PressClearance=552.647524f*NativeToLogical;
+  internal float PressExtension(Enemy e){
+   var state=NpcState(e);
+   if(state==null||!state.id.EndsWith("_ATTACK",StringComparison.Ordinal))return 0;
+   var samples=state.samples;
+   float t=Clamp(e.npcTime*60,0,samples.Length-1);
+   int i=(int)t;
+   float a=samples[i].spheres[1],b=samples[Math.Min(i+1,samples.Length-1)].spheres[1];
+   return Clamp(samples[0].spheres[1]-(a+(b-a)*(t-i)),0,PressClearance);
+  }
   bool FactoryPressTouchesHeroV569(Enemy e,NpcStateDefinition s,float at){
+   if(player.y+PlayerHurtboxHeight<=e.y)return false;
    float frame=Clamp(at*60,0,s.samples.Length-1);int i=(int)frame;float blend=frame-i;var x=s.samples[i].spheres;var y=s.samples[Math.Min(i+1,s.samples.Length-1)].spheres;
    // Both Press variants use the same motion. Its baked helper samples have
    // the Wait mesh floor removed, while the placed actor is at the native root.
-   const float waitFloor = 552.647524f * NativeToLogical;
    for(int k=0;k<x.Length;k+=4){
     float scale=e.visualScale;
     float cx=e.x+e.facing*(x[k]+(y[k]-x[k])*blend)*scale;
-    float cy=e.y+(waitFloor+x[k+1]+(y[k+1]-x[k+1])*blend)*scale;
+    float cy=e.y+(PressClearance+x[k+1]+(y[k+1]-x[k+1])*blend)*scale;
     float cz=(x[k+2]+(y[k+2]-x[k+2])*blend)*scale;
     float r=(x[k+3]+(y[k+3]-x[k+3])*blend)*scale;
-    float px=Clamp(cx,player.x-9.8f,player.x+9.8f),py=Clamp(cy,player.y,player.y+42),pz=Clamp(cz,-9.8f,9.8f);
+    float px=Clamp(cx,player.x-PlayerHurtboxHalfWidth,player.x+PlayerHurtboxHalfWidth),py=Clamp(cy,player.y,player.y+PlayerHurtboxHeight),pz=Clamp(cz,-PlayerHurtboxHalfWidth,PlayerHurtboxHalfWidth);
     if((px-cx)*(px-cx)+(py-cy)*(py-cy)+(pz-cz)*(pz-cz)<=r*r)return true;
    }
    return false;
@@ -163,7 +175,9 @@ namespace ElswordPixel {
    foreach(var pair in factoryPressActorsV569){var e=pair.Key;var a=pair.Value;if(!enemies.Contains(e)||!e.active||e.dormant||e.hp<=0||e.encounterIndex>EncounterIndex||!includeOwnedPreviousEncounters&&e.encounterIndex!=EncounterIndex)continue;var attack=npcStates[e.sourceNPC+"/"+FactoryPressPrefixV569(e.sourceNPC)+"ATTACK"];
     float lo=float.PositiveInfinity,hi=float.NegativeInfinity;for(int i=120;i<=138&&i<attack.samples.Length;i++){var s=attack.samples[i].spheres;for(int k=0;k<s.Length;k+=4){lo=Math.Min(lo,s[k]-s[k+3]);hi=Math.Max(hi,s[k]+s[k+3]);}}
     bool warning=e.encounterIndex==EncounterIndex&&a.state.EndsWith("ATTACK",StringComparison.Ordinal)&&a.age<2&&(e.state==CombatState.Normal||e.state==CombatState.Airborne)&&e.stun<=0&&!e.knockdownOnLanding;float left=e.x+Math.Min(e.facing*lo,e.facing*hi)*e.visualScale,right=e.x+Math.Max(e.facing*lo,e.facing*hi)*e.visualScale;
-    result.Add(new FactoryPressFrameV569{actualOwner=e,uid=a.uid,epoch=factoryPressEpochV569,npc=e.sourceNPC,state=a.state,stateAge=(float)a.age,sourcePoseTime=e.clock,attackCooldownElapsed=NpcSourceStateElapsed(e,FactoryPressPrefixV569(e.sourceNPC)+"ATTACK"),warningRemaining=warning?(float)(2-a.age):0,warningLeft=left,warningRight=right,warningY=e.y,canPassSourceRequest=a.canPass,sourceBodyBlockerMissing=false});
+    // The marker is read at the player's feet. The side of the player's
+    // hurtbox can already touch the press while their feet are outside it.
+    result.Add(new FactoryPressFrameV569{actualOwner=e,uid=a.uid,epoch=factoryPressEpochV569,npc=e.sourceNPC,state=a.state,stateAge=(float)a.age,sourcePoseTime=e.clock,attackCooldownElapsed=NpcSourceStateElapsed(e,FactoryPressPrefixV569(e.sourceNPC)+"ATTACK"),warningRemaining=warning?(float)(2-a.age):0,warningLeft=left-PlayerHurtboxHalfWidth,warningRight=right+PlayerHurtboxHalfWidth,warningY=e.y,canPassSourceRequest=a.canPass,sourceBodyBlockerMissing=false});
    }
    return result.ToArray();
   }

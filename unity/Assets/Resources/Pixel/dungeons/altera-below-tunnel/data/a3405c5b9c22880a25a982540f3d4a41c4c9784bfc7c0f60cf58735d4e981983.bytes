@@ -1,0 +1,3597 @@
+{
+  "id": "cannon-fort-parasite-top-eye",
+  "sourceNPC": "NUI_CANNON_FORT_PARASITE_TOP_EYE",
+  "artVersion": "below-fort-top-eye-v21-r1",
+  "artMethod": "builtin-imagegen-complete-whole-prop",
+  "logicalScale": 1,
+  "standingHeight": 86,
+  "sourceGeometryIncludesNpcScale": true,
+  "sourceNpcScaleAlreadyBaked": 1,
+  "expectedModelVisualScale": 1,
+  "atlas": {
+    "image": "atlas.png",
+    "frameWidth": 512,
+    "frameHeight": 512,
+    "groundAnchor": [
+      256,
+      500
+    ]
+  },
+  "requiredTextureFilter": "Point",
+  "paintedPoseCount": 5,
+  "semanticDistinctWholePoseCount": null,
+  "sourcePoseSamplesCountedAsPainted": 0,
+  "sourceRulesSha256": "479a89b87a2e69732532ce978e3802d0047b434f2efd17785ebdc1c093233dcb",
+  "clips": [
+    {
+      "id": "idle",
+      "fps": 60,
+      "durationSeconds": 1.0,
+      "loop": true,
+      "sourceAnimation": "Wait",
+      "sourceAnimSpeed": 1,
+      "sourceStateAliases": [
+        "CANNONFORT_PARASITE_TOP_EYE_START",
+        "CANNONFORT_PARASITE_TOP_EYE_WAIT",
+        "CANNONFORT_PARASITE_TOP_EYE_DAMAGE_SMALL",
+        "CANNONFORT_PARASITE_TOP_EYE_DYING_LAND_FRONT"
+      ],
+      "sourceStateExpiries": [
+        {
+          "id": "CANNONFORT_PARASITE_TOP_EYE_START",
+          "seconds": 8,
+          "loop": false
+        },
+        {
+          "id": "CANNONFORT_PARASITE_TOP_EYE_WAIT",
+          "seconds": 1.0,
+          "loop": true
+        },
+        {
+          "id": "CANNONFORT_PARASITE_TOP_EYE_DAMAGE_SMALL",
+          "seconds": 1.0,
+          "loop": false
+        },
+        {
+          "id": "CANNONFORT_PARASITE_TOP_EYE_DYING_LAND_FRONT",
+          "seconds": 1.0,
+          "loop": false
+        }
+      ],
+      "frames": [
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p0"
+        }
+      ]
+    },
+    {
+      "id": "source-open",
+      "fps": 60,
+      "durationSeconds": 0.6333333333333333,
+      "loop": false,
+      "sourceAnimation": "Open",
+      "sourceAnimSpeed": 1,
+      "sourceStateAliases": [
+        "CANNONFORT_PARASITE_TOP_EYE_OPEN",
+        "CANNONFORT_PARASITE_TOP_EYE_OPEN_LASER"
+      ],
+      "sourceStateExpiries": [
+        {
+          "id": "CANNONFORT_PARASITE_TOP_EYE_OPEN",
+          "seconds": 0.6333333333333333,
+          "loop": false
+        },
+        {
+          "id": "CANNONFORT_PARASITE_TOP_EYE_OPEN_LASER",
+          "seconds": 0.6333333333333333,
+          "loop": false
+        }
+      ],
+      "frames": [
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            512,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p1"
+        },
+        {
+          "rect": [
+            512,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p1"
+        },
+        {
+          "rect": [
+            512,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p1"
+        },
+        {
+          "rect": [
+            512,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p1"
+        },
+        {
+          "rect": [
+            512,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p1"
+        },
+        {
+          "rect": [
+            512,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p1"
+        },
+        {
+          "rect": [
+            512,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p1"
+        },
+        {
+          "rect": [
+            512,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p1"
+        },
+        {
+          "rect": [
+            512,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p1"
+        },
+        {
+          "rect": [
+            512,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p1"
+        },
+        {
+          "rect": [
+            512,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p1"
+        },
+        {
+          "rect": [
+            512,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p1"
+        },
+        {
+          "rect": [
+            1024,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p2"
+        },
+        {
+          "rect": [
+            1024,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p2"
+        },
+        {
+          "rect": [
+            1024,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p2"
+        },
+        {
+          "rect": [
+            1024,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p2"
+        },
+        {
+          "rect": [
+            1024,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p2"
+        },
+        {
+          "rect": [
+            1024,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p2"
+        },
+        {
+          "rect": [
+            1024,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p2"
+        },
+        {
+          "rect": [
+            1024,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p2"
+        },
+        {
+          "rect": [
+            1024,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p2"
+        },
+        {
+          "rect": [
+            1024,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p2"
+        },
+        {
+          "rect": [
+            1024,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p2"
+        },
+        {
+          "rect": [
+            1024,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p2"
+        },
+        {
+          "rect": [
+            1024,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p2"
+        },
+        {
+          "rect": [
+            1536,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p3"
+        },
+        {
+          "rect": [
+            1536,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p3"
+        },
+        {
+          "rect": [
+            1536,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p3"
+        },
+        {
+          "rect": [
+            1536,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p3"
+        },
+        {
+          "rect": [
+            1536,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p3"
+        },
+        {
+          "rect": [
+            1536,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p3"
+        }
+      ]
+    },
+    {
+      "id": "attack",
+      "fps": 60,
+      "durationSeconds": 1.0,
+      "loop": false,
+      "sourceAnimation": "Attack",
+      "sourceAnimSpeed": 1,
+      "sourceStateAliases": [
+        "CANNONFORT_PARASITE_TOP_EYE_ATTACK",
+        "CANNONFORT_PARASITE_TOP_EYE_ATTACK_LASER"
+      ],
+      "sourceStateExpiries": [
+        {
+          "id": "CANNONFORT_PARASITE_TOP_EYE_ATTACK",
+          "seconds": 1.0,
+          "loop": false
+        },
+        {
+          "id": "CANNONFORT_PARASITE_TOP_EYE_ATTACK_LASER",
+          "seconds": 1.0,
+          "loop": false
+        }
+      ],
+      "frames": [
+        {
+          "rect": [
+            1536,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p3"
+        },
+        {
+          "rect": [
+            1536,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p3"
+        },
+        {
+          "rect": [
+            1536,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p3"
+        },
+        {
+          "rect": [
+            1536,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p3"
+        },
+        {
+          "rect": [
+            1536,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p3"
+        },
+        {
+          "rect": [
+            1536,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p3"
+        },
+        {
+          "rect": [
+            1536,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p3"
+        },
+        {
+          "rect": [
+            1536,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p3"
+        },
+        {
+          "rect": [
+            1536,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p3"
+        },
+        {
+          "rect": [
+            1536,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p3"
+        },
+        {
+          "rect": [
+            1536,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p3"
+        },
+        {
+          "rect": [
+            1536,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p3"
+        },
+        {
+          "rect": [
+            1536,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p3"
+        },
+        {
+          "rect": [
+            1536,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p3"
+        },
+        {
+          "rect": [
+            1536,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p3"
+        },
+        {
+          "rect": [
+            1536,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p3"
+        },
+        {
+          "rect": [
+            1536,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p3"
+        },
+        {
+          "rect": [
+            1536,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p3"
+        },
+        {
+          "rect": [
+            1536,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p3"
+        },
+        {
+          "rect": [
+            1536,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p3"
+        },
+        {
+          "rect": [
+            1536,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p3"
+        },
+        {
+          "rect": [
+            1536,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p3"
+        },
+        {
+          "rect": [
+            1536,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p3"
+        },
+        {
+          "rect": [
+            1536,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p3"
+        },
+        {
+          "rect": [
+            1536,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p3"
+        },
+        {
+          "rect": [
+            1536,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p3"
+        },
+        {
+          "rect": [
+            1536,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p3"
+        },
+        {
+          "rect": [
+            1536,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p3"
+        },
+        {
+          "rect": [
+            1536,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p3"
+        },
+        {
+          "rect": [
+            1536,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p3"
+        },
+        {
+          "rect": [
+            1536,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p3"
+        },
+        {
+          "rect": [
+            1536,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p3"
+        },
+        {
+          "rect": [
+            1536,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p3"
+        },
+        {
+          "rect": [
+            1536,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p3"
+        },
+        {
+          "rect": [
+            1536,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p3"
+        },
+        {
+          "rect": [
+            1536,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p3"
+        },
+        {
+          "rect": [
+            1536,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p3"
+        },
+        {
+          "rect": [
+            1536,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p3"
+        },
+        {
+          "rect": [
+            1536,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p3"
+        },
+        {
+          "rect": [
+            1536,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p3"
+        },
+        {
+          "rect": [
+            1536,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p3"
+        },
+        {
+          "rect": [
+            1536,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p3"
+        },
+        {
+          "rect": [
+            1536,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p3"
+        },
+        {
+          "rect": [
+            1536,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p3"
+        },
+        {
+          "rect": [
+            1536,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p3"
+        },
+        {
+          "rect": [
+            1536,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p3"
+        },
+        {
+          "rect": [
+            1536,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p3"
+        },
+        {
+          "rect": [
+            1536,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p3"
+        },
+        {
+          "rect": [
+            1536,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p3"
+        },
+        {
+          "rect": [
+            1536,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p3"
+        },
+        {
+          "rect": [
+            1536,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p3"
+        },
+        {
+          "rect": [
+            1536,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p3"
+        },
+        {
+          "rect": [
+            1536,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p3"
+        },
+        {
+          "rect": [
+            1536,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p3"
+        },
+        {
+          "rect": [
+            1536,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p3"
+        },
+        {
+          "rect": [
+            1536,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p3"
+        },
+        {
+          "rect": [
+            1536,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p3"
+        },
+        {
+          "rect": [
+            1536,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p3"
+        },
+        {
+          "rect": [
+            1536,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p3"
+        },
+        {
+          "rect": [
+            1536,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p3"
+        }
+      ]
+    },
+    {
+      "id": "source-close",
+      "fps": 60,
+      "durationSeconds": 0.7666666666666667,
+      "loop": false,
+      "sourceAnimation": "Close",
+      "sourceAnimSpeed": 1,
+      "sourceStateAliases": [
+        "CANNONFORT_PARASITE_TOP_EYE_CLOSE"
+      ],
+      "sourceStateExpiries": [
+        {
+          "id": "CANNONFORT_PARASITE_TOP_EYE_CLOSE",
+          "seconds": 0.7666666666666667,
+          "loop": false
+        }
+      ],
+      "frames": [
+        {
+          "rect": [
+            1536,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p3"
+        },
+        {
+          "rect": [
+            1536,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p3"
+        },
+        {
+          "rect": [
+            1536,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p3"
+        },
+        {
+          "rect": [
+            1536,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p3"
+        },
+        {
+          "rect": [
+            1536,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p3"
+        },
+        {
+          "rect": [
+            1536,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p3"
+        },
+        {
+          "rect": [
+            1536,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p3"
+        },
+        {
+          "rect": [
+            1536,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p3"
+        },
+        {
+          "rect": [
+            2048,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p4"
+        },
+        {
+          "rect": [
+            2048,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p4"
+        },
+        {
+          "rect": [
+            2048,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p4"
+        },
+        {
+          "rect": [
+            2048,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p4"
+        },
+        {
+          "rect": [
+            2048,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p4"
+        },
+        {
+          "rect": [
+            2048,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p4"
+        },
+        {
+          "rect": [
+            2048,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p4"
+        },
+        {
+          "rect": [
+            2048,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p4"
+        },
+        {
+          "rect": [
+            2048,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p4"
+        },
+        {
+          "rect": [
+            2048,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p4"
+        },
+        {
+          "rect": [
+            2048,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p4"
+        },
+        {
+          "rect": [
+            2048,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p4"
+        },
+        {
+          "rect": [
+            2048,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p4"
+        },
+        {
+          "rect": [
+            2048,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p4"
+        },
+        {
+          "rect": [
+            2048,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p4"
+        },
+        {
+          "rect": [
+            2560,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p5"
+        },
+        {
+          "rect": [
+            2560,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p5"
+        },
+        {
+          "rect": [
+            2560,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p5"
+        },
+        {
+          "rect": [
+            2560,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p5"
+        },
+        {
+          "rect": [
+            2560,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p5"
+        },
+        {
+          "rect": [
+            2560,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p5"
+        },
+        {
+          "rect": [
+            2560,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p5"
+        },
+        {
+          "rect": [
+            2560,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p5"
+        },
+        {
+          "rect": [
+            2560,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p5"
+        },
+        {
+          "rect": [
+            2560,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p5"
+        },
+        {
+          "rect": [
+            2560,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p5"
+        },
+        {
+          "rect": [
+            2560,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p5"
+        },
+        {
+          "rect": [
+            2560,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p5"
+        },
+        {
+          "rect": [
+            2560,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p5"
+        },
+        {
+          "rect": [
+            2560,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p5"
+        },
+        {
+          "rect": [
+            2560,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p5"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p0"
+        }
+      ]
+    },
+    {
+      "id": "death",
+      "fps": 60,
+      "durationSeconds": 1.0,
+      "loop": true,
+      "sourceAnimation": "Wait",
+      "sourceAnimSpeed": 1,
+      "sourceStateAliases": [],
+      "sourceStateExpiries": [],
+      "frames": [
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            500
+          ],
+          "paintedPoseKey": "p0"
+        }
+      ],
+      "renderOnlyAlias": true
+    }
+  ],
+  "animationLibraryApproved": false,
+  "animationLibraryComplete": false,
+  "independentImageReview": "PENDING-independent-reviewer",
+  "runtimeAdmitted": false,
+  "boundaries": [
+    "One common isotropic nearest scale for whole bank; no per-pose normalization, warp, alpha edits or limb assembly.",
+    "Full raw partition RGBA retained, including faint alpha fringe. Body bounds usealpha64 only for measurement.",
+    "Fort original WAIT floor and geometry-root fraction retained; never independently bottom-align parts.",
+    "Motion duration/speed and independent state expiry/loop preserved; render-only death alias is explicitly recorded.",
+    "The bounded whole-drawing key bank is a source phase display adapter, without native continuous/bone parity claim."
+  ],
+  "wholePoseSlots": 6,
+  "newWholeDrawingCount": 4,
+  "reusedWholeDrawingCount": 1,
+  "drawingCountMeaning": "Unique selected whole RGBA bitmaps; repeated aliases/exposures are not new drawings."
+}

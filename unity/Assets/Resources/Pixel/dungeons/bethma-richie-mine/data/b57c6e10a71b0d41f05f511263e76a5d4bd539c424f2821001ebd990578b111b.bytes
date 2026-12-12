@@ -1,0 +1,932 @@
+{
+  "id": "WI_BESMA_MINE2_STAGE4",
+  "unit": 0.28,
+  "offsetX": 32,
+  "offsetY": 54.0,
+  "width": 1017,
+  "height": 429,
+  "path": [
+    {
+      "lineId": 2,
+      "s": 0,
+      "length": 3400.0,
+      "start": [
+        -2000,
+        0,
+        -187.156
+      ],
+      "end": [
+        1400,
+        0,
+        -187.156
+      ],
+      "lineSet": 0
+    }
+  ],
+  "surfaces": [
+    {
+      "id": 0,
+      "lineSet": 0,
+      "x1": 32.0,
+      "y1": 188.4,
+      "x2": 172.0,
+      "y2": 188.4,
+      "sourceStartX": 32.0,
+      "sourceEndX": 172.0,
+      "platform": true
+    },
+    {
+      "id": 1,
+      "lineSet": 0,
+      "x1": 169.2,
+      "y1": 121.2,
+      "x2": 267.20000000000005,
+      "y2": 121.2,
+      "sourceStartX": 169.2,
+      "sourceEndX": 267.20000000000005,
+      "platform": true
+    },
+    {
+      "id": 2,
+      "lineSet": 0,
+      "x1": 32.0,
+      "y1": 54.0,
+      "x2": 984.0000000000001,
+      "y2": 54.0,
+      "sourceStartX": 32.0,
+      "sourceEndX": 984.0000000000001,
+      "platform": false
+    },
+    {
+      "id": 3,
+      "lineSet": 0,
+      "x1": 748.8000000000001,
+      "y1": 121.2,
+      "x2": 846.8000000000001,
+      "y2": 121.2,
+      "sourceStartX": 748.8000000000001,
+      "sourceEndX": 846.8000000000001,
+      "platform": true
+    },
+    {
+      "id": 4,
+      "lineSet": 0,
+      "x1": 844.0000000000001,
+      "y1": 188.4,
+      "x2": 984.0000000000001,
+      "y2": 188.4,
+      "sourceStartX": 844.0000000000001,
+      "sourceEndX": 984.0000000000001,
+      "platform": true
+    }
+  ],
+  "groundNodes": [
+    {
+      "x": 32.0,
+      "y": 54.0
+    },
+    {
+      "x": 169.2,
+      "y": 54.0
+    },
+    {
+      "x": 169.2,
+      "y": 54.0
+    },
+    {
+      "x": 172.0,
+      "y": 54.0
+    },
+    {
+      "x": 172.0,
+      "y": 54.0
+    },
+    {
+      "x": 267.20000000000005,
+      "y": 54.0
+    },
+    {
+      "x": 267.20000000000005,
+      "y": 54.0
+    },
+    {
+      "x": 748.8000000000001,
+      "y": 54.0
+    },
+    {
+      "x": 748.8000000000001,
+      "y": 54.0
+    },
+    {
+      "x": 844.0000000000001,
+      "y": 54.0
+    },
+    {
+      "x": 844.0000000000001,
+      "y": 54.0
+    },
+    {
+      "x": 846.8000000000001,
+      "y": 54.0
+    },
+    {
+      "x": 846.8000000000001,
+      "y": 54.0
+    },
+    {
+      "x": 984.0000000000001,
+      "y": 54.0
+    }
+  ],
+  "spawnX": 879.6552,
+  "spawnY": 188.4,
+  "spawnLineId": 4,
+  "hasSpawnY": true,
+  "encounters": [
+    {
+      "dungeonFile": "Dungeon_Besma_MINE2_Expert.lua",
+      "stage": "STAGE2",
+      "substage": "SUB_STAGE0",
+      "declaration": {
+        "MAIN_LINE_SET": 0,
+        "START_LINE_SET": -1,
+        "END_LINE_SET": -1,
+        "GO_TYPE": {
+          "$symbol": "GO_TYPE.GT_NONE",
+          "$unsupported": "native/global value not resolved"
+        },
+        "CLEAR_COND0": {
+          "1": {
+            "$symbol": "CLEAR_CONDITION.CC_KILL_ALL_ACTIVE_NPC",
+            "$unsupported": "native/global value not resolved"
+          },
+          "NEXT_STAGE0": {
+            "2": 0,
+            "3": 0,
+            "4": 100,
+            "1": {
+              "$symbol": "CLEAR_TYPE.CT_GAME",
+              "$unsupported": "native/global value not resolved"
+            }
+          }
+        },
+        "NPC_GROUP": {
+          "1": {
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_NASOD_MINER_THIN",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 19
+            },
+            "ACTIVE": {
+              "$symbol": "FALSE",
+              "$unsupported": "native/global value not resolved"
+            }
+          },
+          "2": {
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_NASOD_MINER_THIN",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 13
+            },
+            "ACTIVE": {
+              "$symbol": "FALSE",
+              "$unsupported": "native/global value not resolved"
+            }
+          },
+          "3": {
+            "MONSTER_GRADE": 1,
+            "BOSS_GAUGE_HP_LINES": 3,
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_WALLY_8TH_MK2",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 16
+            },
+            "HAVE_BOSS_GAGE": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "FOCUS_CAMERA": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "STOP_AT_START_STATE": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "SHOW_BOSS_NAME": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            }
+          }
+        },
+        "TRIGGER_LIST": {}
+      },
+      "spawns": [
+        {
+          "sourceOrder": "1",
+          "npc": "NPC_UNIT_ID.NUI_NASOD_MINER_THIN",
+          "declaration": {
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_NASOD_MINER_THIN",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 19
+            },
+            "ACTIVE": {
+              "$symbol": "FALSE",
+              "$unsupported": "native/global value not resolved"
+            }
+          },
+          "positions": [
+            {
+              "choice": "1",
+              "kind": "AddStartPos",
+              "index": 22,
+              "position": [
+                99.9995,
+                0,
+                -187.156
+              ],
+              "facingRight": false,
+              "lineId": 2,
+              "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+              "teamFlag": null,
+              "spawnNumber": 19,
+              "arguments": [
+                19,
+                [
+                  99.9995,
+                  0,
+                  -187.156
+                ],
+                false,
+                2
+              ],
+              "sourcePc": 280,
+              "x": 619.99986,
+              "y": 54.0,
+              "nativeDepth": 0.0,
+              "railDistance": 9.947598300641403e-14
+            }
+          ]
+        },
+        {
+          "sourceOrder": "2",
+          "npc": "NPC_UNIT_ID.NUI_NASOD_MINER_THIN",
+          "declaration": {
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_NASOD_MINER_THIN",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 13
+            },
+            "ACTIVE": {
+              "$symbol": "FALSE",
+              "$unsupported": "native/global value not resolved"
+            }
+          },
+          "positions": [
+            {
+              "choice": "1",
+              "kind": "AddStartPos",
+              "index": 16,
+              "position": [
+                -800,
+                0,
+                -187.156
+              ],
+              "facingRight": false,
+              "lineId": 2,
+              "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+              "teamFlag": null,
+              "spawnNumber": 13,
+              "arguments": [
+                13,
+                [
+                  -800,
+                  0,
+                  -187.156
+                ],
+                false,
+                2
+              ],
+              "sourcePc": 208,
+              "x": 368.00000000000006,
+              "y": 54.0,
+              "nativeDepth": 0.0,
+              "railDistance": 0.0
+            }
+          ]
+        },
+        {
+          "sourceOrder": "3",
+          "npc": "NPC_UNIT_ID.NUI_WALLY_8TH_MK2",
+          "declaration": {
+            "MONSTER_GRADE": 1,
+            "BOSS_GAUGE_HP_LINES": 3,
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_WALLY_8TH_MK2",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 16
+            },
+            "HAVE_BOSS_GAGE": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "FOCUS_CAMERA": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "STOP_AT_START_STATE": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "SHOW_BOSS_NAME": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            }
+          },
+          "positions": [
+            {
+              "choice": "1",
+              "kind": "AddStartPos",
+              "index": 19,
+              "position": [
+                -350,
+                0,
+                -187.156
+              ],
+              "facingRight": false,
+              "lineId": 2,
+              "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+              "teamFlag": null,
+              "spawnNumber": 16,
+              "arguments": [
+                16,
+                [
+                  -350,
+                  0,
+                  -187.156
+                ],
+                false,
+                2
+              ],
+              "sourcePc": 244,
+              "x": 494.00000000000006,
+              "y": 54.0,
+              "nativeDepth": 0.0,
+              "railDistance": 0.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "dungeonFile": "Dungeon_Besma_MINE2_Hard.lua",
+      "stage": "STAGE2",
+      "substage": "SUB_STAGE0",
+      "declaration": {
+        "MAIN_LINE_SET": 0,
+        "START_LINE_SET": -1,
+        "END_LINE_SET": -1,
+        "GO_TYPE": {
+          "$symbol": "GO_TYPE.GT_NONE",
+          "$unsupported": "native/global value not resolved"
+        },
+        "CLEAR_COND0": {
+          "1": {
+            "$symbol": "CLEAR_CONDITION.CC_KILL_ALL_ACTIVE_NPC",
+            "$unsupported": "native/global value not resolved"
+          },
+          "NEXT_STAGE0": {
+            "2": 0,
+            "3": 0,
+            "4": 100,
+            "1": {
+              "$symbol": "CLEAR_TYPE.CT_GAME",
+              "$unsupported": "native/global value not resolved"
+            }
+          }
+        },
+        "NPC_GROUP": {
+          "1": {
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_NASOD_MINER_THIN",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 19
+            },
+            "ACTIVE": {
+              "$symbol": "FALSE",
+              "$unsupported": "native/global value not resolved"
+            }
+          },
+          "2": {
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_NASOD_MINER_THIN",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 13
+            },
+            "ACTIVE": {
+              "$symbol": "FALSE",
+              "$unsupported": "native/global value not resolved"
+            }
+          },
+          "3": {
+            "MONSTER_GRADE": 1,
+            "BOSS_GAUGE_HP_LINES": 3,
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_WALLY_8TH_MK2",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 16
+            },
+            "HAVE_BOSS_GAGE": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "FOCUS_CAMERA": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "STOP_AT_START_STATE": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "SHOW_BOSS_NAME": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            }
+          }
+        },
+        "TRIGGER_LIST": {}
+      },
+      "spawns": [
+        {
+          "sourceOrder": "1",
+          "npc": "NPC_UNIT_ID.NUI_NASOD_MINER_THIN",
+          "declaration": {
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_NASOD_MINER_THIN",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 19
+            },
+            "ACTIVE": {
+              "$symbol": "FALSE",
+              "$unsupported": "native/global value not resolved"
+            }
+          },
+          "positions": [
+            {
+              "choice": "1",
+              "kind": "AddStartPos",
+              "index": 22,
+              "position": [
+                99.9995,
+                0,
+                -187.156
+              ],
+              "facingRight": false,
+              "lineId": 2,
+              "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+              "teamFlag": null,
+              "spawnNumber": 19,
+              "arguments": [
+                19,
+                [
+                  99.9995,
+                  0,
+                  -187.156
+                ],
+                false,
+                2
+              ],
+              "sourcePc": 280,
+              "x": 619.99986,
+              "y": 54.0,
+              "nativeDepth": 0.0,
+              "railDistance": 9.947598300641403e-14
+            }
+          ]
+        },
+        {
+          "sourceOrder": "2",
+          "npc": "NPC_UNIT_ID.NUI_NASOD_MINER_THIN",
+          "declaration": {
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_NASOD_MINER_THIN",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 13
+            },
+            "ACTIVE": {
+              "$symbol": "FALSE",
+              "$unsupported": "native/global value not resolved"
+            }
+          },
+          "positions": [
+            {
+              "choice": "1",
+              "kind": "AddStartPos",
+              "index": 16,
+              "position": [
+                -800,
+                0,
+                -187.156
+              ],
+              "facingRight": false,
+              "lineId": 2,
+              "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+              "teamFlag": null,
+              "spawnNumber": 13,
+              "arguments": [
+                13,
+                [
+                  -800,
+                  0,
+                  -187.156
+                ],
+                false,
+                2
+              ],
+              "sourcePc": 208,
+              "x": 368.00000000000006,
+              "y": 54.0,
+              "nativeDepth": 0.0,
+              "railDistance": 0.0
+            }
+          ]
+        },
+        {
+          "sourceOrder": "3",
+          "npc": "NPC_UNIT_ID.NUI_WALLY_8TH_MK2",
+          "declaration": {
+            "MONSTER_GRADE": 1,
+            "BOSS_GAUGE_HP_LINES": 3,
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_WALLY_8TH_MK2",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 16
+            },
+            "HAVE_BOSS_GAGE": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "FOCUS_CAMERA": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "STOP_AT_START_STATE": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "SHOW_BOSS_NAME": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            }
+          },
+          "positions": [
+            {
+              "choice": "1",
+              "kind": "AddStartPos",
+              "index": 19,
+              "position": [
+                -350,
+                0,
+                -187.156
+              ],
+              "facingRight": false,
+              "lineId": 2,
+              "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+              "teamFlag": null,
+              "spawnNumber": 16,
+              "arguments": [
+                16,
+                [
+                  -350,
+                  0,
+                  -187.156
+                ],
+                false,
+                2
+              ],
+              "sourcePc": 244,
+              "x": 494.00000000000006,
+              "y": 54.0,
+              "nativeDepth": 0.0,
+              "railDistance": 0.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "dungeonFile": "Dungeon_Besma_MINE2_Normal.lua",
+      "stage": "STAGE2",
+      "substage": "SUB_STAGE0",
+      "declaration": {
+        "MAIN_LINE_SET": 0,
+        "START_LINE_SET": -1,
+        "END_LINE_SET": -1,
+        "GO_TYPE": {
+          "$symbol": "GO_TYPE.GT_NONE",
+          "$unsupported": "native/global value not resolved"
+        },
+        "CLEAR_COND0": {
+          "1": {
+            "$symbol": "CLEAR_CONDITION.CC_KILL_ALL_ACTIVE_NPC",
+            "$unsupported": "native/global value not resolved"
+          },
+          "NEXT_STAGE0": {
+            "2": 0,
+            "3": 0,
+            "4": 100,
+            "1": {
+              "$symbol": "CLEAR_TYPE.CT_GAME",
+              "$unsupported": "native/global value not resolved"
+            }
+          }
+        },
+        "NPC_GROUP": {
+          "1": {
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_NASOD_MINER_THIN",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 19
+            },
+            "ACTIVE": {
+              "$symbol": "FALSE",
+              "$unsupported": "native/global value not resolved"
+            }
+          },
+          "2": {
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_NASOD_MINER_THIN",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 13
+            },
+            "ACTIVE": {
+              "$symbol": "FALSE",
+              "$unsupported": "native/global value not resolved"
+            }
+          },
+          "3": {
+            "MONSTER_GRADE": 1,
+            "BOSS_GAUGE_HP_LINES": 3,
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_WALLY_8TH_MK2",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 16
+            },
+            "HAVE_BOSS_GAGE": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "FOCUS_CAMERA": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "STOP_AT_START_STATE": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "SHOW_BOSS_NAME": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            }
+          }
+        },
+        "TRIGGER_LIST": {}
+      },
+      "spawns": [
+        {
+          "sourceOrder": "1",
+          "npc": "NPC_UNIT_ID.NUI_NASOD_MINER_THIN",
+          "declaration": {
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_NASOD_MINER_THIN",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 19
+            },
+            "ACTIVE": {
+              "$symbol": "FALSE",
+              "$unsupported": "native/global value not resolved"
+            }
+          },
+          "positions": [
+            {
+              "choice": "1",
+              "kind": "AddStartPos",
+              "index": 22,
+              "position": [
+                99.9995,
+                0,
+                -187.156
+              ],
+              "facingRight": false,
+              "lineId": 2,
+              "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+              "teamFlag": null,
+              "spawnNumber": 19,
+              "arguments": [
+                19,
+                [
+                  99.9995,
+                  0,
+                  -187.156
+                ],
+                false,
+                2
+              ],
+              "sourcePc": 280,
+              "x": 619.99986,
+              "y": 54.0,
+              "nativeDepth": 0.0,
+              "railDistance": 9.947598300641403e-14
+            }
+          ]
+        },
+        {
+          "sourceOrder": "2",
+          "npc": "NPC_UNIT_ID.NUI_NASOD_MINER_THIN",
+          "declaration": {
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_NASOD_MINER_THIN",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 13
+            },
+            "ACTIVE": {
+              "$symbol": "FALSE",
+              "$unsupported": "native/global value not resolved"
+            }
+          },
+          "positions": [
+            {
+              "choice": "1",
+              "kind": "AddStartPos",
+              "index": 16,
+              "position": [
+                -800,
+                0,
+                -187.156
+              ],
+              "facingRight": false,
+              "lineId": 2,
+              "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+              "teamFlag": null,
+              "spawnNumber": 13,
+              "arguments": [
+                13,
+                [
+                  -800,
+                  0,
+                  -187.156
+                ],
+                false,
+                2
+              ],
+              "sourcePc": 208,
+              "x": 368.00000000000006,
+              "y": 54.0,
+              "nativeDepth": 0.0,
+              "railDistance": 0.0
+            }
+          ]
+        },
+        {
+          "sourceOrder": "3",
+          "npc": "NPC_UNIT_ID.NUI_WALLY_8TH_MK2",
+          "declaration": {
+            "MONSTER_GRADE": 1,
+            "BOSS_GAUGE_HP_LINES": 3,
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_WALLY_8TH_MK2",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 16
+            },
+            "HAVE_BOSS_GAGE": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "FOCUS_CAMERA": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "STOP_AT_START_STATE": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "SHOW_BOSS_NAME": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            }
+          },
+          "positions": [
+            {
+              "choice": "1",
+              "kind": "AddStartPos",
+              "index": 19,
+              "position": [
+                -350,
+                0,
+                -187.156
+              ],
+              "facingRight": false,
+              "lineId": 2,
+              "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+              "teamFlag": null,
+              "spawnNumber": 16,
+              "arguments": [
+                16,
+                [
+                  -350,
+                  0,
+                  -187.156
+                ],
+                false,
+                2
+              ],
+              "sourcePc": 244,
+              "x": 494.00000000000006,
+              "y": 54.0,
+              "nativeDepth": 0.0,
+              "railDistance": 0.0
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "cameraConnectors": [],
+  "projectionDeviations": [
+    {
+      "lineId": 0,
+      "nativeXZLength": 500.0,
+      "projectedNativeLength": 500.0,
+      "relativeLengthError": 0.0,
+      "maxNativeRailDistance": 0.0
+    },
+    {
+      "lineId": 1,
+      "nativeXZLength": 350.0,
+      "projectedNativeLength": 350.00000000000006,
+      "relativeLengthError": 1.6240976817373719e-16,
+      "maxNativeRailDistance": 0.0
+    },
+    {
+      "lineId": 2,
+      "nativeXZLength": 3400.0,
+      "projectedNativeLength": 3400.0,
+      "relativeLengthError": 0.0,
+      "maxNativeRailDistance": 0.0
+    },
+    {
+      "lineId": 3,
+      "nativeXZLength": 350.0,
+      "projectedNativeLength": 350.0,
+      "relativeLengthError": 0.0,
+      "maxNativeRailDistance": 0.0
+    },
+    {
+      "lineId": 4,
+      "nativeXZLength": 500.0,
+      "projectedNativeLength": 500.0,
+      "relativeLengthError": 0.0,
+      "maxNativeRailDistance": 0.0
+    }
+  ],
+  "policy": "Authored line-set primary rails, extended only in camera XZ where disconnected supports reach beyond them. Only original supports are collision surfaces. Lowest support defines the base-floor/upper-one-way adaptation; original native line type is retained in the source scene.",
+  "sourceScene": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\WI_BESMA_MINE2_STAGE4\\scene.json",
+  "runtimeAdmitted": false
+}

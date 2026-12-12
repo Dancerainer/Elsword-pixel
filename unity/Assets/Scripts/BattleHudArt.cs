@@ -56,6 +56,9 @@ namespace ElswordPixel {
             "..o+....ox..",".o+ooooooox.",".o+#######x.",".o+o######x.",".o+#######x.",".xoo#####xx.",
             "..xoooooox..","...xxxxxx..."};
         internal static readonly string[] Arrow={"...+...","..+o+..",".+ooo+.","+ooooo+"};
+        internal static readonly string[] Jump={
+            "......+......",".....+o+.....","....+ooo+....","...+oo#oo+...","..+oo#x#oo+..",".+oo#x.x#oo+.",
+            ".o##x.+.x##o.",".xxx.+o+.xxx.","....+ooo+....","...+oo#oo+...","..oo##x##oo..","..###x.x###..","..xxx...xxx.."};
         Sprite Paint(int width,int height,Func<int,int,Color> color){
             if(nextX+width>AtlasSize){nextX=0;nextY+=rowHeight+1;rowHeight=0;}
             if(nextY+height>AtlasSize)throw new InvalidOperationException("Battle control atlas is full");

@@ -1,0 +1,707 @@
+{
+  "schema": "core-Alarm-library-mechanism-boundary-v21",
+  "sourcePacket": {
+    "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-core-alarm-art-v21\\source-packet-r1\\source-packet.json",
+    "sha256": "049ef69d3c3ab3e5bc6a444b23f6b4fb833aad1bb6c8b75f531ae589404f7ffd"
+  },
+  "sourceBehaviorsNotCountedAsConsumed": true,
+  "pixelCoreHighlightOnly": true,
+  "holds": [
+    {
+      "sourceNPC": "NUI_ALARM_SYSTEM_A",
+      "sourceBehaviorEvidence": {
+        "npc": "NUI_ALARM_SYSTEM_A",
+        "sourceNPCContract": {
+          "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-mechanics-v16\\npcs\\NUI_ALARM_SYSTEM_A.json",
+          "sha256": "1541ef5e2ad890cf00684893884b58536c3208f264123e82b2f7ec7a8c537a25"
+        },
+        "sourceMotion": "Motion_Alarm_SystemA.X",
+        "sourceMotionSha256": "c34a4a07ca45f6d8d8d33a64e21bb3e57cc9e8febe3f86a37cac05e3d2a745f1",
+        "sourceWaitFloorLogical": 16.149402465820312,
+        "states": [
+          {
+            "id": "ALARM_SYSTEMA_START",
+            "animation": "Wait",
+            "duration": 1.0,
+            "sourceAnimSpeed": 1,
+            "loop": false
+          },
+          {
+            "id": "ALARM_SYSTEMA_WAIT",
+            "animation": "Wait",
+            "duration": 1.0,
+            "sourceAnimSpeed": 1,
+            "loop": true
+          },
+          {
+            "id": "ALARM_SYSTEMA_SUMMON",
+            "animation": "Wait",
+            "duration": 1.0,
+            "sourceAnimSpeed": 1,
+            "loop": true
+          },
+          {
+            "id": "ALARM_SYSTEMA_DYING",
+            "animation": "Wait",
+            "duration": 1.0,
+            "sourceAnimSpeed": 1,
+            "loop": false
+          }
+        ],
+        "effectReferences": [],
+        "callbacks": [
+          {
+            "name": "ALARM_SYSTEMA_START_STATE_START",
+            "instructionsSha256": "0b92306925a6211fae26cd1ddeb11006f7e6a98c4dc4c86c1ca06367f9b49cb8",
+            "stringConstants": [
+              "SetDamageEffect_LUA",
+              "ALARM_SYSTEM_R_SUMMON",
+              "ALARM_SYSTEM_B_ATTACK",
+              "pLaser",
+              "ALARM_SYSTEM_G_COMMON",
+              "CreateInstance_LUA",
+              "ikeyCode",
+              "GetKeyCode",
+              "landPos",
+              "GetLandPosition_LUA",
+              "y",
+              "vPos",
+              "Dummy01",
+              "GetBonePos_LUA",
+              "pDamageEffect",
+              "GetDamageEffect"
+            ]
+          },
+          {
+            "name": "ALARM_SYSTEMA_FRAME_MOVE",
+            "instructionsSha256": "bac4768deb16d6e6b71f9b7994bcb239d19abca940fb0f741b77d4212061847f",
+            "stringConstants": [
+              "ClearDamageEffect_LUA",
+              "SetRotateDegree",
+              "SetPos",
+              "vRot",
+              "GetRotateDegree",
+              "pMainMeshPlayer",
+              "GetMainEffect",
+              "IsLiveInstance",
+              "pEffect",
+              "GetDamageEffect_LUA",
+              "vPos",
+              "Dummy01",
+              "GetBonePos_LUA",
+              "pDamageEffect",
+              "GetDamageEffect"
+            ]
+          },
+          {
+            "name": "ALARM_SYSTEMA_SUMMON_STATE_START",
+            "instructionsSha256": "8172898f075f064374c8e21fbbfe7de83349dee2ab50fe1273ddef36f004625e",
+            "stringConstants": [
+              "FlushCreateNPCReq",
+              "NUI_WALLY_9TH_TYPE2",
+              "NUI_NASOD_ELITE_GUARD",
+              "GetHardLevel",
+              "NUI_NASOD_ELITE_SHERIFF",
+              "NPC_UNIT_ID",
+              "PushCreateNPCReq_Lua",
+              "pParticle3",
+              "pParticle2",
+              "SetBlackHolePosition",
+              "y",
+              "GetLandPosition_LUA",
+              "SetLandPosition",
+              "pParticle1",
+              "D3DXVECTOR2",
+              "SummonLightVertical",
+              "GameUnitCreateSequence_LUA",
+              "pMajorParticle",
+              "GetMajorParticle",
+              "bonePos",
+              "Dummy01",
+              "GetBonePos_LUA",
+              "vSummonPos3",
+              "vSummonPos2",
+              "vSummonPos1",
+              "GetPos",
+              "GetRandomPositionDir",
+              "GetLineMap",
+              "ikeyCode",
+              "GetKeyCode"
+            ]
+          },
+          {
+            "name": "ALARM_SYSTEMA_SUMMON_FRAME_MOVE",
+            "instructionsSha256": "4146c0f6166608b6cac85ec0de166ab1fbb5d257fa9d19b32eb4128f698d6bd1",
+            "stringConstants": [
+              "Alarm_System_Laser.ogg",
+              "PlaySound_LUA",
+              "D3DXCOLOR",
+              "SetWorldColor_LUA",
+              "AnimTimer_LUA",
+              "ikeyCode",
+              "GetKeyCode"
+            ]
+          }
+        ]
+      },
+      "status": "OWNER_CONSUMPTION_NOT_VALIDATED_BY_THIS_LIBRARY",
+      "scopes": [
+        "Show/Hide visibility",
+        "world color and glow",
+        "movement and source origin placement",
+        "summon/attack callbacks and FX"
+      ],
+      "runtimeConsumerProvidedHere": false,
+      "sourceMechanismsChanged": false
+    },
+    {
+      "sourceNPC": "NUI_ALARM_SYSTEM_B",
+      "sourceBehaviorEvidence": {
+        "npc": "NUI_ALARM_SYSTEM_B",
+        "sourceNPCContract": {
+          "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-mechanics-v16\\npcs\\NUI_ALARM_SYSTEM_B.json",
+          "sha256": "677a3896c3ec16bd4ad3da54ed5b8904b7baffb0858dd319e98570d6b879cce0"
+        },
+        "sourceMotion": "Motion_Alarm_SystemB.X",
+        "sourceMotionSha256": "93c6dff1857725b593cce347a5d735a532e35b45af13f0101b6cbc15a2446872",
+        "sourceWaitFloorLogical": 71.90535307221116,
+        "states": [
+          {
+            "id": "ALARM_SYSTEMB_START",
+            "animation": "Wait",
+            "duration": 1.0,
+            "sourceAnimSpeed": 1,
+            "loop": false
+          },
+          {
+            "id": "ALARM_SYSTEMB_WAIT",
+            "animation": "Wait",
+            "duration": 1.0,
+            "sourceAnimSpeed": 1,
+            "loop": true
+          },
+          {
+            "id": "ALARM_SYSTEMB_SUMMON",
+            "animation": "Wait",
+            "duration": 1.0,
+            "sourceAnimSpeed": 1,
+            "loop": true
+          },
+          {
+            "id": "ALARM_SYSTEMB_TURN1",
+            "animation": "Walk",
+            "duration": 0.5,
+            "sourceAnimSpeed": 1,
+            "loop": false
+          },
+          {
+            "id": "ALARM_SYSTEMB_TURN2",
+            "animation": "Walk",
+            "duration": 0.5,
+            "sourceAnimSpeed": 1,
+            "loop": false
+          },
+          {
+            "id": "ALARM_SYSTEMB_ATTACK_READY",
+            "animation": "Wait",
+            "duration": 1.0,
+            "sourceAnimSpeed": 1,
+            "loop": false
+          },
+          {
+            "id": "ALARM_SYSTEMB_ATTACK1",
+            "animation": "Walk",
+            "duration": 0.5,
+            "sourceAnimSpeed": 1,
+            "loop": false
+          },
+          {
+            "id": "ALARM_SYSTEMB_ATTACK2",
+            "animation": "Walk",
+            "duration": 0.5,
+            "sourceAnimSpeed": 1,
+            "loop": false
+          },
+          {
+            "id": "ALARM_SYSTEMB_DYING",
+            "animation": "Wait",
+            "duration": 1.0,
+            "sourceAnimSpeed": 1,
+            "loop": false
+          }
+        ],
+        "effectReferences": [],
+        "callbacks": [
+          {
+            "name": "ALARM_SYSTEMB_START_STATE_START",
+            "instructionsSha256": "0b92306925a6211fae26cd1ddeb11006f7e6a98c4dc4c86c1ca06367f9b49cb8",
+            "stringConstants": [
+              "SetDamageEffect_LUA",
+              "ALARM_SYSTEM_R_SUMMON",
+              "ALARM_SYSTEM_B_ATTACK",
+              "pLaser",
+              "ALARM_SYSTEM_G_COMMON",
+              "CreateInstance_LUA",
+              "ikeyCode",
+              "GetKeyCode",
+              "landPos",
+              "GetLandPosition_LUA",
+              "y",
+              "vPos",
+              "Dummy01",
+              "GetBonePos_LUA",
+              "pDamageEffect",
+              "GetDamageEffect"
+            ]
+          },
+          {
+            "name": "ALARM_SYSTEMB_FRAME_MOVE",
+            "instructionsSha256": "bac4768deb16d6e6b71f9b7994bcb239d19abca940fb0f741b77d4212061847f",
+            "stringConstants": [
+              "ClearDamageEffect_LUA",
+              "SetRotateDegree",
+              "SetPos",
+              "vRot",
+              "GetRotateDegree",
+              "pMainMeshPlayer",
+              "GetMainEffect",
+              "IsLiveInstance",
+              "pEffect",
+              "GetDamageEffect_LUA",
+              "vPos",
+              "Dummy01",
+              "GetBonePos_LUA",
+              "pDamageEffect",
+              "GetDamageEffect"
+            ]
+          },
+          {
+            "name": "ALARM_SYSTEMB_SUMMON_STATE_START",
+            "instructionsSha256": "a04dd090a87591d5cd795448795bc58695ddcc9e9a02a6750ea80d0a020f173e",
+            "stringConstants": [
+              "FlushCreateNPCReq",
+              "NUI_WALLY_9TH_TYPE2",
+              "NUI_NASOD_ELITE_GUARD",
+              "GetHardLevel",
+              "NUI_NASOD_ELITE_SHERIFF",
+              "NPC_UNIT_ID",
+              "PushCreateNPCReq_Lua",
+              "pParticle3",
+              "pParticle2",
+              "SetBlackHolePosition",
+              "y",
+              "GetLandPosition_LUA",
+              "SetLandPosition",
+              "pParticle1",
+              "D3DXVECTOR2",
+              "SummonLightVertical",
+              "GameUnitCreateSequence_LUA",
+              "pMajorParticle",
+              "GetMajorParticle",
+              "bonePos",
+              "Dummy01",
+              "GetBonePos_LUA",
+              "vSummonPos3",
+              "vSummonPos2",
+              "vSummonPos1",
+              "GetPos",
+              "GetRandomPositionDir",
+              "GetLineMap",
+              "ikeyCode",
+              "GetKeyCode"
+            ]
+          },
+          {
+            "name": "ALARM_SYSTEMB_SUMMON_FRAME_MOVE",
+            "instructionsSha256": "4146c0f6166608b6cac85ec0de166ab1fbb5d257fa9d19b32eb4128f698d6bd1",
+            "stringConstants": [
+              "Alarm_System_Laser.ogg",
+              "PlaySound_LUA",
+              "D3DXCOLOR",
+              "SetWorldColor_LUA",
+              "AnimTimer_LUA",
+              "ikeyCode",
+              "GetKeyCode"
+            ]
+          }
+        ]
+      },
+      "status": "OWNER_CONSUMPTION_NOT_VALIDATED_BY_THIS_LIBRARY",
+      "scopes": [
+        "Show/Hide visibility",
+        "world color and glow",
+        "movement and source origin placement",
+        "summon/attack callbacks and FX"
+      ],
+      "runtimeConsumerProvidedHere": false,
+      "sourceMechanismsChanged": false
+    },
+    {
+      "sourceNPC": "NUI_ALARM_SYSTEM_C",
+      "sourceBehaviorEvidence": {
+        "npc": "NUI_ALARM_SYSTEM_C",
+        "sourceNPCContract": {
+          "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-mechanics-v16\\npcs\\NUI_ALARM_SYSTEM_C.json",
+          "sha256": "46fb2bbb550275671f8cfd7648dd0b9bca4799f70ed0079730926cc58a6d3d06"
+        },
+        "sourceMotion": "Motion_Alarm_SystemC.X",
+        "sourceMotionSha256": "94a2b85f8da9e5cfaef65785a29f1978fee85f77db63f008c6c347c13bb98013",
+        "sourceWaitFloorLogical": 29.946018355414274,
+        "states": [
+          {
+            "id": "ALARM_SYSTEMC_START",
+            "animation": "Wait",
+            "duration": 1.0,
+            "sourceAnimSpeed": 1,
+            "loop": false
+          },
+          {
+            "id": "ALARM_SYSTEMC_WAIT",
+            "animation": "Wait",
+            "duration": 1.0,
+            "sourceAnimSpeed": 1,
+            "loop": true
+          },
+          {
+            "id": "ALARM_SYSTEMC_SUMMON",
+            "animation": "Wait",
+            "duration": 1.0,
+            "sourceAnimSpeed": 1,
+            "loop": true
+          },
+          {
+            "id": "ALARM_SYSTEMC_TURN1",
+            "animation": "Walk",
+            "duration": 0.5,
+            "sourceAnimSpeed": 1,
+            "loop": false
+          },
+          {
+            "id": "ALARM_SYSTEMC_TURN2",
+            "animation": "Walk",
+            "duration": 0.5,
+            "sourceAnimSpeed": 1,
+            "loop": false
+          },
+          {
+            "id": "ALARM_SYSTEMC_ATTACK_READY",
+            "animation": "Wait",
+            "duration": 1.0,
+            "sourceAnimSpeed": 1,
+            "loop": false
+          },
+          {
+            "id": "ALARM_SYSTEMC_ATTACK1",
+            "animation": "Walk",
+            "duration": 0.5,
+            "sourceAnimSpeed": 1,
+            "loop": false
+          },
+          {
+            "id": "ALARM_SYSTEMC_ATTACK2",
+            "animation": "Walk",
+            "duration": 0.5,
+            "sourceAnimSpeed": 1,
+            "loop": false
+          },
+          {
+            "id": "ALARM_SYSTEMC_DYING",
+            "animation": "Wait",
+            "duration": 1.0,
+            "sourceAnimSpeed": 1,
+            "loop": false
+          }
+        ],
+        "effectReferences": [],
+        "callbacks": [
+          {
+            "name": "ALARM_SYSTEMC_START_STATE_START",
+            "instructionsSha256": "0b92306925a6211fae26cd1ddeb11006f7e6a98c4dc4c86c1ca06367f9b49cb8",
+            "stringConstants": [
+              "SetDamageEffect_LUA",
+              "ALARM_SYSTEM_R_SUMMON",
+              "ALARM_SYSTEM_B_ATTACK",
+              "pLaser",
+              "ALARM_SYSTEM_G_COMMON",
+              "CreateInstance_LUA",
+              "ikeyCode",
+              "GetKeyCode",
+              "landPos",
+              "GetLandPosition_LUA",
+              "y",
+              "vPos",
+              "Dummy01",
+              "GetBonePos_LUA",
+              "pDamageEffect",
+              "GetDamageEffect"
+            ]
+          },
+          {
+            "name": "ALARM_SYSTEMC_FRAME_MOVE",
+            "instructionsSha256": "bac4768deb16d6e6b71f9b7994bcb239d19abca940fb0f741b77d4212061847f",
+            "stringConstants": [
+              "ClearDamageEffect_LUA",
+              "SetRotateDegree",
+              "SetPos",
+              "vRot",
+              "GetRotateDegree",
+              "pMainMeshPlayer",
+              "GetMainEffect",
+              "IsLiveInstance",
+              "pEffect",
+              "GetDamageEffect_LUA",
+              "vPos",
+              "Dummy01",
+              "GetBonePos_LUA",
+              "pDamageEffect",
+              "GetDamageEffect"
+            ]
+          },
+          {
+            "name": "ALARM_SYSTEMC_SUMMON_STATE_START",
+            "instructionsSha256": "d499a8e0424752ae76b7d8232f292ac3ba9874a630181eeef7c0f324b7fd0189",
+            "stringConstants": [
+              "FlushCreateNPCReq",
+              "NUI_WALLY_9TH_TYPE2",
+              "NUI_NASOD_ELITE_GUARD",
+              "GetHardLevel",
+              "NUI_NASOD_ELITE_SHERIFF",
+              "NPC_UNIT_ID",
+              "PushCreateNPCReq_Lua",
+              "pParticle3",
+              "pParticle2",
+              "SetBlackHolePosition",
+              "y",
+              "GetLandPosition_LUA",
+              "SetLandPosition",
+              "pParticle1",
+              "D3DXVECTOR2",
+              "SummonLightVertical",
+              "GameUnitCreateSequence_LUA",
+              "pMajorParticle",
+              "GetMajorParticle",
+              "bonePos",
+              "Dummy01",
+              "GetBonePos_LUA",
+              "vSummonPos3",
+              "vSummonPos2",
+              "vSummonPos1",
+              "GetPos",
+              "GetRandomPositionDir",
+              "GetLineMap",
+              "ikeyCode",
+              "GetKeyCode"
+            ]
+          },
+          {
+            "name": "ALARM_SYSTEMC_SUMMON_FRAME_MOVE",
+            "instructionsSha256": "4146c0f6166608b6cac85ec0de166ab1fbb5d257fa9d19b32eb4128f698d6bd1",
+            "stringConstants": [
+              "Alarm_System_Laser.ogg",
+              "PlaySound_LUA",
+              "D3DXCOLOR",
+              "SetWorldColor_LUA",
+              "AnimTimer_LUA",
+              "ikeyCode",
+              "GetKeyCode"
+            ]
+          }
+        ]
+      },
+      "status": "OWNER_CONSUMPTION_NOT_VALIDATED_BY_THIS_LIBRARY",
+      "scopes": [
+        "Show/Hide visibility",
+        "world color and glow",
+        "movement and source origin placement",
+        "summon/attack callbacks and FX"
+      ],
+      "runtimeConsumerProvidedHere": false,
+      "sourceMechanismsChanged": false
+    },
+    {
+      "sourceNPC": "NUI_ALARM_SYSTEM_C_MOVE",
+      "sourceBehaviorEvidence": {
+        "npc": "NUI_ALARM_SYSTEM_C_MOVE",
+        "sourceNPCContract": {
+          "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-mechanics-v16\\npcs\\NUI_ALARM_SYSTEM_C_MOVE.json",
+          "sha256": "bc456f3071036b606d2a22d1cb8b066c95de59eb1fadd7d22ee35e941c801f7e"
+        },
+        "sourceMotion": "Motion_Alarm_SystemC.X",
+        "sourceMotionSha256": "94a2b85f8da9e5cfaef65785a29f1978fee85f77db63f008c6c347c13bb98013",
+        "sourceWaitFloorLogical": 29.946018355414274,
+        "states": [
+          {
+            "id": "ALARM_SYSTEMC_MOVE_START",
+            "animation": "Wait",
+            "duration": 1.0,
+            "sourceAnimSpeed": 1,
+            "loop": false
+          },
+          {
+            "id": "ALARM_SYSTEMC_MOVE_WAIT",
+            "animation": "Wait",
+            "duration": 1.0,
+            "sourceAnimSpeed": 1,
+            "loop": false
+          },
+          {
+            "id": "ALARM_SYSTEMC_MOVE_SUMMON",
+            "animation": "Wait",
+            "duration": 1.0,
+            "sourceAnimSpeed": 1,
+            "loop": true
+          },
+          {
+            "id": "ALARM_SYSTEMC_MOVE_TURN1",
+            "animation": "Walk",
+            "duration": 0.5,
+            "sourceAnimSpeed": 1,
+            "loop": false
+          },
+          {
+            "id": "ALARM_SYSTEMC_MOVE_TURN2",
+            "animation": "Walk",
+            "duration": 0.5,
+            "sourceAnimSpeed": 1,
+            "loop": false
+          },
+          {
+            "id": "ALARM_SYSTEMC_MOVE_ATTACK_READY",
+            "animation": "Wait",
+            "duration": 1.0,
+            "sourceAnimSpeed": 1,
+            "loop": false
+          },
+          {
+            "id": "ALARM_SYSTEMC_MOVE_ATTACK1",
+            "animation": "Walk",
+            "duration": 0.5,
+            "sourceAnimSpeed": 1,
+            "loop": false
+          },
+          {
+            "id": "ALARM_SYSTEMC_MOVE_ATTACK2",
+            "animation": "Walk",
+            "duration": 0.5,
+            "sourceAnimSpeed": 1,
+            "loop": false
+          },
+          {
+            "id": "ALARM_SYSTEMC_MOVE_DYING",
+            "animation": "Wait",
+            "duration": 1.0,
+            "sourceAnimSpeed": 1,
+            "loop": false
+          }
+        ],
+        "effectReferences": [],
+        "callbacks": [
+          {
+            "name": "ALARM_SYSTEMC_MOVE_START_STATE_START",
+            "instructionsSha256": "ac81a259257a5477a721c2bb3846278115ad694824a5ea8f825cd604df533f9a",
+            "stringConstants": [
+              "SetDamageEffect_LUA",
+              "ALARM_SYSTEM_R_SUMMON",
+              "ALARM_SYSTEM_B_ATTACK",
+              "pLaser",
+              "ALARM_SYSTEM_G_COMMON",
+              "CreateInstance_LUA",
+              "ikeyCode",
+              "GetKeyCode",
+              "y",
+              "landPos",
+              "GetLandPosition_LUA",
+              "vPos",
+              "Dummy01",
+              "GetBonePos_LUA",
+              "pDamageEffect",
+              "GetDamageEffect"
+            ]
+          },
+          {
+            "name": "ALARM_SYSTEMC_MOVE_FRAME_MOVE",
+            "instructionsSha256": "bac4768deb16d6e6b71f9b7994bcb239d19abca940fb0f741b77d4212061847f",
+            "stringConstants": [
+              "ClearDamageEffect_LUA",
+              "SetRotateDegree",
+              "SetPos",
+              "vRot",
+              "GetRotateDegree",
+              "pMainMeshPlayer",
+              "GetMainEffect",
+              "IsLiveInstance",
+              "pEffect",
+              "GetDamageEffect_LUA",
+              "vPos",
+              "Dummy01",
+              "GetBonePos_LUA",
+              "pDamageEffect",
+              "GetDamageEffect"
+            ]
+          },
+          {
+            "name": "ALARM_SYSTEMC_MOVE_SUMMON_STATE_START",
+            "instructionsSha256": "a04dd090a87591d5cd795448795bc58695ddcc9e9a02a6750ea80d0a020f173e",
+            "stringConstants": [
+              "FlushCreateNPCReq",
+              "NUI_WALLY_9TH_TYPE2",
+              "NUI_NASOD_ELITE_GUARD",
+              "GetHardLevel",
+              "NUI_NASOD_ELITE_SHERIFF",
+              "NPC_UNIT_ID",
+              "PushCreateNPCReq_Lua",
+              "pParticle3",
+              "pParticle2",
+              "SetBlackHolePosition",
+              "y",
+              "GetLandPosition_LUA",
+              "SetLandPosition",
+              "pParticle1",
+              "D3DXVECTOR2",
+              "SummonLightVertical",
+              "GameUnitCreateSequence_LUA",
+              "pMajorParticle",
+              "GetMajorParticle",
+              "bonePos",
+              "Dummy01",
+              "GetBonePos_LUA",
+              "vSummonPos3",
+              "vSummonPos2",
+              "vSummonPos1",
+              "GetPos",
+              "GetRandomPositionDir",
+              "GetLineMap",
+              "ikeyCode",
+              "GetKeyCode"
+            ]
+          },
+          {
+            "name": "ALARM_SYSTEMC_MOVE_SUMMON_FRAME_MOVE",
+            "instructionsSha256": "4146c0f6166608b6cac85ec0de166ab1fbb5d257fa9d19b32eb4128f698d6bd1",
+            "stringConstants": [
+              "Alarm_System_Laser.ogg",
+              "PlaySound_LUA",
+              "D3DXCOLOR",
+              "SetWorldColor_LUA",
+              "AnimTimer_LUA",
+              "ikeyCode",
+              "GetKeyCode"
+            ]
+          }
+        ]
+      },
+      "status": "OWNER_CONSUMPTION_NOT_VALIDATED_BY_THIS_LIBRARY",
+      "scopes": [
+        "Show/Hide visibility",
+        "world color and glow",
+        "movement and source origin placement",
+        "summon/attack callbacks and FX"
+      ],
+      "runtimeConsumerProvidedHere": false,
+      "sourceMechanismsChanged": false
+    }
+  ],
+  "boundary": "This package binds approved body pixels and clocks only. Source table presence does not prove any original owner/visibility/glow/FX consumer. Existing Core owners are not replaced or approved by this package.",
+  "actualUnityExecuted": false,
+  "runtimeAdmitted": false
+}

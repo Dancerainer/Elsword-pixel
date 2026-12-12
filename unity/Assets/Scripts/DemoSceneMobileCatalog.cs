@@ -172,7 +172,7 @@ namespace ElswordPixel {
             TrimMobileArt(false);
         }
         void OnEnable(){if(StreamMobileArt)Application.lowMemory+=OnMobileLowMemory;}
-        void OnDisable(){if(StreamMobileArt){Application.lowMemory-=OnMobileLowMemory;ResetMonsterStream();}}
+        void OnDisable(){CancelReleaseUpdateCheck();if(StreamMobileArt){Application.lowMemory-=OnMobileLowMemory;ResetMonsterStream();}}
         void OnMobileLowMemory(){
             heroWarmGeneration++;
             ResetMonsterStream();

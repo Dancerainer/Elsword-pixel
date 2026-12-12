@@ -22,6 +22,13 @@ namespace ElswordPixel {
         static bool NativeSkillFrameVisible(AnimationData clip,float age,bool repeat){
             return age>=0&&(clip.loop||repeat||age<clip.duration);
         }
+        // These clips spawn on contact. Skip transparent lead frames, then
+        // ease back onto the original clock without advancing the last frame.
+        static float ContactInkAge(float age,int frames){
+            if(age<0)return age;
+            float weight=Mathf.Clamp01(1-age*6);
+            return age+frames*(1f/60)*weight*weight;
+        }
         static readonly float[] giganticWaveTimes={3.166f,3.633f,4.033f,4.199f,4.533f};
         static readonly float[] giganticFinalTimes={5.633f,5.866f,6.233f,6.733f,6.399f};
         static readonly float[] unlimitedVisualTimes={.001f,.401f,.651f,.951f,1.251f};
@@ -58,9 +65,20 @@ namespace ElswordPixel {
 13.687054f,13.687054f,13.687054f,13.687054f,13.687054f,13.687054f,13.687054f,13.687054f,13.687054f,13.687054f,13.687054f,13.687054f,13.687054f,13.687054f,13.687054f,
 13.687054f,13.687054f,13.687054f,13.687054f,13.687054f,13.687054f,13.687054f,13.687054f,13.687054f,13.687054f,13.687054f,13.687054f,13.687054f,13.687054f,13.687054f
         };
+        static readonly int SkillMainTexture=Shader.PropertyToID("_MainTex");
+        MaterialPropertyBlock skillTextureProperties;
+        void BindSkillSpriteTexture(SpriteRenderer renderer){
+            var sprite=renderer.sprite;
+            if(!sprite)return;
+            if(skillTextureProperties==null)skillTextureProperties=new MaterialPropertyBlock();
+            renderer.GetPropertyBlock(skillTextureProperties);
+            if(skillTextureProperties.GetTexture(SkillMainTexture)==sprite.texture)return;
+            skillTextureProperties.SetTexture(SkillMainTexture,sprite.texture);
+            renderer.SetPropertyBlock(skillTextureProperties);
+        }
         void PrepareSkillEffectView(EffectView view){
             if(view.activeSkillParts==null)return;
-            foreach(var child in view.activeSkillParts)child.enabled=false;
+            foreach(var child in view.activeSkillParts){child.enabled=false;if(doubleOriginalMaterials.TryGetValue(child,out var original)&&child.sharedMaterial!=original){child.sharedMaterial=original;child.SetPropertyBlock(null);}}
             view.activeSkillParts.Clear();
         }
         SpriteRenderer SkillComponent(EffectView view,int slot){
@@ -82,6 +100,7 @@ namespace ElswordPixel {
         void DrawNativeSkillFrame(SpriteRenderer sprite,Library lib,AnimationData clip,float age,Vector2 origin,int facing,int order,bool repeat,float angle,float sourceScaleX,float sourceScaleY){
             if((repeat||clip.loop)&&clip.duration>0)age=Mathf.Repeat(age,clip.duration);
             sprite.sprite=lib.frames.At("play",Mathf.FloorToInt(age*clip.fps),out _);
+            BindSkillSpriteTexture(sprite);
             sprite.flipX=facing<0;sprite.color=Color.white;sprite.sortingOrder=order;sprite.enabled=true;
             float scale=lib.data.logicalScale>0?lib.data.logicalScale:1,sx=scale*sourceScaleX,sy=scale*sourceScaleY;Vector2 offset=SpriteOffset(sprite);offset=RotateSkillOffset(new Vector2(offset.x*sx,offset.y*sy),angle);
             sprite.transform.localScale=new Vector3(sx,sy,1);sprite.transform.localRotation=Quaternion.Euler(0,0,angle);sprite.transform.localPosition=new Vector3(origin.x+offset.x,origin.y+offset.y,0);
@@ -95,6 +114,7 @@ namespace ElswordPixel {
         bool NativeBurst(EffectView view,int first,string id,float age,int count,float spacing,Vector2 origin,int facing,int order=44){bool available=false;for(int i=0;i<count;i++)available|=NativePart(view,first+i,id,age-i*spacing,origin,facing,order);return available;}
         void MinorPart(EffectView view,int slot,Sprite sprite,Vector2 world,Vector2 scale,Color color,int facing=1,float angle=0,int order=44){
             var r=SkillComponent(view,slot);r.sprite=sprite;r.flipX=facing<0;r.color=color;r.sortingOrder=order;r.enabled=sprite;
+            BindSkillSpriteTexture(r);
             r.transform.localScale=new Vector3(scale.x,scale.y,1);r.transform.localRotation=Quaternion.Euler(0,0,angle);Vector2 p=world-(Vector2)view.root.transform.localPosition;r.transform.localPosition=new Vector3(p.x,p.y,0);
         }
         bool PaintedFallback(EffectView view,string id,Effect e,Vector2 origin,int first,int count,bool loop=false){
@@ -105,6 +125,7 @@ namespace ElswordPixel {
         Vector2 SkillEffectOrigin(Effect e){return e.followPlayer?RenderPlayerPosition+new Vector2(game.player.facing*e.offsetX,e.offsetY):new Vector2(e.x,e.y);}
         Vector2 SourceTorso(Effect e,float oldX,float oldY){int facing=e.followPlayer?game.player.facing:e.facing;return SkillEffectOrigin(e)+new Vector2(-facing*oldX,32-oldY);}
         bool RenderSkillEffect(EffectView v,Effect e){
+            if(RenderBladeMasterEffect(v,e))return true;
             string id=e.type;int face=e.followPlayer?game.player.facing:e.facing;float age=RenderedEffectAge(e),t=Mathf.Clamp01(age/Mathf.Max(.001f,e.lifetime));Vector2 p=SkillEffectOrigin(e),ground=new Vector2(p.x,e.visualGroundY);
             // Recognized skills own all fallbacks, so they never fall through
             // to the former shared orange-slash branch in RenderEffects.
@@ -118,7 +139,9 @@ namespace ElswordPixel {
                         float pulse=.65f+.3f*Mathf.Sin(age*(age>=1?30:14));
                         SkillInkPart(v,0,id,0,charge,face,Vector2.one*(age>=1?.34f:.24f),InkAlpha(pulse));return true;
                     }
-                    if(!NativeBurst(v,0,id,age,3,1/80f,SourceTorso(e,28,36),face)&&!PaintedFallback(v,id,e,p,1,5))MinorPart(v,0,hit,p,new Vector2(.65f,.35f),C(0xffefbd,1-t),face);return true;
+                    bool cut=false;
+                    for(int i=0;i<3;i++)cut|=NativePart(v,i,id,ContactInkAge(age-i/80f,3),SourceTorso(e,28,36),face);
+                    if(!cut&&!PaintedFallback(v,id,e,p,1,5))MinorPart(v,0,hit,p,new Vector2(.65f,.35f),C(0xffefbd,1-t),face);return true;
                 case "flame-geyser":case "triple-geyser":
                     v.sprite.enabled=false;bool flame=NativePart(v,0,"flame-geyser",age,ground,face,18),column=NativeBurst(v,1,"flame-column",age,3,.01f,ground,face,43);
                     // P02 is the beam/glow, not the visible fire column. The
@@ -187,13 +210,18 @@ namespace ElswordPixel {
                             // envelope without frame-to-frame random jitter.
                             float sourceY=Mathf.Lerp(-60,80,Mathf.Repeat((emitted-i)*.61803399f,1));
                             spin|=NativePart(v,i+1,"windmill-spin",age<i/30f?-1:particleAge,RenderPlayerPosition+Vector2.up*(32+sourceY*.28f),face);}
-                        if(!spin&&!PaintedFallback(v,id,e,RenderPlayerPosition+Vector2.up*30,2,3,true))MinorPart(v,1,ring,RenderPlayerPosition+Vector2.up*27,new Vector2(.85f,.3f),C(0xffdfa6,.65f),face);}
+                        if(spin){
+                            MinorPart(v,25,windEdges[(int)(age*32)%12],RenderPlayerPosition+Vector2.up*26,
+                                new Vector2(1.08f,.9f),InkAlpha(.9f),face,0,43);
+                        }else if(!PaintedFallback(v,id,e,RenderPlayerPosition+Vector2.up*30,2,3,true))MinorPart(v,1,ring,RenderPlayerPosition+Vector2.up*27,new Vector2(.85f,.3f),C(0xffdfa6,.65f),face);}
                     else MinorPart(v,1,dust,RenderPlayerPosition+Vector2.up*3,new Vector2(.8f,.2f),C(0xe2d8bf,1-t),face,0,18);return true;
                 case "unlimited-blade":
                     v.sprite.enabled=false;if(e.phase==0){if(!libraries.ContainsKey("nativefx-unlimited-blade"))MinorPart(v,0,hit,p,new Vector2(.4f,.6f),C(0xffedc1,1-t),face);}
                     else if(!NativePart(v,0,"unlimited-fire",age,new Vector2(p.x-face*32,p.y-65),face,43)){bool finisher=NativePart(v,0,"unlimited-finish",age,p,face),fire=NativeBurst(v,1,"flame-column",age,3,.01f,new Vector2(p.x-face*32,p.y-65),face,43);if(!finisher&&!fire)MinorPart(v,0,hit,p,new Vector2(.8f,1.6f),C(0xffb96b,1-t),face);}return true;
                 case "assault-slash":
-                    v.sprite.enabled=false;if(!NativeBurst(v,0,id,age,3,.03f,SourceTorso(e,30,27),face,42))MinorPart(v,0,dust,p-new Vector2(face*30,0),new Vector2(1.3f,.12f),C(0xf7e9ce,1-t),face);return true;
+                    v.sprite.enabled=false;
+                    if(!NativeBurst(v,0,id,age,3,.03f,SourceTorso(e,30,27),face,42))MinorPart(v,0,dust,p-new Vector2(face*30,0),new Vector2(1.3f,.12f),C(0xf7e9ce,1-t),face);
+                    DrawThrustEdge(v,age,face);return true;
                 case "mortal-blow":
                     v.sprite.enabled=false;if(e.phase==0){if(!NativePart(v,0,id,age,ground,face,42))MinorPart(v,0,dust,ground+Vector2.up*8,new Vector2(.6f,.8f),C(0xb6a492,1-t),face);}
                     else SkillInkPart(v,0,id,t<.25f?0:t<.67f?1:0,ground,face,new Vector2(.28f,.18f),
@@ -247,7 +275,7 @@ namespace ElswordPixel {
         }
         bool RenderedWeapon(out Vector2 hand,out float localAngle){
             hand=RenderPlayerPosition+new Vector2(game.player.facing*12,32);localAngle=0;
-            if(!libraries.TryGetValue(catalog.hero.id,out var lib)||!lib.clips.TryGetValue(game.player.clip,out var clip)||clip.frames==null||clip.frames.Length==0)return false;
+            if(!libraries.TryGetValue(ActiveHeroArt.id,out var lib)||!lib.clips.TryGetValue(game.player.clip,out var clip)||clip.frames==null||clip.frames.Length==0)return false;
             float clock=clip.loop&&clip.duration>0?Mathf.Repeat(RenderPlayerClock,clip.duration):RenderPlayerClock;
             int index=clip==heroDrawClip?heroDrawFrame:Mathf.Clamp(Mathf.FloorToInt(clock*clip.fps),0,clip.frames.Length-1);
             var g=clip.frames[index].attackGeometry;
@@ -327,7 +355,7 @@ namespace ElswordPixel {
             if(renderer.sharedMaterial!=material)renderer.sharedMaterial=material;
             if(doubleSpriteProperties==null)doubleSpriteProperties=new MaterialPropertyBlock();renderer.GetPropertyBlock(doubleSpriteProperties);doubleSpriteProperties.SetTexture("_MainTex",renderer.sprite.texture);renderer.SetPropertyBlock(doubleSpriteProperties);return true;
         }
-        void DisposeDoubleEffects(){foreach(var material in doubleMaterials.Values)if(material)Destroy(material);doubleMaterials.Clear();doubleOriginalMaterials.Clear();}
+        void DisposeDoubleEffects(){foreach(var material in doubleMaterials.Values)if(material)Destroy(material);doubleMaterials.Clear();foreach(var material in bmSourceMaterials.Values)if(material)Destroy(material);bmSourceMaterials.Clear();doubleOriginalMaterials.Clear();}
         static float DoubleFireDistance(float seconds){float t=Mathf.Clamp(seconds,0,.35f);return t<=.01f?0:t<=.2f?1000*(t-.01f)*(t-.01f)/.19f:190+2000*(t-.2f);}
         static Vector2 DoubleFireTravel(float seconds,int face){float distance=DoubleFireDistance(seconds)*.28f;return new Vector2(face*distance*.7094065f,-distance*.4967318f);}
         static float DoubleSample(int seed,int salt){return Mathf.Repeat((seed+1)*.61803399f+salt*.41421356f,1);}

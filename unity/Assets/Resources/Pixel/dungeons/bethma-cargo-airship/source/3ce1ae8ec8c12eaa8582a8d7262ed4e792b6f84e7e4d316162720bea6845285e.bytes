@@ -1,0 +1,2918 @@
+{
+  "sourceRules": {
+    "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-cargo-rebase-v21\\data-r4\\rules.json",
+    "sha256": "b2a3dd831d9cdbffd1cac400400af1cdf573a146c250a6007df6618c2018f20e"
+  },
+  "rows": [
+    {
+      "npc": "NUI_BEE_NASOD",
+      "kind": "bee-nasod",
+      "state": "BEE_NASOD_START",
+      "sourceAnimation": "Start",
+      "compiledClip": "source-start",
+      "displayClip": "source-start",
+      "sourceStateDuration": 0.7666666666666667,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 0.7666666666666667,
+      "displayLoop": false,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-cargo-bee-art-v21\\bee-nasod\\library-r1\\animations.json",
+        "sha256": "f464f54625939b4c90f2d62cdc556640456f397dfa9c2bd2389b8e511fd95b35"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_BEE_NASOD",
+      "kind": "bee-nasod",
+      "state": "BEE_NASOD_WAIT",
+      "sourceAnimation": "Wait",
+      "compiledClip": "idle",
+      "displayClip": "idle",
+      "sourceStateDuration": 0.4666666666666667,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 0.4666666666666667,
+      "displayLoop": true,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-cargo-bee-art-v21\\bee-nasod\\library-r1\\animations.json",
+        "sha256": "f464f54625939b4c90f2d62cdc556640456f397dfa9c2bd2389b8e511fd95b35"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_BEE_NASOD",
+      "kind": "bee-nasod",
+      "state": "BEE_NASOD_WALK",
+      "sourceAnimation": "Walk",
+      "compiledClip": "walk",
+      "displayClip": "walk",
+      "sourceStateDuration": 0.5,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 0.5,
+      "displayLoop": true,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-cargo-bee-art-v21\\bee-nasod\\library-r1\\animations.json",
+        "sha256": "f464f54625939b4c90f2d62cdc556640456f397dfa9c2bd2389b8e511fd95b35"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_BEE_NASOD",
+      "kind": "bee-nasod",
+      "state": "BEE_NASOD_ATTACK_A_READY",
+      "sourceAnimation": "AttackA_Ready",
+      "compiledClip": "attack-a-ready",
+      "displayClip": "attack-a-ready",
+      "sourceStateDuration": 2.033333333333333,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 2.033333333333333,
+      "displayLoop": false,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-cargo-bee-art-v21\\bee-nasod\\library-r1\\animations.json",
+        "sha256": "f464f54625939b4c90f2d62cdc556640456f397dfa9c2bd2389b8e511fd95b35"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_BEE_NASOD",
+      "kind": "bee-nasod",
+      "state": "BEE_NASOD_ATTACK_A",
+      "sourceAnimation": "AttackA_Fire",
+      "compiledClip": "attack-a",
+      "displayClip": "attack-a",
+      "sourceStateDuration": 0.7333333333333333,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 0.7333333333333333,
+      "displayLoop": false,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-cargo-bee-art-v21\\bee-nasod\\library-r1\\animations.json",
+        "sha256": "f464f54625939b4c90f2d62cdc556640456f397dfa9c2bd2389b8e511fd95b35"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_BEE_NASOD",
+      "kind": "bee-nasod",
+      "state": "BEE_NASOD_JUMP_UP",
+      "sourceAnimation": "JumpUp",
+      "compiledClip": "jump",
+      "displayClip": "jump",
+      "sourceStateDuration": 0.5,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 0.5,
+      "displayLoop": true,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-cargo-bee-art-v21\\bee-nasod\\library-r1\\animations.json",
+        "sha256": "f464f54625939b4c90f2d62cdc556640456f397dfa9c2bd2389b8e511fd95b35"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_BEE_NASOD",
+      "kind": "bee-nasod",
+      "state": "BEE_NASOD_JUMP_DOWN",
+      "sourceAnimation": "JumpDown",
+      "compiledClip": "jump-down",
+      "displayClip": "jump-down",
+      "sourceStateDuration": 0.5,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 0.5,
+      "displayLoop": true,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-cargo-bee-art-v21\\bee-nasod\\library-r1\\animations.json",
+        "sha256": "f464f54625939b4c90f2d62cdc556640456f397dfa9c2bd2389b8e511fd95b35"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_BEE_NASOD",
+      "kind": "bee-nasod",
+      "state": "BEE_NASOD_JUMP_UP_DIR",
+      "sourceAnimation": "JumpUp",
+      "compiledClip": "jump",
+      "displayClip": "jump",
+      "sourceStateDuration": 0.5,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 0.5,
+      "displayLoop": true,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-cargo-bee-art-v21\\bee-nasod\\library-r1\\animations.json",
+        "sha256": "f464f54625939b4c90f2d62cdc556640456f397dfa9c2bd2389b8e511fd95b35"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_BEE_NASOD",
+      "kind": "bee-nasod",
+      "state": "BEE_NASOD_JUMP_DOWN_DIR",
+      "sourceAnimation": "JumpDown",
+      "compiledClip": "jump-down",
+      "displayClip": "jump-down",
+      "sourceStateDuration": 0.5,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 0.5,
+      "displayLoop": true,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-cargo-bee-art-v21\\bee-nasod\\library-r1\\animations.json",
+        "sha256": "f464f54625939b4c90f2d62cdc556640456f397dfa9c2bd2389b8e511fd95b35"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_BEE_NASOD",
+      "kind": "bee-nasod",
+      "state": "BEE_NASOD_JUMP_LANDING",
+      "sourceAnimation": "Wait",
+      "compiledClip": "idle",
+      "displayClip": "idle-land",
+      "sourceStateDuration": 0.4666666666666667,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 0.4666666666666667,
+      "displayLoop": false,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-cargo-bee-art-v21\\bee-nasod\\library-r1\\animations.json",
+        "sha256": "f464f54625939b4c90f2d62cdc556640456f397dfa9c2bd2389b8e511fd95b35"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_BEE_NASOD",
+      "kind": "bee-nasod",
+      "state": "BEE_NASOD_DAMAGE",
+      "sourceAnimation": "Damage",
+      "compiledClip": "hurt",
+      "displayClip": "hurt",
+      "sourceStateDuration": 1.0,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 1.0,
+      "displayLoop": false,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-cargo-bee-art-v21\\bee-nasod\\library-r1\\animations.json",
+        "sha256": "f464f54625939b4c90f2d62cdc556640456f397dfa9c2bd2389b8e511fd95b35"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_BEE_NASOD",
+      "kind": "bee-nasod",
+      "state": "BEE_NASOD_DAMAGE_DOWN",
+      "sourceAnimation": "DamageDown",
+      "compiledClip": "source-damage-down",
+      "displayClip": "source-damage-down",
+      "sourceStateDuration": 1.5666666666666667,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 1.5666666666666667,
+      "displayLoop": false,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-cargo-bee-art-v21\\bee-nasod\\library-r1\\animations.json",
+        "sha256": "f464f54625939b4c90f2d62cdc556640456f397dfa9c2bd2389b8e511fd95b35"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_BEE_NASOD",
+      "kind": "bee-nasod",
+      "state": "BEE_NASOD_DAMAGE_FLY_FRONT",
+      "sourceAnimation": "DamageAirFlyFront",
+      "compiledClip": "launch-front",
+      "displayClip": "launch-front",
+      "sourceStateDuration": 0.5,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 0.5,
+      "displayLoop": false,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-cargo-bee-art-v21\\bee-nasod\\library-r1\\animations.json",
+        "sha256": "f464f54625939b4c90f2d62cdc556640456f397dfa9c2bd2389b8e511fd95b35"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_BEE_NASOD",
+      "kind": "bee-nasod",
+      "state": "BEE_NASOD_DAMAGE_FLY_BACK",
+      "sourceAnimation": "DamageAirFlyBack",
+      "compiledClip": "launch-back",
+      "displayClip": "launch-back",
+      "sourceStateDuration": 0.5,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 0.5,
+      "displayLoop": false,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-cargo-bee-art-v21\\bee-nasod\\library-r1\\animations.json",
+        "sha256": "f464f54625939b4c90f2d62cdc556640456f397dfa9c2bd2389b8e511fd95b35"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_BEE_NASOD",
+      "kind": "bee-nasod",
+      "state": "BEE_NASOD_DAMAGE_FLY_BACK_DOWN",
+      "sourceAnimation": "DamageAirDownLanding",
+      "compiledClip": "air-landing",
+      "displayClip": "air-landing",
+      "sourceStateDuration": 1.0,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 1.0,
+      "displayLoop": false,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-cargo-bee-art-v21\\bee-nasod\\library-r1\\animations.json",
+        "sha256": "f464f54625939b4c90f2d62cdc556640456f397dfa9c2bd2389b8e511fd95b35"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_BEE_NASOD",
+      "kind": "bee-nasod",
+      "state": "BEE_NASOD_DAMAGE_AIR",
+      "sourceAnimation": "Damage",
+      "compiledClip": "hurt",
+      "displayClip": "hurt",
+      "sourceStateDuration": 1.0,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 1.0,
+      "displayLoop": false,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-cargo-bee-art-v21\\bee-nasod\\library-r1\\animations.json",
+        "sha256": "f464f54625939b4c90f2d62cdc556640456f397dfa9c2bd2389b8e511fd95b35"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_BEE_NASOD",
+      "kind": "bee-nasod",
+      "state": "BEE_NASOD_DAMAGE_AIR_DOWN",
+      "sourceAnimation": "DamageDown",
+      "compiledClip": "source-damage-down",
+      "displayClip": "source-damage-down",
+      "sourceStateDuration": 1.5666666666666667,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 1.5666666666666667,
+      "displayLoop": false,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-cargo-bee-art-v21\\bee-nasod\\library-r1\\animations.json",
+        "sha256": "f464f54625939b4c90f2d62cdc556640456f397dfa9c2bd2389b8e511fd95b35"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_BEE_NASOD",
+      "kind": "bee-nasod",
+      "state": "BEE_NASOD_DAMAGE_AIR_UP",
+      "sourceAnimation": "DamageAirUp",
+      "compiledClip": "air-up",
+      "displayClip": "air-up",
+      "sourceStateDuration": 0.5,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 0.5,
+      "displayLoop": false,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-cargo-bee-art-v21\\bee-nasod\\library-r1\\animations.json",
+        "sha256": "f464f54625939b4c90f2d62cdc556640456f397dfa9c2bd2389b8e511fd95b35"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_BEE_NASOD",
+      "kind": "bee-nasod",
+      "state": "BEE_NASOD_DAMAGE_AIR_FALL",
+      "sourceAnimation": "DamageAirFall",
+      "compiledClip": "fall",
+      "displayClip": "fall",
+      "sourceStateDuration": 0.5,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 0.5,
+      "displayLoop": false,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-cargo-bee-art-v21\\bee-nasod\\library-r1\\animations.json",
+        "sha256": "f464f54625939b4c90f2d62cdc556640456f397dfa9c2bd2389b8e511fd95b35"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_BEE_NASOD",
+      "kind": "bee-nasod",
+      "state": "BEE_NASOD_DAMAGE_AIR_DOWN_LANDING",
+      "sourceAnimation": "DamageAirDownLanding",
+      "compiledClip": "air-landing",
+      "displayClip": "air-landing",
+      "sourceStateDuration": 1.0,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 1.0,
+      "displayLoop": false,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-cargo-bee-art-v21\\bee-nasod\\library-r1\\animations.json",
+        "sha256": "f464f54625939b4c90f2d62cdc556640456f397dfa9c2bd2389b8e511fd95b35"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_BEE_NASOD",
+      "kind": "bee-nasod",
+      "state": "BEE_NASOD_DAMAGE_STAND_UP",
+      "sourceAnimation": "DamageStandUp",
+      "compiledClip": "source-damage-stand-up",
+      "displayClip": "source-damage-stand-up",
+      "sourceStateDuration": 0.9333333333333333,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 0.9333333333333333,
+      "displayLoop": false,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-cargo-bee-art-v21\\bee-nasod\\library-r1\\animations.json",
+        "sha256": "f464f54625939b4c90f2d62cdc556640456f397dfa9c2bd2389b8e511fd95b35"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_BEE_NASOD",
+      "kind": "bee-nasod",
+      "state": "BEE_NASOD_DYING_LAND",
+      "sourceAnimation": "DamageDown",
+      "compiledClip": "source-damage-down",
+      "displayClip": "source-damage-down",
+      "sourceStateDuration": 1.5666666666666667,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 1.5666666666666667,
+      "displayLoop": false,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-cargo-bee-art-v21\\bee-nasod\\library-r1\\animations.json",
+        "sha256": "f464f54625939b4c90f2d62cdc556640456f397dfa9c2bd2389b8e511fd95b35"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_BEE_NASOD",
+      "kind": "bee-nasod",
+      "state": "BEE_NASOD_DYING_SKY",
+      "sourceAnimation": "DamageAirDownLanding",
+      "compiledClip": "air-landing",
+      "displayClip": "air-landing",
+      "sourceStateDuration": 1.0,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 1.0,
+      "displayLoop": false,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-cargo-bee-art-v21\\bee-nasod\\library-r1\\animations.json",
+        "sha256": "f464f54625939b4c90f2d62cdc556640456f397dfa9c2bd2389b8e511fd95b35"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_BOX_BESMA2",
+      "kind": "box-besma2",
+      "state": "BOX_GRAPPLED",
+      "sourceAnimation": "Wait",
+      "compiledClip": "idle",
+      "displayClip": "idle",
+      "sourceStateDuration": 1.0,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 1.0,
+      "displayLoop": false,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-mine2-art-v20\\source-point-props-v20-r1\\box-besma2\\animations.json",
+        "sha256": "eb4cba97e02945fd6ef2f7bf12891c1fd88847f8a433869623ea48be6d01c413"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_BOX_BESMA2",
+      "kind": "box-besma2",
+      "state": "BOX_THROWN",
+      "sourceAnimation": "Wait",
+      "compiledClip": "idle",
+      "displayClip": "idle",
+      "sourceStateDuration": 1.0,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 1.0,
+      "displayLoop": false,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-mine2-art-v20\\source-point-props-v20-r1\\box-besma2\\animations.json",
+        "sha256": "eb4cba97e02945fd6ef2f7bf12891c1fd88847f8a433869623ea48be6d01c413"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_BOX_BESMA2",
+      "kind": "box-besma2",
+      "state": "BOX_WAIT",
+      "sourceAnimation": "Wait",
+      "compiledClip": "idle",
+      "displayClip": "idle",
+      "sourceStateDuration": 1.0,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 1.0,
+      "displayLoop": false,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-mine2-art-v20\\source-point-props-v20-r1\\box-besma2\\animations.json",
+        "sha256": "eb4cba97e02945fd6ef2f7bf12891c1fd88847f8a433869623ea48be6d01c413"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_BOX_BESMA2",
+      "kind": "box-besma2",
+      "state": "BOX_DAMAGE",
+      "sourceAnimation": "Damage",
+      "compiledClip": "hurt",
+      "displayClip": "hurt",
+      "sourceStateDuration": 0.5666666666666667,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 0.5666666666666667,
+      "displayLoop": false,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-mine2-art-v20\\source-point-props-v20-r1\\box-besma2\\animations.json",
+        "sha256": "eb4cba97e02945fd6ef2f7bf12891c1fd88847f8a433869623ea48be6d01c413"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_BOX_BESMA2",
+      "kind": "box-besma2",
+      "state": "BOX_DYING",
+      "sourceAnimation": "Broken",
+      "compiledClip": "broken",
+      "displayClip": "broken",
+      "sourceStateDuration": 1.8666666666666667,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 1.8666666666666667,
+      "displayLoop": false,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-mine2-art-v20\\source-point-props-v20-r1\\box-besma2\\animations.json",
+        "sha256": "eb4cba97e02945fd6ef2f7bf12891c1fd88847f8a433869623ea48be6d01c413"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_NASOD_HEALER",
+      "kind": "nasod-healer",
+      "state": "NASOD_HEALER_WAIT",
+      "sourceAnimation": "Wait",
+      "compiledClip": "idle",
+      "displayClip": "idle",
+      "sourceStateDuration": 0.7,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 0.7,
+      "displayLoop": true,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-mine2-art-v20\\fat-c-healer-assemblies-v20-r1\\nasod-healer\\animations.json",
+        "sha256": "8078e1356778acb56dcaaad72675cdbfe0c85a294f6f449a63f002c823102983"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_NASOD_HEALER",
+      "kind": "nasod-healer",
+      "state": "NASOD_HEALER_WALK",
+      "sourceAnimation": "Walk",
+      "compiledClip": "walk",
+      "displayClip": "walk",
+      "sourceStateDuration": 0.7,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 0.7,
+      "displayLoop": true,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-mine2-art-v20\\fat-c-healer-assemblies-v20-r1\\nasod-healer\\animations.json",
+        "sha256": "8078e1356778acb56dcaaad72675cdbfe0c85a294f6f449a63f002c823102983"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_NASOD_HEALER",
+      "kind": "nasod-healer",
+      "state": "NASOD_HEALER_HEAL",
+      "sourceAnimation": "Healing",
+      "compiledClip": "source-healing",
+      "displayClip": "source-healing",
+      "sourceStateDuration": 2.433333333333333,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 2.433333333333333,
+      "displayLoop": false,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-mine2-art-v20\\fat-c-healer-assemblies-v20-r1\\nasod-healer\\animations.json",
+        "sha256": "8078e1356778acb56dcaaad72675cdbfe0c85a294f6f449a63f002c823102983"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_NASOD_HEALER",
+      "kind": "nasod-healer",
+      "state": "NASOD_HEALER_JUMP_UP",
+      "sourceAnimation": "JumpLanding",
+      "compiledClip": "jump-landing",
+      "displayClip": "jump-landing",
+      "sourceStateDuration": 1.0333333333333334,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 1.0333333333333334,
+      "displayLoop": true,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-mine2-art-v20\\fat-c-healer-assemblies-v20-r1\\nasod-healer\\animations.json",
+        "sha256": "8078e1356778acb56dcaaad72675cdbfe0c85a294f6f449a63f002c823102983"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_NASOD_HEALER",
+      "kind": "nasod-healer",
+      "state": "NASOD_HEALER_JUMP_DOWN",
+      "sourceAnimation": "JumpLanding",
+      "compiledClip": "jump-landing",
+      "displayClip": "jump-landing",
+      "sourceStateDuration": 1.0333333333333334,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 1.0333333333333334,
+      "displayLoop": true,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-mine2-art-v20\\fat-c-healer-assemblies-v20-r1\\nasod-healer\\animations.json",
+        "sha256": "8078e1356778acb56dcaaad72675cdbfe0c85a294f6f449a63f002c823102983"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_NASOD_HEALER",
+      "kind": "nasod-healer",
+      "state": "NASOD_HEALER_JUMP_UP_DIR",
+      "sourceAnimation": "JumpLanding",
+      "compiledClip": "jump-landing",
+      "displayClip": "jump-landing",
+      "sourceStateDuration": 1.0333333333333334,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 1.0333333333333334,
+      "displayLoop": true,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-mine2-art-v20\\fat-c-healer-assemblies-v20-r1\\nasod-healer\\animations.json",
+        "sha256": "8078e1356778acb56dcaaad72675cdbfe0c85a294f6f449a63f002c823102983"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_NASOD_HEALER",
+      "kind": "nasod-healer",
+      "state": "NASOD_HEALER_JUMP_DOWN_DIR",
+      "sourceAnimation": "JumpLanding",
+      "compiledClip": "jump-landing",
+      "displayClip": "jump-landing",
+      "sourceStateDuration": 1.0333333333333334,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 1.0333333333333334,
+      "displayLoop": true,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-mine2-art-v20\\fat-c-healer-assemblies-v20-r1\\nasod-healer\\animations.json",
+        "sha256": "8078e1356778acb56dcaaad72675cdbfe0c85a294f6f449a63f002c823102983"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_NASOD_HEALER",
+      "kind": "nasod-healer",
+      "state": "NASOD_HEALER_JUMP_LANDING",
+      "sourceAnimation": "Wait",
+      "compiledClip": "idle",
+      "displayClip": "source-wait-once",
+      "sourceStateDuration": 0.7,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 0.7,
+      "displayLoop": false,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-mine2-art-v20\\fat-c-healer-assemblies-v20-r1\\nasod-healer\\animations.json",
+        "sha256": "8078e1356778acb56dcaaad72675cdbfe0c85a294f6f449a63f002c823102983"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_NASOD_HEALER",
+      "kind": "nasod-healer",
+      "state": "NASOD_HEALER_DAMAGE",
+      "sourceAnimation": "Damage",
+      "compiledClip": "hurt",
+      "displayClip": "hurt",
+      "sourceStateDuration": 0.5666666666666667,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 0.5666666666666667,
+      "displayLoop": false,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-mine2-art-v20\\fat-c-healer-assemblies-v20-r1\\nasod-healer\\animations.json",
+        "sha256": "8078e1356778acb56dcaaad72675cdbfe0c85a294f6f449a63f002c823102983"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_NASOD_HEALER",
+      "kind": "nasod-healer",
+      "state": "NASOD_HEALER_DAMAGE_DOWN_FRONT",
+      "sourceAnimation": "DamageDown",
+      "compiledClip": "source-damage-down",
+      "displayClip": "source-damage-down",
+      "sourceStateDuration": 2.2666666666666666,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 2.2666666666666666,
+      "displayLoop": false,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-mine2-art-v20\\fat-c-healer-assemblies-v20-r1\\nasod-healer\\animations.json",
+        "sha256": "8078e1356778acb56dcaaad72675cdbfe0c85a294f6f449a63f002c823102983"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_NASOD_HEALER",
+      "kind": "nasod-healer",
+      "state": "NASOD_HEALER_DAMAGE_DOWN_BACK",
+      "sourceAnimation": "DamageDown",
+      "compiledClip": "source-damage-down",
+      "displayClip": "source-damage-down",
+      "sourceStateDuration": 2.2666666666666666,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 2.2666666666666666,
+      "displayLoop": false,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-mine2-art-v20\\fat-c-healer-assemblies-v20-r1\\nasod-healer\\animations.json",
+        "sha256": "8078e1356778acb56dcaaad72675cdbfe0c85a294f6f449a63f002c823102983"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_NASOD_HEALER",
+      "kind": "nasod-healer",
+      "state": "NASOD_HEALER_DAMAGE_AIR",
+      "sourceAnimation": "Damage",
+      "compiledClip": "hurt",
+      "displayClip": "hurt",
+      "sourceStateDuration": 0.5666666666666667,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 0.5666666666666667,
+      "displayLoop": false,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-mine2-art-v20\\fat-c-healer-assemblies-v20-r1\\nasod-healer\\animations.json",
+        "sha256": "8078e1356778acb56dcaaad72675cdbfe0c85a294f6f449a63f002c823102983"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_NASOD_HEALER",
+      "kind": "nasod-healer",
+      "state": "NASOD_HEALER_DAMAGE_AIR_DOWN",
+      "sourceAnimation": "DamageAirDown",
+      "compiledClip": "air-down",
+      "displayClip": "air-down",
+      "sourceStateDuration": 0.43333333333333335,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 0.43333333333333335,
+      "displayLoop": false,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-mine2-art-v20\\fat-c-healer-assemblies-v20-r1\\nasod-healer\\animations.json",
+        "sha256": "8078e1356778acb56dcaaad72675cdbfe0c85a294f6f449a63f002c823102983"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_NASOD_HEALER",
+      "kind": "nasod-healer",
+      "state": "NASOD_HEALER_DAMAGE_AIR_UP",
+      "sourceAnimation": "DamageAirUp",
+      "compiledClip": "air-up",
+      "displayClip": "air-up",
+      "sourceStateDuration": 1.0,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 1.0,
+      "displayLoop": false,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-mine2-art-v20\\fat-c-healer-assemblies-v20-r1\\nasod-healer\\animations.json",
+        "sha256": "8078e1356778acb56dcaaad72675cdbfe0c85a294f6f449a63f002c823102983"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_NASOD_HEALER",
+      "kind": "nasod-healer",
+      "state": "NASOD_HEALER_DAMAGE_AIR_FALL",
+      "sourceAnimation": "DamageAirFall",
+      "compiledClip": "fall",
+      "displayClip": "fall",
+      "sourceStateDuration": 1.0,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 1.0,
+      "displayLoop": false,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-mine2-art-v20\\fat-c-healer-assemblies-v20-r1\\nasod-healer\\animations.json",
+        "sha256": "8078e1356778acb56dcaaad72675cdbfe0c85a294f6f449a63f002c823102983"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_NASOD_HEALER",
+      "kind": "nasod-healer",
+      "state": "NASOD_HEALER_DAMAGE_AIR_DOWN_LANDING",
+      "sourceAnimation": "DamageAirDownLanding",
+      "compiledClip": "air-landing",
+      "displayClip": "air-landing",
+      "sourceStateDuration": 1.7333333333333334,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 1.7333333333333334,
+      "displayLoop": false,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-mine2-art-v20\\fat-c-healer-assemblies-v20-r1\\nasod-healer\\animations.json",
+        "sha256": "8078e1356778acb56dcaaad72675cdbfe0c85a294f6f449a63f002c823102983"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_NASOD_HEALER",
+      "kind": "nasod-healer",
+      "state": "NASOD_HEALER_DAMAGE_FLY_FRONT",
+      "sourceAnimation": "DamageAirFall",
+      "compiledClip": "fall",
+      "displayClip": "fall",
+      "sourceStateDuration": 1.0,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 1.0,
+      "displayLoop": false,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-mine2-art-v20\\fat-c-healer-assemblies-v20-r1\\nasod-healer\\animations.json",
+        "sha256": "8078e1356778acb56dcaaad72675cdbfe0c85a294f6f449a63f002c823102983"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_NASOD_HEALER",
+      "kind": "nasod-healer",
+      "state": "NASOD_HEALER_DAMAGE_FLY_BACK",
+      "sourceAnimation": "DamageAirUp",
+      "compiledClip": "air-up",
+      "displayClip": "air-up",
+      "sourceStateDuration": 1.0,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 1.0,
+      "displayLoop": false,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-mine2-art-v20\\fat-c-healer-assemblies-v20-r1\\nasod-healer\\animations.json",
+        "sha256": "8078e1356778acb56dcaaad72675cdbfe0c85a294f6f449a63f002c823102983"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_NASOD_HEALER",
+      "kind": "nasod-healer",
+      "state": "NASOD_HEALER_STAND_UP_FRONT",
+      "sourceAnimation": "DamageStandUp",
+      "compiledClip": "source-damage-stand-up",
+      "displayClip": "source-damage-stand-up",
+      "sourceStateDuration": 1.2666666666666666,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 1.2666666666666666,
+      "displayLoop": false,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-mine2-art-v20\\fat-c-healer-assemblies-v20-r1\\nasod-healer\\animations.json",
+        "sha256": "8078e1356778acb56dcaaad72675cdbfe0c85a294f6f449a63f002c823102983"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_NASOD_HEALER",
+      "kind": "nasod-healer",
+      "state": "NASOD_HEALER_STAND_UP_BACK",
+      "sourceAnimation": "DamageStandUp",
+      "compiledClip": "source-damage-stand-up",
+      "displayClip": "source-damage-stand-up",
+      "sourceStateDuration": 1.2666666666666666,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 1.2666666666666666,
+      "displayLoop": false,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-mine2-art-v20\\fat-c-healer-assemblies-v20-r1\\nasod-healer\\animations.json",
+        "sha256": "8078e1356778acb56dcaaad72675cdbfe0c85a294f6f449a63f002c823102983"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_NASOD_HEALER",
+      "kind": "nasod-healer",
+      "state": "NASOD_HEALER_DYING_LAND_FRONT",
+      "sourceAnimation": "DamageDown",
+      "compiledClip": "source-damage-down",
+      "displayClip": "source-damage-down",
+      "sourceStateDuration": 2.2666666666666666,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 2.2666666666666666,
+      "displayLoop": false,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-mine2-art-v20\\fat-c-healer-assemblies-v20-r1\\nasod-healer\\animations.json",
+        "sha256": "8078e1356778acb56dcaaad72675cdbfe0c85a294f6f449a63f002c823102983"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_NASOD_HEALER",
+      "kind": "nasod-healer",
+      "state": "NASOD_HEALER_DYING_LAND_BACK",
+      "sourceAnimation": "DamageDown",
+      "compiledClip": "source-damage-down",
+      "displayClip": "source-damage-down",
+      "sourceStateDuration": 2.2666666666666666,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 2.2666666666666666,
+      "displayLoop": false,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-mine2-art-v20\\fat-c-healer-assemblies-v20-r1\\nasod-healer\\animations.json",
+        "sha256": "8078e1356778acb56dcaaad72675cdbfe0c85a294f6f449a63f002c823102983"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_NASOD_HEALER",
+      "kind": "nasod-healer",
+      "state": "NASOD_HEALER_DYING_SKY",
+      "sourceAnimation": "DamageAirDownLanding",
+      "compiledClip": "air-landing",
+      "displayClip": "air-landing",
+      "sourceStateDuration": 1.7333333333333334,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 1.7333333333333334,
+      "displayLoop": false,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-mine2-art-v20\\fat-c-healer-assemblies-v20-r1\\nasod-healer\\animations.json",
+        "sha256": "8078e1356778acb56dcaaad72675cdbfe0c85a294f6f449a63f002c823102983"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_NASOD_MINER_FAT_B_AIR",
+      "kind": "nasod-miner-fat-b-air",
+      "state": "NASOD_MINER_FAT_B_AIR_START",
+      "sourceAnimation": "WaitStart",
+      "compiledClip": "start",
+      "displayClip": "start",
+      "sourceStateDuration": 2.033333333333333,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 2.033333333333333,
+      "displayLoop": false,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-cargo-air-miners-v21\\material-candidate-r4\\NUI_NASOD_MINER_FAT_B_AIR\\animations.json",
+        "sha256": "e7ea507784218ac757a1ff606473459ea30c55a1d1b7f74f291481961bd6fa9b"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_NASOD_MINER_FAT_B_AIR",
+      "kind": "nasod-miner-fat-b-air",
+      "state": "NASOD_MINER_FAT_B_AIR_WAIT",
+      "sourceAnimation": "Wait",
+      "compiledClip": "idle",
+      "displayClip": "idle",
+      "sourceStateDuration": 1.3333333333333333,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 1.3333333333333333,
+      "displayLoop": true,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-cargo-air-miners-v21\\material-candidate-r4\\NUI_NASOD_MINER_FAT_B_AIR\\animations.json",
+        "sha256": "e7ea507784218ac757a1ff606473459ea30c55a1d1b7f74f291481961bd6fa9b"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_NASOD_MINER_FAT_B_AIR",
+      "kind": "nasod-miner-fat-b-air",
+      "state": "NASOD_MINER_FAT_B_AIR_WALK",
+      "sourceAnimation": "Dash",
+      "compiledClip": "walk",
+      "displayClip": "walk",
+      "sourceStateDuration": 0.8,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 0.8,
+      "displayLoop": true,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-cargo-air-miners-v21\\material-candidate-r4\\NUI_NASOD_MINER_FAT_B_AIR\\animations.json",
+        "sha256": "e7ea507784218ac757a1ff606473459ea30c55a1d1b7f74f291481961bd6fa9b"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_NASOD_MINER_FAT_B_AIR",
+      "kind": "nasod-miner-fat-b-air",
+      "state": "NASOD_MINER_FAT_B_AIR_ATTACK_A_READY",
+      "sourceAnimation": "AttackA_Ready",
+      "compiledClip": "attack-a-ready",
+      "displayClip": "attack-a-ready",
+      "sourceStateDuration": 2.033333333333333,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 2.033333333333333,
+      "displayLoop": false,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-cargo-air-miners-v21\\material-candidate-r4\\NUI_NASOD_MINER_FAT_B_AIR\\animations.json",
+        "sha256": "e7ea507784218ac757a1ff606473459ea30c55a1d1b7f74f291481961bd6fa9b"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_NASOD_MINER_FAT_B_AIR",
+      "kind": "nasod-miner-fat-b-air",
+      "state": "NASOD_MINER_FAT_B_AIR_ATTACK_A",
+      "sourceAnimation": "AttackA_Fire",
+      "compiledClip": "attack-a",
+      "displayClip": "attack-a",
+      "sourceStateDuration": 1.4333333333333333,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 1.4333333333333333,
+      "displayLoop": false,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-cargo-air-miners-v21\\material-candidate-r4\\NUI_NASOD_MINER_FAT_B_AIR\\animations.json",
+        "sha256": "e7ea507784218ac757a1ff606473459ea30c55a1d1b7f74f291481961bd6fa9b"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_NASOD_MINER_FAT_B_AIR",
+      "kind": "nasod-miner-fat-b-air",
+      "state": "NASOD_MINER_FAT_B_AIR_JUMP_UP",
+      "sourceAnimation": "JumpUp",
+      "compiledClip": "jump",
+      "displayClip": "jump",
+      "sourceStateDuration": 1.0,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 1.0,
+      "displayLoop": true,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-cargo-air-miners-v21\\material-candidate-r4\\NUI_NASOD_MINER_FAT_B_AIR\\animations.json",
+        "sha256": "e7ea507784218ac757a1ff606473459ea30c55a1d1b7f74f291481961bd6fa9b"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_NASOD_MINER_FAT_B_AIR",
+      "kind": "nasod-miner-fat-b-air",
+      "state": "NASOD_MINER_FAT_B_AIR_JUMP_DOWN",
+      "sourceAnimation": "JumpDown",
+      "compiledClip": "jump-down",
+      "displayClip": "jump-down",
+      "sourceStateDuration": 1.0,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 1.0,
+      "displayLoop": true,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-cargo-air-miners-v21\\material-candidate-r4\\NUI_NASOD_MINER_FAT_B_AIR\\animations.json",
+        "sha256": "e7ea507784218ac757a1ff606473459ea30c55a1d1b7f74f291481961bd6fa9b"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_NASOD_MINER_FAT_B_AIR",
+      "kind": "nasod-miner-fat-b-air",
+      "state": "NASOD_MINER_FAT_B_AIR_JUMP_UP_DIR",
+      "sourceAnimation": "JumpUp",
+      "compiledClip": "jump",
+      "displayClip": "jump",
+      "sourceStateDuration": 1.0,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 1.0,
+      "displayLoop": true,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-cargo-air-miners-v21\\material-candidate-r4\\NUI_NASOD_MINER_FAT_B_AIR\\animations.json",
+        "sha256": "e7ea507784218ac757a1ff606473459ea30c55a1d1b7f74f291481961bd6fa9b"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_NASOD_MINER_FAT_B_AIR",
+      "kind": "nasod-miner-fat-b-air",
+      "state": "NASOD_MINER_FAT_B_AIR_JUMP_DOWN_DIR",
+      "sourceAnimation": "JumpDown",
+      "compiledClip": "jump-down",
+      "displayClip": "jump-down",
+      "sourceStateDuration": 1.0,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 1.0,
+      "displayLoop": true,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-cargo-air-miners-v21\\material-candidate-r4\\NUI_NASOD_MINER_FAT_B_AIR\\animations.json",
+        "sha256": "e7ea507784218ac757a1ff606473459ea30c55a1d1b7f74f291481961bd6fa9b"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_NASOD_MINER_FAT_B_AIR",
+      "kind": "nasod-miner-fat-b-air",
+      "state": "NASOD_MINER_FAT_B_AIR_JUMP_LANDING",
+      "sourceAnimation": "JumpLanding",
+      "compiledClip": "jump-landing",
+      "displayClip": "jump-landing",
+      "sourceStateDuration": 1.4333333333333333,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 1.4333333333333333,
+      "displayLoop": false,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-cargo-air-miners-v21\\material-candidate-r4\\NUI_NASOD_MINER_FAT_B_AIR\\animations.json",
+        "sha256": "e7ea507784218ac757a1ff606473459ea30c55a1d1b7f74f291481961bd6fa9b"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_NASOD_MINER_FAT_B_AIR",
+      "kind": "nasod-miner-fat-b-air",
+      "state": "NASOD_MINER_FAT_B_AIR_DAMAGE_SMALL",
+      "sourceAnimation": "DamageBig",
+      "compiledClip": "hurt-big",
+      "displayClip": "hurt-big",
+      "sourceStateDuration": 1.1,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 1.1,
+      "displayLoop": false,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-cargo-air-miners-v21\\material-candidate-r4\\NUI_NASOD_MINER_FAT_B_AIR\\animations.json",
+        "sha256": "e7ea507784218ac757a1ff606473459ea30c55a1d1b7f74f291481961bd6fa9b"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_NASOD_MINER_FAT_B_AIR",
+      "kind": "nasod-miner-fat-b-air",
+      "state": "NASOD_MINER_FAT_B_AIR_DAMAGE_BIG",
+      "sourceAnimation": "DamageBig",
+      "compiledClip": "hurt-big",
+      "displayClip": "hurt-big",
+      "sourceStateDuration": 1.1,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 1.1,
+      "displayLoop": false,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-cargo-air-miners-v21\\material-candidate-r4\\NUI_NASOD_MINER_FAT_B_AIR\\animations.json",
+        "sha256": "e7ea507784218ac757a1ff606473459ea30c55a1d1b7f74f291481961bd6fa9b"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_NASOD_MINER_FAT_B_AIR",
+      "kind": "nasod-miner-fat-b-air",
+      "state": "NASOD_MINER_FAT_B_AIR_DAMAGE_DOWN_FRONT",
+      "sourceAnimation": "DamageDownFront",
+      "compiledClip": "down",
+      "displayClip": "down",
+      "sourceStateDuration": 1.7666666666666666,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 1.7666666666666666,
+      "displayLoop": false,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-cargo-air-miners-v21\\material-candidate-r4\\NUI_NASOD_MINER_FAT_B_AIR\\animations.json",
+        "sha256": "e7ea507784218ac757a1ff606473459ea30c55a1d1b7f74f291481961bd6fa9b"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_NASOD_MINER_FAT_B_AIR",
+      "kind": "nasod-miner-fat-b-air",
+      "state": "NASOD_MINER_FAT_B_AIR_DAMAGE_DOWN_BACK",
+      "sourceAnimation": "DamageDownBack",
+      "compiledClip": "down-back",
+      "displayClip": "down-back",
+      "sourceStateDuration": 1.7666666666666666,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 1.7666666666666666,
+      "displayLoop": false,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-cargo-air-miners-v21\\material-candidate-r4\\NUI_NASOD_MINER_FAT_B_AIR\\animations.json",
+        "sha256": "e7ea507784218ac757a1ff606473459ea30c55a1d1b7f74f291481961bd6fa9b"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_NASOD_MINER_FAT_B_AIR",
+      "kind": "nasod-miner-fat-b-air",
+      "state": "NASOD_MINER_FAT_B_AIR_DAMAGE_FLY_FRONT",
+      "sourceAnimation": "DamageAirFall",
+      "compiledClip": "fall",
+      "displayClip": "fall",
+      "sourceStateDuration": 0.9333333333333333,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 0.9333333333333333,
+      "displayLoop": false,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-cargo-air-miners-v21\\material-candidate-r4\\NUI_NASOD_MINER_FAT_B_AIR\\animations.json",
+        "sha256": "e7ea507784218ac757a1ff606473459ea30c55a1d1b7f74f291481961bd6fa9b"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_NASOD_MINER_FAT_B_AIR",
+      "kind": "nasod-miner-fat-b-air",
+      "state": "NASOD_MINER_FAT_B_AIR_DAMAGE_FLY_BACK",
+      "sourceAnimation": "DamageAirUp",
+      "compiledClip": "air-up",
+      "displayClip": "air-up",
+      "sourceStateDuration": 0.9333333333333333,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 0.9333333333333333,
+      "displayLoop": false,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-cargo-air-miners-v21\\material-candidate-r4\\NUI_NASOD_MINER_FAT_B_AIR\\animations.json",
+        "sha256": "e7ea507784218ac757a1ff606473459ea30c55a1d1b7f74f291481961bd6fa9b"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_NASOD_MINER_FAT_B_AIR",
+      "kind": "nasod-miner-fat-b-air",
+      "state": "NASOD_MINER_FAT_B_AIR_DAMAGE_AIR",
+      "sourceAnimation": "DamageAirSmall",
+      "compiledClip": "hurt-air",
+      "displayClip": "hurt-air",
+      "sourceStateDuration": 0.4666666666666667,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 0.4666666666666667,
+      "displayLoop": false,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-cargo-air-miners-v21\\material-candidate-r4\\NUI_NASOD_MINER_FAT_B_AIR\\animations.json",
+        "sha256": "e7ea507784218ac757a1ff606473459ea30c55a1d1b7f74f291481961bd6fa9b"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_NASOD_MINER_FAT_B_AIR",
+      "kind": "nasod-miner-fat-b-air",
+      "state": "NASOD_MINER_FAT_B_AIR_DAMAGE_AIR_DOWN",
+      "sourceAnimation": "DamageAirDown",
+      "compiledClip": "air-down",
+      "displayClip": "air-down",
+      "sourceStateDuration": 0.36666666666666664,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 0.36666666666666664,
+      "displayLoop": false,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-cargo-air-miners-v21\\material-candidate-r4\\NUI_NASOD_MINER_FAT_B_AIR\\animations.json",
+        "sha256": "e7ea507784218ac757a1ff606473459ea30c55a1d1b7f74f291481961bd6fa9b"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_NASOD_MINER_FAT_B_AIR",
+      "kind": "nasod-miner-fat-b-air",
+      "state": "NASOD_MINER_FAT_B_AIR_DAMAGE_AIR_UP",
+      "sourceAnimation": "DamageAirUp",
+      "compiledClip": "air-up",
+      "displayClip": "air-up",
+      "sourceStateDuration": 0.9333333333333333,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 0.9333333333333333,
+      "displayLoop": false,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-cargo-air-miners-v21\\material-candidate-r4\\NUI_NASOD_MINER_FAT_B_AIR\\animations.json",
+        "sha256": "e7ea507784218ac757a1ff606473459ea30c55a1d1b7f74f291481961bd6fa9b"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_NASOD_MINER_FAT_B_AIR",
+      "kind": "nasod-miner-fat-b-air",
+      "state": "NASOD_MINER_FAT_B_AIR_DAMAGE_AIR_FALL",
+      "sourceAnimation": "DamageAirFall",
+      "compiledClip": "fall",
+      "displayClip": "fall",
+      "sourceStateDuration": 0.9333333333333333,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 0.9333333333333333,
+      "displayLoop": false,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-cargo-air-miners-v21\\material-candidate-r4\\NUI_NASOD_MINER_FAT_B_AIR\\animations.json",
+        "sha256": "e7ea507784218ac757a1ff606473459ea30c55a1d1b7f74f291481961bd6fa9b"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_NASOD_MINER_FAT_B_AIR",
+      "kind": "nasod-miner-fat-b-air",
+      "state": "NASOD_MINER_FAT_B_AIR_DAMAGE_AIR_DOWN_LANDING",
+      "sourceAnimation": "DamageAirDownLanding",
+      "compiledClip": "air-landing",
+      "displayClip": "air-landing",
+      "sourceStateDuration": 2.066666666666667,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 2.066666666666667,
+      "displayLoop": false,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-cargo-air-miners-v21\\material-candidate-r4\\NUI_NASOD_MINER_FAT_B_AIR\\animations.json",
+        "sha256": "e7ea507784218ac757a1ff606473459ea30c55a1d1b7f74f291481961bd6fa9b"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_NASOD_MINER_FAT_B_AIR",
+      "kind": "nasod-miner-fat-b-air",
+      "state": "NASOD_MINER_FAT_B_AIR_STAND_UP_FRONT",
+      "sourceAnimation": "DamageStandUpFront",
+      "compiledClip": "get-up",
+      "displayClip": "get-up",
+      "sourceStateDuration": 1.8,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 1.8,
+      "displayLoop": false,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-cargo-air-miners-v21\\material-candidate-r4\\NUI_NASOD_MINER_FAT_B_AIR\\animations.json",
+        "sha256": "e7ea507784218ac757a1ff606473459ea30c55a1d1b7f74f291481961bd6fa9b"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_NASOD_MINER_FAT_B_AIR",
+      "kind": "nasod-miner-fat-b-air",
+      "state": "NASOD_MINER_FAT_B_AIR_STAND_UP_BACK",
+      "sourceAnimation": "DamageStandUpBack",
+      "compiledClip": "get-up-back",
+      "displayClip": "get-up-back",
+      "sourceStateDuration": 2.0,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 2.0,
+      "displayLoop": false,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-cargo-air-miners-v21\\material-candidate-r4\\NUI_NASOD_MINER_FAT_B_AIR\\animations.json",
+        "sha256": "e7ea507784218ac757a1ff606473459ea30c55a1d1b7f74f291481961bd6fa9b"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_NASOD_MINER_FAT_B_AIR",
+      "kind": "nasod-miner-fat-b-air",
+      "state": "NASOD_MINER_FAT_B_AIR_DYING_LAND_FRONT",
+      "sourceAnimation": "DamageDownFront",
+      "compiledClip": "down",
+      "displayClip": "down",
+      "sourceStateDuration": 1.7666666666666666,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 1.7666666666666666,
+      "displayLoop": false,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-cargo-air-miners-v21\\material-candidate-r4\\NUI_NASOD_MINER_FAT_B_AIR\\animations.json",
+        "sha256": "e7ea507784218ac757a1ff606473459ea30c55a1d1b7f74f291481961bd6fa9b"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_NASOD_MINER_FAT_B_AIR",
+      "kind": "nasod-miner-fat-b-air",
+      "state": "NASOD_MINER_FAT_B_AIR_DYING_LAND_BACK",
+      "sourceAnimation": "DamageDownBack",
+      "compiledClip": "down-back",
+      "displayClip": "down-back",
+      "sourceStateDuration": 1.7666666666666666,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 1.7666666666666666,
+      "displayLoop": false,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-cargo-air-miners-v21\\material-candidate-r4\\NUI_NASOD_MINER_FAT_B_AIR\\animations.json",
+        "sha256": "e7ea507784218ac757a1ff606473459ea30c55a1d1b7f74f291481961bd6fa9b"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_NASOD_MINER_FAT_B_AIR",
+      "kind": "nasod-miner-fat-b-air",
+      "state": "NASOD_MINER_FAT_B_AIR_DYING_SKY",
+      "sourceAnimation": "DamageAirDownLanding",
+      "compiledClip": "air-landing",
+      "displayClip": "air-landing",
+      "sourceStateDuration": 2.066666666666667,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 2.066666666666667,
+      "displayLoop": false,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-cargo-air-miners-v21\\material-candidate-r4\\NUI_NASOD_MINER_FAT_B_AIR\\animations.json",
+        "sha256": "e7ea507784218ac757a1ff606473459ea30c55a1d1b7f74f291481961bd6fa9b"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_NASOD_MINER_FAT_C_AIR",
+      "kind": "nasod-miner-fat-c-air",
+      "state": "NASOD_MINER_FAT_C_AIR_START",
+      "sourceAnimation": "WaitHabit",
+      "compiledClip": "idle-habit",
+      "displayClip": "idle-habit",
+      "sourceStateDuration": 2.033333333333333,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 2.033333333333333,
+      "displayLoop": false,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-cargo-air-miners-v21\\material-candidate-r4\\NUI_NASOD_MINER_FAT_C_AIR\\animations.json",
+        "sha256": "f6da9860861e8cd57e0f010b9dd7d1682dc8a54d109bf9770a6b98529222c012"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_NASOD_MINER_FAT_C_AIR",
+      "kind": "nasod-miner-fat-c-air",
+      "state": "NASOD_MINER_FAT_C_AIR_WAIT",
+      "sourceAnimation": "Wait",
+      "compiledClip": "idle",
+      "displayClip": "idle",
+      "sourceStateDuration": 1.3333333333333333,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 1.3333333333333333,
+      "displayLoop": true,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-cargo-air-miners-v21\\material-candidate-r4\\NUI_NASOD_MINER_FAT_C_AIR\\animations.json",
+        "sha256": "f6da9860861e8cd57e0f010b9dd7d1682dc8a54d109bf9770a6b98529222c012"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_NASOD_MINER_FAT_C_AIR",
+      "kind": "nasod-miner-fat-c-air",
+      "state": "NASOD_MINER_FAT_C_AIR_WALK",
+      "sourceAnimation": "Dash",
+      "compiledClip": "walk",
+      "displayClip": "walk",
+      "sourceStateDuration": 0.8,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 0.8,
+      "displayLoop": true,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-cargo-air-miners-v21\\material-candidate-r4\\NUI_NASOD_MINER_FAT_C_AIR\\animations.json",
+        "sha256": "f6da9860861e8cd57e0f010b9dd7d1682dc8a54d109bf9770a6b98529222c012"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_NASOD_MINER_FAT_C_AIR",
+      "kind": "nasod-miner-fat-c-air",
+      "state": "NASOD_MINER_FAT_C_AIR_ATTACK_A_READY",
+      "sourceAnimation": "AttackB_Ready",
+      "compiledClip": "attack-b-ready",
+      "displayClip": "attack-b-ready",
+      "sourceStateDuration": 2.033333333333333,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 2.033333333333333,
+      "displayLoop": false,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-cargo-air-miners-v21\\material-candidate-r4\\NUI_NASOD_MINER_FAT_C_AIR\\animations.json",
+        "sha256": "f6da9860861e8cd57e0f010b9dd7d1682dc8a54d109bf9770a6b98529222c012"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_NASOD_MINER_FAT_C_AIR",
+      "kind": "nasod-miner-fat-c-air",
+      "state": "NASOD_MINER_FAT_C_AIR_ATTACK_A",
+      "sourceAnimation": "AttackB_Fire",
+      "compiledClip": "attack-b",
+      "displayClip": "attack-b",
+      "sourceStateDuration": 2.3666666666666667,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 2.3666666666666667,
+      "displayLoop": false,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-cargo-air-miners-v21\\material-candidate-r4\\NUI_NASOD_MINER_FAT_C_AIR\\animations.json",
+        "sha256": "f6da9860861e8cd57e0f010b9dd7d1682dc8a54d109bf9770a6b98529222c012"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_NASOD_MINER_FAT_C_AIR",
+      "kind": "nasod-miner-fat-c-air",
+      "state": "NASOD_MINER_FAT_C_AIR_ATTACK_B_READY",
+      "sourceAnimation": "SpecialAttackA_Ready",
+      "compiledClip": "attack-special-ready",
+      "displayClip": "attack-special-ready",
+      "sourceStateDuration": 2.2,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 2.2,
+      "displayLoop": false,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-cargo-air-miners-v21\\material-candidate-r4\\NUI_NASOD_MINER_FAT_C_AIR\\animations.json",
+        "sha256": "f6da9860861e8cd57e0f010b9dd7d1682dc8a54d109bf9770a6b98529222c012"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_NASOD_MINER_FAT_C_AIR",
+      "kind": "nasod-miner-fat-c-air",
+      "state": "NASOD_MINER_FAT_C_AIR_ATTACK_B",
+      "sourceAnimation": "SpecialAttackA_Fire",
+      "compiledClip": "attack-special",
+      "displayClip": "attack-special",
+      "sourceStateDuration": 2.1333333333333333,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 2.1333333333333333,
+      "displayLoop": false,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-cargo-air-miners-v21\\material-candidate-r4\\NUI_NASOD_MINER_FAT_C_AIR\\animations.json",
+        "sha256": "f6da9860861e8cd57e0f010b9dd7d1682dc8a54d109bf9770a6b98529222c012"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_NASOD_MINER_FAT_C_AIR",
+      "kind": "nasod-miner-fat-c-air",
+      "state": "NASOD_MINER_FAT_C_AIR_JUMP_UP",
+      "sourceAnimation": "JumpUp",
+      "compiledClip": "jump",
+      "displayClip": "jump",
+      "sourceStateDuration": 1.0,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 1.0,
+      "displayLoop": true,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-cargo-air-miners-v21\\material-candidate-r4\\NUI_NASOD_MINER_FAT_C_AIR\\animations.json",
+        "sha256": "f6da9860861e8cd57e0f010b9dd7d1682dc8a54d109bf9770a6b98529222c012"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_NASOD_MINER_FAT_C_AIR",
+      "kind": "nasod-miner-fat-c-air",
+      "state": "NASOD_MINER_FAT_C_AIR_JUMP_DOWN",
+      "sourceAnimation": "JumpDown",
+      "compiledClip": "jump-down",
+      "displayClip": "jump-down",
+      "sourceStateDuration": 1.0,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 1.0,
+      "displayLoop": true,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-cargo-air-miners-v21\\material-candidate-r4\\NUI_NASOD_MINER_FAT_C_AIR\\animations.json",
+        "sha256": "f6da9860861e8cd57e0f010b9dd7d1682dc8a54d109bf9770a6b98529222c012"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_NASOD_MINER_FAT_C_AIR",
+      "kind": "nasod-miner-fat-c-air",
+      "state": "NASOD_MINER_FAT_C_AIR_JUMP_UP_DIR",
+      "sourceAnimation": "JumpUp",
+      "compiledClip": "jump",
+      "displayClip": "jump",
+      "sourceStateDuration": 1.0,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 1.0,
+      "displayLoop": true,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-cargo-air-miners-v21\\material-candidate-r4\\NUI_NASOD_MINER_FAT_C_AIR\\animations.json",
+        "sha256": "f6da9860861e8cd57e0f010b9dd7d1682dc8a54d109bf9770a6b98529222c012"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_NASOD_MINER_FAT_C_AIR",
+      "kind": "nasod-miner-fat-c-air",
+      "state": "NASOD_MINER_FAT_C_AIR_JUMP_DOWN_DIR",
+      "sourceAnimation": "JumpDown",
+      "compiledClip": "jump-down",
+      "displayClip": "jump-down",
+      "sourceStateDuration": 1.0,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 1.0,
+      "displayLoop": true,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-cargo-air-miners-v21\\material-candidate-r4\\NUI_NASOD_MINER_FAT_C_AIR\\animations.json",
+        "sha256": "f6da9860861e8cd57e0f010b9dd7d1682dc8a54d109bf9770a6b98529222c012"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_NASOD_MINER_FAT_C_AIR",
+      "kind": "nasod-miner-fat-c-air",
+      "state": "NASOD_MINER_FAT_C_AIR_JUMP_LANDING",
+      "sourceAnimation": "JumpLanding",
+      "compiledClip": "jump-landing",
+      "displayClip": "jump-landing",
+      "sourceStateDuration": 1.4333333333333333,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 1.4333333333333333,
+      "displayLoop": false,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-cargo-air-miners-v21\\material-candidate-r4\\NUI_NASOD_MINER_FAT_C_AIR\\animations.json",
+        "sha256": "f6da9860861e8cd57e0f010b9dd7d1682dc8a54d109bf9770a6b98529222c012"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_NASOD_MINER_FAT_C_AIR",
+      "kind": "nasod-miner-fat-c-air",
+      "state": "NASOD_MINER_FAT_C_AIR_DAMAGE_SMALL",
+      "sourceAnimation": "DamageSmall",
+      "compiledClip": "hurt",
+      "displayClip": "hurt",
+      "sourceStateDuration": 0.6666666666666666,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 0.6666666666666666,
+      "displayLoop": false,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-cargo-air-miners-v21\\material-candidate-r4\\NUI_NASOD_MINER_FAT_C_AIR\\animations.json",
+        "sha256": "f6da9860861e8cd57e0f010b9dd7d1682dc8a54d109bf9770a6b98529222c012"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_NASOD_MINER_FAT_C_AIR",
+      "kind": "nasod-miner-fat-c-air",
+      "state": "NASOD_MINER_FAT_C_AIR_DAMAGE_BIG",
+      "sourceAnimation": "DamageBig",
+      "compiledClip": "hurt-big",
+      "displayClip": "hurt-big",
+      "sourceStateDuration": 1.1,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 1.1,
+      "displayLoop": false,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-cargo-air-miners-v21\\material-candidate-r4\\NUI_NASOD_MINER_FAT_C_AIR\\animations.json",
+        "sha256": "f6da9860861e8cd57e0f010b9dd7d1682dc8a54d109bf9770a6b98529222c012"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_NASOD_MINER_FAT_C_AIR",
+      "kind": "nasod-miner-fat-c-air",
+      "state": "NASOD_MINER_FAT_C_AIR_DAMAGE_DOWN_FRONT",
+      "sourceAnimation": "DamageDownFront",
+      "compiledClip": "down",
+      "displayClip": "down",
+      "sourceStateDuration": 1.7666666666666666,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 1.7666666666666666,
+      "displayLoop": false,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-cargo-air-miners-v21\\material-candidate-r4\\NUI_NASOD_MINER_FAT_C_AIR\\animations.json",
+        "sha256": "f6da9860861e8cd57e0f010b9dd7d1682dc8a54d109bf9770a6b98529222c012"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_NASOD_MINER_FAT_C_AIR",
+      "kind": "nasod-miner-fat-c-air",
+      "state": "NASOD_MINER_FAT_C_AIR_DAMAGE_DOWN_BACK",
+      "sourceAnimation": "DamageDownBack",
+      "compiledClip": "down-back",
+      "displayClip": "down-back",
+      "sourceStateDuration": 1.7666666666666666,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 1.7666666666666666,
+      "displayLoop": false,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-cargo-air-miners-v21\\material-candidate-r4\\NUI_NASOD_MINER_FAT_C_AIR\\animations.json",
+        "sha256": "f6da9860861e8cd57e0f010b9dd7d1682dc8a54d109bf9770a6b98529222c012"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_NASOD_MINER_FAT_C_AIR",
+      "kind": "nasod-miner-fat-c-air",
+      "state": "NASOD_MINER_FAT_C_AIR_DAMAGE_FLY_FRONT",
+      "sourceAnimation": "DamageAirFlyFront",
+      "compiledClip": "launch-front",
+      "displayClip": "launch-front",
+      "sourceStateDuration": 1.0,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 1.0,
+      "displayLoop": false,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-cargo-air-miners-v21\\material-candidate-r4\\NUI_NASOD_MINER_FAT_C_AIR\\animations.json",
+        "sha256": "f6da9860861e8cd57e0f010b9dd7d1682dc8a54d109bf9770a6b98529222c012"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_NASOD_MINER_FAT_C_AIR",
+      "kind": "nasod-miner-fat-c-air",
+      "state": "NASOD_MINER_FAT_C_AIR_DAMAGE_FLY_BACK",
+      "sourceAnimation": "DamageAirFlyBack",
+      "compiledClip": "launch-back",
+      "displayClip": "launch-back",
+      "sourceStateDuration": 1.0,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 1.0,
+      "displayLoop": false,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-cargo-air-miners-v21\\material-candidate-r4\\NUI_NASOD_MINER_FAT_C_AIR\\animations.json",
+        "sha256": "f6da9860861e8cd57e0f010b9dd7d1682dc8a54d109bf9770a6b98529222c012"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_NASOD_MINER_FAT_C_AIR",
+      "kind": "nasod-miner-fat-c-air",
+      "state": "NASOD_MINER_FAT_C_AIR_DAMAGE_AIR",
+      "sourceAnimation": "DamageAirSmall",
+      "compiledClip": "hurt-air",
+      "displayClip": "hurt-air",
+      "sourceStateDuration": 0.4666666666666667,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 0.4666666666666667,
+      "displayLoop": false,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-cargo-air-miners-v21\\material-candidate-r4\\NUI_NASOD_MINER_FAT_C_AIR\\animations.json",
+        "sha256": "f6da9860861e8cd57e0f010b9dd7d1682dc8a54d109bf9770a6b98529222c012"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_NASOD_MINER_FAT_C_AIR",
+      "kind": "nasod-miner-fat-c-air",
+      "state": "NASOD_MINER_FAT_C_AIR_DAMAGE_AIR_DOWN",
+      "sourceAnimation": "DamageAirDown",
+      "compiledClip": "air-down",
+      "displayClip": "air-down",
+      "sourceStateDuration": 0.36666666666666664,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 0.36666666666666664,
+      "displayLoop": false,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-cargo-air-miners-v21\\material-candidate-r4\\NUI_NASOD_MINER_FAT_C_AIR\\animations.json",
+        "sha256": "f6da9860861e8cd57e0f010b9dd7d1682dc8a54d109bf9770a6b98529222c012"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_NASOD_MINER_FAT_C_AIR",
+      "kind": "nasod-miner-fat-c-air",
+      "state": "NASOD_MINER_FAT_C_AIR_DAMAGE_AIR_UP",
+      "sourceAnimation": "DamageAirUp",
+      "compiledClip": "air-up",
+      "displayClip": "air-up",
+      "sourceStateDuration": 0.9333333333333333,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 0.9333333333333333,
+      "displayLoop": false,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-cargo-air-miners-v21\\material-candidate-r4\\NUI_NASOD_MINER_FAT_C_AIR\\animations.json",
+        "sha256": "f6da9860861e8cd57e0f010b9dd7d1682dc8a54d109bf9770a6b98529222c012"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_NASOD_MINER_FAT_C_AIR",
+      "kind": "nasod-miner-fat-c-air",
+      "state": "NASOD_MINER_FAT_C_AIR_DAMAGE_AIR_FALL",
+      "sourceAnimation": "DamageAirFall",
+      "compiledClip": "fall",
+      "displayClip": "fall",
+      "sourceStateDuration": 0.9333333333333333,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 0.9333333333333333,
+      "displayLoop": false,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-cargo-air-miners-v21\\material-candidate-r4\\NUI_NASOD_MINER_FAT_C_AIR\\animations.json",
+        "sha256": "f6da9860861e8cd57e0f010b9dd7d1682dc8a54d109bf9770a6b98529222c012"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_NASOD_MINER_FAT_C_AIR",
+      "kind": "nasod-miner-fat-c-air",
+      "state": "NASOD_MINER_FAT_C_AIR_DAMAGE_AIR_DOWN_LANDING",
+      "sourceAnimation": "DamageAirDownLanding",
+      "compiledClip": "air-landing",
+      "displayClip": "air-landing",
+      "sourceStateDuration": 2.066666666666667,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 2.066666666666667,
+      "displayLoop": false,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-cargo-air-miners-v21\\material-candidate-r4\\NUI_NASOD_MINER_FAT_C_AIR\\animations.json",
+        "sha256": "f6da9860861e8cd57e0f010b9dd7d1682dc8a54d109bf9770a6b98529222c012"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_NASOD_MINER_FAT_C_AIR",
+      "kind": "nasod-miner-fat-c-air",
+      "state": "NASOD_MINER_FAT_C_AIR_STAND_UP_FRONT",
+      "sourceAnimation": "DamageStandUpFront",
+      "compiledClip": "get-up",
+      "displayClip": "get-up",
+      "sourceStateDuration": 1.8,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 1.8,
+      "displayLoop": false,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-cargo-air-miners-v21\\material-candidate-r4\\NUI_NASOD_MINER_FAT_C_AIR\\animations.json",
+        "sha256": "f6da9860861e8cd57e0f010b9dd7d1682dc8a54d109bf9770a6b98529222c012"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_NASOD_MINER_FAT_C_AIR",
+      "kind": "nasod-miner-fat-c-air",
+      "state": "NASOD_MINER_FAT_C_AIR_STAND_UP_BACK",
+      "sourceAnimation": "DamageStandUpBack",
+      "compiledClip": "get-up-back",
+      "displayClip": "get-up-back",
+      "sourceStateDuration": 2.0,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 2.0,
+      "displayLoop": false,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-cargo-air-miners-v21\\material-candidate-r4\\NUI_NASOD_MINER_FAT_C_AIR\\animations.json",
+        "sha256": "f6da9860861e8cd57e0f010b9dd7d1682dc8a54d109bf9770a6b98529222c012"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_NASOD_MINER_FAT_C_AIR",
+      "kind": "nasod-miner-fat-c-air",
+      "state": "NASOD_MINER_FAT_C_AIR_DYING_LAND_FRONT",
+      "sourceAnimation": "DamageDownFront",
+      "compiledClip": "down",
+      "displayClip": "down",
+      "sourceStateDuration": 1.7666666666666666,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 1.7666666666666666,
+      "displayLoop": false,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-cargo-air-miners-v21\\material-candidate-r4\\NUI_NASOD_MINER_FAT_C_AIR\\animations.json",
+        "sha256": "f6da9860861e8cd57e0f010b9dd7d1682dc8a54d109bf9770a6b98529222c012"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_NASOD_MINER_FAT_C_AIR",
+      "kind": "nasod-miner-fat-c-air",
+      "state": "NASOD_MINER_FAT_C_AIR_DYING_LAND_BACK",
+      "sourceAnimation": "DamageDownBack",
+      "compiledClip": "down-back",
+      "displayClip": "down-back",
+      "sourceStateDuration": 1.7666666666666666,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 1.7666666666666666,
+      "displayLoop": false,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-cargo-air-miners-v21\\material-candidate-r4\\NUI_NASOD_MINER_FAT_C_AIR\\animations.json",
+        "sha256": "f6da9860861e8cd57e0f010b9dd7d1682dc8a54d109bf9770a6b98529222c012"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_NASOD_MINER_FAT_C_AIR",
+      "kind": "nasod-miner-fat-c-air",
+      "state": "NASOD_MINER_FAT_C_AIR_DYING_SKY",
+      "sourceAnimation": "DamageAirDownLanding",
+      "compiledClip": "air-landing",
+      "displayClip": "air-landing",
+      "sourceStateDuration": 2.066666666666667,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 2.066666666666667,
+      "displayLoop": false,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-cargo-air-miners-v21\\material-candidate-r4\\NUI_NASOD_MINER_FAT_C_AIR\\animations.json",
+        "sha256": "f6da9860861e8cd57e0f010b9dd7d1682dc8a54d109bf9770a6b98529222c012"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_NASOD_MINER_THIN_AIR",
+      "kind": "nasod-miner-thin-air",
+      "state": "NASOD_MINER_THIN_AIR_START",
+      "sourceAnimation": "WaitStart",
+      "compiledClip": "start",
+      "displayClip": "start",
+      "sourceStateDuration": 1.8666666666666667,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 1.8666666666666667,
+      "displayLoop": false,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-cargo-air-miners-v21\\material-candidate-r4\\NUI_NASOD_MINER_THIN_AIR\\animations.json",
+        "sha256": "81824bafed870e6b743eefc579254daaae494fe51b9584fa9e7f4cbc9ad2ee37"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_NASOD_MINER_THIN_AIR",
+      "kind": "nasod-miner-thin-air",
+      "state": "NASOD_MINER_THIN_AIR_WAIT",
+      "sourceAnimation": "Wait",
+      "compiledClip": "idle",
+      "displayClip": "idle",
+      "sourceStateDuration": 0.9333333333333333,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 0.9333333333333333,
+      "displayLoop": true,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-cargo-air-miners-v21\\material-candidate-r4\\NUI_NASOD_MINER_THIN_AIR\\animations.json",
+        "sha256": "81824bafed870e6b743eefc579254daaae494fe51b9584fa9e7f4cbc9ad2ee37"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_NASOD_MINER_THIN_AIR",
+      "kind": "nasod-miner-thin-air",
+      "state": "NASOD_MINER_THIN_AIR_WALK",
+      "sourceAnimation": "Dash",
+      "compiledClip": "walk",
+      "displayClip": "walk",
+      "sourceStateDuration": 0.6,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 0.6,
+      "displayLoop": true,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-cargo-air-miners-v21\\material-candidate-r4\\NUI_NASOD_MINER_THIN_AIR\\animations.json",
+        "sha256": "81824bafed870e6b743eefc579254daaae494fe51b9584fa9e7f4cbc9ad2ee37"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_NASOD_MINER_THIN_AIR",
+      "kind": "nasod-miner-thin-air",
+      "state": "NASOD_MINER_THIN_AIR_ATTACK_A_READY",
+      "sourceAnimation": "AttackA_Ready",
+      "compiledClip": "attack-a-ready",
+      "displayClip": "attack-a-ready",
+      "sourceStateDuration": 2.033333333333333,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 2.033333333333333,
+      "displayLoop": false,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-cargo-air-miners-v21\\material-candidate-r4\\NUI_NASOD_MINER_THIN_AIR\\animations.json",
+        "sha256": "81824bafed870e6b743eefc579254daaae494fe51b9584fa9e7f4cbc9ad2ee37"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_NASOD_MINER_THIN_AIR",
+      "kind": "nasod-miner-thin-air",
+      "state": "NASOD_MINER_THIN_AIR_ATTACK_A",
+      "sourceAnimation": "AttackA_Fire",
+      "compiledClip": "attack-a",
+      "displayClip": "attack-a",
+      "sourceStateDuration": 1.0,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 1.0,
+      "displayLoop": false,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-cargo-air-miners-v21\\material-candidate-r4\\NUI_NASOD_MINER_THIN_AIR\\animations.json",
+        "sha256": "81824bafed870e6b743eefc579254daaae494fe51b9584fa9e7f4cbc9ad2ee37"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_NASOD_MINER_THIN_AIR",
+      "kind": "nasod-miner-thin-air",
+      "state": "NASOD_MINER_THIN_AIR_JUMP_UP",
+      "sourceAnimation": "JumpUp",
+      "compiledClip": "jump",
+      "displayClip": "jump",
+      "sourceStateDuration": 0.9333333333333333,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 0.9333333333333333,
+      "displayLoop": true,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-cargo-air-miners-v21\\material-candidate-r4\\NUI_NASOD_MINER_THIN_AIR\\animations.json",
+        "sha256": "81824bafed870e6b743eefc579254daaae494fe51b9584fa9e7f4cbc9ad2ee37"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_NASOD_MINER_THIN_AIR",
+      "kind": "nasod-miner-thin-air",
+      "state": "NASOD_MINER_THIN_AIR_JUMP_DOWN",
+      "sourceAnimation": "JumpDown",
+      "compiledClip": "jump-down",
+      "displayClip": "jump-down",
+      "sourceStateDuration": 0.9333333333333333,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 0.9333333333333333,
+      "displayLoop": true,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-cargo-air-miners-v21\\material-candidate-r4\\NUI_NASOD_MINER_THIN_AIR\\animations.json",
+        "sha256": "81824bafed870e6b743eefc579254daaae494fe51b9584fa9e7f4cbc9ad2ee37"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_NASOD_MINER_THIN_AIR",
+      "kind": "nasod-miner-thin-air",
+      "state": "NASOD_MINER_THIN_AIR_JUMP_UP_DIR",
+      "sourceAnimation": "JumpUp",
+      "compiledClip": "jump",
+      "displayClip": "jump",
+      "sourceStateDuration": 0.9333333333333333,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 0.9333333333333333,
+      "displayLoop": true,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-cargo-air-miners-v21\\material-candidate-r4\\NUI_NASOD_MINER_THIN_AIR\\animations.json",
+        "sha256": "81824bafed870e6b743eefc579254daaae494fe51b9584fa9e7f4cbc9ad2ee37"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_NASOD_MINER_THIN_AIR",
+      "kind": "nasod-miner-thin-air",
+      "state": "NASOD_MINER_THIN_AIR_JUMP_DOWN_DIR",
+      "sourceAnimation": "JumpDown",
+      "compiledClip": "jump-down",
+      "displayClip": "jump-down",
+      "sourceStateDuration": 0.9333333333333333,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 0.9333333333333333,
+      "displayLoop": true,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-cargo-air-miners-v21\\material-candidate-r4\\NUI_NASOD_MINER_THIN_AIR\\animations.json",
+        "sha256": "81824bafed870e6b743eefc579254daaae494fe51b9584fa9e7f4cbc9ad2ee37"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_NASOD_MINER_THIN_AIR",
+      "kind": "nasod-miner-thin-air",
+      "state": "NASOD_MINER_THIN_AIR_JUMP_LANDING",
+      "sourceAnimation": "JumpLanding",
+      "compiledClip": "jump-landing",
+      "displayClip": "jump-landing",
+      "sourceStateDuration": 0.9666666666666667,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 0.9666666666666667,
+      "displayLoop": false,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-cargo-air-miners-v21\\material-candidate-r4\\NUI_NASOD_MINER_THIN_AIR\\animations.json",
+        "sha256": "81824bafed870e6b743eefc579254daaae494fe51b9584fa9e7f4cbc9ad2ee37"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_NASOD_MINER_THIN_AIR",
+      "kind": "nasod-miner-thin-air",
+      "state": "NASOD_MINER_THIN_AIR_DAMAGE_SMALL",
+      "sourceAnimation": "DamageSmall",
+      "compiledClip": "hurt",
+      "displayClip": "hurt",
+      "sourceStateDuration": 0.8,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 0.8,
+      "displayLoop": false,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-cargo-air-miners-v21\\material-candidate-r4\\NUI_NASOD_MINER_THIN_AIR\\animations.json",
+        "sha256": "81824bafed870e6b743eefc579254daaae494fe51b9584fa9e7f4cbc9ad2ee37"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_NASOD_MINER_THIN_AIR",
+      "kind": "nasod-miner-thin-air",
+      "state": "NASOD_MINER_THIN_AIR_DAMAGE_BIG",
+      "sourceAnimation": "DamageBig",
+      "compiledClip": "hurt-big",
+      "displayClip": "hurt-big",
+      "sourceStateDuration": 1.1666666666666667,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 1.1666666666666667,
+      "displayLoop": false,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-cargo-air-miners-v21\\material-candidate-r4\\NUI_NASOD_MINER_THIN_AIR\\animations.json",
+        "sha256": "81824bafed870e6b743eefc579254daaae494fe51b9584fa9e7f4cbc9ad2ee37"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_NASOD_MINER_THIN_AIR",
+      "kind": "nasod-miner-thin-air",
+      "state": "NASOD_MINER_THIN_AIR_DAMAGE_DOWN_FRONT",
+      "sourceAnimation": "DamageDownFront",
+      "compiledClip": "down",
+      "displayClip": "down",
+      "sourceStateDuration": 2.0,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 2.0,
+      "displayLoop": false,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-cargo-air-miners-v21\\material-candidate-r4\\NUI_NASOD_MINER_THIN_AIR\\animations.json",
+        "sha256": "81824bafed870e6b743eefc579254daaae494fe51b9584fa9e7f4cbc9ad2ee37"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_NASOD_MINER_THIN_AIR",
+      "kind": "nasod-miner-thin-air",
+      "state": "NASOD_MINER_THIN_AIR_DAMAGE_DOWN_BACK",
+      "sourceAnimation": "DamageDownBack",
+      "compiledClip": "down-back",
+      "displayClip": "down-back",
+      "sourceStateDuration": 2.0,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 2.0,
+      "displayLoop": false,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-cargo-air-miners-v21\\material-candidate-r4\\NUI_NASOD_MINER_THIN_AIR\\animations.json",
+        "sha256": "81824bafed870e6b743eefc579254daaae494fe51b9584fa9e7f4cbc9ad2ee37"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_NASOD_MINER_THIN_AIR",
+      "kind": "nasod-miner-thin-air",
+      "state": "NASOD_MINER_THIN_AIR_DAMAGE_FLY_FRONT",
+      "sourceAnimation": "DamageAirFlyFront",
+      "compiledClip": "launch-front",
+      "displayClip": "launch-front",
+      "sourceStateDuration": 1.0,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 1.0,
+      "displayLoop": false,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-cargo-air-miners-v21\\material-candidate-r4\\NUI_NASOD_MINER_THIN_AIR\\animations.json",
+        "sha256": "81824bafed870e6b743eefc579254daaae494fe51b9584fa9e7f4cbc9ad2ee37"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_NASOD_MINER_THIN_AIR",
+      "kind": "nasod-miner-thin-air",
+      "state": "NASOD_MINER_THIN_AIR_DAMAGE_FLY_BACK",
+      "sourceAnimation": "DamageAirFlyBack",
+      "compiledClip": "launch-back",
+      "displayClip": "launch-back",
+      "sourceStateDuration": 1.0,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 1.0,
+      "displayLoop": false,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-cargo-air-miners-v21\\material-candidate-r4\\NUI_NASOD_MINER_THIN_AIR\\animations.json",
+        "sha256": "81824bafed870e6b743eefc579254daaae494fe51b9584fa9e7f4cbc9ad2ee37"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_NASOD_MINER_THIN_AIR",
+      "kind": "nasod-miner-thin-air",
+      "state": "NASOD_MINER_THIN_AIR_DAMAGE_AIR",
+      "sourceAnimation": "DamageAirUp",
+      "compiledClip": "air-up",
+      "displayClip": "air-up",
+      "sourceStateDuration": 1.0,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 1.0,
+      "displayLoop": false,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-cargo-air-miners-v21\\material-candidate-r4\\NUI_NASOD_MINER_THIN_AIR\\animations.json",
+        "sha256": "81824bafed870e6b743eefc579254daaae494fe51b9584fa9e7f4cbc9ad2ee37"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_NASOD_MINER_THIN_AIR",
+      "kind": "nasod-miner-thin-air",
+      "state": "NASOD_MINER_THIN_AIR_DAMAGE_AIR_DOWN",
+      "sourceAnimation": "DamageAirDown",
+      "compiledClip": "air-down",
+      "displayClip": "air-down",
+      "sourceStateDuration": 0.3333333333333333,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 0.3333333333333333,
+      "displayLoop": false,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-cargo-air-miners-v21\\material-candidate-r4\\NUI_NASOD_MINER_THIN_AIR\\animations.json",
+        "sha256": "81824bafed870e6b743eefc579254daaae494fe51b9584fa9e7f4cbc9ad2ee37"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_NASOD_MINER_THIN_AIR",
+      "kind": "nasod-miner-thin-air",
+      "state": "NASOD_MINER_THIN_AIR_DAMAGE_AIR_UP",
+      "sourceAnimation": "DamageAirUp",
+      "compiledClip": "air-up",
+      "displayClip": "air-up",
+      "sourceStateDuration": 1.0,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 1.0,
+      "displayLoop": false,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-cargo-air-miners-v21\\material-candidate-r4\\NUI_NASOD_MINER_THIN_AIR\\animations.json",
+        "sha256": "81824bafed870e6b743eefc579254daaae494fe51b9584fa9e7f4cbc9ad2ee37"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_NASOD_MINER_THIN_AIR",
+      "kind": "nasod-miner-thin-air",
+      "state": "NASOD_MINER_THIN_AIR_DAMAGE_AIR_FALL",
+      "sourceAnimation": "DamageAirFall",
+      "compiledClip": "fall",
+      "displayClip": "fall",
+      "sourceStateDuration": 1.0,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 1.0,
+      "displayLoop": false,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-cargo-air-miners-v21\\material-candidate-r4\\NUI_NASOD_MINER_THIN_AIR\\animations.json",
+        "sha256": "81824bafed870e6b743eefc579254daaae494fe51b9584fa9e7f4cbc9ad2ee37"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_NASOD_MINER_THIN_AIR",
+      "kind": "nasod-miner-thin-air",
+      "state": "NASOD_MINER_THIN_AIR_DAMAGE_AIR_DOWN_LANDING",
+      "sourceAnimation": "DamageAirDownLanding",
+      "compiledClip": "air-landing",
+      "displayClip": "air-landing",
+      "sourceStateDuration": 1.6,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 1.6,
+      "displayLoop": false,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-cargo-air-miners-v21\\material-candidate-r4\\NUI_NASOD_MINER_THIN_AIR\\animations.json",
+        "sha256": "81824bafed870e6b743eefc579254daaae494fe51b9584fa9e7f4cbc9ad2ee37"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_NASOD_MINER_THIN_AIR",
+      "kind": "nasod-miner-thin-air",
+      "state": "NASOD_MINER_THIN_AIR_STAND_UP_FRONT",
+      "sourceAnimation": "DamageStandUpFront",
+      "compiledClip": "get-up",
+      "displayClip": "get-up",
+      "sourceStateDuration": 2.0,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 2.0,
+      "displayLoop": false,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-cargo-air-miners-v21\\material-candidate-r4\\NUI_NASOD_MINER_THIN_AIR\\animations.json",
+        "sha256": "81824bafed870e6b743eefc579254daaae494fe51b9584fa9e7f4cbc9ad2ee37"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_NASOD_MINER_THIN_AIR",
+      "kind": "nasod-miner-thin-air",
+      "state": "NASOD_MINER_THIN_AIR_STAND_UP_BACK",
+      "sourceAnimation": "DamageStandUpBack",
+      "compiledClip": "get-up-back",
+      "displayClip": "get-up-back",
+      "sourceStateDuration": 1.5333333333333334,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 1.5333333333333334,
+      "displayLoop": false,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-cargo-air-miners-v21\\material-candidate-r4\\NUI_NASOD_MINER_THIN_AIR\\animations.json",
+        "sha256": "81824bafed870e6b743eefc579254daaae494fe51b9584fa9e7f4cbc9ad2ee37"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_NASOD_MINER_THIN_AIR",
+      "kind": "nasod-miner-thin-air",
+      "state": "NASOD_MINER_THIN_AIR_DYING_LAND_FRONT",
+      "sourceAnimation": "DamageDownFront",
+      "compiledClip": "down",
+      "displayClip": "down",
+      "sourceStateDuration": 2.0,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 2.0,
+      "displayLoop": false,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-cargo-air-miners-v21\\material-candidate-r4\\NUI_NASOD_MINER_THIN_AIR\\animations.json",
+        "sha256": "81824bafed870e6b743eefc579254daaae494fe51b9584fa9e7f4cbc9ad2ee37"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_NASOD_MINER_THIN_AIR",
+      "kind": "nasod-miner-thin-air",
+      "state": "NASOD_MINER_THIN_AIR_DYING_LAND_BACK",
+      "sourceAnimation": "DamageDownBack",
+      "compiledClip": "down-back",
+      "displayClip": "down-back",
+      "sourceStateDuration": 2.0,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 2.0,
+      "displayLoop": false,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-cargo-air-miners-v21\\material-candidate-r4\\NUI_NASOD_MINER_THIN_AIR\\animations.json",
+        "sha256": "81824bafed870e6b743eefc579254daaae494fe51b9584fa9e7f4cbc9ad2ee37"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_NASOD_MINER_THIN_AIR",
+      "kind": "nasod-miner-thin-air",
+      "state": "NASOD_MINER_THIN_AIR_DYING_SKY",
+      "sourceAnimation": "DamageAirDownLanding",
+      "compiledClip": "air-landing",
+      "displayClip": "air-landing",
+      "sourceStateDuration": 1.6,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 1.6,
+      "displayLoop": false,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-cargo-air-miners-v21\\material-candidate-r4\\NUI_NASOD_MINER_THIN_AIR\\animations.json",
+        "sha256": "81824bafed870e6b743eefc579254daaae494fe51b9584fa9e7f4cbc9ad2ee37"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_SMALLGATE_BESMA_AIR_SHIP",
+      "kind": "smallgate-besma-air-ship",
+      "state": "SMALL_GATE_RED_WAIT_INVINCIBLE",
+      "sourceAnimation": "Wait",
+      "compiledClip": "idle",
+      "displayClip": "idle",
+      "sourceStateDuration": 1.4333333333333333,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 1.4333333333333333,
+      "displayLoop": false,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-art-v19\\source-point-props-r1\\smallgate-besma-air-ship\\animations.json",
+        "sha256": "b44e4c14ae5a7217bde0cdabee279cb384c3f4cc6daabc77cda3b107567d4fc8"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_SMALLGATE_BESMA_AIR_SHIP",
+      "kind": "smallgate-besma-air-ship",
+      "state": "SMALL_GATE_RED_WAIT",
+      "sourceAnimation": "Wait",
+      "compiledClip": "idle",
+      "displayClip": "idle",
+      "sourceStateDuration": 1.4333333333333333,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 1.4333333333333333,
+      "displayLoop": false,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-art-v19\\source-point-props-r1\\smallgate-besma-air-ship\\animations.json",
+        "sha256": "b44e4c14ae5a7217bde0cdabee279cb384c3f4cc6daabc77cda3b107567d4fc8"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_SMALLGATE_BESMA_AIR_SHIP",
+      "kind": "smallgate-besma-air-ship",
+      "state": "SMALL_GATE_RED_DAMAGE",
+      "sourceAnimation": "Damage",
+      "compiledClip": "hurt",
+      "displayClip": "hurt",
+      "sourceStateDuration": 0.5666666666666667,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 0.5666666666666667,
+      "displayLoop": false,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-art-v19\\source-point-props-r1\\smallgate-besma-air-ship\\animations.json",
+        "sha256": "b44e4c14ae5a7217bde0cdabee279cb384c3f4cc6daabc77cda3b107567d4fc8"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_SMALLGATE_BESMA_AIR_SHIP",
+      "kind": "smallgate-besma-air-ship",
+      "state": "SMALL_GATE_RED_DYING",
+      "sourceAnimation": "Broken",
+      "compiledClip": "broken",
+      "displayClip": "broken",
+      "sourceStateDuration": 1.4333333333333333,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 1.4333333333333333,
+      "displayLoop": false,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-art-v19\\source-point-props-r1\\smallgate-besma-air-ship\\animations.json",
+        "sha256": "b44e4c14ae5a7217bde0cdabee279cb384c3f4cc6daabc77cda3b107567d4fc8"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_SMALLGATE_BOSS_BESMA_AIR_SHIP",
+      "kind": "smallgate-boss-besma-air-ship",
+      "state": "SMALL_GATE_BOSS_RED_WAIT_INVINCIBLE",
+      "sourceAnimation": "Wait",
+      "compiledClip": "idle",
+      "displayClip": "idle",
+      "sourceStateDuration": 1.4333333333333333,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 1.4333333333333333,
+      "displayLoop": false,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-cargo-gate-boss-art-v21\\initial-r1\\animations.json",
+        "sha256": "2f9201288b90904955304057ce7dea4a3842e6925e23f67aa2c1d5768410e0a7"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_SMALLGATE_BOSS_BESMA_AIR_SHIP",
+      "kind": "smallgate-boss-besma-air-ship",
+      "state": "SMALL_GATE_BOSS_RED_WAIT",
+      "sourceAnimation": "Wait",
+      "compiledClip": "idle",
+      "displayClip": "idle",
+      "sourceStateDuration": 1.4333333333333333,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 1.4333333333333333,
+      "displayLoop": false,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-cargo-gate-boss-art-v21\\initial-r1\\animations.json",
+        "sha256": "2f9201288b90904955304057ce7dea4a3842e6925e23f67aa2c1d5768410e0a7"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_SMALLGATE_BOSS_BESMA_AIR_SHIP",
+      "kind": "smallgate-boss-besma-air-ship",
+      "state": "SMALL_GATE_BOSS_RED_DAMAGE",
+      "sourceAnimation": "Damage",
+      "compiledClip": "hurt",
+      "displayClip": "hurt",
+      "sourceStateDuration": 0.5666666666666667,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 0.5666666666666667,
+      "displayLoop": false,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-cargo-gate-boss-art-v21\\initial-r1\\animations.json",
+        "sha256": "2f9201288b90904955304057ce7dea4a3842e6925e23f67aa2c1d5768410e0a7"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_SMALLGATE_BOSS_BESMA_AIR_SHIP",
+      "kind": "smallgate-boss-besma-air-ship",
+      "state": "SMALL_GATE_BOSS_RED_DYING",
+      "sourceAnimation": "Broken",
+      "compiledClip": "broken",
+      "displayClip": "broken",
+      "sourceStateDuration": 1.4333333333333333,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 1.4333333333333333,
+      "displayLoop": false,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-cargo-gate-boss-art-v21\\initial-r1\\animations.json",
+        "sha256": "2f9201288b90904955304057ce7dea4a3842e6925e23f67aa2c1d5768410e0a7"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_SMALLGATE_POST_BESMA_AIR_SHIP",
+      "kind": "smallgate-post-besma-air-ship",
+      "state": "SMALL_GATE_POST_WAIT_INVINCIBLE",
+      "sourceAnimation": "Wait",
+      "compiledClip": "idle",
+      "displayClip": "idle",
+      "sourceStateDuration": 1.4333333333333333,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 1.4333333333333333,
+      "displayLoop": false,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-art-v19\\source-point-props-r1\\smallgate-post-besma-air-ship\\animations.json",
+        "sha256": "08afd9b3165d7562cde4707fbc77a365f2f24f13d35af01f1b5882bbc13092ee"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_SMALLGATE_POST_BESMA_AIR_SHIP",
+      "kind": "smallgate-post-besma-air-ship",
+      "state": "SMALL_GATE_POST_WAIT",
+      "sourceAnimation": "Wait",
+      "compiledClip": "idle",
+      "displayClip": "idle",
+      "sourceStateDuration": 1.4333333333333333,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 1.4333333333333333,
+      "displayLoop": false,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-art-v19\\source-point-props-r1\\smallgate-post-besma-air-ship\\animations.json",
+        "sha256": "08afd9b3165d7562cde4707fbc77a365f2f24f13d35af01f1b5882bbc13092ee"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_SMALLGATE_POST_BESMA_AIR_SHIP",
+      "kind": "smallgate-post-besma-air-ship",
+      "state": "SMALL_GATE_POST_DAMAGE",
+      "sourceAnimation": "Damage",
+      "compiledClip": "hurt",
+      "displayClip": "hurt",
+      "sourceStateDuration": 0.5666666666666667,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 0.5666666666666667,
+      "displayLoop": false,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-art-v19\\source-point-props-r1\\smallgate-post-besma-air-ship\\animations.json",
+        "sha256": "08afd9b3165d7562cde4707fbc77a365f2f24f13d35af01f1b5882bbc13092ee"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_SMALLGATE_POST_BESMA_AIR_SHIP",
+      "kind": "smallgate-post-besma-air-ship",
+      "state": "SMALL_GATE_POST_BROKEN",
+      "sourceAnimation": "Broken",
+      "compiledClip": "broken",
+      "displayClip": "broken",
+      "sourceStateDuration": 1.4333333333333333,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 1.4333333333333333,
+      "displayLoop": false,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-art-v19\\source-point-props-r1\\smallgate-post-besma-air-ship\\animations.json",
+        "sha256": "08afd9b3165d7562cde4707fbc77a365f2f24f13d35af01f1b5882bbc13092ee"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_SMALLGATE_POST_BESMA_AIR_SHIP",
+      "kind": "smallgate-post-besma-air-ship",
+      "state": "SMALL_GATE_POST_DYING",
+      "sourceAnimation": "Broken",
+      "compiledClip": "broken",
+      "displayClip": "broken",
+      "sourceStateDuration": 1.4333333333333333,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 1.4333333333333333,
+      "displayLoop": false,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-art-v19\\source-point-props-r1\\smallgate-post-besma-air-ship\\animations.json",
+        "sha256": "08afd9b3165d7562cde4707fbc77a365f2f24f13d35af01f1b5882bbc13092ee"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_WALLY_9TH_ARMOR",
+      "kind": "wally-9th-armor",
+      "state": "WALLY_9TH_ARMOR_START_READY",
+      "sourceAnimation": "Wait",
+      "compiledClip": "idle",
+      "displayClip": "idle",
+      "sourceStateDuration": 1.0666666666666667,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 1.0666666666666667,
+      "displayLoop": true,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-cargo-wally9-art-v21\\keypose-direction-r1\\animations.json",
+        "sha256": "c75c6465deb3c49c1832a2741abe8431be02190471f8c42b4e00d2582526a368"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_WALLY_9TH_ARMOR",
+      "kind": "wally-9th-armor",
+      "state": "WALLY_9TH_ARMOR_START",
+      "sourceAnimation": "WaitStart",
+      "compiledClip": "start",
+      "displayClip": "start",
+      "sourceStateDuration": 3.0,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 3.0,
+      "displayLoop": false,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-cargo-wally9-art-v21\\keypose-direction-r1\\animations.json",
+        "sha256": "c75c6465deb3c49c1832a2741abe8431be02190471f8c42b4e00d2582526a368"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_WALLY_9TH_ARMOR",
+      "kind": "wally-9th-armor",
+      "state": "WALLY_9TH_ARMOR_START_HENIR",
+      "sourceAnimation": "WaitStart",
+      "compiledClip": "start",
+      "displayClip": "start",
+      "sourceStateDuration": 3.0,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 3.0,
+      "displayLoop": false,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-cargo-wally9-art-v21\\keypose-direction-r1\\animations.json",
+        "sha256": "c75c6465deb3c49c1832a2741abe8431be02190471f8c42b4e00d2582526a368"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_WALLY_9TH_ARMOR",
+      "kind": "wally-9th-armor",
+      "state": "WALLY_9TH_ARMOR_WIN",
+      "sourceAnimation": "Win",
+      "compiledClip": "win",
+      "displayClip": "win",
+      "sourceStateDuration": 1.9,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 1.9,
+      "displayLoop": false,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-cargo-wally9-art-v21\\keypose-direction-r1\\animations.json",
+        "sha256": "c75c6465deb3c49c1832a2741abe8431be02190471f8c42b4e00d2582526a368"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_WALLY_9TH_ARMOR",
+      "kind": "wally-9th-armor",
+      "state": "WALLY_9TH_ARMOR_WAIT",
+      "sourceAnimation": "Wait",
+      "compiledClip": "idle",
+      "displayClip": "idle",
+      "sourceStateDuration": 1.0666666666666667,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 1.0666666666666667,
+      "displayLoop": true,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-cargo-wally9-art-v21\\keypose-direction-r1\\animations.json",
+        "sha256": "c75c6465deb3c49c1832a2741abe8431be02190471f8c42b4e00d2582526a368"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_WALLY_9TH_ARMOR",
+      "kind": "wally-9th-armor",
+      "state": "WALLY_9TH_ARMOR_WALK",
+      "sourceAnimation": "Walk",
+      "compiledClip": "walk",
+      "displayClip": "walk",
+      "sourceStateDuration": 1.1,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 1.1,
+      "displayLoop": true,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-cargo-wally9-art-v21\\keypose-direction-r1\\animations.json",
+        "sha256": "c75c6465deb3c49c1832a2741abe8431be02190471f8c42b4e00d2582526a368"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_WALLY_9TH_ARMOR",
+      "kind": "wally-9th-armor",
+      "state": "WALLY_9TH_ARMOR_ATTACK_A_READY",
+      "sourceAnimation": "AttackA_Ready",
+      "compiledClip": "attack-a-ready",
+      "displayClip": "attack-a-ready",
+      "sourceStateDuration": 2.033333333333333,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 2.033333333333333,
+      "displayLoop": false,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-cargo-wally9-art-v21\\keypose-direction-r1\\animations.json",
+        "sha256": "c75c6465deb3c49c1832a2741abe8431be02190471f8c42b4e00d2582526a368"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_WALLY_9TH_ARMOR",
+      "kind": "wally-9th-armor",
+      "state": "WALLY_9TH_ARMOR_ATTACK_A",
+      "sourceAnimation": "AttackA_Fire",
+      "compiledClip": "attack-a",
+      "displayClip": "attack-a",
+      "sourceStateDuration": 1.4333333333333333,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 1.4333333333333333,
+      "displayLoop": false,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-cargo-wally9-art-v21\\keypose-direction-r1\\animations.json",
+        "sha256": "c75c6465deb3c49c1832a2741abe8431be02190471f8c42b4e00d2582526a368"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_WALLY_9TH_ARMOR",
+      "kind": "wally-9th-armor",
+      "state": "WALLY_9TH_ARMOR_ATTACK_B_READY",
+      "sourceAnimation": "AttackB_Ready",
+      "compiledClip": "attack-b-ready",
+      "displayClip": "attack-b-ready",
+      "sourceStateDuration": 2.033333333333333,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 2.033333333333333,
+      "displayLoop": false,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-cargo-wally9-art-v21\\keypose-direction-r1\\animations.json",
+        "sha256": "c75c6465deb3c49c1832a2741abe8431be02190471f8c42b4e00d2582526a368"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_WALLY_9TH_ARMOR",
+      "kind": "wally-9th-armor",
+      "state": "WALLY_9TH_ARMOR_ATTACK_B",
+      "sourceAnimation": "AttackB_Fire",
+      "compiledClip": "attack-b",
+      "displayClip": "attack-b",
+      "sourceStateDuration": 1.5,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 1.0,
+      "displayLoop": true,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-cargo-wally9-art-v21\\keypose-direction-r1\\animations.json",
+        "sha256": "c75c6465deb3c49c1832a2741abe8431be02190471f8c42b4e00d2582526a368"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_WALLY_9TH_ARMOR",
+      "kind": "wally-9th-armor",
+      "state": "WALLY_9TH_ARMOR_ATTACK_B_END",
+      "sourceAnimation": "AttackB_End",
+      "compiledClip": "source-attack-b-end",
+      "displayClip": "source-attack-b-end",
+      "sourceStateDuration": 1.1666666666666667,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 1.1666666666666667,
+      "displayLoop": false,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-cargo-wally9-art-v21\\keypose-direction-r1\\animations.json",
+        "sha256": "c75c6465deb3c49c1832a2741abe8431be02190471f8c42b4e00d2582526a368"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_WALLY_9TH_ARMOR",
+      "kind": "wally-9th-armor",
+      "state": "WALLY_9TH_ARMOR_ATTACK_C_READY",
+      "sourceAnimation": "AttackC_Ready",
+      "compiledClip": "source-attack-c-ready",
+      "displayClip": "source-attack-c-ready",
+      "sourceStateDuration": 2.033333333333333,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 2.033333333333333,
+      "displayLoop": false,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-cargo-wally9-art-v21\\keypose-direction-r1\\animations.json",
+        "sha256": "c75c6465deb3c49c1832a2741abe8431be02190471f8c42b4e00d2582526a368"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_WALLY_9TH_ARMOR",
+      "kind": "wally-9th-armor",
+      "state": "WALLY_9TH_ARMOR_ATTACK_C",
+      "sourceAnimation": "AttackC_Fire",
+      "compiledClip": "source-attack-c-fire",
+      "displayClip": "source-attack-c-fire",
+      "sourceStateDuration": 2.6,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 2.6,
+      "displayLoop": false,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-cargo-wally9-art-v21\\keypose-direction-r1\\animations.json",
+        "sha256": "c75c6465deb3c49c1832a2741abe8431be02190471f8c42b4e00d2582526a368"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_WALLY_9TH_ARMOR",
+      "kind": "wally-9th-armor",
+      "state": "WALLY_9TH_ARMOR_SPECIAL_ATTACK_A_READY",
+      "sourceAnimation": "SpecialAttackA_Ready",
+      "compiledClip": "attack-special-ready",
+      "displayClip": "attack-special-ready",
+      "sourceStateDuration": 2.2333333333333334,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 2.2333333333333334,
+      "displayLoop": false,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-cargo-wally9-art-v21\\keypose-direction-r1\\animations.json",
+        "sha256": "c75c6465deb3c49c1832a2741abe8431be02190471f8c42b4e00d2582526a368"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_WALLY_9TH_ARMOR",
+      "kind": "wally-9th-armor",
+      "state": "WALLY_9TH_ARMOR_SPECIAL_ATTACK_A",
+      "sourceAnimation": "SpecialAttackA_Fire",
+      "compiledClip": "attack-special",
+      "displayClip": "attack-special",
+      "sourceStateDuration": 1.8,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 1.8,
+      "displayLoop": false,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-cargo-wally9-art-v21\\keypose-direction-r1\\animations.json",
+        "sha256": "c75c6465deb3c49c1832a2741abe8431be02190471f8c42b4e00d2582526a368"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_WALLY_9TH_ARMOR",
+      "kind": "wally-9th-armor",
+      "state": "WALLY_9TH_ARMOR_JUMP_UP",
+      "sourceAnimation": "Wait",
+      "compiledClip": "idle",
+      "displayClip": "idle",
+      "sourceStateDuration": 3,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 1.0666666666666667,
+      "displayLoop": true,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-cargo-wally9-art-v21\\keypose-direction-r1\\animations.json",
+        "sha256": "c75c6465deb3c49c1832a2741abe8431be02190471f8c42b4e00d2582526a368"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_WALLY_9TH_ARMOR",
+      "kind": "wally-9th-armor",
+      "state": "WALLY_9TH_ARMOR_JUMP_DOWN",
+      "sourceAnimation": "Wait",
+      "compiledClip": "idle",
+      "displayClip": "idle",
+      "sourceStateDuration": 1.0666666666666667,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 1.0666666666666667,
+      "displayLoop": true,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-cargo-wally9-art-v21\\keypose-direction-r1\\animations.json",
+        "sha256": "c75c6465deb3c49c1832a2741abe8431be02190471f8c42b4e00d2582526a368"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_WALLY_9TH_ARMOR",
+      "kind": "wally-9th-armor",
+      "state": "WALLY_9TH_ARMOR_JUMP_UP_DIR",
+      "sourceAnimation": "Wait",
+      "compiledClip": "idle",
+      "displayClip": "idle",
+      "sourceStateDuration": 3,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 1.0666666666666667,
+      "displayLoop": true,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-cargo-wally9-art-v21\\keypose-direction-r1\\animations.json",
+        "sha256": "c75c6465deb3c49c1832a2741abe8431be02190471f8c42b4e00d2582526a368"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_WALLY_9TH_ARMOR",
+      "kind": "wally-9th-armor",
+      "state": "WALLY_9TH_ARMOR_JUMP_DOWN_DIR",
+      "sourceAnimation": "Wait",
+      "compiledClip": "idle",
+      "displayClip": "idle",
+      "sourceStateDuration": 1.0666666666666667,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 1.0666666666666667,
+      "displayLoop": true,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-cargo-wally9-art-v21\\keypose-direction-r1\\animations.json",
+        "sha256": "c75c6465deb3c49c1832a2741abe8431be02190471f8c42b4e00d2582526a368"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_WALLY_9TH_ARMOR",
+      "kind": "wally-9th-armor",
+      "state": "WALLY_9TH_ARMOR_JUMP_LANDING",
+      "sourceAnimation": "Death",
+      "compiledClip": "source-death",
+      "displayClip": "source-death",
+      "sourceStateDuration": 5.466666666666667,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 5.466666666666667,
+      "displayLoop": false,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-cargo-wally9-art-v21\\keypose-direction-r1\\animations.json",
+        "sha256": "c75c6465deb3c49c1832a2741abe8431be02190471f8c42b4e00d2582526a368"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_WALLY_9TH_ARMOR",
+      "kind": "wally-9th-armor",
+      "state": "WALLY_9TH_ARMOR_DAMAGE_SMALL",
+      "sourceAnimation": "DamageSmall",
+      "compiledClip": "hurt",
+      "displayClip": "hurt",
+      "sourceStateDuration": 0.5333333333333333,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 0.5333333333333333,
+      "displayLoop": false,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-cargo-wally9-art-v21\\keypose-direction-r1\\animations.json",
+        "sha256": "c75c6465deb3c49c1832a2741abe8431be02190471f8c42b4e00d2582526a368"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_WALLY_9TH_ARMOR",
+      "kind": "wally-9th-armor",
+      "state": "WALLY_9TH_ARMOR_DAMAGE_BIG",
+      "sourceAnimation": "DamageBig",
+      "compiledClip": "hurt-big",
+      "displayClip": "hurt-big",
+      "sourceStateDuration": 0.7666666666666667,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 0.7666666666666667,
+      "displayLoop": false,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-cargo-wally9-art-v21\\keypose-direction-r1\\animations.json",
+        "sha256": "c75c6465deb3c49c1832a2741abe8431be02190471f8c42b4e00d2582526a368"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_WALLY_9TH_ARMOR",
+      "kind": "wally-9th-armor",
+      "state": "WALLY_9TH_ARMOR_DAMAGE_DOWN",
+      "sourceAnimation": "Groggy",
+      "compiledClip": "source-groggy",
+      "displayClip": "source-groggy",
+      "sourceStateDuration": 1.6333333333333333,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 1.6333333333333333,
+      "displayLoop": false,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-cargo-wally9-art-v21\\keypose-direction-r1\\animations.json",
+        "sha256": "c75c6465deb3c49c1832a2741abe8431be02190471f8c42b4e00d2582526a368"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_WALLY_9TH_ARMOR",
+      "kind": "wally-9th-armor",
+      "state": "WALLY_9TH_ARMOR_DAMAGE_REVENGE",
+      "sourceAnimation": "DamageBig",
+      "compiledClip": "hurt-big",
+      "displayClip": "hurt-big",
+      "sourceStateDuration": 0.7666666666666667,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 0.7666666666666667,
+      "displayLoop": false,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-cargo-wally9-art-v21\\keypose-direction-r1\\animations.json",
+        "sha256": "c75c6465deb3c49c1832a2741abe8431be02190471f8c42b4e00d2582526a368"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_WALLY_9TH_ARMOR",
+      "kind": "wally-9th-armor",
+      "state": "WALLY_9TH_ARMOR_DYING_LAND_FRONT",
+      "sourceAnimation": "Death",
+      "compiledClip": "source-death",
+      "displayClip": "source-death",
+      "sourceStateDuration": 5.466666666666667,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 5.466666666666667,
+      "displayLoop": false,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-cargo-wally9-art-v21\\keypose-direction-r1\\animations.json",
+        "sha256": "c75c6465deb3c49c1832a2741abe8431be02190471f8c42b4e00d2582526a368"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_WALLY_9TH_ARMOR",
+      "kind": "wally-9th-armor",
+      "state": "WALLY_9TH_ARMOR_DYING_LAND_BACK",
+      "sourceAnimation": "Death",
+      "compiledClip": "source-death",
+      "displayClip": "source-death",
+      "sourceStateDuration": 5.466666666666667,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 5.466666666666667,
+      "displayLoop": false,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-cargo-wally9-art-v21\\keypose-direction-r1\\animations.json",
+        "sha256": "c75c6465deb3c49c1832a2741abe8431be02190471f8c42b4e00d2582526a368"
+      },
+      "sourceStateClockUnchanged": true
+    },
+    {
+      "npc": "NUI_WALLY_9TH_ARMOR",
+      "kind": "wally-9th-armor",
+      "state": "WALLY_9TH_ARMOR_DYING_SKY",
+      "sourceAnimation": "Death",
+      "compiledClip": "source-death",
+      "displayClip": "source-death",
+      "sourceStateDuration": 5.466666666666667,
+      "sourceAnimSpeed": 1,
+      "displayDuration": 5.466666666666667,
+      "displayLoop": false,
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-cargo-wally9-art-v21\\keypose-direction-r1\\animations.json",
+        "sha256": "c75c6465deb3c49c1832a2741abe8431be02190471f8c42b4e00d2582526a368"
+      },
+      "sourceStateClockUnchanged": true
+    }
+  ],
+  "problems": [],
+  "sourceStates": 171,
+  "physicalUnboundPolicyReady": false
+}

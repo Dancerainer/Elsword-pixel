@@ -1,0 +1,4299 @@
+{
+  "schema": "source-phase-whole-library-candidate-v21-r1",
+  "id": "nasod-elite-guard",
+  "sourceNPC": "NUI_NASOD_ELITE_GUARD",
+  "sourceRulesSha256": "863c195c11bd11aef5c7a57bddbf0e05a27590369b7fbcf5e7b9d72675f5ae72",
+  "fixedSourceFacing": "original-source-orientation",
+  "logicalScale": 1,
+  "expectedModelVisualScale": 1,
+  "sourceVisualSampleEpsilon": 1e-06,
+  "paintedWholeKeys": 93,
+  "sourceMotionCount": 20,
+  "sourceStateCount": 27,
+  "sourcePoseSamples": 108,
+  "automaticSpawnFacingMirror": false,
+  "sourceOriginAlreadyRegistered": true,
+  "sourceClockChanged": false,
+  "artApproved": true,
+  "sampledPhaseSequenceApproved": true,
+  "animationLibraryComplete": true,
+  "animationLibraryApproved": false,
+  "nativeEquivalent": false,
+  "runtimeAdmitted": false,
+  "familyComplete": false,
+  "familyApproved": false,
+  "masterPromoted": false,
+  "artAndSampledPhaseReview": {
+    "path": "C:\\Users\\shiry\\.codex\\art-drafts\\core-guard-registry-review-r55\\source-review-r55.json",
+    "sha256": "38e6de9f709601df3890085202d72e7bbbe177e2485b5f6f59a44ec1a410f968",
+    "bytes": 6249
+  },
+  "sourceRegistry": {
+    "path": "C:\\Users\\shiry\\.codex\\art-drafts\\core-elite-guard-full-registry-r52\\guard-family-display-runtime-registry.document.json",
+    "sha256": "39d08ef482ef76826db87c3ddefc0a9ba11a3c8841c82e5aed03404804c55b69",
+    "bytes": 6203
+  },
+  "sourceRegistryHandoff": {
+    "path": "C:\\Users\\shiry\\.codex\\art-drafts\\core-elite-guard-full-registry-r52\\handoff-pending-nonauthor-review.json",
+    "sha256": "97e19dc48990d1d6afc26f20188fa4cd6aca7a7eeaa13e803d4d7452431b61a5",
+    "bytes": 2784
+  },
+  "sourceReviewHandoff": {
+    "path": "C:\\Users\\shiry\\.codex\\art-drafts\\core-guard-registry-review-r55\\handoff-source-ready-r55.json",
+    "sha256": "7257b4bd42ddd1271e9b0a5129db2fae19672c1d5a9cb338b4b7242876442da8",
+    "bytes": 2089
+  },
+  "keys": [
+    {
+      "key": "guard-whole-000",
+      "file": "whole/guard-whole-000.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\art-drafts\\core-elite-guard-gpu-candidate-r57\\library\\whole\\guard-whole-000.png",
+        "sha256": "adaf4ec1d393f58a2bc794bca763168cdbce8ba621793c06977f36b038ff8de8",
+        "bytes": 9429
+      },
+      "width": 139,
+      "height": 108,
+      "rgbaSha256": "84a68700a8900ec26b6cf680282235841bed8e3cbd104fe4294e93c91125384d",
+      "anchor": [
+        59.6865671641791,
+        90.9316859911018
+      ]
+    },
+    {
+      "key": "guard-whole-001",
+      "file": "whole/guard-whole-001.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\art-drafts\\core-elite-guard-gpu-candidate-r57\\library\\whole\\guard-whole-001.png",
+        "sha256": "649fa8a9013d926aa90322ce6d819d9efe723af851a0e4ecc85a05337188dc0b",
+        "bytes": 9731
+      },
+      "width": 107,
+      "height": 83,
+      "rgbaSha256": "9943cd2d7f2a8cace88a0cbaed0d98e50bd74d961bc78c5683da77167c26935f",
+      "anchor": [
+        46.72463768115942,
+        75.9316859911018
+      ]
+    },
+    {
+      "key": "guard-whole-002",
+      "file": "whole/guard-whole-002.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\art-drafts\\core-elite-guard-gpu-candidate-r57\\library\\whole\\guard-whole-002.png",
+        "sha256": "31d77faab0644aeff7a95e3d4426ed272193a096407e5bc61b80f8f9d6fea041",
+        "bytes": 9573
+      },
+      "width": 104,
+      "height": 81,
+      "rgbaSha256": "bdec199da97dc2d0be15980fa529b472c1f3dbd73c63d08eecf6863f5839d1f3",
+      "anchor": [
+        41.0,
+        75.9316859911018
+      ]
+    },
+    {
+      "key": "guard-whole-003",
+      "file": "whole/guard-whole-003.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\art-drafts\\core-elite-guard-gpu-candidate-r57\\library\\whole\\guard-whole-003.png",
+        "sha256": "0408e2d811f1ec1a057b0004cfed9eb9cb559e3757e5fa13d283d4f9679d4b0d",
+        "bytes": 9493
+      },
+      "width": 109,
+      "height": 84,
+      "rgbaSha256": "90b0dbe48728fb73b6cf0f56f5e2e2ad62a23eb306f9bb648dc17d7ab801d77c",
+      "anchor": [
+        45.01470588235294,
+        75.9316859911018
+      ]
+    },
+    {
+      "key": "guard-whole-004",
+      "file": "whole/guard-whole-004.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\art-drafts\\core-elite-guard-gpu-candidate-r57\\library\\whole\\guard-whole-004.png",
+        "sha256": "e9dd33ac83b12d7e509d77108c3cc1f6c87328ed80cdce784da45b954144d2cd",
+        "bytes": 9645
+      },
+      "width": 110,
+      "height": 86,
+      "rgbaSha256": "dfc47344d702b6adfde110f7c5f6512838f6fca76461723098006e631d4266e5",
+      "anchor": [
+        46.71641791044776,
+        76.9316859911018
+      ]
+    },
+    {
+      "key": "guard-whole-005",
+      "file": "whole/guard-whole-005.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\art-drafts\\core-elite-guard-gpu-candidate-r57\\library\\whole\\guard-whole-005.png",
+        "sha256": "454552efdd4771831caafbb8098b2104647c911df77dc453e71b9a46140ff549",
+        "bytes": 8990
+      },
+      "width": 102,
+      "height": 79,
+      "rgbaSha256": "a461d7d176150ea278459771c82a560dcfc2f17a10bf5438626f2abf49d1e67e",
+      "anchor": [
+        40.705882352941174,
+        74.9316859911018
+      ]
+    },
+    {
+      "key": "guard-whole-006",
+      "file": "whole/guard-whole-006.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\art-drafts\\core-elite-guard-gpu-candidate-r57\\library\\whole\\guard-whole-006.png",
+        "sha256": "b7472f58792bef29ab8aae747db678c179c9f8b43a483f0d5915046a37bc2d67",
+        "bytes": 9001
+      },
+      "width": 120,
+      "height": 93,
+      "rgbaSha256": "93572b366c220a5747d4db3a5773b6cf37b9766aff18312177f3310566001071",
+      "anchor": [
+        51.651515151515156,
+        83.9316859911018
+      ]
+    },
+    {
+      "key": "guard-whole-007",
+      "file": "whole/guard-whole-007.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\art-drafts\\core-elite-guard-gpu-candidate-r57\\library\\whole\\guard-whole-007.png",
+        "sha256": "75ebd64ed96da392657dce23e08529f26d2b0f91c55438f6b5c04c5402b9b718",
+        "bytes": 9597
+      },
+      "width": 113,
+      "height": 88,
+      "rgbaSha256": "4271e8dfcc00959700f6e8ffbb7ae0c0c77282207e9b9435633ab94b73746d42",
+      "anchor": [
+        47.14925373134328,
+        77.9316859911018
+      ]
+    },
+    {
+      "key": "guard-whole-008",
+      "file": "whole/guard-whole-008.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\art-drafts\\core-elite-guard-gpu-candidate-r57\\library\\whole\\guard-whole-008.png",
+        "sha256": "f05e6587563c36ceb0fb07058cb66e54f74dddeda4cffdac94183ed1a81f6f64",
+        "bytes": 9904
+      },
+      "width": 115,
+      "height": 89,
+      "rgbaSha256": "eb544eb7ce725b83830a1b93e4841294f36a305113d88c670d5c97ae11584bd1",
+      "anchor": [
+        49.371428571428574,
+        79.9316859911018
+      ]
+    },
+    {
+      "key": "guard-whole-009",
+      "file": "whole/guard-whole-009.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\art-drafts\\core-elite-guard-gpu-candidate-r57\\library\\whole\\guard-whole-009.png",
+        "sha256": "6a9a5e23ce89831505f796e6c6ef5d1596e69389eb9e096d168f1dbc1407c1aa",
+        "bytes": 9239
+      },
+      "width": 90,
+      "height": 81,
+      "rgbaSha256": "6955707b800543d93ce0c31d81ebce6d0da7d710a5b1519d6a051af4fb8c2c8e",
+      "anchor": [
+        25.68,
+        72.9316859911018
+      ]
+    },
+    {
+      "key": "guard-whole-010",
+      "file": "whole/guard-whole-010.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\art-drafts\\core-elite-guard-gpu-candidate-r57\\library\\whole\\guard-whole-010.png",
+        "sha256": "65cee2d3f3afb8a54e93d5e00c3f66aeb69e17d1b592f5f001328493e03008b5",
+        "bytes": 9334
+      },
+      "width": 79,
+      "height": 81,
+      "rgbaSha256": "c8c3a5517e8bff3bdaaf16004902e6059d9c90414e5b29dc38a5a0b72a98383e",
+      "anchor": [
+        31.06329113924051,
+        73.9316859911018
+      ]
+    },
+    {
+      "key": "guard-whole-011",
+      "file": "whole/guard-whole-011.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\art-drafts\\core-elite-guard-gpu-candidate-r57\\library\\whole\\guard-whole-011.png",
+        "sha256": "53cffc1282697566813702473a0d7132bdc3d9f5d76fcb9c7c105439f2a5f771",
+        "bytes": 9894
+      },
+      "width": 108,
+      "height": 76,
+      "rgbaSha256": "94fb2d69e181e514a4d4b74c64a6e6b526888df8470ece66927deed6eea23a2d",
+      "anchor": [
+        51.808510638297875,
+        73.9316859911018
+      ]
+    },
+    {
+      "key": "guard-whole-012",
+      "file": "whole/guard-whole-012.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\art-drafts\\core-elite-guard-gpu-candidate-r57\\library\\whole\\guard-whole-012.png",
+        "sha256": "3d7bfdfbbbff44a57060a78cd00b378f685b7e945789b2500eac3fdc58dcdbc1",
+        "bytes": 10177
+      },
+      "width": 110,
+      "height": 76,
+      "rgbaSha256": "53a1d22d4098360d2c0a870fc9fda32dfd850cfd7298bfa63464d156bd433fc4",
+      "anchor": [
+        59.543689320388346,
+        73.9316859911018
+      ]
+    },
+    {
+      "key": "guard-whole-013",
+      "file": "whole/guard-whole-013.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\art-drafts\\core-elite-guard-gpu-candidate-r57\\library\\whole\\guard-whole-013.png",
+        "sha256": "f43d7e499dc2515c7805b51ad4d29f6820b7744914b704ba2d7bd7591e21847f",
+        "bytes": 10201
+      },
+      "width": 107,
+      "height": 77,
+      "rgbaSha256": "4ca30b46f098536e67cfb77b1418b35469f3d03cf9a22f919b2179fcb7bc29dc",
+      "anchor": [
+        59.873786407766985,
+        74.9316859911018
+      ]
+    },
+    {
+      "key": "guard-whole-014",
+      "file": "whole/guard-whole-014.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\art-drafts\\core-elite-guard-gpu-candidate-r57\\library\\whole\\guard-whole-014.png",
+        "sha256": "3f8c26593438bfa3cdedd8b17438a8b692c6ae472e5dac4d3baec35e6b07d1c8",
+        "bytes": 10471
+      },
+      "width": 110,
+      "height": 79,
+      "rgbaSha256": "e8824d67184202978ec8e5367f9c2fd5ebdf2f73fda31823ece70d07f75ab405",
+      "anchor": [
+        60.443396226415096,
+        75.9316859911018
+      ]
+    },
+    {
+      "key": "guard-whole-015",
+      "file": "whole/guard-whole-015.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\art-drafts\\core-elite-guard-gpu-candidate-r57\\library\\whole\\guard-whole-015.png",
+        "sha256": "6d82b3e9bf427a46b8c23ef2c8e3ea5371c06152fd9a3666551df530be4d37f1",
+        "bytes": 10209
+      },
+      "width": 111,
+      "height": 78,
+      "rgbaSha256": "1f385cf4df2fde169ac543ca8394c77d3881259281a050185fffddf996656860",
+      "anchor": [
+        61.44444444444445,
+        75.9316859911018
+      ]
+    },
+    {
+      "key": "guard-whole-016",
+      "file": "whole/guard-whole-016.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\art-drafts\\core-elite-guard-gpu-candidate-r57\\library\\whole\\guard-whole-016.png",
+        "sha256": "54dec2fea8b039f89c641ee2639abe54682bb179de476a6fadf17af088472298",
+        "bytes": 9766
+      },
+      "width": 146,
+      "height": 76,
+      "rgbaSha256": "cad09df88d280cb2784e47595026e91bca659e1c6dc50e1bf707ab0001cbe2fb",
+      "anchor": [
+        38.686440677966104,
+        69.9316859911018
+      ]
+    },
+    {
+      "key": "guard-whole-017",
+      "file": "whole/guard-whole-017.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\art-drafts\\core-elite-guard-gpu-candidate-r57\\library\\whole\\guard-whole-017.png",
+        "sha256": "794ccad2e0a8b4bb408975de145a50b17d3faa64f7e999aa2779c40d93e7aefc",
+        "bytes": 9827
+      },
+      "width": 130,
+      "height": 73,
+      "rgbaSha256": "56b156db79b1b7adb8ababf310a80f617acb778a2d7b22af2da778c25ae8f4c0",
+      "anchor": [
+        31.736842105263158,
+        66.9316859911018
+      ]
+    },
+    {
+      "key": "guard-whole-018",
+      "file": "whole/guard-whole-018.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\art-drafts\\core-elite-guard-gpu-candidate-r57\\library\\whole\\guard-whole-018.png",
+        "sha256": "28f8f8867e1800b7de1b076e7f582b91cab419ebe37e84875f3644755aee3bff",
+        "bytes": 9950
+      },
+      "width": 136,
+      "height": 77,
+      "rgbaSha256": "39c9e616599422b825f4afcbd0e0269956e1f4f3c7c8f9f40a3883833965f4f9",
+      "anchor": [
+        35.65486725663717,
+        69.9316859911018
+      ]
+    },
+    {
+      "key": "guard-whole-019",
+      "file": "whole/guard-whole-019.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\art-drafts\\core-elite-guard-gpu-candidate-r57\\library\\whole\\guard-whole-019.png",
+        "sha256": "6e9578c34dd17a889348d6e4c581b8ab4c5a7b59aeb763637afc25389fb00607",
+        "bytes": 9784
+      },
+      "width": 133,
+      "height": 73,
+      "rgbaSha256": "ab1495c2c06f8da2071a55cbc1580efedf6ff00a396f8e1fa362c5a2022adf9c",
+      "anchor": [
+        31.19298245614035,
+        68.9316859911018
+      ]
+    },
+    {
+      "key": "guard-whole-020",
+      "file": "whole/guard-whole-020.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\art-drafts\\core-elite-guard-gpu-candidate-r57\\library\\whole\\guard-whole-020.png",
+        "sha256": "5cd79cc9fe627c5d3eec51d67c079e434964a2b9e765d061be5397a0240aea1d",
+        "bytes": 9667
+      },
+      "width": 137,
+      "height": 78,
+      "rgbaSha256": "13d860474a48d99289f83445c44f85840243192bd4cfd70520cb9ca095a38c58",
+      "anchor": [
+        36.76991150442478,
+        70.9316859911018
+      ]
+    },
+    {
+      "key": "guard-whole-021",
+      "file": "whole/guard-whole-021.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\art-drafts\\core-elite-guard-gpu-candidate-r57\\library\\whole\\guard-whole-021.png",
+        "sha256": "2158dda85e15fbcbc9fa5d597c65b435cd11264f732a8366b6de2e7a94b55df0",
+        "bytes": 10724
+      },
+      "width": 133,
+      "height": 80,
+      "rgbaSha256": "a6ec2de9f6e8e4cfaeae6a73887af5225d3dcc50edac836c03ff7f4b0d8599c8",
+      "anchor": [
+        32.3,
+        69.9316859911018
+      ]
+    },
+    {
+      "key": "guard-whole-022",
+      "file": "whole/guard-whole-022.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\art-drafts\\core-elite-guard-gpu-candidate-r57\\library\\whole\\guard-whole-022.png",
+        "sha256": "4ddf0cb7020c9c719b460707befb8d3482983f2561a24d29faaaa3995c268bbf",
+        "bytes": 9707
+      },
+      "width": 98,
+      "height": 107,
+      "rgbaSha256": "92d6ca80961819c2112d1402e4c753faedf45804bb38d7c3dfd371d9afe5945c",
+      "anchor": [
+        34.63076923076923,
+        93.9316859911018
+      ]
+    },
+    {
+      "key": "guard-whole-023",
+      "file": "whole/guard-whole-023.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\art-drafts\\core-elite-guard-gpu-candidate-r57\\library\\whole\\guard-whole-023.png",
+        "sha256": "67552c0ecca3299dbdee0e606639b8ef67f0a0ff1edee15c574b8e94d67322cf",
+        "bytes": 8660
+      },
+      "width": 71,
+      "height": 80,
+      "rgbaSha256": "9808ce0ad0a8e5d00a84e471896e194bd740b0d7aace0515e5e8becb5cf65ec8",
+      "anchor": [
+        24.266666666666666,
+        71.9316859911018
+      ]
+    },
+    {
+      "key": "guard-whole-024",
+      "file": "whole/guard-whole-024.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\art-drafts\\core-elite-guard-gpu-candidate-r57\\library\\whole\\guard-whole-024.png",
+        "sha256": "54ad8a19c7e7ab05760a749433e1de0fdb3641e0329d1316e40f225e769a1d2a",
+        "bytes": 9005
+      },
+      "width": 87,
+      "height": 83,
+      "rgbaSha256": "432fe0ee2fc3290c73f2d97962f5eab84427d5a60a43d1830a6bc508ed8ab44e",
+      "anchor": [
+        32.6865671641791,
+        74.9316859911018
+      ]
+    },
+    {
+      "key": "guard-whole-025",
+      "file": "whole/guard-whole-025.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\art-drafts\\core-elite-guard-gpu-candidate-r57\\library\\whole\\guard-whole-025.png",
+        "sha256": "6a565c2c37192a6a85700ce76c52dedbab8296c25f3a266c675a28a11bbb222b",
+        "bytes": 9720
+      },
+      "width": 80,
+      "height": 77,
+      "rgbaSha256": "5d9aa79cd80ff83902fcf878ae9bdc0197bd7adccb50ac736b9366f54fb78452",
+      "anchor": [
+        31.205882352941178,
+        73.9316859911018
+      ]
+    },
+    {
+      "key": "guard-whole-026",
+      "file": "whole/guard-whole-026.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\art-drafts\\core-elite-guard-gpu-candidate-r57\\library\\whole\\guard-whole-026.png",
+        "sha256": "70d5a08091311c27cc48ebc686655ff0314710d4f0ef908c3e48e6e7fae4eef2",
+        "bytes": 9947
+      },
+      "width": 88,
+      "height": 87,
+      "rgbaSha256": "2b200b3123c45591824947716ee78af4ca824134a190c01cc6b5b7652650c099",
+      "anchor": [
+        33.67567567567568,
+        80.9316859911018
+      ]
+    },
+    {
+      "key": "guard-whole-027",
+      "file": "whole/guard-whole-027.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\art-drafts\\core-elite-guard-gpu-candidate-r57\\library\\whole\\guard-whole-027.png",
+        "sha256": "552f5c51931f3927a781d0bade519504961902530420e774e00d8a330be02e87",
+        "bytes": 9554
+      },
+      "width": 88,
+      "height": 81,
+      "rgbaSha256": "49aefc9805d85fbc48328d3f23f631317e5e016a900368224aae2835cfbcc1ef",
+      "anchor": [
+        30.65753424657534,
+        75.9316859911018
+      ]
+    },
+    {
+      "key": "guard-whole-028",
+      "file": "whole/guard-whole-028.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\art-drafts\\core-elite-guard-gpu-candidate-r57\\library\\whole\\guard-whole-028.png",
+        "sha256": "b34c76d32c47e90981bf93b1f0d4b43212c04f88306d49fff27ff3a633415c26",
+        "bytes": 10733
+      },
+      "width": 96,
+      "height": 94,
+      "rgbaSha256": "741a0ff107fab8ce0ff045698a9794deba279b2545d99122571d64f8061342a5",
+      "anchor": [
+        40.85714285714286,
+        83.9316859911018
+      ]
+    },
+    {
+      "key": "guard-whole-029",
+      "file": "whole/guard-whole-029.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\art-drafts\\core-elite-guard-gpu-candidate-r57\\library\\whole\\guard-whole-029.png",
+        "sha256": "56c532d9f4d98fd74129d8e519e23ad58aeb7e54446d7dd3ae7c0627a6ffd003",
+        "bytes": 11289
+      },
+      "width": 98,
+      "height": 94,
+      "rgbaSha256": "4dd5a4c3d33a37063e50cc4579212f0a8445d1b0753dc0dc4975359a422f7298",
+      "anchor": [
+        39.84931506849315,
+        83.9316859911018
+      ]
+    },
+    {
+      "key": "guard-whole-030",
+      "file": "whole/guard-whole-030.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\art-drafts\\core-elite-guard-gpu-candidate-r57\\library\\whole\\guard-whole-030.png",
+        "sha256": "d7512f21e89ab29b5020dffe7c5eb87250801ab06ffb1aed4e465061f6270261",
+        "bytes": 8717
+      },
+      "width": 86,
+      "height": 82,
+      "rgbaSha256": "ff19526a3a9c9d22b140eb0df4c9104790e1f0d94a0192b03b1d0b954d521ff2",
+      "anchor": [
+        33.34285714285714,
+        76.9316859911018
+      ]
+    },
+    {
+      "key": "guard-whole-031",
+      "file": "whole/guard-whole-031.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\art-drafts\\core-elite-guard-gpu-candidate-r57\\library\\whole\\guard-whole-031.png",
+        "sha256": "c684c06770afe82108b48804200cdb8ed99cab2ce82e5bf38813b9eb22827c4b",
+        "bytes": 10540
+      },
+      "width": 81,
+      "height": 76,
+      "rgbaSha256": "27b8f227e39992a42f44b0fcfcf1f6ad4110307089f543f5d65cb7d7708dcabc",
+      "anchor": [
+        33.0,
+        72.9316859911018
+      ]
+    },
+    {
+      "key": "guard-whole-032",
+      "file": "whole/guard-whole-032.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\art-drafts\\core-elite-guard-gpu-candidate-r57\\library\\whole\\guard-whole-032.png",
+        "sha256": "ef6bad6e5c521851ff6100c39fca78397d097997a0272fc96398f28f86c1b736",
+        "bytes": 10054
+      },
+      "width": 95,
+      "height": 75,
+      "rgbaSha256": "ac3ec13e17dc2529e9d82291241ada2c6814ea4627a3765e146a382b8d575110",
+      "anchor": [
+        42.89655172413793,
+        71.9316859911018
+      ]
+    },
+    {
+      "key": "guard-whole-033",
+      "file": "whole/guard-whole-033.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\art-drafts\\core-elite-guard-gpu-candidate-r57\\library\\whole\\guard-whole-033.png",
+        "sha256": "e8bc5a3f943a31f1e551c5db9182bb95c145f571aaa5c84a6a6e92dab37a330d",
+        "bytes": 9485
+      },
+      "width": 80,
+      "height": 77,
+      "rgbaSha256": "b26ac0bbd7983f43a2cbe46b8b4dc81604327188a334c7ee29ef4c6cd3b11e11",
+      "anchor": [
+        29.411764705882355,
+        72.9316859911018
+      ]
+    },
+    {
+      "key": "guard-whole-034",
+      "file": "whole/guard-whole-034.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\art-drafts\\core-elite-guard-gpu-candidate-r57\\library\\whole\\guard-whole-034.png",
+        "sha256": "4508369506dd479e856d786ef92bfbd2756a58cfd4c88b4a93e2c3252145d82e",
+        "bytes": 10229
+      },
+      "width": 92,
+      "height": 88,
+      "rgbaSha256": "ef226fd2619518f66a33298bd231c9b9ca637df5a7598e173073fc3d7422b994",
+      "anchor": [
+        41.205882352941174,
+        84.9316859911018
+      ]
+    },
+    {
+      "key": "guard-whole-035",
+      "file": "whole/guard-whole-035.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\art-drafts\\core-elite-guard-gpu-candidate-r57\\library\\whole\\guard-whole-035.png",
+        "sha256": "028588750fb8df6e37516d53750fd70ab080902d2cdcd927d3e0ce972d58e10f",
+        "bytes": 10868
+      },
+      "width": 99,
+      "height": 80,
+      "rgbaSha256": "5c673442c456da632b2afed1ffc36d0deb494eccbddbe3d96968590ea04f7c0b",
+      "anchor": [
+        45.758620689655174,
+        74.9316859911018
+      ]
+    },
+    {
+      "key": "guard-whole-036",
+      "file": "whole/guard-whole-036.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\art-drafts\\core-elite-guard-gpu-candidate-r57\\library\\whole\\guard-whole-036.png",
+        "sha256": "495788a49b683a30a934a29a0d69645cf7fcb34cb0040dc32381d988391b3eea",
+        "bytes": 9784
+      },
+      "width": 84,
+      "height": 81,
+      "rgbaSha256": "669df2d20bf17259e7550dee3c73100bc37a693f864b8de96be59bd46b05c168",
+      "anchor": [
+        32.76470588235294,
+        75.9316859911018
+      ]
+    },
+    {
+      "key": "guard-whole-037",
+      "file": "whole/guard-whole-037.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\art-drafts\\core-elite-guard-gpu-candidate-r57\\library\\whole\\guard-whole-037.png",
+        "sha256": "46c1ddbecc2559e01282a82da8984a14cf01934b6c6ddca534654a0c0aa75a30",
+        "bytes": 10361
+      },
+      "width": 87,
+      "height": 83,
+      "rgbaSha256": "3cd17fb30dbae7fc20eb55baa5932b24b77c4dbece497dba881fc46c842ba2a4",
+      "anchor": [
+        36.85074626865672,
+        79.9316859911018
+      ]
+    },
+    {
+      "key": "guard-whole-038",
+      "file": "whole/guard-whole-038.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\art-drafts\\core-elite-guard-gpu-candidate-r57\\library\\whole\\guard-whole-038.png",
+        "sha256": "a6c9f958f92775cc372f52dff37d44bc05c9b9f342e3e6c057aa7a990ad00f6a",
+        "bytes": 10982
+      },
+      "width": 98,
+      "height": 79,
+      "rgbaSha256": "cb82defee2ef5a2f99df8c88488ec903936fd017552a588d405c0ce5e9f92843",
+      "anchor": [
+        46.298850574712645,
+        74.9316859911018
+      ]
+    },
+    {
+      "key": "guard-whole-039",
+      "file": "whole/guard-whole-039.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\art-drafts\\core-elite-guard-gpu-candidate-r57\\library\\whole\\guard-whole-039.png",
+        "sha256": "1272dd6fcd0a970e4d34c6e11f340e55aa13583438cfb673ed7eea948e075f1f",
+        "bytes": 9437
+      },
+      "width": 85,
+      "height": 79,
+      "rgbaSha256": "d1da75ca41bef3e0634eff1517017f8c6b7ea429d8ea075d06aee3ec55b78922",
+      "anchor": [
+        33.0,
+        74.9316859911018
+      ]
+    },
+    {
+      "key": "guard-whole-040",
+      "file": "whole/guard-whole-040.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\art-drafts\\core-elite-guard-gpu-candidate-r57\\library\\whole\\guard-whole-040.png",
+        "sha256": "be45fbe0628d4b381dca65e3c55a21e212be4e84cd2669dd3a208307bfc652e0",
+        "bytes": 10732
+      },
+      "width": 94,
+      "height": 78,
+      "rgbaSha256": "b15c0ec380ac9df666adbc3fe9de293e8cc6969386b9f90bf5f7ddaea33b140a",
+      "anchor": [
+        44.0625,
+        72.9316859911018
+      ]
+    },
+    {
+      "key": "guard-whole-041",
+      "file": "whole/guard-whole-041.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\art-drafts\\core-elite-guard-gpu-candidate-r57\\library\\whole\\guard-whole-041.png",
+        "sha256": "4962e03d3e87442469182e9ded8da32709cfc3a5ff57da5c742221f4056441dc",
+        "bytes": 9681
+      },
+      "width": 100,
+      "height": 74,
+      "rgbaSha256": "5b9f1690cbb8e2d4f7865aca0d66c7d7430bfc68e94572f61d7173a3365bc734",
+      "anchor": [
+        40.0,
+        69.9316859911018
+      ]
+    },
+    {
+      "key": "guard-whole-042",
+      "file": "whole/guard-whole-042.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\art-drafts\\core-elite-guard-gpu-candidate-r57\\library\\whole\\guard-whole-042.png",
+        "sha256": "6dbd441f29d61320efb76328f7170a6921fe143bef04155cf888a3c17f638383",
+        "bytes": 9390
+      },
+      "width": 98,
+      "height": 86,
+      "rgbaSha256": "1f8f33ed1c0a4919255cc7516da0c67d334cf5db8e9e34d398f62cb35c7d45da",
+      "anchor": [
+        38.9375,
+        79.9316859911018
+      ]
+    },
+    {
+      "key": "guard-whole-043",
+      "file": "whole/guard-whole-043.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\art-drafts\\core-elite-guard-gpu-candidate-r57\\library\\whole\\guard-whole-043.png",
+        "sha256": "b86242ebd4d0f3a6b56dc430bcf1d15df5a8dcec4b676cd751bf694e0cf1b69f",
+        "bytes": 7998
+      },
+      "width": 72,
+      "height": 83,
+      "rgbaSha256": "c8218a933ac6de0be66340241c6ba2cf7e671cfd384baa5dd557b1d4be90c882",
+      "anchor": [
+        26.983050847457626,
+        75.9316859911018
+      ]
+    },
+    {
+      "key": "guard-whole-044",
+      "file": "whole/guard-whole-044.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\art-drafts\\core-elite-guard-gpu-candidate-r57\\library\\whole\\guard-whole-044.png",
+        "sha256": "aeeda754931394c7dc46e55f7d75f603bddd6a330dfe7ffeb6d768e2fd992a50",
+        "bytes": 9025
+      },
+      "width": 76,
+      "height": 89,
+      "rgbaSha256": "c34b2d6621420bcafe406cb0bc111a84b194a82d8c610953046ab4576c8b8848",
+      "anchor": [
+        27.3728813559322,
+        80.9316859911018
+      ]
+    },
+    {
+      "key": "guard-whole-045",
+      "file": "whole/guard-whole-045.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\art-drafts\\core-elite-guard-gpu-candidate-r57\\library\\whole\\guard-whole-045.png",
+        "sha256": "682eedce9b1b3e05404fd5698db279122e6a2a04db9b8d293518273916d65877",
+        "bytes": 10315
+      },
+      "width": 89,
+      "height": 87,
+      "rgbaSha256": "b0fe8dd789db1a9178fa89424fcc28ec14669e1a61de86297472050d7c743b17",
+      "anchor": [
+        41.83783783783784,
+        68.9316859911018
+      ]
+    },
+    {
+      "key": "guard-whole-046",
+      "file": "whole/guard-whole-046.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\art-drafts\\core-elite-guard-gpu-candidate-r57\\library\\whole\\guard-whole-046.png",
+        "sha256": "e6a66d5f4f6128aee525edaef3917747f613915283d8f5a7c193eb23ff817633",
+        "bytes": 11321
+      },
+      "width": 103,
+      "height": 103,
+      "rgbaSha256": "92dde9abb7fc3321ff5a8aa966af060988a66bb6ea800c525f08221d8a134d53",
+      "anchor": [
+        46.0,
+        91.9316859911018
+      ]
+    },
+    {
+      "key": "guard-whole-047",
+      "file": "whole/guard-whole-047.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\art-drafts\\core-elite-guard-gpu-candidate-r57\\library\\whole\\guard-whole-047.png",
+        "sha256": "c7c703b45edaa373cae4e7d79a196ee1e3cb256128cc75beba59167ee996be62",
+        "bytes": 11716
+      },
+      "width": 98,
+      "height": 94,
+      "rgbaSha256": "8482db3cdea22d0eeb44d6c654cfcb019abb7447bda4b96cb34eb28eb7a0a459",
+      "anchor": [
+        45.97260273972603,
+        81.9316859911018
+      ]
+    },
+    {
+      "key": "guard-whole-048",
+      "file": "whole/guard-whole-048.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\art-drafts\\core-elite-guard-gpu-candidate-r57\\library\\whole\\guard-whole-048.png",
+        "sha256": "1e698c84cd4efb1be8359fb2d7bac253448f0d907f02cf539e99c16eaa92036a",
+        "bytes": 10074
+      },
+      "width": 83,
+      "height": 83,
+      "rgbaSha256": "1760ab74735722b7bd4a178668ea4c5a6f11d31a079f2d78a8bd20a64d8354c5",
+      "anchor": [
+        34.88405797101449,
+        75.9316859911018
+      ]
+    },
+    {
+      "key": "guard-whole-049",
+      "file": "whole/guard-whole-049.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\art-drafts\\core-elite-guard-gpu-candidate-r57\\library\\whole\\guard-whole-049.png",
+        "sha256": "6ce6325b607e7947cc39b36ac3c482cef8aaabf51719aeb6e54bcd1f4a7d3ef2",
+        "bytes": 7296
+      },
+      "width": 75,
+      "height": 71,
+      "rgbaSha256": "d42fe51b8d01f1516a75ec75d68ac5faa25eb631582ed6cd037027b6882d66c4",
+      "anchor": [
+        28.705882352941178,
+        68.9316859911018
+      ]
+    },
+    {
+      "key": "guard-whole-050",
+      "file": "whole/guard-whole-050.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\art-drafts\\core-elite-guard-gpu-candidate-r57\\library\\whole\\guard-whole-050.png",
+        "sha256": "baa52e5415ce5637f66b8035bb8d28a406f01c8cf33fe52ebdcf19959a88dea9",
+        "bytes": 11926
+      },
+      "width": 71,
+      "height": 79,
+      "rgbaSha256": "a0d5150c841d214451440c4e4ff9feec80a6f6ad2345fd6cd6284ee98d221a5b",
+      "anchor": [
+        24.0,
+        68.9316859911018
+      ]
+    },
+    {
+      "key": "guard-whole-051",
+      "file": "whole/guard-whole-051.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\art-drafts\\core-elite-guard-gpu-candidate-r57\\library\\whole\\guard-whole-051.png",
+        "sha256": "7c47c8d3c9986121c1a0cbd3f299f22f1d9a8ed1f31dd6b6810ae48d87bb4583",
+        "bytes": 7590
+      },
+      "width": 74,
+      "height": 87,
+      "rgbaSha256": "cd115db1cf2bd285ae7577732b38fc70ad512a1e5018ee9d7346597b263be10a",
+      "anchor": [
+        32.59701492537313,
+        81.9316859911018
+      ]
+    },
+    {
+      "key": "guard-whole-052",
+      "file": "whole/guard-whole-052.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\art-drafts\\core-elite-guard-gpu-candidate-r57\\library\\whole\\guard-whole-052.png",
+        "sha256": "b5e488dd2fa83d1721d89aab4f758703cf94048804be5ba782fdf33dfb97f16c",
+        "bytes": 8488
+      },
+      "width": 73,
+      "height": 80,
+      "rgbaSha256": "3e1f1f56d2186197d005e822a0c6148a3c4f255a2d987c4d407653b5d25b14f6",
+      "anchor": [
+        43.24285714285715,
+        81.9316859911018
+      ]
+    },
+    {
+      "key": "guard-whole-053",
+      "file": "whole/guard-whole-053.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\art-drafts\\core-elite-guard-gpu-candidate-r57\\library\\whole\\guard-whole-053.png",
+        "sha256": "0d1617a49f2a7356f5567e129ad82d43b8d4a6beba0e67e90322e5df0959d9fd",
+        "bytes": 9509
+      },
+      "width": 94,
+      "height": 77,
+      "rgbaSha256": "0724e8b355285d5900f273af635de5fb674f96861c073b5059504bf0f634cffa",
+      "anchor": [
+        62.04819277108433,
+        76.9316859911018
+      ]
+    },
+    {
+      "key": "guard-whole-054",
+      "file": "whole/guard-whole-054.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\art-drafts\\core-elite-guard-gpu-candidate-r57\\library\\whole\\guard-whole-054.png",
+        "sha256": "3fd8b77baae9856a519bba8debf4716dea890f2f54a42832800816866c2e6a58",
+        "bytes": 5769
+      },
+      "width": 113,
+      "height": 47,
+      "rgbaSha256": "fc191234300a6def3078ef25c9c8f4daf71defeb17fe23430588ccee8d33e57c",
+      "anchor": [
+        80.04395604395604,
+        42.9316859911018
+      ]
+    },
+    {
+      "key": "guard-whole-055",
+      "file": "whole/guard-whole-055.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\art-drafts\\core-elite-guard-gpu-candidate-r57\\library\\whole\\guard-whole-055.png",
+        "sha256": "28942e2beadde26eb9bbd3ac3d879714e021717450ba9e89a87c67d4bf3a6b84",
+        "bytes": 8145
+      },
+      "width": 119,
+      "height": 69,
+      "rgbaSha256": "ab95ea8b0bac7084a364f9a3b0c967c89a30202ff9280b8ead5d97729162a054",
+      "anchor": [
+        88.0,
+        48.9316859911018
+      ]
+    },
+    {
+      "key": "guard-whole-056",
+      "file": "whole/guard-whole-056.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\art-drafts\\core-elite-guard-gpu-candidate-r57\\library\\whole\\guard-whole-056.png",
+        "sha256": "af9d88a1b0f05bbf34189b1df22a3c0d450d64ea84d83954718fe3dca5ee4ca9",
+        "bytes": 8318
+      },
+      "width": 81,
+      "height": 81,
+      "rgbaSha256": "cb673cca0142d8ed03ee5dee5f17b033c7e1fd52174575f7e5f6416dd5bbae0e",
+      "anchor": [
+        56.25,
+        79.9316859911018
+      ]
+    },
+    {
+      "key": "guard-whole-057",
+      "file": "whole/guard-whole-057.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\art-drafts\\core-elite-guard-gpu-candidate-r57\\library\\whole\\guard-whole-057.png",
+        "sha256": "d722d612855b1a101b2fc1db1f5a66cc0e1bf5fc328a1ce3c244d2b7b70ceb10",
+        "bytes": 7520
+      },
+      "width": 126,
+      "height": 53,
+      "rgbaSha256": "ffda3dbecb7a29d75836327f289b46eafb22d4713aac1f387644fb8714b40eb1",
+      "anchor": [
+        94.8,
+        45.9316859911018
+      ]
+    },
+    {
+      "key": "guard-whole-058",
+      "file": "whole/guard-whole-058.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\art-drafts\\core-elite-guard-gpu-candidate-r57\\library\\whole\\guard-whole-058.png",
+        "sha256": "14c556fe3b9f5e2825e78b7f407d485ccbb297e6df3ab17817be820ec4f5ec31",
+        "bytes": 5665
+      },
+      "width": 105,
+      "height": 40,
+      "rgbaSha256": "97ac904dbb8850a9842a24b956f800ae8c29f536f86ad943dc4d08fad725edae",
+      "anchor": [
+        78.5,
+        43.9316859911018
+      ]
+    },
+    {
+      "key": "guard-whole-059",
+      "file": "whole/guard-whole-059.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\art-drafts\\core-elite-guard-gpu-candidate-r57\\library\\whole\\guard-whole-059.png",
+        "sha256": "e844cf807d0d5c71d6cb13bb9c3ecd21a7f462d159622a1e7503e9d07450f39d",
+        "bytes": 5852
+      },
+      "width": 127,
+      "height": 42,
+      "rgbaSha256": "a3e72cd1211810653afea44fa80d6bfdcf42aaa24df5783dc05c93792994a43c",
+      "anchor": [
+        94.63106796116504,
+        40.9316859911018
+      ]
+    },
+    {
+      "key": "guard-whole-060",
+      "file": "whole/guard-whole-060.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\art-drafts\\core-elite-guard-gpu-candidate-r57\\library\\whole\\guard-whole-060.png",
+        "sha256": "26421b89df47268a1213830d4757951a7cd7bac559f36c4f4ab129780972cade",
+        "bytes": 9752
+      },
+      "width": 89,
+      "height": 76,
+      "rgbaSha256": "ffaf181f5ed01b8fd907d2593886a0e741c15df99d03978ec722fa52a087ad16",
+      "anchor": [
+        40.91566265060241,
+        66.9316859911018
+      ]
+    },
+    {
+      "key": "guard-whole-061",
+      "file": "whole/guard-whole-061.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\art-drafts\\core-elite-guard-gpu-candidate-r57\\library\\whole\\guard-whole-061.png",
+        "sha256": "c3a3c38f9524b725ab1cb51e88acd7a3feff87d622109e9ba5c7d1dc4c5f43eb",
+        "bytes": 10197
+      },
+      "width": 78,
+      "height": 90,
+      "rgbaSha256": "5e95dbae63e5cd4cb4b8c6d98de3521695ae7757f9396e44149be94df49d123f",
+      "anchor": [
+        41.46052631578947,
+        63.9316859911018
+      ]
+    },
+    {
+      "key": "guard-whole-062",
+      "file": "whole/guard-whole-062.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\art-drafts\\core-elite-guard-gpu-candidate-r57\\library\\whole\\guard-whole-062.png",
+        "sha256": "ed4dad940d2820b179ca028aa6a402031caa6c5e671dfb421e66ed9ee252f9d9",
+        "bytes": 10023
+      },
+      "width": 91,
+      "height": 79,
+      "rgbaSha256": "07f9e3159068fff49ee2435ea12a90f0fe4bea3cca6341b8c3d32ea699317a96",
+      "anchor": [
+        40.32142857142857,
+        71.9316859911018
+      ]
+    },
+    {
+      "key": "guard-whole-063",
+      "file": "whole/guard-whole-063.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\art-drafts\\core-elite-guard-gpu-candidate-r57\\library\\whole\\guard-whole-063.png",
+        "sha256": "898dbdf11043152fdf1c2889e1154f666e0a47b1e1529882576853cf1e1d2524",
+        "bytes": 6758
+      },
+      "width": 92,
+      "height": 59,
+      "rgbaSha256": "3ca50b550c25b2efa5d80ed4ae9ed55c32e0a3053122a0230fecfc2c38813b6a",
+      "anchor": [
+        51.487804878048784,
+        62.93168599110181
+      ]
+    },
+    {
+      "key": "guard-whole-064",
+      "file": "whole/guard-whole-064.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\art-drafts\\core-elite-guard-gpu-candidate-r57\\library\\whole\\guard-whole-064.png",
+        "sha256": "0bff0f71901ae7d7bee4ad2ef76f5ad01e37cdf6573d3a9335c864054d26180d",
+        "bytes": 7158
+      },
+      "width": 73,
+      "height": 56,
+      "rgbaSha256": "e2199168e332d639d0df5a41c7d6f8ee071e8352da71b703e9a2ea589dabb4b3",
+      "anchor": [
+        24.0,
+        56.931685991101794
+      ]
+    },
+    {
+      "key": "guard-whole-065",
+      "file": "whole/guard-whole-065.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\art-drafts\\core-elite-guard-gpu-candidate-r57\\library\\whole\\guard-whole-065.png",
+        "sha256": "65abf391b614ffb499f43347b0cc226d8eaf884a8813da1ac990f5f7de46be99",
+        "bytes": 6568
+      },
+      "width": 81,
+      "height": 58,
+      "rgbaSha256": "b26ac7c6b911729f3fd1cdd3a058db183f0d98df6bf39e11f1e5d303648154d4",
+      "anchor": [
+        24.417721518987342,
+        58.9316859911018
+      ]
+    },
+    {
+      "key": "guard-whole-066",
+      "file": "whole/guard-whole-066.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\art-drafts\\core-elite-guard-gpu-candidate-r57\\library\\whole\\guard-whole-066.png",
+        "sha256": "bbdbf89ad76cd23988cfb42a1497ef35443d0f65e27694092b35733e344952fa",
+        "bytes": 6310
+      },
+      "width": 91,
+      "height": 45,
+      "rgbaSha256": "6aca7c6c8c95aa36478be80987c4385f9a11722fee2f1c39772a1904e058138e",
+      "anchor": [
+        26.299999999999997,
+        42.9316859911018
+      ]
+    },
+    {
+      "key": "guard-whole-067",
+      "file": "whole/guard-whole-067.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\art-drafts\\core-elite-guard-gpu-candidate-r57\\library\\whole\\guard-whole-067.png",
+        "sha256": "94df4adf2e51d28427e1769fcd7e6716e243203ee85236a95b5203aa099db960",
+        "bytes": 5221
+      },
+      "width": 120,
+      "height": 50,
+      "rgbaSha256": "91f9f77d786c5f33a265741423177526331453923b6c1cde2fd952fcb6757a3d",
+      "anchor": [
+        39.857142857142854,
+        47.9316859911018
+      ]
+    },
+    {
+      "key": "guard-whole-068",
+      "file": "whole/guard-whole-068.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\art-drafts\\core-elite-guard-gpu-candidate-r57\\library\\whole\\guard-whole-068.png",
+        "sha256": "6353be35ae48755a0cf43a88f1fcdec93129ac81477623f0e3657c01989241d8",
+        "bytes": 4889
+      },
+      "width": 105,
+      "height": 42,
+      "rgbaSha256": "5aff6e4cc097b2225cf543c46179a779a83173c5617db10dcf9bf2f6a776c510",
+      "anchor": [
+        30.4125,
+        40.9316859911018
+      ]
+    },
+    {
+      "key": "guard-whole-069",
+      "file": "whole/guard-whole-069.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\art-drafts\\core-elite-guard-gpu-candidate-r57\\library\\whole\\guard-whole-069.png",
+        "sha256": "2b14ad39f3816810ca3b9fa0f743ddfe3718a2ad927973d20d85f85d31ce2cf9",
+        "bytes": 5903
+      },
+      "width": 127,
+      "height": 42,
+      "rgbaSha256": "ce6302f1f9ebc194e0fbd1721520a95ea0dbfa4ffc5aa6f1b9bc10578a1f93ca",
+      "anchor": [
+        94.11650485436893,
+        41.9316859911018
+      ]
+    },
+    {
+      "key": "guard-whole-070",
+      "file": "whole/guard-whole-070.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\art-drafts\\core-elite-guard-gpu-candidate-r57\\library\\whole\\guard-whole-070.png",
+        "sha256": "0001528b035afb4a57a3abc6011ff5a341f78bfe4d1984d58235fd1032a8c7e7",
+        "bytes": 6391
+      },
+      "width": 101,
+      "height": 49,
+      "rgbaSha256": "de1f41351e69991351fcd3935a6d1c50272e2c34bb0a0b593455bce805eb6377",
+      "anchor": [
+        71.6888888888889,
+        46.9316859911018
+      ]
+    },
+    {
+      "key": "guard-whole-071",
+      "file": "whole/guard-whole-071.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\art-drafts\\core-elite-guard-gpu-candidate-r57\\library\\whole\\guard-whole-071.png",
+        "sha256": "ae6413208a721e2bba318f14360fa26227bd9ffb5cf4997f3aad047f056fc30a",
+        "bytes": 7153
+      },
+      "width": 102,
+      "height": 52,
+      "rgbaSha256": "cf8186485861b59c15b1535a0ce4bab63c1b09a23361b219c403f6d79612a3da",
+      "anchor": [
+        70.97777777777777,
+        42.9316859911018
+      ]
+    },
+    {
+      "key": "guard-whole-072",
+      "file": "whole/guard-whole-072.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\art-drafts\\core-elite-guard-gpu-candidate-r57\\library\\whole\\guard-whole-072.png",
+        "sha256": "1c72e5a89ccf75254edf1b3bc16e03e3723729d5c3d35ae08e85440d20065e67",
+        "bytes": 6881
+      },
+      "width": 86,
+      "height": 61,
+      "rgbaSha256": "95256d46f38c30aec458455a37dd4c82104b992ab140ab740351cb84a2b4bf54",
+      "anchor": [
+        63.391891891891895,
+        50.9316859911018
+      ]
+    },
+    {
+      "key": "guard-whole-073",
+      "file": "whole/guard-whole-073.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\art-drafts\\core-elite-guard-gpu-candidate-r57\\library\\whole\\guard-whole-073.png",
+        "sha256": "1435cccc980c86738d1a3272c93743786bbe58dae0f7063304a23f10c45de501",
+        "bytes": 6148
+      },
+      "width": 63,
+      "height": 79,
+      "rgbaSha256": "63f80bca2d4a88da7b7460a9669ad39c951f9ec2e6febff15d02fa87281ba8cc",
+      "anchor": [
+        39.377049180327866,
+        70.9316859911018
+      ]
+    },
+    {
+      "key": "guard-whole-074",
+      "file": "whole/guard-whole-074.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\art-drafts\\core-elite-guard-gpu-candidate-r57\\library\\whole\\guard-whole-074.png",
+        "sha256": "06f24d5808c39f0e3aaa6cdab6021702c301691313fc090828fa37bca16edc3b",
+        "bytes": 8372
+      },
+      "width": 87,
+      "height": 68,
+      "rgbaSha256": "79a245016d1f724ed6c95d8f533cf6a249989446d61d891ef595ac619628092d",
+      "anchor": [
+        44.68571428571428,
+        59.9316859911018
+      ]
+    },
+    {
+      "key": "guard-whole-075",
+      "file": "whole/guard-whole-075.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\art-drafts\\core-elite-guard-gpu-candidate-r57\\library\\whole\\guard-whole-075.png",
+        "sha256": "410ab3c478422ee566c1f77edbb34158c05f64a6659a5ee26f548fd78cfc1b07",
+        "bytes": 7412
+      },
+      "width": 89,
+      "height": 59,
+      "rgbaSha256": "90e691074fbf14e55ca1b4d1359f1292e41ae839987da6fee9e036c46f481e7b",
+      "anchor": [
+        43.0,
+        52.9316859911018
+      ]
+    },
+    {
+      "key": "guard-whole-076",
+      "file": "whole/guard-whole-076.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\art-drafts\\core-elite-guard-gpu-candidate-r57\\library\\whole\\guard-whole-076.png",
+        "sha256": "08095386a09f677dfa2f09fb6eae81b6036c4d4b6f7eb83fe3274c3407c54f7d",
+        "bytes": 6475
+      },
+      "width": 81,
+      "height": 63,
+      "rgbaSha256": "e6f163847bf37eaa1557aeea5dd3ffee895d5f9817138d005b846bcb7343099c",
+      "anchor": [
+        28.298507462686565,
+        54.9316859911018
+      ]
+    },
+    {
+      "key": "guard-whole-077",
+      "file": "whole/guard-whole-077.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\art-drafts\\core-elite-guard-gpu-candidate-r57\\library\\whole\\guard-whole-077.png",
+        "sha256": "6d44284c7313feab230d3eab20ad6d257345dbc62673df6722e080409e917115",
+        "bytes": 8565
+      },
+      "width": 92,
+      "height": 72,
+      "rgbaSha256": "d1deb1885f44951b523b205fbc4571cc1411a17cf8465d7018f9affad4b3d35f",
+      "anchor": [
+        16.705882352941178,
+        63.9316859911018
+      ]
+    },
+    {
+      "key": "guard-whole-078",
+      "file": "whole/guard-whole-078.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\art-drafts\\core-elite-guard-gpu-candidate-r57\\library\\whole\\guard-whole-078.png",
+        "sha256": "3cd9f63cecfa870940db6934945cdcf809837035855b81397d5ce83bd4c7a5d2",
+        "bytes": 10031
+      },
+      "width": 89,
+      "height": 88,
+      "rgbaSha256": "13b1124107fec727b514101569a1513613d18bc1289f4a3617902394164f498b",
+      "anchor": [
+        25.028169014084508,
+        75.9316859911018
+      ]
+    },
+    {
+      "key": "guard-whole-079",
+      "file": "whole/guard-whole-079.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\art-drafts\\core-elite-guard-gpu-candidate-r57\\library\\whole\\guard-whole-079.png",
+        "sha256": "607bf481b4a43600fe969c969be3b853e3dcce3c4eb456ae6b2fb51cc4b6b18f",
+        "bytes": 8038
+      },
+      "width": 90,
+      "height": 87,
+      "rgbaSha256": "f14c28c59ad7e571666889e4b1318046d4940cc3e0de7871db6c3652c093685f",
+      "anchor": [
+        36.58823529411765,
+        77.9316859911018
+      ]
+    },
+    {
+      "key": "guard-whole-080",
+      "file": "whole/guard-whole-080.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\art-drafts\\core-elite-guard-gpu-candidate-r57\\library\\whole\\guard-whole-080.png",
+        "sha256": "1e705c6eb74f58090cf77986745d94fcfe49034952674882d1718f65e12a4efd",
+        "bytes": 10965
+      },
+      "width": 120,
+      "height": 100,
+      "rgbaSha256": "a42b230aa5122d70848c4d2463785f2a587e2fadb9cad68322b1fe6ef7ff37f5",
+      "anchor": [
+        49.9375,
+        93.9316859911018
+      ]
+    },
+    {
+      "key": "guard-whole-081",
+      "file": "whole/guard-whole-081.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\art-drafts\\core-elite-guard-gpu-candidate-r57\\library\\whole\\guard-whole-081.png",
+        "sha256": "fb23ddba77bdbdf33d4a8e67fc433feb8e25b56febce1c8efc2cbd1ef3f9a6f8",
+        "bytes": 10759
+      },
+      "width": 125,
+      "height": 117,
+      "rgbaSha256": "9cead425a817a27b1c726fbc346f30e0d87121bd7b2d28feccbb91976f6a7f0b",
+      "anchor": [
+        58.620253164556964,
+        104.9316859911018
+      ]
+    },
+    {
+      "key": "guard-whole-082",
+      "file": "whole/guard-whole-082.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\art-drafts\\core-elite-guard-gpu-candidate-r57\\library\\whole\\guard-whole-082.png",
+        "sha256": "2af97284403a2ef56c9a14cf940aaba13d0d79665c44c52dcef91e97b4602e1a",
+        "bytes": 12172
+      },
+      "width": 128,
+      "height": 123,
+      "rgbaSha256": "970816b32506045f53f663598eb852e600d1291bdc51022fb9c4a757fc4d1648",
+      "anchor": [
+        61.608695652173914,
+        108.9316859911018
+      ]
+    },
+    {
+      "key": "guard-whole-083",
+      "file": "whole/guard-whole-083.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\art-drafts\\core-elite-guard-gpu-candidate-r57\\library\\whole\\guard-whole-083.png",
+        "sha256": "781d5f81989541fa18976fa527556a7a57b34d794407b1e4451eef81f648411e",
+        "bytes": 12622
+      },
+      "width": 134,
+      "height": 136,
+      "rgbaSha256": "c4643d88489e48ac4a4e94598177c69f5196c6ac93c16b6ed96fda8ce3ce6fb2",
+      "anchor": [
+        69.82222222222222,
+        123.9316859911018
+      ]
+    },
+    {
+      "key": "guard-whole-084",
+      "file": "whole/guard-whole-084.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\art-drafts\\core-elite-guard-gpu-candidate-r57\\library\\whole\\guard-whole-084.png",
+        "sha256": "bc8b879734cf70bcb085ecfc12b28037620c148253bbdf1860554993dce4d996",
+        "bytes": 12139
+      },
+      "width": 130,
+      "height": 123,
+      "rgbaSha256": "0de9011da908ee44b75bd6f171b009d4c9f996de0f3fdba509f97431e3b38687",
+      "anchor": [
+        61.84782608695652,
+        110.9316859911018
+      ]
+    },
+    {
+      "key": "guard-whole-085",
+      "file": "whole/guard-whole-085.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\art-drafts\\core-elite-guard-gpu-candidate-r57\\library\\whole\\guard-whole-085.png",
+        "sha256": "414468e09e1f2dbd63f9e280a0774e429c57efb87e6ddf595f7181695e490219",
+        "bytes": 9879
+      },
+      "width": 114,
+      "height": 105,
+      "rgbaSha256": "7d81ee93729ffdc554b3174722a8b96e9ed837f05cf8acc4fd239ee10d37781b",
+      "anchor": [
+        52.368421052631575,
+        92.9316859911018
+      ]
+    },
+    {
+      "key": "guard-whole-086",
+      "file": "whole/guard-whole-086.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\art-drafts\\core-elite-guard-gpu-candidate-r57\\library\\whole\\guard-whole-086.png",
+        "sha256": "915d3d146567d3db39e589592e3dced39fa587eb80ffcfc7498f357c636a3e8c",
+        "bytes": 9118
+      },
+      "width": 108,
+      "height": 100,
+      "rgbaSha256": "16794ce8da16e55fa7cf14c2d429014c21dc066d0c0a2d2feea86ef0dec5d815",
+      "anchor": [
+        44.666666666666664,
+        89.9316859911018
+      ]
+    },
+    {
+      "key": "guard-whole-087",
+      "file": "whole/guard-whole-087.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\art-drafts\\core-elite-guard-gpu-candidate-r57\\library\\whole\\guard-whole-087.png",
+        "sha256": "186c7744d204276f640dd847e876ca4b6c7d395b6849ff648ba99fbe698a94e7",
+        "bytes": 6684
+      },
+      "width": 104,
+      "height": 43,
+      "rgbaSha256": "9632b0232cb00f1fd61d4ac0faa1c27d3a07a042170db54fbf0317401265bca5",
+      "anchor": [
+        24.69,
+        42.9316859911018
+      ]
+    },
+    {
+      "key": "guard-whole-088",
+      "file": "whole/guard-whole-088.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\art-drafts\\core-elite-guard-gpu-candidate-r57\\library\\whole\\guard-whole-088.png",
+        "sha256": "207f82370d6bd39d5fb072734bf7755c643c8e9fadcd84a533feea56ad2cb502",
+        "bytes": 7072
+      },
+      "width": 111,
+      "height": 58,
+      "rgbaSha256": "55f8aa891f67c727fd0a564bff3acba6db5d8c846364ed7ae1788f6cb85b3028",
+      "anchor": [
+        23.97674418604651,
+        53.9316859911018
+      ]
+    },
+    {
+      "key": "guard-whole-089",
+      "file": "whole/guard-whole-089.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\art-drafts\\core-elite-guard-gpu-candidate-r57\\library\\whole\\guard-whole-089.png",
+        "sha256": "e447f206653824158d98adbbd384053d0ddab65e7b94ce2785a9e29c152e3a92",
+        "bytes": 7124
+      },
+      "width": 96,
+      "height": 60,
+      "rgbaSha256": "e93850f4043d33fa047bd02607a5930e9dc7c3c0153d41f97ec90d406f0ac931",
+      "anchor": [
+        28.57142857142857,
+        60.93168599110181
+      ]
+    },
+    {
+      "key": "guard-whole-090",
+      "file": "whole/guard-whole-090.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\art-drafts\\core-elite-guard-gpu-candidate-r57\\library\\whole\\guard-whole-090.png",
+        "sha256": "6306a2f68d18905ccd4c1cbaf32c1f830dd6261a3c50f1d0222de0c3a65625a2",
+        "bytes": 9577
+      },
+      "width": 116,
+      "height": 103,
+      "rgbaSha256": "bf6ab53378200b6e540a7c26300847ed3824d292072a56379d2d308a0213fc21",
+      "anchor": [
+        53.86666666666667,
+        91.9316859911018
+      ]
+    },
+    {
+      "key": "guard-whole-091",
+      "file": "whole/guard-whole-091.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\art-drafts\\core-elite-guard-gpu-candidate-r57\\library\\whole\\guard-whole-091.png",
+        "sha256": "0a10bd5dde823ad3144c265cf2edc6b839f9abb80ad6c03c9e06e3305695d50b",
+        "bytes": 9671
+      },
+      "width": 81,
+      "height": 88,
+      "rgbaSha256": "ec748cd5469e844664149f91c0d2579b395ceb81315a4136d7086255ab78ea40",
+      "anchor": [
+        18.71428571428571,
+        71.9316859911018
+      ]
+    },
+    {
+      "key": "guard-whole-092",
+      "file": "whole/guard-whole-092.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\art-drafts\\core-elite-guard-gpu-candidate-r57\\library\\whole\\guard-whole-092.png",
+        "sha256": "c80441355108cde1b0980fba4f319f98739d64163b955d3807afcec3c6061c42",
+        "bytes": 9639
+      },
+      "width": 90,
+      "height": 84,
+      "rgbaSha256": "f4a91f003050d19a13e344e3cb05740d2fa1e0b39455d6a470523333569ef84a",
+      "anchor": [
+        29.58064516129032,
+        74.9316859911018
+      ]
+    }
+  ],
+  "motions": [
+    {
+      "id": "WaitStart",
+      "sourceMotionDuration": 3.1666666666666665,
+      "sourceMotionDurationOriginal": 3.1666666666666665,
+      "phases": [
+        {
+          "sourcePose": "KSM-authored-key-r39/pose-093",
+          "paintedWholeKey": "guard-whole-000",
+          "reuseBasis": "Approved r55 complete source RGBA + signed root + scale equality; explicit finite HOLD between authored changes",
+          "sourceTimeOriginal": 0.0,
+          "sourcePhaseClock": 0.0,
+          "anchor": [
+            59.6865671641791,
+            90.9316859911018
+          ],
+          "wholeDisplayOffsetXY": [
+            0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "sourceAtOriginal": 0.0,
+          "untilOriginal": 0.3,
+          "registryPhaseId": "WaitStart:0"
+        },
+        {
+          "sourcePose": "KSM-authored-key-r39/pose-102",
+          "paintedWholeKey": "guard-whole-079",
+          "reuseBasis": "Approved r55 complete source RGBA + signed root + scale equality; explicit finite HOLD between authored changes",
+          "sourceTimeOriginal": 0.3,
+          "sourcePhaseClock": 0.3,
+          "anchor": [
+            36.58823529411765,
+            77.9316859911018
+          ],
+          "wholeDisplayOffsetXY": [
+            0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "sourceAtOriginal": 0.3,
+          "untilOriginal": 0.7999999999999999,
+          "registryPhaseId": "WaitStart:1"
+        },
+        {
+          "sourcePose": "KSM-authored-key-r39/pose-117",
+          "paintedWholeKey": "guard-whole-080",
+          "reuseBasis": "Approved r55 complete source RGBA + signed root + scale equality; explicit finite HOLD between authored changes",
+          "sourceTimeOriginal": 0.7999999999999999,
+          "sourcePhaseClock": 0.7999999999999999,
+          "anchor": [
+            49.9375,
+            93.9316859911018
+          ],
+          "wholeDisplayOffsetXY": [
+            0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "sourceAtOriginal": 0.7999999999999999,
+          "untilOriginal": 1.2333333333333334,
+          "registryPhaseId": "WaitStart:2"
+        },
+        {
+          "sourcePose": "KSM-authored-key-r39/pose-130",
+          "paintedWholeKey": "guard-whole-081",
+          "reuseBasis": "Approved r55 complete source RGBA + signed root + scale equality; explicit finite HOLD between authored changes",
+          "sourceTimeOriginal": 1.2333333333333334,
+          "sourcePhaseClock": 1.2333333333333334,
+          "anchor": [
+            58.620253164556964,
+            104.9316859911018
+          ],
+          "wholeDisplayOffsetXY": [
+            0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "sourceAtOriginal": 1.2333333333333334,
+          "untilOriginal": 1.4666666666666666,
+          "registryPhaseId": "WaitStart:3"
+        },
+        {
+          "sourcePose": "KSM-authored-key-r39/pose-137",
+          "paintedWholeKey": "guard-whole-082",
+          "reuseBasis": "Approved r55 complete source RGBA + signed root + scale equality; explicit finite HOLD between authored changes",
+          "sourceTimeOriginal": 1.4666666666666666,
+          "sourcePhaseClock": 1.4666666666666666,
+          "anchor": [
+            61.608695652173914,
+            108.9316859911018
+          ],
+          "wholeDisplayOffsetXY": [
+            0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "sourceAtOriginal": 1.4666666666666666,
+          "untilOriginal": 1.7333333333333334,
+          "registryPhaseId": "WaitStart:4"
+        },
+        {
+          "sourcePose": "KSM-authored-key-r39/pose-145",
+          "paintedWholeKey": "guard-whole-083",
+          "reuseBasis": "Approved r55 complete source RGBA + signed root + scale equality; explicit finite HOLD between authored changes",
+          "sourceTimeOriginal": 1.7333333333333334,
+          "sourcePhaseClock": 1.7333333333333334,
+          "anchor": [
+            69.82222222222222,
+            123.9316859911018
+          ],
+          "wholeDisplayOffsetXY": [
+            0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "sourceAtOriginal": 1.7333333333333334,
+          "untilOriginal": 2.2,
+          "registryPhaseId": "WaitStart:5"
+        },
+        {
+          "sourcePose": "KSM-authored-key-r39/pose-159",
+          "paintedWholeKey": "guard-whole-084",
+          "reuseBasis": "Approved r55 complete source RGBA + signed root + scale equality; explicit finite HOLD between authored changes",
+          "sourceTimeOriginal": 2.2,
+          "sourcePhaseClock": 2.2,
+          "anchor": [
+            61.84782608695652,
+            110.9316859911018
+          ],
+          "wholeDisplayOffsetXY": [
+            0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "sourceAtOriginal": 2.2,
+          "untilOriginal": 2.5,
+          "registryPhaseId": "WaitStart:6"
+        },
+        {
+          "sourcePose": "KSM-authored-key-r39/pose-168",
+          "paintedWholeKey": "guard-whole-085",
+          "reuseBasis": "Approved r55 complete source RGBA + signed root + scale equality; explicit finite HOLD between authored changes",
+          "sourceTimeOriginal": 2.5,
+          "sourcePhaseClock": 2.5,
+          "anchor": [
+            52.368421052631575,
+            92.9316859911018
+          ],
+          "wholeDisplayOffsetXY": [
+            0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "sourceAtOriginal": 2.5,
+          "untilOriginal": 2.7333333333333334,
+          "registryPhaseId": "WaitStart:7"
+        },
+        {
+          "sourcePose": "KSM-authored-key-r39/pose-175",
+          "paintedWholeKey": "guard-whole-086",
+          "reuseBasis": "Approved r55 complete source RGBA + signed root + scale equality; explicit finite HOLD between authored changes",
+          "sourceTimeOriginal": 2.7333333333333334,
+          "sourcePhaseClock": 2.7333333333333334,
+          "anchor": [
+            44.666666666666664,
+            89.9316859911018
+          ],
+          "wholeDisplayOffsetXY": [
+            0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "sourceAtOriginal": 2.7333333333333334,
+          "untilOriginal": 2.8333333333333335,
+          "registryPhaseId": "WaitStart:8"
+        },
+        {
+          "sourcePose": "KSM-authored-key-r39/pose-178",
+          "paintedWholeKey": "guard-whole-000",
+          "reuseBasis": "Approved r55 complete source RGBA + signed root + scale equality; explicit finite HOLD between authored changes",
+          "sourceTimeOriginal": 2.8333333333333335,
+          "sourcePhaseClock": 2.8333333333333335,
+          "anchor": [
+            59.6865671641791,
+            90.9316859911018
+          ],
+          "wholeDisplayOffsetXY": [
+            0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "sourceAtOriginal": 2.8333333333333335,
+          "untilOriginal": 3.1666666666666665,
+          "registryPhaseId": "WaitStart:9"
+        }
+      ]
+    },
+    {
+      "id": "Wait",
+      "sourceMotionDuration": 1.0,
+      "sourceMotionDurationOriginal": 1.0,
+      "phases": [
+        {
+          "sourcePose": "original109/pose-000",
+          "paintedWholeKey": "guard-whole-000",
+          "reuseBasis": "Approved r55 complete source RGBA + signed root + scale equality; explicit finite HOLD between authored changes",
+          "sourceTimeOriginal": 0.0,
+          "sourcePhaseClock": 0.0,
+          "anchor": [
+            59.6865671641791,
+            90.9316859911018
+          ],
+          "wholeDisplayOffsetXY": [
+            0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "sourceAtOriginal": 0.0,
+          "untilOriginal": 1.0,
+          "registryPhaseId": "Wait:0"
+        }
+      ]
+    },
+    {
+      "id": "Walk",
+      "sourceMotionDuration": 1.2,
+      "sourceMotionDurationOriginal": 1.2,
+      "phases": [
+        {
+          "sourcePose": "WalkSupplement10/pose-001",
+          "paintedWholeKey": "guard-whole-001",
+          "reuseBasis": "Approved r55 complete source RGBA + signed root + scale equality; explicit finite HOLD between authored changes",
+          "sourceTimeOriginal": 0.0,
+          "sourcePhaseClock": 0.0,
+          "anchor": [
+            46.72463768115942,
+            75.9316859911018
+          ],
+          "wholeDisplayOffsetXY": [
+            0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "sourceAtOriginal": 0.0,
+          "untilOriginal": 0.15,
+          "registryPhaseId": "Walk:0"
+        },
+        {
+          "sourcePose": "WalkSupplement10/pose-002",
+          "paintedWholeKey": "guard-whole-002",
+          "reuseBasis": "Approved r55 complete source RGBA + signed root + scale equality; explicit finite HOLD between authored changes",
+          "sourceTimeOriginal": 0.15,
+          "sourcePhaseClock": 0.15,
+          "anchor": [
+            41.0,
+            75.9316859911018
+          ],
+          "wholeDisplayOffsetXY": [
+            0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "sourceAtOriginal": 0.15,
+          "untilOriginal": 0.3,
+          "registryPhaseId": "Walk:1"
+        },
+        {
+          "sourcePose": "WalkSupplement10/pose-003",
+          "paintedWholeKey": "guard-whole-003",
+          "reuseBasis": "Approved r55 complete source RGBA + signed root + scale equality; explicit finite HOLD between authored changes",
+          "sourceTimeOriginal": 0.3,
+          "sourcePhaseClock": 0.3,
+          "anchor": [
+            45.01470588235294,
+            75.9316859911018
+          ],
+          "wholeDisplayOffsetXY": [
+            0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "sourceAtOriginal": 0.3,
+          "untilOriginal": 0.44999999999999996,
+          "registryPhaseId": "Walk:2"
+        },
+        {
+          "sourcePose": "WalkSupplement10/pose-004",
+          "paintedWholeKey": "guard-whole-004",
+          "reuseBasis": "Approved r55 complete source RGBA + signed root + scale equality; explicit finite HOLD between authored changes",
+          "sourceTimeOriginal": 0.44999999999999996,
+          "sourcePhaseClock": 0.44999999999999996,
+          "anchor": [
+            46.71641791044776,
+            76.9316859911018
+          ],
+          "wholeDisplayOffsetXY": [
+            0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "sourceAtOriginal": 0.44999999999999996,
+          "untilOriginal": 0.6,
+          "registryPhaseId": "Walk:3"
+        },
+        {
+          "sourcePose": "WalkSupplement10/pose-005",
+          "paintedWholeKey": "guard-whole-005",
+          "reuseBasis": "Approved r55 complete source RGBA + signed root + scale equality; explicit finite HOLD between authored changes",
+          "sourceTimeOriginal": 0.6,
+          "sourcePhaseClock": 0.6,
+          "anchor": [
+            40.705882352941174,
+            74.9316859911018
+          ],
+          "wholeDisplayOffsetXY": [
+            0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "sourceAtOriginal": 0.6,
+          "untilOriginal": 0.75,
+          "registryPhaseId": "Walk:4"
+        },
+        {
+          "sourcePose": "WalkSupplement10/pose-006",
+          "paintedWholeKey": "guard-whole-006",
+          "reuseBasis": "Approved r55 complete source RGBA + signed root + scale equality; explicit finite HOLD between authored changes",
+          "sourceTimeOriginal": 0.75,
+          "sourcePhaseClock": 0.75,
+          "anchor": [
+            51.651515151515156,
+            83.9316859911018
+          ],
+          "wholeDisplayOffsetXY": [
+            0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "sourceAtOriginal": 0.75,
+          "untilOriginal": 0.8999999999999999,
+          "registryPhaseId": "Walk:5"
+        },
+        {
+          "sourcePose": "WalkSupplement10/pose-007",
+          "paintedWholeKey": "guard-whole-007",
+          "reuseBasis": "Approved r55 complete source RGBA + signed root + scale equality; explicit finite HOLD between authored changes",
+          "sourceTimeOriginal": 0.8999999999999999,
+          "sourcePhaseClock": 0.8999999999999999,
+          "anchor": [
+            47.14925373134328,
+            77.9316859911018
+          ],
+          "wholeDisplayOffsetXY": [
+            0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "sourceAtOriginal": 0.8999999999999999,
+          "untilOriginal": 1.05,
+          "registryPhaseId": "Walk:6"
+        },
+        {
+          "sourcePose": "WalkSupplement10/pose-008",
+          "paintedWholeKey": "guard-whole-008",
+          "reuseBasis": "Approved r55 complete source RGBA + signed root + scale equality; explicit finite HOLD between authored changes",
+          "sourceTimeOriginal": 1.05,
+          "sourcePhaseClock": 1.05,
+          "anchor": [
+            49.371428571428574,
+            79.9316859911018
+          ],
+          "wholeDisplayOffsetXY": [
+            0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "sourceAtOriginal": 1.05,
+          "untilOriginal": 1.2,
+          "registryPhaseId": "Walk:7"
+        }
+      ]
+    },
+    {
+      "id": "AttackA_Ready",
+      "sourceMotionDuration": 1.8,
+      "sourceMotionDurationOriginal": 1.8,
+      "phases": [
+        {
+          "sourcePose": "original109/pose-013",
+          "paintedWholeKey": "guard-whole-000",
+          "reuseBasis": "Approved r55 complete source RGBA + signed root + scale equality; explicit finite HOLD between authored changes",
+          "sourceTimeOriginal": 0.0,
+          "sourcePhaseClock": 0.0,
+          "anchor": [
+            59.6865671641791,
+            90.9316859911018
+          ],
+          "wholeDisplayOffsetXY": [
+            0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "sourceAtOriginal": 0.0,
+          "untilOriginal": 0.2571428571428571,
+          "registryPhaseId": "AttackA_Ready:0"
+        },
+        {
+          "sourcePose": "original109/pose-014",
+          "paintedWholeKey": "guard-whole-009",
+          "reuseBasis": "Approved r55 complete source RGBA + signed root + scale equality; explicit finite HOLD between authored changes",
+          "sourceTimeOriginal": 0.2571428571428571,
+          "sourcePhaseClock": 0.2571428571428571,
+          "anchor": [
+            25.68,
+            72.9316859911018
+          ],
+          "wholeDisplayOffsetXY": [
+            0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "sourceAtOriginal": 0.2571428571428571,
+          "untilOriginal": 0.5142857142857142,
+          "registryPhaseId": "AttackA_Ready:1"
+        },
+        {
+          "sourcePose": "original109/pose-015",
+          "paintedWholeKey": "guard-whole-010",
+          "reuseBasis": "Approved r55 complete source RGBA + signed root + scale equality; explicit finite HOLD between authored changes",
+          "sourceTimeOriginal": 0.5142857142857142,
+          "sourcePhaseClock": 0.5142857142857142,
+          "anchor": [
+            31.06329113924051,
+            73.9316859911018
+          ],
+          "wholeDisplayOffsetXY": [
+            0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "sourceAtOriginal": 0.5142857142857142,
+          "untilOriginal": 0.7714285714285714,
+          "registryPhaseId": "AttackA_Ready:2"
+        },
+        {
+          "sourcePose": "original109/pose-016",
+          "paintedWholeKey": "guard-whole-011",
+          "reuseBasis": "Approved r55 complete source RGBA + signed root + scale equality; explicit finite HOLD between authored changes",
+          "sourceTimeOriginal": 0.7714285714285714,
+          "sourcePhaseClock": 0.7714285714285714,
+          "anchor": [
+            51.808510638297875,
+            73.9316859911018
+          ],
+          "wholeDisplayOffsetXY": [
+            0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "sourceAtOriginal": 0.7714285714285714,
+          "untilOriginal": 1.0285714285714285,
+          "registryPhaseId": "AttackA_Ready:3"
+        },
+        {
+          "sourcePose": "original109/pose-017",
+          "paintedWholeKey": "guard-whole-012",
+          "reuseBasis": "Approved r55 complete source RGBA + signed root + scale equality; explicit finite HOLD between authored changes",
+          "sourceTimeOriginal": 1.0285714285714285,
+          "sourcePhaseClock": 1.0285714285714285,
+          "anchor": [
+            59.543689320388346,
+            73.9316859911018
+          ],
+          "wholeDisplayOffsetXY": [
+            0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "sourceAtOriginal": 1.0285714285714285,
+          "untilOriginal": 1.2857142857142858,
+          "registryPhaseId": "AttackA_Ready:4"
+        },
+        {
+          "sourcePose": "original109/pose-018",
+          "paintedWholeKey": "guard-whole-013",
+          "reuseBasis": "Approved r55 complete source RGBA + signed root + scale equality; explicit finite HOLD between authored changes",
+          "sourceTimeOriginal": 1.2857142857142858,
+          "sourcePhaseClock": 1.2857142857142858,
+          "anchor": [
+            59.873786407766985,
+            74.9316859911018
+          ],
+          "wholeDisplayOffsetXY": [
+            0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "sourceAtOriginal": 1.2857142857142858,
+          "untilOriginal": 1.5428571428571427,
+          "registryPhaseId": "AttackA_Ready:5"
+        },
+        {
+          "sourcePose": "original109/pose-019",
+          "paintedWholeKey": "guard-whole-014",
+          "reuseBasis": "Approved r55 complete source RGBA + signed root + scale equality; explicit finite HOLD between authored changes",
+          "sourceTimeOriginal": 1.5428571428571427,
+          "sourcePhaseClock": 1.5428571428571427,
+          "anchor": [
+            60.443396226415096,
+            75.9316859911018
+          ],
+          "wholeDisplayOffsetXY": [
+            0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "sourceAtOriginal": 1.5428571428571427,
+          "untilOriginal": 1.8,
+          "registryPhaseId": "AttackA_Ready:6"
+        }
+      ]
+    },
+    {
+      "id": "AttackA_Fire",
+      "sourceMotionDuration": 2.466666666666667,
+      "sourceMotionDurationOriginal": 2.466666666666667,
+      "phases": [
+        {
+          "sourcePose": "original109/pose-001",
+          "paintedWholeKey": "guard-whole-015",
+          "reuseBasis": "Approved r55 complete source RGBA + signed root + scale equality; explicit finite HOLD between authored changes",
+          "sourceTimeOriginal": 0.0,
+          "sourcePhaseClock": 0.0,
+          "anchor": [
+            61.44444444444445,
+            75.9316859911018
+          ],
+          "wholeDisplayOffsetXY": [
+            0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "sourceAtOriginal": 0.0,
+          "untilOriginal": 0.22424242424242427,
+          "registryPhaseId": "AttackA_Fire:0"
+        },
+        {
+          "sourcePose": "original109/pose-002",
+          "paintedWholeKey": "guard-whole-016",
+          "reuseBasis": "Approved r55 complete source RGBA + signed root + scale equality; explicit finite HOLD between authored changes",
+          "sourceTimeOriginal": 0.22424242424242427,
+          "sourcePhaseClock": 0.22424242424242427,
+          "anchor": [
+            38.686440677966104,
+            69.9316859911018
+          ],
+          "wholeDisplayOffsetXY": [
+            0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "sourceAtOriginal": 0.22424242424242427,
+          "untilOriginal": 0.44848484848484854,
+          "registryPhaseId": "AttackA_Fire:1"
+        },
+        {
+          "sourcePose": "original109/pose-003",
+          "paintedWholeKey": "guard-whole-017",
+          "reuseBasis": "Approved r55 complete source RGBA + signed root + scale equality; explicit finite HOLD between authored changes",
+          "sourceTimeOriginal": 0.44848484848484854,
+          "sourcePhaseClock": 0.44848484848484854,
+          "anchor": [
+            31.736842105263158,
+            66.9316859911018
+          ],
+          "wholeDisplayOffsetXY": [
+            0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "sourceAtOriginal": 0.44848484848484854,
+          "untilOriginal": 0.6727272727272727,
+          "registryPhaseId": "AttackA_Fire:2"
+        },
+        {
+          "sourcePose": "original109/pose-004",
+          "paintedWholeKey": "guard-whole-018",
+          "reuseBasis": "Approved r55 complete source RGBA + signed root + scale equality; explicit finite HOLD between authored changes",
+          "sourceTimeOriginal": 0.6727272727272727,
+          "sourcePhaseClock": 0.6727272727272727,
+          "anchor": [
+            35.65486725663717,
+            69.9316859911018
+          ],
+          "wholeDisplayOffsetXY": [
+            0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "sourceAtOriginal": 0.6727272727272727,
+          "untilOriginal": 0.8969696969696971,
+          "registryPhaseId": "AttackA_Fire:3"
+        },
+        {
+          "sourcePose": "original109/pose-005",
+          "paintedWholeKey": "guard-whole-019",
+          "reuseBasis": "Approved r55 complete source RGBA + signed root + scale equality; explicit finite HOLD between authored changes",
+          "sourceTimeOriginal": 0.8969696969696971,
+          "sourcePhaseClock": 0.8969696969696971,
+          "anchor": [
+            31.19298245614035,
+            68.9316859911018
+          ],
+          "wholeDisplayOffsetXY": [
+            0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "sourceAtOriginal": 0.8969696969696971,
+          "untilOriginal": 1.1212121212121213,
+          "registryPhaseId": "AttackA_Fire:4"
+        },
+        {
+          "sourcePose": "original109/pose-006",
+          "paintedWholeKey": "guard-whole-020",
+          "reuseBasis": "Approved r55 complete source RGBA + signed root + scale equality; explicit finite HOLD between authored changes",
+          "sourceTimeOriginal": 1.1212121212121213,
+          "sourcePhaseClock": 1.1212121212121213,
+          "anchor": [
+            36.76991150442478,
+            70.9316859911018
+          ],
+          "wholeDisplayOffsetXY": [
+            0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "sourceAtOriginal": 1.1212121212121213,
+          "untilOriginal": 1.3454545454545455,
+          "registryPhaseId": "AttackA_Fire:5"
+        },
+        {
+          "sourcePose": "original109/pose-007",
+          "paintedWholeKey": "guard-whole-020",
+          "reuseBasis": "Approved r55 complete source RGBA + signed root + scale equality; explicit finite HOLD between authored changes",
+          "sourceTimeOriginal": 1.3454545454545455,
+          "sourcePhaseClock": 1.3454545454545455,
+          "anchor": [
+            36.76991150442478,
+            70.9316859911018
+          ],
+          "wholeDisplayOffsetXY": [
+            0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "sourceAtOriginal": 1.3454545454545455,
+          "untilOriginal": 1.5696969696969698,
+          "registryPhaseId": "AttackA_Fire:6"
+        },
+        {
+          "sourcePose": "original109/pose-008",
+          "paintedWholeKey": "guard-whole-021",
+          "reuseBasis": "Approved r55 complete source RGBA + signed root + scale equality; explicit finite HOLD between authored changes",
+          "sourceTimeOriginal": 1.5696969696969698,
+          "sourcePhaseClock": 1.5696969696969698,
+          "anchor": [
+            32.3,
+            69.9316859911018
+          ],
+          "wholeDisplayOffsetXY": [
+            0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "sourceAtOriginal": 1.5696969696969698,
+          "untilOriginal": 1.7939393939393942,
+          "registryPhaseId": "AttackA_Fire:7"
+        },
+        {
+          "sourcePose": "original109/pose-009",
+          "paintedWholeKey": "guard-whole-022",
+          "reuseBasis": "Approved r55 complete source RGBA + signed root + scale equality; explicit finite HOLD between authored changes",
+          "sourceTimeOriginal": 1.7939393939393942,
+          "sourcePhaseClock": 1.7939393939393942,
+          "anchor": [
+            34.63076923076923,
+            93.9316859911018
+          ],
+          "wholeDisplayOffsetXY": [
+            0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "sourceAtOriginal": 1.7939393939393942,
+          "untilOriginal": 2.0181818181818185,
+          "registryPhaseId": "AttackA_Fire:8"
+        },
+        {
+          "sourcePose": "original109/pose-010",
+          "paintedWholeKey": "guard-whole-023",
+          "reuseBasis": "Approved r55 complete source RGBA + signed root + scale equality; explicit finite HOLD between authored changes",
+          "sourceTimeOriginal": 2.0181818181818185,
+          "sourcePhaseClock": 2.0181818181818185,
+          "anchor": [
+            24.266666666666666,
+            71.9316859911018
+          ],
+          "wholeDisplayOffsetXY": [
+            0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "sourceAtOriginal": 2.0181818181818185,
+          "untilOriginal": 2.2424242424242427,
+          "registryPhaseId": "AttackA_Fire:9"
+        },
+        {
+          "sourcePose": "original109/pose-011",
+          "paintedWholeKey": "guard-whole-024",
+          "reuseBasis": "Approved r55 complete source RGBA + signed root + scale equality; explicit finite HOLD between authored changes",
+          "sourceTimeOriginal": 2.2424242424242427,
+          "sourcePhaseClock": 2.2424242424242427,
+          "anchor": [
+            32.6865671641791,
+            74.9316859911018
+          ],
+          "wholeDisplayOffsetXY": [
+            0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "sourceAtOriginal": 2.2424242424242427,
+          "untilOriginal": 2.466666666666667,
+          "registryPhaseId": "AttackA_Fire:10"
+        }
+      ]
+    },
+    {
+      "id": "AttackB_Ready",
+      "sourceMotionDuration": 1.8,
+      "sourceMotionDurationOriginal": 1.8,
+      "phases": [
+        {
+          "sourcePose": "original109/pose-033",
+          "paintedWholeKey": "guard-whole-000",
+          "reuseBasis": "Approved r55 complete source RGBA + signed root + scale equality; explicit finite HOLD between authored changes",
+          "sourceTimeOriginal": 0.0,
+          "sourcePhaseClock": 0.0,
+          "anchor": [
+            59.6865671641791,
+            90.9316859911018
+          ],
+          "wholeDisplayOffsetXY": [
+            0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "sourceAtOriginal": 0.0,
+          "untilOriginal": 0.2571428571428571,
+          "registryPhaseId": "AttackB_Ready:0"
+        },
+        {
+          "sourcePose": "original109/pose-034",
+          "paintedWholeKey": "guard-whole-025",
+          "reuseBasis": "Approved r55 complete source RGBA + signed root + scale equality; explicit finite HOLD between authored changes",
+          "sourceTimeOriginal": 0.2571428571428571,
+          "sourcePhaseClock": 0.2571428571428571,
+          "anchor": [
+            31.205882352941178,
+            73.9316859911018
+          ],
+          "wholeDisplayOffsetXY": [
+            0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "sourceAtOriginal": 0.2571428571428571,
+          "untilOriginal": 0.5142857142857142,
+          "registryPhaseId": "AttackB_Ready:1"
+        },
+        {
+          "sourcePose": "original109/pose-035",
+          "paintedWholeKey": "guard-whole-026",
+          "reuseBasis": "Approved r55 complete source RGBA + signed root + scale equality; explicit finite HOLD between authored changes",
+          "sourceTimeOriginal": 0.5142857142857142,
+          "sourcePhaseClock": 0.5142857142857142,
+          "anchor": [
+            33.67567567567568,
+            80.9316859911018
+          ],
+          "wholeDisplayOffsetXY": [
+            0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "sourceAtOriginal": 0.5142857142857142,
+          "untilOriginal": 0.7714285714285714,
+          "registryPhaseId": "AttackB_Ready:2"
+        },
+        {
+          "sourcePose": "original109/pose-036",
+          "paintedWholeKey": "guard-whole-027",
+          "reuseBasis": "Approved r55 complete source RGBA + signed root + scale equality; explicit finite HOLD between authored changes",
+          "sourceTimeOriginal": 0.7714285714285714,
+          "sourcePhaseClock": 0.7714285714285714,
+          "anchor": [
+            30.65753424657534,
+            75.9316859911018
+          ],
+          "wholeDisplayOffsetXY": [
+            0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "sourceAtOriginal": 0.7714285714285714,
+          "untilOriginal": 1.0285714285714285,
+          "registryPhaseId": "AttackB_Ready:3"
+        },
+        {
+          "sourcePose": "original109/pose-037",
+          "paintedWholeKey": "guard-whole-028",
+          "reuseBasis": "Approved r55 complete source RGBA + signed root + scale equality; explicit finite HOLD between authored changes",
+          "sourceTimeOriginal": 1.0285714285714285,
+          "sourcePhaseClock": 1.0285714285714285,
+          "anchor": [
+            40.85714285714286,
+            83.9316859911018
+          ],
+          "wholeDisplayOffsetXY": [
+            0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "sourceAtOriginal": 1.0285714285714285,
+          "untilOriginal": 1.2857142857142858,
+          "registryPhaseId": "AttackB_Ready:4"
+        },
+        {
+          "sourcePose": "original109/pose-038",
+          "paintedWholeKey": "guard-whole-029",
+          "reuseBasis": "Approved r55 complete source RGBA + signed root + scale equality; explicit finite HOLD between authored changes",
+          "sourceTimeOriginal": 1.2857142857142858,
+          "sourcePhaseClock": 1.2857142857142858,
+          "anchor": [
+            39.84931506849315,
+            83.9316859911018
+          ],
+          "wholeDisplayOffsetXY": [
+            0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "sourceAtOriginal": 1.2857142857142858,
+          "untilOriginal": 1.5428571428571427,
+          "registryPhaseId": "AttackB_Ready:5"
+        },
+        {
+          "sourcePose": "original109/pose-039",
+          "paintedWholeKey": "guard-whole-030",
+          "reuseBasis": "Approved r55 complete source RGBA + signed root + scale equality; explicit finite HOLD between authored changes",
+          "sourceTimeOriginal": 1.5428571428571427,
+          "sourcePhaseClock": 1.5428571428571427,
+          "anchor": [
+            33.34285714285714,
+            76.9316859911018
+          ],
+          "wholeDisplayOffsetXY": [
+            0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "sourceAtOriginal": 1.5428571428571427,
+          "untilOriginal": 1.8,
+          "registryPhaseId": "AttackB_Ready:6"
+        }
+      ]
+    },
+    {
+      "id": "AttackB_Fire",
+      "sourceMotionDuration": 2.5,
+      "sourceMotionDurationOriginal": 2.5,
+      "phases": [
+        {
+          "sourcePose": "original109/pose-021",
+          "paintedWholeKey": "guard-whole-000",
+          "reuseBasis": "Approved r55 complete source RGBA + signed root + scale equality; explicit finite HOLD between authored changes",
+          "sourceTimeOriginal": 0.0,
+          "sourcePhaseClock": 0.0,
+          "anchor": [
+            59.6865671641791,
+            90.9316859911018
+          ],
+          "wholeDisplayOffsetXY": [
+            0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "sourceAtOriginal": 0.0,
+          "untilOriginal": 0.2272727272727273,
+          "registryPhaseId": "AttackB_Fire:0"
+        },
+        {
+          "sourcePose": "original109/pose-022",
+          "paintedWholeKey": "guard-whole-031",
+          "reuseBasis": "Approved r55 complete source RGBA + signed root + scale equality; explicit finite HOLD between authored changes",
+          "sourceTimeOriginal": 0.2272727272727273,
+          "sourcePhaseClock": 0.2272727272727273,
+          "anchor": [
+            33.0,
+            72.9316859911018
+          ],
+          "wholeDisplayOffsetXY": [
+            0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "sourceAtOriginal": 0.2272727272727273,
+          "untilOriginal": 0.4545454545454546,
+          "registryPhaseId": "AttackB_Fire:1"
+        },
+        {
+          "sourcePose": "original109/pose-023",
+          "paintedWholeKey": "guard-whole-032",
+          "reuseBasis": "Approved r55 complete source RGBA + signed root + scale equality; explicit finite HOLD between authored changes",
+          "sourceTimeOriginal": 0.4545454545454546,
+          "sourcePhaseClock": 0.4545454545454546,
+          "anchor": [
+            42.89655172413793,
+            71.9316859911018
+          ],
+          "wholeDisplayOffsetXY": [
+            0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "sourceAtOriginal": 0.4545454545454546,
+          "untilOriginal": 0.6818181818181818,
+          "registryPhaseId": "AttackB_Fire:2"
+        },
+        {
+          "sourcePose": "original109/pose-024",
+          "paintedWholeKey": "guard-whole-033",
+          "reuseBasis": "Approved r55 complete source RGBA + signed root + scale equality; explicit finite HOLD between authored changes",
+          "sourceTimeOriginal": 0.6818181818181818,
+          "sourcePhaseClock": 0.6818181818181818,
+          "anchor": [
+            29.411764705882355,
+            72.9316859911018
+          ],
+          "wholeDisplayOffsetXY": [
+            0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "sourceAtOriginal": 0.6818181818181818,
+          "untilOriginal": 0.9090909090909092,
+          "registryPhaseId": "AttackB_Fire:3"
+        },
+        {
+          "sourcePose": "original109/pose-025",
+          "paintedWholeKey": "guard-whole-034",
+          "reuseBasis": "Approved r55 complete source RGBA + signed root + scale equality; explicit finite HOLD between authored changes",
+          "sourceTimeOriginal": 0.9090909090909092,
+          "sourcePhaseClock": 0.9090909090909092,
+          "anchor": [
+            41.205882352941174,
+            84.9316859911018
+          ],
+          "wholeDisplayOffsetXY": [
+            0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "sourceAtOriginal": 0.9090909090909092,
+          "untilOriginal": 1.1363636363636362,
+          "registryPhaseId": "AttackB_Fire:4"
+        },
+        {
+          "sourcePose": "original109/pose-026",
+          "paintedWholeKey": "guard-whole-035",
+          "reuseBasis": "Approved r55 complete source RGBA + signed root + scale equality; explicit finite HOLD between authored changes",
+          "sourceTimeOriginal": 1.1363636363636362,
+          "sourcePhaseClock": 1.1363636363636362,
+          "anchor": [
+            45.758620689655174,
+            74.9316859911018
+          ],
+          "wholeDisplayOffsetXY": [
+            0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "sourceAtOriginal": 1.1363636363636362,
+          "untilOriginal": 1.3636363636363635,
+          "registryPhaseId": "AttackB_Fire:5"
+        },
+        {
+          "sourcePose": "original109/pose-027",
+          "paintedWholeKey": "guard-whole-036",
+          "reuseBasis": "Approved r55 complete source RGBA + signed root + scale equality; explicit finite HOLD between authored changes",
+          "sourceTimeOriginal": 1.3636363636363635,
+          "sourcePhaseClock": 1.3636363636363635,
+          "anchor": [
+            32.76470588235294,
+            75.9316859911018
+          ],
+          "wholeDisplayOffsetXY": [
+            0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "sourceAtOriginal": 1.3636363636363635,
+          "untilOriginal": 1.5909090909090908,
+          "registryPhaseId": "AttackB_Fire:6"
+        },
+        {
+          "sourcePose": "original109/pose-028",
+          "paintedWholeKey": "guard-whole-037",
+          "reuseBasis": "Approved r55 complete source RGBA + signed root + scale equality; explicit finite HOLD between authored changes",
+          "sourceTimeOriginal": 1.5909090909090908,
+          "sourcePhaseClock": 1.5909090909090908,
+          "anchor": [
+            36.85074626865672,
+            79.9316859911018
+          ],
+          "wholeDisplayOffsetXY": [
+            0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "sourceAtOriginal": 1.5909090909090908,
+          "untilOriginal": 1.8181818181818183,
+          "registryPhaseId": "AttackB_Fire:7"
+        },
+        {
+          "sourcePose": "original109/pose-029",
+          "paintedWholeKey": "guard-whole-038",
+          "reuseBasis": "Approved r55 complete source RGBA + signed root + scale equality; explicit finite HOLD between authored changes",
+          "sourceTimeOriginal": 1.8181818181818183,
+          "sourcePhaseClock": 1.8181818181818183,
+          "anchor": [
+            46.298850574712645,
+            74.9316859911018
+          ],
+          "wholeDisplayOffsetXY": [
+            0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "sourceAtOriginal": 1.8181818181818183,
+          "untilOriginal": 2.0454545454545454,
+          "registryPhaseId": "AttackB_Fire:8"
+        },
+        {
+          "sourcePose": "original109/pose-030",
+          "paintedWholeKey": "guard-whole-039",
+          "reuseBasis": "Approved r55 complete source RGBA + signed root + scale equality; explicit finite HOLD between authored changes",
+          "sourceTimeOriginal": 2.0454545454545454,
+          "sourcePhaseClock": 2.0454545454545454,
+          "anchor": [
+            33.0,
+            74.9316859911018
+          ],
+          "wholeDisplayOffsetXY": [
+            0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "sourceAtOriginal": 2.0454545454545454,
+          "untilOriginal": 2.2727272727272725,
+          "registryPhaseId": "AttackB_Fire:9"
+        },
+        {
+          "sourcePose": "original109/pose-031",
+          "paintedWholeKey": "guard-whole-000",
+          "reuseBasis": "Approved r55 complete source RGBA + signed root + scale equality; explicit finite HOLD between authored changes",
+          "sourceTimeOriginal": 2.2727272727272725,
+          "sourcePhaseClock": 2.2727272727272725,
+          "anchor": [
+            59.6865671641791,
+            90.9316859911018
+          ],
+          "wholeDisplayOffsetXY": [
+            0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "sourceAtOriginal": 2.2727272727272725,
+          "untilOriginal": 2.5,
+          "registryPhaseId": "AttackB_Fire:10"
+        }
+      ]
+    },
+    {
+      "id": "JumpUp",
+      "sourceMotionDuration": 1.0,
+      "sourceMotionDurationOriginal": 1.0,
+      "phases": [
+        {
+          "sourcePose": "original109/pose-089",
+          "paintedWholeKey": "guard-whole-045",
+          "reuseBasis": "Approved r55 complete source RGBA + signed root + scale equality; explicit finite HOLD between authored changes",
+          "sourceTimeOriginal": 0.0,
+          "sourcePhaseClock": 0,
+          "anchor": [
+            41.83783783783784,
+            68.9316859911018
+          ],
+          "wholeDisplayOffsetXY": [
+            0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "sourceAtOriginal": 0,
+          "untilOriginal": 1.0,
+          "registryPhaseId": "JumpUp:0"
+        }
+      ]
+    },
+    {
+      "id": "JumpDown",
+      "sourceMotionDuration": 1.0,
+      "sourceMotionDurationOriginal": 1.0,
+      "phases": [
+        {
+          "sourcePose": "original109/pose-081",
+          "paintedWholeKey": "guard-whole-046",
+          "reuseBasis": "Approved r55 complete source RGBA + signed root + scale equality; explicit finite HOLD between authored changes",
+          "sourceTimeOriginal": 0.0,
+          "sourcePhaseClock": 0,
+          "anchor": [
+            46.0,
+            91.9316859911018
+          ],
+          "wholeDisplayOffsetXY": [
+            0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "sourceAtOriginal": 0,
+          "untilOriginal": 1.0,
+          "registryPhaseId": "JumpDown:0"
+        }
+      ]
+    },
+    {
+      "id": "JumpLanding",
+      "sourceMotionDuration": 1.4333333333333333,
+      "sourceMotionDurationOriginal": 1.4333333333333333,
+      "phases": [
+        {
+          "sourcePose": "original109/pose-085",
+          "paintedWholeKey": "guard-whole-046",
+          "reuseBasis": "Approved r55 complete source RGBA + signed root + scale equality; explicit finite HOLD between authored changes",
+          "sourceTimeOriginal": 0.0,
+          "sourcePhaseClock": 0.0,
+          "anchor": [
+            46.0,
+            91.9316859911018
+          ],
+          "wholeDisplayOffsetXY": [
+            0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "sourceAtOriginal": 0.0,
+          "untilOriginal": 0.47300000000000003,
+          "registryPhaseId": "JumpLanding:0"
+        },
+        {
+          "sourcePose": "original109/pose-086",
+          "paintedWholeKey": "guard-whole-047",
+          "reuseBasis": "Approved r55 complete source RGBA + signed root + scale equality; explicit finite HOLD between authored changes",
+          "sourceTimeOriginal": 0.47300000000000003,
+          "sourcePhaseClock": 0.47300000000000003,
+          "anchor": [
+            45.97260273972603,
+            81.9316859911018
+          ],
+          "wholeDisplayOffsetXY": [
+            0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "sourceAtOriginal": 0.47300000000000003,
+          "untilOriginal": 0.9460000000000001,
+          "registryPhaseId": "JumpLanding:1"
+        },
+        {
+          "sourcePose": "original109/pose-087",
+          "paintedWholeKey": "guard-whole-048",
+          "reuseBasis": "Approved r55 complete source RGBA + signed root + scale equality; explicit finite HOLD between authored changes",
+          "sourceTimeOriginal": 0.9460000000000001,
+          "sourcePhaseClock": 0.9460000000000001,
+          "anchor": [
+            34.88405797101449,
+            75.9316859911018
+          ],
+          "wholeDisplayOffsetXY": [
+            0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "sourceAtOriginal": 0.9460000000000001,
+          "untilOriginal": 1.4333333333333333,
+          "registryPhaseId": "JumpLanding:2"
+        }
+      ]
+    },
+    {
+      "id": "DamageBack",
+      "sourceMotionDuration": 1.1666666666666667,
+      "sourceMotionDurationOriginal": 1.1666666666666667,
+      "phases": [
+        {
+          "sourcePose": "original109/pose-061",
+          "paintedWholeKey": "guard-whole-040",
+          "reuseBasis": "Approved r55 complete source RGBA + signed root + scale equality; explicit finite HOLD between authored changes",
+          "sourceTimeOriginal": 0.0,
+          "sourcePhaseClock": 0.0,
+          "anchor": [
+            44.0625,
+            72.9316859911018
+          ],
+          "wholeDisplayOffsetXY": [
+            0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "sourceAtOriginal": 0.0,
+          "untilOriginal": 0.38500000000000006,
+          "registryPhaseId": "DamageBack:0"
+        },
+        {
+          "sourcePose": "original109/pose-062",
+          "paintedWholeKey": "guard-whole-041",
+          "reuseBasis": "Approved r55 complete source RGBA + signed root + scale equality; explicit finite HOLD between authored changes",
+          "sourceTimeOriginal": 0.38500000000000006,
+          "sourcePhaseClock": 0.38500000000000006,
+          "anchor": [
+            40.0,
+            69.9316859911018
+          ],
+          "wholeDisplayOffsetXY": [
+            0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "sourceAtOriginal": 0.38500000000000006,
+          "untilOriginal": 0.7700000000000001,
+          "registryPhaseId": "DamageBack:1"
+        },
+        {
+          "sourcePose": "original109/pose-063",
+          "paintedWholeKey": "guard-whole-042",
+          "reuseBasis": "Approved r55 complete source RGBA + signed root + scale equality; explicit finite HOLD between authored changes",
+          "sourceTimeOriginal": 0.7700000000000001,
+          "sourcePhaseClock": 0.7700000000000001,
+          "anchor": [
+            38.9375,
+            79.9316859911018
+          ],
+          "wholeDisplayOffsetXY": [
+            0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "sourceAtOriginal": 0.7700000000000001,
+          "untilOriginal": 1.1666666666666667,
+          "registryPhaseId": "DamageBack:2"
+        }
+      ]
+    },
+    {
+      "id": "WaitHabit",
+      "sourceMotionDuration": 3.1,
+      "sourceMotionDurationOriginal": 3.1,
+      "phases": [
+        {
+          "sourcePose": "original109/pose-093",
+          "paintedWholeKey": "guard-whole-000",
+          "reuseBasis": "Approved r55 complete source RGBA + signed root + scale equality; explicit finite HOLD between authored changes",
+          "sourceTimeOriginal": 0.0,
+          "sourcePhaseClock": 0.0,
+          "anchor": [
+            59.6865671641791,
+            90.9316859911018
+          ],
+          "wholeDisplayOffsetXY": [
+            0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "sourceAtOriginal": 0.0,
+          "untilOriginal": 1.0230000000000001,
+          "registryPhaseId": "WaitHabit:0"
+        },
+        {
+          "sourcePose": "original109/pose-094",
+          "paintedWholeKey": "guard-whole-043",
+          "reuseBasis": "Approved r55 complete source RGBA + signed root + scale equality; explicit finite HOLD between authored changes",
+          "sourceTimeOriginal": 1.0230000000000001,
+          "sourcePhaseClock": 1.0230000000000001,
+          "anchor": [
+            26.983050847457626,
+            75.9316859911018
+          ],
+          "wholeDisplayOffsetXY": [
+            0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "sourceAtOriginal": 1.0230000000000001,
+          "untilOriginal": 2.0460000000000003,
+          "registryPhaseId": "WaitHabit:1"
+        },
+        {
+          "sourcePose": "original109/pose-095",
+          "paintedWholeKey": "guard-whole-044",
+          "reuseBasis": "Approved r55 complete source RGBA + signed root + scale equality; explicit finite HOLD between authored changes",
+          "sourceTimeOriginal": 2.0460000000000003,
+          "sourcePhaseClock": 2.0460000000000003,
+          "anchor": [
+            27.3728813559322,
+            80.9316859911018
+          ],
+          "wholeDisplayOffsetXY": [
+            0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "sourceAtOriginal": 2.0460000000000003,
+          "untilOriginal": 3.1,
+          "registryPhaseId": "WaitHabit:2"
+        }
+      ]
+    },
+    {
+      "id": "DamageDownBack",
+      "sourceMotionDuration": 1.6,
+      "sourceMotionDurationOriginal": 1.6,
+      "phases": [
+        {
+          "sourcePose": "KSM-authored-key-r36/pose-063",
+          "paintedWholeKey": "guard-whole-060",
+          "reuseBasis": "Approved r55 complete source RGBA + signed root + scale equality; explicit finite HOLD between authored changes",
+          "sourceTimeOriginal": 0.0,
+          "sourcePhaseClock": 0,
+          "anchor": [
+            40.91566265060241,
+            66.9316859911018
+          ],
+          "wholeDisplayOffsetXY": [
+            0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "sourceAtOriginal": 0,
+          "untilOriginal": 0.03333333333333333,
+          "registryPhaseId": "DamageDownBack:0"
+        },
+        {
+          "sourcePose": "KSM-authored-key-r36/pose-064",
+          "paintedWholeKey": "guard-whole-062",
+          "reuseBasis": "Approved r55 complete source RGBA + signed root + scale equality; explicit finite HOLD between authored changes",
+          "sourceTimeOriginal": 0.03333333333333333,
+          "sourcePhaseClock": 0.03333333333333333,
+          "anchor": [
+            40.32142857142857,
+            71.9316859911018
+          ],
+          "wholeDisplayOffsetXY": [
+            0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "sourceAtOriginal": 0.03333333333333333,
+          "untilOriginal": 0.13333333333333333,
+          "registryPhaseId": "DamageDownBack:1"
+        },
+        {
+          "sourcePose": "KSM-authored-key-r36/pose-067",
+          "paintedWholeKey": "guard-whole-063",
+          "reuseBasis": "Approved r55 complete source RGBA + signed root + scale equality; explicit finite HOLD between authored changes",
+          "sourceTimeOriginal": 0.13333333333333333,
+          "sourcePhaseClock": 0.13333333333333333,
+          "anchor": [
+            51.487804878048784,
+            62.93168599110181
+          ],
+          "wholeDisplayOffsetXY": [
+            0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "sourceAtOriginal": 0.13333333333333333,
+          "untilOriginal": 0.26666666666666666,
+          "registryPhaseId": "DamageDownBack:2"
+        },
+        {
+          "sourcePose": "KSM-authored-key-r36/pose-071",
+          "paintedWholeKey": "guard-whole-064",
+          "reuseBasis": "Approved r55 complete source RGBA + signed root + scale equality; explicit finite HOLD between authored changes",
+          "sourceTimeOriginal": 0.26666666666666666,
+          "sourcePhaseClock": 0.26666666666666666,
+          "anchor": [
+            24.0,
+            56.931685991101794
+          ],
+          "wholeDisplayOffsetXY": [
+            0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "sourceAtOriginal": 0.26666666666666666,
+          "untilOriginal": 0.36666666666666664,
+          "registryPhaseId": "DamageDownBack:3"
+        },
+        {
+          "sourcePose": "KSM-authored-key-r36/pose-074",
+          "paintedWholeKey": "guard-whole-065",
+          "reuseBasis": "Approved r55 complete source RGBA + signed root + scale equality; explicit finite HOLD between authored changes",
+          "sourceTimeOriginal": 0.36666666666666664,
+          "sourcePhaseClock": 0.36666666666666664,
+          "anchor": [
+            24.417721518987342,
+            58.9316859911018
+          ],
+          "wholeDisplayOffsetXY": [
+            0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "sourceAtOriginal": 0.36666666666666664,
+          "untilOriginal": 0.5,
+          "registryPhaseId": "DamageDownBack:4"
+        },
+        {
+          "sourcePose": "KSM-authored-key-r36/pose-078",
+          "paintedWholeKey": "guard-whole-066",
+          "reuseBasis": "Approved r55 complete source RGBA + signed root + scale equality; explicit finite HOLD between authored changes",
+          "sourceTimeOriginal": 0.5,
+          "sourcePhaseClock": 0.5,
+          "anchor": [
+            26.299999999999997,
+            42.9316859911018
+          ],
+          "wholeDisplayOffsetXY": [
+            0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "sourceAtOriginal": 0.5,
+          "untilOriginal": 0.5666666666666667,
+          "registryPhaseId": "DamageDownBack:5"
+        },
+        {
+          "sourcePose": "KSM-authored-key-r36/pose-080",
+          "paintedWholeKey": "guard-whole-067",
+          "reuseBasis": "Approved r55 complete source RGBA + signed root + scale equality; explicit finite HOLD between authored changes",
+          "sourceTimeOriginal": 0.5666666666666667,
+          "sourcePhaseClock": 0.5666666666666667,
+          "anchor": [
+            39.857142857142854,
+            47.9316859911018
+          ],
+          "wholeDisplayOffsetXY": [
+            0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "sourceAtOriginal": 0.5666666666666667,
+          "untilOriginal": 1.4,
+          "registryPhaseId": "DamageDownBack:6"
+        },
+        {
+          "sourcePose": "KSM-authored-key-r36/pose-105",
+          "paintedWholeKey": "guard-whole-068",
+          "reuseBasis": "Approved r55 complete source RGBA + signed root + scale equality; explicit finite HOLD between authored changes",
+          "sourceTimeOriginal": 1.4,
+          "sourcePhaseClock": 1.4,
+          "anchor": [
+            30.4125,
+            40.9316859911018
+          ],
+          "wholeDisplayOffsetXY": [
+            0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "sourceAtOriginal": 1.4,
+          "untilOriginal": 1.6,
+          "registryPhaseId": "DamageDownBack:7"
+        }
+      ]
+    },
+    {
+      "id": "DamageAirFlyBack",
+      "sourceMotionDuration": 1.0,
+      "sourceMotionDurationOriginal": 1.0,
+      "phases": [
+        {
+          "sourcePose": "KSM-authored-key-r36/pose-001",
+          "paintedWholeKey": "guard-whole-060",
+          "reuseBasis": "Approved r55 complete source RGBA + signed root + scale equality; explicit finite HOLD between authored changes",
+          "sourceTimeOriginal": 0.0,
+          "sourcePhaseClock": 0,
+          "anchor": [
+            40.91566265060241,
+            66.9316859911018
+          ],
+          "wholeDisplayOffsetXY": [
+            0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "sourceAtOriginal": 0,
+          "untilOriginal": 1.0,
+          "registryPhaseId": "DamageAirFlyBack:0"
+        }
+      ]
+    },
+    {
+      "id": "DamageAirUp",
+      "sourceMotionDuration": 1.0,
+      "sourceMotionDurationOriginal": 1.0,
+      "phases": [
+        {
+          "sourcePose": "KSM-authored-key-r36/pose-032",
+          "paintedWholeKey": "guard-whole-061",
+          "reuseBasis": "Approved r55 complete source RGBA + signed root + scale equality; explicit finite HOLD between authored changes",
+          "sourceTimeOriginal": 0.0,
+          "sourcePhaseClock": 0,
+          "anchor": [
+            41.46052631578947,
+            63.9316859911018
+          ],
+          "wholeDisplayOffsetXY": [
+            0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "sourceAtOriginal": 0,
+          "untilOriginal": 1.0,
+          "registryPhaseId": "DamageAirUp:0"
+        }
+      ]
+    },
+    {
+      "id": "DamageAirDown",
+      "sourceMotionDuration": 0.4,
+      "sourceMotionDurationOriginal": 0.4,
+      "phases": [
+        {
+          "sourcePose": "KSM-authored-key-r27/pose-001",
+          "paintedWholeKey": "guard-whole-049",
+          "reuseBasis": "Approved r55 complete source RGBA + signed root + scale equality; explicit finite HOLD between authored changes",
+          "sourceTimeOriginal": 0.0,
+          "sourcePhaseClock": 0,
+          "anchor": [
+            28.705882352941178,
+            68.9316859911018
+          ],
+          "wholeDisplayOffsetXY": [
+            0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "sourceAtOriginal": 0,
+          "untilOriginal": 0.1,
+          "registryPhaseId": "DamageAirDown:0"
+        },
+        {
+          "sourcePose": "KSM-authored-key-r27/pose-004",
+          "paintedWholeKey": "guard-whole-050",
+          "reuseBasis": "Approved r55 complete source RGBA + signed root + scale equality; explicit finite HOLD between authored changes",
+          "sourceTimeOriginal": 0.1,
+          "sourcePhaseClock": 0.1,
+          "anchor": [
+            24.0,
+            68.9316859911018
+          ],
+          "wholeDisplayOffsetXY": [
+            0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "sourceAtOriginal": 0.1,
+          "untilOriginal": 0.16666666666666666,
+          "registryPhaseId": "DamageAirDown:1"
+        },
+        {
+          "sourcePose": "KSM-authored-key-r27/pose-006",
+          "paintedWholeKey": "guard-whole-051",
+          "reuseBasis": "Approved r55 complete source RGBA + signed root + scale equality; explicit finite HOLD between authored changes",
+          "sourceTimeOriginal": 0.16666666666666666,
+          "sourcePhaseClock": 0.16666666666666666,
+          "anchor": [
+            32.59701492537313,
+            81.9316859911018
+          ],
+          "wholeDisplayOffsetXY": [
+            0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "sourceAtOriginal": 0.16666666666666666,
+          "untilOriginal": 0.23333333333333334,
+          "registryPhaseId": "DamageAirDown:2"
+        },
+        {
+          "sourcePose": "KSM-authored-key-r27/pose-008",
+          "paintedWholeKey": "guard-whole-052",
+          "reuseBasis": "Approved r55 complete source RGBA + signed root + scale equality; explicit finite HOLD between authored changes",
+          "sourceTimeOriginal": 0.2333333333333333,
+          "sourcePhaseClock": 0.23333333333333334,
+          "anchor": [
+            43.24285714285715,
+            81.9316859911018
+          ],
+          "wholeDisplayOffsetXY": [
+            0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "sourceAtOriginal": 0.23333333333333334,
+          "untilOriginal": 0.4,
+          "registryPhaseId": "DamageAirDown:3"
+        }
+      ]
+    },
+    {
+      "id": "DamageAirFall",
+      "sourceMotionDuration": 1.0,
+      "sourceMotionDurationOriginal": 1.0,
+      "phases": [
+        {
+          "sourcePose": "KSM-authored-key-r27/pose-053",
+          "paintedWholeKey": "guard-whole-052",
+          "reuseBasis": "Approved r55 complete source RGBA + signed root + scale equality; explicit finite HOLD between authored changes",
+          "sourceTimeOriginal": 0.0,
+          "sourcePhaseClock": 0,
+          "anchor": [
+            43.24285714285715,
+            81.9316859911018
+          ],
+          "wholeDisplayOffsetXY": [
+            0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "sourceAtOriginal": 0,
+          "untilOriginal": 1.0,
+          "registryPhaseId": "DamageAirFall:0"
+        }
+      ]
+    },
+    {
+      "id": "DamageAirDownLanding",
+      "sourceMotionDuration": 1.4666666666666666,
+      "sourceMotionDurationOriginal": 1.4666666666666666,
+      "phases": [
+        {
+          "sourcePose": "KSM-authored-key-r27/pose-011",
+          "paintedWholeKey": "guard-whole-052",
+          "reuseBasis": "Approved r55 complete source RGBA + signed root + scale equality; explicit finite HOLD between authored changes",
+          "sourceTimeOriginal": 0.0,
+          "sourcePhaseClock": 0,
+          "anchor": [
+            43.24285714285715,
+            81.9316859911018
+          ],
+          "wholeDisplayOffsetXY": [
+            0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "sourceAtOriginal": 0,
+          "untilOriginal": 0.06666666666666667,
+          "registryPhaseId": "DamageAirDownLanding:0"
+        },
+        {
+          "sourcePose": "KSM-authored-key-r27/pose-013",
+          "paintedWholeKey": "guard-whole-053",
+          "reuseBasis": "Approved r55 complete source RGBA + signed root + scale equality; explicit finite HOLD between authored changes",
+          "sourceTimeOriginal": 0.06666666666666667,
+          "sourcePhaseClock": 0.06666666666666667,
+          "anchor": [
+            62.04819277108433,
+            76.9316859911018
+          ],
+          "wholeDisplayOffsetXY": [
+            0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "sourceAtOriginal": 0.06666666666666667,
+          "untilOriginal": 0.16666666666666666,
+          "registryPhaseId": "DamageAirDownLanding:1"
+        },
+        {
+          "sourcePose": "KSM-authored-key-r27/pose-016",
+          "paintedWholeKey": "guard-whole-054",
+          "reuseBasis": "Approved r55 complete source RGBA + signed root + scale equality; explicit finite HOLD between authored changes",
+          "sourceTimeOriginal": 0.16666666666666666,
+          "sourcePhaseClock": 0.16666666666666666,
+          "anchor": [
+            80.04395604395604,
+            42.9316859911018
+          ],
+          "wholeDisplayOffsetXY": [
+            0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "sourceAtOriginal": 0.16666666666666666,
+          "untilOriginal": 0.3,
+          "registryPhaseId": "DamageAirDownLanding:2"
+        },
+        {
+          "sourcePose": "KSM-authored-key-r27/pose-020",
+          "paintedWholeKey": "guard-whole-055",
+          "reuseBasis": "Approved r55 complete source RGBA + signed root + scale equality; explicit finite HOLD between authored changes",
+          "sourceTimeOriginal": 0.3,
+          "sourcePhaseClock": 0.3,
+          "anchor": [
+            88.0,
+            48.9316859911018
+          ],
+          "wholeDisplayOffsetXY": [
+            0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "sourceAtOriginal": 0.3,
+          "untilOriginal": 0.5,
+          "registryPhaseId": "DamageAirDownLanding:3"
+        },
+        {
+          "sourcePose": "KSM-authored-key-r27/pose-026",
+          "paintedWholeKey": "guard-whole-056",
+          "reuseBasis": "Approved r55 complete source RGBA + signed root + scale equality; explicit finite HOLD between authored changes",
+          "sourceTimeOriginal": 0.5,
+          "sourcePhaseClock": 0.5,
+          "anchor": [
+            56.25,
+            79.9316859911018
+          ],
+          "wholeDisplayOffsetXY": [
+            0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "sourceAtOriginal": 0.5,
+          "untilOriginal": 0.7,
+          "registryPhaseId": "DamageAirDownLanding:4"
+        },
+        {
+          "sourcePose": "KSM-authored-key-r27/pose-032",
+          "paintedWholeKey": "guard-whole-057",
+          "reuseBasis": "Approved r55 complete source RGBA + signed root + scale equality; explicit finite HOLD between authored changes",
+          "sourceTimeOriginal": 0.7,
+          "sourcePhaseClock": 0.7,
+          "anchor": [
+            94.8,
+            45.9316859911018
+          ],
+          "wholeDisplayOffsetXY": [
+            0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "sourceAtOriginal": 0.7,
+          "untilOriginal": 1.0666666666666667,
+          "registryPhaseId": "DamageAirDownLanding:5"
+        },
+        {
+          "sourcePose": "KSM-authored-key-r27/pose-043",
+          "paintedWholeKey": "guard-whole-058",
+          "reuseBasis": "Approved r55 complete source RGBA + signed root + scale equality; explicit finite HOLD between authored changes",
+          "sourceTimeOriginal": 1.0666666666666667,
+          "sourcePhaseClock": 1.0666666666666667,
+          "anchor": [
+            78.5,
+            43.9316859911018
+          ],
+          "wholeDisplayOffsetXY": [
+            0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "sourceAtOriginal": 1.0666666666666667,
+          "untilOriginal": 1.3,
+          "registryPhaseId": "DamageAirDownLanding:6"
+        },
+        {
+          "sourcePose": "KSM-authored-key-r27/pose-050",
+          "paintedWholeKey": "guard-whole-059",
+          "reuseBasis": "Approved r55 complete source RGBA + signed root + scale equality; explicit finite HOLD between authored changes",
+          "sourceTimeOriginal": 1.3,
+          "sourcePhaseClock": 1.3,
+          "anchor": [
+            94.63106796116504,
+            40.9316859911018
+          ],
+          "wholeDisplayOffsetXY": [
+            0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "sourceAtOriginal": 1.3,
+          "untilOriginal": 1.4666666666666666,
+          "registryPhaseId": "DamageAirDownLanding:7"
+        }
+      ]
+    },
+    {
+      "id": "DamageStandUpFront",
+      "sourceMotionDuration": 1.9,
+      "sourceMotionDurationOriginal": 1.9,
+      "phases": [
+        {
+          "sourcePose": "KSM-authored-key-r39/pose-040",
+          "paintedWholeKey": "guard-whole-069",
+          "reuseBasis": "Approved r55 complete source RGBA + signed root + scale equality; explicit finite HOLD between authored changes",
+          "sourceTimeOriginal": 0.0,
+          "sourcePhaseClock": 0.0,
+          "anchor": [
+            94.11650485436893,
+            41.9316859911018
+          ],
+          "wholeDisplayOffsetXY": [
+            0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "sourceAtOriginal": 0.0,
+          "untilOriginal": 0.2,
+          "registryPhaseId": "DamageStandUpFront:0"
+        },
+        {
+          "sourcePose": "KSM-authored-key-r39/pose-046",
+          "paintedWholeKey": "guard-whole-070",
+          "reuseBasis": "Approved r55 complete source RGBA + signed root + scale equality; explicit finite HOLD between authored changes",
+          "sourceTimeOriginal": 0.2,
+          "sourcePhaseClock": 0.2,
+          "anchor": [
+            71.6888888888889,
+            46.9316859911018
+          ],
+          "wholeDisplayOffsetXY": [
+            0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "sourceAtOriginal": 0.2,
+          "untilOriginal": 0.43333333333333335,
+          "registryPhaseId": "DamageStandUpFront:1"
+        },
+        {
+          "sourcePose": "KSM-authored-key-r39/pose-053",
+          "paintedWholeKey": "guard-whole-071",
+          "reuseBasis": "Approved r55 complete source RGBA + signed root + scale equality; explicit finite HOLD between authored changes",
+          "sourceTimeOriginal": 0.43333333333333335,
+          "sourcePhaseClock": 0.43333333333333335,
+          "anchor": [
+            70.97777777777777,
+            42.9316859911018
+          ],
+          "wholeDisplayOffsetXY": [
+            0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "sourceAtOriginal": 0.43333333333333335,
+          "untilOriginal": 0.6,
+          "registryPhaseId": "DamageStandUpFront:2"
+        },
+        {
+          "sourcePose": "KSM-authored-key-r39/pose-058",
+          "paintedWholeKey": "guard-whole-072",
+          "reuseBasis": "Approved r55 complete source RGBA + signed root + scale equality; explicit finite HOLD between authored changes",
+          "sourceTimeOriginal": 0.6,
+          "sourcePhaseClock": 0.6,
+          "anchor": [
+            63.391891891891895,
+            50.9316859911018
+          ],
+          "wholeDisplayOffsetXY": [
+            0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "sourceAtOriginal": 0.6,
+          "untilOriginal": 0.6666666666666666,
+          "registryPhaseId": "DamageStandUpFront:3"
+        },
+        {
+          "sourcePose": "KSM-authored-key-r39/pose-060",
+          "paintedWholeKey": "guard-whole-073",
+          "reuseBasis": "Approved r55 complete source RGBA + signed root + scale equality; explicit finite HOLD between authored changes",
+          "sourceTimeOriginal": 0.6666666666666666,
+          "sourcePhaseClock": 0.6666666666666666,
+          "anchor": [
+            39.377049180327866,
+            70.9316859911018
+          ],
+          "wholeDisplayOffsetXY": [
+            0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "sourceAtOriginal": 0.6666666666666666,
+          "untilOriginal": 0.8,
+          "registryPhaseId": "DamageStandUpFront:4"
+        },
+        {
+          "sourcePose": "KSM-authored-key-r39/pose-064",
+          "paintedWholeKey": "guard-whole-074",
+          "reuseBasis": "Approved r55 complete source RGBA + signed root + scale equality; explicit finite HOLD between authored changes",
+          "sourceTimeOriginal": 0.8,
+          "sourcePhaseClock": 0.8,
+          "anchor": [
+            44.68571428571428,
+            59.9316859911018
+          ],
+          "wholeDisplayOffsetXY": [
+            0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "sourceAtOriginal": 0.8,
+          "untilOriginal": 1.0333333333333334,
+          "registryPhaseId": "DamageStandUpFront:5"
+        },
+        {
+          "sourcePose": "KSM-authored-key-r39/pose-071",
+          "paintedWholeKey": "guard-whole-075",
+          "reuseBasis": "Approved r55 complete source RGBA + signed root + scale equality; explicit finite HOLD between authored changes",
+          "sourceTimeOriginal": 1.0333333333333334,
+          "sourcePhaseClock": 1.0333333333333334,
+          "anchor": [
+            43.0,
+            52.9316859911018
+          ],
+          "wholeDisplayOffsetXY": [
+            0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "sourceAtOriginal": 1.0333333333333334,
+          "untilOriginal": 1.1666666666666667,
+          "registryPhaseId": "DamageStandUpFront:6"
+        },
+        {
+          "sourcePose": "KSM-authored-key-r39/pose-075",
+          "paintedWholeKey": "guard-whole-076",
+          "reuseBasis": "Approved r55 complete source RGBA + signed root + scale equality; explicit finite HOLD between authored changes",
+          "sourceTimeOriginal": 1.1666666666666667,
+          "sourcePhaseClock": 1.1666666666666667,
+          "anchor": [
+            28.298507462686565,
+            54.9316859911018
+          ],
+          "wholeDisplayOffsetXY": [
+            0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "sourceAtOriginal": 1.1666666666666667,
+          "untilOriginal": 1.3333333333333333,
+          "registryPhaseId": "DamageStandUpFront:7"
+        },
+        {
+          "sourcePose": "KSM-authored-key-r39/pose-080",
+          "paintedWholeKey": "guard-whole-077",
+          "reuseBasis": "Approved r55 complete source RGBA + signed root + scale equality; explicit finite HOLD between authored changes",
+          "sourceTimeOriginal": 1.3333333333333333,
+          "sourcePhaseClock": 1.3333333333333333,
+          "anchor": [
+            16.705882352941178,
+            63.9316859911018
+          ],
+          "wholeDisplayOffsetXY": [
+            0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "sourceAtOriginal": 1.3333333333333333,
+          "untilOriginal": 1.4666666666666666,
+          "registryPhaseId": "DamageStandUpFront:8"
+        },
+        {
+          "sourcePose": "KSM-authored-key-r39/pose-084",
+          "paintedWholeKey": "guard-whole-078",
+          "reuseBasis": "Approved r55 complete source RGBA + signed root + scale equality; explicit finite HOLD between authored changes",
+          "sourceTimeOriginal": 1.4666666666666666,
+          "sourcePhaseClock": 1.4666666666666666,
+          "anchor": [
+            25.028169014084508,
+            75.9316859911018
+          ],
+          "wholeDisplayOffsetXY": [
+            0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "sourceAtOriginal": 1.4666666666666666,
+          "untilOriginal": 1.6666666666666667,
+          "registryPhaseId": "DamageStandUpFront:9"
+        },
+        {
+          "sourcePose": "KSM-authored-key-r39/pose-090",
+          "paintedWholeKey": "guard-whole-000",
+          "reuseBasis": "Approved r55 complete source RGBA + signed root + scale equality; explicit finite HOLD between authored changes",
+          "sourceTimeOriginal": 1.6666666666666667,
+          "sourcePhaseClock": 1.6666666666666667,
+          "anchor": [
+            59.6865671641791,
+            90.9316859911018
+          ],
+          "wholeDisplayOffsetXY": [
+            0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "sourceAtOriginal": 1.6666666666666667,
+          "untilOriginal": 1.9,
+          "registryPhaseId": "DamageStandUpFront:10"
+        }
+      ]
+    },
+    {
+      "id": "DamageStandUpBack",
+      "sourceMotionDuration": 1.3333333333333333,
+      "sourceMotionDurationOriginal": 1.3333333333333333,
+      "phases": [
+        {
+          "sourcePose": "KSM-authored-key-r39/pose-001",
+          "paintedWholeKey": "guard-whole-068",
+          "reuseBasis": "Approved r55 complete source RGBA + signed root + scale equality; explicit finite HOLD between authored changes",
+          "sourceTimeOriginal": 0.0,
+          "sourcePhaseClock": 0.0,
+          "anchor": [
+            30.4125,
+            40.9316859911018
+          ],
+          "wholeDisplayOffsetXY": [
+            0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "sourceAtOriginal": 0.0,
+          "untilOriginal": 0.2,
+          "registryPhaseId": "DamageStandUpBack:0"
+        },
+        {
+          "sourcePose": "KSM-authored-key-r39/pose-007",
+          "paintedWholeKey": "guard-whole-087",
+          "reuseBasis": "Approved r55 complete source RGBA + signed root + scale equality; explicit finite HOLD between authored changes",
+          "sourceTimeOriginal": 0.2,
+          "sourcePhaseClock": 0.2,
+          "anchor": [
+            24.69,
+            42.9316859911018
+          ],
+          "wholeDisplayOffsetXY": [
+            0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "sourceAtOriginal": 0.2,
+          "untilOriginal": 0.4,
+          "registryPhaseId": "DamageStandUpBack:1"
+        },
+        {
+          "sourcePose": "KSM-authored-key-r39/pose-013",
+          "paintedWholeKey": "guard-whole-088",
+          "reuseBasis": "Approved r55 complete source RGBA + signed root + scale equality; explicit finite HOLD between authored changes",
+          "sourceTimeOriginal": 0.4,
+          "sourcePhaseClock": 0.4,
+          "anchor": [
+            23.97674418604651,
+            53.9316859911018
+          ],
+          "wholeDisplayOffsetXY": [
+            0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "sourceAtOriginal": 0.4,
+          "untilOriginal": 0.5333333333333333,
+          "registryPhaseId": "DamageStandUpBack:2"
+        },
+        {
+          "sourcePose": "KSM-authored-key-r39/pose-017",
+          "paintedWholeKey": "guard-whole-089",
+          "reuseBasis": "Approved r55 complete source RGBA + signed root + scale equality; explicit finite HOLD between authored changes",
+          "sourceTimeOriginal": 0.5333333333333333,
+          "sourcePhaseClock": 0.5333333333333333,
+          "anchor": [
+            28.57142857142857,
+            60.93168599110181
+          ],
+          "wholeDisplayOffsetXY": [
+            0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "sourceAtOriginal": 0.5333333333333333,
+          "untilOriginal": 0.6666666666666666,
+          "registryPhaseId": "DamageStandUpBack:3"
+        },
+        {
+          "sourcePose": "KSM-authored-key-r39/pose-021",
+          "paintedWholeKey": "guard-whole-090",
+          "reuseBasis": "Approved r55 complete source RGBA + signed root + scale equality; explicit finite HOLD between authored changes",
+          "sourceTimeOriginal": 0.6666666666666666,
+          "sourcePhaseClock": 0.6666666666666666,
+          "anchor": [
+            53.86666666666667,
+            91.9316859911018
+          ],
+          "wholeDisplayOffsetXY": [
+            0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "sourceAtOriginal": 0.6666666666666666,
+          "untilOriginal": 0.8333333333333335,
+          "registryPhaseId": "DamageStandUpBack:4"
+        },
+        {
+          "sourcePose": "KSM-authored-key-r39/pose-026",
+          "paintedWholeKey": "guard-whole-091",
+          "reuseBasis": "Approved r55 complete source RGBA + signed root + scale equality; explicit finite HOLD between authored changes",
+          "sourceTimeOriginal": 0.8333333333333335,
+          "sourcePhaseClock": 0.8333333333333335,
+          "anchor": [
+            18.71428571428571,
+            71.9316859911018
+          ],
+          "wholeDisplayOffsetXY": [
+            0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "sourceAtOriginal": 0.8333333333333335,
+          "untilOriginal": 1.0333333333333334,
+          "registryPhaseId": "DamageStandUpBack:5"
+        },
+        {
+          "sourcePose": "KSM-authored-key-r39/pose-032",
+          "paintedWholeKey": "guard-whole-092",
+          "reuseBasis": "Approved r55 complete source RGBA + signed root + scale equality; explicit finite HOLD between authored changes",
+          "sourceTimeOriginal": 1.0333333333333334,
+          "sourcePhaseClock": 1.0333333333333334,
+          "anchor": [
+            29.58064516129032,
+            74.9316859911018
+          ],
+          "wholeDisplayOffsetXY": [
+            0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "sourceAtOriginal": 1.0333333333333334,
+          "untilOriginal": 1.1666666666666667,
+          "registryPhaseId": "DamageStandUpBack:6"
+        },
+        {
+          "sourcePose": "KSM-authored-key-r39/pose-036",
+          "paintedWholeKey": "guard-whole-000",
+          "reuseBasis": "Approved r55 complete source RGBA + signed root + scale equality; explicit finite HOLD between authored changes",
+          "sourceTimeOriginal": 1.1666666666666667,
+          "sourcePhaseClock": 1.1666666666666667,
+          "anchor": [
+            59.6865671641791,
+            90.9316859911018
+          ],
+          "wholeDisplayOffsetXY": [
+            0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "sourceAtOriginal": 1.1666666666666667,
+          "untilOriginal": 1.3333333333333333,
+          "registryPhaseId": "DamageStandUpBack:7"
+        }
+      ]
+    }
+  ],
+  "states": [
+    {
+      "state": "NASOD_ELITE_GUARD_START",
+      "modelClip": "start",
+      "sourceAnimation": "WaitStart",
+      "nextState": "NASOD_ELITE_GUARD_WAIT",
+      "sourceStateDuration": 3.1666666666666665,
+      "sourceStateDurationOriginal": 3.1666666666666665,
+      "sourceMotionDuration": 3.1666666666666665,
+      "sourceModelMotionDuration": 3.1666666666666665,
+      "sourceAnimSpeed": 1,
+      "sourceLoop": false,
+      "hasSourceShow": false,
+      "sourceShow": false,
+      "sourceRecordSha256": "499bad9faa6223d4c81e6c472a8b6cd93b1c42889f5a351b2fdef5f9e78fdcc5",
+      "sourceOrder": 0,
+      "positiveExposureCount": 10
+    },
+    {
+      "state": "NASOD_ELITE_GUARD_WAIT_START",
+      "modelClip": "start",
+      "sourceAnimation": "WaitStart",
+      "nextState": "NASOD_ELITE_GUARD_WAIT",
+      "sourceStateDuration": 3.1666666666666665,
+      "sourceStateDurationOriginal": 3.1666666666666665,
+      "sourceMotionDuration": 3.1666666666666665,
+      "sourceModelMotionDuration": 3.1666666666666665,
+      "sourceAnimSpeed": 1,
+      "sourceLoop": false,
+      "hasSourceShow": false,
+      "sourceShow": false,
+      "sourceRecordSha256": "208444ebe92731688e74ee4acff5cd289a11e1068082e0dc420b5a668548d3b3",
+      "sourceOrder": 1,
+      "positiveExposureCount": 10
+    },
+    {
+      "state": "NASOD_ELITE_GUARD_WAIT",
+      "modelClip": "idle",
+      "sourceAnimation": "Wait",
+      "nextState": "NASOD_ELITE_GUARD_WAIT",
+      "sourceStateDuration": 1.0,
+      "sourceStateDurationOriginal": 1.0,
+      "sourceMotionDuration": 1.0,
+      "sourceModelMotionDuration": 1.0,
+      "sourceAnimSpeed": 1,
+      "sourceLoop": true,
+      "hasSourceShow": false,
+      "sourceShow": false,
+      "sourceRecordSha256": "ae9040fbd7e7b325acabb83e43d60ad219727fc68db9f2320a36aa9f3ec8d059",
+      "sourceOrder": 2,
+      "positiveExposureCount": 1
+    },
+    {
+      "state": "NASOD_ELITE_GUARD_WALK",
+      "modelClip": "walk",
+      "sourceAnimation": "Walk",
+      "nextState": "NASOD_ELITE_GUARD_WAIT",
+      "sourceStateDuration": 1.2,
+      "sourceStateDurationOriginal": 1.2,
+      "sourceMotionDuration": 1.2,
+      "sourceModelMotionDuration": 1.2,
+      "sourceAnimSpeed": 1,
+      "sourceLoop": true,
+      "hasSourceShow": false,
+      "sourceShow": false,
+      "sourceRecordSha256": "8f3e40543ec568a02fb9f3e5cb6805d461ab3cbb206ff1e7153467c01beaaaab",
+      "sourceOrder": 3,
+      "positiveExposureCount": 8
+    },
+    {
+      "state": "NASOD_ELITE_GUARD_ATTACK_A_READY",
+      "modelClip": "attack-a-ready",
+      "sourceAnimation": "AttackA_Ready",
+      "nextState": "NASOD_ELITE_GUARD_ATTACK_A",
+      "sourceStateDuration": 1.8,
+      "sourceStateDurationOriginal": 1.8,
+      "sourceMotionDuration": 1.8,
+      "sourceModelMotionDuration": 1.8,
+      "sourceAnimSpeed": 1,
+      "sourceLoop": false,
+      "hasSourceShow": false,
+      "sourceShow": false,
+      "sourceRecordSha256": "6d43a68718a8f3b067972b0ce0b9b430b68778fa0e35423c20ec9d99c4e7a0c7",
+      "sourceOrder": 4,
+      "positiveExposureCount": 7
+    },
+    {
+      "state": "NASOD_ELITE_GUARD_ATTACK_A",
+      "modelClip": "attack-a",
+      "sourceAnimation": "AttackA_Fire",
+      "nextState": "NASOD_ELITE_GUARD_WAIT",
+      "sourceStateDuration": 2.466666666666667,
+      "sourceStateDurationOriginal": 2.466666666666667,
+      "sourceMotionDuration": 2.466666666666667,
+      "sourceModelMotionDuration": 2.466666666666667,
+      "sourceAnimSpeed": 1,
+      "sourceLoop": false,
+      "hasSourceShow": false,
+      "sourceShow": false,
+      "sourceRecordSha256": "d1eb1001803701a02315ec10e0dfe1ea5c82218948d4f8118b549e768047245a",
+      "sourceOrder": 5,
+      "positiveExposureCount": 11
+    },
+    {
+      "state": "NASOD_ELITE_GUARD_ATTACK_B_READY",
+      "modelClip": "attack-b-ready",
+      "sourceAnimation": "AttackB_Ready",
+      "nextState": "NASOD_ELITE_GUARD_ATTACK_B",
+      "sourceStateDuration": 1.8,
+      "sourceStateDurationOriginal": 1.8,
+      "sourceMotionDuration": 1.8,
+      "sourceModelMotionDuration": 1.8,
+      "sourceAnimSpeed": 1,
+      "sourceLoop": false,
+      "hasSourceShow": false,
+      "sourceShow": false,
+      "sourceRecordSha256": "f6d7ac3e4594ca205acb12b615dc728fbdc982a27ce5f5ebee2199497a744b2e",
+      "sourceOrder": 6,
+      "positiveExposureCount": 7
+    },
+    {
+      "state": "NASOD_ELITE_GUARD_ATTACK_B",
+      "modelClip": "attack-b",
+      "sourceAnimation": "AttackB_Fire",
+      "nextState": "NASOD_ELITE_GUARD_WAIT",
+      "sourceStateDuration": 2.5,
+      "sourceStateDurationOriginal": 2.5,
+      "sourceMotionDuration": 2.5,
+      "sourceModelMotionDuration": 2.5,
+      "sourceAnimSpeed": 1,
+      "sourceLoop": false,
+      "hasSourceShow": false,
+      "sourceShow": false,
+      "sourceRecordSha256": "d05a6ea4154b16ed204a497f5f7f5fe76c63a90d997add95f7a786c8b70fec10",
+      "sourceOrder": 7,
+      "positiveExposureCount": 11
+    },
+    {
+      "state": "NASOD_ELITE_GUARD_JUMP_UP",
+      "modelClip": "jump",
+      "sourceAnimation": "JumpUp",
+      "nextState": "NASOD_ELITE_GUARD_WAIT",
+      "sourceStateDuration": 1.0,
+      "sourceStateDurationOriginal": 1.0,
+      "sourceMotionDuration": 1.0,
+      "sourceModelMotionDuration": 1.0,
+      "sourceAnimSpeed": 1,
+      "sourceLoop": true,
+      "hasSourceShow": false,
+      "sourceShow": false,
+      "sourceRecordSha256": "45844bd883dcfe1022b554f9acbd0f7dc436b3091104d07942d1f4c42b36044a",
+      "sourceOrder": 8,
+      "positiveExposureCount": 1
+    },
+    {
+      "state": "NASOD_ELITE_GUARD_JUMP_DOWN",
+      "modelClip": "jump-down",
+      "sourceAnimation": "JumpDown",
+      "nextState": "NASOD_ELITE_GUARD_WAIT",
+      "sourceStateDuration": 1.0,
+      "sourceStateDurationOriginal": 1.0,
+      "sourceMotionDuration": 1.0,
+      "sourceModelMotionDuration": 1.0,
+      "sourceAnimSpeed": 1,
+      "sourceLoop": true,
+      "hasSourceShow": false,
+      "sourceShow": false,
+      "sourceRecordSha256": "5ef17a2550c664311d0c67277f3588ccff9afdab19e777e67c086266b82ea6db",
+      "sourceOrder": 9,
+      "positiveExposureCount": 1
+    },
+    {
+      "state": "NASOD_ELITE_GUARD_JUMP_UP_DIR",
+      "modelClip": "jump",
+      "sourceAnimation": "JumpUp",
+      "nextState": "NASOD_ELITE_GUARD_WAIT",
+      "sourceStateDuration": 1.0,
+      "sourceStateDurationOriginal": 1.0,
+      "sourceMotionDuration": 1.0,
+      "sourceModelMotionDuration": 1.0,
+      "sourceAnimSpeed": 1,
+      "sourceLoop": true,
+      "hasSourceShow": false,
+      "sourceShow": false,
+      "sourceRecordSha256": "5ea40ed3a9926312fa7a96655a1fa466f2de3ca9ed2ce7a9aae8a1fb400d03ce",
+      "sourceOrder": 10,
+      "positiveExposureCount": 1
+    },
+    {
+      "state": "NASOD_ELITE_GUARD_JUMP_DOWN_DIR",
+      "modelClip": "jump-down",
+      "sourceAnimation": "JumpDown",
+      "nextState": "NASOD_ELITE_GUARD_WAIT",
+      "sourceStateDuration": 1.0,
+      "sourceStateDurationOriginal": 1.0,
+      "sourceMotionDuration": 1.0,
+      "sourceModelMotionDuration": 1.0,
+      "sourceAnimSpeed": 1,
+      "sourceLoop": true,
+      "hasSourceShow": false,
+      "sourceShow": false,
+      "sourceRecordSha256": "6614ac18c17797cf3f52307fac7281833e80fe6b450db61c38bb3ddaeba3ece2",
+      "sourceOrder": 11,
+      "positiveExposureCount": 1
+    },
+    {
+      "state": "NASOD_ELITE_GUARD_JUMP_LANDING",
+      "modelClip": "jump-landing",
+      "sourceAnimation": "JumpLanding",
+      "nextState": "NASOD_ELITE_GUARD_WAIT",
+      "sourceStateDuration": 1.4333333333333333,
+      "sourceStateDurationOriginal": 1.4333333333333333,
+      "sourceMotionDuration": 1.4333333333333333,
+      "sourceModelMotionDuration": 1.4333333333333333,
+      "sourceAnimSpeed": 1,
+      "sourceLoop": false,
+      "hasSourceShow": false,
+      "sourceShow": false,
+      "sourceRecordSha256": "59418f07126a7839705ce4bd18cafe7e538dfdd8e35c9f6a00cef83209b6accc",
+      "sourceOrder": 12,
+      "positiveExposureCount": 3
+    },
+    {
+      "state": "NASOD_ELITE_GUARD_DAMAGE_BIG",
+      "modelClip": "hurt-back",
+      "sourceAnimation": "DamageBack",
+      "nextState": "NASOD_ELITE_GUARD_WAIT",
+      "sourceStateDuration": 1.1666666666666667,
+      "sourceStateDurationOriginal": 1.1666666666666667,
+      "sourceMotionDuration": 1.1666666666666667,
+      "sourceModelMotionDuration": 1.1666666666666667,
+      "sourceAnimSpeed": 1,
+      "sourceLoop": false,
+      "hasSourceShow": false,
+      "sourceShow": false,
+      "sourceRecordSha256": "03146b8cfcb19f9c3e0349f2e98816a5cd004fb862d331b91f46b3e075d806af",
+      "sourceOrder": 13,
+      "positiveExposureCount": 3
+    },
+    {
+      "state": "NASOD_ELITE_GUARD_DAMAGE_GUARD",
+      "modelClip": "idle-habit",
+      "sourceAnimation": "WaitHabit",
+      "nextState": "NASOD_ELITE_GUARD_WAIT",
+      "sourceStateDuration": 3.1,
+      "sourceStateDurationOriginal": 3.1,
+      "sourceMotionDuration": 3.1,
+      "sourceModelMotionDuration": 3.1,
+      "sourceAnimSpeed": 1,
+      "sourceLoop": false,
+      "hasSourceShow": false,
+      "sourceShow": false,
+      "sourceRecordSha256": "ef3b18060e2d3437dda78eabb54ebade6e946956e92a1ade311e6c1ecf56b1fd",
+      "sourceOrder": 14,
+      "positiveExposureCount": 3
+    },
+    {
+      "state": "NASOD_ELITE_GUARD_DAMAGE_DOWN_BACK",
+      "modelClip": "down-back",
+      "sourceAnimation": "DamageDownBack",
+      "nextState": "NASOD_ELITE_GUARD_STAND_UP_BACK",
+      "sourceStateDuration": 1.6,
+      "sourceStateDurationOriginal": 1.6,
+      "sourceMotionDuration": 1.6,
+      "sourceModelMotionDuration": 1.6,
+      "sourceAnimSpeed": 1,
+      "sourceLoop": false,
+      "hasSourceShow": false,
+      "sourceShow": false,
+      "sourceRecordSha256": "39bd8cf0e045a0eb898e99967380b69e07ab16bcab368dc247afb23234b57c71",
+      "sourceOrder": 15,
+      "positiveExposureCount": 8
+    },
+    {
+      "state": "NASOD_ELITE_GUARD_DAMAGE_FLY_BACK",
+      "modelClip": "launch-back",
+      "sourceAnimation": "DamageAirFlyBack",
+      "nextState": "NASOD_ELITE_GUARD_WAIT",
+      "sourceStateDuration": 1.0,
+      "sourceStateDurationOriginal": 1.0,
+      "sourceMotionDuration": 1.0,
+      "sourceModelMotionDuration": 1.0,
+      "sourceAnimSpeed": 1,
+      "sourceLoop": false,
+      "hasSourceShow": false,
+      "sourceShow": false,
+      "sourceRecordSha256": "ef1179a7841528da01684cfb4e0fda1551c369bab06569aab40564ba89a39ae5",
+      "sourceOrder": 16,
+      "positiveExposureCount": 1
+    },
+    {
+      "state": "NASOD_ELITE_GUARD_DAMAGE_AIR",
+      "modelClip": "air-up",
+      "sourceAnimation": "DamageAirUp",
+      "nextState": "NASOD_ELITE_GUARD_WAIT",
+      "sourceStateDuration": 1.0,
+      "sourceStateDurationOriginal": 1.0,
+      "sourceMotionDuration": 1.0,
+      "sourceModelMotionDuration": 1.0,
+      "sourceAnimSpeed": 1,
+      "sourceLoop": false,
+      "hasSourceShow": false,
+      "sourceShow": false,
+      "sourceRecordSha256": "a7e088639b16b90ac50bfd325274574d5003d6156e8f9a135b507b8eea0ab397",
+      "sourceOrder": 17,
+      "positiveExposureCount": 1
+    },
+    {
+      "state": "NASOD_ELITE_GUARD_DAMAGE_AIR_DOWN",
+      "modelClip": "air-down",
+      "sourceAnimation": "DamageAirDown",
+      "nextState": "NASOD_ELITE_GUARD_WAIT",
+      "sourceStateDuration": 0.4,
+      "sourceStateDurationOriginal": 0.4,
+      "sourceMotionDuration": 0.4,
+      "sourceModelMotionDuration": 0.4,
+      "sourceAnimSpeed": 1,
+      "sourceLoop": false,
+      "hasSourceShow": false,
+      "sourceShow": false,
+      "sourceRecordSha256": "702e1d6162914e3989d995f9f5a221a58699d8354806da4393db7c594a1d44a9",
+      "sourceOrder": 18,
+      "positiveExposureCount": 4
+    },
+    {
+      "state": "NASOD_ELITE_GUARD_DAMAGE_AIR_UP",
+      "modelClip": "air-up",
+      "sourceAnimation": "DamageAirUp",
+      "nextState": "NASOD_ELITE_GUARD_WAIT",
+      "sourceStateDuration": 1.0,
+      "sourceStateDurationOriginal": 1.0,
+      "sourceMotionDuration": 1.0,
+      "sourceModelMotionDuration": 1.0,
+      "sourceAnimSpeed": 1,
+      "sourceLoop": false,
+      "hasSourceShow": false,
+      "sourceShow": false,
+      "sourceRecordSha256": "3815ace34fc78ab2f58e4b556a2aa0bc403347b952ffa06e1f4986e359a75d89",
+      "sourceOrder": 19,
+      "positiveExposureCount": 1
+    },
+    {
+      "state": "NASOD_ELITE_GUARD_DAMAGE_AIR_FALL",
+      "modelClip": "fall",
+      "sourceAnimation": "DamageAirFall",
+      "nextState": "NASOD_ELITE_GUARD_WAIT",
+      "sourceStateDuration": 1.0,
+      "sourceStateDurationOriginal": 1.0,
+      "sourceMotionDuration": 1.0,
+      "sourceModelMotionDuration": 1.0,
+      "sourceAnimSpeed": 1,
+      "sourceLoop": false,
+      "hasSourceShow": false,
+      "sourceShow": false,
+      "sourceRecordSha256": "e03c98db97e79462a97871bfbd49401850e754e46d0b75390e6b6cbb8cc1aefd",
+      "sourceOrder": 20,
+      "positiveExposureCount": 1
+    },
+    {
+      "state": "NASOD_ELITE_GUARD_DAMAGE_AIR_DOWN_LANDING",
+      "modelClip": "air-landing",
+      "sourceAnimation": "DamageAirDownLanding",
+      "nextState": "NASOD_ELITE_GUARD_STAND_UP_FRONT",
+      "sourceStateDuration": 1.4666666666666666,
+      "sourceStateDurationOriginal": 1.4666666666666666,
+      "sourceMotionDuration": 1.4666666666666666,
+      "sourceModelMotionDuration": 1.4666666666666666,
+      "sourceAnimSpeed": 1,
+      "sourceLoop": false,
+      "hasSourceShow": false,
+      "sourceShow": false,
+      "sourceRecordSha256": "5e6c10093417bd0b4da691f4819fee54b5ae32a2f899281af5e1b68d681052a1",
+      "sourceOrder": 21,
+      "positiveExposureCount": 8
+    },
+    {
+      "state": "NASOD_ELITE_GUARD_STAND_UP_FRONT",
+      "modelClip": "get-up",
+      "sourceAnimation": "DamageStandUpFront",
+      "nextState": "NASOD_ELITE_GUARD_WAIT",
+      "sourceStateDuration": 1.9,
+      "sourceStateDurationOriginal": 1.9,
+      "sourceMotionDuration": 1.9,
+      "sourceModelMotionDuration": 1.9,
+      "sourceAnimSpeed": 1,
+      "sourceLoop": false,
+      "hasSourceShow": false,
+      "sourceShow": false,
+      "sourceRecordSha256": "6f20e277c5ab2b2abc40d2fb6df84143f398f57e9aa55fe19a30cf00faf4e5c8",
+      "sourceOrder": 22,
+      "positiveExposureCount": 11
+    },
+    {
+      "state": "NASOD_ELITE_GUARD_STAND_UP_BACK",
+      "modelClip": "get-up-back",
+      "sourceAnimation": "DamageStandUpBack",
+      "nextState": "NASOD_ELITE_GUARD_WAIT",
+      "sourceStateDuration": 1.3333333333333333,
+      "sourceStateDurationOriginal": 1.3333333333333333,
+      "sourceMotionDuration": 1.3333333333333333,
+      "sourceModelMotionDuration": 1.3333333333333333,
+      "sourceAnimSpeed": 1,
+      "sourceLoop": false,
+      "hasSourceShow": false,
+      "sourceShow": false,
+      "sourceRecordSha256": "0d5b2b3ca5c71d2cb53a573738ac728adb28f37c79b315f1519daf07b1aae183",
+      "sourceOrder": 23,
+      "positiveExposureCount": 8
+    },
+    {
+      "state": "NASOD_ELITE_GUARD_DYING_LAND_FRONT",
+      "modelClip": "down-back",
+      "sourceAnimation": "DamageDownBack",
+      "nextState": "NASOD_ELITE_GUARD_WAIT",
+      "sourceStateDuration": 1.6,
+      "sourceStateDurationOriginal": 1.6,
+      "sourceMotionDuration": 1.6,
+      "sourceModelMotionDuration": 1.6,
+      "sourceAnimSpeed": 1,
+      "sourceLoop": false,
+      "hasSourceShow": false,
+      "sourceShow": false,
+      "sourceRecordSha256": "bb75088d6faa47c758991fcc8b6403c419bde30958d54e7487227a1d016229c4",
+      "sourceOrder": 24,
+      "positiveExposureCount": 8
+    },
+    {
+      "state": "NASOD_ELITE_GUARD_DYING_LAND_BACK",
+      "modelClip": "down-back",
+      "sourceAnimation": "DamageDownBack",
+      "nextState": "NASOD_ELITE_GUARD_WAIT",
+      "sourceStateDuration": 1.6,
+      "sourceStateDurationOriginal": 1.6,
+      "sourceMotionDuration": 1.6,
+      "sourceModelMotionDuration": 1.6,
+      "sourceAnimSpeed": 1,
+      "sourceLoop": false,
+      "hasSourceShow": false,
+      "sourceShow": false,
+      "sourceRecordSha256": "2ad90c1ccd3380586ea1026120c63dd66cedca36e01f5cf5b9e1eebbb2b91b29",
+      "sourceOrder": 25,
+      "positiveExposureCount": 8
+    },
+    {
+      "state": "NASOD_ELITE_GUARD_DYING_SKY",
+      "modelClip": "air-landing",
+      "sourceAnimation": "DamageAirDownLanding",
+      "nextState": "NASOD_ELITE_GUARD_WAIT",
+      "sourceStateDuration": 1.4666666666666666,
+      "sourceStateDurationOriginal": 1.4666666666666666,
+      "sourceMotionDuration": 1.4666666666666666,
+      "sourceModelMotionDuration": 1.4666666666666666,
+      "sourceAnimSpeed": 1,
+      "sourceLoop": false,
+      "hasSourceShow": false,
+      "sourceShow": false,
+      "sourceRecordSha256": "a5886d6fc0639f29183cca1cdfb841314929243996f8c0fababd0dc3b7adbe88",
+      "sourceOrder": 26,
+      "positiveExposureCount": 8
+    }
+  ]
+}

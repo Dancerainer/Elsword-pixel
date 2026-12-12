@@ -34,10 +34,7 @@ namespace ElswordPixel {
         string runtimeError;
         readonly Report report=new Report();
 
-#if UNITY_EDITOR
         [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)]
-#endif
-        
         static void Attach() {
             var args=Environment.GetCommandLineArgs();int flag=Array.IndexOf(args,"--root-guard-tree-check-v35");
             int mouse=Array.IndexOf(args,"--root-waterway-mouse-check-v35");int plainMouse=Array.IndexOf(args,"--root-plain-mouse-check-v35");if(flag<0&&mouse<0&&plainMouse<0)return;
@@ -47,7 +44,7 @@ namespace ElswordPixel {
                 string mode=plainMouse>=0?"plain-mouse":mouse>=0?"waterway-mouse":args[flag+1],path=Path.GetFullPath(args[to+1]);
                 Need(PaintModeV40(mode)||LegacySizeModeV39(mode)||ArmedModeV37(mode)||FatPaintModeV37(mode)||BendersModeV36(mode)||mode=="guard-current"||mode=="guard-parts"||mode=="guard-gait"||mode=="knight"||mode=="waterway-mouse"||mode=="plain-mouse","Explicit mode");
                 Need(!Application.isEditor&&SystemInfo.graphicsDeviceType!=GraphicsDeviceType.Null,"Standalone GPU");
-                Need(path.StartsWith(System.Environment.GetFolderPath(System.Environment.SpecialFolder.UserProfile) + @"\.codex\runtime-drafts\",StringComparison.OrdinalIgnoreCase)&&!Directory.Exists(path)&&!File.Exists(path),"Fresh owned output");
+                Need(path.StartsWith(@"ProjectInputs/runtime-drafts\",StringComparison.OrdinalIgnoreCase)&&!Directory.Exists(path)&&!File.Exists(path),"Fresh owned output");
                 Directory.CreateDirectory(path);var owner=new GameObject("Controlled Guard/Tree check V35").AddComponent<GuardAndTreePlayerCheckV35>();
                 owner.report.mode=mode;owner.output=path;
             }catch(Exception e){Debug.LogException(e);Application.Quit(2);}

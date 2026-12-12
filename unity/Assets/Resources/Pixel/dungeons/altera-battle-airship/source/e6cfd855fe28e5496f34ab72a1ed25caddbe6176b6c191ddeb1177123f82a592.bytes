@@ -1,0 +1,688 @@
+{
+  "id": "WI_ALTERA_BATTLE_AIR_SHIP_STAGE4",
+  "unit": 0.28,
+  "offsetX": 32,
+  "offsetY": -801.0668000000001,
+  "width": 1343,
+  "height": 429,
+  "path": [
+    {
+      "lineId": 0,
+      "s": 0,
+      "length": 900.0,
+      "start": [
+        -235.57,
+        3053.81,
+        -455.659
+      ],
+      "end": [
+        664.43,
+        3053.81,
+        -455.659
+      ],
+      "lineSet": 0
+    },
+    {
+      "lineId": 1,
+      "s": 900.0,
+      "length": 700.0000000000001,
+      "start": [
+        664.43,
+        3053.81,
+        -455.659
+      ],
+      "end": [
+        1364.43,
+        3293.81,
+        -455.659
+      ],
+      "lineSet": 0
+    },
+    {
+      "lineId": 2,
+      "s": 1600.0,
+      "length": 2966.16,
+      "start": [
+        1364.43,
+        3293.81,
+        -455.659
+      ],
+      "end": [
+        4330.59,
+        3293.81,
+        -455.659
+      ],
+      "lineSet": 0
+    }
+  ],
+  "surfaces": [
+    {
+      "id": 0,
+      "lineSet": 0,
+      "x1": 32.0,
+      "y1": 54.0,
+      "x2": 284.0,
+      "y2": 54.0,
+      "sourceStartX": 32.0,
+      "sourceEndX": 284.0,
+      "platform": false
+    },
+    {
+      "id": 1,
+      "lineSet": 0,
+      "x1": 284.0,
+      "y1": 54.0,
+      "x2": 480.00000000000006,
+      "y2": 121.20000000000005,
+      "sourceStartX": 284.0,
+      "sourceEndX": 480.00000000000006,
+      "platform": false
+    },
+    {
+      "id": 2,
+      "lineSet": 0,
+      "x1": 480.00000000000006,
+      "y1": 121.20000000000005,
+      "x2": 1310.5248000000001,
+      "y2": 121.20000000000005,
+      "sourceStartX": 480.00000000000006,
+      "sourceEndX": 1310.5248000000001,
+      "platform": false
+    },
+    {
+      "id": 3,
+      "lineSet": 0,
+      "x1": 563.0536000000001,
+      "y1": 188.39999999999998,
+      "x2": 729.1580000000001,
+      "y2": 188.39999999999998,
+      "sourceStartX": 563.0536000000001,
+      "sourceEndX": 729.1580000000001,
+      "platform": true
+    },
+    {
+      "id": 4,
+      "lineSet": 0,
+      "x1": 978.316,
+      "y1": 188.39999999999998,
+      "x2": 1144.4204000000004,
+      "y2": 188.39999999999998,
+      "sourceStartX": 978.316,
+      "sourceEndX": 1144.4204000000004,
+      "platform": true
+    }
+  ],
+  "groundNodes": [
+    {
+      "x": 32.0,
+      "y": 54.0
+    },
+    {
+      "x": 284.0,
+      "y": 54.0
+    },
+    {
+      "x": 284.0,
+      "y": 54.0
+    },
+    {
+      "x": 480.00000000000006,
+      "y": 121.20000000000005
+    },
+    {
+      "x": 480.00000000000006,
+      "y": 121.20000000000005
+    },
+    {
+      "x": 563.0536000000001,
+      "y": 121.20000000000005
+    },
+    {
+      "x": 563.0536000000001,
+      "y": 121.20000000000005
+    },
+    {
+      "x": 729.1580000000001,
+      "y": 121.20000000000005
+    },
+    {
+      "x": 729.1580000000001,
+      "y": 121.20000000000005
+    },
+    {
+      "x": 978.316,
+      "y": 121.20000000000005
+    },
+    {
+      "x": 978.316,
+      "y": 121.20000000000005
+    },
+    {
+      "x": 1144.4204000000004,
+      "y": 121.20000000000005
+    },
+    {
+      "x": 1144.4204000000004,
+      "y": 121.20000000000005
+    },
+    {
+      "x": 1310.5248000000001,
+      "y": 121.20000000000005
+    }
+  ],
+  "spawnX": 198.30908000000005,
+  "spawnY": 54.0,
+  "spawnLineId": 0,
+  "hasSpawnY": true,
+  "encounters": [
+    {
+      "dungeonFile": "Dungeon_Altera_Battle_Air_Ship_Normal.lua",
+      "stage": "STAGE3",
+      "substage": "SUB_STAGE0",
+      "declaration": {
+        "MAIN_LINE_SET": 0,
+        "START_LINE_SET": -1,
+        "END_LINE_SET": -1,
+        "GO_TYPE": {
+          "$symbol": "GO_TYPE.GT_RIGHT",
+          "$unsupported": "native/global value not resolved"
+        },
+        "CLEAR_COND0": {
+          "1": {
+            "$symbol": "CLEAR_CONDITION.CC_KILL_NPC_TYPE",
+            "$unsupported": "native/global value not resolved"
+          },
+          "NPC_ID": {
+            "1": {
+              "$symbol": "NPC_UNIT_ID.NUI_RAVEN",
+              "$unsupported": "native/global value not resolved"
+            }
+          },
+          "NEXT_STAGE0": {
+            "2": 0,
+            "3": 0,
+            "4": 100,
+            "1": {
+              "$symbol": "CLEAR_TYPE.CT_GAME",
+              "$unsupported": "native/global value not resolved"
+            }
+          }
+        },
+        "NPC_GROUP": {
+          "1": {
+            "MONSTER_GRADE": 1,
+            "BOSS_GAUGE_HP_LINES": 3,
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_RAVEN",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 19
+            },
+            "HAVE_BOSS_GAGE": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "STOP_AT_START_STATE": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "SHOW_BOSS_NAME": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            }
+          },
+          "2": {
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_EVENT_NPC_BATTLE_AIR_SHIP",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 19
+            },
+            "ACTIVE": {
+              "$symbol": "FALSE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "GAGE_BAR": {
+              "$symbol": "FALSE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "NO_DROP": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            }
+          },
+          "3": {
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_CANNON_MINI",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 31
+            },
+            "ACTIVE": {
+              "$symbol": "FALSE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "GAGE_BAR": {
+              "$symbol": "FALSE",
+              "$unsupported": "native/global value not resolved"
+            }
+          },
+          "4": {
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_CANNON_MINI",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 34
+            },
+            "ACTIVE": {
+              "$symbol": "FALSE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "GAGE_BAR": {
+              "$symbol": "FALSE",
+              "$unsupported": "native/global value not resolved"
+            }
+          },
+          "5": {
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_AIRSHIP_SOLDIER_SWORDMAN",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 17
+            },
+            "ACTIVE": {
+              "$symbol": "FALSE",
+              "$unsupported": "native/global value not resolved"
+            }
+          },
+          "6": {
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_AIRSHIP_SOLDIER_SWORDMAN",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 21
+            },
+            "ACTIVE": {
+              "$symbol": "FALSE",
+              "$unsupported": "native/global value not resolved"
+            }
+          }
+        },
+        "TRIGGER_LIST": {}
+      },
+      "spawns": [
+        {
+          "sourceOrder": "1",
+          "npc": "NPC_UNIT_ID.NUI_RAVEN",
+          "declaration": {
+            "MONSTER_GRADE": 1,
+            "BOSS_GAUGE_HP_LINES": 3,
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_RAVEN",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 19
+            },
+            "HAVE_BOSS_GAGE": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "STOP_AT_START_STATE": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "SHOW_BOSS_NAME": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            }
+          },
+          "positions": [
+            {
+              "choice": "1",
+              "kind": "AddStartPos",
+              "index": 22,
+              "position": [
+                2714.43,
+                3293.81,
+                -455.659
+              ],
+              "facingRight": false,
+              "lineId": 2,
+              "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+              "teamFlag": null,
+              "spawnNumber": 19,
+              "arguments": [
+                19,
+                [
+                  2714.43,
+                  3293.81,
+                  -455.659
+                ],
+                false,
+                2
+              ],
+              "sourcePc": 280,
+              "x": 858.0000000000001,
+              "y": 121.20000000000005,
+              "nativeDepth": 0.0,
+              "railDistance": 0.0
+            }
+          ]
+        },
+        {
+          "sourceOrder": "2",
+          "npc": "NPC_UNIT_ID.NUI_EVENT_NPC_BATTLE_AIR_SHIP",
+          "declaration": {
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_EVENT_NPC_BATTLE_AIR_SHIP",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 19
+            },
+            "ACTIVE": {
+              "$symbol": "FALSE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "GAGE_BAR": {
+              "$symbol": "FALSE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "NO_DROP": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            }
+          },
+          "positions": [
+            {
+              "choice": "1",
+              "kind": "AddStartPos",
+              "index": 22,
+              "position": [
+                2714.43,
+                3293.81,
+                -455.659
+              ],
+              "facingRight": false,
+              "lineId": 2,
+              "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+              "teamFlag": null,
+              "spawnNumber": 19,
+              "arguments": [
+                19,
+                [
+                  2714.43,
+                  3293.81,
+                  -455.659
+                ],
+                false,
+                2
+              ],
+              "sourcePc": 280,
+              "x": 858.0000000000001,
+              "y": 121.20000000000005,
+              "nativeDepth": 0.0,
+              "railDistance": 0.0
+            }
+          ]
+        },
+        {
+          "sourceOrder": "3",
+          "npc": "NPC_UNIT_ID.NUI_CANNON_MINI",
+          "declaration": {
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_CANNON_MINI",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 31
+            },
+            "ACTIVE": {
+              "$symbol": "FALSE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "GAGE_BAR": {
+              "$symbol": "FALSE",
+              "$unsupported": "native/global value not resolved"
+            }
+          },
+          "positions": [
+            {
+              "choice": "1",
+              "kind": "AddStartPos",
+              "index": 34,
+              "position": [
+                1961.05,
+                3533.81,
+                -455.659
+              ],
+              "facingRight": false,
+              "lineId": 3,
+              "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+              "teamFlag": null,
+              "spawnNumber": 31,
+              "arguments": [
+                31,
+                [
+                  1961.05,
+                  3533.81,
+                  -455.659
+                ],
+                false,
+                3
+              ],
+              "sourcePc": 424,
+              "x": 647.0536000000001,
+              "y": 188.39999999999998,
+              "nativeDepth": 0.0,
+              "railDistance": 2.2737367544323206e-13
+            }
+          ]
+        },
+        {
+          "sourceOrder": "4",
+          "npc": "NPC_UNIT_ID.NUI_CANNON_MINI",
+          "declaration": {
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_CANNON_MINI",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 34
+            },
+            "ACTIVE": {
+              "$symbol": "FALSE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "GAGE_BAR": {
+              "$symbol": "FALSE",
+              "$unsupported": "native/global value not resolved"
+            }
+          },
+          "positions": [
+            {
+              "choice": "1",
+              "kind": "AddStartPos",
+              "index": 37,
+              "position": [
+                3444.13,
+                3533.81,
+                -455.659
+              ],
+              "facingRight": false,
+              "lineId": 4,
+              "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+              "teamFlag": null,
+              "spawnNumber": 34,
+              "arguments": [
+                34,
+                [
+                  3444.13,
+                  3533.81,
+                  -455.659
+                ],
+                false,
+                4
+              ],
+              "sourcePc": 460,
+              "x": 1062.3160000000003,
+              "y": 188.39999999999998,
+              "nativeDepth": 0.0,
+              "railDistance": 0.0
+            }
+          ]
+        },
+        {
+          "sourceOrder": "5",
+          "npc": "NPC_UNIT_ID.NUI_AIRSHIP_SOLDIER_SWORDMAN",
+          "declaration": {
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_AIRSHIP_SOLDIER_SWORDMAN",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 17
+            },
+            "ACTIVE": {
+              "$symbol": "FALSE",
+              "$unsupported": "native/global value not resolved"
+            }
+          },
+          "positions": [
+            {
+              "choice": "1",
+              "kind": "AddStartPos",
+              "index": 20,
+              "position": [
+                2414.43,
+                3293.81,
+                -455.659
+              ],
+              "facingRight": false,
+              "lineId": 2,
+              "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+              "teamFlag": null,
+              "spawnNumber": 17,
+              "arguments": [
+                17,
+                [
+                  2414.43,
+                  3293.81,
+                  -455.659
+                ],
+                false,
+                2
+              ],
+              "sourcePc": 256,
+              "x": 774.0000000000001,
+              "y": 121.20000000000005,
+              "nativeDepth": 0.0,
+              "railDistance": 0.0
+            }
+          ]
+        },
+        {
+          "sourceOrder": "6",
+          "npc": "NPC_UNIT_ID.NUI_AIRSHIP_SOLDIER_SWORDMAN",
+          "declaration": {
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_AIRSHIP_SOLDIER_SWORDMAN",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 21
+            },
+            "ACTIVE": {
+              "$symbol": "FALSE",
+              "$unsupported": "native/global value not resolved"
+            }
+          },
+          "positions": [
+            {
+              "choice": "1",
+              "kind": "AddStartPos",
+              "index": 24,
+              "position": [
+                3014.43,
+                3293.81,
+                -455.659
+              ],
+              "facingRight": false,
+              "lineId": 2,
+              "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+              "teamFlag": null,
+              "spawnNumber": 21,
+              "arguments": [
+                21,
+                [
+                  3014.43,
+                  3293.81,
+                  -455.659
+                ],
+                false,
+                2
+              ],
+              "sourcePc": 304,
+              "x": 942.0000000000001,
+              "y": 121.20000000000005,
+              "nativeDepth": 0.0,
+              "railDistance": 4.547473508864641e-13
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "cameraConnectors": [],
+  "projectionDeviations": [
+    {
+      "lineId": 0,
+      "nativeXZLength": 900.0,
+      "projectedNativeLength": 900.0,
+      "relativeLengthError": 0.0,
+      "maxNativeRailDistance": 1.1368683772161603e-13
+    },
+    {
+      "lineId": 1,
+      "nativeXZLength": 700.0000000000001,
+      "projectedNativeLength": 700.0,
+      "relativeLengthError": 1.6240976817373716e-16,
+      "maxNativeRailDistance": 1.1368683772161603e-13
+    },
+    {
+      "lineId": 2,
+      "nativeXZLength": 2966.16,
+      "projectedNativeLength": 2966.16,
+      "relativeLengthError": 0.0,
+      "maxNativeRailDistance": 0.0
+    },
+    {
+      "lineId": 3,
+      "nativeXZLength": 593.2300000000002,
+      "projectedNativeLength": 593.2300000000005,
+      "relativeLengthError": 3.832808108882423e-16,
+      "maxNativeRailDistance": 0.0
+    },
+    {
+      "lineId": 4,
+      "nativeXZLength": 593.23,
+      "projectedNativeLength": 593.2300000000009,
+      "relativeLengthError": 1.5331232435529697e-15,
+      "maxNativeRailDistance": 4.547473508864641e-13
+    }
+  ],
+  "policy": "Authored line-set primary rails, extended only in camera XZ where disconnected supports reach beyond them. Only original supports are collision surfaces. Lowest support defines the base-floor/upper-one-way adaptation; original native line type is retained in the source scene.",
+  "sourceScene": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\WI_ALTERA_BATTLE_AIR_SHIP_STAGE4\\scene.json",
+  "runtimeAdmitted": false,
+  "sourceV16Projection": {
+    "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v16\\projection\\WI_ALTERA_BATTLE_AIR_SHIP_STAGE4.json",
+    "sha256": "2a32fc3b99ecf62f7ab897e5da37a6873d614233ba54e0d3dc3cf915c8ca18c2"
+  }
+}

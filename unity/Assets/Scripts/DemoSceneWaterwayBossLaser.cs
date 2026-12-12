@@ -52,8 +52,7 @@ namespace ElswordPixel {
             castleBossMuzzle.startWidth=width*.98f;
             castleBossMuzzle.endWidth=width*.64f;
             castleBossMuzzle.SetPosition(0,from);
-            float beamSpan=Vector3.Distance(from,to);
-            castleBossMuzzle.SetPosition(1,beamSpan>34f?Vector3.Lerp(from,to,34f/beamSpan):to);
+            castleBossMuzzle.SetPosition(1,Vector3.MoveTowards(from,to,34));
         }
 
         void HideWaterwayBossLaser(){
@@ -68,7 +67,7 @@ namespace ElswordPixel {
 
         void RenderWaterwayBossLaser(){
             NpcEffectInstance laser=null;
-            if(selectedDungeon==5&&game!=null&&game.room==2){
+            if(game!=null&&game.room==2&&game.RoomCount>2&&game.CurrentRoom.id=="waterway-3"){
                 foreach(var effect in game.npcEffects){
                     if(effect.id=="BENDERS_NASWORD_SPECIAL_ATTACK_A"&&effect.owner!=null&&
                        effect.owner.sourceNPC=="NUI_BENDERS_NASOD"&&!effect.ended&&effect.age<effect.lifetime){laser=effect;break;}

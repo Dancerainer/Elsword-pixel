@@ -11,7 +11,10 @@ namespace ElswordPixel {
    if(NativeTerrain){
     var support=Surface(owner.groundLine);
     if(support==null||owner.x<support.x1-.02f||owner.x>support.x2+.02f||support.Y(owner.x)>owner.y+.07f)
-     support=SurfaceBelow(owner.x,owner.y+.05f,owner.dropThrough>0);
+     support=SurfaceBelow(owner.x,owner.y+.05f,owner.dropThrough>0,UsesNpcRoad(owner));
+    // An attached fire bat can finish its countdown while the victim crosses
+    // open air. The blast follows the victim and has no ground anchor there.
+    if(support==null&&NpcState(owner)?.followHitTarget==true)return;
     if(support==null)throw new InvalidOperationException("Source effect land-position argument has no original support beneath its owner");
     y=support.Y(owner.x);
    }else y=GroundAt(CurrentRoom,owner.x);

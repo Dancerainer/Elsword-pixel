@@ -7,6 +7,7 @@ namespace ElswordPixel {
         const string MusicVolumeKey = "ElswordPixel.MusicVolume";
         const string EffectsVolumeKey = "ElswordPixel.EffectsVolume";
         const string KeyboardModeKey = "ElswordPixel.KeyboardMode";
+        const string TouchJumpButtonKey = "ElswordPixel.TouchJumpButton";
         const string ResolutionKey="ElswordPixel.RenderResolution";
         const string FrameRateDisplayKey="ElswordPixel.ShowFrameRate";
         enum MobileResolution { Auto, Saver, Native }
@@ -19,8 +20,10 @@ namespace ElswordPixel {
 
         float musicVolume = 1, effectsVolume = 1;
         public bool KeyboardMode { get; private set; }
+        bool useTouchJumpButton;
         bool settingsOpen, pausedBeforeSettings;
         Image settingsShade, touchChoice, keyboardChoice;
+        Image stickJumpChoice, buttonJumpChoice;
         Slider musicSlider, effectsSlider;
         Text musicPercent, effectsPercent, masterLabel, frameRateChoice;
 
@@ -28,6 +31,8 @@ namespace ElswordPixel {
             musicVolume = Mathf.Clamp01(PlayerPrefs.GetFloat(MusicVolumeKey, 1));
             effectsVolume = Mathf.Clamp01(PlayerPrefs.GetFloat(EffectsVolumeKey, 1));
             KeyboardMode = PlayerPrefs.GetInt(KeyboardModeKey, 0) == 1;
+            useTouchJumpButton = PlayerPrefs.GetInt(TouchJumpButtonKey, 0) == 1;
+            ApplyTouchJumpLayout();
             showPerformance=PlayerPrefs.GetInt(FrameRateDisplayKey,0)!=0;
             if(ShowResolutionSettings){
                 resolutionMode=(MobileResolution)Mathf.Clamp(PlayerPrefs.GetInt(ResolutionKey,0),0,2);
@@ -35,21 +40,7 @@ namespace ElswordPixel {
             }
             ApplyInputMode();
 
-            // Authored scenes include the former TOUCH toggle. Rebind it as well as runtime-built HUDs.
-            if (images.TryGetValue("Touch Toggle", out var entry)) {
-                entry.GetComponent<TouchControl>().action = "settings";
-                entry.rectTransform.anchoredPosition = new Vector2(862, 416);
-                entry.rectTransform.sizeDelta = new Vector2(86, 40);
-                var title = labels["Touch Toggle Text"];
-                title.rectTransform.sizeDelta = entry.rectTransform.sizeDelta;
-                title.fontSize = 10;
-                title.text = "SETTINGS";
-            }
-            if (images.TryGetValue("Sound Button", out var sound)) {
-                sound.rectTransform.anchoredPosition = new Vector2(762, 416);
-                sound.rectTransform.sizeDelta = new Vector2(94, 40);
-                labels["Sound Button Text"].rectTransform.sizeDelta = sound.rectTransform.sizeDelta;
-            }
+            ConfigureBattleSidebar();
         }
 
         void ApplyMobileResolution(){
@@ -98,6 +89,12 @@ namespace ElswordPixel {
                 PlayerPrefs.SetInt(KeyboardModeKey, KeyboardMode ? 1 : 0);
                 ApplyInputMode();
                 RefreshBattleControls();
+                RefreshSettings();
+            } else if (action == "settings-jump-stick" || action == "settings-jump-button") {
+                ClearInput();
+                useTouchJumpButton = action == "settings-jump-button";
+                PlayerPrefs.SetInt(TouchJumpButtonKey, useTouchJumpButton ? 1 : 0);
+                ApplyTouchJumpLayout();
                 RefreshSettings();
             } else if (action=="settings-fps") {
                 SetFrameRateDisplay(!showPerformance);
@@ -152,7 +149,10 @@ namespace ElswordPixel {
             settingsShade = Panel("Settings Shade", new Rect(0, 0, 960, 540), Color.clear);
             settingsShade.raycastTarget = true;
             AddMenuBackdrop(settingsShade.transform,C(0x09141e,.82f));
-            int extra=ShowResolutionSettings?58:0;
+            const int rowStep = 58;
+            int resolutionSpace = ShowResolutionSettings ? rowStep : 0;
+            int jumpRow = 95 + resolutionSpace;
+            int extra = rowStep + resolutionSpace;
             var card = Panel("Settings Window", new Rect(156, 84-extra/2, 648, 372+extra), C(0x20354a), settingsShade.transform).transform;
             Label("Settings title", "SETTINGS", new Rect(30, 305+extra, 316, 50), 25, C(0xffe1a3), TextAnchor.MiddleLeft, card);
             Button("Settings master sound", "", new Rect(444, 304+extra, 174, 48), "settings-sound", 14, card);
@@ -176,6 +176,11 @@ namespace ElswordPixel {
             Label("Settings input", "CONTROLS", new Rect(30, 95+extra, 160, 48), 15, C(0xEDF4FF), TextAnchor.MiddleLeft, card);
             Button("Settings touch choice", "TOUCH", new Rect(215, 95+extra, 193, 48), "settings-touch", 15, card);
             Button("Settings keyboard choice", "KEYBOARD", new Rect(417, 95+extra, 201, 48), "settings-keyboard", 15, card);
+            Label("Settings touch jump", "TOUCH JUMP", new Rect(30, jumpRow, 178, 48), 15, C(0xEDF4FF), TextAnchor.MiddleLeft, card);
+            Button("Settings jump stick", "STICK UP", new Rect(215, jumpRow, 193, 48), "settings-jump-stick", 15, card);
+            Button("Settings jump button", "RIGHT BUTTON", new Rect(417, jumpRow, 201, 48), "settings-jump-button", 15, card);
+            stickJumpChoice = card.Find("Settings jump stick").GetComponent<Image>();
+            buttonJumpChoice = card.Find("Settings jump button").GetComponent<Image>();
             if(ShowResolutionSettings){
                 Label("Settings resolution","RESOLUTION",new Rect(30,95,170,48),15,C(0xEDF4FF),TextAnchor.MiddleLeft,card);
                 string[] names={"AUTO","SAVER","NATIVE"};
@@ -225,6 +230,8 @@ namespace ElswordPixel {
             var idle = C(0x293E56);
             touchChoice.color = KeyboardMode ? idle : selected;
             keyboardChoice.color = KeyboardMode ? selected : idle;
+            stickJumpChoice.color = useTouchJumpButton ? idle : selected;
+            buttonJumpChoice.color = useTouchJumpButton ? selected : idle;
             for(int i=0;i<resolutionChoices.Length;i++)
                 if(resolutionChoices[i])resolutionChoices[i].color=(int)resolutionMode==i?selected:idle;
         }

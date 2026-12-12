@@ -16,7 +16,7 @@ namespace ElswordPixel {
  // assignments to model HP, clocks, state, AI, room, clear flags or pause exist.
  public sealed class FactoryRavenPlayerCheckR1464 : MonoBehaviour {
   const string Flag="--factory-raven-check-r1464",OutputFlag="--factory-raven-output-r1464",ModeFlag="--factory-raven-mode-r1464";
-  const string Drafts=System.Environment.GetFolderPath(System.Environment.SpecialFolder.UserProfile) + @"\.codex\runtime-drafts\";
+  const string Drafts=@"ProjectInputs/runtime-drafts\";
   const double WallBudget=1500;const float ModelBudget=1200;const double NoProgress=90;
   const long TraceBudget=64L*1024*1024;
   const BindingFlags Fields=BindingFlags.Instance|BindingFlags.Public|BindingFlags.NonPublic;
@@ -54,10 +54,7 @@ namespace ElswordPixel {
   readonly Dictionary<string,TouchControl> held=new Dictionary<string,TouchControl>();readonly Dictionary<string,int> pointers=new Dictionary<string,int>();int nextPointer=-146400;
   readonly Dictionary<Enemy,SeenDraw> seen=new Dictionary<Enemy,SeenDraw>();readonly HashSet<Enemy> protoCreated=new HashSet<Enemy>(),protoDrawn=new HashSet<Enemy>();
   readonly HashSet<string> factoryReactionEvidenceKeys=new HashSet<string>();readonly HashSet<string> captures=new HashSet<string>();readonly Dictionary<string,float[]> scales=new Dictionary<string,float[]>();
-#if UNITY_EDITOR
-  [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)]
-#endif
-  static void Attach(){
+  [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)] static void Attach(){
    var args=Environment.GetCommandLineArgs();int flags=0,outputs=0,modes=0;string path=null,mode=null;
    for(int i=0;i<args.Length;i++){if(args[i]==Flag)flags++;else if(args[i]==OutputFlag){outputs++;if(i+1<args.Length)path=args[++i];}else if(args[i]==ModeFlag){modes++;if(i+1<args.Length)mode=args[++i];}}
    if(flags==0)return;

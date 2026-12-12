@@ -12,6 +12,29 @@ namespace ElswordPixel {
             "_FogNear","_FogFar","_FogHeightStart","_FogHeightEnd","_FogBias","_Cull",
             "_DetailReduction","_DetailRadius","_ColorSteps","_BackdropCoverage","_FlatFarEnabled"
         };
+        // Source sky-dome layers 0, 1 and 2 draw after the sky and before the ship.
+        static int BattleAirshipCloudOrder(string sceneId,int index,string partName,string texturePath) {
+            if(texturePath==null || !texturePath.EndsWith("Hamel_DG_Cloud_Low.png",System.StringComparison.Ordinal))return 0;
+            switch(sceneId){
+                case "WI_ALTERA_BATTLE_AIR_SHIP_STAGE1":
+                    if(index==57 && partName=="Altera_Battle_Air_Ship_s1_cloud1.Y" || index==59 && partName=="Altera_Battle_Air_Ship_s1_cloud4.Y")return 1;
+                    if(index==58 && partName=="Altera_Battle_Air_Ship_s1_cloud2.Y")return 3;
+                    break;
+                case "WI_ALTERA_BATTLE_AIR_SHIP_STAGE2":
+                    if(index==524 && partName=="Altera_Battle_Air_Ship_s2_cloud1.Y" || index==526 && partName=="Altera_Battle_Air_Ship_s2_cloud4.Y")return 1;
+                    if(index==525 && partName=="Altera_Battle_Air_Ship_s2_cloud2.Y")return 3;
+                    break;
+                case "WI_ALTERA_BATTLE_AIR_SHIP_STAGE3":
+                    if(index==466 && partName=="Altera_Battle_Air_Ship_s3_cloud1.Y")return 1;
+                    if(index==467 && partName=="Altera_Battle_Air_Ship_s3_cloud2.Y")return 2;
+                    break;
+                case "WI_ALTERA_BATTLE_AIR_SHIP_STAGE4":
+                    if(index==523 && partName=="Altera_Battle_Air_Ship_s3_cloud1.Y")return 1;
+                    if(index==524 && partName=="Altera_Battle_Air_Ship_s3_cloud2.Y")return 2;
+                    break;
+            }
+            return 0;
+        }
         internal static bool Matches(string sceneId,int index,string partName,string texturePath) {
             switch(sceneId) {
                 case "WI_ALTERA_PLAIN_STAGE3":
@@ -72,15 +95,16 @@ namespace ElswordPixel {
         public static void Configure(Material material,string sceneId,int index,string partName,string texturePath) {
             if(!material)return;
             bool plainBoss = sceneId == "WI_ALTERA_PLAIN_STAGE3";
+            bool battleSky=sceneId!=null && sceneId.StartsWith("WI_ALTERA_BATTLE_AIR_SHIP_STAGE",System.StringComparison.Ordinal)
+                && SceneBackdropRegionsV32.IsFlatPart(sceneId,index,partName,texturePath);
             // The two source sky layers sit between the sky dome and the arena.
             // Their near-camera geometry must composite before the platforms.
-            if(plainBoss && index == 83 && partName == "Altera_Plain_stage Boss_Sky.Y"){
-#if !UNITY_ANDROID || UNITY_EDITOR
+            if(battleSky || plainBoss && index == 83 && partName == "Altera_Plain_stage Boss_Sky.Y"){
                 material.renderQueue = (int)UnityEngine.Rendering.RenderQueue.Background;
-#endif
                 return;
             }
-            if(!Matches(sceneId,index,partName,texturePath))return;
+            int cloudOrder=BattleAirshipCloudOrder(sceneId,index,partName,texturePath);
+            if(cloudOrder==0 && !Matches(sceneId,index,partName,texturePath))return;
             if(!shader)shader=Resources.Load<Shader>("Pixel/Shaders/SourceFactorOpaqueDestinationV27");
             if(!shader)throw new System.InvalidOperationException("Missing source-factor opaque-destination display adapter shader");
             var texture=material.mainTexture;var scale=material.mainTextureScale;var offset=material.mainTextureOffset;
@@ -89,9 +113,8 @@ namespace ElswordPixel {
             material.shader=shader;material.mainTexture=texture;material.mainTextureScale=scale;material.mainTextureOffset=offset;
             material.SetColor("_Color",color);material.SetColor("_FogColor",fog);material.SetColor("_FlatFarColor",flat);
             for(int i=0;i<values.Length;i++)material.SetFloat(floats[i],values[i]);
-#if !UNITY_ANDROID || UNITY_EDITOR
-            if(plainBoss)material.renderQueue = (int)UnityEngine.Rendering.RenderQueue.Background + (index == 4 ? 1 : 2);
-#endif
+            if(cloudOrder!=0)material.renderQueue = (int)UnityEngine.Rendering.RenderQueue.Background + cloudOrder;
+            else if(plainBoss)material.renderQueue = (int)UnityEngine.Rendering.RenderQueue.Background + (index == 4 ? 1 : 2);
         }
     }
 }

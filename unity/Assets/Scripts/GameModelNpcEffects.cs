@@ -310,6 +310,12 @@ namespace ElswordPixel {
                 reflected=parent!=null&&parent.reflected};
             if(parent==null){NpcAttachment(owner,emission,bornAt,out effect.x,out effect.y,out effect.z);effect.scaleX=emission.scaleX;effect.scaleY=emission.scaleY;effect.scaleZ=emission.scaleZ;}
             else{effect.x=parent.x;effect.y=parent.y;effect.z=parent.z;}
+            if(effect.id==CactusThorn){
+                // Sample the surface at each root, without snapping across a ledge.
+                var support=SurfaceBelow(effect.x,effect.y+24,true);
+                if(support==null||Math.Abs(support.Y(effect.x)-effect.y)>24)return null;
+                effect.y=support.Y(effect.x);
+            }
             if(parent==null&&emission!=null&&emission.facingMultiplier==-1)effect.facing=-effect.facing;
             SetCastleBeamOrigin(effect);
             CaptureNpcSourceLandArgumentV18(effect,parent,emission);
@@ -434,7 +440,11 @@ namespace ElswordPixel {
             radius=NpcEffectGeometryValue(effect,false,index+3)*Math.Max(Math.Abs(sx),Math.Max(Math.Abs(sy),Math.Abs(sz)))*effect.ownerScale;
         }
         public float[] NpcEffectSpheres(NpcEffectInstance effect){var result=new float[effect.definition.baseSpheres.Length];var p=EffectAt(effect.definition,effect.age);for(int i=0;i<result.Length;i+=4)NpcEffectSphere(effect,p,i,out result[i],out result[i+1],out result[i+2],out result[i+3]);return result;}
-        public bool NpcEffectCanDamage(NpcEffectInstance effect){var d=effect.definition;return effect.age>=d.damageFrom&&(d.damageUntil<=0||effect.age<=d.damageUntil)&&(d.physical>0||d.magic>0||!string.IsNullOrEmpty(d.contactChild));}
+        public bool NpcEffectCanDamage(NpcEffectInstance effect){
+            var d=effect.definition;
+            return (effect.id!=CactusThorn||ThornExposed(effect))&&effect.age>=d.damageFrom&&
+                (d.damageUntil<=0||effect.age<=d.damageUntil)&&(d.physical>0||d.magic>0||!string.IsNullOrEmpty(d.contactChild));
+        }
         public struct NpcEffectVisualState {public string id;public float scaleX,scaleY,alpha,angle;}
         public NpcEffectVisualState NpcEffectVisual(NpcEffectInstance effect){return NpcEffectVisual(effect,effect.age);}
         public NpcEffectVisualState NpcEffectVisual(NpcEffectInstance effect,float visualAge){var p=EffectAt(effect.definition,visualAge);bool mesh=effect.definition.visualFromMesh;return new NpcEffectVisualState{id=effect.definition.visualId,scaleX=effect.ownerScale*effect.scaleX*(mesh?p.x:1),scaleY=effect.ownerScale*effect.scaleY*(mesh?p.y:1),alpha=mesh?p.alpha:1,angle=(float)(Math.Atan2(effect.dirY,effect.dirX)*180/Math.PI)-(effect.facing<0?180:0)};}

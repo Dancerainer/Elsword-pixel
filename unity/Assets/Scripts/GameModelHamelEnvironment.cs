@@ -14,6 +14,72 @@ namespace ElswordPixel {
         public HamelTriggerEvent[] events;
     }
     public sealed partial class GameModel {
+        // A room marker can be deliberately above or below a walkable platform.
+        // Keep it attached before the first state is entered as well as during
+        // wind-up. Both summoned and placed ice release when the attack begins.
+        bool RegionFixtureAnchored(Enemy e) {
+            if(e==null)return false;
+            if(e.kind=="gear_trap"&&CurrentRoom.id=="hamel-waterway-core-2")return true;
+            if(e.kind=="ice_rock"&&regionActors.ContainsKey(e.kind))
+                return e.regionActor?.node==null || e.regionActor.node.fixedPos;
+            if(e.recoverySpawn==null||regionActors.Count==0)return false;
+            switch(e.kind) {
+                case "black_flower_front": case "black_flower_trap":
+                case "gear_respawn_a": case "gear_respawn_b":
+                case "waterway_core_respawner":
+                case "velder_market_wall_break1": case "velder_market_wall_break2":
+                case "velder_market_wall_break3": return true;
+                case "gliter_archer_great_trap": return e.passive;
+                default: return false;
+            }
+        }
+
+        // Source spawn markers 40..43 recur in three parallel galleries.
+        // The unfolded route places each set of four shafts over a distinct
+        // section. A clamp to the encounter boundary would stack all four.
+        static readonly int[,] WaterwayGearLines = {
+            {11,18,25,32}, {39,45,51,57}, {63,68,73,78}
+        };
+        static void BindHamelFixtures(RoomDefinition room) {
+            if(room.id=="hamel-waterway-core-4") {
+                foreach(var spawn in room.enemies)
+                    if(spawn.kind=="waterway_core_respawner")spawn.countsForClear=false;
+                return;
+            }
+            if(room.id!="hamel-waterway-core-2")return;
+            foreach(var rail in room.surfaces)
+                if(rail.id>=11&&rail.id<=82&&Math.Abs(rail.x2-rail.x1)<.01f)rail.npcOnly=true;
+            foreach(var spawn in room.enemies) {
+                if(spawn.kind!="gear_respawn_a"&&spawn.kind!="gear_respawn_b")continue;
+                int lane=spawn.encounterIndex;
+                if(lane<0||lane>=WaterwayGearLines.GetLength(0))continue;
+                for(int shaft=0;shaft<WaterwayGearLines.GetLength(1);shaft++) {
+                    int line=WaterwayGearLines[lane,shaft];
+                    if(spawn.groundLine!=WaterwayGearLines[0,shaft]&&spawn.groundLine!=line)continue;
+                    var mount=Array.Find(room.surfaces,s=>s.id==line);
+                    if(mount==null)break;
+                    spawn.groundLine=line;
+                    spawn.x=mount.x1;
+                    spawn.y=mount.y1;
+                    break;
+                }
+            }
+        }
+
+        void MoveWaterwayGear(Enemy gear,RegionActorState actor,float dt) {
+            // The gear rail points across the gallery, perpendicular to the
+            // player route. Project the drop onto the same deck as its hitbox.
+            gear.nativeDepth=0;
+            if(actor.node.id!="GEAR_TRAP_DASH")return;
+            var deck=SurfaceBelow(gear.x,gear.y+.05f);
+            if(deck==null){actor.request="GEAR_TRAP_BROKEN_READY";return;}
+            float floor=deck.Y(gear.x);
+            gear.y=Math.Max(floor,gear.y-Math.Abs(actor.passiveX)*dt);
+            if(gear.y>floor){gear.groundLine=-1;return;}
+            gear.groundLine=deck.id;
+            actor.request="GEAR_TRAP_BROKEN_READY";
+        }
+
         // Two invisible directors populate the timed survival room in the Ancient Waterway.
         static bool IsHamelSurvivalSpawner(Enemy e) { return e.kind == "waterway_core_respawner"; }
 

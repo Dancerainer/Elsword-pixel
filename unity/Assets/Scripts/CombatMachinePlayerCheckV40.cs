@@ -11,8 +11,8 @@ namespace ElswordPixel {
                 case "mine": selection=new Spec("altera","altera-plain-recycle","Dungeon_Altera_Plain_Recycle_Normal-1",1,0,14,6,"NUI_ALTERA_MINE","altera-mine","altera-mine"); break;
                 case "cave-stone": selection=new Spec("elder","banthus-cave","cave-1",0,0,10,6,"NUI_DOWN_STONE_TRAP","down-stone-trap","down-stone-trap"); break;
                 case "mine-stone": selection=new Spec("bethma","bethma-richie-mine","Dungeon_Besma_MINE2_Normal-0",0,0,11,2,"NUI_DOWN_STONE_TRAP_BESMA","down-stone-trap-besma","down-stone-trap-besma"); break;
-                case "spike": selection=new Spec("bethma","dragon-road","dragon-road-1",0,0,8,16,"NUI_SPIKEBOARD_HERB","spikeboard-herb","spikeboard-herb"); break;
-                case "wood-post": selection=new Spec("elder","wally-castle-outskirts","outskirts-1",0,0,10,12,"NUI_WOOD_POST_TRAP","wood-post-trap","wood-post-trap"); break;
+                case "spike": selection=new Spec("bethma","dragon-road","dragon-road-1",0,0,8,16,"NUI_SPIKEBOARD_HERB","spikeboard-herb","spikeboard-herb-grounded"); break;
+                case "wood-post": selection=new Spec("elder","wally-castle-outskirts","outskirts-1",0,0,10,12,"NUI_WOOD_POST_TRAP","wood-post-trap","wood-post-trap-grounded"); break;
                 case "shock": selection=PlainMachineV40(0,5,26,"SHOCK_STICK","shock-stick"); break;
                 case "barrier-fire": selection=PlainMachineV40(2,2,18,"BARRIERMACHINE_FIRE","barriermachine-fire"); break;
                 case "barrier-ice": selection=PlainMachineV40(2,3,21,"BARRIERMACHINE_ICE","barriermachine-ice"); break;
@@ -138,7 +138,10 @@ namespace ElswordPixel {
                 yield return null;Check();
             }
             if(imageRequired){
-                Need(ReferenceEquals(Current().sprite.texture,Resources.Load<Texture2D>("Pixel/combat-machines-v40/"+spec.kind)),
+                var expected=spec.kind=="spikeboard-herb"?(Texture2D)Field(scene,"groundedSpikePage"):
+                    spec.kind=="wood-post-trap"?(Texture2D)Field(scene,"groundedWoodPage"):
+                    Resources.Load<Texture2D>("Pixel/combat-machines-v40/"+spec.kind);
+                Need(expected && ReferenceEquals(Current().sprite.texture,expected),
                     "Trap rendered with its illustrated native page");
                 Capture(action);
             }

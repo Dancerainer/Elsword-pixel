@@ -1,0 +1,344 @@
+{
+  "schema": "source-reference-diagnostic-library-r718-v1",
+  "id": "nasod-maker-original-reference-r718",
+  "sourceNPC": "NUI_NASOD_MAKER",
+  "sourceRulesSha256": "087c43182d0eb4afc82eff88fcd41162e42c58aede057bbf6b635f54d80ea159",
+  "fixedSourceFacing": "reference-model-yaw0-fixed-no-spawn-mirror",
+  "logicalScale": 1,
+  "expectedModelVisualScale": 1,
+  "sourceVisualSampleEpsilon": 1e-06,
+  "paintedWholeKeys": 5,
+  "sourceMotionCount": 2,
+  "sourceStateCount": 6,
+  "sourcePoseSamples": 8,
+  "automaticSpawnFacingMirror": false,
+  "sourceOriginAlreadyRegistered": true,
+  "sourceClockChanged": false,
+  "artApproved": false,
+  "sampledPhaseSequenceApproved": false,
+  "animationLibraryComplete": false,
+  "animationLibraryApproved": false,
+  "nativeEquivalent": false,
+  "runtimeAdmitted": false,
+  "artAndSampledPhaseReview": null,
+  "originalSourceReferenceDiagnostic": true,
+  "sourceReferenceEvidence": {
+    "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\factory-nine-original-reference-library-r718\\banks\\NUI_NASOD_MAKER\\source-reference-evidence-r718.json",
+    "sha256": "f5db201e3f8c75910f71a42bb4a2a86147413235feabde90432cd6d4ab058bd8",
+    "bytes": 21000
+  },
+  "keys": [
+    {
+      "key": "ref-000",
+      "file": "whole/ref-000.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\factory-nine-original-reference-library-r718\\banks\\NUI_NASOD_MAKER\\whole\\ref-000.png",
+        "sha256": "30e4d39038f58141dd55c55aa0520e139d970efd4eed43d86804e524b3e17884",
+        "bytes": 13159
+      },
+      "rgbaSha256": "4546cc851293ed950473fe49e7da685bbeac7d5ff3599c7fc646c51d5bed2552",
+      "width": 96,
+      "height": 126,
+      "anchor": [
+        48.0,
+        125
+      ]
+    },
+    {
+      "key": "ref-001",
+      "file": "whole/ref-001.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\factory-nine-original-reference-library-r718\\banks\\NUI_NASOD_MAKER\\whole\\ref-001.png",
+        "sha256": "2f1e03d6d341501f45e686fbe437a70638e1560e248d9a93c15f0acaebb03bdd",
+        "bytes": 14299
+      },
+      "rgbaSha256": "0610d997d0417fe6815f0d6e9f91c5f8935c9be3e36b14762a424840764978bb",
+      "width": 100,
+      "height": 135,
+      "anchor": [
+        50.0,
+        134
+      ]
+    },
+    {
+      "key": "ref-002",
+      "file": "whole/ref-002.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\factory-nine-original-reference-library-r718\\banks\\NUI_NASOD_MAKER\\whole\\ref-002.png",
+        "sha256": "a69739a9e6f41a982052498b50692c1746ba03ab679d16489e9334b43917a434",
+        "bytes": 14156
+      },
+      "rgbaSha256": "fcdf452a7710c94db33eafc916862b50c89c87912f11b67e963aa62cc4935c94",
+      "width": 100,
+      "height": 121,
+      "anchor": [
+        50.0,
+        217
+      ]
+    },
+    {
+      "key": "ref-003",
+      "file": "whole/ref-003.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\factory-nine-original-reference-library-r718\\banks\\NUI_NASOD_MAKER\\whole\\ref-003.png",
+        "sha256": "18f03bc3da51554faa93280f3b6ec367eade37fd634d86dcbc60a9e41bb67754",
+        "bytes": 13390
+      },
+      "rgbaSha256": "519328dc0dea854edd778566505b1bc65022f7e35798dd1864212383128d152c",
+      "width": 100,
+      "height": 117,
+      "anchor": [
+        50.0,
+        213
+      ]
+    },
+    {
+      "key": "ref-004",
+      "file": "whole/ref-004.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\factory-nine-original-reference-library-r718\\banks\\NUI_NASOD_MAKER\\whole\\ref-004.png",
+        "sha256": "04416a753299d89d9d0c2e51f2fde9909c2e90da5bf29fcfa83f98c4670ccaec",
+        "bytes": 14181
+      },
+      "rgbaSha256": "cda668f4a18d18c48d161b0d8d21a8a92b9d014be32d373733a5ab3aa93ffd96",
+      "width": 100,
+      "height": 133,
+      "anchor": [
+        50.0,
+        132
+      ]
+    }
+  ],
+  "motions": [
+    {
+      "id": "Wait",
+      "sourceMotionDuration": 1.0,
+      "sourceMotionDurationOriginal": 1.0,
+      "phases": [
+        {
+          "sourcePose": "NUI_NASOD_MAKER/pose-000",
+          "paintedWholeKey": "ref-000",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 0.0,
+          "sourcePhaseClock": 0.0,
+          "anchor": [
+            48.0,
+            125
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        }
+      ]
+    },
+    {
+      "id": "Making",
+      "sourceMotionDuration": 3.3333332538604736,
+      "sourceMotionDurationOriginal": 3.3333333333333335,
+      "phases": [
+        {
+          "sourcePose": "NUI_NASOD_MAKER/pose-001",
+          "paintedWholeKey": "ref-000",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 0.0,
+          "sourcePhaseClock": 0.0,
+          "anchor": [
+            48.0,
+            125
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_NASOD_MAKER/pose-002",
+          "paintedWholeKey": "ref-001",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 0.5555555555555556,
+          "sourcePhaseClock": 0.5555555820465088,
+          "anchor": [
+            50.0,
+            134
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_NASOD_MAKER/pose-003",
+          "paintedWholeKey": "ref-002",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 1.1111111111111112,
+          "sourcePhaseClock": 1.1111111640930176,
+          "anchor": [
+            50.0,
+            217
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_NASOD_MAKER/pose-004",
+          "paintedWholeKey": "ref-002",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 1.6666666666666667,
+          "sourcePhaseClock": 1.6666666269302368,
+          "anchor": [
+            50.0,
+            217
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_NASOD_MAKER/pose-005",
+          "paintedWholeKey": "ref-003",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 2.2222222222222223,
+          "sourcePhaseClock": 2.222222328186035,
+          "anchor": [
+            50.0,
+            213
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_NASOD_MAKER/pose-006",
+          "paintedWholeKey": "ref-004",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 2.777777777777778,
+          "sourcePhaseClock": 2.777777671813965,
+          "anchor": [
+            50.0,
+            132
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_NASOD_MAKER/pose-007",
+          "paintedWholeKey": "ref-000",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 3.3333333333333335,
+          "sourcePhaseClock": 3.3333332538604736,
+          "anchor": [
+            48.0,
+            125
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        }
+      ]
+    }
+  ],
+  "states": [
+    {
+      "state": "NASOD_MAKER_START",
+      "modelClip": "idle",
+      "sourceAnimation": "Wait",
+      "nextState": "",
+      "sourceStateDuration": 1.0,
+      "sourceStateDurationOriginal": 1.0,
+      "sourceMotionDuration": 1.0,
+      "sourceAnimSpeed": 1.0,
+      "sourceLoop": false,
+      "hasSourceShow": false,
+      "sourceShow": false
+    },
+    {
+      "state": "NASOD_MAKER_WAIT",
+      "modelClip": "idle",
+      "sourceAnimation": "Wait",
+      "nextState": "",
+      "sourceStateDuration": 3.0,
+      "sourceStateDurationOriginal": 3,
+      "sourceMotionDuration": 1.0,
+      "sourceAnimSpeed": 1.0,
+      "sourceLoop": false,
+      "hasSourceShow": false,
+      "sourceShow": false
+    },
+    {
+      "state": "NASOD_MAKER_WAIT_RESPAWN_READY",
+      "modelClip": "idle",
+      "sourceAnimation": "Wait",
+      "nextState": "",
+      "sourceStateDuration": 1.0,
+      "sourceStateDurationOriginal": 1.0,
+      "sourceMotionDuration": 1.0,
+      "sourceAnimSpeed": 1.0,
+      "sourceLoop": false,
+      "hasSourceShow": false,
+      "sourceShow": false
+    },
+    {
+      "state": "NASOD_MAKER_RESPAWN",
+      "modelClip": "source-making",
+      "sourceAnimation": "Making",
+      "nextState": "",
+      "sourceStateDuration": 3.3333332538604736,
+      "sourceStateDurationOriginal": 3.3333333333333335,
+      "sourceMotionDuration": 3.3333332538604736,
+      "sourceAnimSpeed": 1.0,
+      "sourceLoop": false,
+      "hasSourceShow": false,
+      "sourceShow": false
+    },
+    {
+      "state": "NASOD_MAKER_DAMAGE",
+      "modelClip": "idle",
+      "sourceAnimation": "Wait",
+      "nextState": "",
+      "sourceStateDuration": 1.0,
+      "sourceStateDurationOriginal": 1.0,
+      "sourceMotionDuration": 1.0,
+      "sourceAnimSpeed": 1.0,
+      "sourceLoop": false,
+      "hasSourceShow": false,
+      "sourceShow": false
+    },
+    {
+      "state": "NASOD_MAKER_DYING",
+      "modelClip": "idle",
+      "sourceAnimation": "Wait",
+      "nextState": "",
+      "sourceStateDuration": 1.0,
+      "sourceStateDurationOriginal": 1.0,
+      "sourceMotionDuration": 1.0,
+      "sourceAnimSpeed": 1.0,
+      "sourceLoop": false,
+      "hasSourceShow": false,
+      "sourceShow": false
+    }
+  ]
+}

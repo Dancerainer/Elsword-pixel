@@ -119,7 +119,7 @@ namespace ElswordPixel {
             enemy.alerted=true;enemy.clock+=dt;IntegrateBody(enemy,dt,false);
             if(!Grounded(enemy)){SetNpcTraversalPhase(enemy,travel,2);return;}
             if(drop){
-                enemy.dropThrough=.25f;enemy.y-=.1f;enemy.groundLine=-1;enemy.vy=-20;enemy.vx=0;
+                BeginPlatformDrop(enemy);enemy.vy=-20;enemy.vx=0;
                 SetNpcTraversalPhase(enemy,travel,2);return;
             }
             if(jump&&elapsed>=travel.nextJumpAt){

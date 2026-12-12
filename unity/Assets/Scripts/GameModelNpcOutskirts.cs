@@ -6,6 +6,28 @@ namespace ElswordPixel {
         sealed class OutskirtsTrapActor {internal float x,y,decision;internal int line,facing;}
         readonly Dictionary<Enemy,OutskirtsTrapActor> outskirtsTraps=new Dictionary<Enemy,OutskirtsTrapActor>();
         void ClearNpcOutskirtsActors(){outskirtsTraps.Clear();}
+        // Both boards have a single moving helper. Its centre is not the tip
+        // of the stake, and its large radius extends beyond the floor and tip.
+        internal const int SpikeTravel=45, WoodPostTravel=50;
+        internal float BoardRise(Enemy trap){
+            var state=NpcState(trap);
+            return state==null?0:BoardRiseAt(state,trap.npcTime);
+        }
+        float BoardRiseAt(NpcStateDefinition state,float at){
+            bool wood=state.id=="WOOD_POST_TRAP_ATTACK";
+            if(!wood&&state.id!="SPIKEBOARD_HERB_ATTACK")return 0;
+            float frame=Clamp(NpcLakeNightMotionFrameV19(state,at),0,state.samples.Length-1);
+            int index=(int)frame;
+            float y=state.samples[index].spheres[1];
+            y+=(state.samples[Math.Min(index+1,state.samples.Length-1)].spheres[1]-y)*(frame-index);
+            return Clamp((y-state.samples[0].spheres[1])/(wood?58.84f:52.5f),0,1);
+        }
+        bool BoardOverlapsPlayer(Enemy trap,NpcStateDefinition state,float at){
+            if(player.y+PlayerHurtboxHeight<=trap.y)return false;
+            float rise=BoardRiseAt(state,at);
+            float tip=7+rise*(state.id=="WOOD_POST_TRAP_ATTACK"?WoodPostTravel:SpikeTravel);
+            return rise>0&&player.y<trap.y+tip*trap.visualScale;
+        }
         static void ValidateNpcOutskirtsEnvironment(NpcDefinition p){
             if(p.environmentKind!="proximity-trap")return;
             var r=p.environment;
@@ -32,7 +54,7 @@ namespace ElswordPixel {
                     AdvancePassagePose(e,state,step,at);actor.decision+=step;
                     if(actor.decision+1e-6f>=r.interval){
                         actor.decision-=r.interval;float dx=player.x-e.x,dy=player.y-e.y;
-                        if(player.hp>0&&dx*dx+dy*dy<=r.near*r.near&&NpcRoll()<r.rate){
+                        if(player.hp>0&&dy>-PlayerHurtboxHeight&&dx*dx+dy*dy<=r.near*r.near&&NpcRoll()<r.rate){
                             EnterNpcState(e,npcStates[p.id+"/"+r.activeState]);actor.decision=0;e.alerted=true;
                         }
                     }

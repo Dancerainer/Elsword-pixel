@@ -8,7 +8,7 @@ namespace ElswordPixel {
         sealed class MonsterSelectionV53 {
             public Enemy actor;public SpriteRenderer carrier;public MonsterPixelActorV53 definition;
             public MonsterPixelFramesV53 library;public Sprite sprite;
-            public string provider,alias,motion;public float clock,rotationZ;public int frame,page,facing;
+            public string provider,alias,motion;public float clock,rotationZ;public int frame,page,facing,groundCrop;
         }
         [Serializable] public sealed class MonsterPixelObservationV53 {
             public string route,room,npc,kind,state,combatState,provider,alias,motion,status,reason;
@@ -61,7 +61,7 @@ namespace ElswordPixel {
             }
         }
         bool DeferMonsterPixelCarrierV53(string kind){ReadMonsterPixelRosterV53();return monsterPixelDeferredCarrierKindsV53.Contains(kind??"");}
-        void BeginMonsterPixelFrameV53(){ReadMonsterPixelRosterV53();UpdateMonsterStreamForecast();monsterPixelSelectionsV53.Clear();monsterPixelSourceHiddenV53.Clear();}
+        void BeginMonsterPixelFrameV53(){RestoreRegionalBodyAngles();ReadMonsterPixelRosterV53();UpdateMonsterStreamForecast();monsterPixelSelectionsV53.Clear();monsterPixelSourceHiddenV53.Clear();}
         bool MonsterPixelRegisteredV53(Enemy actor,out MonsterPixelActorV53 definition){ReadMonsterPixelRosterV53();definition=null;return actor!=null&&monsterPixelActorsV53.TryGetValue(MonsterPixelIdentityV53(actor.sourceNPC,actor.kind),out definition);}
         bool MonsterPixelOwnsActorV53(Enemy actor){return actor!=null&&monsterPixelSelectionsV53.ContainsKey(actor);}
         bool MonsterPixelOwnsRendererV53(Renderer renderer){return renderer&&monsterPixelRenderersV53.Contains(renderer);}
@@ -158,6 +158,49 @@ namespace ElswordPixel {
             try{
                 var library=MonsterPixelLibraryV53(definition);
                 if(!carrier)throw new InvalidOperationException("Source selector has no carrier");
+                // The fire bat's generic hurt table maps even a physical knockdown
+                // to a flinch. Its dedicated falls and equal-length wake attacks
+                // are already in the atlas. Keep the NPC attack clock unchanged.
+                if(actor.sourceNPC=="NUI_BAT_B_FIRE"&&actor.kind=="bat-b-fire"&&actor.hasOriginalHitV45){
+                    if(actor.state==CombatState.Knockdown&&motion=="Damage")
+                        motion=actor.originalHitBackV45?"DamageDownBack":"DamageDownFront";
+                    else if(actor.state==CombatState.GettingUp&&actor.originalHitBackV45&&motion=="StandUpAttackFront")
+                        motion="StandUpAttackBack";
+                }
+                // Both factory guards have one full fall. Their front-hit fallback
+                // otherwise stands through knockdown and teleports into the rise.
+                if(actor.state==CombatState.Knockdown&&motion=="DamageBack"&&
+                   (actor.kind=="nasod-guard"||actor.kind=="nasod-elite-guard")&&
+                   library.TryClip("DamageDownBack",out _))motion="DamageDownBack";
+                // A few profiles only register a front get-up in their AI graph.
+                // Match the actual last prone drawing while preserving the graph's
+                // duration. Attack and roll recoveries keep their authored timings.
+                if(actor.state==CombatState.GettingUp && (motion=="DamageStandUpFront"||motion=="DamageStandUpBack") &&
+                   monsterPixelViewsV53.TryGetValue(actor,out var prior) && prior.carrier==carrier &&
+                   (prior.lastProneMotion=="DamageDownFront"||prior.lastProneMotion=="DamageDownBack")){
+                    bool back=prior.lastProneMotion=="DamageDownBack";
+                    // These two atlases label their rise by the opposite side.
+                    if(actor.kind=="anger-forest-knight"||actor.kind=="curse-wisp")back=!back;
+                    string paired=back?"DamageStandUpBack":"DamageStandUpFront";
+                    if(motion!=paired&&library.TryClip(motion,out var original)&&original.duration>0&&
+                       library.TryClip(paired,out var rise)&&rise.duration>0){
+                        sourceClock*=rise.duration/original.duration;
+                        motion=paired;
+                    }
+                }
+                // A physical-only recovery has a fixed gameplay window. Source-owned
+                // get-ups already follow their NPC clock and can have timed attacks.
+                bool physicalRise=actor.state==CombatState.GettingUp&&string.IsNullOrEmpty(actor.npcState);
+                if((actor.state==CombatState.Knockdown||physicalRise)&&library.groundContact!=null&&
+                    library.groundContact.byMotion.TryGetValue(motion,out var groundedMotion)&&
+                    (groundedMotion.down==(actor.state==CombatState.Knockdown)||groundedMotion.riseStart>0)&&
+                    game.TryKnockdownDisplayProgress(actor,out float progress)&&library.TryClip(motion,out var reaction)){
+                    if(groundedMotion.riseStart>0){
+                        // One authored motion can contain both the fall and its recovery.
+                        progress=physicalRise?Mathf.Lerp(groundedMotion.riseStart,1,progress):progress*groundedMotion.riseStart;
+                    }
+                    sourceClock=reaction.duration*progress;
+                }
                 var sprite=library.At(motion,sourceClock,out int frame,out int page);
                 monsterPixelSelectionsV53[actor]=new MonsterSelectionV53{actor=actor,carrier=carrier,definition=definition,library=library,sprite=sprite,provider=provider,alias=alias,motion=motion,clock=sourceClock,frame=frame,page=page,facing=facing,rotationZ=sourceRotationZ};
                 ObserveMonsterPixelV53(actor,provider,alias,motion,sourceClock,"selected","",frame,page);return true;
@@ -186,12 +229,16 @@ namespace ElswordPixel {
                 var selection=pair.Value;var actor=pair.Key;var carrier=selection.carrier;var definition=selection.definition;
                 if(!carrier||!game.enemies.Contains(actor))continue;
                 var view=RequireMonsterPixelViewV53(selection);int facing=MonsterPixelFacingV53(selection);
+                if(actor.state!=CombatState.GettingUp)
+                    view.lastProneMotion=actor.state==CombatState.Knockdown?selection.motion:null;
                 var position=MonsterPixelLogicalRootV53(selection);
                 var world=actorsRoot.TransformPoint(new Vector3(position.x,position.y,0));float eye=0;
                 var projected=NativeWorldActive?ProjectNativePointWithEye(world,actor.nativeDepth,out eye):world;
-                view.Apply(selection.sprite,projected,definition.scale*actor.visualScale,facing,actor.active&&!actor.dormant,selection.rotationZ);
+                var displayed=selection.library.GroundCrop(selection.motion,selection.frame,selection.page,selection.sprite,selection.groundCrop);
+                float groundAngle=AlignProneToSlope(selection,ref projected);
+                view.Apply(displayed,projected,definition.scale*actor.visualScale,facing,actor.active&&!actor.dormant,selection.rotationZ+groundAngle);
                 // Whole-model atlases leave two transparent pixels below the ink.
-                if(selection.rotationZ==0)SeatGroundedReaction(actor,view.renderer,2);
+                if(selection.rotationZ==0&&groundAngle==0)SeatGroundedReaction(actor,view.renderer,2);
                 if(actor.sourceNPC==AncientRigV35.Npc)lastAncientPose=selection;
                 // The throne stands far behind the playable plane. Keep its large
                 // silhouette behind the four devices and the central exposed Plant.
@@ -209,27 +256,24 @@ namespace ElswordPixel {
                 ObserveMonsterPixelV53(actor,selection.provider,selection.alias,selection.motion,selection.clock,"rendered","",selection.frame,selection.page);
             }
             EndFortPixelSortingV54();
-            if(regionalSession){
-                // Regional combat sprites are cropped to the last opaque row.
-                for(int i=0;i<game.enemies.Count&&i<enemyViews.Count;i++)
-                    SeatGroundedReaction(game.enemies[i],enemyViews[i],0);
-            }
+            if(regionalSession)SeatRegionalReactionBodies();
             RenderCoreAlarmLaserVisualR1417();
             foreach(var actor in game.enemies)if(actor.active&&!actor.dormant&&!monsterPixelSourceHiddenV53.Contains(actor)&&!monsterPixelSelectionsV53.ContainsKey(actor)&&!FemalePixelOwnsV53(actor))ObserveMonsterPixelV53(actor,"final-owner",actor.clip,"",actor.clock,MonsterPixelRegisteredV53(actor,out _)?"pending":"unmigrated","no-exact-source-selection-this-frame");
             if(Time.frameCount%120==0)TrimMonsterPixelMemoryV53(false);
         }
 
-        void SeatGroundedReaction(Enemy actor,SpriteRenderer body,int bottomPadding){
-            if(actor.hp<=0||!actor.active||actor.dormant||actor.isGate||!body||!body.enabled||body.forceRenderingOff||!body.sprite)return;
+        bool IsGroundedReaction(Enemy actor){
+            if(actor.hp<=0||!actor.active||actor.dormant||actor.isGate||actor.vy>0||!game.Grounded(actor))return false;
             string state=actor.npcState;
-            bool recovery=actor.state==CombatState.Knockdown||actor.state==CombatState.GettingUp;
-            if(!recovery&&(string.IsNullOrEmpty(state)||
-                (state.IndexOf("_DAMAGE_DOWN",StringComparison.Ordinal)<0&&state.IndexOf("_STAND_UP",StringComparison.Ordinal)<0&&
-                 state.IndexOf("_STANDUP",StringComparison.Ordinal)<0&&state.IndexOf("_DAMAGE_AIR_DOWN_LANDING",StringComparison.Ordinal)<0&&
-                 state.IndexOf("_DAMAGE_AIR_FALL_LANDING",StringComparison.Ordinal)<0)))return;
-            if(!game.Grounded(actor)||actor.vy>0)return;
-            // Some source actors take off directly from a rising pose.
-            if(!string.IsNullOrEmpty(state)&&state.EndsWith("_STANDUP_FLY",StringComparison.Ordinal))return;
+            if(!string.IsNullOrEmpty(state)&&state.EndsWith("_STANDUP_FLY",StringComparison.Ordinal))return false;
+            if(actor.state==CombatState.Knockdown||actor.state==CombatState.GettingUp)return true;
+            return !string.IsNullOrEmpty(state)&&(state.IndexOf("_DAMAGE_DOWN",StringComparison.Ordinal)>=0||
+                state.IndexOf("_STAND_UP",StringComparison.Ordinal)>=0||state.IndexOf("_STANDUP",StringComparison.Ordinal)>=0||
+                state.IndexOf("_DAMAGE_AIR_DOWN_LANDING",StringComparison.Ordinal)>=0||
+                state.IndexOf("_DAMAGE_AIR_FALL_LANDING",StringComparison.Ordinal)>=0);
+        }
+        void SeatGroundedReaction(Enemy actor,SpriteRenderer body,int bottomPadding){
+            if(!body||!body.enabled||body.forceRenderingOff||!body.sprite||!IsGroundedReaction(actor))return;
             var point=RenderEnemyPosition(actor);
             var floor=game.Surface(actor.groundLine);
             point.y=floor!=null?floor.Y(Mathf.Clamp(point.x,floor.x1,floor.x2)):actor.y;
@@ -247,6 +291,7 @@ namespace ElswordPixel {
             ReleaseMonsterPixelRoom(false);
         }
         void ReleaseMonsterPixelRoom(bool carry){
+            ReleaseRegionalSupportCrops();
             DisposeFemalePixelV53();
             lastAncientPose=null;monsterPixelPortraitLibraryV53=null;monsterPixelPortraitPageV53=-1;
             monsterPixelStartEnvelopesV53.Clear();monsterPixelSourceHiddenV53.Clear();
@@ -266,7 +311,14 @@ namespace ElswordPixel {
         }
         bool TryMonsterPixelPortraitV53(Enemy actor,out Sprite sprite,out MonsterPixelFramesV53 library,out int page){
             sprite=null;library=null;page=-1;if(!MonsterPixelRegisteredV53(actor,out var definition)||string.IsNullOrEmpty(definition.standingMotion))return false;
-            try{library=MonsterPixelLibraryV53(definition);sprite=library.At(definition.standingMotion,0,out _,out page);return true;}
+            try{
+                library=MonsterPixelLibraryV53(definition);
+                // The final emergence pose leaves the Ent's glowing eyes unobstructed.
+                if(actor.kind=="anger-forest-ent"&&library.TryClip("Start",out var emergence))
+                    sprite=library.At("Start",emergence.duration,out _,out page);
+                else sprite=library.At(definition.standingMotion,0,out _,out page);
+                return true;
+            }
             catch(Exception error){FailMonsterPixelV53(actor,"DangerPortrait","",definition.standingMotion,0,error);return false;}
         }
         public MonsterPixelCoverageV53 ReadMonsterPixelCoverageV53(){

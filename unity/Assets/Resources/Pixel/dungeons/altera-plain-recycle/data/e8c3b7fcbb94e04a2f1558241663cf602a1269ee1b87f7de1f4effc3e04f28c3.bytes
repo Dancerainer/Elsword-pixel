@@ -1,0 +1,84 @@
+{
+  "id": "altera-mine",
+  "sourceNPC": "NUI_ALTERA_MINE",
+  "artVersion": "original-cpu-uniform-reference-after-r1330",
+  "paintedPoseCount": 0,
+  "standingHeight": 15.15309419721438,
+  "logicalScale": 1,
+  "atlas": {
+    "width": 43,
+    "height": 16,
+    "frameWidth": 41,
+    "frameHeight": 14,
+    "groundAnchor": [
+      20.0,
+      14
+    ],
+    "gutterPixelsPerCellEdge": 1,
+    "cellStride": [
+      43,
+      16
+    ]
+  },
+  "clips": [
+    {
+      "id": "idle",
+      "fps": 60,
+      "durationSeconds": 1.1333333333333333,
+      "loop": true,
+      "frames": [
+        {
+          "rect": [
+            1,
+            1,
+            41,
+            14
+          ],
+          "anchor": [
+            20.0,
+            14
+          ]
+        }
+      ]
+    }
+  ],
+  "referenceOnly": true,
+  "pixelArtAccepted": false,
+  "nativeEquivalent": false,
+  "runtimeReleaseAccepted": false,
+  "naturalRouteAccepted": false,
+  "stateDisplayBindingsOnly": [
+    {
+      "state": "ALTERA_MINE_WAIT",
+      "modelClip": "idle",
+      "originalSourceAnimation": "Wait",
+      "originalSourceAnimSpeed": 1,
+      "originalMotionDuration": 1.1333333333333333,
+      "originalStateDuration": 1.1333333333333333,
+      "originalLoop": true,
+      "originalNextState": "ALTERA_MINE_WAIT"
+    },
+    {
+      "state": "ALTERA_MINE_READY_EXPLODE",
+      "modelClip": "idle",
+      "originalSourceAnimation": "Wait",
+      "originalSourceAnimSpeed": 1,
+      "originalMotionDuration": 1.1333333333333333,
+      "originalStateDuration": 1.1333333333333333,
+      "originalLoop": true,
+      "originalNextState": "ALTERA_MINE_WAIT"
+    },
+    {
+      "state": "ALTERA_MINE_EXPLODE",
+      "modelClip": "idle",
+      "originalSourceAnimation": "Wait",
+      "originalSourceAnimSpeed": 1,
+      "originalMotionDuration": 1.1333333333333333,
+      "originalStateDuration": 1.1333333333333333,
+      "originalLoop": false,
+      "originalNextState": "ALTERA_MINE_WAIT"
+    }
+  ],
+  "sourceTiming": "fps60 generic gate, exact original nativeDuration/sourceAnimSpeed; no model/state clock mutation",
+  "oneFrameMineLoopEquivalence": "Original six constant SRT tracks: WAIT/READY loop and EXPLODE one-wait share identical body geometry. Source three loop flags retained in stateDisplayBindingsOnly."
+}

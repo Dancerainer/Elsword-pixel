@@ -1,0 +1,4989 @@
+{
+  "id": "cannon-mini-up",
+  "sourceNPC": "NUI_CANNON_MINI_UP",
+  "artVersion": "below-miniup-approved-mini-whole-atlas-source-specific-adapter-v21-r1",
+  "artMethod": "approved-complete-Mini-native-frames-source-specific-clock-and-bounded-recoil-display-adapter",
+  "logicalScale": 1,
+  "standingHeight": 42,
+  "sourceGeometryIncludesNpcScale": true,
+  "sourceNpcScaleAlreadyBaked": 1,
+  "expectedModelVisualScale": 1,
+  "atlas": {
+    "image": "atlas.png",
+    "frameWidth": 66,
+    "frameHeight": 46,
+    "groundAnchor": [
+      33,
+      44
+    ]
+  },
+  "requiredTextureFilter": "Point",
+  "paintedPoseCount": 0,
+  "newDrawings": 0,
+  "sourcePointReferencesCountedAsNewDrawings": 0,
+  "sourceSamplesCompared": 12,
+  "exactRgbaAndRootSamples": 10,
+  "boundedApproximateRecoilSamples": 2,
+  "clips": [
+    {
+      "id": "attack",
+      "fps": 60,
+      "durationSeconds": 1.9,
+      "loop": false,
+      "sourceAnimation": "Attack",
+      "sourceAnimSpeed": 1,
+      "sourceStateAliases": [
+        "CANNON_MINI_UP_ATTACK_1",
+        "CANNON_MINI_UP_ATTACK_2",
+        "CANNON_MINI_UP_ATTACK_3"
+      ],
+      "sourceStateExpiries": [
+        {
+          "id": "CANNON_MINI_UP_ATTACK_1",
+          "seconds": 1.9,
+          "loop": false
+        },
+        {
+          "id": "CANNON_MINI_UP_ATTACK_2",
+          "seconds": 1.9,
+          "loop": false
+        },
+        {
+          "id": "CANNON_MINI_UP_ATTACK_3",
+          "seconds": 1.9,
+          "loop": false
+        }
+      ],
+      "frames": [
+        {
+          "rect": [
+            66,
+            92,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-013"
+        },
+        {
+          "rect": [
+            66,
+            92,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-013"
+        },
+        {
+          "rect": [
+            66,
+            92,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-013"
+        },
+        {
+          "rect": [
+            66,
+            92,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-013"
+        },
+        {
+          "rect": [
+            66,
+            92,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-013"
+        },
+        {
+          "rect": [
+            66,
+            92,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-013"
+        },
+        {
+          "rect": [
+            66,
+            92,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-013"
+        },
+        {
+          "rect": [
+            66,
+            92,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-013"
+        },
+        {
+          "rect": [
+            66,
+            92,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-013"
+        },
+        {
+          "rect": [
+            66,
+            92,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-013"
+        },
+        {
+          "rect": [
+            66,
+            92,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-013"
+        },
+        {
+          "rect": [
+            66,
+            92,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-013"
+        },
+        {
+          "rect": [
+            66,
+            92,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-013"
+        },
+        {
+          "rect": [
+            66,
+            92,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-013"
+        },
+        {
+          "rect": [
+            66,
+            92,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-013"
+        },
+        {
+          "rect": [
+            66,
+            92,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-013"
+        },
+        {
+          "rect": [
+            66,
+            92,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-013"
+        },
+        {
+          "rect": [
+            66,
+            92,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-013"
+        },
+        {
+          "rect": [
+            66,
+            92,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-013"
+        },
+        {
+          "rect": [
+            198,
+            92,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-015"
+        },
+        {
+          "rect": [
+            198,
+            92,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-015"
+        },
+        {
+          "rect": [
+            198,
+            92,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-015"
+        },
+        {
+          "rect": [
+            198,
+            92,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-015"
+        },
+        {
+          "rect": [
+            198,
+            92,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-015"
+        },
+        {
+          "rect": [
+            198,
+            92,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-015"
+        },
+        {
+          "rect": [
+            198,
+            92,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-015"
+        },
+        {
+          "rect": [
+            198,
+            92,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-015"
+        },
+        {
+          "rect": [
+            198,
+            92,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-015"
+        },
+        {
+          "rect": [
+            198,
+            92,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-015"
+        },
+        {
+          "rect": [
+            198,
+            92,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-015"
+        },
+        {
+          "rect": [
+            198,
+            92,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-015"
+        },
+        {
+          "rect": [
+            198,
+            92,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-015"
+        },
+        {
+          "rect": [
+            198,
+            92,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-015"
+        },
+        {
+          "rect": [
+            198,
+            92,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-015"
+        },
+        {
+          "rect": [
+            198,
+            92,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-015"
+        },
+        {
+          "rect": [
+            198,
+            92,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-015"
+        },
+        {
+          "rect": [
+            198,
+            92,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-015"
+        },
+        {
+          "rect": [
+            198,
+            92,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-015"
+        },
+        {
+          "rect": [
+            198,
+            92,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-015"
+        },
+        {
+          "rect": [
+            198,
+            92,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-015"
+        },
+        {
+          "rect": [
+            198,
+            92,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-015"
+        },
+        {
+          "rect": [
+            198,
+            92,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-015"
+        },
+        {
+          "rect": [
+            198,
+            92,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-015"
+        },
+        {
+          "rect": [
+            198,
+            92,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-015"
+        },
+        {
+          "rect": [
+            198,
+            92,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-015"
+        },
+        {
+          "rect": [
+            198,
+            92,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-015"
+        },
+        {
+          "rect": [
+            198,
+            92,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-015"
+        },
+        {
+          "rect": [
+            198,
+            92,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-015"
+        },
+        {
+          "rect": [
+            198,
+            92,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-015"
+        },
+        {
+          "rect": [
+            198,
+            92,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-015"
+        },
+        {
+          "rect": [
+            198,
+            92,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-015"
+        },
+        {
+          "rect": [
+            198,
+            92,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-015"
+        },
+        {
+          "rect": [
+            198,
+            92,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-015"
+        },
+        {
+          "rect": [
+            198,
+            92,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-015"
+        },
+        {
+          "rect": [
+            198,
+            92,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-015"
+        },
+        {
+          "rect": [
+            198,
+            92,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-015"
+        },
+        {
+          "rect": [
+            198,
+            92,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-015"
+        },
+        {
+          "rect": [
+            198,
+            92,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-015"
+        },
+        {
+          "rect": [
+            198,
+            92,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-015"
+        },
+        {
+          "rect": [
+            198,
+            92,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-015"
+        },
+        {
+          "rect": [
+            198,
+            92,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-015"
+        },
+        {
+          "rect": [
+            198,
+            92,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-015"
+        },
+        {
+          "rect": [
+            198,
+            92,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-015"
+        },
+        {
+          "rect": [
+            198,
+            92,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-015"
+        },
+        {
+          "rect": [
+            198,
+            92,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-015"
+        },
+        {
+          "rect": [
+            198,
+            92,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-015"
+        },
+        {
+          "rect": [
+            198,
+            92,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-015"
+        },
+        {
+          "rect": [
+            198,
+            92,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-015"
+        },
+        {
+          "rect": [
+            198,
+            92,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-015"
+        },
+        {
+          "rect": [
+            198,
+            92,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-015"
+        },
+        {
+          "rect": [
+            198,
+            92,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-015"
+        },
+        {
+          "rect": [
+            198,
+            92,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-015"
+        },
+        {
+          "rect": [
+            198,
+            92,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-015"
+        },
+        {
+          "rect": [
+            198,
+            92,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-015"
+        },
+        {
+          "rect": [
+            198,
+            92,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-015"
+        },
+        {
+          "rect": [
+            198,
+            92,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-015"
+        },
+        {
+          "rect": [
+            198,
+            92,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-015"
+        },
+        {
+          "rect": [
+            198,
+            92,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-015"
+        },
+        {
+          "rect": [
+            198,
+            92,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-015"
+        },
+        {
+          "rect": [
+            198,
+            92,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-015"
+        },
+        {
+          "rect": [
+            198,
+            92,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-015"
+        },
+        {
+          "rect": [
+            198,
+            92,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-015"
+        },
+        {
+          "rect": [
+            198,
+            92,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-015"
+        },
+        {
+          "rect": [
+            198,
+            92,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-015"
+        },
+        {
+          "rect": [
+            198,
+            92,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-015"
+        },
+        {
+          "rect": [
+            198,
+            92,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-015"
+        },
+        {
+          "rect": [
+            198,
+            92,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-015"
+        },
+        {
+          "rect": [
+            198,
+            92,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-015"
+        },
+        {
+          "rect": [
+            198,
+            92,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-015"
+        },
+        {
+          "rect": [
+            198,
+            92,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-015"
+        },
+        {
+          "rect": [
+            198,
+            92,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-015"
+        },
+        {
+          "rect": [
+            198,
+            92,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-015"
+        },
+        {
+          "rect": [
+            198,
+            92,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-015"
+        },
+        {
+          "rect": [
+            198,
+            92,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-015"
+        },
+        {
+          "rect": [
+            198,
+            92,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-015"
+        },
+        {
+          "rect": [
+            66,
+            92,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-013"
+        },
+        {
+          "rect": [
+            66,
+            92,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-013"
+        },
+        {
+          "rect": [
+            66,
+            92,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-013"
+        },
+        {
+          "rect": [
+            66,
+            92,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-013"
+        },
+        {
+          "rect": [
+            66,
+            92,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-013"
+        },
+        {
+          "rect": [
+            66,
+            92,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-013"
+        },
+        {
+          "rect": [
+            66,
+            92,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-013"
+        },
+        {
+          "rect": [
+            66,
+            92,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-013"
+        },
+        {
+          "rect": [
+            66,
+            92,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-013"
+        },
+        {
+          "rect": [
+            66,
+            92,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-013"
+        },
+        {
+          "rect": [
+            66,
+            92,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-013"
+        },
+        {
+          "rect": [
+            66,
+            92,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-013"
+        },
+        {
+          "rect": [
+            66,
+            92,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-013"
+        },
+        {
+          "rect": [
+            66,
+            92,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-013"
+        },
+        {
+          "rect": [
+            66,
+            92,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-013"
+        },
+        {
+          "rect": [
+            66,
+            92,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-013"
+        },
+        {
+          "rect": [
+            66,
+            92,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-013"
+        },
+        {
+          "rect": [
+            66,
+            92,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-013"
+        },
+        {
+          "rect": [
+            66,
+            92,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-013"
+        }
+      ]
+    },
+    {
+      "id": "idle",
+      "fps": 60,
+      "durationSeconds": 1.0,
+      "loop": true,
+      "sourceAnimation": "Wait",
+      "sourceAnimSpeed": 1,
+      "sourceStateAliases": [
+        "CANNON_MINI_UP_WAIT",
+        "CANNON_MINI_UP_DAMAGE_SMALL",
+        "CANNON_MINI_UP_DYING_LAND_FRONT"
+      ],
+      "sourceStateExpiries": [
+        {
+          "id": "CANNON_MINI_UP_WAIT",
+          "seconds": 1.0,
+          "loop": true
+        },
+        {
+          "id": "CANNON_MINI_UP_DAMAGE_SMALL",
+          "seconds": 1.0,
+          "loop": false
+        },
+        {
+          "id": "CANNON_MINI_UP_DYING_LAND_FRONT",
+          "seconds": 1.0,
+          "loop": false
+        }
+      ],
+      "frames": [
+        {
+          "rect": [
+            0,
+            0,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-000"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-000"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-000"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-000"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-000"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-000"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-000"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-000"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-000"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-000"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-000"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-000"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-000"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-000"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-000"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-000"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-000"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-000"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-000"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-000"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-000"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-000"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-000"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-000"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-000"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-000"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-000"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-000"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-000"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-000"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-000"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-000"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-000"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-000"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-000"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-000"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-000"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-000"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-000"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-000"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-000"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-000"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-000"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-000"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-000"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-000"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-000"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-000"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-000"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-000"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-000"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-000"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-000"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-000"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-000"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-000"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-000"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-000"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-000"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-000"
+        }
+      ]
+    },
+    {
+      "id": "start",
+      "fps": 60,
+      "durationSeconds": 3.3333333333333335,
+      "loop": false,
+      "sourceAnimation": "WaitStart",
+      "sourceAnimSpeed": 1,
+      "sourceStateAliases": [
+        "CANNON_MINI_UP_START"
+      ],
+      "sourceStateExpiries": [
+        {
+          "id": "CANNON_MINI_UP_START",
+          "seconds": 3.3333333333333335,
+          "loop": false
+        }
+      ],
+      "frames": [
+        {
+          "rect": [
+            66,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-025"
+        },
+        {
+          "rect": [
+            66,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-025"
+        },
+        {
+          "rect": [
+            66,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-025"
+        },
+        {
+          "rect": [
+            66,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-025"
+        },
+        {
+          "rect": [
+            66,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-025"
+        },
+        {
+          "rect": [
+            66,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-025"
+        },
+        {
+          "rect": [
+            66,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-025"
+        },
+        {
+          "rect": [
+            66,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-025"
+        },
+        {
+          "rect": [
+            66,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-025"
+        },
+        {
+          "rect": [
+            66,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-025"
+        },
+        {
+          "rect": [
+            66,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-025"
+        },
+        {
+          "rect": [
+            66,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-025"
+        },
+        {
+          "rect": [
+            66,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-025"
+        },
+        {
+          "rect": [
+            66,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-025"
+        },
+        {
+          "rect": [
+            66,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-025"
+        },
+        {
+          "rect": [
+            66,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-025"
+        },
+        {
+          "rect": [
+            66,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-025"
+        },
+        {
+          "rect": [
+            66,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-025"
+        },
+        {
+          "rect": [
+            66,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-025"
+        },
+        {
+          "rect": [
+            66,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-025"
+        },
+        {
+          "rect": [
+            66,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-025"
+        },
+        {
+          "rect": [
+            66,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-025"
+        },
+        {
+          "rect": [
+            66,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-025"
+        },
+        {
+          "rect": [
+            66,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-025"
+        },
+        {
+          "rect": [
+            66,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-025"
+        },
+        {
+          "rect": [
+            66,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-025"
+        },
+        {
+          "rect": [
+            66,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-025"
+        },
+        {
+          "rect": [
+            66,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-025"
+        },
+        {
+          "rect": [
+            66,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-025"
+        },
+        {
+          "rect": [
+            66,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-025"
+        },
+        {
+          "rect": [
+            66,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-025"
+        },
+        {
+          "rect": [
+            66,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-025"
+        },
+        {
+          "rect": [
+            66,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-025"
+        },
+        {
+          "rect": [
+            66,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-025"
+        },
+        {
+          "rect": [
+            66,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-025"
+        },
+        {
+          "rect": [
+            66,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-025"
+        },
+        {
+          "rect": [
+            66,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-025"
+        },
+        {
+          "rect": [
+            66,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-025"
+        },
+        {
+          "rect": [
+            66,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-025"
+        },
+        {
+          "rect": [
+            66,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-025"
+        },
+        {
+          "rect": [
+            66,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-025"
+        },
+        {
+          "rect": [
+            66,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-025"
+        },
+        {
+          "rect": [
+            66,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-025"
+        },
+        {
+          "rect": [
+            66,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-025"
+        },
+        {
+          "rect": [
+            66,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-025"
+        },
+        {
+          "rect": [
+            66,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-025"
+        },
+        {
+          "rect": [
+            66,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-025"
+        },
+        {
+          "rect": [
+            66,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-025"
+        },
+        {
+          "rect": [
+            66,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-025"
+        },
+        {
+          "rect": [
+            66,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-025"
+        },
+        {
+          "rect": [
+            66,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-025"
+        },
+        {
+          "rect": [
+            66,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-025"
+        },
+        {
+          "rect": [
+            66,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-025"
+        },
+        {
+          "rect": [
+            66,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-025"
+        },
+        {
+          "rect": [
+            66,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-025"
+        },
+        {
+          "rect": [
+            66,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-025"
+        },
+        {
+          "rect": [
+            66,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-025"
+        },
+        {
+          "rect": [
+            66,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-025"
+        },
+        {
+          "rect": [
+            66,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-025"
+        },
+        {
+          "rect": [
+            66,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-025"
+        },
+        {
+          "rect": [
+            66,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-025"
+        },
+        {
+          "rect": [
+            66,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-025"
+        },
+        {
+          "rect": [
+            66,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-025"
+        },
+        {
+          "rect": [
+            66,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-025"
+        },
+        {
+          "rect": [
+            66,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-025"
+        },
+        {
+          "rect": [
+            66,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-025"
+        },
+        {
+          "rect": [
+            132,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-026"
+        },
+        {
+          "rect": [
+            132,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-026"
+        },
+        {
+          "rect": [
+            132,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-026"
+        },
+        {
+          "rect": [
+            132,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-026"
+        },
+        {
+          "rect": [
+            132,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-026"
+        },
+        {
+          "rect": [
+            132,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-026"
+        },
+        {
+          "rect": [
+            132,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-026"
+        },
+        {
+          "rect": [
+            132,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-026"
+        },
+        {
+          "rect": [
+            132,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-026"
+        },
+        {
+          "rect": [
+            132,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-026"
+        },
+        {
+          "rect": [
+            132,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-026"
+        },
+        {
+          "rect": [
+            132,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-026"
+        },
+        {
+          "rect": [
+            132,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-026"
+        },
+        {
+          "rect": [
+            132,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-026"
+        },
+        {
+          "rect": [
+            132,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-026"
+        },
+        {
+          "rect": [
+            132,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-026"
+        },
+        {
+          "rect": [
+            132,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-026"
+        },
+        {
+          "rect": [
+            132,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-026"
+        },
+        {
+          "rect": [
+            132,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-026"
+        },
+        {
+          "rect": [
+            132,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-026"
+        },
+        {
+          "rect": [
+            132,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-026"
+        },
+        {
+          "rect": [
+            132,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-026"
+        },
+        {
+          "rect": [
+            132,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-026"
+        },
+        {
+          "rect": [
+            132,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-026"
+        },
+        {
+          "rect": [
+            132,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-026"
+        },
+        {
+          "rect": [
+            132,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-026"
+        },
+        {
+          "rect": [
+            132,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-026"
+        },
+        {
+          "rect": [
+            132,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-026"
+        },
+        {
+          "rect": [
+            132,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-026"
+        },
+        {
+          "rect": [
+            132,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-026"
+        },
+        {
+          "rect": [
+            132,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-026"
+        },
+        {
+          "rect": [
+            132,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-026"
+        },
+        {
+          "rect": [
+            132,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-026"
+        },
+        {
+          "rect": [
+            132,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-026"
+        },
+        {
+          "rect": [
+            132,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-026"
+        },
+        {
+          "rect": [
+            132,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-026"
+        },
+        {
+          "rect": [
+            132,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-026"
+        },
+        {
+          "rect": [
+            132,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-026"
+        },
+        {
+          "rect": [
+            132,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-026"
+        },
+        {
+          "rect": [
+            132,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-026"
+        },
+        {
+          "rect": [
+            132,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-026"
+        },
+        {
+          "rect": [
+            132,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-026"
+        },
+        {
+          "rect": [
+            132,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-026"
+        },
+        {
+          "rect": [
+            132,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-026"
+        },
+        {
+          "rect": [
+            132,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-026"
+        },
+        {
+          "rect": [
+            132,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-026"
+        },
+        {
+          "rect": [
+            132,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-026"
+        },
+        {
+          "rect": [
+            132,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-026"
+        },
+        {
+          "rect": [
+            132,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-026"
+        },
+        {
+          "rect": [
+            132,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-026"
+        },
+        {
+          "rect": [
+            132,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-026"
+        },
+        {
+          "rect": [
+            132,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-026"
+        },
+        {
+          "rect": [
+            132,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-026"
+        },
+        {
+          "rect": [
+            132,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-026"
+        },
+        {
+          "rect": [
+            132,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-026"
+        },
+        {
+          "rect": [
+            132,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-026"
+        },
+        {
+          "rect": [
+            132,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-026"
+        },
+        {
+          "rect": [
+            132,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-026"
+        },
+        {
+          "rect": [
+            132,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-026"
+        },
+        {
+          "rect": [
+            132,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-026"
+        },
+        {
+          "rect": [
+            132,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-026"
+        },
+        {
+          "rect": [
+            132,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-026"
+        },
+        {
+          "rect": [
+            132,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-026"
+        },
+        {
+          "rect": [
+            132,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-026"
+        },
+        {
+          "rect": [
+            132,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-026"
+        },
+        {
+          "rect": [
+            132,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-026"
+        },
+        {
+          "rect": [
+            198,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-027"
+        },
+        {
+          "rect": [
+            198,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-027"
+        },
+        {
+          "rect": [
+            198,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-027"
+        },
+        {
+          "rect": [
+            198,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-027"
+        },
+        {
+          "rect": [
+            198,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-027"
+        },
+        {
+          "rect": [
+            198,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-027"
+        },
+        {
+          "rect": [
+            198,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-027"
+        },
+        {
+          "rect": [
+            198,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-027"
+        },
+        {
+          "rect": [
+            198,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-027"
+        },
+        {
+          "rect": [
+            198,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-027"
+        },
+        {
+          "rect": [
+            198,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-027"
+        },
+        {
+          "rect": [
+            198,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-027"
+        },
+        {
+          "rect": [
+            198,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-027"
+        },
+        {
+          "rect": [
+            198,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-027"
+        },
+        {
+          "rect": [
+            198,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-027"
+        },
+        {
+          "rect": [
+            198,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-027"
+        },
+        {
+          "rect": [
+            198,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-027"
+        },
+        {
+          "rect": [
+            198,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-027"
+        },
+        {
+          "rect": [
+            198,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-027"
+        },
+        {
+          "rect": [
+            198,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-027"
+        },
+        {
+          "rect": [
+            198,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-027"
+        },
+        {
+          "rect": [
+            198,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-027"
+        },
+        {
+          "rect": [
+            198,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-027"
+        },
+        {
+          "rect": [
+            198,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-027"
+        },
+        {
+          "rect": [
+            198,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-027"
+        },
+        {
+          "rect": [
+            198,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-027"
+        },
+        {
+          "rect": [
+            198,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-027"
+        },
+        {
+          "rect": [
+            198,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-027"
+        },
+        {
+          "rect": [
+            198,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-027"
+        },
+        {
+          "rect": [
+            198,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-027"
+        },
+        {
+          "rect": [
+            198,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-027"
+        },
+        {
+          "rect": [
+            198,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-027"
+        },
+        {
+          "rect": [
+            198,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-027"
+        },
+        {
+          "rect": [
+            198,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-027"
+        },
+        {
+          "rect": [
+            198,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-027"
+        },
+        {
+          "rect": [
+            198,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-027"
+        },
+        {
+          "rect": [
+            198,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-027"
+        },
+        {
+          "rect": [
+            198,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-027"
+        },
+        {
+          "rect": [
+            198,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-027"
+        },
+        {
+          "rect": [
+            198,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-027"
+        },
+        {
+          "rect": [
+            198,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-027"
+        },
+        {
+          "rect": [
+            198,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-027"
+        },
+        {
+          "rect": [
+            198,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-027"
+        },
+        {
+          "rect": [
+            198,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-027"
+        },
+        {
+          "rect": [
+            198,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-027"
+        },
+        {
+          "rect": [
+            198,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-027"
+        },
+        {
+          "rect": [
+            198,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-027"
+        },
+        {
+          "rect": [
+            198,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-027"
+        },
+        {
+          "rect": [
+            198,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-027"
+        },
+        {
+          "rect": [
+            198,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-027"
+        },
+        {
+          "rect": [
+            198,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-027"
+        },
+        {
+          "rect": [
+            198,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-027"
+        },
+        {
+          "rect": [
+            198,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-027"
+        },
+        {
+          "rect": [
+            198,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-027"
+        },
+        {
+          "rect": [
+            198,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-027"
+        },
+        {
+          "rect": [
+            198,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-027"
+        },
+        {
+          "rect": [
+            198,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-027"
+        },
+        {
+          "rect": [
+            198,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-027"
+        },
+        {
+          "rect": [
+            198,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-027"
+        },
+        {
+          "rect": [
+            198,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-027"
+        },
+        {
+          "rect": [
+            198,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-027"
+        },
+        {
+          "rect": [
+            198,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-027"
+        },
+        {
+          "rect": [
+            198,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-027"
+        },
+        {
+          "rect": [
+            198,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-027"
+        },
+        {
+          "rect": [
+            198,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-027"
+        },
+        {
+          "rect": [
+            198,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-027"
+        },
+        {
+          "rect": [
+            198,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-027"
+        },
+        {
+          "rect": [
+            198,
+            184,
+            66,
+            46
+          ],
+          "anchor": [
+            33,
+            44
+          ],
+          "sourceSampleKey": "pose-027"
+        }
+      ]
+    }
+  ],
+  "animationLibraryApproved": false,
+  "animationLibraryComplete": true,
+  "sourceMechanismsComplete": false,
+  "runtimeAdmitted": false,
+  "sourceStateAnimationOverrides": {},
+  "stateOverrideConsumerRequired": false,
+  "boundaries": [
+    "Only an already independently accepted complete Mini atlas is reused byte-for-byte. This target source identity gets its own7states and native clocks.",
+    "10/12 source samples exact RGBA+root;2Attack recoil samples are explicit nearest approved whole-frame display approximations, not exact matches.",
+    "MiniUp Attack1.9 is not Mini Ready1.8 or Fire1.366667; no parent attack clip clock copied.",
+    "Wait one-whole-frame loop/hold is visually identical; original nonloop DAMAGE/DYING state fields remain unchanged and explicitly stored.",
+    "No raw motion-file equality, native continuous animation parity, newly painted source samples, model/HP/birth/callback/SHOW edits claimed."
+  ],
+  "approvedWholeRastersUsed": 6
+}

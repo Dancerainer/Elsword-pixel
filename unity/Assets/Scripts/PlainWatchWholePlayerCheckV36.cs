@@ -26,10 +26,7 @@ namespace ElswordPixel {
         SpriteRenderer carrier;
         SourcePhaseWholeLookupV21 lookup;
         IDictionary sprites;
-#if UNITY_EDITOR
         [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)]
-#endif
-        
         static void Attach(){
             var args=Environment.GetCommandLineArgs();if(Array.IndexOf(args,Flag)<0)return;
             try{

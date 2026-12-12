@@ -112,6 +112,8 @@ namespace ElswordPixel {
         }
         void BeginEncounter(int index) {
             lastFooting=null;
+            if (index != currentEncounter && coreHardAlarmRuntimeR1417.Count != 0)
+                ClearCoreHardAlarmTrapsR1417(false);
             BeginCoreStopIntroEncounterV21();
             ResetBossCompletionV57();
             ResetGateTransitionDelay();

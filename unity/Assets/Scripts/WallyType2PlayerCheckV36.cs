@@ -20,10 +20,7 @@ namespace ElswordPixel {
         bool Active=>Core?scene.CoreHardProductSessionActiveR1147:scene.FactoryProductSessionActiveR1179;
         Camera Camera=>Field(scene,"worldCamera")as Camera;
         static void NeedHere(bool ok,string why){if(!ok)throw new InvalidOperationException("Wally Type2 Player: "+why);}
-#if UNITY_EDITOR
-        [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)]
-#endif
-        static void Attach(){
+        [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)] static void Attach(){
             var args=Environment.GetCommandLineArgs();int f=Array.IndexOf(args,Flag);if(f<0)return;
             try{
                 int o=Array.IndexOf(args,Out);NeedHere(f+1<args.Length&&o>=0&&o+1<args.Length,"Original route and output");

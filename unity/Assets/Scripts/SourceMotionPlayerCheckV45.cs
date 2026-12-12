@@ -79,10 +79,7 @@ namespace ElswordPixel {
             public double realtime,proofReadbackSeconds;
         }
         readonly Report report=new Report();string dest,kind,route,region="bethma",controlClip,controlMotion;bool elder,privateRoute,coreRoute;DemoScene scene;GameModel game;Enemy actor;SpriteRenderer view;
-#if UNITY_EDITOR
         [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)]
-#endif
-        
         static void Attach(){
             var args=Environment.GetCommandLineArgs();int f=Array.IndexOf(args,"--source-motion-v45");
             if(f<0)return;

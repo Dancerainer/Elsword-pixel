@@ -28,7 +28,6 @@ namespace ElswordPixel {
   static void BattleProductNeedR1325(bool valid,string why){if(!valid)throw new InvalidOperationException("Battle ordinary product: "+why);}
   void ClearBattleProductInputR1325(){touches.Clear();pending=new Input{skill=-1};ResetBattleGesture();if(battleProductModelR1325!=null)battleProductModelR1325.ClearBufferedInput();}
   public void BeginBattleProductR1325(){
-   RequireDevelopmentContent();
    BattleProductNeedR1325(Application.isPlaying&&openMenu=="dungeons"&&game.paused&&!plainProductSessionR1320&&!battleProductSessionR1325&&!battleProductDisposingR1325&&!cargoProductSessionR1288&&!mine2ProductSessionR1233&&!factoryProductSessionR1179&&!coreProductSessionR1147&&!belowPlayerSessionV21&&!belowPlayerLoadingV21&&!runAutomatedPlaythrough&&!calibrationRun&&!rubenReview&&!feedbackReview&&!BossIntroductionActive&&worldCamera&&worldCamera.targetTexture==null,"ordinary idle dungeon menu required");
 #if UNITY_EDITOR
    BattleProductNeedR1325(!forestPreviewActive&&!forestPreviewLoading&&!factoryHostSessionR657&&string.IsNullOrEmpty(unifiedSourceSessionDescriptorV21)&&unifiedSourceLoadSessionV21==null&&unifiedSourceLoaderV21==null,"another Editor source owner is active");
@@ -70,7 +69,7 @@ namespace ElswordPixel {
    ConfigureBattleProductWorldLayerR1325(p);
    // No yield across commit. Complete initial-state consumers are set before the one SetRooms call.
    foreach(var a in clips){AudioClip prior;if(audioClips.TryGetValue(a.Key,out prior)){battleProductPriorSoundsR1325.Add(a.Key,prior);audioClips.Remove(a.Key);}battleProductSoundIdsR1325.Add(a.Key);}RegisterNpcSoundClips(clips);
-   battleProductModelR1325=new GameModel();game=battleProductModelR1325;game.paused=true;game.ConfigureAwakening(1);for(int i=0;i<GameModel.SkillSlotCount;i++)game.EquipSkill(i,battleProductSavedR1325.game.GetEquippedSkill(i).id);ApplyTimings();
+   battleProductModelR1325=new GameModel(battleProductSavedR1325.game.ProfessionId);game=battleProductModelR1325;game.paused=true;game.ConfigureAwakening(1);for(int i=0;i<GameModel.SkillSlotCount;i++)game.EquipSkill(i,battleProductSavedR1325.game.GetEquippedSkill(i).id);ApplyTimings();
    game.SetNpcDefinitions(p.Rules.definitions);game.SetNpcEffectDefinitions(p.Effects);game.SetNpcSoundDefinitions(p.Sounds);game.SetNpcMechanismDefinitions(p.Mechanisms);
    var root=new GameObject("Battle owned original presentation");battleProductOwnedR1325.Add(root);root.transform.SetParent(effectsRoot,false);battleProductViewR1325=new BattleProductViewR1325(this,game,root.transform);battleProductViewR1325.Configure(p,legacy,state,director);
    game.SetRooms(CreateBattleProductRoomsR1325(p));game.ConfigureAlteraDeferredCannonGates(p.Deferred.definitions);

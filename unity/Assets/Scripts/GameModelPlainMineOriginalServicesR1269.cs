@@ -44,14 +44,19 @@ namespace ElswordPixel {
    EnterNpcState(e,next);a.ResetAnimation(id);if(id=="ALTERA_MINE_READY_EXPLODE")a.SetInt(0,0); // Original STATE_START only.
   }
   float PlainMineEventAtR1302(PlainMineServiceActorR1269 a,float threshold,float dt){return elapsed-dt+Math.Max(0,threshold-a.previous);}
-  void PlainMineBeepR1302(Enemy e,float at){RequirePlainMinePresentationR1302().PlayOriginalSound(e,"MineCountDown.ogg",plainMineSourcePositionR1269(e),at);}
+  void PlayPlainMineSoundR1302(Enemy e,string clip,float at){
+   // An armed mine finishes its sequence behind the curtain. Its 2D cue
+   // belongs to the fight containing the mine, even when the rooms share a world.
+   if(e.encounterIndex==EncounterIndex)
+    RequirePlainMinePresentationR1302().PlayOriginalSound(e,clip,plainMineSourcePositionR1269(e),at);
+  }
   void PlainMineDeathStartR1302(Enemy e,PlainMineServiceActorR1269 a){
    if(a.deathCallback||!Grounded(e))return;var consumer=RequirePlainMinePresentationR1302();var position=plainMineSourcePositionR1269(e);var land=position;land.y=plainMineSourceLandYR1269(e);position.y+=100;
    // Original DYING_LAND: nullable Create -> SetLandPosition -> SetDieSeq;
    // the original PlaySound is outside that nullable branch.
    var sequence=consumer.CreateMinor(e,"DieLight",position,-1,-1,3,-1,elapsed);
    if(sequence!=null){sequence.SetLandPosition(land);a.dieSequence=sequence;}a.deathCallback=true;
-   consumer.PlayOriginalSound(e,"DieLight.ogg",plainMineSourcePositionR1269(e),elapsed);
+   PlayPlainMineSoundR1302(e,"DieLight.ogg",elapsed);
   }
   void PlainMineExplosionR1302(Enemy e,float at){
    ValidatePlainMineExplosionR1302();RequirePlainMineSourcePositionR1269(plainMineSourcePositionR1269(e));float sourceLand=plainMineSourceLandYR1269(e);if(!Finite(sourceLand))throw new InvalidOperationException("Original Mine explosion land unavailable");
@@ -81,10 +86,10 @@ namespace ElswordPixel {
    if(wait){if(a.AnimTimer(.8f)){if(a.GetInt(1)<1)a.SetInt(1,a.GetInt(1)+1);else{if(plainMineMajorR1302==null)throw new InvalidOperationException("Original Mine Major consumer not bound");CreatePlainMineOriginalLightR1302(e,PlainMineEventAtR1302(a,.8f,dt));a.SetInt(1,0);}}return true;}
    if(ready){
     if(a.major0!=null){if(plainMineMajorR1302!=null&&a.major0.IsLive){var pos=plainMineSourcePositionR1269(e);pos.y+=100;a.major0.SetPosition(pos);}else a.major0=null;}
-    if(a.AnimEventTimer(.01f)&&a.GetInt(0)==0){var at=PlainMineEventAtR1302(a,.01f,dt);var pos=plainMineSourcePositionR1269(e);pos.y+=100;var consumer=RequirePlainMinePresentationR1302();PlainMineBeepR1302(e,at);var created=consumer.Create(e,"Mine_Countdown",pos,-1,-1,-1,-1,plainMineSourceLandYR1269(e),at);if(created!=null)a.major0=created;}
+    if(a.AnimEventTimer(.01f)&&a.GetInt(0)==0){var at=PlainMineEventAtR1302(a,.01f,dt);var pos=plainMineSourcePositionR1269(e);pos.y+=100;var consumer=RequirePlainMinePresentationR1302();PlayPlainMineSoundR1302(e,"MineCountDown.ogg",at);var created=consumer.Create(e,"Mine_Countdown",pos,-1,-1,-1,-1,plainMineSourceLandYR1269(e),at);if(created!=null)a.major0=created;}
     bool half=a.AnimTimer(.5f),one=a.AnimEventTimer(1);if(half||one){float at=PlainMineEventAtR1302(a,half?.5f:1,dt);if(plainMineMajorR1302!=null)CreatePlainMineOriginalLightR1302(e,at);int count=a.GetInt(0);
-     if(count==0){PlainMineBeepR1302(e,at);if(a.major0!=null&&a.major0.IsLive)a.major0.ChangeTexture("PC_2.dds");a.SetInt(0,1);}
-     else if(count==1){PlainMineBeepR1302(e,at);if(a.major0!=null&&a.major0.IsLive)a.major0.ChangeTexture("PC_1.dds");a.SetInt(0,2);EnterPlainMineStateR1302(e,a,"ALTERA_MINE_EXPLODE");}
+     if(count==0){PlayPlainMineSoundR1302(e,"MineCountDown.ogg",at);if(a.major0!=null&&a.major0.IsLive)a.major0.ChangeTexture("PC_2.dds");a.SetInt(0,1);}
+     else if(count==1){PlayPlainMineSoundR1302(e,"MineCountDown.ogg",at);if(a.major0!=null&&a.major0.IsLive)a.major0.ChangeTexture("PC_1.dds");a.SetInt(0,2);EnterPlainMineStateR1302(e,a,"ALTERA_MINE_EXPLODE");}
      else{a.SetInt(0,3);EnterPlainMineStateR1302(e,a,"ALTERA_MINE_EXPLODE");}
     }return true;
    }

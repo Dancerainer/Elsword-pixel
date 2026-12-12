@@ -134,6 +134,21 @@ namespace ElswordPixel
             var instance=new RegionSpellInstance{id=id,spell=def,owner=e,facing=e.facing,baseX=x,baseY=y,x=x,y=y};
             instance.vx=def.vx+(def.vxSpread>0?SkillRandom()*def.vxSpread:0);
             instance.vy=def.vy+(def.vySpread>0?SkillRandom()*def.vySpread:0);
+            if((id=="SHADOW_DEFENDER_SPEAR"||id=="SHADOW_FORT_DEFENDER_SPEAR")&&def.gy<0){
+                // The fixed horizontal speed carries the spear beyond the
+                // defender's entire stopping range. Aim once at release and
+                // preserve its fall, speed limit and the chance to dodge.
+                var target=RegionTarget(e);
+                if(target!=null){
+                    float dx=(target.x-x)*instance.facing;
+                    float dy=target.y+PlayerHurtboxHeight*.5f-y;
+                    float discriminant=instance.vy*instance.vy+2*def.gy*dy;
+                    if(dx>0&&discriminant>=0){
+                        float time=(instance.vy+(float)Math.Sqrt(discriminant))/-def.gy;
+                        if(time>0)instance.vx=Math.Min(instance.vx,dx/time);
+                    }
+                }
+            }
             regionSpells.Add(instance);
             return instance;
         }
@@ -195,10 +210,10 @@ namespace ElswordPixel
                 foreach(var f in d.frames) {if(Math.Abs(f.time-phase)>Math.Abs(frame.time-phase))break;frame=f;}
                 if(frame.spheres==null||!PeitaSphereHit(frame.spheres,s.x,s.y,s.facing,0,box))continue;
                 int baseAttack=s.owner.regionActor.spec.boss?48:21;
-                HitReaction react=d.reaction=="RT_DOWN"||d.reaction=="RT_FLY"?HitReaction.Knockdown:
-                    d.launch>0?HitReaction.Launch:HitReaction.Hurt;
+                HitReaction react=RegionReaction(d.reaction,d.launch);
                 int dmg=Math.Max(1,(int)Math.Round(d.power*baseAttack));
-                int dealt=d.noDamage?(victim.invincible<=0?1:0):victim==player?ApplyEnemyAttackToPlayer(dmg,s.x,react,d.launch):
+                bool contactOnly=d.noDamage||d.reaction=="RT_NO_DAMAGE";
+                int dealt=contactOnly?(victim.invincible<=0?1:0):victim==player?ApplyEnemyAttackToPlayer(dmg,s.x,react,d.launch):
                     ApplyHit(victim,dmg,react,s.x,d.launch,false);
                 if(dealt<=0)continue;
                 RegionSpellContactArt?.Invoke(s.id,victim.x,victim.y+22,s.facing,(victim as Enemy)?.nativeDepth ?? 0);
@@ -212,7 +227,15 @@ namespace ElswordPixel
             foreach(var pair in regionStatuses) {
                 var s=pair.Value;
                 if(elapsed>=s.nextTick&&s.nextTick<=s.until){
-                    if(s.hp!=0)ApplyCombatHealth(player,Clamp(player.hp+s.hp,0,player.maxHp));
+                    if(s.hp!=0&&player.hp>0){
+                        float before=player.hp;
+                        ApplyCombatHealth(player,Clamp(before+s.hp,0,player.maxHp));
+                        if(player.hp<before)SpawnResourceDamage(player,before-player.hp);
+                        if(player.hp<=0){
+                            player.state=CombatState.Dead;player.clip="death";player.clock=player.stun=0;
+                            CancelAction(true);
+                        }
+                    }
                     if(s.mp!=0)mana=Clamp(mana+s.mp,0,MaxMana);
                     s.nextTick+=1;
                 }

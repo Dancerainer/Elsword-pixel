@@ -9,7 +9,7 @@ namespace ElswordPixel {
         Vector2 previousPlayer;float previousClock;string previousClip;int previousRoom=-1,previousCargoProjectionChartSerialR1479;
         readonly Dictionary<Enemy,Vector2> previousEnemies=new Dictionary<Enemy,Vector2>();
         SpriteRenderer sceneDim;Material armoredMaterial;MaterialPropertyBlock armorProperties;
-        int presentationCastSerial;float castBannerTime,lastPresentationTime=-1;bool wasAwakeningCasting;
+        int presentationCastSerial;string presentationCastSkill;float castBannerTime,lastPresentationTime=-1;bool wasAwakeningCasting;
         bool showPerformance;float lastCaptureRealtime=-100,performanceStart;readonly List<float> frameTimes=new List<float>(16384);
         readonly float[] mixedAudioSamples=new float[512];int audioMixedFrames;float audioMixPeak;
         public float PresentationDimAlpha {get{return sceneDim&&sceneDim.enabled?sceneDim.color.a:0;}}
@@ -25,8 +25,10 @@ namespace ElswordPixel {
 
         // The walk cycle uses a planted toe path (build_hero_walk.mjs); the other
         // clips already carry ankle positions in actor-local coordinates.
-        static Vector2 FootSeparation(AnimationData clip,int frame){
-            if(clip.id=="walk"){
+        Vector2 FootSeparation(AnimationData clip,int frame){
+            // Only LK uses the custom planted-toe walk. BM's Raven motion has
+            // its own gait: match its painted feet when changing walk/run.
+            if(clip.id=="walk"&&!game.IsBladeMaster){
                 float phase=frame/(float)clip.frames.Length+.12f;
                 return WalkToe(phase)-WalkToe(phase+.5f);
             }
@@ -54,6 +56,13 @@ namespace ElswordPixel {
                     }
                 }
                 frame=(frame+gaitStartFrame)%count;
+            }else if(clip.id=="hurt"&&game.player.state==CombatState.Hurt){
+                // Blend the full recoil back to guard before hit stun ends.
+                // LK's source flinch has a single severe pitch spike at frame 2.
+                float duration=Mathf.Max(1f/60,game.player.clock+game.player.stun);
+                float t=Mathf.Clamp01(clock/duration);
+                frame=Mathf.RoundToInt((count-1)*t);
+                if(!game.IsBladeMaster&&frame>0&&frame<4)frame=frame<3?1:4;
             }else if(clip.id=="jump-rise"||clip.id=="jump-fall"||clip.id=="dash-jump"){
                 float vy=previousRoom==game.room&&previousClip==clip.id?Mathf.Lerp(previousHeroVy,game.player.vy,RenderAlpha):game.player.vy;
                 float phase=clip.id=="dash-jump"?Mathf.InverseLerp(644,-560,vy):
@@ -91,14 +100,11 @@ namespace ElswordPixel {
         void RefreshAwakeningHudStyle(){
             if(images.TryGetValue("Awakening Gauge Track",out var track))track.color=C(0x48242b,.72f);
             if(images.TryGetValue("Awakening Gauge",out var gauge))gauge.color=C(0xff4e61,.72f);
-            if(images.TryGetValue("Awakened Buff Panel",out var panel))panel.color=C(0x42252c,.9f);
-            if(images.TryGetValue("Awakened Buff Icon",out var icon))icon.color=C(0xff5263);
-            if(labels.TryGetValue("Awakened Buff",out var buff))buff.color=C(0xffa0a5);
             if(images.TryGetValue("Awakening Button",out var button)){
-                button.color=C(0x8f2938,.75f);button.rectTransform.anchoredPosition=new Vector2(22,390);button.rectTransform.sizeDelta=new Vector2(48,21);
+                button.color=C(0x8f2938,.75f);PlaceMenuItem(button.transform,new Rect(116,427,44,18));
             }
             if(labels.TryGetValue("Awakening Button Text",out var caption)){
-                caption.color=C(0xffd4d6);caption.fontSize=9;caption.rectTransform.sizeDelta=new Vector2(48,21);
+                caption.color=C(0xffd4d6);caption.fontSize=9;caption.text="CTRL";
             }
         }
         void EnsurePresentation(){
@@ -110,18 +116,7 @@ namespace ElswordPixel {
         readonly List<SpriteRenderer> armorBreakIcons=new List<SpriteRenderer>();
 
         void RenderArmorBreakIcon(int index,Enemy actor,SkillDebuff debuff){
-            var label=enemyDebuffViews[index];
-            var icon=armorBreakIcons[index];
-            bool visible=actor.active&&!actor.dormant&&actor.hp>0&&debuff!=null&&debuff.armorBreak>0&&!string.IsNullOrEmpty(label.text);
-            if(visible){
-                if(!icon){
-                    icon=WorldSprite("Armor Break",label.transform,Picture("Pixel/ui/armor-break-debuff"),51,Vector3.zero);
-                    icon.transform.localScale=Vector3.one*.72f;
-                    armorBreakIcons[index]=icon;
-                }
-                label.text="";
-            }
-            if(icon&&icon.gameObject.activeSelf!=visible)icon.gameObject.SetActive(visible);
+            RenderEnemyStatusIcons(index,actor,debuff);
         }
         void SetArmorOutline(SpriteRenderer renderer,bool active,Fighter fighter=null,bool burning=false){
             if(!renderer||!armoredMaterial)return;if(renderer.sharedMaterial!=armoredMaterial)renderer.sharedMaterial=armoredMaterial;
@@ -134,9 +129,9 @@ namespace ElswordPixel {
             armorProperties.SetFloat("_HitFlash",pulse>.45f?.65f:pulse/.45f*.65f);renderer.SetPropertyBlock(armorProperties);
         }
         void RenderCombatPresentation(){
-            EnsurePresentation();if(game.elapsed<lastPresentationTime){presentationCastSerial=0;castBannerTime=0;wasAwakeningCasting=false;}
+            EnsurePresentation();if(game.elapsed<lastPresentationTime){presentationCastSerial=0;presentationCastSkill=null;castBannerTime=0;wasAwakeningCasting=false;}
             lastPresentationTime=game.elapsed;
-            if(game.SkillCastSerial!=presentationCastSerial){presentationCastSerial=game.SkillCastSerial;castBannerTime=.65f;foreach(var skill in game.Skills)if(skill.id==game.LastCastSkillId){TextValue("Cast Name",skill.name);if(images.TryGetValue("Cast Icon",out var icon)){icon.sprite=SkillIcon(skill.id);icon.color=Color.white;}}}
+            if(game.SkillCastSerial!=presentationCastSerial||game.SkillCastSerial>0&&game.LastCastSkillId!=presentationCastSkill){presentationCastSerial=game.SkillCastSerial;presentationCastSkill=game.LastCastSkillId;castBannerTime=game.SkillCastSerial>0?.65f:0;foreach(var skill in game.Skills)if(skill.id==game.LastCastSkillId){TextValue("Cast Name",skill.name);if(images.TryGetValue("Cast Icon",out var icon)){icon.sprite=SkillIcon(skill.id);icon.color=Color.white;}}}
             if(game.AwakeningCasting&&!wasAwakeningCasting){castBannerTime=1.1f;TextValue("Cast Name","AWAKENING");if(images.TryGetValue("Cast Icon",out var icon)){icon.sprite=images["Awakening Orb 0"].sprite;icon.color=C(0xff5263);}}
             wasAwakeningCasting=game.AwakeningCasting;if(!game.paused)castBannerTime=Mathf.Max(0,castBannerTime-Time.unscaledDeltaTime);
             foreach(string id in new[]{"Cast Banner","Cast Icon","Cast Name"})Visible(id,castBannerTime>0&&string.IsNullOrEmpty(openMenu));
@@ -146,6 +141,7 @@ namespace ElswordPixel {
             if(game.ActiveSkillId=="windmill"&&game.player.clip=="windmill-start"&&game.player.clock<.366f)dim=Mathf.Max(dim,.65f);
             sceneDim.color=new Color(0,0,0,dim);sceneDim.enabled=dim>0;sceneDim.transform.localPosition=new Vector3(worldCamera.transform.localPosition.x,worldCamera.transform.localPosition.y,0);
             heroView.sortingOrder=dim>0?100:20;HeroOutlineActive=game.PlayerHasSuperArmor;SetArmorOutline(heroView,HeroOutlineActive,game.player);
+            RenderHeroExpression();
             for(int i=0;i<enemyViews.Count;i++){
                 var enemy=game.enemies[i];
                 var debuff=game.GetEnemyDebuff(enemy);
@@ -156,15 +152,8 @@ namespace ElswordPixel {
             if(armageddonAttachment)armageddonAttachment.sortingOrder=HeroWeaponOrder;
             for(int i=0;i<3;i++)if(images.TryGetValue("Awakening Orb "+i,out var orb))orb.color=C(i<game.AwakeningOrbs?0xff6280u:0x80758cu);
             Width("Awakening Gauge",VitalsBarWidth*Mathf.Clamp01(game.AwakeningGauge/GameModel.AwakeningChargePerOrb));
-            TextValue("Awakening Button Text",game.AwakeningActive?Number(game.AwakeningRemaining)+"s":"CTRL");
-            foreach(string id in new[]{"Blade Buff Panel","Blade Buff Icon","Blade Buff"})Visible(id,game.ArmageddonActive);
-            TextValue("Blade Buff",game.ArmageddonRemaining>0?"ARMAGEDDON  "+Number(game.ArmageddonRemaining)+"s":"ARMAGEDDON / SUMMONING");
-            foreach(string id in new[]{"Awakened Buff Panel","Awakened Buff Icon","Awakened Buff"})Visible(id,game.AwakeningActive);
-            TextValue("Awakened Buff","AWAKENED  "+Number(game.AwakeningRemaining)+"s  /  DMG +20%");
-            if(labels.TryGetValue("Combat State",out var status))status.rectTransform.anchoredPosition=
-                new Vector2(Mathf.Max(84,comboStatusEdge+AwakeningKeyClearance),405);
-            TextValue("Sound Button Text",AudioMuted?"SOUND OFF":"SOUND ON");
-            TextValue("System Hint","CTRL awake  M sound  K skills  F1 combos  F4 FPS  ESC pause");
+            RefreshBattleSoundFace();
+            TextValue("System Hint","CTRL awake  TAB map  M sound  K skills  F1 combos  F4 FPS  ESC pause");
         }
         [Serializable] sealed class PerformanceReport {public int frames,animationFps=60,simulationFps=60,targetFps,vSync,audioImpactPlays,audioHurtPlays,audioLoaded,audioPlays,audioPeakVoices,audioMixedFrames,npcSoundsConsumed,npcSoundsPlayed,npcSoundsMuted,npcSoundsCulled,npcSoundsMissing;public int[] materialImpactCues;public string[] materialImpactNames={"flesh","wood","shell","metal","spirit"};public float averageMs,p95Ms,maxMs,audioMixPeak;public string sampling="Unscaled rendered frame deltas; 2s warm-up; excludes paused/menu frames and 250ms after screenshot IO. Audio peak samples the actual Unity AudioListener output, not device loopback. NPC/material counts are cumulative consumer requests, not device-specific audibility.";}
         void SamplePerformance(){
@@ -179,6 +168,6 @@ namespace ElswordPixel {
             if(string.IsNullOrEmpty(captureDir)||frameTimes.Count==0)return;var samples=frameTimes.ToArray();Array.Sort(samples);float sum=0;foreach(var ms in samples)sum+=ms;
             var report=new PerformanceReport{frames=samples.Length,targetFps=Application.targetFrameRate,vSync=QualitySettings.vSyncCount,averageMs=sum/samples.Length,p95Ms=samples[Math.Min(samples.Length-1,(int)(samples.Length*.95f))],maxMs=samples[samples.Length-1],audioImpactPlays=AudioImpactPlays,audioHurtPlays=AudioHurtPlays,audioLoaded=AudioLoadedClips,audioPlays=AudioPlayCount,audioPeakVoices=AudioPeakVoices,audioMixedFrames=audioMixedFrames,audioMixPeak=audioMixPeak,materialImpactCues=(int[])AudioMaterialImpactPlays.Clone(),npcSoundsConsumed=NpcAudioConsumed,npcSoundsPlayed=NpcAudioPlayed,npcSoundsMuted=NpcAudioMuted,npcSoundsCulled=NpcAudioCulled,npcSoundsMissing=NpcAudioMissing};Directory.CreateDirectory(captureDir);File.WriteAllText(Path.Combine(captureDir,"performance.json"),JsonUtility.ToJson(report,true));
         }
-        void DisposePresentation(){DisposeDoubleEffects();DisposeCombatHudArt();if(armoredMaterial)Destroy(armoredMaterial);}
+        void DisposePresentation(){DisposeEdgeInk();DisposeDoubleEffects();DisposeBladeMasterSkillInk();DisposeCombatHudArt();if(armoredMaterial)Destroy(armoredMaterial);}
     }
 }

@@ -183,32 +183,49 @@ namespace ElswordPixel {
                 "current genuine Proto actor/whole/clock required");
             string displayState = actor.npcState; float displayClock = actor.npcTime;
             if (string.IsNullOrEmpty(displayState)) {
-                FactoryProtoReactionR1466 reaction;
-                if (actor.hp <= 0 || !factoryProtoReactionsR1466.TryGetValue(actor.state, out reaction)) {
-                    // No fabricated death/unsupported airborne pose. Source only
-                    // declares Hurt/Knockdown/GettingUp reaction mappings here.
-                    renderer.enabled = false; renderer.sprite = null;
-                    FactoryProtoLastStateR1466 = actor.npcState; FactoryProtoLastKeyR1466 = null;
-                    return true;
+                // A launch or lethal hit clears the AI state immediately. The
+                // prototype's own atlas also contains these physical poses.
+                displayClock = actor.clock;
+                if (actor.state == CombatState.Dead) {
+                    displayState = actor.originalHitAirV45 || !game.Grounded(actor) ? "RAVEN_CLONE_DYING_SKY" :
+                        actor.originalHitBackV45 ? "RAVEN_CLONE_DYING_LAND_BACK" : "RAVEN_CLONE_DYING_LAND_FRONT";
+                    displayClock = actor.deathTime;
+                } else if (actor.state == CombatState.Airborne) {
+                    bool launched = actor.knockdownOnLanding || actor.clip == "launched";
+                    displayState = launched
+                        ? (actor.vy > 0 ? "RAVEN_CLONE_DAMAGE_AIR_UP" : "RAVEN_CLONE_DAMAGE_AIR_FALL")
+                        : (actor.vy > 0 ? "RAVEN_CLONE_JUMP_UP" : "RAVEN_CLONE_JUMP_DOWN");
+                } else if (factoryProtoReactionsR1466.TryGetValue(actor.state, out var reaction)) {
+                    displayState = reaction.state;
+                    displayClock = Mathf.Clamp(displayClock, 0, reaction.duration);
+                } else {
+                    displayState = "RAVEN_CLONE_WAIT";
+                    displayClock = 0;
                 }
-                displayState = reaction.state;
-                // Exactly the reaction body's NpcHurtSpheres time convention:
-                // clamp actor.clock to [0,duration], then the unchanged lookup
-                // applies the source animation speed and non-loop phase clamp.
-                displayClock = Mathf.Clamp(actor.clock, 0, reaction.duration);
+            }
+            // The generic Proto reaction bindings use front poses for both sides.
+            // The painted bank also contains the matching rear hit, fall and rise.
+            if (actor.hasOriginalHitV45 && actor.originalHitBackV45) {
+                switch (displayState) {
+                    case "RAVEN_CLONE_DAMAGE_SMALL_FRONT": displayState = "RAVEN_CLONE_DAMAGE_SMALL_BACK"; break;
+                    case "RAVEN_CLONE_DAMAGE_DOWN_FRONT": displayState = "RAVEN_CLONE_DAMAGE_DOWN_BACK"; break;
+                    case "RAVEN_CLONE_STAND_UP_FRONT": displayState = "RAVEN_CLONE_STAND_UP_BACK"; break;
+                }
             }
             var selected = factoryProtoLookupR1466.Select(displayState, displayClock);
-            RecordMonsterPixelSourceV53(actor,renderer,"Factory/Proto",displayState,selected.State.Motion,(float)selected.SourceMotionClock,1);
+            RecordMonsterPixelSourceV53(actor,renderer,"Factory/Proto",displayState,selected.State.Motion,(float)selected.SourceMotionClock);
             var key = selected.Whole;
             renderer.enabled = true;
             renderer.sprite = factoryProtoSpritesR1466[key.Key];
-            renderer.flipX = renderer.flipY = false;
+            renderer.flipX = actor.facing < 0;
+            renderer.flipY = false;
             renderer.transform.localScale = Vector3.one;
             renderer.transform.localRotation = Quaternion.identity;
             // PNG geometry already has .28 * original UNIT_SCALE(1). Apply the
-            // signed source anchor once; never borrow Boss scale(1.5) or mirror its pose.
+            // signed source anchor about the actor root when turning.
             var offset = new Vector2((float)(key.Width * .5 - selected.AnchorX),
                 (float)(selected.AnchorY - key.Height * .5));
+            if (renderer.flipX) offset.x = -offset.x;
             var position = RenderEnemyPosition(actor) + offset;
             renderer.transform.localPosition = new Vector3(position.x, position.y, 0);
             FactoryProtoLastStateR1466 = displayState;

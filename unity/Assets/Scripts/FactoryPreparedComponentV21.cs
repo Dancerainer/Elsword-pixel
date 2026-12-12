@@ -63,7 +63,7 @@ namespace ElswordPixel {
   // method above retains its exact two-profile contract and historical use.
   // These eight fixed raw documents produce nine explicit typed roots; the
   // original source model is read both as model data and activation provenance.
-  public static FactoryPreparedComponentV21 CreateFullIndependentComponent(byte[] sourceModel,byte[] fullRules,byte[] fullMechanisms,byte[] populationPolicy,byte[] eventBinding,byte[] entryActivation,byte[] sourceController,byte[] pressPolicy) {
+  public static FactoryPreparedComponentV21 CreateFullIndependentComponent(byte[] sourceModel,byte[] fullRules,byte[] fullMechanisms,byte[] populationPolicy,byte[] eventBinding,byte[] entryActivation,byte[] sourceController,byte[] pressPolicy,string professionId="lk") {
    var source=ExactJson<ModelDocument>(sourceModel,184519,"3c7ecf2fb085ea6cff567ab8fe3853ac951d2ac40acf5f51a8018e7a6ca81890");
    var audit=FactoryTypedJsonR581.Read<ActivationDocument>(sourceModel);
    var rules=ExactJson<RulesDocument>(fullRules,7215651,"087c43182d0eb4afc82eff88fcd41162e42c58aede057bbf6b635f54d80ea159");
@@ -94,7 +94,7 @@ namespace ElswordPixel {
    // Only this new independent model is configured. No existing model is
    // accepted or rewritten; the original setters own actor construction and
    // retain their guarded first ordinary Step and source-role/STOP boundaries.
-   var model=new GameModel();model.SetNpcDefinitions(rules.definitions);model.SetNpcMechanismDefinitions(mechanisms);
+   var model=new GameModel(professionId);model.SetNpcDefinitions(rules.definitions);model.SetNpcMechanismDefinitions(mechanisms);
    model.SetFactoryPopulationPolicyV21(population);model.SetFactoryEventStartBindingV21(binding);model.SetRooms(rooms);
    Require(model.room==0&&model.elapsed==0&&model.NativeTerrain,"full fresh independent pre-Step model");
    model.SetFactoryEntryActivationV542(activation,rules.definitions,fullRules,mechanisms,fullMechanisms,controller,sourceController);

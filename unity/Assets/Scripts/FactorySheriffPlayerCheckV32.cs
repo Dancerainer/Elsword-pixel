@@ -38,17 +38,14 @@ namespace ElswordPixel {
   DemoScene scene;GameModel game,originalGame;Camera originalCamera;Enemy target;SheriffAuthoredPartsV32 owner;
   readonly List<SpriteRenderer> parts=new List<SpriteRenderer>();readonly Dictionary<SpriteRenderer,int> drawn=new Dictionary<SpriteRenderer,int>();
   Report report=new Report();string output,mode;bool finished,pairRender,backgroundBefore;double started,nextWait;int worldFrame=-1,imageId;RenderTexture rt;FrameRow previous;
-#if UNITY_EDITOR
-  [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)]
-#endif
-  static void Attach(){
+  [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)] static void Attach(){
    var args=Environment.GetCommandLineArgs();int n=0,o=0,m=0;string path=null,mode="art";
    for(int i=0;i<args.Length;i++){if(args[i]==Flag)n++;if(args[i]==OutFlag){o++;if(i+1<args.Length)path=args[++i];}if(args[i]==ModeFlag){m++;if(i+1<args.Length)mode=args[++i];}}
    if(n==0)return;
    try{Need(n==1&&o==1&&m<=1&&!string.IsNullOrEmpty(path)&&(mode=="art"||mode=="shots"),"One flag/output pair and mode art or shots");
     foreach(var arg in args)Need(arg!="--root-core-reaction-check-v32"&&arg!="--root-a1-chicken-check-v32"&&arg!="--root-native-occlusion-check-r1462","Mutually driving fixtures must run separately");
     Need(!Application.isEditor&&SystemInfo.graphicsDeviceType!=UnityEngine.Rendering.GraphicsDeviceType.Null,"Standalone GPU required; batchmode supported; no nographics");string full=Path.GetFullPath(path);
-    Need(full.StartsWith(System.Environment.GetFolderPath(System.Environment.SpecialFolder.UserProfile) + @"\.codex\runtime-drafts\",StringComparison.OrdinalIgnoreCase)&&!Directory.Exists(full)&&!File.Exists(full),"Fresh owned C runtime-drafts child required");Directory.CreateDirectory(full);
+    Need(full.StartsWith(@"ProjectInputs/runtime-drafts\",StringComparison.OrdinalIgnoreCase)&&!Directory.Exists(full)&&!File.Exists(full),"Fresh owned C runtime-drafts child required");Directory.CreateDirectory(full);
     var c=new GameObject("Explicit Factory Sheriff actual GPU check V32").AddComponent<FactorySheriffPlayerCheckV32>();c.output=full;c.mode=mode;
    }catch(Exception e){Debug.LogException(e);Application.Quit(2);}
   }

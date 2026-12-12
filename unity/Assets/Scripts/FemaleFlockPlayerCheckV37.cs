@@ -14,10 +14,7 @@ namespace ElswordPixel {
         }
         readonly Report report=new Report();
         DemoScene scene;GameModel game;string output;bool oldBackground;
-#if UNITY_EDITOR
         [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)]
-#endif
-        
         static void Attach(){
             var a=Environment.GetCommandLineArgs();
             if(Array.IndexOf(a,"--root-tree-flock-check-v37")<0)return;

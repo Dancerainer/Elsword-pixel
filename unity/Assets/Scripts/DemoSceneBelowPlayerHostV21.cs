@@ -146,7 +146,6 @@ namespace ElswordPixel {
   }
  
   void BeginBelowPlayerSessionR1130(BelowProductResourceMapR1130 productMap){
-   RequireDevelopmentContent();
    bool product=productMap!=null;
    BelowPlayerNeedV21(Application.isPlaying&&!plainProductSessionR1320&&!mine2ProductSessionR1233&&!battleProductSessionR1325&&!cargoProductSessionR1288&&!factoryProductSessionR1179&&!coreProductSessionR1147&&!belowPlayerSessionV21&&!belowPlayerLoadingV21&&!runAutomatedPlaythrough&&!calibrationRun&&!rubenReview&&(product?openMenu=="dungeons"&&game.paused:!adventureStarted&&game.elapsed==0),"Requires a normal dungeon menu; active review or duplicate session rejected");
 #if UNITY_EDITOR

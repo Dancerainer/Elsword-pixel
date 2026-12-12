@@ -1,0 +1,3854 @@
+{
+  "runtimeAdmitted": false,
+  "sourceMechanismsComplete": false,
+  "sourceRulesSha256": "f4866ebd2e654a5674d69bd523b547c80207c90fc93192e525914f87e20e8f49",
+  "states": [
+    {
+      "npc": "NUI_BOX_BESMA2",
+      "state": "BOX_GRAPPLED",
+      "sourceAnimation": "Wait",
+      "sourceIndex": 0,
+      "duration": 1.0,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_BOX_BESMA2",
+      "state": "BOX_THROWN",
+      "sourceAnimation": "Wait",
+      "sourceIndex": 1,
+      "duration": 1.0,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_BOX_BESMA2",
+      "state": "BOX_WAIT",
+      "sourceAnimation": "Wait",
+      "sourceIndex": 2,
+      "duration": 1.0,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_BOX_BESMA2",
+      "state": "BOX_DAMAGE",
+      "sourceAnimation": "Damage",
+      "sourceIndex": 3,
+      "duration": 0.5666666666666667,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_BOX_BESMA2",
+      "state": "BOX_DYING",
+      "sourceAnimation": "Broken",
+      "sourceIndex": 4,
+      "duration": 1.8666666666666667,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_DOWN_STONE_TRAP_BESMA",
+      "state": "DOWN_STONE_TRAP_BESMA_WAIT",
+      "sourceAnimation": "Wait",
+      "sourceIndex": 0,
+      "duration": 0.8333333333333334,
+      "loop": true,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_DOWN_STONE_TRAP_BESMA",
+      "state": "DOWN_STONE_TRAP_BESMA_WAIT2",
+      "sourceAnimation": "Wait",
+      "sourceIndex": 1,
+      "duration": 0.8333333333333334,
+      "loop": true,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_DOWN_STONE_TRAP_BESMA",
+      "state": "DOWN_STONE_TRAP_BESMA_ATTACK_BEFORE",
+      "sourceAnimation": "Wait",
+      "sourceIndex": 2,
+      "duration": 2,
+      "loop": true,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_DOWN_STONE_TRAP_BESMA",
+      "state": "DOWN_STONE_TRAP_BESMA_ATTACK",
+      "sourceAnimation": "Wait",
+      "sourceIndex": 3,
+      "duration": 0.8333333333333334,
+      "loop": true,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_DOWN_STONE_TRAP_BESMA",
+      "state": "DOWN_STONE_TRAP_BESMA_DAMAGE",
+      "sourceAnimation": "Wait",
+      "sourceIndex": 4,
+      "duration": 0.8333333333333334,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_DOWN_STONE_TRAP_BESMA",
+      "state": "DOWN_STONE_TRAP_BESMA_BROKEN",
+      "sourceAnimation": "Broken",
+      "sourceIndex": 5,
+      "duration": 0.9666666666666667,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_NASOD_HEALER",
+      "state": "NASOD_HEALER_WAIT",
+      "sourceAnimation": "Wait",
+      "sourceIndex": 0,
+      "duration": 0.7,
+      "loop": true,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_NASOD_HEALER",
+      "state": "NASOD_HEALER_WALK",
+      "sourceAnimation": "Walk",
+      "sourceIndex": 1,
+      "duration": 0.7,
+      "loop": true,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_NASOD_HEALER",
+      "state": "NASOD_HEALER_HEAL",
+      "sourceAnimation": "Healing",
+      "sourceIndex": 2,
+      "duration": 2.433333333333333,
+      "loop": false,
+      "cooldown": 2,
+      "cooldownExplicit": true,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_NASOD_HEALER",
+      "state": "NASOD_HEALER_JUMP_UP",
+      "sourceAnimation": "JumpLanding",
+      "sourceIndex": 3,
+      "duration": 1.0333333333333334,
+      "loop": true,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_NASOD_HEALER",
+      "state": "NASOD_HEALER_JUMP_DOWN",
+      "sourceAnimation": "JumpLanding",
+      "sourceIndex": 4,
+      "duration": 1.0333333333333334,
+      "loop": true,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_NASOD_HEALER",
+      "state": "NASOD_HEALER_JUMP_UP_DIR",
+      "sourceAnimation": "JumpLanding",
+      "sourceIndex": 5,
+      "duration": 1.0333333333333334,
+      "loop": true,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_NASOD_HEALER",
+      "state": "NASOD_HEALER_JUMP_DOWN_DIR",
+      "sourceAnimation": "JumpLanding",
+      "sourceIndex": 6,
+      "duration": 1.0333333333333334,
+      "loop": true,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_NASOD_HEALER",
+      "state": "NASOD_HEALER_JUMP_LANDING",
+      "sourceAnimation": "Wait",
+      "sourceIndex": 7,
+      "duration": 0.7,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_NASOD_HEALER",
+      "state": "NASOD_HEALER_DAMAGE",
+      "sourceAnimation": "Damage",
+      "sourceIndex": 8,
+      "duration": 0.5666666666666667,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_NASOD_HEALER",
+      "state": "NASOD_HEALER_DAMAGE_DOWN_FRONT",
+      "sourceAnimation": "DamageDown",
+      "sourceIndex": 9,
+      "duration": 2.2666666666666666,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_NASOD_HEALER",
+      "state": "NASOD_HEALER_DAMAGE_DOWN_BACK",
+      "sourceAnimation": "DamageDown",
+      "sourceIndex": 10,
+      "duration": 2.2666666666666666,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_NASOD_HEALER",
+      "state": "NASOD_HEALER_DAMAGE_AIR",
+      "sourceAnimation": "Damage",
+      "sourceIndex": 11,
+      "duration": 0.5666666666666667,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_NASOD_HEALER",
+      "state": "NASOD_HEALER_DAMAGE_AIR_DOWN",
+      "sourceAnimation": "DamageAirDown",
+      "sourceIndex": 12,
+      "duration": 0.43333333333333335,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_NASOD_HEALER",
+      "state": "NASOD_HEALER_DAMAGE_AIR_UP",
+      "sourceAnimation": "DamageAirUp",
+      "sourceIndex": 13,
+      "duration": 1.0,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_NASOD_HEALER",
+      "state": "NASOD_HEALER_DAMAGE_AIR_FALL",
+      "sourceAnimation": "DamageAirFall",
+      "sourceIndex": 14,
+      "duration": 1.0,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_NASOD_HEALER",
+      "state": "NASOD_HEALER_DAMAGE_AIR_DOWN_LANDING",
+      "sourceAnimation": "DamageAirDownLanding",
+      "sourceIndex": 15,
+      "duration": 1.7333333333333334,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_NASOD_HEALER",
+      "state": "NASOD_HEALER_DAMAGE_FLY_FRONT",
+      "sourceAnimation": "DamageAirFall",
+      "sourceIndex": 16,
+      "duration": 1.0,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_NASOD_HEALER",
+      "state": "NASOD_HEALER_DAMAGE_FLY_BACK",
+      "sourceAnimation": "DamageAirUp",
+      "sourceIndex": 17,
+      "duration": 1.0,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_NASOD_HEALER",
+      "state": "NASOD_HEALER_STAND_UP_FRONT",
+      "sourceAnimation": "DamageStandUp",
+      "sourceIndex": 18,
+      "duration": 1.2666666666666666,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_NASOD_HEALER",
+      "state": "NASOD_HEALER_STAND_UP_BACK",
+      "sourceAnimation": "DamageStandUp",
+      "sourceIndex": 19,
+      "duration": 1.2666666666666666,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_NASOD_HEALER",
+      "state": "NASOD_HEALER_DYING_LAND_FRONT",
+      "sourceAnimation": "DamageDown",
+      "sourceIndex": 20,
+      "duration": 2.2666666666666666,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_NASOD_HEALER",
+      "state": "NASOD_HEALER_DYING_LAND_BACK",
+      "sourceAnimation": "DamageDown",
+      "sourceIndex": 21,
+      "duration": 2.2666666666666666,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_NASOD_HEALER",
+      "state": "NASOD_HEALER_DYING_SKY",
+      "sourceAnimation": "DamageAirDownLanding",
+      "sourceIndex": 22,
+      "duration": 1.7333333333333334,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_NASOD_MINER_FAT_B",
+      "state": "NASOD_MINER_FAT_B_START",
+      "sourceAnimation": "WaitStart",
+      "sourceIndex": 0,
+      "duration": 2.033333333333333,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_NASOD_MINER_FAT_B",
+      "state": "NASOD_MINER_FAT_B_WAIT",
+      "sourceAnimation": "Wait",
+      "sourceIndex": 1,
+      "duration": 1.3333333333333333,
+      "loop": true,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_NASOD_MINER_FAT_B",
+      "state": "NASOD_MINER_FAT_B_WALK",
+      "sourceAnimation": "Dash",
+      "sourceIndex": 2,
+      "duration": 0.8,
+      "loop": true,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_NASOD_MINER_FAT_B",
+      "state": "NASOD_MINER_FAT_B_ATTACK_A_READY",
+      "sourceAnimation": "AttackA_Ready",
+      "sourceIndex": 3,
+      "duration": 2.033333333333333,
+      "loop": false,
+      "cooldown": 8,
+      "cooldownExplicit": true,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_NASOD_MINER_FAT_B",
+      "state": "NASOD_MINER_FAT_B_ATTACK_A",
+      "sourceAnimation": "AttackA_Fire",
+      "sourceIndex": 4,
+      "duration": 1.4333333333333333,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_NASOD_MINER_FAT_B",
+      "state": "NASOD_MINER_FAT_B_JUMP_UP",
+      "sourceAnimation": "JumpUp",
+      "sourceIndex": 5,
+      "duration": 1.0,
+      "loop": true,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_NASOD_MINER_FAT_B",
+      "state": "NASOD_MINER_FAT_B_JUMP_DOWN",
+      "sourceAnimation": "JumpDown",
+      "sourceIndex": 6,
+      "duration": 1.0,
+      "loop": true,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_NASOD_MINER_FAT_B",
+      "state": "NASOD_MINER_FAT_B_JUMP_UP_DIR",
+      "sourceAnimation": "JumpUp",
+      "sourceIndex": 7,
+      "duration": 1.0,
+      "loop": true,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_NASOD_MINER_FAT_B",
+      "state": "NASOD_MINER_FAT_B_JUMP_DOWN_DIR",
+      "sourceAnimation": "JumpDown",
+      "sourceIndex": 8,
+      "duration": 1.0,
+      "loop": true,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_NASOD_MINER_FAT_B",
+      "state": "NASOD_MINER_FAT_B_JUMP_LANDING",
+      "sourceAnimation": "JumpLanding",
+      "sourceIndex": 9,
+      "duration": 1.4333333333333333,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_NASOD_MINER_FAT_B",
+      "state": "NASOD_MINER_FAT_B_DAMAGE_SMALL",
+      "sourceAnimation": "DamageBig",
+      "sourceIndex": 10,
+      "duration": 1.1,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_NASOD_MINER_FAT_B",
+      "state": "NASOD_MINER_FAT_B_DAMAGE_BIG",
+      "sourceAnimation": "DamageBig",
+      "sourceIndex": 11,
+      "duration": 1.1,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_NASOD_MINER_FAT_B",
+      "state": "NASOD_MINER_FAT_B_DAMAGE_DOWN_FRONT",
+      "sourceAnimation": "DamageDownFront",
+      "sourceIndex": 12,
+      "duration": 1.7666666666666666,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_NASOD_MINER_FAT_B",
+      "state": "NASOD_MINER_FAT_B_DAMAGE_DOWN_BACK",
+      "sourceAnimation": "DamageDownBack",
+      "sourceIndex": 13,
+      "duration": 1.7666666666666666,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_NASOD_MINER_FAT_B",
+      "state": "NASOD_MINER_FAT_B_DAMAGE_FLY_FRONT",
+      "sourceAnimation": "DamageAirFall",
+      "sourceIndex": 14,
+      "duration": 0.9333333333333333,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_NASOD_MINER_FAT_B",
+      "state": "NASOD_MINER_FAT_B_DAMAGE_FLY_BACK",
+      "sourceAnimation": "DamageAirUp",
+      "sourceIndex": 15,
+      "duration": 0.9333333333333333,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_NASOD_MINER_FAT_B",
+      "state": "NASOD_MINER_FAT_B_DAMAGE_AIR",
+      "sourceAnimation": "DamageAirSmall",
+      "sourceIndex": 16,
+      "duration": 0.4666666666666667,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_NASOD_MINER_FAT_B",
+      "state": "NASOD_MINER_FAT_B_DAMAGE_AIR_DOWN",
+      "sourceAnimation": "DamageAirDown",
+      "sourceIndex": 17,
+      "duration": 0.36666666666666664,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_NASOD_MINER_FAT_B",
+      "state": "NASOD_MINER_FAT_B_DAMAGE_AIR_UP",
+      "sourceAnimation": "DamageAirUp",
+      "sourceIndex": 18,
+      "duration": 0.9333333333333333,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_NASOD_MINER_FAT_B",
+      "state": "NASOD_MINER_FAT_B_DAMAGE_AIR_FALL",
+      "sourceAnimation": "DamageAirFall",
+      "sourceIndex": 19,
+      "duration": 0.9333333333333333,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_NASOD_MINER_FAT_B",
+      "state": "NASOD_MINER_FAT_B_DAMAGE_AIR_DOWN_LANDING",
+      "sourceAnimation": "DamageAirDownLanding",
+      "sourceIndex": 20,
+      "duration": 2.066666666666667,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_NASOD_MINER_FAT_B",
+      "state": "NASOD_MINER_FAT_B_STAND_UP_FRONT",
+      "sourceAnimation": "DamageStandUpFront",
+      "sourceIndex": 21,
+      "duration": 1.8,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_NASOD_MINER_FAT_B",
+      "state": "NASOD_MINER_FAT_B_STAND_UP_BACK",
+      "sourceAnimation": "DamageStandUpBack",
+      "sourceIndex": 22,
+      "duration": 2.0,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_NASOD_MINER_FAT_B",
+      "state": "NASOD_MINER_FAT_B_DYING_LAND_FRONT",
+      "sourceAnimation": "DamageDownFront",
+      "sourceIndex": 23,
+      "duration": 1.7666666666666666,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_NASOD_MINER_FAT_B",
+      "state": "NASOD_MINER_FAT_B_DYING_LAND_BACK",
+      "sourceAnimation": "DamageDownBack",
+      "sourceIndex": 24,
+      "duration": 1.7666666666666666,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_NASOD_MINER_FAT_B",
+      "state": "NASOD_MINER_FAT_B_DYING_SKY",
+      "sourceAnimation": "DamageAirDownLanding",
+      "sourceIndex": 25,
+      "duration": 2.066666666666667,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_NASOD_MINER_FAT_C",
+      "state": "NASOD_MINER_FAT_C_START",
+      "sourceAnimation": "WaitHabit",
+      "sourceIndex": 0,
+      "duration": 2.033333333333333,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_NASOD_MINER_FAT_C",
+      "state": "NASOD_MINER_FAT_C_WAIT",
+      "sourceAnimation": "Wait",
+      "sourceIndex": 1,
+      "duration": 1.3333333333333333,
+      "loop": true,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_NASOD_MINER_FAT_C",
+      "state": "NASOD_MINER_FAT_C_WALK",
+      "sourceAnimation": "Dash",
+      "sourceIndex": 2,
+      "duration": 0.8,
+      "loop": true,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_NASOD_MINER_FAT_C",
+      "state": "NASOD_MINER_FAT_C_ATTACK_A_READY",
+      "sourceAnimation": "AttackB_Ready",
+      "sourceIndex": 3,
+      "duration": 2.033333333333333,
+      "loop": false,
+      "cooldown": 8,
+      "cooldownExplicit": true,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_NASOD_MINER_FAT_C",
+      "state": "NASOD_MINER_FAT_C_ATTACK_A",
+      "sourceAnimation": "AttackB_Fire",
+      "sourceIndex": 4,
+      "duration": 2.3666666666666667,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_NASOD_MINER_FAT_C",
+      "state": "NASOD_MINER_FAT_C_ATTACK_B_READY",
+      "sourceAnimation": "SpecialAttackA_Ready",
+      "sourceIndex": 5,
+      "duration": 2.2,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_NASOD_MINER_FAT_C",
+      "state": "NASOD_MINER_FAT_C_ATTACK_B",
+      "sourceAnimation": "SpecialAttackA_Fire",
+      "sourceIndex": 6,
+      "duration": 2.1333333333333333,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_NASOD_MINER_FAT_C",
+      "state": "NASOD_MINER_FAT_C_JUMP_UP",
+      "sourceAnimation": "JumpUp",
+      "sourceIndex": 7,
+      "duration": 1.0,
+      "loop": true,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_NASOD_MINER_FAT_C",
+      "state": "NASOD_MINER_FAT_C_JUMP_DOWN",
+      "sourceAnimation": "JumpDown",
+      "sourceIndex": 8,
+      "duration": 1.0,
+      "loop": true,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_NASOD_MINER_FAT_C",
+      "state": "NASOD_MINER_FAT_C_JUMP_UP_DIR",
+      "sourceAnimation": "JumpUp",
+      "sourceIndex": 9,
+      "duration": 1.0,
+      "loop": true,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_NASOD_MINER_FAT_C",
+      "state": "NASOD_MINER_FAT_C_JUMP_DOWN_DIR",
+      "sourceAnimation": "JumpDown",
+      "sourceIndex": 10,
+      "duration": 1.0,
+      "loop": true,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_NASOD_MINER_FAT_C",
+      "state": "NASOD_MINER_FAT_C_JUMP_LANDING",
+      "sourceAnimation": "JumpLanding",
+      "sourceIndex": 11,
+      "duration": 1.4333333333333333,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_NASOD_MINER_FAT_C",
+      "state": "NASOD_MINER_FAT_C_DAMAGE_SMALL",
+      "sourceAnimation": "DamageSmall",
+      "sourceIndex": 12,
+      "duration": 0.6666666666666666,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_NASOD_MINER_FAT_C",
+      "state": "NASOD_MINER_FAT_C_DAMAGE_BIG",
+      "sourceAnimation": "DamageBig",
+      "sourceIndex": 13,
+      "duration": 1.1,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_NASOD_MINER_FAT_C",
+      "state": "NASOD_MINER_FAT_C_DAMAGE_DOWN_FRONT",
+      "sourceAnimation": "DamageDownFront",
+      "sourceIndex": 14,
+      "duration": 1.7666666666666666,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_NASOD_MINER_FAT_C",
+      "state": "NASOD_MINER_FAT_C_DAMAGE_DOWN_BACK",
+      "sourceAnimation": "DamageDownBack",
+      "sourceIndex": 15,
+      "duration": 1.7666666666666666,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_NASOD_MINER_FAT_C",
+      "state": "NASOD_MINER_FAT_C_DAMAGE_FLY_FRONT",
+      "sourceAnimation": "DamageAirFlyFront",
+      "sourceIndex": 16,
+      "duration": 1.0,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_NASOD_MINER_FAT_C",
+      "state": "NASOD_MINER_FAT_C_DAMAGE_FLY_BACK",
+      "sourceAnimation": "DamageAirFlyBack",
+      "sourceIndex": 17,
+      "duration": 1.0,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_NASOD_MINER_FAT_C",
+      "state": "NASOD_MINER_FAT_C_DAMAGE_AIR",
+      "sourceAnimation": "DamageAirSmall",
+      "sourceIndex": 18,
+      "duration": 0.4666666666666667,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_NASOD_MINER_FAT_C",
+      "state": "NASOD_MINER_FAT_C_DAMAGE_AIR_DOWN",
+      "sourceAnimation": "DamageAirDown",
+      "sourceIndex": 19,
+      "duration": 0.36666666666666664,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_NASOD_MINER_FAT_C",
+      "state": "NASOD_MINER_FAT_C_DAMAGE_AIR_UP",
+      "sourceAnimation": "DamageAirUp",
+      "sourceIndex": 20,
+      "duration": 0.9333333333333333,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_NASOD_MINER_FAT_C",
+      "state": "NASOD_MINER_FAT_C_DAMAGE_AIR_FALL",
+      "sourceAnimation": "DamageAirFall",
+      "sourceIndex": 21,
+      "duration": 0.9333333333333333,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_NASOD_MINER_FAT_C",
+      "state": "NASOD_MINER_FAT_C_DAMAGE_AIR_DOWN_LANDING",
+      "sourceAnimation": "DamageAirDownLanding",
+      "sourceIndex": 22,
+      "duration": 2.066666666666667,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_NASOD_MINER_FAT_C",
+      "state": "NASOD_MINER_FAT_C_STAND_UP_FRONT",
+      "sourceAnimation": "DamageStandUpFront",
+      "sourceIndex": 23,
+      "duration": 1.8,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_NASOD_MINER_FAT_C",
+      "state": "NASOD_MINER_FAT_C_STAND_UP_BACK",
+      "sourceAnimation": "DamageStandUpBack",
+      "sourceIndex": 24,
+      "duration": 2.0,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_NASOD_MINER_FAT_C",
+      "state": "NASOD_MINER_FAT_C_DYING_LAND_FRONT",
+      "sourceAnimation": "DamageDownFront",
+      "sourceIndex": 25,
+      "duration": 1.7666666666666666,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_NASOD_MINER_FAT_C",
+      "state": "NASOD_MINER_FAT_C_DYING_LAND_BACK",
+      "sourceAnimation": "DamageDownBack",
+      "sourceIndex": 26,
+      "duration": 1.7666666666666666,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_NASOD_MINER_FAT_C",
+      "state": "NASOD_MINER_FAT_C_DYING_SKY",
+      "sourceAnimation": "DamageAirDownLanding",
+      "sourceIndex": 27,
+      "duration": 2.066666666666667,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_NASOD_MINER_THIN",
+      "state": "NASOD_MINER_THIN_START",
+      "sourceAnimation": "WaitStart",
+      "sourceIndex": 0,
+      "duration": 1.8666666666666667,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_NASOD_MINER_THIN",
+      "state": "NASOD_MINER_THIN_WAIT",
+      "sourceAnimation": "Wait",
+      "sourceIndex": 1,
+      "duration": 0.9333333333333333,
+      "loop": true,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_NASOD_MINER_THIN",
+      "state": "NASOD_MINER_THIN_WALK",
+      "sourceAnimation": "Dash",
+      "sourceIndex": 2,
+      "duration": 0.6,
+      "loop": true,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_NASOD_MINER_THIN",
+      "state": "NASOD_MINER_THIN_ATTACK_A_READY",
+      "sourceAnimation": "AttackA_Ready",
+      "sourceIndex": 3,
+      "duration": 2.033333333333333,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_NASOD_MINER_THIN",
+      "state": "NASOD_MINER_THIN_ATTACK_A",
+      "sourceAnimation": "AttackA_Fire",
+      "sourceIndex": 4,
+      "duration": 1.0,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_NASOD_MINER_THIN",
+      "state": "NASOD_MINER_THIN_JUMP_UP",
+      "sourceAnimation": "JumpUp",
+      "sourceIndex": 5,
+      "duration": 0.9333333333333333,
+      "loop": true,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_NASOD_MINER_THIN",
+      "state": "NASOD_MINER_THIN_JUMP_DOWN",
+      "sourceAnimation": "JumpDown",
+      "sourceIndex": 6,
+      "duration": 0.9333333333333333,
+      "loop": true,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_NASOD_MINER_THIN",
+      "state": "NASOD_MINER_THIN_JUMP_UP_DIR",
+      "sourceAnimation": "JumpUp",
+      "sourceIndex": 7,
+      "duration": 0.9333333333333333,
+      "loop": true,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_NASOD_MINER_THIN",
+      "state": "NASOD_MINER_THIN_JUMP_DOWN_DIR",
+      "sourceAnimation": "JumpDown",
+      "sourceIndex": 8,
+      "duration": 0.9333333333333333,
+      "loop": true,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_NASOD_MINER_THIN",
+      "state": "NASOD_MINER_THIN_JUMP_LANDING",
+      "sourceAnimation": "JumpLanding",
+      "sourceIndex": 9,
+      "duration": 0.9666666666666667,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_NASOD_MINER_THIN",
+      "state": "NASOD_MINER_THIN_DAMAGE_SMALL",
+      "sourceAnimation": "DamageSmall",
+      "sourceIndex": 10,
+      "duration": 0.8,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_NASOD_MINER_THIN",
+      "state": "NASOD_MINER_THIN_DAMAGE_BIG",
+      "sourceAnimation": "DamageBig",
+      "sourceIndex": 11,
+      "duration": 1.1666666666666667,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_NASOD_MINER_THIN",
+      "state": "NASOD_MINER_THIN_DAMAGE_DOWN_FRONT",
+      "sourceAnimation": "DamageDownFront",
+      "sourceIndex": 12,
+      "duration": 2.0,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_NASOD_MINER_THIN",
+      "state": "NASOD_MINER_THIN_DAMAGE_DOWN_BACK",
+      "sourceAnimation": "DamageDownBack",
+      "sourceIndex": 13,
+      "duration": 2.0,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_NASOD_MINER_THIN",
+      "state": "NASOD_MINER_THIN_DAMAGE_FLY_FRONT",
+      "sourceAnimation": "DamageAirFlyFront",
+      "sourceIndex": 14,
+      "duration": 1.0,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_NASOD_MINER_THIN",
+      "state": "NASOD_MINER_THIN_DAMAGE_FLY_BACK",
+      "sourceAnimation": "DamageAirFlyBack",
+      "sourceIndex": 15,
+      "duration": 1.0,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_NASOD_MINER_THIN",
+      "state": "NASOD_MINER_THIN_DAMAGE_AIR",
+      "sourceAnimation": "DamageAirUp",
+      "sourceIndex": 16,
+      "duration": 1.0,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_NASOD_MINER_THIN",
+      "state": "NASOD_MINER_THIN_DAMAGE_AIR_DOWN",
+      "sourceAnimation": "DamageAirDown",
+      "sourceIndex": 17,
+      "duration": 0.3333333333333333,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_NASOD_MINER_THIN",
+      "state": "NASOD_MINER_THIN_DAMAGE_AIR_UP",
+      "sourceAnimation": "DamageAirUp",
+      "sourceIndex": 18,
+      "duration": 1.0,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_NASOD_MINER_THIN",
+      "state": "NASOD_MINER_THIN_DAMAGE_AIR_FALL",
+      "sourceAnimation": "DamageAirFall",
+      "sourceIndex": 19,
+      "duration": 1.0,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_NASOD_MINER_THIN",
+      "state": "NASOD_MINER_THIN_DAMAGE_AIR_DOWN_LANDING",
+      "sourceAnimation": "DamageAirDownLanding",
+      "sourceIndex": 20,
+      "duration": 1.6,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_NASOD_MINER_THIN",
+      "state": "NASOD_MINER_THIN_STAND_UP_FRONT",
+      "sourceAnimation": "DamageStandUpFront",
+      "sourceIndex": 21,
+      "duration": 2.0,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_NASOD_MINER_THIN",
+      "state": "NASOD_MINER_THIN_STAND_UP_BACK",
+      "sourceAnimation": "DamageStandUpBack",
+      "sourceIndex": 22,
+      "duration": 1.5333333333333334,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_NASOD_MINER_THIN",
+      "state": "NASOD_MINER_THIN_DYING_LAND_FRONT",
+      "sourceAnimation": "DamageDownFront",
+      "sourceIndex": 23,
+      "duration": 2.0,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_NASOD_MINER_THIN",
+      "state": "NASOD_MINER_THIN_DYING_LAND_BACK",
+      "sourceAnimation": "DamageDownBack",
+      "sourceIndex": 24,
+      "duration": 2.0,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_NASOD_MINER_THIN",
+      "state": "NASOD_MINER_THIN_DYING_SKY",
+      "sourceAnimation": "DamageAirDownLanding",
+      "sourceIndex": 25,
+      "duration": 1.6,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_NASOD_RAIL",
+      "state": "NASOD_RAIL_WAIT",
+      "sourceAnimation": "DashAttack",
+      "sourceIndex": 0,
+      "duration": 0.6,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_NASOD_RAIL",
+      "state": "NASOD_RAIL_TURN",
+      "sourceAnimation": "DashAttack",
+      "sourceIndex": 1,
+      "duration": 0.6,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_NASOD_RAIL",
+      "state": "NASOD_RAIL_DASH_ATTACK",
+      "sourceAnimation": "DashAttack",
+      "sourceIndex": 2,
+      "duration": 0.6,
+      "loop": true,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_NASOD_RAIL",
+      "state": "NASOD_RAIL_DAMAGE",
+      "sourceAnimation": "Damege",
+      "sourceIndex": 3,
+      "duration": 1.0333333333333334,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_NASOD_RAIL",
+      "state": "NASOD_RAIL_DYING_LAND",
+      "sourceAnimation": "Damege",
+      "sourceIndex": 4,
+      "duration": 1.0333333333333334,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_NASOD_RAIL_HOUSE",
+      "state": "NASOD_RAIL_HOUSE_START",
+      "sourceAnimation": "Wait",
+      "sourceIndex": 0,
+      "duration": 1.0,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_NASOD_RAIL_HOUSE",
+      "state": "NASOD_RAIL_HOUSE_WAIT",
+      "sourceAnimation": "Wait",
+      "sourceIndex": 1,
+      "duration": 5,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_NASOD_RAIL_HOUSE",
+      "state": "NASOD_RAIL_HOUSE_WAIT_RESPAWN_READY",
+      "sourceAnimation": "Wait",
+      "sourceIndex": 2,
+      "duration": 1.0,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_NASOD_RAIL_HOUSE",
+      "state": "NASOD_RAIL_HOUSE_RESPAWN",
+      "sourceAnimation": "Wait",
+      "sourceIndex": 3,
+      "duration": 1.0,
+      "loop": false,
+      "cooldown": 20,
+      "cooldownExplicit": true,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_NASOD_RAIL_HOUSE",
+      "state": "NASOD_RAIL_HOUSE_DAMAGE",
+      "sourceAnimation": "Wait",
+      "sourceIndex": 4,
+      "duration": 1.0,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_NASOD_RAIL_HOUSE",
+      "state": "NASOD_RAIL_HOUSE_DYING",
+      "sourceAnimation": "Broken",
+      "sourceIndex": 5,
+      "duration": 2.2333333333333334,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_SMALLGATE_BESMA_MINE",
+      "state": "SMALL_GATE_RED_WAIT_INVINCIBLE",
+      "sourceAnimation": "GateWait",
+      "sourceIndex": 0,
+      "duration": 1.0,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_SMALLGATE_BESMA_MINE",
+      "state": "SMALL_GATE_RED_WAIT",
+      "sourceAnimation": "GateWait",
+      "sourceIndex": 1,
+      "duration": 1.0,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_SMALLGATE_BESMA_MINE",
+      "state": "SMALL_GATE_RED_DAMAGE",
+      "sourceAnimation": "GateDamage",
+      "sourceIndex": 2,
+      "duration": 0.3333333333333333,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_SMALLGATE_BESMA_MINE",
+      "state": "SMALL_GATE_RED_DYING",
+      "sourceAnimation": "GateBroken",
+      "sourceIndex": 3,
+      "duration": 1.4333333333333333,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_SMALLGATE_BOSS_BESMA_MINE",
+      "state": "SMALL_GATE_BOSS_RED_WAIT_INVINCIBLE",
+      "sourceAnimation": "Boss_Wait",
+      "sourceIndex": 0,
+      "duration": 1.4333333333333333,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_SMALLGATE_BOSS_BESMA_MINE",
+      "state": "SMALL_GATE_BOSS_RED_WAIT",
+      "sourceAnimation": "Boss_Wait",
+      "sourceIndex": 1,
+      "duration": 1.4333333333333333,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_SMALLGATE_BOSS_BESMA_MINE",
+      "state": "SMALL_GATE_BOSS_RED_DAMAGE",
+      "sourceAnimation": "Boss_Damage",
+      "sourceIndex": 2,
+      "duration": 0.5,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_SMALLGATE_BOSS_BESMA_MINE",
+      "state": "SMALL_GATE_BOSS_RED_DYING",
+      "sourceAnimation": "Boss_Broken",
+      "sourceIndex": 3,
+      "duration": 1.4333333333333333,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_SMALLGATE_BOSS_POST_BESMA_MINE",
+      "state": "SMALL_GATE_BOSS_POST_WAIT_INVINCIBLE",
+      "sourceAnimation": "Boss_PostWait",
+      "sourceIndex": 0,
+      "duration": 1.4333333333333333,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_SMALLGATE_BOSS_POST_BESMA_MINE",
+      "state": "SMALL_GATE_BOSS_POST_WAIT",
+      "sourceAnimation": "Boss_PostWait",
+      "sourceIndex": 1,
+      "duration": 1.4333333333333333,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_SMALLGATE_BOSS_POST_BESMA_MINE",
+      "state": "SMALL_GATE_BOSS_POST_DAMAGE",
+      "sourceAnimation": "Boss_PostDamage",
+      "sourceIndex": 2,
+      "duration": 0.5,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_SMALLGATE_BOSS_POST_BESMA_MINE",
+      "state": "SMALL_GATE_BOSS_POST_BROKEN",
+      "sourceAnimation": "Boss_PostBroken",
+      "sourceIndex": 3,
+      "duration": 1.4333333333333333,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_SMALLGATE_BOSS_POST_BESMA_MINE",
+      "state": "SMALL_GATE_BOSS_POST_DYING",
+      "sourceAnimation": "Boss_PostBroken",
+      "sourceIndex": 4,
+      "duration": 1.4333333333333333,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_SMALLGATE_POST_BESMA_MINE",
+      "state": "SMALL_GATE_POST_WAIT_INVINCIBLE",
+      "sourceAnimation": "GatePostWait",
+      "sourceIndex": 0,
+      "duration": 1.0,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_SMALLGATE_POST_BESMA_MINE",
+      "state": "SMALL_GATE_POST_WAIT",
+      "sourceAnimation": "GatePostWait",
+      "sourceIndex": 1,
+      "duration": 1.0,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_SMALLGATE_POST_BESMA_MINE",
+      "state": "SMALL_GATE_POST_DAMAGE",
+      "sourceAnimation": "GatePostDamage",
+      "sourceIndex": 2,
+      "duration": 0.3333333333333333,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_SMALLGATE_POST_BESMA_MINE",
+      "state": "SMALL_GATE_POST_BROKEN",
+      "sourceAnimation": "GatePostBroken",
+      "sourceIndex": 3,
+      "duration": 1.4333333333333333,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_SMALLGATE_POST_BESMA_MINE",
+      "state": "SMALL_GATE_POST_DYING",
+      "sourceAnimation": "GatePostBroken",
+      "sourceIndex": 4,
+      "duration": 1.4333333333333333,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_WALLY_8TH_MK2",
+      "state": "WALLY_8TH_MK2_START",
+      "sourceAnimation": "Wait",
+      "sourceIndex": 0,
+      "duration": 2.933333333333333,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_WALLY_8TH_MK2",
+      "state": "WALLY_8TH_MK2_WIN",
+      "sourceAnimation": "Win",
+      "sourceIndex": 1,
+      "duration": 2.3333333333333335,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_WALLY_8TH_MK2",
+      "state": "WALLY_8TH_MK2_WAIT",
+      "sourceAnimation": "Wait",
+      "sourceIndex": 2,
+      "duration": 2.933333333333333,
+      "loop": true,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_WALLY_8TH_MK2",
+      "state": "WALLY_8TH_MK2_WALK",
+      "sourceAnimation": "Walk",
+      "sourceIndex": 3,
+      "duration": 1.4,
+      "loop": true,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_WALLY_8TH_MK2",
+      "state": "WALLY_8TH_MK2_ATTACK_A_READY",
+      "sourceAnimation": "AttackA_Ready",
+      "sourceIndex": 4,
+      "duration": 2.033333333333333,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_WALLY_8TH_MK2",
+      "state": "WALLY_8TH_MK2_ATTACK_A",
+      "sourceAnimation": "AttackA_Fire",
+      "sourceIndex": 5,
+      "duration": 2.3333333333333335,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_WALLY_8TH_MK2",
+      "state": "WALLY_8TH_MK2_ATTACK_B_READY",
+      "sourceAnimation": "AttackB_Ready",
+      "sourceIndex": 6,
+      "duration": 2.033333333333333,
+      "loop": false,
+      "cooldown": 8,
+      "cooldownExplicit": true,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_WALLY_8TH_MK2",
+      "state": "WALLY_8TH_MK2_ATTACK_B",
+      "sourceAnimation": "AttackB_Fire",
+      "sourceIndex": 7,
+      "duration": 2.8,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_WALLY_8TH_MK2",
+      "state": "WALLY_8TH_MK2_ATTACK_C_READY",
+      "sourceAnimation": "DashStart",
+      "sourceIndex": 8,
+      "duration": 1.5333333333333334,
+      "loop": false,
+      "cooldown": 16,
+      "cooldownExplicit": true,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_WALLY_8TH_MK2",
+      "state": "WALLY_8TH_MK2_ATTACK_C",
+      "sourceAnimation": "Dash",
+      "sourceIndex": 9,
+      "duration": 1.0,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_WALLY_8TH_MK2",
+      "state": "WALLY_8TH_MK2_ATTACK_C_END",
+      "sourceAnimation": "DashAttack",
+      "sourceIndex": 10,
+      "duration": 3.066666666666667,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_WALLY_8TH_MK2",
+      "state": "WALLY_8TH_MK2_SPECIAL_ATTACK_A_READY",
+      "sourceAnimation": "SpecialAttackA_Ready",
+      "sourceIndex": 11,
+      "duration": 2.2666666666666666,
+      "loop": false,
+      "cooldown": 30,
+      "cooldownExplicit": true,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_WALLY_8TH_MK2",
+      "state": "WALLY_8TH_MK2_SPECIAL_ATTACK_A",
+      "sourceAnimation": "SpecialAttackA_Fire",
+      "sourceIndex": 12,
+      "duration": 3.3666666666666667,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_WALLY_8TH_MK2",
+      "state": "WALLY_8TH_MK2_JUMP_UP",
+      "sourceAnimation": "JumpUp",
+      "sourceIndex": 13,
+      "duration": 1.0,
+      "loop": true,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_WALLY_8TH_MK2",
+      "state": "WALLY_8TH_MK2_JUMP_DOWN",
+      "sourceAnimation": "JumpDown",
+      "sourceIndex": 14,
+      "duration": 1.0,
+      "loop": true,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_WALLY_8TH_MK2",
+      "state": "WALLY_8TH_MK2_JUMP_UP_DIR",
+      "sourceAnimation": "JumpUp",
+      "sourceIndex": 15,
+      "duration": 1.0,
+      "loop": true,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_WALLY_8TH_MK2",
+      "state": "WALLY_8TH_MK2_JUMP_DOWN_DIR",
+      "sourceAnimation": "JumpDown",
+      "sourceIndex": 16,
+      "duration": 1.0,
+      "loop": true,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_WALLY_8TH_MK2",
+      "state": "WALLY_8TH_MK2_JUMP_LANDING",
+      "sourceAnimation": "JumpLanding",
+      "sourceIndex": 17,
+      "duration": 0.8,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_WALLY_8TH_MK2",
+      "state": "WALLY_8TH_MK2_DAMAGE_SMALL",
+      "sourceAnimation": "DamageSmall",
+      "sourceIndex": 18,
+      "duration": 0.7333333333333333,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_WALLY_8TH_MK2",
+      "state": "WALLY_8TH_MK2_DAMAGE_BIG",
+      "sourceAnimation": "DamageBig",
+      "sourceIndex": 19,
+      "duration": 1.6,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_WALLY_8TH_MK2",
+      "state": "WALLY_8TH_MK2_DAMAGE_DOWN_FRONT",
+      "sourceAnimation": "DamageDownFront",
+      "sourceIndex": 20,
+      "duration": 1.1666666666666667,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_WALLY_8TH_MK2",
+      "state": "WALLY_8TH_MK2_DAMAGE_DOWN_BACK",
+      "sourceAnimation": "DamageDownBack",
+      "sourceIndex": 21,
+      "duration": 1.1666666666666667,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_WALLY_8TH_MK2",
+      "state": "WALLY_8TH_MK2_DAMAGE_FLY_FRONT",
+      "sourceAnimation": "DamageBig",
+      "sourceIndex": 22,
+      "duration": 1.6,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_WALLY_8TH_MK2",
+      "state": "WALLY_8TH_MK2_DAMAGE_FLY_BACK",
+      "sourceAnimation": "DamageBig",
+      "sourceIndex": 23,
+      "duration": 1.6,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_WALLY_8TH_MK2",
+      "state": "WALLY_8TH_MK2_DAMAGE_AIR",
+      "sourceAnimation": "DamageAirSmall",
+      "sourceIndex": 24,
+      "duration": 0.5,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_WALLY_8TH_MK2",
+      "state": "WALLY_8TH_MK2_DAMAGE_AIR_UP",
+      "sourceAnimation": "DamageBig",
+      "sourceIndex": 25,
+      "duration": 1.6,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_WALLY_8TH_MK2",
+      "state": "WALLY_8TH_MK2_DAMAGE_AIR_DOWN",
+      "sourceAnimation": "DamageAirDown",
+      "sourceIndex": 26,
+      "duration": 0.3,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_WALLY_8TH_MK2",
+      "state": "WALLY_8TH_MK2_DAMAGE_AIR_FALL",
+      "sourceAnimation": "DamageAirFall",
+      "sourceIndex": 27,
+      "duration": 1.0,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_WALLY_8TH_MK2",
+      "state": "WALLY_8TH_MK2_DAMAGE_AIR_DOWN_LANDING",
+      "sourceAnimation": "DamageAirDownLanding",
+      "sourceIndex": 28,
+      "duration": 1.2333333333333334,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_WALLY_8TH_MK2",
+      "state": "WALLY_8TH_MK2_STAND_UP_FRONT",
+      "sourceAnimation": "DamageStandUpFront",
+      "sourceIndex": 29,
+      "duration": 4.833333333333333,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_WALLY_8TH_MK2",
+      "state": "WALLY_8TH_MK2_STAND_UP_BACK",
+      "sourceAnimation": "DamageStandUpBack",
+      "sourceIndex": 30,
+      "duration": 4.6,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_WALLY_8TH_MK2",
+      "state": "WALLY_8TH_MK2_DAMAGE_REVENGE",
+      "sourceAnimation": "DamageBig",
+      "sourceIndex": 31,
+      "duration": 1.6,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_WALLY_8TH_MK2",
+      "state": "WALLY_8TH_MK2_DYING_LAND_FRONT",
+      "sourceAnimation": "DamageDownFront",
+      "sourceIndex": 32,
+      "duration": 1.1666666666666667,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_WALLY_8TH_MK2",
+      "state": "WALLY_8TH_MK2_DYING_LAND_BACK",
+      "sourceAnimation": "DamageDownBack",
+      "sourceIndex": 33,
+      "duration": 1.1666666666666667,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_WALLY_8TH_MK2",
+      "state": "WALLY_8TH_MK2_DYING_SKY",
+      "sourceAnimation": "DamageAirDownLanding",
+      "sourceIndex": 34,
+      "duration": 1.2333333333333334,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    }
+  ],
+  "retaliations": [
+    {
+      "npc": "NUI_WALLY_8TH_MK2",
+      "sourceState": "WALLY_8TH_MK2_DAMAGE_SMALL",
+      "sourceCallback": "WALLY_8TH_MK2_DAMAGE_STATE_START_FUNC",
+      "cState": "WALLY_8TH_MK2_ATTACK_C_READY",
+      "specialState": "WALLY_8TH_MK2_SPECIAL_ATTACK_A_READY",
+      "timerIndex": 1,
+      "timerInitial": 0,
+      "timerEnabled": true,
+      "stateChangeArgument": true,
+      "minimumTimerExclusive": 1,
+      "maximumSourceDistance": 500,
+      "cHpMaximum": 0.7,
+      "specialHpMaximum": 0.4,
+      "cRollExclusive": 10,
+      "specialRollExclusive": 15
+    }
+  ],
+  "sourceLandingEmissions": [],
+  "sourceSupport": {
+    "schema": "bethma-support-source-v17",
+    "runtimeAdmitted": false,
+    "nativeExecuted": false,
+    "sourceRulesSha256": "f4866ebd2e654a5674d69bd523b547c80207c90fc93192e525914f87e20e8f49",
+    "healers": [
+      {
+        "npc": "NUI_NASOD_HEALER",
+        "state": "NASOD_HEALER_HEAL",
+        "sourceAnimation": "Healing",
+        "sourceAnimSpeed": 1,
+        "emitAt": 1.55,
+        "sourceAnimationTime": 1.55,
+        "originBone": "Bone_Jewelry",
+        "originX": 0.047706232640502506,
+        "originY": 16.983519581122344,
+        "originZ": 0.004722554210116879,
+        "range": 196.00000000000003,
+        "healFraction": 0.5,
+        "excludeSelf": true,
+        "requireSameTeam": true,
+        "requireAlive": true,
+        "excludeFullHp": true,
+        "rangeIsExclusive": true,
+        "sourceCallback": "NASOD_HEALER_HEAL_FRAME_MOVE",
+        "sourceInstructionsSha256": "723fca5704773d8518a1001c52e3be40e9b524f2fead908107055871938bb59e"
+      }
+    ],
+    "railHouses": [
+      {
+        "npc": "NUI_NASOD_RAIL_HOUSE",
+        "spawnNpc": "NUI_NASOD_RAIL",
+        "initialState": "NASOD_RAIL_HOUSE_START",
+        "restState": "NASOD_RAIL_HOUSE_WAIT",
+        "readyState": "NASOD_RAIL_HOUSE_WAIT_RESPAWN_READY",
+        "spawnState": "NASOD_RAIL_HOUSE_RESPAWN",
+        "damageState": "NASOD_RAIL_HOUSE_DAMAGE",
+        "deathState": "NASOD_RAIL_HOUSE_DYING",
+        "waitSeconds": 5,
+        "emitAt": 0.4,
+        "sourceAnimationTime": 0.4,
+        "ownerHpCostFraction": 0.2,
+        "sourcePopulationSlot": 0,
+        "oneActorPerCrossing": true,
+        "sameOriginalPosition": true,
+        "inheritFacing": true,
+        "sourceCallback": "NASOD_RAIL_HOUSE_RESPAWN_FRAME_MOVE",
+        "sourceInstructionsSha256": "ec7cc4eadb1434d906128117a72bdc4688e4a7d1ffa7e1ab6f543acdc28bd16b",
+        "populationSnapshot": "Original initial room live NASOD_RAIL count, captured at START. Requests already emitted during an actor pass count until queue commit.",
+        "creationOrder": "CreateNPCReq is before host-owned maxHP*.2 cost. The already-emitted request survives self-death in the same callback."
+      }
+    ]
+  },
+  "sourceMine2": {
+    "schema": "besma-mine2-source-callback-runtime-draft-v20",
+    "runtimeAdmitted": false,
+    "nativeExecuted": false,
+    "sourceRulesSha256": "f4866ebd2e654a5674d69bd523b547c80207c90fc93192e525914f87e20e8f49",
+    "sourceEffectsSha256": "3343ea16cc5c988d73a5776e6e5b462af06e83b5432b2baa32b8ac6069a3cf66",
+    "wally": {
+      "npc": "NUI_WALLY_8TH_MK2",
+      "state": "WALLY_8TH_MK2_ATTACK_B",
+      "effect": "DamageEffect_WALLY_8TH_MK2_ATTACK_B",
+      "sourceCallback": "WALLY_8TH_MK2_ATTACK_B_FRAME_MOVE",
+      "sourceInstructionsSha256": "efa4752c7e5727148f47325b1cdbe1da493144f1f2d2059b93cc5259dde81685",
+      "semanticConstantsAndInstructionsSha256": "acd19b86fa0f1062b9a35b0e1c53bcf8023c042345d6f34a843e6e477de65f85",
+      "sourceAnimSpeed": 1,
+      "waves": [
+        {
+          "at": 0.133,
+          "sourceAnimationTime": 0.133,
+          "targetNativeDistance": 250,
+          "lanes": [
+            {
+              "bone": "Bip01_L_Finger0",
+              "originOffset": [
+                37.218983708658136,
+                158.7340132200284,
+                1.6457114656019574
+              ],
+              "targetSide": -1,
+              "sourcePositionVariable": "RHandPos",
+              "sourceHandleVariable": "RightMissile"
+            },
+            {
+              "bone": "Bip01_R_Finger0",
+              "originOffset": [
+                -35.81376360162324,
+                159.03037313676208,
+                2.41085235362014
+              ],
+              "targetSide": 1,
+              "sourcePositionVariable": "LHandPos",
+              "sourceHandleVariable": "LeftMissile"
+            }
+          ]
+        },
+        {
+          "at": 0.533,
+          "sourceAnimationTime": 0.533,
+          "targetNativeDistance": 500,
+          "lanes": [
+            {
+              "bone": "Bip01_L_Finger0",
+              "originOffset": [
+                37.70020368700644,
+                158.93136054541526,
+                1.154274432537249
+              ],
+              "targetSide": -1,
+              "sourcePositionVariable": "RHandPos",
+              "sourceHandleVariable": "RightMissile"
+            },
+            {
+              "bone": "Bip01_R_Finger0",
+              "originOffset": [
+                -36.35403577836173,
+                158.89108082656077,
+                1.983125379480165
+              ],
+              "targetSide": 1,
+              "sourcePositionVariable": "LHandPos",
+              "sourceHandleVariable": "LeftMissile"
+            }
+          ]
+        },
+        {
+          "at": 0.933,
+          "sourceAnimationTime": 0.933,
+          "targetNativeDistance": 750,
+          "lanes": [
+            {
+              "bone": "Bip01_L_Finger0",
+              "originOffset": [
+                37.94797227824306,
+                158.17599954328355,
+                0.8699955176674733
+              ],
+              "targetSide": -1,
+              "sourcePositionVariable": "RHandPos",
+              "sourceHandleVariable": "RightMissile"
+            },
+            {
+              "bone": "Bip01_R_Finger0",
+              "originOffset": [
+                -36.62989918365351,
+                157.57461694213995,
+                1.7130935693334257
+              ],
+              "targetSide": 1,
+              "sourcePositionVariable": "LHandPos",
+              "sourceHandleVariable": "LeftMissile"
+            }
+          ]
+        },
+        {
+          "at": 1.3330000000000002,
+          "sourceAnimationTime": 1.3330000000000002,
+          "targetNativeDistance": 1000,
+          "lanes": [
+            {
+              "bone": "Bip01_L_Finger0",
+              "originOffset": [
+                38.0422018401922,
+                157.9916900068089,
+                0.6981810188789016
+              ],
+              "targetSide": -1,
+              "sourcePositionVariable": "RHandPos",
+              "sourceHandleVariable": "RightMissile"
+            },
+            {
+              "bone": "Bip01_R_Finger0",
+              "originOffset": [
+                -36.73853721966233,
+                157.33132483380004,
+                1.5521164199124908
+              ],
+              "targetSide": 1,
+              "sourcePositionVariable": "LHandPos",
+              "sourceHandleVariable": "LeftMissile"
+            }
+          ]
+        }
+      ],
+      "sourceLandYOffset": 30,
+      "sourceOriginAdapter": "original-current-owner+exact-native-hand-sample-unit28-npc-scale-already-baked",
+      "sourceLockTargetAdapter": "captured-original-owner-land-position-plus-facing-side-distance-times28-and-y30-fixed-position-v20",
+      "sourceVariableCrossLabelsPreserved": true
+    }
+  },
+  "sourceMine2MechanismsV21": {
+    "schema": "mine2-mechanisms-runtime-draft-v21",
+    "runtimeAdmitted": false,
+    "nativeExecuted": false,
+    "sourceAuditSha256": "a14ba67b5696c38dc744067401fa78ee6cbc2821c4fab0904dbc1377c3701495",
+    "sourceModelSha256": "79b2414bdb3f8f47e838db6428ecf2c4405897ed03acf80d823bdf5d688266c4",
+    "railCallbackSha256": "6ebdf505cd19b1975ae5bb0eaa0e0850ded375e17241eefa31b0dbcb08727b66",
+    "lineGroupAdapter": "source-before-next-chain-projected2d-v21",
+    "stoneSpawnAdapter": "source-add-pos-y-unit28-once-v21",
+    "minimumRailStateTime": 0.1,
+    "railDistanceNativeExclusive": 280,
+    "stoneGravityNative": 4000,
+    "stoneTerminalNative": 2000,
+    "stoneInterval": 2,
+    "stoneRate": 50,
+    "stoneNearNative": 2000,
+    "stoneWarningSeconds": 2,
+    "lineGroups": [
+      {
+        "roomId": "Dungeon_Besma_MINE2_Normal-0",
+        "surfaceIds": [
+          0
+        ],
+        "startX": 32.0,
+        "startY": 418.00000000000006,
+        "endX": 269.3112,
+        "endY": 418.00000000000006,
+        "nativeStart": [
+          -2097.54,
+          1540,
+          0
+        ],
+        "nativeEnd": [
+          -1250,
+          1540,
+          0
+        ],
+        "sourceBeforeNext": [
+          {
+            "id": 0,
+            "before": -1,
+            "next": -1,
+            "lineSet": 2
+          }
+        ]
+      },
+      {
+        "roomId": "Dungeon_Besma_MINE2_Normal-0",
+        "surfaceIds": [
+          1
+        ],
+        "startX": 269.3112,
+        "startY": 350.80000000000007,
+        "endX": 1120.5112000000001,
+        "endY": 350.80000000000007,
+        "nativeStart": [
+          -1250,
+          1300,
+          0
+        ],
+        "nativeEnd": [
+          1790,
+          1300,
+          0
+        ],
+        "sourceBeforeNext": [
+          {
+            "id": 1,
+            "before": -1,
+            "next": -1,
+            "lineSet": 2
+          }
+        ]
+      },
+      {
+        "roomId": "Dungeon_Besma_MINE2_Normal-0",
+        "surfaceIds": [
+          2
+        ],
+        "startX": 1117.7112000000002,
+        "startY": 216.40000000000003,
+        "endX": 1378.1112,
+        "endY": 216.40000000000003,
+        "nativeStart": [
+          1780,
+          820,
+          0
+        ],
+        "nativeEnd": [
+          2710,
+          820,
+          0
+        ],
+        "sourceBeforeNext": [
+          {
+            "id": 2,
+            "before": -2,
+            "next": -1,
+            "lineSet": 2
+          }
+        ]
+      },
+      {
+        "roomId": "Dungeon_Besma_MINE2_Normal-0",
+        "surfaceIds": [
+          3
+        ],
+        "startX": 1117.7112000000002,
+        "startY": 283.6,
+        "endX": 1193.3112,
+        "endY": 283.6,
+        "nativeStart": [
+          1780,
+          1060,
+          0
+        ],
+        "nativeEnd": [
+          2050,
+          1060,
+          0
+        ],
+        "sourceBeforeNext": [
+          {
+            "id": 3,
+            "before": -2,
+            "next": -1,
+            "lineSet": 2
+          }
+        ]
+      },
+      {
+        "roomId": "Dungeon_Besma_MINE2_Normal-0",
+        "surfaceIds": [
+          4
+        ],
+        "startX": 1378.1112,
+        "startY": 283.6,
+        "endX": 1518.1112,
+        "endY": 283.6,
+        "nativeStart": [
+          2710,
+          1060,
+          0
+        ],
+        "nativeEnd": [
+          3210,
+          1060,
+          0
+        ],
+        "sourceBeforeNext": [
+          {
+            "id": 4,
+            "before": -1,
+            "next": -1,
+            "lineSet": 2
+          }
+        ]
+      },
+      {
+        "roomId": "Dungeon_Besma_MINE2_Normal-0",
+        "surfaceIds": [
+          5,
+          22,
+          6,
+          7,
+          21
+        ],
+        "startX": 1518.1112,
+        "startY": 350.80000000000007,
+        "endX": 1767.3112000000003,
+        "endY": 322.80000000000007,
+        "nativeStart": [
+          3210,
+          1300,
+          0
+        ],
+        "nativeEnd": [
+          4100,
+          1200,
+          0
+        ],
+        "sourceBeforeNext": [
+          {
+            "id": 5,
+            "before": -1,
+            "next": 22,
+            "lineSet": 2
+          },
+          {
+            "id": 22,
+            "before": 5,
+            "next": 6,
+            "lineSet": 1
+          },
+          {
+            "id": 6,
+            "before": 22,
+            "next": 7,
+            "lineSet": 1
+          },
+          {
+            "id": 7,
+            "before": 6,
+            "next": 21,
+            "lineSet": 1
+          },
+          {
+            "id": 21,
+            "before": 7,
+            "next": -1,
+            "lineSet": 0
+          }
+        ]
+      },
+      {
+        "roomId": "Dungeon_Besma_MINE2_Normal-0",
+        "surfaceIds": [
+          8
+        ],
+        "startX": 1767.3112000000003,
+        "startY": 255.60000000000002,
+        "endX": 2243.3112000000006,
+        "endY": 255.60000000000002,
+        "nativeStart": [
+          4100,
+          960,
+          0
+        ],
+        "nativeEnd": [
+          5800,
+          960,
+          0
+        ],
+        "sourceBeforeNext": [
+          {
+            "id": 8,
+            "before": -1,
+            "next": -1,
+            "lineSet": 0
+          }
+        ]
+      },
+      {
+        "roomId": "Dungeon_Besma_MINE2_Normal-0",
+        "surfaceIds": [
+          9
+        ],
+        "startX": 2243.3112000000006,
+        "startY": 188.40000000000003,
+        "endX": 2355.3112000000006,
+        "endY": 188.40000000000003,
+        "nativeStart": [
+          5800,
+          720,
+          0
+        ],
+        "nativeEnd": [
+          6200,
+          720,
+          0
+        ],
+        "sourceBeforeNext": [
+          {
+            "id": 9,
+            "before": -1,
+            "next": -1,
+            "lineSet": 0
+          }
+        ]
+      },
+      {
+        "roomId": "Dungeon_Besma_MINE2_Normal-0",
+        "surfaceIds": [
+          10
+        ],
+        "startX": 2355.3112000000006,
+        "startY": 121.2,
+        "endX": 2579.3112000000006,
+        "endY": 121.2,
+        "nativeStart": [
+          6200,
+          480,
+          0
+        ],
+        "nativeEnd": [
+          7000,
+          480,
+          0
+        ],
+        "sourceBeforeNext": [
+          {
+            "id": 10,
+            "before": -1,
+            "next": -1,
+            "lineSet": 0
+          }
+        ]
+      },
+      {
+        "roomId": "Dungeon_Besma_MINE2_Normal-0",
+        "surfaceIds": [
+          11
+        ],
+        "startX": 2579.3112000000006,
+        "startY": 188.40000000000003,
+        "endX": 2887.3112000000006,
+        "endY": 188.40000000000003,
+        "nativeStart": [
+          7000,
+          720,
+          0
+        ],
+        "nativeEnd": [
+          8100,
+          720,
+          0
+        ],
+        "sourceBeforeNext": [
+          {
+            "id": 11,
+            "before": -1,
+            "next": -1,
+            "lineSet": 0
+          }
+        ]
+      },
+      {
+        "roomId": "Dungeon_Besma_MINE2_Normal-0",
+        "surfaceIds": [
+          12
+        ],
+        "startX": 2878.9112000000005,
+        "startY": 54.0,
+        "endX": 3139.3112000000006,
+        "endY": 54.0,
+        "nativeStart": [
+          8070,
+          240,
+          0
+        ],
+        "nativeEnd": [
+          9000,
+          240,
+          0
+        ],
+        "sourceBeforeNext": [
+          {
+            "id": 12,
+            "before": -2,
+            "next": -1,
+            "lineSet": 0
+          }
+        ]
+      },
+      {
+        "roomId": "Dungeon_Besma_MINE2_Normal-0",
+        "surfaceIds": [
+          13
+        ],
+        "startX": 2878.9112000000005,
+        "startY": 121.2,
+        "endX": 2954.5112000000004,
+        "endY": 121.2,
+        "nativeStart": [
+          8070,
+          480,
+          0
+        ],
+        "nativeEnd": [
+          8340,
+          480,
+          0
+        ],
+        "sourceBeforeNext": [
+          {
+            "id": 13,
+            "before": -2,
+            "next": -1,
+            "lineSet": 0
+          }
+        ]
+      },
+      {
+        "roomId": "Dungeon_Besma_MINE2_Normal-0",
+        "surfaceIds": [
+          14
+        ],
+        "startX": 3139.3112000000006,
+        "startY": 121.2,
+        "endX": 3485.0552000000002,
+        "endY": 121.2,
+        "nativeStart": [
+          9000,
+          480,
+          0
+        ],
+        "nativeEnd": [
+          10234.8,
+          480,
+          0
+        ],
+        "sourceBeforeNext": [
+          {
+            "id": 14,
+            "before": -1,
+            "next": -1,
+            "lineSet": 0
+          }
+        ]
+      },
+      {
+        "roomId": "Dungeon_Besma_MINE2_Normal-0",
+        "surfaceIds": [
+          15
+        ],
+        "startX": 3485.0552000000002,
+        "startY": 54.0,
+        "endX": 3690.7712000000006,
+        "endY": 54.0,
+        "nativeStart": [
+          10234.8,
+          240,
+          0
+        ],
+        "nativeEnd": [
+          10969.5,
+          240,
+          0
+        ],
+        "sourceBeforeNext": [
+          {
+            "id": 15,
+            "before": -1,
+            "next": -1,
+            "lineSet": 0
+          }
+        ]
+      },
+      {
+        "roomId": "Dungeon_Besma_MINE2_Normal-0",
+        "surfaceIds": [
+          16
+        ],
+        "startX": 2681.9788000000003,
+        "startY": 255.60000000000002,
+        "endX": 2784.6436000000003,
+        "endY": 255.60000000000002,
+        "nativeStart": [
+          7366.67,
+          960,
+          0
+        ],
+        "nativeEnd": [
+          7733.33,
+          960,
+          0
+        ],
+        "sourceBeforeNext": [
+          {
+            "id": 16,
+            "before": -1,
+            "next": -1,
+            "lineSet": 0
+          }
+        ]
+      },
+      {
+        "roomId": "Dungeon_Besma_MINE2_Normal-0",
+        "surfaceIds": [
+          17
+        ],
+        "startX": 1945.8112000000003,
+        "startY": 322.80000000000007,
+        "endX": 2064.8112,
+        "endY": 322.80000000000007,
+        "nativeStart": [
+          4737.5,
+          1200,
+          0
+        ],
+        "nativeEnd": [
+          5162.5,
+          1200,
+          0
+        ],
+        "sourceBeforeNext": [
+          {
+            "id": 17,
+            "before": -1,
+            "next": -1,
+            "lineSet": 0
+          }
+        ]
+      },
+      {
+        "roomId": "Dungeon_Besma_MINE2_Normal-0",
+        "surfaceIds": [
+          18
+        ],
+        "startX": 411.17796,
+        "startY": 418.00000000000006,
+        "endX": 553.04444,
+        "endY": 418.00000000000006,
+        "nativeStart": [
+          -743.333,
+          1540,
+          0
+        ],
+        "nativeEnd": [
+          -236.667,
+          1540,
+          0
+        ],
+        "sourceBeforeNext": [
+          {
+            "id": 18,
+            "before": -1,
+            "next": -1,
+            "lineSet": 2
+          }
+        ]
+      },
+      {
+        "roomId": "Dungeon_Besma_MINE2_Normal-0",
+        "surfaceIds": [
+          19
+        ],
+        "startX": 836.7779600000001,
+        "startY": 418.00000000000006,
+        "endX": 978.6435999999999,
+        "endY": 418.00000000000006,
+        "nativeStart": [
+          776.667,
+          1540,
+          0
+        ],
+        "nativeEnd": [
+          1283.33,
+          1540,
+          0
+        ],
+        "sourceBeforeNext": [
+          {
+            "id": 19,
+            "before": -1,
+            "next": -1,
+            "lineSet": 2
+          }
+        ]
+      },
+      {
+        "roomId": "Dungeon_Besma_MINE2_Normal-0",
+        "surfaceIds": [
+          20
+        ],
+        "startX": 694.9112,
+        "startY": 485.20000000000005,
+        "endX": 836.7779600000001,
+        "endY": 485.20000000000005,
+        "nativeStart": [
+          270,
+          1780,
+          0
+        ],
+        "nativeEnd": [
+          776.667,
+          1780,
+          0
+        ],
+        "sourceBeforeNext": [
+          {
+            "id": 20,
+            "before": -1,
+            "next": -1,
+            "lineSet": 2
+          }
+        ]
+      },
+      {
+        "roomId": "Dungeon_Besma_MINE2_Normal-1",
+        "surfaceIds": [
+          0
+        ],
+        "startX": 32.0,
+        "startY": 374.9220000000001,
+        "endX": 239.20000000000002,
+        "endY": 374.9220000000001,
+        "nativeStart": [
+          -4090,
+          1486.15,
+          0
+        ],
+        "nativeEnd": [
+          -3350,
+          1486.15,
+          0
+        ],
+        "sourceBeforeNext": [
+          {
+            "id": 0,
+            "before": -1,
+            "next": -1,
+            "lineSet": 2
+          }
+        ]
+      },
+      {
+        "roomId": "Dungeon_Besma_MINE2_Normal-1",
+        "surfaceIds": [
+          1
+        ],
+        "startX": 239.20000000000002,
+        "startY": 309.36840000000007,
+        "endX": 370.8,
+        "endY": 309.36840000000007,
+        "nativeStart": [
+          -3350,
+          1252.03,
+          0
+        ],
+        "nativeEnd": [
+          -2880,
+          1252.03,
+          0
+        ],
+        "sourceBeforeNext": [
+          {
+            "id": 1,
+            "before": -1,
+            "next": -1,
+            "lineSet": 2
+          }
+        ]
+      },
+      {
+        "roomId": "Dungeon_Besma_MINE2_Normal-1",
+        "surfaceIds": [
+          2
+        ],
+        "startX": 370.8,
+        "startY": 255.60000000000002,
+        "endX": 558.4000000000001,
+        "endY": 255.60000000000002,
+        "nativeStart": [
+          -2880,
+          1060,
+          0
+        ],
+        "nativeEnd": [
+          -2210,
+          1060,
+          0
+        ],
+        "sourceBeforeNext": [
+          {
+            "id": 2,
+            "before": -1,
+            "next": -1,
+            "lineSet": 2
+          }
+        ]
+      },
+      {
+        "roomId": "Dungeon_Besma_MINE2_Normal-1",
+        "surfaceIds": [
+          3
+        ],
+        "startX": 558.4000000000001,
+        "startY": 188.40000000000003,
+        "endX": 704.0000000000001,
+        "endY": 188.40000000000003,
+        "nativeStart": [
+          -2210,
+          820,
+          0
+        ],
+        "nativeEnd": [
+          -1690,
+          820,
+          0
+        ],
+        "sourceBeforeNext": [
+          {
+            "id": 3,
+            "before": -1,
+            "next": -1,
+            "lineSet": 2
+          }
+        ]
+      },
+      {
+        "roomId": "Dungeon_Besma_MINE2_Normal-1",
+        "surfaceIds": [
+          4
+        ],
+        "startX": 704.0000000000001,
+        "startY": 121.2,
+        "endX": 1496.4,
+        "endY": 121.2,
+        "nativeStart": [
+          -1690,
+          580,
+          0
+        ],
+        "nativeEnd": [
+          1140,
+          580,
+          0
+        ],
+        "sourceBeforeNext": [
+          {
+            "id": 4,
+            "before": -1,
+            "next": -1,
+            "lineSet": 2
+          }
+        ]
+      },
+      {
+        "roomId": "Dungeon_Besma_MINE2_Normal-1",
+        "surfaceIds": [
+          5
+        ],
+        "startX": 1496.4,
+        "startY": 188.40000000000003,
+        "endX": 1650.4,
+        "endY": 188.40000000000003,
+        "nativeStart": [
+          1140,
+          820,
+          0
+        ],
+        "nativeEnd": [
+          1690,
+          820,
+          0
+        ],
+        "sourceBeforeNext": [
+          {
+            "id": 5,
+            "before": -1,
+            "next": -1,
+            "lineSet": 2
+          }
+        ]
+      },
+      {
+        "roomId": "Dungeon_Besma_MINE2_Normal-1",
+        "surfaceIds": [
+          6
+        ],
+        "startX": 1650.4,
+        "startY": 121.2,
+        "endX": 1877.2000000000003,
+        "endY": 121.2,
+        "nativeStart": [
+          1690,
+          580,
+          0
+        ],
+        "nativeEnd": [
+          2500,
+          580,
+          0
+        ],
+        "sourceBeforeNext": [
+          {
+            "id": 6,
+            "before": -1,
+            "next": -1,
+            "lineSet": 2
+          }
+        ]
+      },
+      {
+        "roomId": "Dungeon_Besma_MINE2_Normal-1",
+        "surfaceIds": [
+          7
+        ],
+        "startX": 1877.2000000000003,
+        "startY": 54.0,
+        "endX": 2577.2000000000003,
+        "endY": 54.0,
+        "nativeStart": [
+          2500,
+          340,
+          0
+        ],
+        "nativeEnd": [
+          5000,
+          340,
+          0
+        ],
+        "sourceBeforeNext": [
+          {
+            "id": 7,
+            "before": -1,
+            "next": -1,
+            "lineSet": 2
+          }
+        ]
+      },
+      {
+        "roomId": "Dungeon_Besma_MINE2_Normal-1",
+        "surfaceIds": [
+          8
+        ],
+        "startX": 2577.2000000000003,
+        "startY": 121.2,
+        "endX": 2717.2000000000003,
+        "endY": 121.2,
+        "nativeStart": [
+          5000,
+          580,
+          0
+        ],
+        "nativeEnd": [
+          5500,
+          580,
+          0
+        ],
+        "sourceBeforeNext": [
+          {
+            "id": 8,
+            "before": -1,
+            "next": -1,
+            "lineSet": 2
+          }
+        ]
+      },
+      {
+        "roomId": "Dungeon_Besma_MINE2_Normal-1",
+        "surfaceIds": [
+          9
+        ],
+        "startX": 2717.2000000000003,
+        "startY": 188.40000000000003,
+        "endX": 2941.2000000000003,
+        "endY": 188.40000000000003,
+        "nativeStart": [
+          5500,
+          820,
+          0
+        ],
+        "nativeEnd": [
+          6300,
+          820,
+          0
+        ],
+        "sourceBeforeNext": [
+          {
+            "id": 9,
+            "before": -1,
+            "next": -1,
+            "lineSet": 1
+          }
+        ]
+      },
+      {
+        "roomId": "Dungeon_Besma_MINE2_Normal-1",
+        "surfaceIds": [
+          10
+        ],
+        "startX": 3025.2000000000003,
+        "startY": 54.0,
+        "endX": 3865.2000000000003,
+        "endY": 54.0,
+        "nativeStart": [
+          6000,
+          340,
+          0
+        ],
+        "nativeEnd": [
+          9000,
+          340,
+          0
+        ],
+        "sourceBeforeNext": [
+          {
+            "id": 10,
+            "before": -1,
+            "next": -1,
+            "lineSet": 0
+          }
+        ]
+      },
+      {
+        "roomId": "Dungeon_Besma_MINE2_Normal-1",
+        "surfaceIds": [
+          11
+        ],
+        "startX": 3109.2000000000003,
+        "startY": 121.2,
+        "endX": 3257.6000000000004,
+        "endY": 121.2,
+        "nativeStart": [
+          6300,
+          580,
+          0
+        ],
+        "nativeEnd": [
+          6830,
+          580,
+          0
+        ],
+        "sourceBeforeNext": [
+          {
+            "id": 11,
+            "before": -1,
+            "next": -1,
+            "lineSet": 0
+          }
+        ]
+      },
+      {
+        "roomId": "Dungeon_Besma_MINE2_Normal-1",
+        "surfaceIds": [
+          12
+        ],
+        "startX": 3632.8,
+        "startY": 121.2,
+        "endX": 3781.2000000000003,
+        "endY": 121.2,
+        "nativeStart": [
+          8170,
+          580,
+          0
+        ],
+        "nativeEnd": [
+          8700,
+          580,
+          0
+        ],
+        "sourceBeforeNext": [
+          {
+            "id": 12,
+            "before": -1,
+            "next": -1,
+            "lineSet": 0
+          }
+        ]
+      },
+      {
+        "roomId": "Dungeon_Besma_MINE2_Normal-1",
+        "surfaceIds": [
+          13
+        ],
+        "startX": 3781.2000000000003,
+        "startY": 188.40000000000003,
+        "endX": 4005.2000000000003,
+        "endY": 188.40000000000003,
+        "nativeStart": [
+          8700,
+          820,
+          0
+        ],
+        "nativeEnd": [
+          9500,
+          820,
+          0
+        ],
+        "sourceBeforeNext": [
+          {
+            "id": 13,
+            "before": -1,
+            "next": -1,
+            "lineSet": 0
+          }
+        ]
+      },
+      {
+        "roomId": "Dungeon_Besma_MINE2_Normal-1",
+        "surfaceIds": [
+          14
+        ],
+        "startX": 4005.2000000000003,
+        "startY": 121.2,
+        "endX": 4139.6,
+        "endY": 121.2,
+        "nativeStart": [
+          9500,
+          580,
+          0
+        ],
+        "nativeEnd": [
+          9980,
+          580,
+          0
+        ],
+        "sourceBeforeNext": [
+          {
+            "id": 14,
+            "before": -1,
+            "next": -1,
+            "lineSet": 0
+          }
+        ]
+      },
+      {
+        "roomId": "Dungeon_Besma_MINE2_Normal-1",
+        "surfaceIds": [
+          15
+        ],
+        "startX": 4139.6,
+        "startY": 188.40000000000003,
+        "endX": 4285.200000000001,
+        "endY": 188.40000000000003,
+        "nativeStart": [
+          9980,
+          820,
+          0
+        ],
+        "nativeEnd": [
+          10500,
+          820,
+          0
+        ],
+        "sourceBeforeNext": [
+          {
+            "id": 15,
+            "before": -1,
+            "next": -1,
+            "lineSet": 0
+          }
+        ]
+      },
+      {
+        "roomId": "Dungeon_Besma_MINE2_Normal-1",
+        "surfaceIds": [
+          16
+        ],
+        "startX": 4285.200000000001,
+        "startY": 121.2,
+        "endX": 4509.200000000001,
+        "endY": 121.2,
+        "nativeStart": [
+          10500,
+          580,
+          0
+        ],
+        "nativeEnd": [
+          11300,
+          580,
+          0
+        ],
+        "sourceBeforeNext": [
+          {
+            "id": 16,
+            "before": -1,
+            "next": -1,
+            "lineSet": 0
+          }
+        ]
+      },
+      {
+        "roomId": "Dungeon_Besma_MINE2_Normal-1",
+        "surfaceIds": [
+          17
+        ],
+        "startX": 4509.200000000001,
+        "startY": 160.40000000000003,
+        "endX": 4789.200000000001,
+        "endY": 160.40000000000003,
+        "nativeStart": [
+          11300,
+          720,
+          0
+        ],
+        "nativeEnd": [
+          12300,
+          720,
+          0
+        ],
+        "sourceBeforeNext": [
+          {
+            "id": 17,
+            "before": -1,
+            "next": -1,
+            "lineSet": 0
+          }
+        ]
+      },
+      {
+        "roomId": "Dungeon_Besma_MINE2_Normal-1",
+        "surfaceIds": [
+          18,
+          19,
+          20,
+          21
+        ],
+        "startX": 4789.200000000001,
+        "startY": 93.2,
+        "endX": 5417.9400000000005,
+        "endY": 149.2,
+        "nativeStart": [
+          12300,
+          480,
+          0
+        ],
+        "nativeEnd": [
+          14545.5,
+          680,
+          0
+        ],
+        "sourceBeforeNext": [
+          {
+            "id": 18,
+            "before": -1,
+            "next": 19,
+            "lineSet": 0
+          },
+          {
+            "id": 19,
+            "before": 18,
+            "next": 20,
+            "lineSet": 0
+          },
+          {
+            "id": 20,
+            "before": 19,
+            "next": 21,
+            "lineSet": 0
+          },
+          {
+            "id": 21,
+            "before": 20,
+            "next": -1,
+            "lineSet": 0
+          }
+        ]
+      },
+      {
+        "roomId": "Dungeon_Besma_MINE2_Normal-1",
+        "surfaceIds": [
+          22
+        ],
+        "startX": 2343.8676,
+        "startY": 121.2,
+        "endX": 2460.5324,
+        "endY": 121.2,
+        "nativeStart": [
+          4166.67,
+          580,
+          0
+        ],
+        "nativeEnd": [
+          4583.33,
+          580,
+          0
+        ],
+        "sourceBeforeNext": [
+          {
+            "id": 22,
+            "before": -1,
+            "next": -1,
+            "lineSet": 2
+          }
+        ]
+      },
+      {
+        "roomId": "Dungeon_Besma_MINE2_Normal-1",
+        "surfaceIds": [
+          23
+        ],
+        "startX": 2110.5324,
+        "startY": 188.40000000000003,
+        "endX": 2343.8676,
+        "endY": 188.40000000000003,
+        "nativeStart": [
+          3333.33,
+          820,
+          0
+        ],
+        "nativeEnd": [
+          4166.67,
+          820,
+          0
+        ],
+        "sourceBeforeNext": [
+          {
+            "id": 23,
+            "before": -1,
+            "next": -1,
+            "lineSet": 2
+          }
+        ]
+      },
+      {
+        "roomId": "Dungeon_Besma_MINE2_Normal-1",
+        "surfaceIds": [
+          24
+        ],
+        "startX": 836.0676000000001,
+        "startY": 188.40000000000003,
+        "endX": 968.1332400000001,
+        "endY": 188.40000000000003,
+        "nativeStart": [
+          -1218.33,
+          820,
+          0
+        ],
+        "nativeEnd": [
+          -746.667,
+          820,
+          0
+        ],
+        "sourceBeforeNext": [
+          {
+            "id": 24,
+            "before": -1,
+            "next": -1,
+            "lineSet": 2
+          }
+        ]
+      },
+      {
+        "roomId": "Dungeon_Besma_MINE2_Normal-1",
+        "surfaceIds": [
+          25
+        ],
+        "startX": 1232.26676,
+        "startY": 188.40000000000003,
+        "endX": 1364.3332400000004,
+        "endY": 188.40000000000003,
+        "nativeStart": [
+          196.667,
+          820,
+          0
+        ],
+        "nativeEnd": [
+          668.333,
+          820,
+          0
+        ],
+        "sourceBeforeNext": [
+          {
+            "id": 25,
+            "before": -1,
+            "next": -1,
+            "lineSet": 2
+          }
+        ]
+      },
+      {
+        "roomId": "Dungeon_Besma_MINE2_Normal-2",
+        "surfaceIds": [
+          0
+        ],
+        "startX": 32.0,
+        "startY": 188.4,
+        "endX": 172.0,
+        "endY": 188.4,
+        "nativeStart": [
+          -2000,
+          480,
+          -187.156
+        ],
+        "nativeEnd": [
+          -1500,
+          480,
+          -187.156
+        ],
+        "sourceBeforeNext": [
+          {
+            "id": 0,
+            "before": -2,
+            "next": -1,
+            "lineSet": 0
+          }
+        ]
+      },
+      {
+        "roomId": "Dungeon_Besma_MINE2_Normal-2",
+        "surfaceIds": [
+          1
+        ],
+        "startX": 169.2,
+        "startY": 121.2,
+        "endX": 267.20000000000005,
+        "endY": 121.2,
+        "nativeStart": [
+          -1510,
+          240,
+          -187.156
+        ],
+        "nativeEnd": [
+          -1160,
+          240,
+          -187.156
+        ],
+        "sourceBeforeNext": [
+          {
+            "id": 1,
+            "before": -1,
+            "next": -1,
+            "lineSet": 0
+          }
+        ]
+      },
+      {
+        "roomId": "Dungeon_Besma_MINE2_Normal-2",
+        "surfaceIds": [
+          2
+        ],
+        "startX": 32.0,
+        "startY": 54.0,
+        "endX": 984.0000000000001,
+        "endY": 54.0,
+        "nativeStart": [
+          -2000,
+          0,
+          -187.156
+        ],
+        "nativeEnd": [
+          1400,
+          0,
+          -187.156
+        ],
+        "sourceBeforeNext": [
+          {
+            "id": 2,
+            "before": -2,
+            "next": -2,
+            "lineSet": 0
+          }
+        ]
+      },
+      {
+        "roomId": "Dungeon_Besma_MINE2_Normal-2",
+        "surfaceIds": [
+          3
+        ],
+        "startX": 748.8000000000001,
+        "startY": 121.2,
+        "endX": 846.8000000000001,
+        "endY": 121.2,
+        "nativeStart": [
+          560,
+          240,
+          -187.156
+        ],
+        "nativeEnd": [
+          910,
+          240,
+          -187.156
+        ],
+        "sourceBeforeNext": [
+          {
+            "id": 3,
+            "before": -1,
+            "next": -1,
+            "lineSet": 0
+          }
+        ]
+      },
+      {
+        "roomId": "Dungeon_Besma_MINE2_Normal-2",
+        "surfaceIds": [
+          4
+        ],
+        "startX": 844.0000000000001,
+        "startY": 188.4,
+        "endX": 984.0000000000001,
+        "endY": 188.4,
+        "nativeStart": [
+          900,
+          480,
+          -187.156
+        ],
+        "nativeEnd": [
+          1400,
+          480,
+          -187.156
+        ],
+        "sourceBeforeNext": [
+          {
+            "id": 4,
+            "before": -1,
+            "next": -2,
+            "lineSet": 0
+          }
+        ]
+      }
+    ],
+    "stoneBirths": [
+      {
+        "roomId": "Dungeon_Besma_MINE2_Normal-0",
+        "spawnIndex": 2,
+        "line": 14,
+        "x": 3223.3112000000006,
+        "baseY": 121.2,
+        "addNativeY": 1100,
+        "sourceRate": 40,
+        "sourceActive": false
+      },
+      {
+        "roomId": "Dungeon_Besma_MINE2_Normal-0",
+        "spawnIndex": 11,
+        "line": 12,
+        "x": 3004.9112000000005,
+        "baseY": 54.0,
+        "addNativeY": 1100,
+        "sourceRate": 40,
+        "sourceActive": false
+      },
+      {
+        "roomId": "Dungeon_Besma_MINE2_Normal-0",
+        "spawnIndex": 27,
+        "line": 10,
+        "x": 2481.3112000000006,
+        "baseY": 121.2,
+        "addNativeY": 1100,
+        "sourceRate": 40,
+        "sourceActive": false
+      },
+      {
+        "roomId": "Dungeon_Besma_MINE2_Normal-0",
+        "spawnIndex": 49,
+        "line": 2,
+        "x": 1285.7112000000002,
+        "baseY": 216.40000000000003,
+        "addNativeY": 800,
+        "sourceRate": 40,
+        "sourceActive": false
+      },
+      {
+        "roomId": "Dungeon_Besma_MINE2_Normal-0",
+        "spawnIndex": 88,
+        "line": 20,
+        "x": 778.9112,
+        "baseY": 485.20000000000005,
+        "addNativeY": 800,
+        "sourceRate": 40,
+        "sourceActive": false
+      },
+      {
+        "roomId": "Dungeon_Besma_MINE2_Normal-0",
+        "spawnIndex": 82,
+        "line": 18,
+        "x": 495.17796,
+        "baseY": 418.00000000000006,
+        "addNativeY": 800,
+        "sourceRate": 40,
+        "sourceActive": false
+      },
+      {
+        "roomId": "Dungeon_Besma_MINE2_Normal-1",
+        "spawnIndex": 11,
+        "line": 17,
+        "x": 4719.200000000001,
+        "baseY": 160.40000000000003,
+        "addNativeY": 1200,
+        "sourceRate": 40,
+        "sourceActive": false
+      },
+      {
+        "roomId": "Dungeon_Besma_MINE2_Normal-1",
+        "spawnIndex": 8,
+        "line": 17,
+        "x": 4593.200000000001,
+        "baseY": 160.40000000000003,
+        "addNativeY": 1200,
+        "sourceRate": 40,
+        "sourceActive": false
+      },
+      {
+        "roomId": "Dungeon_Besma_MINE2_Normal-1",
+        "spawnIndex": 27,
+        "line": 15,
+        "x": 4223.6,
+        "baseY": 188.40000000000003,
+        "addNativeY": 1200,
+        "sourceRate": 40,
+        "sourceActive": false
+      },
+      {
+        "roomId": "Dungeon_Besma_MINE2_Normal-1",
+        "spawnIndex": 123,
+        "line": 24,
+        "x": 920.06676,
+        "baseY": 188.40000000000003,
+        "addNativeY": 1200,
+        "sourceRate": 40,
+        "sourceActive": false
+      },
+      {
+        "roomId": "Dungeon_Besma_MINE2_Normal-1",
+        "spawnIndex": 126,
+        "line": 25,
+        "x": 1316.26676,
+        "baseY": 188.40000000000003,
+        "addNativeY": 1200,
+        "sourceRate": 40,
+        "sourceActive": false
+      }
+    ],
+    "wallyTimerDefault": "verified-shared-native-constructor-zero-enabled-v21",
+    "missingWaitPolicy": "report-unresolved-no-foreign-callback-no-timer-restart-v21"
+  },
+  "sourceClockAdapterV21": "Native shared constructor supplies zero+enabled. Missing WAIT callback unresolved; no foreign callback/armor helper consumed."
+}

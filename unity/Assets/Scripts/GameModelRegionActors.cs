@@ -19,6 +19,7 @@ namespace ElswordPixel
         [NonSerialized] internal Dictionary<string,RegionFunction> code;
         [NonSerialized] internal Dictionary<string,RegionSpellDefinition> projectiles;
         [NonSerialized] internal Dictionary<string,RegionSpellSet> emitters;
+        [NonSerialized] internal float walkStopRange;
     }
     [Serializable] public sealed class RegionMove {
         public string id, clip, onStart, onFrame, onEnd;
@@ -36,7 +37,11 @@ namespace ElswordPixel
         [NonSerialized] internal PeitaAttack art;
         [NonSerialized] internal bool allowsDash;
     }
-    [Serializable] public sealed class RegionEdge { public string type, target, fn; public RegionPredicate[] tests; }
+    [Serializable] public sealed class RegionEdge {
+        public string type, target, fn;
+        public RegionPredicate[] tests;
+        [NonSerialized] internal float hitConfirmUntil;
+    }
     [Serializable] public sealed class RegionPredicate { public string key, symbol; public float value; }
     [Serializable] public sealed class RegionHit {
         public float from, to, strength, launch;
@@ -145,7 +150,24 @@ namespace ElswordPixel
                 spec.emitters=new Dictionary<string,RegionSpellSet>(StringComparer.OrdinalIgnoreCase);
                 if(spec.spells!=null)foreach(var spell in spec.spells)spec.projectiles[spell.id]=spell;
                 if(spec.spellSets!=null)foreach(var set in spec.spellSets)spec.emitters[set.id]=set;
-                foreach(var node in spec.states){spec.nodes[node.id]=node;node.allowsDash=node.edges!=null&&Array.Exists(node.edges,x=>x.type=="SCT_AI_DASH");}
+                foreach(var node in spec.states){
+                    spec.nodes[node.id]=node;
+                    node.allowsDash=node.edges!=null&&Array.Exists(node.edges,x=>x.type=="SCT_AI_DASH");
+                    if(node.edges==null||node.hits==null||node.hits.Length==0)continue;
+                    foreach(var edge in node.edges){
+                        if(edge.tests==null||!Array.Exists(edge.tests,t=>t.key=="ATTACK_SUCCESS"))continue;
+                        foreach(var hit in node.hits)edge.hitConfirmUntil=Math.Max(edge.hitConfirmUntil,hit.to);
+                    }
+                }
+                // The four red knights store their approach range only in the
+                // timed WALK -> WAIT predicate. With a zero AI near distance,
+                // WALK used to restart each frame before the first decision.
+                spec.walkStopRange=spec.near;
+                if(spec.near==0&&spec.walk>0)foreach(var node in spec.states){
+                    if(node.edges==null||!Array.Exists(node.edges,x=>x.type=="SCT_AI_WALK"&&x.target==node.id))continue;
+                    foreach(var edge in node.edges)if(edge.target==spec.wait&&edge.tests!=null)
+                        foreach(var test in edge.tests)if(test.key=="DISTANCE_TO_TARGET_NEAR")spec.walkStopRange=test.value*.28f;
+                }
                 if(spec.functions!=null)foreach(var fn in spec.functions)spec.code[fn.name]=fn;
                 PeitaBehaviorRow art;
                 if(peitaBehaviors.TryGetValue(spec.id,out art)&&art.actions!=null)
@@ -281,6 +303,8 @@ namespace ElswordPixel
                 foreach(var move in spec.states)if(move.initialCooldown>0)actor.available[move.id]=move.initialCooldown;
                 if(!spec.nodes.TryGetValue(spec.start??"",out node)&&!spec.nodes.TryGetValue(spec.wait??"",out node))return true;
                 EnterRegionNode(e,actor,node);
+                if (SimpleDangerIntroductions && IsBossIntroductionActor(e))
+                    FinishRegionalBossOpening(e,actor);
             }else if(actor.suspended) {
                 actor.suspended=false;
                 if(spec.nodes.TryGetValue(spec.wait??"",out node))EnterRegionNode(e,actor,node);
@@ -305,13 +329,25 @@ namespace ElswordPixel
                 e.facing=e.x>=player.x?1:-1;
             if(node.invTo>0&&now>=node.invFrom&&now<node.invTo)e.invincible=Math.Max(e.invincible,dt*2);
             if(WyvernOwnsFlight(e))MoveWyvernInFlight(e,actor,dt);
+            else if(e.kind=="gear_trap"&&CurrentRoom.id=="hamel-waterway-core-2")MoveWaterwayGear(e,actor,dt);
             else if(!node.fixedPos) {
                 if(actor.formationActive&&(node.id.EndsWith("_WALK",StringComparison.Ordinal)||node.id.EndsWith("_DASH",StringComparison.Ordinal))){
                     float delta=actor.formationX-e.x;
                     if(Math.Abs(delta)>.025f)e.facing=delta>0?1:-1;
                     float speed=actor.passiveX!=0?Math.Abs(actor.passiveX):actor.spec.walk;
                     MoveAlongGround(e,e.x+Math.Sign(delta)*Math.Min(Math.Abs(delta),speed*dt));
-                }else if(actor.passiveX!=0)MoveAlongGround(e,Clamp(e.x+e.facing*actor.passiveX*dt,12,RoomWidth-12));
+                }else if(actor.passiveX!=0){
+                    float distance=e.facing*actor.passiveX*dt;
+                    if(spec.near==0&&spec.walkStopRange>0&&node.id.EndsWith("_WALK",StringComparison.Ordinal)){
+                        var target=RegionTarget(e);
+                        if(target!=null){
+                            float dx=target.x-e.x;
+                            if(dx!=0)e.facing=dx<0?-1:1;
+                            distance=e.facing*Math.Min(Math.Abs(distance),Math.Max(0,Math.Abs(dx)-spec.walkStopRange+PlayerHurtboxHalfWidth));
+                        }
+                    }
+                    MoveAlongGround(e,Clamp(e.x+distance,12,RoomWidth-12));
+                }
                 if(node.passiveY!=0)e.y+=node.passiveY*dt;
             }
             if(node.art!=null&&node.art.sounds!=null)while(actor.nextSound<node.art.sounds.Length&&node.art.sounds[actor.nextSound].candidateTime<=actor.time){
@@ -338,6 +374,12 @@ namespace ElswordPixel
                 float available;
                 if(!spec.nodes.TryGetValue(edge.target,out next)||actor.available.TryGetValue(edge.target,out available)&&available>actor.age)continue;
                 if(!RegionEdgeMatches(e,actor,edge))continue;
+                // The downward impulse alone lands back on the same platform.
+                // Only an explicit pursuit command may release that support.
+                if(NativeTerrain&&(edge.type=="SCT_AI_DOWN"||edge.type=="SCT_AI_DOWN_DIR")){
+                    BeginPlatformDrop(e);
+                    e.state=CombatState.Airborne;
+                }
                 EnterRegionNode(e,actor,next);
                 break;
             }
@@ -361,7 +403,7 @@ namespace ElswordPixel
             var target=RegionTarget(e);
             float targetX=e.kind=="wyvern"&&a.flightAimValid?a.flightAimX:target==null?e.x:target.x;
             float dx=target==null?Single.PositiveInfinity:Math.Abs(targetX-e.x),dy=target==null?0:target.y-e.y;
-            float near=a.alternateAi?a.spec.subNear:a.spec.near,range=a.alternateAi?a.spec.subTargetRange:a.spec.targetRange;
+            float near=a.alternateAi?a.spec.subNear:a.spec.walkStopRange,range=a.alternateAi?a.spec.subTargetRange:a.spec.targetRange;
             bool focus=(!e.passive||e.regionalAlly)&&e.aiEnabled&&target!=null&&target.hp>0&&dx<=range;
             bool flyBack=focus&&a.spec.flyArea>0&&dx<a.spec.flyArea;
             if(e.kind=="wyvern"&&flyBack){
@@ -387,6 +429,7 @@ namespace ElswordPixel
                 case "SCT_AI_WAIT":return !focus||dx<=near&&(e.kind!="wyvern"||!flyBack);
                 case "SCT_AI_SELF_COMMAND_TRANSIT":if(!a.selfCommand)return false;a.selfCommand=false;return true;
                 case "SCT_AI_WALK":case "SCT_AI_DASH":
+                    if(edge.target==node.id&&a.spec.near==0&&a.spec.walkStopRange>0)return false;
                     if(!focus||dx<=near)return false;
                     if(!node.allowsDash)return edge.type=="SCT_AI_WALK";
                     if(a.age>=a.nextWalkDecision){
@@ -396,7 +439,8 @@ namespace ElswordPixel
                     }
                     return (edge.type=="SCT_AI_DASH")==a.chooseDash;
                 case "SCT_AI_JUMP":case "SCT_AI_JUMP_DIR":return focus&&Grounded(e)&&dy>44&&dx<120;
-                case "SCT_AI_DOWN":case "SCT_AI_DOWN_DIR":return focus&&Grounded(e)&&dy< -44&&dx<120;
+                case "SCT_AI_DOWN":case "SCT_AI_DOWN_DIR":return focus&&Grounded(e)&&dy< -44&&dx<120&&
+                    (!NativeTerrain||CanDescendToward(e,e.y+dy));
                 case "SCT_AI_FLY_FRONT":return focus&&dx>a.spec.near&&(e.kind!="wyvern"||Math.Abs(dy)<=32);
                 case "SCT_AI_FLY_UP":return focus&&dy>32&&(e.kind!="wyvern"||!flyBack&&dx<=near);
                 case "SCT_AI_FLY_DOWN":return focus&&dy< -32&&(e.kind!="wyvern"||!flyBack&&dx<=near);
@@ -424,7 +468,14 @@ namespace ElswordPixel
                     case "MY_MP_MORE_THAN_PERCENT":if(a.mp*100<=a.spec.maxMp*v)return false;break;
                     case "STATE_TIME_OVER":if(a.time<=v)return false;break;
                     case "TIMER_ELAPSED0":if(a.age-RegionValue(a.timers,0)<v)return false;break;
-                    case "ANIM_EVENT_TIMER":if(!(a.PreviousMotionTime<v&&a.MotionTime>=v))return false;break;
+                    case "ANIM_EVENT_TIMER":
+                        // Combo Z checks for contact at 0.30s, but the blade only
+                        // reaches a standing player on the downswing at 0.43s.
+                        if(edge.hitConfirmUntil>v){
+                            if(a.MotionTime<v||a.PreviousMotionTime>=edge.hitConfirmUntil||
+                               !a.hit&&a.MotionTime<edge.hitConfirmUntil)return false;
+                        }else if(!(a.PreviousMotionTime<v&&a.MotionTime>=v))return false;
+                        break;
                     case "ANIM_PLAY_COUNT":if(a.MotionTime<node.duration*v)return false;break;
                     case "EVENT_INTERVAL_ID":case "EVENT_INTERBAL_ID":
                         int ix=(int)v;
@@ -438,7 +489,15 @@ namespace ElswordPixel
                     case "FLAG_TRUE":if(!a.flags.Contains((int)v))return false;break;
                     case "ATTACK_SUCCESS":if(a.hit!=(v!=0))return false;break;
                     case "GE_KEYCODE":if(e.sourceKeyCode<(int)v)return false;break;
-                    case "SAME_LINE_WITH_TARGET":if(!sensesTarget||(e.groundLine==target.groundLine)!=(v!=0))return false;break;
+                    case "SAME_LINE_WITH_TARGET":
+                        // The waiting archer has a single inverted line predicate
+                        // for its horizontal shot. Use the same lane as both walk
+                        // variants and leave the lower-platform shot to Attack B.
+                        if(!sensesTarget)return false;
+                        if(node.id=="GLITER_ARCHER_GREAT_WAIT"&&edge.target=="GLITER_ARCHER_GREAT_ATTACK"){
+                            if(Math.Abs(dy)>20)return false;
+                        }else if((e.groundLine==target.groundLine)!=(v!=0))return false;
+                        break;
                     case "HAVE_TARGET":if(focus!=(v!=0))return false;break;
                     case "TARGET_ABOVE_ME":if(!focus||(dy>0)!=(v!=0))return false;break;
                     case "TARGET_BELOW_ME":if(!focus||(dy<0)!=(v!=0))return false;break;
@@ -452,13 +511,26 @@ namespace ElswordPixel
             }
             return chance>=100||SkillRandom()*100<chance;
         }
+        // Velocity also exists on ordinary attacks (e.g. the wyvern dive).
+        // Only launch reactions with upward impulse should lift a grounded victim.
+        static HitReaction RegionReaction(string type,float launch)
+        {
+            switch(type){
+                case "RT_UP": return launch>0?HitReaction.Launch:HitReaction.Hurt;
+                case "RT_FLY": return launch>0?HitReaction.Launch:HitReaction.Knockdown;
+                case "RT_DOWN": return HitReaction.Knockdown;
+                case "RT_DUMMY_DAMAGE": case "RT_NO_DAMAGE": return HitReaction.None;
+                default: return HitReaction.Hurt;
+            }
+        }
         void RegionContact(Enemy e,RegionActorState a)
         {
             var hits=a.node.hits;
-            if(hits==null)return;
+            if(hits==null||hits.Length==0)return;
             var target=RegionTarget(e);
             if(target==null)return;
             float now=a.MotionTime;
+            AttackBox other=null;
             for(int i=0;i<hits.Length;i++) {
                 var h=hits[i];
                 float due;
@@ -468,20 +540,22 @@ namespace ElswordPixel
                 int ix=0;
                 while(ix+1<h.samples.Length&&Math.Abs(h.samples[ix+1].time-now)<Math.Abs(h.samples[ix].time-now))ix++;
                 var v=h.samples[ix].volumes;
+                if(target!=player&&other==null)other=EnemyBounds((Enemy)target);
                 for(int j=0;j+2<v.Length;j+=3) {
-                    float dx=Math.Max(0,Math.Abs(e.x+e.facing*v[j]-target.x)-10);
-                    float dy=Math.Max(0,Math.Abs(e.y+v[j+1]-target.y-23)-23);
+                    float x=e.x+e.facing*v[j],y=e.y+v[j+1];
+                    float dx=other==null?Math.Max(0,Math.Abs(x-target.x)-PlayerHurtboxHalfWidth):x-Clamp(x,other.left,other.right);
+                    float dy=other==null?y-Clamp(y,target.y,target.y+PlayerHurtboxHeight):y-Clamp(y,other.bottom,other.top);
                     if(dx*dx+dy*dy>v[j+2]*v[j+2])continue;
                     string type=table!=null?table.reaction:h.reaction;
                     float launch=table!=null?table.launch:h.launch;
-                    HitReaction reaction=type=="RT_DOWN"||type=="RT_FLY"?HitReaction.Knockdown:
-                        launch>0?HitReaction.Launch:HitReaction.Hurt;
+                    HitReaction reaction=RegionReaction(type,launch);
                     int power=(int)Math.Round((a.spec.boss?48:21)*a.physicalMultiplier);
                     int damage=(int)Math.Round((table!=null?table.power:h.strength)*power);
-                    int dealt=table!=null&&table.noDamage?(target.invincible<=0?1:0):damage<=0?0:target==player?ApplyEnemyAttackToPlayer(damage,e.x,reaction,launch):ApplyHit(target,damage,reaction,e.x,launch,false);
+                    bool contactOnly=type=="RT_NO_DAMAGE"||table!=null&&table.noDamage;
+                    int dealt=contactOnly?(target.invincible<=0?1:0):damage<=0?0:target==player?ApplyEnemyAttackToPlayer(damage,e.x,reaction,launch):ApplyHit(target,damage,reaction,e.x,launch,false);
                     if(dealt>0){
                         a.hit=true;
-                        if(a.extraDamageUntil>a.age&&(table==null||!table.noDamage))a.extraDamageContact=dealt;
+                        if(a.extraDamageUntil>a.age&&!contactOnly)a.extraDamageContact=dealt;
                         if(target==player&&a.holdBone!=null)a.holdingPlayer=true;
                         if(table!=null){ApplyRegionStatus(table,power,target);if(table.repeat)a.nextContact[i]=now+table.gap;}
                         if(table==null||!table.repeat)a.hitWindows.Add(i);

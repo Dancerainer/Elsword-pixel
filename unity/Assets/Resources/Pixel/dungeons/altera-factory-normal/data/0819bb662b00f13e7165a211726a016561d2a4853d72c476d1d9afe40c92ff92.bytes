@@ -1,0 +1,2738 @@
+{
+  "schema": "FACTORY_PROTO_IMAGEGEN_PIXEL_AND_RETAINED_PHASE_REVIEW_R1480_V1",
+  "reviewer": "/root/normal_focus_csc",
+  "scope": "Frame-level candidate artwork and unchanged current-model source-phase binding. Root independently viewed and approved first-eight style plus page02/page03 corrections; final106 supplied for integration review. No claim of Main import, gameplay playback, every native motion, or new native-equivalence.",
+  "artFrameSelfReviewPassed": true,
+  "all106IndependentlyGeneratedOriginalKeys": true,
+  "generatedUniquePNGCount": 106,
+  "generatedUniqueRGBACount": 106,
+  "poseSamples141": true,
+  "motions36": true,
+  "states46": true,
+  "originalTimingAnchorProjectionSha256": "461fac353a8f39a4c7011a9d366c8b26a5a0620ecce5dd59f3c5cf2eccb23d18",
+  "originalSourceReference": {
+    "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\source-reference-library-r718.json",
+    "sha256": "a68b1f7dd5058f1ded0b0a55df9fa7795ae109cba5b5a06a57b92f859296e207",
+    "bytes": 183920
+  },
+  "originalSourceEvidence": {
+    "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\source-reference-evidence-r718.json",
+    "sha256": "f15f608bb1e234ebf44e54cbb867131a5c7c09c44a259d9a1dd6ce57e209cbec",
+    "bytes": 310721
+  },
+  "imagegenActualOrigins": {
+    "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Factory-Proto-imagegen-pixel-redraw-candidate-r1480-r1\\imagegen-actual-output-origins.json",
+    "sha256": "e2b6877caac77b6eaa45ac129dc6b125431ad7a9b6e8021cbf0107809789487d",
+    "bytes": 11445
+  },
+  "imagegenBuiltInOnly": true,
+  "actualImagegenCalls": 16,
+  "retainedFailedAttempts": [
+    "page09 raw r1:10 source pixels unavailable within2; replaced by newly generated r2",
+    "page14 raw r1:5 source pixels unavailable within2; replaced by newly generated r2",
+    "page02 unregistered/global-Y and red-blade technical attempts remain preserved"
+  ],
+  "technicalProcessing": "Only actual imagegen RGB plus fixed32 palette, original per-pixel alpha, shared canvas/whole-row registration, local generated RGB edge extension and original blade mask hot-core registration within2 pixels. No original RGB copied and no per-actor fit/resize.",
+  "firstEightAcceptedProof": {
+    "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Factory-Proto-imagegen-pixel-redraw-candidate-r1480-r1\\candidate-first8-r1\\technical-proof.json",
+    "sha256": "78fd4c8e8fd844f99f507b3cfa0e69c4fa9419c176e40ab1075bc7ef0688a6ea",
+    "bytes": 10182
+  },
+  "firstEightRGBEdgeExtensionPixels62": true,
+  "fixedPaletteHex": [
+    "080a10",
+    "171921",
+    "292c36",
+    "434853",
+    "646e7c",
+    "909da9",
+    "bdc9d2",
+    "f2f1e6",
+    "2d0811",
+    "520d1b",
+    "7b1020",
+    "ad1528",
+    "dc2438",
+    "ff4b53",
+    "5a2009",
+    "933407",
+    "cf4d08",
+    "f97813",
+    "ffac29",
+    "ffd66a",
+    "fff3bf",
+    "d2a333",
+    "263b47",
+    "48616c",
+    "8297a0",
+    "37251f",
+    "664536",
+    "a27555",
+    "9e4f3b",
+    "e69769",
+    "edc188",
+    "ffffff"
+  ],
+  "paletteColorsUsed": 32,
+  "allOriginalDimensionsAndAlphaExact": true,
+  "allOriginalAnchorsAndScaleExact": true,
+  "noBodyOrBladeClipping": true,
+  "noCopiesUsedToFillMissingDrawings": true,
+  "newlyPaintedOrGeneratedKeys106": true,
+  "pages": [
+    {
+      "page": 1,
+      "keyCount": 8,
+      "preview": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Factory-Proto-imagegen-pixel-redraw-candidate-r1480-r1\\candidate-first8-r1\\page01-eight-exact-size-hard-alpha-32palette-5x-preview.png",
+        "sha256": "a070a20342a2de0d2879f00eb8e69a419aacb3f53ea98b6e88621528b318ca1d",
+        "bytes": 61894
+      },
+      "technicalProof": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Factory-Proto-imagegen-pixel-redraw-candidate-r1480-r1\\candidate-first8-r1\\technical-proof.json",
+        "sha256": "78fd4c8e8fd844f99f507b3cfa0e69c4fa9419c176e40ab1075bc7ef0688a6ea",
+        "bytes": 10182
+      },
+      "actualFrameVisualSelfReview": "PASS: original pose/facing/blade/limbs retained; coherent red-black/silver/orange pixel language"
+    },
+    {
+      "page": 2,
+      "keyCount": 8,
+      "preview": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Factory-Proto-imagegen-pixel-redraw-candidate-r1480-r1\\candidate-pages-r4\\page02\\page02-exact-frame-5x-preview.png",
+        "sha256": "f3510a5a7e1cabef720fc90e27d6d74811f97a941bd9c865a410111ce011c9fe",
+        "bytes": 41476
+      },
+      "technicalProof": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Factory-Proto-imagegen-pixel-redraw-candidate-r1480-r1\\candidate-pages-r4\\page02\\technical-proof.json",
+        "sha256": "ffe3cf76daedd6f37fe428c37772f1e38d091b77783d778e9eae26d438f924e2",
+        "bytes": 27006
+      },
+      "actualFrameVisualSelfReview": "PASS: original pose/facing/blade/limbs retained; coherent red-black/silver/orange pixel language"
+    },
+    {
+      "page": 3,
+      "keyCount": 8,
+      "preview": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Factory-Proto-imagegen-pixel-redraw-candidate-r1480-r1\\candidate-pages-r4\\page03\\page03-exact-frame-5x-preview.png",
+        "sha256": "0991bfdd2f9f719a710dc2846b99ca452825f3e1e51a25d5574d450622b118e8",
+        "bytes": 42702
+      },
+      "technicalProof": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Factory-Proto-imagegen-pixel-redraw-candidate-r1480-r1\\candidate-pages-r4\\page03\\technical-proof.json",
+        "sha256": "5d49b0c5e5a9b19a30adedffa4702fdf573eb3eb84b54171990269b2ba05d507",
+        "bytes": 48773
+      },
+      "actualFrameVisualSelfReview": "PASS: original pose/facing/blade/limbs retained; coherent red-black/silver/orange pixel language"
+    },
+    {
+      "page": 4,
+      "keyCount": 8,
+      "preview": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Factory-Proto-imagegen-pixel-redraw-candidate-r1480-r1\\candidate-pages-r4\\page04\\page04-exact-frame-5x-preview.png",
+        "sha256": "ce5f0f31111c24d68d3c9664481abeb177335593a8a41da45f03e5544ead9030",
+        "bytes": 38503
+      },
+      "technicalProof": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Factory-Proto-imagegen-pixel-redraw-candidate-r1480-r1\\candidate-pages-r4\\page04\\technical-proof.json",
+        "sha256": "25ad81fd6cdf9d98d4d2dd4db921971d39851ad2ce0d3948300548ef4b8b16f0",
+        "bytes": 38619
+      },
+      "actualFrameVisualSelfReview": "PASS: original pose/facing/blade/limbs retained; coherent red-black/silver/orange pixel language"
+    },
+    {
+      "page": 5,
+      "keyCount": 8,
+      "preview": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Factory-Proto-imagegen-pixel-redraw-candidate-r1480-r1\\candidate-pages-r4\\page05\\page05-exact-frame-5x-preview.png",
+        "sha256": "271fc73c972cd5009a14882487db78809e7c21edb85f5e617da4ee245acf125d",
+        "bytes": 40923
+      },
+      "technicalProof": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Factory-Proto-imagegen-pixel-redraw-candidate-r1480-r1\\candidate-pages-r4\\page05\\technical-proof.json",
+        "sha256": "e7c9cdd5af805eb6504d8fc72abb5cb5f7d5bcdf87074173cdfdba57b5c2586a",
+        "bytes": 44604
+      },
+      "actualFrameVisualSelfReview": "PASS: original pose/facing/blade/limbs retained; coherent red-black/silver/orange pixel language"
+    },
+    {
+      "page": 6,
+      "keyCount": 8,
+      "preview": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Factory-Proto-imagegen-pixel-redraw-candidate-r1480-r1\\candidate-pages-r4\\page06\\page06-exact-frame-5x-preview.png",
+        "sha256": "6da26b88a6fdcebb31e895534375ab73f9ad26ed448fb0ec20b65a016e03c9ad",
+        "bytes": 41693
+      },
+      "technicalProof": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Factory-Proto-imagegen-pixel-redraw-candidate-r1480-r1\\candidate-pages-r4\\page06\\technical-proof.json",
+        "sha256": "e43d6decb46e1b4acec71f8170adf28133bb3c77ca09d4bf35b88637d059a645",
+        "bytes": 25296
+      },
+      "actualFrameVisualSelfReview": "PASS: original pose/facing/blade/limbs retained; coherent red-black/silver/orange pixel language"
+    },
+    {
+      "page": 7,
+      "keyCount": 8,
+      "preview": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Factory-Proto-imagegen-pixel-redraw-candidate-r1480-r1\\candidate-pages-r4\\page07\\page07-exact-frame-5x-preview.png",
+        "sha256": "b72c31cca75f44234c29deafd8d11f4a7a84e40b66926d2e36cd1e14d9dc83d5",
+        "bytes": 38113
+      },
+      "technicalProof": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Factory-Proto-imagegen-pixel-redraw-candidate-r1480-r1\\candidate-pages-r4\\page07\\technical-proof.json",
+        "sha256": "7ff38cde52e4886ea5fb512131e4e948eb01f8d1fdde7db069c9df0f6cfbc947",
+        "bytes": 46746
+      },
+      "actualFrameVisualSelfReview": "PASS: original pose/facing/blade/limbs retained; coherent red-black/silver/orange pixel language"
+    },
+    {
+      "page": 8,
+      "keyCount": 8,
+      "preview": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Factory-Proto-imagegen-pixel-redraw-candidate-r1480-r1\\candidate-pages-r4\\page08\\page08-exact-frame-5x-preview.png",
+        "sha256": "7bd5d1760e4580ae2dd7da70ba754647722faad50feda02739301aae23350c64",
+        "bytes": 42991
+      },
+      "technicalProof": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Factory-Proto-imagegen-pixel-redraw-candidate-r1480-r1\\candidate-pages-r4\\page08\\technical-proof.json",
+        "sha256": "3566051bc50f57e9599efcf7c00d57a5cb14ecad07e2e7d90e12e6f70c96108e",
+        "bytes": 37282
+      },
+      "actualFrameVisualSelfReview": "PASS: original pose/facing/blade/limbs retained; coherent red-black/silver/orange pixel language"
+    },
+    {
+      "page": 9,
+      "keyCount": 8,
+      "preview": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Factory-Proto-imagegen-pixel-redraw-candidate-r1480-r1\\candidate-pages-r5\\page09\\page09-exact-frame-5x-preview.png",
+        "sha256": "75b238165014f5009ff01f25ba540488b9eb3455f98b37f5c9aaf88b2c0801dc",
+        "bytes": 44825
+      },
+      "technicalProof": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Factory-Proto-imagegen-pixel-redraw-candidate-r1480-r1\\candidate-pages-r5\\page09\\technical-proof.json",
+        "sha256": "e4afbfa19aa0e9f1122c6f1440b4a0c757794a44840a04a719a57c1ec270f0e0",
+        "bytes": 65492
+      },
+      "actualFrameVisualSelfReview": "PASS: original pose/facing/blade/limbs retained; coherent red-black/silver/orange pixel language"
+    },
+    {
+      "page": 10,
+      "keyCount": 8,
+      "preview": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Factory-Proto-imagegen-pixel-redraw-candidate-r1480-r1\\candidate-pages-r4\\page10\\page10-exact-frame-5x-preview.png",
+        "sha256": "4d87bd1f786d6b62a58472c4e45d8ced87164680a63495a7b67c1ae78b088251",
+        "bytes": 46061
+      },
+      "technicalProof": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Factory-Proto-imagegen-pixel-redraw-candidate-r1480-r1\\candidate-pages-r4\\page10\\technical-proof.json",
+        "sha256": "269c377eb8bcea5ca7e0e5bca4c30334d692d47158b279cd37fee3896050a487",
+        "bytes": 51044
+      },
+      "actualFrameVisualSelfReview": "PASS: original pose/facing/blade/limbs retained; coherent red-black/silver/orange pixel language"
+    },
+    {
+      "page": 11,
+      "keyCount": 8,
+      "preview": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Factory-Proto-imagegen-pixel-redraw-candidate-r1480-r1\\candidate-pages-r4\\page11\\page11-exact-frame-5x-preview.png",
+        "sha256": "d075a6d9c85648e93d28e04b2588623c909e4b88bb1a4cf0e8fefdd4219b7f01",
+        "bytes": 46231
+      },
+      "technicalProof": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Factory-Proto-imagegen-pixel-redraw-candidate-r1480-r1\\candidate-pages-r4\\page11\\technical-proof.json",
+        "sha256": "922b2a20d1c30bfb5124c331a2569af44c1e0757e24496a6677d401b39003485",
+        "bytes": 59131
+      },
+      "actualFrameVisualSelfReview": "PASS: original pose/facing/blade/limbs retained; coherent red-black/silver/orange pixel language"
+    },
+    {
+      "page": 12,
+      "keyCount": 8,
+      "preview": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Factory-Proto-imagegen-pixel-redraw-candidate-r1480-r1\\candidate-pages-r4\\page12\\page12-exact-frame-5x-preview.png",
+        "sha256": "a41d06bb6c5ca9276d8b29b223638e852e9d56cdd82cda6661f1161fe5196915",
+        "bytes": 40940
+      },
+      "technicalProof": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Factory-Proto-imagegen-pixel-redraw-candidate-r1480-r1\\candidate-pages-r4\\page12\\technical-proof.json",
+        "sha256": "80b4295d0a41e2db5a529d938a4d35aaad46b1572faeae0bfd3bc617022cb739",
+        "bytes": 36886
+      },
+      "actualFrameVisualSelfReview": "PASS: original pose/facing/blade/limbs retained; coherent red-black/silver/orange pixel language"
+    },
+    {
+      "page": 13,
+      "keyCount": 8,
+      "preview": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Factory-Proto-imagegen-pixel-redraw-candidate-r1480-r1\\candidate-pages-r4\\page13\\page13-exact-frame-5x-preview.png",
+        "sha256": "a086c3958f614da1fbb49ecce8f5b1e13eb4ceb48536d88abe91106da10f2092",
+        "bytes": 41652
+      },
+      "technicalProof": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Factory-Proto-imagegen-pixel-redraw-candidate-r1480-r1\\candidate-pages-r4\\page13\\technical-proof.json",
+        "sha256": "0622391f2cd2bb730988d334bfc7f48103f477137af7d780bcb87b28bdb4bfb2",
+        "bytes": 47850
+      },
+      "actualFrameVisualSelfReview": "PASS: original pose/facing/blade/limbs retained; coherent red-black/silver/orange pixel language"
+    },
+    {
+      "page": 14,
+      "keyCount": 2,
+      "preview": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Factory-Proto-imagegen-pixel-redraw-candidate-r1480-r1\\candidate-pages-r7\\page14\\page14-exact-frame-5x-preview.png",
+        "sha256": "30f4f554f8101c2f326b59e8de683458f0cc63fc1f0465d0739908a9c2ad4afe",
+        "bytes": 10201
+      },
+      "technicalProof": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Factory-Proto-imagegen-pixel-redraw-candidate-r1480-r1\\candidate-pages-r7\\page14\\technical-proof.json",
+        "sha256": "0c7625d824388d6b8dc08dfb4df6ea42a5e9296368850a59bcd5d962ce392709",
+        "bytes": 12288
+      },
+      "actualFrameVisualSelfReview": "PASS: original pose/facing/blade/limbs retained; coherent red-black/silver/orange pixel language"
+    }
+  ],
+  "frames": [
+    {
+      "key": "ref-000",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Factory-Proto-imagegen-pixel-redraw-candidate-r1480-r1\\selected-project-art-version\\FactoryProtoPixelR1480-v1\\whole\\ref-000.png",
+        "sha256": "2f73a2837a063e2c86fa6309f2307007d59fffc33f7d638743d1e43142959c68",
+        "bytes": 1267
+      },
+      "rgbaSha256": "75bcdff4b142c280872d529added1b116cb2b06c7b0a30d97feca2f01ef7df75",
+      "width": 63,
+      "height": 49,
+      "anchor": [
+        43.0,
+        47.533032688058086
+      ],
+      "sourceOriginal": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-000.png",
+        "sha256": "23e9b46c06c7aceb0d92df4311a8e411e744461ad9208b6c114a21cc940b6815",
+        "bytes": 3013
+      },
+      "originalAlphaSha256": "93c9873452dd6fb3dc8ba24df550244ceeed0df8b79f5882a0c5668269e8214c",
+      "outputAlphaSha256": "93c9873452dd6fb3dc8ba24df550244ceeed0df8b79f5882a0c5668269e8214c",
+      "imagegenPage": 1
+    },
+    {
+      "key": "ref-001",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Factory-Proto-imagegen-pixel-redraw-candidate-r1480-r1\\selected-project-art-version\\FactoryProtoPixelR1480-v1\\whole\\ref-001.png",
+        "sha256": "833c22ecf95490b6d57c2c2d6aa6da87abf6c91fb3635a85437f949a606bf827",
+        "bytes": 2145
+      },
+      "rgbaSha256": "c7351fde58c7d98a408d23ff3923c7194143a88c6231019968f724c58dcc317f",
+      "width": 63,
+      "height": 49,
+      "anchor": [
+        43.0,
+        47.533032688058086
+      ],
+      "sourceOriginal": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-001.png",
+        "sha256": "8902e0c1fa6abb844dc82fe3bd9cf3cc2e434f140764292980d7f007c4abc0f4",
+        "bytes": 3007
+      },
+      "originalAlphaSha256": "93c9873452dd6fb3dc8ba24df550244ceeed0df8b79f5882a0c5668269e8214c",
+      "outputAlphaSha256": "93c9873452dd6fb3dc8ba24df550244ceeed0df8b79f5882a0c5668269e8214c",
+      "imagegenPage": 2
+    },
+    {
+      "key": "ref-002",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Factory-Proto-imagegen-pixel-redraw-candidate-r1480-r1\\selected-project-art-version\\FactoryProtoPixelR1480-v1\\whole\\ref-002.png",
+        "sha256": "65fb465d0e260b78b1e0f0486a99842b781adac6ccf34bd5b4c5e29bcec3e9d4",
+        "bytes": 2068
+      },
+      "rgbaSha256": "0ef6a44c46bed234fc9ed37e71e54ee2386b2faad3e5cb686715219cc376833e",
+      "width": 63,
+      "height": 65,
+      "anchor": [
+        41.0,
+        60.533032688058086
+      ],
+      "sourceOriginal": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-002.png",
+        "sha256": "104f683fe2e802736eb4f29bc3ab40a7cab028d1ac96197c0a3bcb78b3bc5d8e",
+        "bytes": 2891
+      },
+      "originalAlphaSha256": "1ad1016e4962a3ecd18b345b8f997e7d1179162e1f1b446da44cebe4643cfdf8",
+      "outputAlphaSha256": "1ad1016e4962a3ecd18b345b8f997e7d1179162e1f1b446da44cebe4643cfdf8",
+      "imagegenPage": 2
+    },
+    {
+      "key": "ref-003",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Factory-Proto-imagegen-pixel-redraw-candidate-r1480-r1\\selected-project-art-version\\FactoryProtoPixelR1480-v1\\whole\\ref-003.png",
+        "sha256": "a5a17fb18fa4818e33c5f42088c50b3fc5b55c25b2f519ee19c15f07fe53a801",
+        "bytes": 1854
+      },
+      "rgbaSha256": "46dab23a6258969b8b4eb7c65f2b59d4970f8cb2df99a2c0080dd200dc7c8935",
+      "width": 57,
+      "height": 67,
+      "anchor": [
+        36.0,
+        66.53303268805809
+      ],
+      "sourceOriginal": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-003.png",
+        "sha256": "e3d8672af6b16a8735a679cc019a317428620b838089f374b0cc32fc13802b7e",
+        "bytes": 2548
+      },
+      "originalAlphaSha256": "5cec703bbfe3a8c0f432a4b7d60377484fadc9d7a51aa8198b736d8e03567d71",
+      "outputAlphaSha256": "5cec703bbfe3a8c0f432a4b7d60377484fadc9d7a51aa8198b736d8e03567d71",
+      "imagegenPage": 2
+    },
+    {
+      "key": "ref-004",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Factory-Proto-imagegen-pixel-redraw-candidate-r1480-r1\\selected-project-art-version\\FactoryProtoPixelR1480-v1\\whole\\ref-004.png",
+        "sha256": "be4bc077a66f99075c488028fd703e2b37d1d85aabc50488eb1d50f97dd5d415",
+        "bytes": 2335
+      },
+      "rgbaSha256": "a3ed9b2f7a6fdb882e1304efba068a9adb5485c1f7a447d25f5ed98e3958a763",
+      "width": 72,
+      "height": 57,
+      "anchor": [
+        36.0,
+        49.533032688058086
+      ],
+      "sourceOriginal": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-004.png",
+        "sha256": "a254f7a7a6b3cede0630ab19d07cdebdfafb90635ded6400749b6e171962e43b",
+        "bytes": 3366
+      },
+      "originalAlphaSha256": "be41aad3c3e290d24ea599c6bf84e56b2b4d5efbe6c671bec9b8d292356ff571",
+      "outputAlphaSha256": "be41aad3c3e290d24ea599c6bf84e56b2b4d5efbe6c671bec9b8d292356ff571",
+      "imagegenPage": 2
+    },
+    {
+      "key": "ref-005",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Factory-Proto-imagegen-pixel-redraw-candidate-r1480-r1\\selected-project-art-version\\FactoryProtoPixelR1480-v1\\whole\\ref-005.png",
+        "sha256": "f826a6d3711b50857daf9272c5a8482bbb467c84c26cd9e242962e8575b6b63d",
+        "bytes": 1946
+      },
+      "rgbaSha256": "72e9daa1604877864de67e6c2c0a82c5f54edc8593678570601295ca8ee642f4",
+      "width": 47,
+      "height": 38,
+      "anchor": [
+        28.0,
+        41.533032688058086
+      ],
+      "sourceOriginal": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-005.png",
+        "sha256": "c52706f85df0d536c81aded46638724c0e67b0dec90cee1f8ac9ed8c3ad4eda8",
+        "bytes": 2828
+      },
+      "originalAlphaSha256": "cd0f590959e4f23ad79b4220d8e5991f3b680cf7fc09a2691d35c9eab18f04eb",
+      "outputAlphaSha256": "cd0f590959e4f23ad79b4220d8e5991f3b680cf7fc09a2691d35c9eab18f04eb",
+      "imagegenPage": 2
+    },
+    {
+      "key": "ref-006",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Factory-Proto-imagegen-pixel-redraw-candidate-r1480-r1\\selected-project-art-version\\FactoryProtoPixelR1480-v1\\whole\\ref-006.png",
+        "sha256": "00312ef9192db823e45a7531093e2b0d284e4cd7f0660dffaf4765f27127f556",
+        "bytes": 1128
+      },
+      "rgbaSha256": "2af25015e8f478c1c11b1cd102ec2422510112c28f522213bdbc3b209e5cc92e",
+      "width": 65,
+      "height": 44,
+      "anchor": [
+        26.0,
+        44.533032688058086
+      ],
+      "sourceOriginal": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-006.png",
+        "sha256": "eb7fefe418e8e661fda62e896d9b6b907d221186c92021415b5d7a407082397b",
+        "bytes": 2530
+      },
+      "originalAlphaSha256": "4b8765fb5250b797d1cbeb81bf6723eef2f355e2bb6681a2fa04a4c29d0d9a7d",
+      "outputAlphaSha256": "4b8765fb5250b797d1cbeb81bf6723eef2f355e2bb6681a2fa04a4c29d0d9a7d",
+      "imagegenPage": 1
+    },
+    {
+      "key": "ref-007",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Factory-Proto-imagegen-pixel-redraw-candidate-r1480-r1\\selected-project-art-version\\FactoryProtoPixelR1480-v1\\whole\\ref-007.png",
+        "sha256": "9fa5d85782066077eeb5ad63520f9fe863ee984489a5bc869bb897715c9814a9",
+        "bytes": 1973
+      },
+      "rgbaSha256": "a2de1fa9e27d2ac574b70870d55e4ee1e7b98a69960fab670d5353cefd0eb771",
+      "width": 47,
+      "height": 38,
+      "anchor": [
+        28.0,
+        41.533032688058086
+      ],
+      "sourceOriginal": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-007.png",
+        "sha256": "9f22a6bf9f0d74ad63c3c9f7f9a36ff1923d1b04d262fda44fb4d38cc913ff90",
+        "bytes": 2850
+      },
+      "originalAlphaSha256": "198cc35689de6dcaae55a54dd1e92d294b4f9eb6f034d392ba73b9e4c0839a7b",
+      "outputAlphaSha256": "198cc35689de6dcaae55a54dd1e92d294b4f9eb6f034d392ba73b9e4c0839a7b",
+      "imagegenPage": 2
+    },
+    {
+      "key": "ref-008",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Factory-Proto-imagegen-pixel-redraw-candidate-r1480-r1\\selected-project-art-version\\FactoryProtoPixelR1480-v1\\whole\\ref-008.png",
+        "sha256": "90e4ccedb0b2533a9c201bd51d76351c64d404d7b46774ea56f4a822fb52e6de",
+        "bytes": 2610
+      },
+      "rgbaSha256": "4676cd46d2165115b27bfba8ef8c0ca383f7658a231337464da96686baf16dfa",
+      "width": 74,
+      "height": 54,
+      "anchor": [
+        52.0,
+        53.533032688058086
+      ],
+      "sourceOriginal": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-008.png",
+        "sha256": "55276794f18b56e350a127f2c683a0dcf67ffebbd5d31abcf44fe827f06f258d",
+        "bytes": 3479
+      },
+      "originalAlphaSha256": "5081137ddbc5a58da9cffc6bb368c5702ec6c57e588d45b756ccfbd155f7bbce",
+      "outputAlphaSha256": "5081137ddbc5a58da9cffc6bb368c5702ec6c57e588d45b756ccfbd155f7bbce",
+      "imagegenPage": 2
+    },
+    {
+      "key": "ref-009",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Factory-Proto-imagegen-pixel-redraw-candidate-r1480-r1\\selected-project-art-version\\FactoryProtoPixelR1480-v1\\whole\\ref-009.png",
+        "sha256": "f26ba8aca450f93724c5fa098c1ea711bdc1064c7ecfb96613d094ef9bcf62c2",
+        "bytes": 1237
+      },
+      "rgbaSha256": "4590f8ad1f7409c7567d1bd629b60258fe18962f080732c010606ff49bd21e68",
+      "width": 66,
+      "height": 50,
+      "anchor": [
+        46.0,
+        49.533032688058086
+      ],
+      "sourceOriginal": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-009.png",
+        "sha256": "aaec653759d7f779c19745b618477a46553adc9337007b50f579a4151ade4559",
+        "bytes": 2951
+      },
+      "originalAlphaSha256": "f265172a8e6e12ae5190957810929ec91158cee58bfafff04ac5292386712073",
+      "outputAlphaSha256": "f265172a8e6e12ae5190957810929ec91158cee58bfafff04ac5292386712073",
+      "imagegenPage": 1
+    },
+    {
+      "key": "ref-010",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Factory-Proto-imagegen-pixel-redraw-candidate-r1480-r1\\selected-project-art-version\\FactoryProtoPixelR1480-v1\\whole\\ref-010.png",
+        "sha256": "e713f449b1437d5c355ea10b29d828a514e639c0c8520f766bfa85cd311508de",
+        "bytes": 2023
+      },
+      "rgbaSha256": "587a7ce89a666f2a10934cf1ad54fec9e0ccd74d0fed155b7b97684078d1ecf9",
+      "width": 68,
+      "height": 50,
+      "anchor": [
+        47.0,
+        49.533032688058086
+      ],
+      "sourceOriginal": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-010.png",
+        "sha256": "f91220b0463125b644544d0c016bf6b423ae39144fd368444ebfc8a6e2a0aa3d",
+        "bytes": 3000
+      },
+      "originalAlphaSha256": "d2347510c7f107d961662d8c301583baa7716f21c193f5965f8672c7b220d7ea",
+      "outputAlphaSha256": "d2347510c7f107d961662d8c301583baa7716f21c193f5965f8672c7b220d7ea",
+      "imagegenPage": 2
+    },
+    {
+      "key": "ref-011",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Factory-Proto-imagegen-pixel-redraw-candidate-r1480-r1\\selected-project-art-version\\FactoryProtoPixelR1480-v1\\whole\\ref-011.png",
+        "sha256": "ea7a271b334aaad1f1fdf86bc64de86d648722db235c198d0f460630093f46ce",
+        "bytes": 2129
+      },
+      "rgbaSha256": "3eca73fedd4f5e3e4b8341f633db92cd50d23b7de869734d3498edc6247dea79",
+      "width": 47,
+      "height": 47,
+      "anchor": [
+        27.0,
+        44.533032688058086
+      ],
+      "sourceOriginal": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-011.png",
+        "sha256": "2544e520786a1c74fa77f9612783b1268a79a53de8b71859a3266036cf6fba1f",
+        "bytes": 3063
+      },
+      "originalAlphaSha256": "bed68ad2fb6559f100078436204e0ca6817a4b95fb6fd3f07b9b20e3407e5f5d",
+      "outputAlphaSha256": "bed68ad2fb6559f100078436204e0ca6817a4b95fb6fd3f07b9b20e3407e5f5d",
+      "imagegenPage": 3
+    },
+    {
+      "key": "ref-012",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Factory-Proto-imagegen-pixel-redraw-candidate-r1480-r1\\selected-project-art-version\\FactoryProtoPixelR1480-v1\\whole\\ref-012.png",
+        "sha256": "83bcfbb422df154e56396cc16240d1d85eb65ef845238e23ef0fc785261fda10",
+        "bytes": 2321
+      },
+      "rgbaSha256": "515a752f874aaa7fb4c1751265d00e22e8e7c7a58eaf095966f7754e43a2552a",
+      "width": 51,
+      "height": 48,
+      "anchor": [
+        23.0,
+        47.533032688058086
+      ],
+      "sourceOriginal": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-012.png",
+        "sha256": "6444300617b08b0c0f6d38ccb9bf12f149dc87756bd8c94de3f22912517bc28f",
+        "bytes": 3095
+      },
+      "originalAlphaSha256": "dda5f8e58365bc11a0d2acf0c40a0da101c8462cbbda19c316e09afd7236ddbe",
+      "outputAlphaSha256": "dda5f8e58365bc11a0d2acf0c40a0da101c8462cbbda19c316e09afd7236ddbe",
+      "imagegenPage": 3
+    },
+    {
+      "key": "ref-013",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Factory-Proto-imagegen-pixel-redraw-candidate-r1480-r1\\selected-project-art-version\\FactoryProtoPixelR1480-v1\\whole\\ref-013.png",
+        "sha256": "2166e6c4b30e1557cfac58c58c05d03052bc6d49055b281a9700f4fe0377be42",
+        "bytes": 2304
+      },
+      "rgbaSha256": "146cd69f49b9907c166911a99eb5000ce162c60e6848f2c9fd83c0164fd50a03",
+      "width": 75,
+      "height": 42,
+      "anchor": [
+        26.0,
+        42.533032688058086
+      ],
+      "sourceOriginal": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-013.png",
+        "sha256": "a5ad1468590e23ff04f72d8407c76baf4a3706bf892b1da9c1d390bdd6dc7a95",
+        "bytes": 3234
+      },
+      "originalAlphaSha256": "d09c2250dfbfa570039c9cdabb0dd3830a74c78e87886d9f7e7715a41fb08cac",
+      "outputAlphaSha256": "d09c2250dfbfa570039c9cdabb0dd3830a74c78e87886d9f7e7715a41fb08cac",
+      "imagegenPage": 3
+    },
+    {
+      "key": "ref-014",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Factory-Proto-imagegen-pixel-redraw-candidate-r1480-r1\\selected-project-art-version\\FactoryProtoPixelR1480-v1\\whole\\ref-014.png",
+        "sha256": "96a4d9e4e2fff37752befcbce981ff28a403c97fa660322c0dc32157706f1e62",
+        "bytes": 2476
+      },
+      "rgbaSha256": "6351a9219f48a60b1af1ef32b81336066640973774131270154b40b887d47ab1",
+      "width": 65,
+      "height": 56,
+      "anchor": [
+        45.0,
+        47.533032688058086
+      ],
+      "sourceOriginal": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-014.png",
+        "sha256": "1abd76b58d6f6d3ccba77f6e3e6792a929c83cf955ad269399b9b8bf84ddcd85",
+        "bytes": 3518
+      },
+      "originalAlphaSha256": "1e87f8b5ea1e755d76a8491949f56872b1bc046c25c2a531a210d5bf8b8ee204",
+      "outputAlphaSha256": "1e87f8b5ea1e755d76a8491949f56872b1bc046c25c2a531a210d5bf8b8ee204",
+      "imagegenPage": 3
+    },
+    {
+      "key": "ref-015",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Factory-Proto-imagegen-pixel-redraw-candidate-r1480-r1\\selected-project-art-version\\FactoryProtoPixelR1480-v1\\whole\\ref-015.png",
+        "sha256": "0b23302ecd8f41bfab6a6ff78322f91ba0af7f32ff317b6d4e3b87f16a89a25a",
+        "bytes": 2484
+      },
+      "rgbaSha256": "67b4692c518676b6c4dcfc092894546189fa1d99f1e816475c9afcd988dac33e",
+      "width": 73,
+      "height": 48,
+      "anchor": [
+        45.0,
+        47.533032688058086
+      ],
+      "sourceOriginal": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-015.png",
+        "sha256": "c3328894c7786dc3409cc3dce0d1fb30d369685d4ff1a04874095ff90590e2f9",
+        "bytes": 3398
+      },
+      "originalAlphaSha256": "03959aee1d162edb157b1706f4799cf0286cb785bb3ddd78a6f2505f37773d13",
+      "outputAlphaSha256": "03959aee1d162edb157b1706f4799cf0286cb785bb3ddd78a6f2505f37773d13",
+      "imagegenPage": 3
+    },
+    {
+      "key": "ref-016",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Factory-Proto-imagegen-pixel-redraw-candidate-r1480-r1\\selected-project-art-version\\FactoryProtoPixelR1480-v1\\whole\\ref-016.png",
+        "sha256": "47d9c153fc6ba627f2f0e70226dd811c0d9bf51a2d3e1d0ffc4806911cc0d54e",
+        "bytes": 2378
+      },
+      "rgbaSha256": "ff7903f7ba2e4f5d55d04c0411a3acb6e84af67c9d67f1b8888361063291d1e0",
+      "width": 68,
+      "height": 62,
+      "anchor": [
+        22.0,
+        52.533032688058086
+      ],
+      "sourceOriginal": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-016.png",
+        "sha256": "5e863ddc1314db2c3490ce4af2015bc90abd02a8d4f988bf4b17cd622bd1a0b6",
+        "bytes": 3302
+      },
+      "originalAlphaSha256": "1829390706b5cf9d97fd55ceaec1a08735ba983007afc9d2cd37dd3a9b139a2f",
+      "outputAlphaSha256": "1829390706b5cf9d97fd55ceaec1a08735ba983007afc9d2cd37dd3a9b139a2f",
+      "imagegenPage": 3
+    },
+    {
+      "key": "ref-017",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Factory-Proto-imagegen-pixel-redraw-candidate-r1480-r1\\selected-project-art-version\\FactoryProtoPixelR1480-v1\\whole\\ref-017.png",
+        "sha256": "5d43447571ea6a7bb9c7b09c59e1c5e301647b7cdf37b6aaf757c7dfb8d5e629",
+        "bytes": 1794
+      },
+      "rgbaSha256": "4438d41d04b4a2d0f08e5799c096cca4ba1f71dafcff0b0f8b57acdb91a0bf70",
+      "width": 54,
+      "height": 47,
+      "anchor": [
+        13.0,
+        48.533032688058086
+      ],
+      "sourceOriginal": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-017.png",
+        "sha256": "43a95df87162fba86961c2da397fdae7109dce9ab4a8556a86d6fab65517039e",
+        "bytes": 2491
+      },
+      "originalAlphaSha256": "02548f9e6fdcd924cf7c15ff86c70e5afbc832b0e19ae11911dbc3152fc35191",
+      "outputAlphaSha256": "02548f9e6fdcd924cf7c15ff86c70e5afbc832b0e19ae11911dbc3152fc35191",
+      "imagegenPage": 3
+    },
+    {
+      "key": "ref-018",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Factory-Proto-imagegen-pixel-redraw-candidate-r1480-r1\\selected-project-art-version\\FactoryProtoPixelR1480-v1\\whole\\ref-018.png",
+        "sha256": "c11903c7ca16b00c7306e63f6838f54aded407ec6bf66fcd9faa7c7400e845c8",
+        "bytes": 1986
+      },
+      "rgbaSha256": "6b31e13ed91831df75c554aa1c54d3db3f4529b368e8a3fbc91fe72e8cbdabe2",
+      "width": 54,
+      "height": 56,
+      "anchor": [
+        20.0,
+        68.53303268805809
+      ],
+      "sourceOriginal": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-018.png",
+        "sha256": "f223e3623eef2c8a22a4b24541968c418bd3ef7aaa0c1d325637255134726348",
+        "bytes": 2821
+      },
+      "originalAlphaSha256": "460887bde6e5f116dc27f207bc890f959ea3992fa04facfd83d499a248da68b3",
+      "outputAlphaSha256": "460887bde6e5f116dc27f207bc890f959ea3992fa04facfd83d499a248da68b3",
+      "imagegenPage": 3
+    },
+    {
+      "key": "ref-019",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Factory-Proto-imagegen-pixel-redraw-candidate-r1480-r1\\selected-project-art-version\\FactoryProtoPixelR1480-v1\\whole\\ref-019.png",
+        "sha256": "26b2606d6628412925c93128205256731b557c6d3b18125e7c3b6b1d378e1152",
+        "bytes": 2446
+      },
+      "rgbaSha256": "0e9762963db11ca96e25252cc5a898c7483e214e3436820d2eeb4f08718e1a73",
+      "width": 47,
+      "height": 51,
+      "anchor": [
+        22.0,
+        58.533032688058086
+      ],
+      "sourceOriginal": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-019.png",
+        "sha256": "bc259f61838a680ad5a68ada14c77d3a30711a6b058e0f7f180e4f4cdeb9dd7f",
+        "bytes": 3367
+      },
+      "originalAlphaSha256": "6c67ff5f7016a7bb681b23a7a701abd509fc639cc754ae37358b5814fbb8438f",
+      "outputAlphaSha256": "6c67ff5f7016a7bb681b23a7a701abd509fc639cc754ae37358b5814fbb8438f",
+      "imagegenPage": 4
+    },
+    {
+      "key": "ref-020",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Factory-Proto-imagegen-pixel-redraw-candidate-r1480-r1\\selected-project-art-version\\FactoryProtoPixelR1480-v1\\whole\\ref-020.png",
+        "sha256": "98d6e798113122a1cc6baef11409a5fcddcc13482d576b718ddac807f16f2006",
+        "bytes": 2115
+      },
+      "rgbaSha256": "d74ed7f45e2e2412b8bedb06a2a28080b1150e19ab3ba14ee1a65f9dd87a3e24",
+      "width": 55,
+      "height": 47,
+      "anchor": [
+        24.0,
+        61.533032688058086
+      ],
+      "sourceOriginal": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-020.png",
+        "sha256": "6879ba0e16c8e1cb817e29a5b0be7f2cb8c4000055cac2f7eec2f9dfedc9496b",
+        "bytes": 3056
+      },
+      "originalAlphaSha256": "ad5232ec2da4d1b282a9fb737dc05cd138b3429dbb22d03c186e31b19951f229",
+      "outputAlphaSha256": "ad5232ec2da4d1b282a9fb737dc05cd138b3429dbb22d03c186e31b19951f229",
+      "imagegenPage": 4
+    },
+    {
+      "key": "ref-021",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Factory-Proto-imagegen-pixel-redraw-candidate-r1480-r1\\selected-project-art-version\\FactoryProtoPixelR1480-v1\\whole\\ref-021.png",
+        "sha256": "e5845329536d6b59b3c69d500e973f066cf6b1cd87bbe75d93b24a5a3a195461",
+        "bytes": 1495
+      },
+      "rgbaSha256": "4d0ff096e16a1afde7a185bb09db01f82bfc995e83d46e416702b533b282b89c",
+      "width": 62,
+      "height": 20,
+      "anchor": [
+        27.0,
+        31.533032688058086
+      ],
+      "sourceOriginal": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-021.png",
+        "sha256": "85af486b2ca0bfad027aa2da14b033487820dd21f9653fafa109072bef113737",
+        "bytes": 1787
+      },
+      "originalAlphaSha256": "798642a360ab31ad13c34768e20345c30cdcd703319fea0cf94db1eb57664b99",
+      "outputAlphaSha256": "798642a360ab31ad13c34768e20345c30cdcd703319fea0cf94db1eb57664b99",
+      "imagegenPage": 4
+    },
+    {
+      "key": "ref-022",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Factory-Proto-imagegen-pixel-redraw-candidate-r1480-r1\\selected-project-art-version\\FactoryProtoPixelR1480-v1\\whole\\ref-022.png",
+        "sha256": "554e95eb5a92466618a2e10bf8298caa8549753e44fe7944056abd6eb07a2e7d",
+        "bytes": 1367
+      },
+      "rgbaSha256": "db2bed1a251e2589fe92a85a498c3ac8c5b01b98bc868b324df4f92162c61150",
+      "width": 63,
+      "height": 21,
+      "anchor": [
+        27.0,
+        36.533032688058086
+      ],
+      "sourceOriginal": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-022.png",
+        "sha256": "489677b72043af2b6a0bbdd88756082f09890516db8b26ffdcb8ae235c13ddfe",
+        "bytes": 1859
+      },
+      "originalAlphaSha256": "22f09133ec3541f66271ede12c945948f23703f854f1a08c591d097822b45b65",
+      "outputAlphaSha256": "22f09133ec3541f66271ede12c945948f23703f854f1a08c591d097822b45b65",
+      "imagegenPage": 4
+    },
+    {
+      "key": "ref-023",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Factory-Proto-imagegen-pixel-redraw-candidate-r1480-r1\\selected-project-art-version\\FactoryProtoPixelR1480-v1\\whole\\ref-023.png",
+        "sha256": "bec9d9e09d6f9f2f94262e336ae6af1c33e445cee430646712225a4ad30feeb5",
+        "bytes": 1379
+      },
+      "rgbaSha256": "8dbee08e4bbaf992e0a632224e3694420e58a8a86641801d90f9026931784b65",
+      "width": 63,
+      "height": 21,
+      "anchor": [
+        27.0,
+        36.533032688058086
+      ],
+      "sourceOriginal": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-023.png",
+        "sha256": "3604e772508c67365dd875620eb8bc78fb5ebd5380a93ab805a7484c922a27a0",
+        "bytes": 1837
+      },
+      "originalAlphaSha256": "0344eea4e2a3e0a10a3283ae8a98d5f974a4bfc58fa8767aa34693c6f13034a7",
+      "outputAlphaSha256": "0344eea4e2a3e0a10a3283ae8a98d5f974a4bfc58fa8767aa34693c6f13034a7",
+      "imagegenPage": 4
+    },
+    {
+      "key": "ref-024",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Factory-Proto-imagegen-pixel-redraw-candidate-r1480-r1\\selected-project-art-version\\FactoryProtoPixelR1480-v1\\whole\\ref-024.png",
+        "sha256": "a724cb93ab171a3608900fff4075814b9f69227386da39368b9b404614006a94",
+        "bytes": 2216
+      },
+      "rgbaSha256": "0f876424eae330635ee571b79cf1823e523c6b6be3b32dee59e478538b814058",
+      "width": 56,
+      "height": 46,
+      "anchor": [
+        33.0,
+        54.533032688058086
+      ],
+      "sourceOriginal": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-024.png",
+        "sha256": "868049d4b557e41db106cfc2cc4fb2a12bb0e057fdfa8b8c41ca7c94fb246346",
+        "bytes": 3252
+      },
+      "originalAlphaSha256": "65f9331a235b0587430f40923173a7718bd83c14c3c3ee2d6e16e06733244806",
+      "outputAlphaSha256": "65f9331a235b0587430f40923173a7718bd83c14c3c3ee2d6e16e06733244806",
+      "imagegenPage": 4
+    },
+    {
+      "key": "ref-025",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Factory-Proto-imagegen-pixel-redraw-candidate-r1480-r1\\selected-project-art-version\\FactoryProtoPixelR1480-v1\\whole\\ref-025.png",
+        "sha256": "afc1cd708f2f6945db32e67170203bc6b11ba653eca1e712693312b157c9e2c9",
+        "bytes": 2237
+      },
+      "rgbaSha256": "d21a63097422afbfc563df47de6b5d92b7600a6b55efd70ac49bbd482b643366",
+      "width": 56,
+      "height": 46,
+      "anchor": [
+        33.0,
+        54.533032688058086
+      ],
+      "sourceOriginal": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-025.png",
+        "sha256": "a5b4316219c0a1db9dcfec2dada78555e9f4cafba2490251c2718282f2b34a9e",
+        "bytes": 3234
+      },
+      "originalAlphaSha256": "1efaf4e3b65468b4c976995cf2bfe9d9c6b13d1ad2306acd969e944f99df18fa",
+      "outputAlphaSha256": "1efaf4e3b65468b4c976995cf2bfe9d9c6b13d1ad2306acd969e944f99df18fa",
+      "imagegenPage": 4
+    },
+    {
+      "key": "ref-026",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Factory-Proto-imagegen-pixel-redraw-candidate-r1480-r1\\selected-project-art-version\\FactoryProtoPixelR1480-v1\\whole\\ref-026.png",
+        "sha256": "520b2b251d8cd5cdac7a3a959e37952feae3e6d2465af0f0576c6de84282d881",
+        "bytes": 2123
+      },
+      "rgbaSha256": "d9c2b99d526c86e3d438d3b04c916d2796dc9836f41dfcaae4efbb5ecd22434e",
+      "width": 66,
+      "height": 54,
+      "anchor": [
+        60.0,
+        41.533032688058086
+      ],
+      "sourceOriginal": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-026.png",
+        "sha256": "35c726aef8335d8d366be1a3739ec3617c996fc092915474894874d2a5c26e0e",
+        "bytes": 2977
+      },
+      "originalAlphaSha256": "530544ac85b1d22baedf8095fb6e483757de87a2f481e14b5bb56902fbb2566a",
+      "outputAlphaSha256": "530544ac85b1d22baedf8095fb6e483757de87a2f481e14b5bb56902fbb2566a",
+      "imagegenPage": 4
+    },
+    {
+      "key": "ref-027",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Factory-Proto-imagegen-pixel-redraw-candidate-r1480-r1\\selected-project-art-version\\FactoryProtoPixelR1480-v1\\whole\\ref-027.png",
+        "sha256": "674f24ccefc41c84f51cbabc4f5e85f22ed6e6fee9619fafa22107eb805a4949",
+        "bytes": 2182
+      },
+      "rgbaSha256": "466d409df6361ede7e26d68d46775037f142511dc8b79fb7198e5a1b70cec339",
+      "width": 66,
+      "height": 54,
+      "anchor": [
+        60.0,
+        41.533032688058086
+      ],
+      "sourceOriginal": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-027.png",
+        "sha256": "ba55993b4f744a178d48430a37532487bd35f23a377be795425f530e68f7af97",
+        "bytes": 2980
+      },
+      "originalAlphaSha256": "6b606a8ca0630990c32303482d13e86a594d8c91cc85ea9a056d91cd40d86807",
+      "outputAlphaSha256": "6b606a8ca0630990c32303482d13e86a594d8c91cc85ea9a056d91cd40d86807",
+      "imagegenPage": 5
+    },
+    {
+      "key": "ref-028",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Factory-Proto-imagegen-pixel-redraw-candidate-r1480-r1\\selected-project-art-version\\FactoryProtoPixelR1480-v1\\whole\\ref-028.png",
+        "sha256": "0e3834bb765c44c09b819dd8486a4e2b13fe62dc02d4e6988d4cae1415f42b21",
+        "bytes": 2138
+      },
+      "rgbaSha256": "bc764d6fd20c28f20f0566bf3abeb924d1d0c8a17374ef083c003c0336195903",
+      "width": 66,
+      "height": 54,
+      "anchor": [
+        60.0,
+        41.533032688058086
+      ],
+      "sourceOriginal": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-028.png",
+        "sha256": "5f0030d9d7165ca30bf6e33f3876e7cc9fea129b9d9cf1feb82ca081c747bc49",
+        "bytes": 2972
+      },
+      "originalAlphaSha256": "a26ac829560216f3ce9ad78198d870adef3e1f7c77a8332bd015a8ddc1e5e2ce",
+      "outputAlphaSha256": "a26ac829560216f3ce9ad78198d870adef3e1f7c77a8332bd015a8ddc1e5e2ce",
+      "imagegenPage": 5
+    },
+    {
+      "key": "ref-029",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Factory-Proto-imagegen-pixel-redraw-candidate-r1480-r1\\selected-project-art-version\\FactoryProtoPixelR1480-v1\\whole\\ref-029.png",
+        "sha256": "92b8e2ff0ab6a889a14ea48140e512d38455414267912786fec749467c7a57aa",
+        "bytes": 1921
+      },
+      "rgbaSha256": "2d26eb1ae08773f45c9948c8c2259103cc019cb47a7c039c5d0e59e32ce57662",
+      "width": 55,
+      "height": 40,
+      "anchor": [
+        5.0,
+        44.533032688058086
+      ],
+      "sourceOriginal": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-029.png",
+        "sha256": "1668d9ca758dd3beceefe21b63bce35adad4ecfdc7e4bd63801da97fe788e3be",
+        "bytes": 2680
+      },
+      "originalAlphaSha256": "9af20a333668805101754d49595cfcab3f202e87f1756780421fe7f30c143a54",
+      "outputAlphaSha256": "9af20a333668805101754d49595cfcab3f202e87f1756780421fe7f30c143a54",
+      "imagegenPage": 5
+    },
+    {
+      "key": "ref-030",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Factory-Proto-imagegen-pixel-redraw-candidate-r1480-r1\\selected-project-art-version\\FactoryProtoPixelR1480-v1\\whole\\ref-030.png",
+        "sha256": "b66dee67c0f678ffd1d32502b13fa60972e6f6fa15d67d2d581e8f95caa6a5eb",
+        "bytes": 1947
+      },
+      "rgbaSha256": "87f65280c02775aab35fd750de5ace8c94529d1da2b2db887ae7a3c78116329f",
+      "width": 55,
+      "height": 40,
+      "anchor": [
+        5.0,
+        44.533032688058086
+      ],
+      "sourceOriginal": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-030.png",
+        "sha256": "9ce4588eb94100ee0896e80321fcb0f06611232ca80db5864434bbdcfbc2c908",
+        "bytes": 2664
+      },
+      "originalAlphaSha256": "2a536ad88d85232a696a4f96263c64ffec63db2dd86165833ee0e0bc6e2b8c51",
+      "outputAlphaSha256": "2a536ad88d85232a696a4f96263c64ffec63db2dd86165833ee0e0bc6e2b8c51",
+      "imagegenPage": 5
+    },
+    {
+      "key": "ref-031",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Factory-Proto-imagegen-pixel-redraw-candidate-r1480-r1\\selected-project-art-version\\FactoryProtoPixelR1480-v1\\whole\\ref-031.png",
+        "sha256": "1e18af1fa5b26e64fc14295429635d471d88795aa50de7d81cb1742d7b1712cc",
+        "bytes": 2071
+      },
+      "rgbaSha256": "4f376dd8fd43098fcd1109efa07da430cafe17e68c55e2eb38ba696d9a93641c",
+      "width": 70,
+      "height": 42,
+      "anchor": [
+        40.0,
+        49.533032688058086
+      ],
+      "sourceOriginal": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-031.png",
+        "sha256": "292771babe074d0d4c1be169d548911b695019e794f6692a6d4805dda850cadc",
+        "bytes": 2783
+      },
+      "originalAlphaSha256": "85cd4c7cadaa114b7c55ef5bddfe8a72cbc8684f5dd73db33e629494e7cf20fb",
+      "outputAlphaSha256": "85cd4c7cadaa114b7c55ef5bddfe8a72cbc8684f5dd73db33e629494e7cf20fb",
+      "imagegenPage": 5
+    },
+    {
+      "key": "ref-032",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Factory-Proto-imagegen-pixel-redraw-candidate-r1480-r1\\selected-project-art-version\\FactoryProtoPixelR1480-v1\\whole\\ref-032.png",
+        "sha256": "4c96278005eb5d2e2ba3ea30d9441e69edc4e19643187bb15ad6e6b9dc8301f5",
+        "bytes": 2227
+      },
+      "rgbaSha256": "f95de237a3c9fd31c140aa315df465f6926cae115f89550d0d145ef2ede0f769",
+      "width": 47,
+      "height": 49,
+      "anchor": [
+        23.0,
+        46.533032688058086
+      ],
+      "sourceOriginal": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-032.png",
+        "sha256": "e6f69502b16e2fc37251c67cc68338229d197ba7cb07794d4884786bcd6579e0",
+        "bytes": 3020
+      },
+      "originalAlphaSha256": "49e2e29712da8047fe1948ddee5eb3578e6507993504118ad780460c4672570e",
+      "outputAlphaSha256": "49e2e29712da8047fe1948ddee5eb3578e6507993504118ad780460c4672570e",
+      "imagegenPage": 5
+    },
+    {
+      "key": "ref-033",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Factory-Proto-imagegen-pixel-redraw-candidate-r1480-r1\\selected-project-art-version\\FactoryProtoPixelR1480-v1\\whole\\ref-033.png",
+        "sha256": "0c7b9f94f79e4da5c204822100636f097fb984ee560856c6a8b38c855e982b13",
+        "bytes": 2514
+      },
+      "rgbaSha256": "a8aaa9ae52357c4ec3536d842d56ada41a17fd62503ac80d73e703a476f9bf81",
+      "width": 66,
+      "height": 56,
+      "anchor": [
+        28.0,
+        44.533032688058086
+      ],
+      "sourceOriginal": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-033.png",
+        "sha256": "9fe00185106cc2804a718e29cca0b88f8ec9e43f17aa4ce26fd235d040745a53",
+        "bytes": 3409
+      },
+      "originalAlphaSha256": "8b5ed017d58a17cbc96300eeb4fd1cd1bbfde0f4543dcb3a8bbff91e0d791fae",
+      "outputAlphaSha256": "8b5ed017d58a17cbc96300eeb4fd1cd1bbfde0f4543dcb3a8bbff91e0d791fae",
+      "imagegenPage": 5
+    },
+    {
+      "key": "ref-034",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Factory-Proto-imagegen-pixel-redraw-candidate-r1480-r1\\selected-project-art-version\\FactoryProtoPixelR1480-v1\\whole\\ref-034.png",
+        "sha256": "ce9119d5f9b309cc8b80bc47c7e0bb4f44b13735b1d0eeaac31f6099779591b3",
+        "bytes": 2267
+      },
+      "rgbaSha256": "5655f093c1c4a8323b526b6bdc4d1431889ef77e7daf896d7ea0cf00e71c8f62",
+      "width": 36,
+      "height": 52,
+      "anchor": [
+        22.0,
+        38.533032688058086
+      ],
+      "sourceOriginal": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-034.png",
+        "sha256": "f6471afcb12af23fc880966213ea8a096bfa5f4a0d72eb41fef20e43c8078f88",
+        "bytes": 2851
+      },
+      "originalAlphaSha256": "5c94c9c4d7d11d8f0a5ececbb58d66b5c86ffdac6c6ff6fe1cf9176599d199dc",
+      "outputAlphaSha256": "5c94c9c4d7d11d8f0a5ececbb58d66b5c86ffdac6c6ff6fe1cf9176599d199dc",
+      "imagegenPage": 5
+    },
+    {
+      "key": "ref-035",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Factory-Proto-imagegen-pixel-redraw-candidate-r1480-r1\\selected-project-art-version\\FactoryProtoPixelR1480-v1\\whole\\ref-035.png",
+        "sha256": "7d347f200d0336dac46764119f61d55e9f7651fb07a25ee75e7e4a6f3391304f",
+        "bytes": 1950
+      },
+      "rgbaSha256": "fcf57203bca8611dafa92ad7bef19a99f199165ed883cd30a8245b538b7631a0",
+      "width": 36,
+      "height": 52,
+      "anchor": [
+        22.0,
+        38.533032688058086
+      ],
+      "sourceOriginal": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-035.png",
+        "sha256": "4f5a82c76d72220dad222c480c6acee076939816cddcebaa9e4b66450511b6f8",
+        "bytes": 2777
+      },
+      "originalAlphaSha256": "dfed7cc842bca899387c4adb03b8f33f82cbcd2232d016daac020a98887a1845",
+      "outputAlphaSha256": "dfed7cc842bca899387c4adb03b8f33f82cbcd2232d016daac020a98887a1845",
+      "imagegenPage": 6
+    },
+    {
+      "key": "ref-036",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Factory-Proto-imagegen-pixel-redraw-candidate-r1480-r1\\selected-project-art-version\\FactoryProtoPixelR1480-v1\\whole\\ref-036.png",
+        "sha256": "c0214603714949a8a80f3eb8ad0dcd5caa88b8394328b989fdff7c43884965db",
+        "bytes": 1955
+      },
+      "rgbaSha256": "54335ffe8bbb130de88f1a95e539263f64258553d773eb2d9c2656c4ed027302",
+      "width": 36,
+      "height": 52,
+      "anchor": [
+        22.0,
+        38.533032688058086
+      ],
+      "sourceOriginal": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-036.png",
+        "sha256": "be34fc0ecfbec6f9f38a24d1948fc99a1908ebf34717fd9adf0f1e9ea11d3f6c",
+        "bytes": 2841
+      },
+      "originalAlphaSha256": "ea0ff4a92a9c3ab4172a85c5066eb316639306cfe7e53ad80e207d0d554023ff",
+      "outputAlphaSha256": "ea0ff4a92a9c3ab4172a85c5066eb316639306cfe7e53ad80e207d0d554023ff",
+      "imagegenPage": 6
+    },
+    {
+      "key": "ref-037",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Factory-Proto-imagegen-pixel-redraw-candidate-r1480-r1\\selected-project-art-version\\FactoryProtoPixelR1480-v1\\whole\\ref-037.png",
+        "sha256": "028a9bc20171032c7716ce5f695898d86e9e9ff5a6d6d8f6bd915402e9e4ba67",
+        "bytes": 2417
+      },
+      "rgbaSha256": "4197a420d064461394216a72b8788aaf9dc0117bed8aa4f3b5e8c885bc03ce03",
+      "width": 71,
+      "height": 52,
+      "anchor": [
+        48.0,
+        49.533032688058086
+      ],
+      "sourceOriginal": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-037.png",
+        "sha256": "0592fdf1a1d7eed0ec169d9d9225cec0f32ce4e94d935063ddfea85df85773a5",
+        "bytes": 3374
+      },
+      "originalAlphaSha256": "0a316912e77a7c3af0986873f65c668520997ecd2a610383d3a589a26a794042",
+      "outputAlphaSha256": "0a316912e77a7c3af0986873f65c668520997ecd2a610383d3a589a26a794042",
+      "imagegenPage": 6
+    },
+    {
+      "key": "ref-038",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Factory-Proto-imagegen-pixel-redraw-candidate-r1480-r1\\selected-project-art-version\\FactoryProtoPixelR1480-v1\\whole\\ref-038.png",
+        "sha256": "c3e89dc0474918f154706c84259f94953c0a57150c1c3905add160b8a7bca297",
+        "bytes": 1791
+      },
+      "rgbaSha256": "ee8009b2ee3cc9477f0972cb6a0f91d1b653d2e07d427ead804c8d4669810dc5",
+      "width": 49,
+      "height": 45,
+      "anchor": [
+        33.0,
+        44.533032688058086
+      ],
+      "sourceOriginal": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-038.png",
+        "sha256": "1dd9e57d5bce9dbf90817b5223f003ad470a0a2773b8978ea06079b86407605d",
+        "bytes": 2507
+      },
+      "originalAlphaSha256": "54a197ccab82426d23f303a7bd905910e77a39299082d56e2263ce08b990601c",
+      "outputAlphaSha256": "54a197ccab82426d23f303a7bd905910e77a39299082d56e2263ce08b990601c",
+      "imagegenPage": 6
+    },
+    {
+      "key": "ref-039",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Factory-Proto-imagegen-pixel-redraw-candidate-r1480-r1\\selected-project-art-version\\FactoryProtoPixelR1480-v1\\whole\\ref-039.png",
+        "sha256": "9adaebc37cacbea562ee352a3b62cd3d0a0d37befab831a4fef389452890fe6a",
+        "bytes": 1981
+      },
+      "rgbaSha256": "99e4f2cd35570f64a8117a9efafcdc96eb577215a4230e4ba5b60755eb6aeb42",
+      "width": 50,
+      "height": 45,
+      "anchor": [
+        24.0,
+        45.533032688058086
+      ],
+      "sourceOriginal": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-039.png",
+        "sha256": "22615bda533022f730dc38b7c1ca0ad4e33250ef6197f013d3645390b3b96e84",
+        "bytes": 2836
+      },
+      "originalAlphaSha256": "0a602b99ea71724136e8c76c31540646780ca4613df75ed512f925d4b7f7c664",
+      "outputAlphaSha256": "0a602b99ea71724136e8c76c31540646780ca4613df75ed512f925d4b7f7c664",
+      "imagegenPage": 6
+    },
+    {
+      "key": "ref-040",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Factory-Proto-imagegen-pixel-redraw-candidate-r1480-r1\\selected-project-art-version\\FactoryProtoPixelR1480-v1\\whole\\ref-040.png",
+        "sha256": "df7d24fdf1a46d8aad09133d1a162224c3f50e45ac5e39c95f09de527840b66f",
+        "bytes": 2342
+      },
+      "rgbaSha256": "59f510003f23a0c91c64957613cbfbb3e4ef7f362bc76ca0cbbd4f1aee2989c8",
+      "width": 61,
+      "height": 51,
+      "anchor": [
+        29.0,
+        49.533032688058086
+      ],
+      "sourceOriginal": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-040.png",
+        "sha256": "007a617c12b465f4c0a55bf3c7c19054a70ce6a5a59e6c28fadc6140b2a23b02",
+        "bytes": 3361
+      },
+      "originalAlphaSha256": "41cb8724cb3fff6016cf0e7206aeb01aaf00d59ba043b2a2c2d55e80389986f7",
+      "outputAlphaSha256": "41cb8724cb3fff6016cf0e7206aeb01aaf00d59ba043b2a2c2d55e80389986f7",
+      "imagegenPage": 6
+    },
+    {
+      "key": "ref-041",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Factory-Proto-imagegen-pixel-redraw-candidate-r1480-r1\\selected-project-art-version\\FactoryProtoPixelR1480-v1\\whole\\ref-041.png",
+        "sha256": "79dafa2fa598249a57e639a1df42a12f6458fe3343445b533a6f256258880fe3",
+        "bytes": 2429
+      },
+      "rgbaSha256": "1cf869c5d8b438de1aa04b8b5fc1eb5eb023c0245482aaae7dbefa9b73aeba0a",
+      "width": 76,
+      "height": 48,
+      "anchor": [
+        49.0,
+        46.533032688058086
+      ],
+      "sourceOriginal": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-041.png",
+        "sha256": "a264dc09bf1633ca3c8e59ffe9c52df50f80ad08c1b2069ef16867913b2e3b79",
+        "bytes": 3482
+      },
+      "originalAlphaSha256": "7d4c17235c0726e23d6296d875d16e084ced2fe3cc91370136131929b176f0cb",
+      "outputAlphaSha256": "7d4c17235c0726e23d6296d875d16e084ced2fe3cc91370136131929b176f0cb",
+      "imagegenPage": 6
+    },
+    {
+      "key": "ref-042",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Factory-Proto-imagegen-pixel-redraw-candidate-r1480-r1\\selected-project-art-version\\FactoryProtoPixelR1480-v1\\whole\\ref-042.png",
+        "sha256": "390c6d8978dc3f34bbceaf67c9c2b2ead4590a6c93d6d89449fe94acb84fb8d1",
+        "bytes": 2159
+      },
+      "rgbaSha256": "b0da264a3f4ed0a0ac40f422138b09b632f5f2f127d41a225ab1ca2609ad4e8e",
+      "width": 57,
+      "height": 47,
+      "anchor": [
+        34.0,
+        44.533032688058086
+      ],
+      "sourceOriginal": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-042.png",
+        "sha256": "38a130beb3620a64ea741130882298e47a982ce07f160cf228b68aa075573488",
+        "bytes": 3031
+      },
+      "originalAlphaSha256": "e6f5e51e07d54714c57ab71e6ae725537dd3dc59c6a0ff9881899c4e2a368734",
+      "outputAlphaSha256": "e6f5e51e07d54714c57ab71e6ae725537dd3dc59c6a0ff9881899c4e2a368734",
+      "imagegenPage": 6
+    },
+    {
+      "key": "ref-043",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Factory-Proto-imagegen-pixel-redraw-candidate-r1480-r1\\selected-project-art-version\\FactoryProtoPixelR1480-v1\\whole\\ref-043.png",
+        "sha256": "e8ff7591aa031d0d4dd7db8cbfc878e05fd38ba34ba3cc5ea6c5886f91a7428e",
+        "bytes": 2501
+      },
+      "rgbaSha256": "d9a07e96e3b279acb64eb6bbfbcf6b9fb977ad2839e9a07f146a2669c6f3d7ee",
+      "width": 59,
+      "height": 52,
+      "anchor": [
+        35.0,
+        49.533032688058086
+      ],
+      "sourceOriginal": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-043.png",
+        "sha256": "b53883c6b9abae3f966a42c68e132fc4841c9d9bea3228a9cddbd559d0674e27",
+        "bytes": 3434
+      },
+      "originalAlphaSha256": "162f85dae416eb810343cbe8780f237a08b9486f1e466917c3e4496d3e290c8f",
+      "outputAlphaSha256": "162f85dae416eb810343cbe8780f237a08b9486f1e466917c3e4496d3e290c8f",
+      "imagegenPage": 7
+    },
+    {
+      "key": "ref-044",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Factory-Proto-imagegen-pixel-redraw-candidate-r1480-r1\\selected-project-art-version\\FactoryProtoPixelR1480-v1\\whole\\ref-044.png",
+        "sha256": "5c018d3d8aefdf94f587c9083265b5ce50954628527d273f3be702ca7d97096b",
+        "bytes": 1664
+      },
+      "rgbaSha256": "b2bdb07bd66b5bd3936320a53379f25d0f7b79606d27cdec26bc25331cae1a67",
+      "width": 61,
+      "height": 47,
+      "anchor": [
+        24.0,
+        59.533032688058086
+      ],
+      "sourceOriginal": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-044.png",
+        "sha256": "b68c5671c0d3e9c56e48a1eeddf29d6d6091f1bb041a264870ccdca17f3af0c6",
+        "bytes": 2392
+      },
+      "originalAlphaSha256": "51692cda3a49377fdcd892b5f46b744833f800e525406e6d892ec7deb1752b5e",
+      "outputAlphaSha256": "51692cda3a49377fdcd892b5f46b744833f800e525406e6d892ec7deb1752b5e",
+      "imagegenPage": 7
+    },
+    {
+      "key": "ref-045",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Factory-Proto-imagegen-pixel-redraw-candidate-r1480-r1\\selected-project-art-version\\FactoryProtoPixelR1480-v1\\whole\\ref-045.png",
+        "sha256": "3aeef96d67a38e141401d872f19422d39b4fc775ad0d4bee632850af4b12da2f",
+        "bytes": 1474
+      },
+      "rgbaSha256": "2351089bf903a98711e500053414f968db115b86085a254874496ff17201681f",
+      "width": 82,
+      "height": 29,
+      "anchor": [
+        35.0,
+        45.533032688058086
+      ],
+      "sourceOriginal": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-045.png",
+        "sha256": "eaef492f06d55cb4c347f23fb35977b25419c435f37441875ceaf938a99dd693",
+        "bytes": 2052
+      },
+      "originalAlphaSha256": "2960c591c181076d78c289d50e414748885d77debc4e92d3cf017b8f54676022",
+      "outputAlphaSha256": "2960c591c181076d78c289d50e414748885d77debc4e92d3cf017b8f54676022",
+      "imagegenPage": 7
+    },
+    {
+      "key": "ref-046",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Factory-Proto-imagegen-pixel-redraw-candidate-r1480-r1\\selected-project-art-version\\FactoryProtoPixelR1480-v1\\whole\\ref-046.png",
+        "sha256": "5a55f5b855b0e2fbabe267af4f9bf3d01968523e1479a29e165975ce723aca98",
+        "bytes": 1397
+      },
+      "rgbaSha256": "ad5793a94f8c1cb4a47b2ed71fed53de4cdf94107d5889f989ca89bbb8bbe654",
+      "width": 83,
+      "height": 17,
+      "anchor": [
+        37.0,
+        31.533032688058086
+      ],
+      "sourceOriginal": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-046.png",
+        "sha256": "480fa5f55674014908e1b3689bf70c67f3cf0d30fa89374137ede77e2c492115",
+        "bytes": 1844
+      },
+      "originalAlphaSha256": "ea70f8cd8482b6eb2408441570fd375b557bbb42ce94e1e7a4165c8f662d7528",
+      "outputAlphaSha256": "ea70f8cd8482b6eb2408441570fd375b557bbb42ce94e1e7a4165c8f662d7528",
+      "imagegenPage": 7
+    },
+    {
+      "key": "ref-047",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Factory-Proto-imagegen-pixel-redraw-candidate-r1480-r1\\selected-project-art-version\\FactoryProtoPixelR1480-v1\\whole\\ref-047.png",
+        "sha256": "64ec4ed9478ef1b0d6126c642954f642bae22c17a387dac82e1589170b8b0e34",
+        "bytes": 2130
+      },
+      "rgbaSha256": "bfaad9fd0b255292802e9cf720480d20d22a0dd485fb8accf7e9b0645f115082",
+      "width": 54,
+      "height": 53,
+      "anchor": [
+        6.0,
+        46.533032688058086
+      ],
+      "sourceOriginal": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-047.png",
+        "sha256": "2a2c50977d4e4d0a70288225deb4ad328db6d74016284198bf754ca55180db6e",
+        "bytes": 2995
+      },
+      "originalAlphaSha256": "cc2cc7c0d47b244ca9707305b56c485ee430309b8bcc78743330befd70240769",
+      "outputAlphaSha256": "cc2cc7c0d47b244ca9707305b56c485ee430309b8bcc78743330befd70240769",
+      "imagegenPage": 7
+    },
+    {
+      "key": "ref-048",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Factory-Proto-imagegen-pixel-redraw-candidate-r1480-r1\\selected-project-art-version\\FactoryProtoPixelR1480-v1\\whole\\ref-048.png",
+        "sha256": "cf5dd1d258b4fe59f06931c9272226333c82fa4fa03a7552176ac76b042ad350",
+        "bytes": 2011
+      },
+      "rgbaSha256": "3b3305d768388c81c5282ee8b556b8a77ee53c172f45f02007e7c5c9ba609736",
+      "width": 48,
+      "height": 55,
+      "anchor": [
+        24.0,
+        65.53303268805809
+      ],
+      "sourceOriginal": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-048.png",
+        "sha256": "d55e73989db1221e335abab0b360d20d9099117c304f6e490a0c96b08a04b159",
+        "bytes": 2930
+      },
+      "originalAlphaSha256": "6bb9a2addf5f2f4508790e4bd301de24418365aea6a0b89c860979ce9eadb6be",
+      "outputAlphaSha256": "6bb9a2addf5f2f4508790e4bd301de24418365aea6a0b89c860979ce9eadb6be",
+      "imagegenPage": 7
+    },
+    {
+      "key": "ref-049",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Factory-Proto-imagegen-pixel-redraw-candidate-r1480-r1\\selected-project-art-version\\FactoryProtoPixelR1480-v1\\whole\\ref-049.png",
+        "sha256": "41ba35a9fe8dd81e240c067028081ac9176d3fab1d37a0a9c6d435dcddc11d0f",
+        "bytes": 1520
+      },
+      "rgbaSha256": "2680cbfb22119c4de62460cc015488f6992cae2012b93ff83a1abe00d8741f6d",
+      "width": 63,
+      "height": 23,
+      "anchor": [
+        28.0,
+        38.533032688058086
+      ],
+      "sourceOriginal": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-049.png",
+        "sha256": "ffa46ff53df83ae4456b303cfd8025e77a7ac00cbc65dbf1753c9266767ac399",
+        "bytes": 1919
+      },
+      "originalAlphaSha256": "c57cdc76c6096afacace679dfd093a3ba2a1802934168049e55b9563652f630e",
+      "outputAlphaSha256": "c57cdc76c6096afacace679dfd093a3ba2a1802934168049e55b9563652f630e",
+      "imagegenPage": 7
+    },
+    {
+      "key": "ref-050",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Factory-Proto-imagegen-pixel-redraw-candidate-r1480-r1\\selected-project-art-version\\FactoryProtoPixelR1480-v1\\whole\\ref-050.png",
+        "sha256": "909babd02b712942ddadc08f315e44dea75e75543f9016d831b3db22ce49baaf",
+        "bytes": 812
+      },
+      "rgbaSha256": "aa7532d85034b925c390a5964c302d746840ff570a004b29c5fc87c84448cd5c",
+      "width": 63,
+      "height": 19,
+      "anchor": [
+        27.0,
+        34.533032688058086
+      ],
+      "sourceOriginal": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-050.png",
+        "sha256": "87b6beb46f532c535ec4dc9724a766c85968a460c571dceec8e884719087210a",
+        "bytes": 1814
+      },
+      "originalAlphaSha256": "d05a4569c9fc802668844059e4fc53c5d602d22cf07a1eb23e8f2ada77a7b09a",
+      "outputAlphaSha256": "d05a4569c9fc802668844059e4fc53c5d602d22cf07a1eb23e8f2ada77a7b09a",
+      "imagegenPage": 1
+    },
+    {
+      "key": "ref-051",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Factory-Proto-imagegen-pixel-redraw-candidate-r1480-r1\\selected-project-art-version\\FactoryProtoPixelR1480-v1\\whole\\ref-051.png",
+        "sha256": "1265ecf9598d662e38a4d5decf0c06b30af15791b1610c6ec0afa4545464476e",
+        "bytes": 2170
+      },
+      "rgbaSha256": "f7877a50204f8ca85ecc484887bcdbcb71aa8fdf93f7b2784d50e6d53219ed26",
+      "width": 54,
+      "height": 48,
+      "anchor": [
+        37.0,
+        47.533032688058086
+      ],
+      "sourceOriginal": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-051.png",
+        "sha256": "bd06d427e7725b40eef484e921c56bd3723800b635b085f019ee2a6e5ac61790",
+        "bytes": 2821
+      },
+      "originalAlphaSha256": "85ddbd43c5d0bc546e433f95341fde5d455f9e1c84b1075a199f43a1223bc13e",
+      "outputAlphaSha256": "85ddbd43c5d0bc546e433f95341fde5d455f9e1c84b1075a199f43a1223bc13e",
+      "imagegenPage": 7
+    },
+    {
+      "key": "ref-052",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Factory-Proto-imagegen-pixel-redraw-candidate-r1480-r1\\selected-project-art-version\\FactoryProtoPixelR1480-v1\\whole\\ref-052.png",
+        "sha256": "2364c28072eb11332d2725aba9476c8de4814065cb54d91434033f21b58ea41d",
+        "bytes": 2285
+      },
+      "rgbaSha256": "bc7c0f05a8a8e213318065458afb1eef4ccd6daef7a05f484ef15d93b1abe24c",
+      "width": 61,
+      "height": 49,
+      "anchor": [
+        42.0,
+        47.533032688058086
+      ],
+      "sourceOriginal": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-052.png",
+        "sha256": "db05b44395cfa9e07125bdf286f5822bc85a35641d7bf5cf931957a1ff1b445f",
+        "bytes": 3113
+      },
+      "originalAlphaSha256": "87b0d3fd5d9ec44bf6f78e20eb2b20154340c4de3af7cb7e0aa6b8d189d46068",
+      "outputAlphaSha256": "87b0d3fd5d9ec44bf6f78e20eb2b20154340c4de3af7cb7e0aa6b8d189d46068",
+      "imagegenPage": 8
+    },
+    {
+      "key": "ref-053",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Factory-Proto-imagegen-pixel-redraw-candidate-r1480-r1\\selected-project-art-version\\FactoryProtoPixelR1480-v1\\whole\\ref-053.png",
+        "sha256": "6193eee20c269bcfba3db526fee10154b7d89fa18892e009fa932eb88a7d0e22",
+        "bytes": 2253
+      },
+      "rgbaSha256": "e26bde7fcab4d322544a6860a8762428b873684f54f7427399457dcdf2029d55",
+      "width": 47,
+      "height": 45,
+      "anchor": [
+        20.0,
+        44.533032688058086
+      ],
+      "sourceOriginal": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-053.png",
+        "sha256": "112006ef1c057cbdafdcb648a01a423e4ad468da83b16f3c1a4b0a51e7841316",
+        "bytes": 2980
+      },
+      "originalAlphaSha256": "c6c9b8d1e87bc056295da984bb32c2dd297edafa62374ef4f3683ab96be6956b",
+      "outputAlphaSha256": "c6c9b8d1e87bc056295da984bb32c2dd297edafa62374ef4f3683ab96be6956b",
+      "imagegenPage": 8
+    },
+    {
+      "key": "ref-054",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Factory-Proto-imagegen-pixel-redraw-candidate-r1480-r1\\selected-project-art-version\\FactoryProtoPixelR1480-v1\\whole\\ref-054.png",
+        "sha256": "9f0c359d4388e6a6d57cc46fd05ebbfa3cf02359375ab289cce7e275181282a5",
+        "bytes": 1353
+      },
+      "rgbaSha256": "f087a426b1116f9d4803b44f99adc2c544395e8541b909145f6f2ecc07d03067",
+      "width": 54,
+      "height": 52,
+      "anchor": [
+        26.0,
+        48.533032688058086
+      ],
+      "sourceOriginal": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-054.png",
+        "sha256": "486f7fcfa289ae5b9fddb0aae90279185c346e4481e33b910c6795ddcb58d98e",
+        "bytes": 3312
+      },
+      "originalAlphaSha256": "27a60031a275c70a29ecef5d4b6638f211a40c6d4c90f9affd3646cefa044a42",
+      "outputAlphaSha256": "27a60031a275c70a29ecef5d4b6638f211a40c6d4c90f9affd3646cefa044a42",
+      "imagegenPage": 1
+    },
+    {
+      "key": "ref-055",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Factory-Proto-imagegen-pixel-redraw-candidate-r1480-r1\\selected-project-art-version\\FactoryProtoPixelR1480-v1\\whole\\ref-055.png",
+        "sha256": "ea5693d2a9640d457e872c1c2ad610826690a3a84d84f8f3f5dd0fc8ef7f6e42",
+        "bytes": 2355
+      },
+      "rgbaSha256": "75b0abf2f5129c90ea3c039376fd20b974676014681428dcdf1916cb6186fe63",
+      "width": 48,
+      "height": 51,
+      "anchor": [
+        24.0,
+        49.533032688058086
+      ],
+      "sourceOriginal": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-055.png",
+        "sha256": "096326a9ffcf6d1dcd3b1ea81121ecfa0f4a9a93703a2a0e07a856a790f3c3af",
+        "bytes": 3031
+      },
+      "originalAlphaSha256": "a16b2581ea4d262243431ad93b8326dcd438dfb5ff1df49fda47c902a547709c",
+      "outputAlphaSha256": "a16b2581ea4d262243431ad93b8326dcd438dfb5ff1df49fda47c902a547709c",
+      "imagegenPage": 8
+    },
+    {
+      "key": "ref-056",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Factory-Proto-imagegen-pixel-redraw-candidate-r1480-r1\\selected-project-art-version\\FactoryProtoPixelR1480-v1\\whole\\ref-056.png",
+        "sha256": "f0ba12f44e0789f143c2df8ca2a55fadb2142acd9bdf077e567cf5d1a4a58884",
+        "bytes": 2233
+      },
+      "rgbaSha256": "104f986314d5e59f67f0d503be6ffd0f2bd33d3cbc3d00253c88a753c8321802",
+      "width": 68,
+      "height": 43,
+      "anchor": [
+        35.0,
+        41.533032688058086
+      ],
+      "sourceOriginal": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-056.png",
+        "sha256": "0597ebec87c165ce18efb025731fd61de0e6bdcc9c6c78ffd6977ceb70a67be5",
+        "bytes": 3085
+      },
+      "originalAlphaSha256": "857c431bbd49f80360d9aec28da6e6dcefb0572730bbdc5ec5eb8e3a2981c740",
+      "outputAlphaSha256": "857c431bbd49f80360d9aec28da6e6dcefb0572730bbdc5ec5eb8e3a2981c740",
+      "imagegenPage": 8
+    },
+    {
+      "key": "ref-057",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Factory-Proto-imagegen-pixel-redraw-candidate-r1480-r1\\selected-project-art-version\\FactoryProtoPixelR1480-v1\\whole\\ref-057.png",
+        "sha256": "a56d11165c60dc09d10666b30eac58f7af69557cdcb15f29cbdbe44bab3503bc",
+        "bytes": 1236
+      },
+      "rgbaSha256": "cf49a4340b5e76bf1274db77cf32d42196514cd2b8643424397de73c07be0772",
+      "width": 49,
+      "height": 45,
+      "anchor": [
+        26.0,
+        42.533032688058086
+      ],
+      "sourceOriginal": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-057.png",
+        "sha256": "20b1de017d045b41dfd2431ad86239a32e150eb2cc99e866c7c35b1795d0c566",
+        "bytes": 2872
+      },
+      "originalAlphaSha256": "ee9b1801ef1d4a497f834a4bd808056193adb5b2c30a310646016335f238686b",
+      "outputAlphaSha256": "ee9b1801ef1d4a497f834a4bd808056193adb5b2c30a310646016335f238686b",
+      "imagegenPage": 1
+    },
+    {
+      "key": "ref-058",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Factory-Proto-imagegen-pixel-redraw-candidate-r1480-r1\\selected-project-art-version\\FactoryProtoPixelR1480-v1\\whole\\ref-058.png",
+        "sha256": "beec928926ffe07a49a0e58b8c1f12ca06c9542f24db420eb81ea102c2f608f0",
+        "bytes": 1950
+      },
+      "rgbaSha256": "56dc5aad8fe7f70e0d8a9ee3c438afc600eff946a0e418b0f93afdc022740f90",
+      "width": 49,
+      "height": 42,
+      "anchor": [
+        26.0,
+        41.533032688058086
+      ],
+      "sourceOriginal": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-058.png",
+        "sha256": "1f23d3f6c047862f9ea7da591d95a204eb28d72f10a6d6d645cf9cbe502d5b9c",
+        "bytes": 2735
+      },
+      "originalAlphaSha256": "91d6061b5e2b595788f58a7c7a75813b5254695d99b3186755cc55a018495e4d",
+      "outputAlphaSha256": "91d6061b5e2b595788f58a7c7a75813b5254695d99b3186755cc55a018495e4d",
+      "imagegenPage": 8
+    },
+    {
+      "key": "ref-059",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Factory-Proto-imagegen-pixel-redraw-candidate-r1480-r1\\selected-project-art-version\\FactoryProtoPixelR1480-v1\\whole\\ref-059.png",
+        "sha256": "a2ffcede975826efe5a9b131bf013b071c9c162644045d513e201710a64c82a2",
+        "bytes": 2362
+      },
+      "rgbaSha256": "e399271285e8611095a5579bfc1fb5b2edd6c615d95960a8be1580c265c21d90",
+      "width": 68,
+      "height": 43,
+      "anchor": [
+        35.0,
+        41.533032688058086
+      ],
+      "sourceOriginal": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-059.png",
+        "sha256": "ba74bef1514ef247545bca7711d6d56d10e3fe7f7ba12527e763d4b124b320f5",
+        "bytes": 3255
+      },
+      "originalAlphaSha256": "54e982b615e9bc1e565b93adf84667e024fbc5928d5980b8e6cdf561d51e6f25",
+      "outputAlphaSha256": "54e982b615e9bc1e565b93adf84667e024fbc5928d5980b8e6cdf561d51e6f25",
+      "imagegenPage": 8
+    },
+    {
+      "key": "ref-060",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Factory-Proto-imagegen-pixel-redraw-candidate-r1480-r1\\selected-project-art-version\\FactoryProtoPixelR1480-v1\\whole\\ref-060.png",
+        "sha256": "b705aa1c139ad4a8217d2ac7fdc1cc826e90bbb54390679b050d4a5e56660152",
+        "bytes": 2400
+      },
+      "rgbaSha256": "a98290a7e5ec652ee14d6f2bf770af505038d6f30e39c47ab4ee79d18ad4c461",
+      "width": 60,
+      "height": 56,
+      "anchor": [
+        23.0,
+        49.533032688058086
+      ],
+      "sourceOriginal": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-060.png",
+        "sha256": "8202db4b6c4779888383b7e07e47b6e91919ea07ccc2f749c25df3fd7af9d7a6",
+        "bytes": 3342
+      },
+      "originalAlphaSha256": "2616bb7a86c996d24005ba652f1015c73a9dcffc4c1b54704dc7b081c48959e1",
+      "outputAlphaSha256": "2616bb7a86c996d24005ba652f1015c73a9dcffc4c1b54704dc7b081c48959e1",
+      "imagegenPage": 8
+    },
+    {
+      "key": "ref-061",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Factory-Proto-imagegen-pixel-redraw-candidate-r1480-r1\\selected-project-art-version\\FactoryProtoPixelR1480-v1\\whole\\ref-061.png",
+        "sha256": "4057fff6ba9c72ca6bc36a89b08cd43caa2f2075e9bb35105c18853681635745",
+        "bytes": 2457
+      },
+      "rgbaSha256": "2f8ca3e9482e2849eaa9cb3526270973f4a561cce9323e24c9cf9da8efa04410",
+      "width": 64,
+      "height": 50,
+      "anchor": [
+        33.0,
+        48.533032688058086
+      ],
+      "sourceOriginal": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-061.png",
+        "sha256": "ec9de20ab544a1812163503c41cf0660058c8fb777ed39f07f310998b9bc768c",
+        "bytes": 3404
+      },
+      "originalAlphaSha256": "ffc0febe55f5f2224c70c7fc567ed1a127f5fbf98bcebcda236b2c954ccc49be",
+      "outputAlphaSha256": "ffc0febe55f5f2224c70c7fc567ed1a127f5fbf98bcebcda236b2c954ccc49be",
+      "imagegenPage": 8
+    },
+    {
+      "key": "ref-062",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Factory-Proto-imagegen-pixel-redraw-candidate-r1480-r1\\selected-project-art-version\\FactoryProtoPixelR1480-v1\\whole\\ref-062.png",
+        "sha256": "0f0c7c861e037e689917e9f2e6eabcd817c8ba16e3f55f54b46282661971864d",
+        "bytes": 2397
+      },
+      "rgbaSha256": "9afb97085cca5a672dd77fce2f9a644e3e5ce26cc04857c888a443231429bc65",
+      "width": 81,
+      "height": 45,
+      "anchor": [
+        58.0,
+        45.533032688058086
+      ],
+      "sourceOriginal": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-062.png",
+        "sha256": "11810ee9f9486145d59226fbc9e6b5f92e66b867eba43bb99f8303b48476a544",
+        "bytes": 3330
+      },
+      "originalAlphaSha256": "a4342e875e0a34c58126a713b787f9b517d4499817f54959030b42441a5e7048",
+      "outputAlphaSha256": "a4342e875e0a34c58126a713b787f9b517d4499817f54959030b42441a5e7048",
+      "imagegenPage": 9
+    },
+    {
+      "key": "ref-063",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Factory-Proto-imagegen-pixel-redraw-candidate-r1480-r1\\selected-project-art-version\\FactoryProtoPixelR1480-v1\\whole\\ref-063.png",
+        "sha256": "ff4e62312753bf93f9c85b8d7d9237b276e0cd00dd1adb61b38a01922ca2c8e9",
+        "bytes": 2059
+      },
+      "rgbaSha256": "9efa5ea4aae5885182b143960468342ad8137ee749b8b1940e7dfc7288eae035",
+      "width": 49,
+      "height": 49,
+      "anchor": [
+        28.0,
+        48.533032688058086
+      ],
+      "sourceOriginal": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-063.png",
+        "sha256": "ace19c5520208a5e0a572288b088ccc8365da55f5294b1d86ce71197ee6d59ae",
+        "bytes": 2895
+      },
+      "originalAlphaSha256": "3b24a718acb46ef9e31179d830371fafbfd4570dc37df5e273a6cdc31135b373",
+      "outputAlphaSha256": "3b24a718acb46ef9e31179d830371fafbfd4570dc37df5e273a6cdc31135b373",
+      "imagegenPage": 9
+    },
+    {
+      "key": "ref-064",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Factory-Proto-imagegen-pixel-redraw-candidate-r1480-r1\\selected-project-art-version\\FactoryProtoPixelR1480-v1\\whole\\ref-064.png",
+        "sha256": "ee74b0003fabd234e5b1acfcd670a4dbba4cc092a6498b65f1a1a7386b5ff71b",
+        "bytes": 2311
+      },
+      "rgbaSha256": "1c930d5a333acca5665d7d94876069779cfd9435eb35b580c777d12676d4f4f2",
+      "width": 66,
+      "height": 53,
+      "anchor": [
+        40.0,
+        46.533032688058086
+      ],
+      "sourceOriginal": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-064.png",
+        "sha256": "feb12d7c3f8ad7d1ba444fdc7e6bd1cb20a95e8c25ad7547a7b3eb75187908bf",
+        "bytes": 3256
+      },
+      "originalAlphaSha256": "97463e47585eba30392b93a0aeaed6555f1c8ab59e3da04764abfdf9968b6e3c",
+      "outputAlphaSha256": "97463e47585eba30392b93a0aeaed6555f1c8ab59e3da04764abfdf9968b6e3c",
+      "imagegenPage": 9
+    },
+    {
+      "key": "ref-065",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Factory-Proto-imagegen-pixel-redraw-candidate-r1480-r1\\selected-project-art-version\\FactoryProtoPixelR1480-v1\\whole\\ref-065.png",
+        "sha256": "afecddf73f4afdc9ed4903a75501fb88f2c33db663e1f96acfdc66ab3e858fe3",
+        "bytes": 2645
+      },
+      "rgbaSha256": "5b0f5565261723c256bda399e97730afb7844aa84443ac520d1273767c357a7d",
+      "width": 75,
+      "height": 59,
+      "anchor": [
+        45.0,
+        61.533032688058086
+      ],
+      "sourceOriginal": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-065.png",
+        "sha256": "b29d7f531d4fb34cb7f52636ab23d59988a58c25982cc73c4fc3e9bfdebec433",
+        "bytes": 3605
+      },
+      "originalAlphaSha256": "f16e0895a56731643f2e59abeecdffdd366f7db0bf2d6735109c297da1e7343c",
+      "outputAlphaSha256": "f16e0895a56731643f2e59abeecdffdd366f7db0bf2d6735109c297da1e7343c",
+      "imagegenPage": 9
+    },
+    {
+      "key": "ref-066",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Factory-Proto-imagegen-pixel-redraw-candidate-r1480-r1\\selected-project-art-version\\FactoryProtoPixelR1480-v1\\whole\\ref-066.png",
+        "sha256": "f86dd026e138322050d5ee1835912a08660e1d6a2273ef7f34b27fb696d395b0",
+        "bytes": 1928
+      },
+      "rgbaSha256": "6e019938b0ffb35de109f4250f8808ff1f4538f5c07f922b5f32f59a5934dea9",
+      "width": 67,
+      "height": 51,
+      "anchor": [
+        53.0,
+        49.533032688058086
+      ],
+      "sourceOriginal": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-066.png",
+        "sha256": "ecef6949c920536170e817b1d6c9a3ff376e626f2d885da812efb5630cb74382",
+        "bytes": 2787
+      },
+      "originalAlphaSha256": "36e1d02323036403779fc8a7dc2af0ce0d16b05a68c4d57729cf074242ffdcf8",
+      "outputAlphaSha256": "36e1d02323036403779fc8a7dc2af0ce0d16b05a68c4d57729cf074242ffdcf8",
+      "imagegenPage": 9
+    },
+    {
+      "key": "ref-067",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Factory-Proto-imagegen-pixel-redraw-candidate-r1480-r1\\selected-project-art-version\\FactoryProtoPixelR1480-v1\\whole\\ref-067.png",
+        "sha256": "e04e027684a2e753beb0f88f4eceb2d792405c66fdc980d46986ca52ec531f65",
+        "bytes": 2580
+      },
+      "rgbaSha256": "353f64bada5466b7ffbed50cc580e0c4e3ee2e96e9e947e1ca0104755f20cf92",
+      "width": 63,
+      "height": 60,
+      "anchor": [
+        25.0,
+        48.533032688058086
+      ],
+      "sourceOriginal": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-067.png",
+        "sha256": "094cbd4e382ae82e31961fcbc0d8e6c67131386f90325fefeba81696e0939921",
+        "bytes": 3700
+      },
+      "originalAlphaSha256": "c207925cef6ae23ad69406c89b567047317dc722d344b9567cc0be49145e0ff1",
+      "outputAlphaSha256": "c207925cef6ae23ad69406c89b567047317dc722d344b9567cc0be49145e0ff1",
+      "imagegenPage": 9
+    },
+    {
+      "key": "ref-068",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Factory-Proto-imagegen-pixel-redraw-candidate-r1480-r1\\selected-project-art-version\\FactoryProtoPixelR1480-v1\\whole\\ref-068.png",
+        "sha256": "f79a495c413bc61732e74d18d257802af699b9673035c3a887c8ddce77b819f3",
+        "bytes": 2131
+      },
+      "rgbaSha256": "f865168a1619d8bf79cb242807426b140772e63fa53970748cdd4c4c01f4f47b",
+      "width": 53,
+      "height": 56,
+      "anchor": [
+        39.0,
+        53.533032688058086
+      ],
+      "sourceOriginal": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-068.png",
+        "sha256": "31cbfe22a5e9f5c67d180270501abbc6e18ee450f6a0d358089b653d25a0f507",
+        "bytes": 2956
+      },
+      "originalAlphaSha256": "fa52c26f3c58f2b39cdfce6330d05b5affa59b7c46075bb17985c0267742179b",
+      "outputAlphaSha256": "fa52c26f3c58f2b39cdfce6330d05b5affa59b7c46075bb17985c0267742179b",
+      "imagegenPage": 9
+    },
+    {
+      "key": "ref-069",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Factory-Proto-imagegen-pixel-redraw-candidate-r1480-r1\\selected-project-art-version\\FactoryProtoPixelR1480-v1\\whole\\ref-069.png",
+        "sha256": "ab67cc4eff062191c81a6bcf8c51ccdca15be8d2476b8e6e270be50d02d28435",
+        "bytes": 2513
+      },
+      "rgbaSha256": "5d15fc9768dc106a62aff370581a9cc2ae8d1be3388b420dc29ac2f300ff4880",
+      "width": 67,
+      "height": 68,
+      "anchor": [
+        46.0,
+        56.533032688058086
+      ],
+      "sourceOriginal": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-069.png",
+        "sha256": "d23cfe45d9f9f331841ec050dcc4e5d6e1570ce0d5e9ee6a092c0743bd02e525",
+        "bytes": 3672
+      },
+      "originalAlphaSha256": "65f386835771e48574dbf87caf2f316d765a19c78466d304836080f31f0cb4b1",
+      "outputAlphaSha256": "65f386835771e48574dbf87caf2f316d765a19c78466d304836080f31f0cb4b1",
+      "imagegenPage": 9
+    },
+    {
+      "key": "ref-070",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Factory-Proto-imagegen-pixel-redraw-candidate-r1480-r1\\selected-project-art-version\\FactoryProtoPixelR1480-v1\\whole\\ref-070.png",
+        "sha256": "46c74cd7fbe31fbe2d0d68535a5093dcf74c577565362cfe679cdb6d911ca0b7",
+        "bytes": 2762
+      },
+      "rgbaSha256": "d9b7f92979ada4566f8740cf903d80d9f0d91a1c3ab4dd68c667bf59ed7bef6c",
+      "width": 67,
+      "height": 57,
+      "anchor": [
+        39.0,
+        44.533032688058086
+      ],
+      "sourceOriginal": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-070.png",
+        "sha256": "2362393e5f2a06e85fe600eb83280dce23149d18df1f7bac09207727753e3587",
+        "bytes": 3877
+      },
+      "originalAlphaSha256": "0e181f9ad8cae60954069896de8fb0eca2428315b7e3ace2d81208be841adbb3",
+      "outputAlphaSha256": "0e181f9ad8cae60954069896de8fb0eca2428315b7e3ace2d81208be841adbb3",
+      "imagegenPage": 10
+    },
+    {
+      "key": "ref-071",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Factory-Proto-imagegen-pixel-redraw-candidate-r1480-r1\\selected-project-art-version\\FactoryProtoPixelR1480-v1\\whole\\ref-071.png",
+        "sha256": "6f87f5c3edb6df988ee75bd43d53ddb5313f90962f88657683efc23939857c1e",
+        "bytes": 2597
+      },
+      "rgbaSha256": "f2c02c82b719a92b8bf4c52e0ca2ca30adb09057260d5fdbfc27dd9379928eef",
+      "width": 80,
+      "height": 61,
+      "anchor": [
+        51.0,
+        48.533032688058086
+      ],
+      "sourceOriginal": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-071.png",
+        "sha256": "53910ef8c273abb0d8d44ad69ae49bbb437283a61ab56825c88cbdaacf883a96",
+        "bytes": 3687
+      },
+      "originalAlphaSha256": "272ae3384278e131f2a68ba4724d1553af2230baf85a949c08a1855c680f563b",
+      "outputAlphaSha256": "272ae3384278e131f2a68ba4724d1553af2230baf85a949c08a1855c680f563b",
+      "imagegenPage": 10
+    },
+    {
+      "key": "ref-072",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Factory-Proto-imagegen-pixel-redraw-candidate-r1480-r1\\selected-project-art-version\\FactoryProtoPixelR1480-v1\\whole\\ref-072.png",
+        "sha256": "a1d49e782516d862543709cc15a87302e6c5176bdeb5eba4b3ab284f08fbf692",
+        "bytes": 2632
+      },
+      "rgbaSha256": "74e81d67f98e31e318da51665276f911dc5a9c9e55ac3f56a5bf699467124f24",
+      "width": 80,
+      "height": 63,
+      "anchor": [
+        51.0,
+        48.533032688058086
+      ],
+      "sourceOriginal": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-072.png",
+        "sha256": "89facb4c40fe1571665ff9b58d16b7cd6369053cfa5f8669e2fdb49ea58a6d0f",
+        "bytes": 3677
+      },
+      "originalAlphaSha256": "7474771e9c6693897a14a3935a7a49ae3a9888f74950b2785d5dab46b4f910f8",
+      "outputAlphaSha256": "7474771e9c6693897a14a3935a7a49ae3a9888f74950b2785d5dab46b4f910f8",
+      "imagegenPage": 10
+    },
+    {
+      "key": "ref-073",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Factory-Proto-imagegen-pixel-redraw-candidate-r1480-r1\\selected-project-art-version\\FactoryProtoPixelR1480-v1\\whole\\ref-073.png",
+        "sha256": "8c193e818c634e850fc15617d137b7049c0a661fa63606caaa51c5c628ff28ca",
+        "bytes": 2292
+      },
+      "rgbaSha256": "b2271e81a2b1f468c756729c6c3daa0a73c261ddb589ee22411ab94be3f36631",
+      "width": 49,
+      "height": 44,
+      "anchor": [
+        22.0,
+        41.533032688058086
+      ],
+      "sourceOriginal": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-073.png",
+        "sha256": "a05fd2def08133d4f3441754c097f3d898cbeebec3bfe6e51a42232eca98f8a4",
+        "bytes": 3338
+      },
+      "originalAlphaSha256": "1484c8961041930ff9bb4372101d51d333c557711422748060577ee271a96bb3",
+      "outputAlphaSha256": "1484c8961041930ff9bb4372101d51d333c557711422748060577ee271a96bb3",
+      "imagegenPage": 10
+    },
+    {
+      "key": "ref-074",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Factory-Proto-imagegen-pixel-redraw-candidate-r1480-r1\\selected-project-art-version\\FactoryProtoPixelR1480-v1\\whole\\ref-074.png",
+        "sha256": "046ea073cb48e900f210083b733876a2a95d0f2985b5cd57553db3b504fa269c",
+        "bytes": 2124
+      },
+      "rgbaSha256": "a86eea37fb0e5a532bfd2d3a029f7188d7cfa14b7e0ef60c1f55ae0b1b06140a",
+      "width": 53,
+      "height": 50,
+      "anchor": [
+        26.0,
+        46.533032688058086
+      ],
+      "sourceOriginal": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-074.png",
+        "sha256": "4aede2db78200b75e861109c166ea4806902d04f5d7838fa2917dcd5071986cf",
+        "bytes": 3020
+      },
+      "originalAlphaSha256": "93076795c748813d9903a55691ff4595a6f1ff241e382e8c3f3be633be9f47f2",
+      "outputAlphaSha256": "93076795c748813d9903a55691ff4595a6f1ff241e382e8c3f3be633be9f47f2",
+      "imagegenPage": 10
+    },
+    {
+      "key": "ref-075",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Factory-Proto-imagegen-pixel-redraw-candidate-r1480-r1\\selected-project-art-version\\FactoryProtoPixelR1480-v1\\whole\\ref-075.png",
+        "sha256": "3f43bf3ee975f0d71f25f1f5f33cb5aa8696da4e8035a7d9540c31dc2c466941",
+        "bytes": 2162
+      },
+      "rgbaSha256": "9404ce843a43acd42418b642e81d53a1173acb6686b8ae2beec1588da52619bf",
+      "width": 63,
+      "height": 49,
+      "anchor": [
+        43.0,
+        47.533032688058086
+      ],
+      "sourceOriginal": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-075.png",
+        "sha256": "21ffe287f8798cabfff711dbc42ea72a5fd110edfa8dba54b801b91ac6fa3cc2",
+        "bytes": 3015
+      },
+      "originalAlphaSha256": "40e59d48e5757ea6b95415acbed4df16bdbf3e382c24a6ffdc8676aabcde3cfd",
+      "outputAlphaSha256": "40e59d48e5757ea6b95415acbed4df16bdbf3e382c24a6ffdc8676aabcde3cfd",
+      "imagegenPage": 10
+    },
+    {
+      "key": "ref-076",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Factory-Proto-imagegen-pixel-redraw-candidate-r1480-r1\\selected-project-art-version\\FactoryProtoPixelR1480-v1\\whole\\ref-076.png",
+        "sha256": "f49ed22da332b7c947ed1ee35c46066e1f06e3250069d07bf84f771e1193a33d",
+        "bytes": 2628
+      },
+      "rgbaSha256": "78d1ec07c48a349c2b29f3a791a037801ad6e394b051e7a0a9d7738ac2e2a0a9",
+      "width": 55,
+      "height": 64,
+      "anchor": [
+        23.0,
+        49.533032688058086
+      ],
+      "sourceOriginal": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-076.png",
+        "sha256": "bf74ad1140224ec09b76f244f8f348b379c1d2975962b1c943475d1b0b0bb093",
+        "bytes": 3687
+      },
+      "originalAlphaSha256": "162f5c02b5f1043db8a57eb61b2ad0b0c318d2bac532e5b399d553db05195ea3",
+      "outputAlphaSha256": "162f5c02b5f1043db8a57eb61b2ad0b0c318d2bac532e5b399d553db05195ea3",
+      "imagegenPage": 10
+    },
+    {
+      "key": "ref-077",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Factory-Proto-imagegen-pixel-redraw-candidate-r1480-r1\\selected-project-art-version\\FactoryProtoPixelR1480-v1\\whole\\ref-077.png",
+        "sha256": "1ac622454580b01dd32815e0ef769ec027d3ba06cf0b900fdbf1f3c0f4a6ee74",
+        "bytes": 2197
+      },
+      "rgbaSha256": "3828a07a0e93e138dba29536271f014dfa74f41c0e184a500b70eb424f68c3a1",
+      "width": 58,
+      "height": 88,
+      "anchor": [
+        28.0,
+        86.53303268805809
+      ],
+      "sourceOriginal": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-077.png",
+        "sha256": "78a66f4c3a08a2edc5bbc39eb5ea09bde91e4a5c02eedb10607c8e6d578e34f4",
+        "bytes": 3000
+      },
+      "originalAlphaSha256": "dfc82342b8992b44ad74818beb0920cb1b9d99834e52297fe7a349779b369cee",
+      "outputAlphaSha256": "dfc82342b8992b44ad74818beb0920cb1b9d99834e52297fe7a349779b369cee",
+      "imagegenPage": 10
+    },
+    {
+      "key": "ref-078",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Factory-Proto-imagegen-pixel-redraw-candidate-r1480-r1\\selected-project-art-version\\FactoryProtoPixelR1480-v1\\whole\\ref-078.png",
+        "sha256": "01b1ba4c7b095e7516cfffe4da21e27d11e0700dac84382a07e5b31cb5d02ea7",
+        "bytes": 2412
+      },
+      "rgbaSha256": "2cc03a97afc52e67f4a332d3b6265e00ab5a57493df92c94318050e07ead8238",
+      "width": 93,
+      "height": 41,
+      "anchor": [
+        28.0,
+        43.533032688058086
+      ],
+      "sourceOriginal": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-078.png",
+        "sha256": "cf623ee2ad33000df30624c91ae2113dffa6217a9f873e90603b5b27b5776281",
+        "bytes": 3504
+      },
+      "originalAlphaSha256": "0d8512a8f1e945b94077403a7e1ab58335f46ace686972929efb425a9821a64b",
+      "outputAlphaSha256": "0d8512a8f1e945b94077403a7e1ab58335f46ace686972929efb425a9821a64b",
+      "imagegenPage": 11
+    },
+    {
+      "key": "ref-079",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Factory-Proto-imagegen-pixel-redraw-candidate-r1480-r1\\selected-project-art-version\\FactoryProtoPixelR1480-v1\\whole\\ref-079.png",
+        "sha256": "8fab9ee841e4ffa61db6c10f1d7262157207b65f9ee0bda080729a31d2ae2fe8",
+        "bytes": 2504
+      },
+      "rgbaSha256": "0ccfb1ffefa5f6e17171279a208fa84f2f00daf13a741a789905251db2927faa",
+      "width": 63,
+      "height": 63,
+      "anchor": [
+        27.0,
+        49.533032688058086
+      ],
+      "sourceOriginal": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-079.png",
+        "sha256": "6ef1e6d0a31c9fd40b3892880cd308da159cc614ca70a1029a3e6dab476612bc",
+        "bytes": 3681
+      },
+      "originalAlphaSha256": "c609558cd644fbe36f18455a802c5d136337a521fdb809181b585914d12f0f7b",
+      "outputAlphaSha256": "c609558cd644fbe36f18455a802c5d136337a521fdb809181b585914d12f0f7b",
+      "imagegenPage": 11
+    },
+    {
+      "key": "ref-080",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Factory-Proto-imagegen-pixel-redraw-candidate-r1480-r1\\selected-project-art-version\\FactoryProtoPixelR1480-v1\\whole\\ref-080.png",
+        "sha256": "6c7799e49d11ddab0a7d06b5e7d43545f536a64d611267a2d78377fae29334c8",
+        "bytes": 2548
+      },
+      "rgbaSha256": "7de423d040dca335177e492876390e1c8c3bf2460c5638523e3113227120d5c8",
+      "width": 63,
+      "height": 63,
+      "anchor": [
+        27.0,
+        49.533032688058086
+      ],
+      "sourceOriginal": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-080.png",
+        "sha256": "404f451e676609d78d5519a83e041aa7b42b7a8f5a09916f927f9249dfe2db31",
+        "bytes": 3674
+      },
+      "originalAlphaSha256": "715605e0cd3e5a4c2df238dd94032fca6ba013201c7c88931357e11ce63e135b",
+      "outputAlphaSha256": "715605e0cd3e5a4c2df238dd94032fca6ba013201c7c88931357e11ce63e135b",
+      "imagegenPage": 11
+    },
+    {
+      "key": "ref-081",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Factory-Proto-imagegen-pixel-redraw-candidate-r1480-r1\\selected-project-art-version\\FactoryProtoPixelR1480-v1\\whole\\ref-081.png",
+        "sha256": "a5f8380737564c8ed4eb6adfb4ee6c6872efa9caf10583e741ee69e9c78c6f18",
+        "bytes": 2512
+      },
+      "rgbaSha256": "3f10843778f52ea698b871f76bb21221cda7559fd244add8865c8b80dee406de",
+      "width": 56,
+      "height": 68,
+      "anchor": [
+        27.0,
+        55.533032688058086
+      ],
+      "sourceOriginal": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-081.png",
+        "sha256": "8452571aa9e0778cb75dce1c9ea7423a07e18775701315f1337852bee9d45614",
+        "bytes": 3572
+      },
+      "originalAlphaSha256": "85846ed9f49dcf9091ccf37d3c8e520f5d77b788b9dd896cf367155b4cd5fb6c",
+      "outputAlphaSha256": "85846ed9f49dcf9091ccf37d3c8e520f5d77b788b9dd896cf367155b4cd5fb6c",
+      "imagegenPage": 11
+    },
+    {
+      "key": "ref-082",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Factory-Proto-imagegen-pixel-redraw-candidate-r1480-r1\\selected-project-art-version\\FactoryProtoPixelR1480-v1\\whole\\ref-082.png",
+        "sha256": "b2aa8e69a236d218105355138293cb2aeeedfa22265afa52d9eb8c39a0ccfb9e",
+        "bytes": 2644
+      },
+      "rgbaSha256": "22e79f19ae101bbd58bbf9b7bf03f44594eb422176c2392b44d00b9504c05540",
+      "width": 73,
+      "height": 49,
+      "anchor": [
+        44.0,
+        47.533032688058086
+      ],
+      "sourceOriginal": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-082.png",
+        "sha256": "c73dd5c13c3f990765caa3398352df5b9a679f97a723f05e983272ddbbeba2b0",
+        "bytes": 3565
+      },
+      "originalAlphaSha256": "ee9990044e601474b802f334e3449972402f80f4ad668af18d8f4af5b6ff5420",
+      "outputAlphaSha256": "ee9990044e601474b802f334e3449972402f80f4ad668af18d8f4af5b6ff5420",
+      "imagegenPage": 11
+    },
+    {
+      "key": "ref-083",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Factory-Proto-imagegen-pixel-redraw-candidate-r1480-r1\\selected-project-art-version\\FactoryProtoPixelR1480-v1\\whole\\ref-083.png",
+        "sha256": "0b80352c173c0170a11fdac9ee5647059d2e73fdfbf6f869e003604f0d255fd9",
+        "bytes": 2130
+      },
+      "rgbaSha256": "99eeb3b7f5684cb668366dcbb0fd932df6243410c693118420f55419f2392a22",
+      "width": 62,
+      "height": 49,
+      "anchor": [
+        42.0,
+        47.533032688058086
+      ],
+      "sourceOriginal": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-083.png",
+        "sha256": "b821df131107a82051861fab9a29f643efe716c0af5ec2e18f91f7af054a4375",
+        "bytes": 3030
+      },
+      "originalAlphaSha256": "4016bc0d6cc25db62e1e57312927ac775baadacac4d6464a4f338c963c1769f8",
+      "outputAlphaSha256": "4016bc0d6cc25db62e1e57312927ac775baadacac4d6464a4f338c963c1769f8",
+      "imagegenPage": 11
+    },
+    {
+      "key": "ref-084",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Factory-Proto-imagegen-pixel-redraw-candidate-r1480-r1\\selected-project-art-version\\FactoryProtoPixelR1480-v1\\whole\\ref-084.png",
+        "sha256": "7dadea643313a384eeef828691eab483e12f2415b377254cce057f8d7e3b32b4",
+        "bytes": 2403
+      },
+      "rgbaSha256": "f6af1d4b8c13efe5b381056f9326d8ec2a8f36c89439a68e63d7cd04778def3c",
+      "width": 69,
+      "height": 43,
+      "anchor": [
+        43.0,
+        44.533032688058086
+      ],
+      "sourceOriginal": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-084.png",
+        "sha256": "154e7b81d72dc5cc8995ee2e4a299c723945afc59bb5fec9cd2acd9b3bcaeeb0",
+        "bytes": 3315
+      },
+      "originalAlphaSha256": "e911edd34af2af7c4c98ba60bcf4b428ff5f8725b8f0158e720f6899f7fb0a7b",
+      "outputAlphaSha256": "e911edd34af2af7c4c98ba60bcf4b428ff5f8725b8f0158e720f6899f7fb0a7b",
+      "imagegenPage": 11
+    },
+    {
+      "key": "ref-085",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Factory-Proto-imagegen-pixel-redraw-candidate-r1480-r1\\selected-project-art-version\\FactoryProtoPixelR1480-v1\\whole\\ref-085.png",
+        "sha256": "2baed5125ed4e08a62266ce8ace7ef5bf15df9925216f17014b4bd56fa45031a",
+        "bytes": 2628
+      },
+      "rgbaSha256": "15d653a64e858020ef99aa1db5161eff1dcaed52d8de2f2cee8990d32c12ebac",
+      "width": 55,
+      "height": 64,
+      "anchor": [
+        23.0,
+        49.533032688058086
+      ],
+      "sourceOriginal": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-085.png",
+        "sha256": "6aa97b5f1a41c3f82351afb019bdf7c587fd2d0239f25fd24502ddd2a45a0f5a",
+        "bytes": 3688
+      },
+      "originalAlphaSha256": "162f5c02b5f1043db8a57eb61b2ad0b0c318d2bac532e5b399d553db05195ea3",
+      "outputAlphaSha256": "162f5c02b5f1043db8a57eb61b2ad0b0c318d2bac532e5b399d553db05195ea3",
+      "imagegenPage": 11
+    },
+    {
+      "key": "ref-086",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Factory-Proto-imagegen-pixel-redraw-candidate-r1480-r1\\selected-project-art-version\\FactoryProtoPixelR1480-v1\\whole\\ref-086.png",
+        "sha256": "7ae22dd7436d10a14a868ebe7c7ec3434b0ae2ae232a5872fc256de13d797932",
+        "bytes": 2513
+      },
+      "rgbaSha256": "d358de6607478398c0d43c1c22dcdccf0c04b94eec0f8e20cb00ddc992687ea6",
+      "width": 55,
+      "height": 64,
+      "anchor": [
+        23.0,
+        49.533032688058086
+      ],
+      "sourceOriginal": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-086.png",
+        "sha256": "6ae040dbb343e0ab621ae4ded628d8766ead781d75f41f4aae80e873b3377645",
+        "bytes": 3680
+      },
+      "originalAlphaSha256": "9157d0140cd8dcb87f4fa9d78bdce546513d186eafa9b72497980e69041f3154",
+      "outputAlphaSha256": "9157d0140cd8dcb87f4fa9d78bdce546513d186eafa9b72497980e69041f3154",
+      "imagegenPage": 12
+    },
+    {
+      "key": "ref-087",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Factory-Proto-imagegen-pixel-redraw-candidate-r1480-r1\\selected-project-art-version\\FactoryProtoPixelR1480-v1\\whole\\ref-087.png",
+        "sha256": "a675c319cd9e576e2f0d0e9abc088a144a4b2b989834db4aa87090633ab4c5f1",
+        "bytes": 1400
+      },
+      "rgbaSha256": "1d37efea3d1e00ddf4648fb3a3a2fc01b4971a118280345c304a960444e15385",
+      "width": 83,
+      "height": 16,
+      "anchor": [
+        37.0,
+        31.533032688058086
+      ],
+      "sourceOriginal": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-087.png",
+        "sha256": "ff27c3a406021c32af45756290da8b8040167086b4b030dad24a70619a795745",
+        "bytes": 1811
+      },
+      "originalAlphaSha256": "fdc0b45a3a1e2872d4c4fdbf17d3a6dc8045cc491c39090c14ca3bcb91d56a43",
+      "outputAlphaSha256": "fdc0b45a3a1e2872d4c4fdbf17d3a6dc8045cc491c39090c14ca3bcb91d56a43",
+      "imagegenPage": 12
+    },
+    {
+      "key": "ref-088",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Factory-Proto-imagegen-pixel-redraw-candidate-r1480-r1\\selected-project-art-version\\FactoryProtoPixelR1480-v1\\whole\\ref-088.png",
+        "sha256": "08bb548637cdd67098b1a5f4d4c1af2a110d157ca7802764432b3df4147f6bd3",
+        "bytes": 2480
+      },
+      "rgbaSha256": "d42a47f2a30a9d2502d445a9236dd6f63e41c37c041b7a03059c161c358572f9",
+      "width": 63,
+      "height": 74,
+      "anchor": [
+        25.0,
+        69.53303268805809
+      ],
+      "sourceOriginal": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-088.png",
+        "sha256": "dcc06477ee065a171dbc8bb33e89c907a4b6a6337fdc346195372b1efe201667",
+        "bytes": 3458
+      },
+      "originalAlphaSha256": "bc675992e44f6c1465e8b5bd313944d5570540c46b10c7c61cf68240dfd13d96",
+      "outputAlphaSha256": "bc675992e44f6c1465e8b5bd313944d5570540c46b10c7c61cf68240dfd13d96",
+      "imagegenPage": 12
+    },
+    {
+      "key": "ref-089",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Factory-Proto-imagegen-pixel-redraw-candidate-r1480-r1\\selected-project-art-version\\FactoryProtoPixelR1480-v1\\whole\\ref-089.png",
+        "sha256": "d6a10b26bb0976d602dfc22508854c42605836925794c686e36456dec2998bed",
+        "bytes": 1970
+      },
+      "rgbaSha256": "031e6f02763ae437fdfd39014783c97aa8f6e0e7693e5d6e93ec5be2f0ac69ae",
+      "width": 43,
+      "height": 44,
+      "anchor": [
+        22.0,
+        45.533032688058086
+      ],
+      "sourceOriginal": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-089.png",
+        "sha256": "e1c5eaddaef0bf0faf99178132d3af719b11caf4dfdf3b8e4ec682fc1ea38e30",
+        "bytes": 2670
+      },
+      "originalAlphaSha256": "55ad6de5301ab8c1b28e3b4f3d589dfcbb778a127ebbfc70c0df58379e720049",
+      "outputAlphaSha256": "55ad6de5301ab8c1b28e3b4f3d589dfcbb778a127ebbfc70c0df58379e720049",
+      "imagegenPage": 12
+    },
+    {
+      "key": "ref-090",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Factory-Proto-imagegen-pixel-redraw-candidate-r1480-r1\\selected-project-art-version\\FactoryProtoPixelR1480-v1\\whole\\ref-090.png",
+        "sha256": "cfaf1d728bb1c7da633ab0605221b7acccb548b6253ebfcc50329a59d45fa416",
+        "bytes": 2414
+      },
+      "rgbaSha256": "95cd76f70b1289985470bb02d7958a17c79c3e84e6113c2ca19cf93c63ffd0c5",
+      "width": 63,
+      "height": 49,
+      "anchor": [
+        20.0,
+        47.533032688058086
+      ],
+      "sourceOriginal": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-090.png",
+        "sha256": "1c77fc36b068bac970e6ab85e43c35eed0d5192da38f3398b532a94b577f7c09",
+        "bytes": 3342
+      },
+      "originalAlphaSha256": "b8336c5daacb32a9d99ca963d815265dc5ca23fbddc725b8e92e5f66346619f9",
+      "outputAlphaSha256": "b8336c5daacb32a9d99ca963d815265dc5ca23fbddc725b8e92e5f66346619f9",
+      "imagegenPage": 12
+    },
+    {
+      "key": "ref-091",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Factory-Proto-imagegen-pixel-redraw-candidate-r1480-r1\\selected-project-art-version\\FactoryProtoPixelR1480-v1\\whole\\ref-091.png",
+        "sha256": "1208b812dd1adfd7c868eaf04626a7fd0de3bf5d91c77b536d120a19a4b8a7db",
+        "bytes": 1318
+      },
+      "rgbaSha256": "40dbcfd24aae5886bda1426aea8072d305518e3322e6ef266bf11efb3fe1cf1b",
+      "width": 63,
+      "height": 19,
+      "anchor": [
+        27.0,
+        34.533032688058086
+      ],
+      "sourceOriginal": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-091.png",
+        "sha256": "1329f05377ba08d974da44ec6f4d94bf34d7fbe97413a659e76085fb43af2bc2",
+        "bytes": 1819
+      },
+      "originalAlphaSha256": "a50f1e3d22c84b1afce06e5bc07f74ebb8a280fd674815e024e41f10ef5a2916",
+      "outputAlphaSha256": "a50f1e3d22c84b1afce06e5bc07f74ebb8a280fd674815e024e41f10ef5a2916",
+      "imagegenPage": 12
+    },
+    {
+      "key": "ref-092",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Factory-Proto-imagegen-pixel-redraw-candidate-r1480-r1\\selected-project-art-version\\FactoryProtoPixelR1480-v1\\whole\\ref-092.png",
+        "sha256": "0fa87eb855b66d753c30ca2334b6b1fed826974acc7de36c712a0792b1f21dc8",
+        "bytes": 1467
+      },
+      "rgbaSha256": "8cf81edcc6e98a326f2f6d35fd5a77dd4182eb39ca82a17b6ad118dcf336286f",
+      "width": 55,
+      "height": 86,
+      "anchor": [
+        31.0,
+        49.533032688058086
+      ],
+      "sourceOriginal": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-092.png",
+        "sha256": "ef8e76a052e2c217ef4faf49162dd5ac1412fca03f4863199bf5ca3a106d7b2a",
+        "bytes": 3438
+      },
+      "originalAlphaSha256": "fd7b89709bf04d591328468118175f31d126ace68a479b57bfe1a562803127cf",
+      "outputAlphaSha256": "fd7b89709bf04d591328468118175f31d126ace68a479b57bfe1a562803127cf",
+      "imagegenPage": 1
+    },
+    {
+      "key": "ref-093",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Factory-Proto-imagegen-pixel-redraw-candidate-r1480-r1\\selected-project-art-version\\FactoryProtoPixelR1480-v1\\whole\\ref-093.png",
+        "sha256": "613c6f6c0582b32262481dd43c6c4d89927d10ba749d2d6df1d496e7d9778dcc",
+        "bytes": 2264
+      },
+      "rgbaSha256": "9e625976425a86565fda49e1e99271f249142939b6ea1db6a4606220c11b296a",
+      "width": 81,
+      "height": 48,
+      "anchor": [
+        48.0,
+        48.533032688058086
+      ],
+      "sourceOriginal": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-093.png",
+        "sha256": "367bed7fc146d4195c1b9333172f2fc6be86a7349e3f7f37914ccb5fe13aac30",
+        "bytes": 3349
+      },
+      "originalAlphaSha256": "35cd471a1e04448c5c068b4d98bd91ec1d63b32d01ad4b47db9dfb51d4d3693f",
+      "outputAlphaSha256": "35cd471a1e04448c5c068b4d98bd91ec1d63b32d01ad4b47db9dfb51d4d3693f",
+      "imagegenPage": 12
+    },
+    {
+      "key": "ref-094",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Factory-Proto-imagegen-pixel-redraw-candidate-r1480-r1\\selected-project-art-version\\FactoryProtoPixelR1480-v1\\whole\\ref-094.png",
+        "sha256": "dbf0ac7a8d0926d905772df034b29ee36cad7a2e4670ec936676995514904aae",
+        "bytes": 2164
+      },
+      "rgbaSha256": "699a78be8c186ebfb1d517d12596e73578df0cd28a8db889190ce5f6f0a027d5",
+      "width": 63,
+      "height": 49,
+      "anchor": [
+        43.0,
+        47.533032688058086
+      ],
+      "sourceOriginal": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-094.png",
+        "sha256": "f06fc869249c8174a85e189a54a2944d58338e86a51414b528d723d3f7dc2675",
+        "bytes": 2996
+      },
+      "originalAlphaSha256": "fb36a4bf83fdcfaf08551c533f5473cd7759c65b93fbfe38a3fafbad41733078",
+      "outputAlphaSha256": "fb36a4bf83fdcfaf08551c533f5473cd7759c65b93fbfe38a3fafbad41733078",
+      "imagegenPage": 12
+    },
+    {
+      "key": "ref-095",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Factory-Proto-imagegen-pixel-redraw-candidate-r1480-r1\\selected-project-art-version\\FactoryProtoPixelR1480-v1\\whole\\ref-095.png",
+        "sha256": "c01771dc842ba1e28f59e1400d580aec5c3052a6af3e87522e67de292e20e695",
+        "bytes": 1778
+      },
+      "rgbaSha256": "a38db3571e3fa44b515f81542f41ea36b111fe7e0d64728e758b58b0f24718ff",
+      "width": 63,
+      "height": 54,
+      "anchor": [
+        28.0,
+        50.533032688058086
+      ],
+      "sourceOriginal": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-095.png",
+        "sha256": "8b7ecbe06bc1b87c5b928ad792648456c0e163a545bfa9bb49b28e1ecbdd27a8",
+        "bytes": 2486
+      },
+      "originalAlphaSha256": "64457a9c17d0e4ecae403bb3ae68970212720b19863e47eba591d66b082dfc26",
+      "outputAlphaSha256": "64457a9c17d0e4ecae403bb3ae68970212720b19863e47eba591d66b082dfc26",
+      "imagegenPage": 13
+    },
+    {
+      "key": "ref-096",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Factory-Proto-imagegen-pixel-redraw-candidate-r1480-r1\\selected-project-art-version\\FactoryProtoPixelR1480-v1\\whole\\ref-096.png",
+        "sha256": "5b9a549000659ae94e55621631aedeed70c582bc12cdfd6fafd310a39ef2a5dc",
+        "bytes": 1866
+      },
+      "rgbaSha256": "1bd0ee05a65272744d85ef56f1dd052bad40455b798b74b1a57ed1fee17ae5c3",
+      "width": 46,
+      "height": 37,
+      "anchor": [
+        22.0,
+        43.533032688058086
+      ],
+      "sourceOriginal": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-096.png",
+        "sha256": "95e4d67de24854a645d12c7be78a75f998d088fbb3a59c3978ca10befc92ca1c",
+        "bytes": 2472
+      },
+      "originalAlphaSha256": "a7273902691de41dd92012d08c5d0df8b0b1b512d4073b591fe5d210b5b5f217",
+      "outputAlphaSha256": "a7273902691de41dd92012d08c5d0df8b0b1b512d4073b591fe5d210b5b5f217",
+      "imagegenPage": 13
+    },
+    {
+      "key": "ref-097",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Factory-Proto-imagegen-pixel-redraw-candidate-r1480-r1\\selected-project-art-version\\FactoryProtoPixelR1480-v1\\whole\\ref-097.png",
+        "sha256": "1405bf97092686a1b7b664fe2b0c5a0e64a6e4d46099d7e1ced81f7321d772fb",
+        "bytes": 2502
+      },
+      "rgbaSha256": "eab84084f1a9863433a569ab73120c7f85626f8e94ae402d6815649a9454e789",
+      "width": 72,
+      "height": 70,
+      "anchor": [
+        37.0,
+        54.533032688058086
+      ],
+      "sourceOriginal": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-097.png",
+        "sha256": "0ae2065eaaa1d08518cb51b449d17e009215dc9a964a050d6cc31e9e3cdaa38a",
+        "bytes": 3387
+      },
+      "originalAlphaSha256": "56a183789c73e9e08455dcf16f6c6489606fd967bc904954e8cb5fd2bfff23f1",
+      "outputAlphaSha256": "56a183789c73e9e08455dcf16f6c6489606fd967bc904954e8cb5fd2bfff23f1",
+      "imagegenPage": 13
+    },
+    {
+      "key": "ref-098",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Factory-Proto-imagegen-pixel-redraw-candidate-r1480-r1\\selected-project-art-version\\FactoryProtoPixelR1480-v1\\whole\\ref-098.png",
+        "sha256": "45c22a1b6ee4048b7a7399a8918ab10f82194e3b4ce61306c56cb021b883b858",
+        "bytes": 1956
+      },
+      "rgbaSha256": "d1610a4ced31c0cb20e391c2c71463c5c711dccc52d4ffead483d07cfc6487c3",
+      "width": 55,
+      "height": 33,
+      "anchor": [
+        35.0,
+        36.533032688058086
+      ],
+      "sourceOriginal": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-098.png",
+        "sha256": "8b31370bdb3a7fc4c46f5f40edae990a7c5d9ab0a47938b39ad1a35728dd8387",
+        "bytes": 2817
+      },
+      "originalAlphaSha256": "c21c92da8a0c87904f89b46fa7550278cb17338c24ad25f7f5e3b4cf8f268ab4",
+      "outputAlphaSha256": "c21c92da8a0c87904f89b46fa7550278cb17338c24ad25f7f5e3b4cf8f268ab4",
+      "imagegenPage": 13
+    },
+    {
+      "key": "ref-099",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Factory-Proto-imagegen-pixel-redraw-candidate-r1480-r1\\selected-project-art-version\\FactoryProtoPixelR1480-v1\\whole\\ref-099.png",
+        "sha256": "de3e8bd5b696a13e8c8420587c3443ed9663c4269c52c01c59afe0b6517e5d52",
+        "bytes": 2386
+      },
+      "rgbaSha256": "47aa0353bfa5869e1bd39695b41f2cf3dfde2be93b711dff9fe703a46a1e9457",
+      "width": 63,
+      "height": 49,
+      "anchor": [
+        20.0,
+        47.533032688058086
+      ],
+      "sourceOriginal": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-099.png",
+        "sha256": "ed0678fb7c875320573eb4d4ca3a8a0e0c969099c721535a2abd6d0f61cdddf5",
+        "bytes": 3337
+      },
+      "originalAlphaSha256": "17937088e9ad4d31450da903bf84665c24cd9d06bf72322927ef25d7815d7932",
+      "outputAlphaSha256": "17937088e9ad4d31450da903bf84665c24cd9d06bf72322927ef25d7815d7932",
+      "imagegenPage": 13
+    },
+    {
+      "key": "ref-100",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Factory-Proto-imagegen-pixel-redraw-candidate-r1480-r1\\selected-project-art-version\\FactoryProtoPixelR1480-v1\\whole\\ref-100.png",
+        "sha256": "caead09274e1138df006fd5c4d4ca7b7f4b4b6190ae9b5401f2a877197180d91",
+        "bytes": 1365
+      },
+      "rgbaSha256": "cad204a4ab356ff87483242d4c729b738d5722764314088449efbeef65281a23",
+      "width": 51,
+      "height": 57,
+      "anchor": [
+        21.0,
+        49.533032688058086
+      ],
+      "sourceOriginal": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-100.png",
+        "sha256": "8343f05f388f3d360c2fb4a7964e5caa371c7ca220ff6f5c8bc7bf16ac13846b",
+        "bytes": 3396
+      },
+      "originalAlphaSha256": "609c7966ee87ac2745241d89f2e8e696489f7c29bd724b71fb99ea6bb6e8d43c",
+      "outputAlphaSha256": "609c7966ee87ac2745241d89f2e8e696489f7c29bd724b71fb99ea6bb6e8d43c",
+      "imagegenPage": 1
+    },
+    {
+      "key": "ref-101",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Factory-Proto-imagegen-pixel-redraw-candidate-r1480-r1\\selected-project-art-version\\FactoryProtoPixelR1480-v1\\whole\\ref-101.png",
+        "sha256": "b273cdd28b5b0c470bba27b9409cb3e829e118fd2b4a3a42bb29393a92529c1b",
+        "bytes": 2221
+      },
+      "rgbaSha256": "0aac7f6bbfa9c6b3a3386952a3c9aaf529c33529adfc54e4a21a0f8608d39803",
+      "width": 48,
+      "height": 59,
+      "anchor": [
+        20.0,
+        49.533032688058086
+      ],
+      "sourceOriginal": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-101.png",
+        "sha256": "6b569b96094a569ac34dc3a61eb439ee9b91ba92f8361dcdba9a3ac9ee9e90bc",
+        "bytes": 3312
+      },
+      "originalAlphaSha256": "6209dc06b095ae64724950e01e8b0f425908e205eba85bc746c249c672ee5bdc",
+      "outputAlphaSha256": "6209dc06b095ae64724950e01e8b0f425908e205eba85bc746c249c672ee5bdc",
+      "imagegenPage": 13
+    },
+    {
+      "key": "ref-102",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Factory-Proto-imagegen-pixel-redraw-candidate-r1480-r1\\selected-project-art-version\\FactoryProtoPixelR1480-v1\\whole\\ref-102.png",
+        "sha256": "8ad6500e802b75b97a4d3d7763c6b4cae9f343353d76454ceb49d887a46a767e",
+        "bytes": 2220
+      },
+      "rgbaSha256": "694cfa5f610b06d16725344af185601cff41480a194e3ed014bc9edebb414eb4",
+      "width": 53,
+      "height": 55,
+      "anchor": [
+        22.0,
+        48.533032688058086
+      ],
+      "sourceOriginal": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-102.png",
+        "sha256": "9d2ea94b9c1a5bea9917c0b06cf17ef8eeab79111c4e50a7e56b9d4dc480ab6c",
+        "bytes": 3172
+      },
+      "originalAlphaSha256": "2c8b72deb6a07e895ff39fab4a1bd13fd2684b03b9a2e96f4c6d5eef0ae43c9e",
+      "outputAlphaSha256": "2c8b72deb6a07e895ff39fab4a1bd13fd2684b03b9a2e96f4c6d5eef0ae43c9e",
+      "imagegenPage": 13
+    },
+    {
+      "key": "ref-103",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Factory-Proto-imagegen-pixel-redraw-candidate-r1480-r1\\selected-project-art-version\\FactoryProtoPixelR1480-v1\\whole\\ref-103.png",
+        "sha256": "373eccd332d474262744ac0991aa47cb088b257a23180b7e4a343877d495090d",
+        "bytes": 1828
+      },
+      "rgbaSha256": "c17861bded1974f3578b6adeb343957d9351ddae4886eab88553e8ea8a42010b",
+      "width": 28,
+      "height": 59,
+      "anchor": [
+        15.0,
+        50.533032688058086
+      ],
+      "sourceOriginal": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-103.png",
+        "sha256": "a32142a416f1cdb2ec5a7e1e77881e69820a210641b0ae2450585aded431fa3c",
+        "bytes": 2825
+      },
+      "originalAlphaSha256": "8f0e9cda9cebcc57fa095279ed4d394432be177e3b1ef8d26c544e2ed6e7dc1b",
+      "outputAlphaSha256": "8f0e9cda9cebcc57fa095279ed4d394432be177e3b1ef8d26c544e2ed6e7dc1b",
+      "imagegenPage": 13
+    },
+    {
+      "key": "ref-104",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Factory-Proto-imagegen-pixel-redraw-candidate-r1480-r1\\selected-project-art-version\\FactoryProtoPixelR1480-v1\\whole\\ref-104.png",
+        "sha256": "f69f40be6de24bdde34c0e4a238405862d91fd02ddab2fc5bb4393b938c32eb2",
+        "bytes": 1987
+      },
+      "rgbaSha256": "41732e0fa0642a9f5646289cbbfccd47e8bef77dcd8dfdd88040fd3feb64090a",
+      "width": 45,
+      "height": 58,
+      "anchor": [
+        16.0,
+        49.533032688058086
+      ],
+      "sourceOriginal": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-104.png",
+        "sha256": "02a650361350ca65f1f8c134ed6262c9fe90d9c01577499b6c1df73c90c31197",
+        "bytes": 3297
+      },
+      "originalAlphaSha256": "8ba6c15dca043bb1690ce63c4d6fbaf91e7be199831750548f4e88d78073800b",
+      "outputAlphaSha256": "8ba6c15dca043bb1690ce63c4d6fbaf91e7be199831750548f4e88d78073800b",
+      "imagegenPage": 14
+    },
+    {
+      "key": "ref-105",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Factory-Proto-imagegen-pixel-redraw-candidate-r1480-r1\\selected-project-art-version\\FactoryProtoPixelR1480-v1\\whole\\ref-105.png",
+        "sha256": "928bd51f7d75fc24154b2bd7c5e517b9d6b41aec0d6a00f0a7662245e9b0cb5d",
+        "bytes": 1991
+      },
+      "rgbaSha256": "a49eb588a9e90edbaf669f293a51ecb0f12e8b13ea772e6320d3ab12d7afb3fc",
+      "width": 36,
+      "height": 58,
+      "anchor": [
+        18.0,
+        49.533032688058086
+      ],
+      "sourceOriginal": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-105.png",
+        "sha256": "460919afa962e790bbec3efc39f12eae1fda04e943a38048095f182477980961",
+        "bytes": 3106
+      },
+      "originalAlphaSha256": "80ba069a5b5f82032bd7f530bd60fa4e441c793cae40a753e0fd82009726c710",
+      "outputAlphaSha256": "80ba069a5b5f82032bd7f530bd60fa4e441c793cae40a753e0fd82009726c710",
+      "imagegenPage": 14
+    }
+  ],
+  "MainWritten": false,
+  "SDKUnityPlayerExecuted": false,
+  "animationReviewBoundary": "Complete retained current-model 36motion/46state/141sample subset, with original repeated-phase/key reuse. No unmeasured full native animation or runtime rendering approval.",
+  "RootFinalMainApplication": false
+}

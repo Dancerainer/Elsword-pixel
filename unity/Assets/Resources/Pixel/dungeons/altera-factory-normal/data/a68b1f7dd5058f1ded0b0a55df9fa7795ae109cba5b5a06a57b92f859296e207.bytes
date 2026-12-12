@@ -1,0 +1,4979 @@
+{
+  "schema": "source-reference-diagnostic-library-r718-v1",
+  "id": "raven-clone-proto-original-reference-r1463",
+  "sourceNPC": "NUI_RAVEN_CLONE_PROTO",
+  "sourceRulesSha256": "a44ac614f4a636b1732cee34e2a810e40662f6acadd44e9b6b96cb3227afd588",
+  "fixedSourceFacing": "reference-model-yaw0-fixed-no-spawn-mirror",
+  "logicalScale": 1,
+  "expectedModelVisualScale": 1,
+  "sourceVisualSampleEpsilon": 1e-06,
+  "paintedWholeKeys": 106,
+  "sourceMotionCount": 36,
+  "sourceStateCount": 46,
+  "sourcePoseSamples": 141,
+  "automaticSpawnFacingMirror": false,
+  "sourceOriginAlreadyRegistered": true,
+  "sourceClockChanged": false,
+  "artApproved": false,
+  "sampledPhaseSequenceApproved": false,
+  "animationLibraryComplete": false,
+  "animationLibraryApproved": false,
+  "nativeEquivalent": false,
+  "runtimeAdmitted": false,
+  "artAndSampledPhaseReview": null,
+  "originalSourceReferenceDiagnostic": true,
+  "sourceReferenceEvidence": {
+    "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\source-reference-evidence-r718.json",
+    "sha256": "f15f608bb1e234ebf44e54cbb867131a5c7c09c44a259d9a1dd6ce57e209cbec",
+    "bytes": 310721
+  },
+  "keys": [
+    {
+      "key": "ref-000",
+      "file": "whole/ref-000.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-000.png",
+        "sha256": "23e9b46c06c7aceb0d92df4311a8e411e744461ad9208b6c114a21cc940b6815",
+        "bytes": 3013
+      },
+      "rgbaSha256": "62c50d6e06b4412fc09cc0f62de29beebd3c9b6184f39ca0a95343d87cac7e79",
+      "width": 63,
+      "height": 49,
+      "anchor": [
+        43.0,
+        47.533032688058086
+      ]
+    },
+    {
+      "key": "ref-001",
+      "file": "whole/ref-001.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-001.png",
+        "sha256": "8902e0c1fa6abb844dc82fe3bd9cf3cc2e434f140764292980d7f007c4abc0f4",
+        "bytes": 3007
+      },
+      "rgbaSha256": "5ceaec5f24988e984a2107011a8f3f8d9df68db1aac86d4753514075761beb6b",
+      "width": 63,
+      "height": 49,
+      "anchor": [
+        43.0,
+        47.533032688058086
+      ]
+    },
+    {
+      "key": "ref-002",
+      "file": "whole/ref-002.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-002.png",
+        "sha256": "104f683fe2e802736eb4f29bc3ab40a7cab028d1ac96197c0a3bcb78b3bc5d8e",
+        "bytes": 2891
+      },
+      "rgbaSha256": "857233d61ad0aca009b7d4994ec5d9c78bb26b4482fad45563b561989d751782",
+      "width": 63,
+      "height": 65,
+      "anchor": [
+        41.0,
+        60.533032688058086
+      ]
+    },
+    {
+      "key": "ref-003",
+      "file": "whole/ref-003.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-003.png",
+        "sha256": "e3d8672af6b16a8735a679cc019a317428620b838089f374b0cc32fc13802b7e",
+        "bytes": 2548
+      },
+      "rgbaSha256": "b4a39b5d8cc6e9d409699f9904211b4c4273df672fbab9290cd7355245de7c49",
+      "width": 57,
+      "height": 67,
+      "anchor": [
+        36.0,
+        66.53303268805809
+      ]
+    },
+    {
+      "key": "ref-004",
+      "file": "whole/ref-004.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-004.png",
+        "sha256": "a254f7a7a6b3cede0630ab19d07cdebdfafb90635ded6400749b6e171962e43b",
+        "bytes": 3366
+      },
+      "rgbaSha256": "42886af28bfa53423764566ebfc8199f2d946188cadadfd8fd597d2a6bb70e2b",
+      "width": 72,
+      "height": 57,
+      "anchor": [
+        36.0,
+        49.533032688058086
+      ]
+    },
+    {
+      "key": "ref-005",
+      "file": "whole/ref-005.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-005.png",
+        "sha256": "c52706f85df0d536c81aded46638724c0e67b0dec90cee1f8ac9ed8c3ad4eda8",
+        "bytes": 2828
+      },
+      "rgbaSha256": "2a10ea478ebad96adbbb79cfe9ed1650a799f0b2672c12fc896a041940300c3f",
+      "width": 47,
+      "height": 38,
+      "anchor": [
+        28.0,
+        41.533032688058086
+      ]
+    },
+    {
+      "key": "ref-006",
+      "file": "whole/ref-006.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-006.png",
+        "sha256": "eb7fefe418e8e661fda62e896d9b6b907d221186c92021415b5d7a407082397b",
+        "bytes": 2530
+      },
+      "rgbaSha256": "51877e9eee38567e5744d9991cfdd942edca07dcf7b52c562d15a00de45f9c2e",
+      "width": 65,
+      "height": 44,
+      "anchor": [
+        26.0,
+        44.533032688058086
+      ]
+    },
+    {
+      "key": "ref-007",
+      "file": "whole/ref-007.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-007.png",
+        "sha256": "9f22a6bf9f0d74ad63c3c9f7f9a36ff1923d1b04d262fda44fb4d38cc913ff90",
+        "bytes": 2850
+      },
+      "rgbaSha256": "8db5ec0e0711e3f6dcc78405b04515af9207bb46520ae655747db1d6ebfd7765",
+      "width": 47,
+      "height": 38,
+      "anchor": [
+        28.0,
+        41.533032688058086
+      ]
+    },
+    {
+      "key": "ref-008",
+      "file": "whole/ref-008.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-008.png",
+        "sha256": "55276794f18b56e350a127f2c683a0dcf67ffebbd5d31abcf44fe827f06f258d",
+        "bytes": 3479
+      },
+      "rgbaSha256": "0bf6a4049a7d8a63e7eb41e03aaf8abed3a96714e40c7840f550ca27ea0bf288",
+      "width": 74,
+      "height": 54,
+      "anchor": [
+        52.0,
+        53.533032688058086
+      ]
+    },
+    {
+      "key": "ref-009",
+      "file": "whole/ref-009.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-009.png",
+        "sha256": "aaec653759d7f779c19745b618477a46553adc9337007b50f579a4151ade4559",
+        "bytes": 2951
+      },
+      "rgbaSha256": "904d94c624f905904d5d9eaf3f2cb5179f0635a6a8a973b198a7e4e3130399a9",
+      "width": 66,
+      "height": 50,
+      "anchor": [
+        46.0,
+        49.533032688058086
+      ]
+    },
+    {
+      "key": "ref-010",
+      "file": "whole/ref-010.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-010.png",
+        "sha256": "f91220b0463125b644544d0c016bf6b423ae39144fd368444ebfc8a6e2a0aa3d",
+        "bytes": 3000
+      },
+      "rgbaSha256": "7dbd3fa0b2e13cbc0084107e6c9211c238618ca8700c4e2b618ec617c955d53d",
+      "width": 68,
+      "height": 50,
+      "anchor": [
+        47.0,
+        49.533032688058086
+      ]
+    },
+    {
+      "key": "ref-011",
+      "file": "whole/ref-011.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-011.png",
+        "sha256": "2544e520786a1c74fa77f9612783b1268a79a53de8b71859a3266036cf6fba1f",
+        "bytes": 3063
+      },
+      "rgbaSha256": "5e4bfa4332a43f5703c83880ea918e54445187e59c235831794dbe7f38b93e7d",
+      "width": 47,
+      "height": 47,
+      "anchor": [
+        27.0,
+        44.533032688058086
+      ]
+    },
+    {
+      "key": "ref-012",
+      "file": "whole/ref-012.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-012.png",
+        "sha256": "6444300617b08b0c0f6d38ccb9bf12f149dc87756bd8c94de3f22912517bc28f",
+        "bytes": 3095
+      },
+      "rgbaSha256": "70bb9208aaacff6d5019b2308b61174e38a6cfdf6f1fc8e474efc3db34be3d0e",
+      "width": 51,
+      "height": 48,
+      "anchor": [
+        23.0,
+        47.533032688058086
+      ]
+    },
+    {
+      "key": "ref-013",
+      "file": "whole/ref-013.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-013.png",
+        "sha256": "a5ad1468590e23ff04f72d8407c76baf4a3706bf892b1da9c1d390bdd6dc7a95",
+        "bytes": 3234
+      },
+      "rgbaSha256": "17c166d3c8c3d0033eee348f55c239cecd97080e1d2fc0588c67966ab399dc9d",
+      "width": 75,
+      "height": 42,
+      "anchor": [
+        26.0,
+        42.533032688058086
+      ]
+    },
+    {
+      "key": "ref-014",
+      "file": "whole/ref-014.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-014.png",
+        "sha256": "1abd76b58d6f6d3ccba77f6e3e6792a929c83cf955ad269399b9b8bf84ddcd85",
+        "bytes": 3518
+      },
+      "rgbaSha256": "bcc74ca50a164a2fd616f6a85ac50f1886aea9e048eb7d6d094b1772819444e6",
+      "width": 65,
+      "height": 56,
+      "anchor": [
+        45.0,
+        47.533032688058086
+      ]
+    },
+    {
+      "key": "ref-015",
+      "file": "whole/ref-015.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-015.png",
+        "sha256": "c3328894c7786dc3409cc3dce0d1fb30d369685d4ff1a04874095ff90590e2f9",
+        "bytes": 3398
+      },
+      "rgbaSha256": "a5977cc3e2906e531c87413b5fb7e6fa9bc60cc1ea444e3da45088e35819e9ce",
+      "width": 73,
+      "height": 48,
+      "anchor": [
+        45.0,
+        47.533032688058086
+      ]
+    },
+    {
+      "key": "ref-016",
+      "file": "whole/ref-016.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-016.png",
+        "sha256": "5e863ddc1314db2c3490ce4af2015bc90abd02a8d4f988bf4b17cd622bd1a0b6",
+        "bytes": 3302
+      },
+      "rgbaSha256": "e726a8f37bcb3275784c6dad5e32efec686c9300b8fa38e7735a496fc374b75b",
+      "width": 68,
+      "height": 62,
+      "anchor": [
+        22.0,
+        52.533032688058086
+      ]
+    },
+    {
+      "key": "ref-017",
+      "file": "whole/ref-017.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-017.png",
+        "sha256": "43a95df87162fba86961c2da397fdae7109dce9ab4a8556a86d6fab65517039e",
+        "bytes": 2491
+      },
+      "rgbaSha256": "db725f4fed723a6877867c9cb8248bd13bcb8e96a0d29fb1890cc7073442c8d4",
+      "width": 54,
+      "height": 47,
+      "anchor": [
+        13.0,
+        48.533032688058086
+      ]
+    },
+    {
+      "key": "ref-018",
+      "file": "whole/ref-018.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-018.png",
+        "sha256": "f223e3623eef2c8a22a4b24541968c418bd3ef7aaa0c1d325637255134726348",
+        "bytes": 2821
+      },
+      "rgbaSha256": "ff06db018e5e8d069136522dd25daad46c16c323e42e77a1386dc511427cbd79",
+      "width": 54,
+      "height": 56,
+      "anchor": [
+        20.0,
+        68.53303268805809
+      ]
+    },
+    {
+      "key": "ref-019",
+      "file": "whole/ref-019.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-019.png",
+        "sha256": "bc259f61838a680ad5a68ada14c77d3a30711a6b058e0f7f180e4f4cdeb9dd7f",
+        "bytes": 3367
+      },
+      "rgbaSha256": "3a937a50c287b62137827bf1bc83dd34fd9dcf32f822d9c121b75915a21d659f",
+      "width": 47,
+      "height": 51,
+      "anchor": [
+        22.0,
+        58.533032688058086
+      ]
+    },
+    {
+      "key": "ref-020",
+      "file": "whole/ref-020.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-020.png",
+        "sha256": "6879ba0e16c8e1cb817e29a5b0be7f2cb8c4000055cac2f7eec2f9dfedc9496b",
+        "bytes": 3056
+      },
+      "rgbaSha256": "cd9a59af9f456ab4d777da97c54ead748a376ba828a9774f1b492924299429bc",
+      "width": 55,
+      "height": 47,
+      "anchor": [
+        24.0,
+        61.533032688058086
+      ]
+    },
+    {
+      "key": "ref-021",
+      "file": "whole/ref-021.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-021.png",
+        "sha256": "85af486b2ca0bfad027aa2da14b033487820dd21f9653fafa109072bef113737",
+        "bytes": 1787
+      },
+      "rgbaSha256": "a9cfc2dd8ba169716bc814612ad2edeeac367215efbba0e36f162652656ca524",
+      "width": 62,
+      "height": 20,
+      "anchor": [
+        27.0,
+        31.533032688058086
+      ]
+    },
+    {
+      "key": "ref-022",
+      "file": "whole/ref-022.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-022.png",
+        "sha256": "489677b72043af2b6a0bbdd88756082f09890516db8b26ffdcb8ae235c13ddfe",
+        "bytes": 1859
+      },
+      "rgbaSha256": "48d3b5d6b62a825c99850b82701356f71321b1ce549ba08e1c4b39333a15dacd",
+      "width": 63,
+      "height": 21,
+      "anchor": [
+        27.0,
+        36.533032688058086
+      ]
+    },
+    {
+      "key": "ref-023",
+      "file": "whole/ref-023.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-023.png",
+        "sha256": "3604e772508c67365dd875620eb8bc78fb5ebd5380a93ab805a7484c922a27a0",
+        "bytes": 1837
+      },
+      "rgbaSha256": "d071d2db48e90146c7a459c20375be890006c974acad2eee479dc65d9b77de41",
+      "width": 63,
+      "height": 21,
+      "anchor": [
+        27.0,
+        36.533032688058086
+      ]
+    },
+    {
+      "key": "ref-024",
+      "file": "whole/ref-024.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-024.png",
+        "sha256": "868049d4b557e41db106cfc2cc4fb2a12bb0e057fdfa8b8c41ca7c94fb246346",
+        "bytes": 3252
+      },
+      "rgbaSha256": "5653fceabf6f6a36eb7c8f9ee77e584f73cb34ff7e7ec5b761f8791b1451063e",
+      "width": 56,
+      "height": 46,
+      "anchor": [
+        33.0,
+        54.533032688058086
+      ]
+    },
+    {
+      "key": "ref-025",
+      "file": "whole/ref-025.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-025.png",
+        "sha256": "a5b4316219c0a1db9dcfec2dada78555e9f4cafba2490251c2718282f2b34a9e",
+        "bytes": 3234
+      },
+      "rgbaSha256": "df4027b27167e33579739f394f84d7f7c87cb9182d2bd9d9eb51f0ca11773f41",
+      "width": 56,
+      "height": 46,
+      "anchor": [
+        33.0,
+        54.533032688058086
+      ]
+    },
+    {
+      "key": "ref-026",
+      "file": "whole/ref-026.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-026.png",
+        "sha256": "35c726aef8335d8d366be1a3739ec3617c996fc092915474894874d2a5c26e0e",
+        "bytes": 2977
+      },
+      "rgbaSha256": "49544e891597edcb08223c694aa553e5c4c9b3f152169cb0d8ac68c46518b54b",
+      "width": 66,
+      "height": 54,
+      "anchor": [
+        60.0,
+        41.533032688058086
+      ]
+    },
+    {
+      "key": "ref-027",
+      "file": "whole/ref-027.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-027.png",
+        "sha256": "ba55993b4f744a178d48430a37532487bd35f23a377be795425f530e68f7af97",
+        "bytes": 2980
+      },
+      "rgbaSha256": "a34fb5efad63d472a8f1d92386fda6df09796a978840de6c52b3294511accc0c",
+      "width": 66,
+      "height": 54,
+      "anchor": [
+        60.0,
+        41.533032688058086
+      ]
+    },
+    {
+      "key": "ref-028",
+      "file": "whole/ref-028.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-028.png",
+        "sha256": "5f0030d9d7165ca30bf6e33f3876e7cc9fea129b9d9cf1feb82ca081c747bc49",
+        "bytes": 2972
+      },
+      "rgbaSha256": "160150af86970fe1c3a498cd6bb63a22834991b9695aadc9dcd5d569dae0deaa",
+      "width": 66,
+      "height": 54,
+      "anchor": [
+        60.0,
+        41.533032688058086
+      ]
+    },
+    {
+      "key": "ref-029",
+      "file": "whole/ref-029.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-029.png",
+        "sha256": "1668d9ca758dd3beceefe21b63bce35adad4ecfdc7e4bd63801da97fe788e3be",
+        "bytes": 2680
+      },
+      "rgbaSha256": "6bf89a2762dd0611ef2df48f409f695800e33554150361eb7d6237368ec15429",
+      "width": 55,
+      "height": 40,
+      "anchor": [
+        5.0,
+        44.533032688058086
+      ]
+    },
+    {
+      "key": "ref-030",
+      "file": "whole/ref-030.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-030.png",
+        "sha256": "9ce4588eb94100ee0896e80321fcb0f06611232ca80db5864434bbdcfbc2c908",
+        "bytes": 2664
+      },
+      "rgbaSha256": "5b15f99d6a88750ef848d37c28e8126cb31079d21b7473f71b43e57e8aa3a512",
+      "width": 55,
+      "height": 40,
+      "anchor": [
+        5.0,
+        44.533032688058086
+      ]
+    },
+    {
+      "key": "ref-031",
+      "file": "whole/ref-031.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-031.png",
+        "sha256": "292771babe074d0d4c1be169d548911b695019e794f6692a6d4805dda850cadc",
+        "bytes": 2783
+      },
+      "rgbaSha256": "0b2f86c20e6a8d3af1efd0f865c24c2b6a2d9548ebc37119a0148f892c3c6492",
+      "width": 70,
+      "height": 42,
+      "anchor": [
+        40.0,
+        49.533032688058086
+      ]
+    },
+    {
+      "key": "ref-032",
+      "file": "whole/ref-032.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-032.png",
+        "sha256": "e6f69502b16e2fc37251c67cc68338229d197ba7cb07794d4884786bcd6579e0",
+        "bytes": 3020
+      },
+      "rgbaSha256": "675416c94d92843d22ec62baab690f70867f9ae30da59a3ed347719b0146a7f8",
+      "width": 47,
+      "height": 49,
+      "anchor": [
+        23.0,
+        46.533032688058086
+      ]
+    },
+    {
+      "key": "ref-033",
+      "file": "whole/ref-033.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-033.png",
+        "sha256": "9fe00185106cc2804a718e29cca0b88f8ec9e43f17aa4ce26fd235d040745a53",
+        "bytes": 3409
+      },
+      "rgbaSha256": "ef02d19158a4b06b760885acfbcbf61db3ec61a1cbbe286989ee692d390cfc76",
+      "width": 66,
+      "height": 56,
+      "anchor": [
+        28.0,
+        44.533032688058086
+      ]
+    },
+    {
+      "key": "ref-034",
+      "file": "whole/ref-034.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-034.png",
+        "sha256": "f6471afcb12af23fc880966213ea8a096bfa5f4a0d72eb41fef20e43c8078f88",
+        "bytes": 2851
+      },
+      "rgbaSha256": "1845173d597299456482079ce213045d91a4b528b1ef06c6998e03890aab777a",
+      "width": 36,
+      "height": 52,
+      "anchor": [
+        22.0,
+        38.533032688058086
+      ]
+    },
+    {
+      "key": "ref-035",
+      "file": "whole/ref-035.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-035.png",
+        "sha256": "4f5a82c76d72220dad222c480c6acee076939816cddcebaa9e4b66450511b6f8",
+        "bytes": 2777
+      },
+      "rgbaSha256": "c539c885c1b587732fb4ea48c2153c9f0ab56b1d7fa6127ec7e19559f0024b28",
+      "width": 36,
+      "height": 52,
+      "anchor": [
+        22.0,
+        38.533032688058086
+      ]
+    },
+    {
+      "key": "ref-036",
+      "file": "whole/ref-036.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-036.png",
+        "sha256": "be34fc0ecfbec6f9f38a24d1948fc99a1908ebf34717fd9adf0f1e9ea11d3f6c",
+        "bytes": 2841
+      },
+      "rgbaSha256": "8744b731b2a6cbc20fb62ef272ac4c7d20dfdfda5c223bb968f0bba66b218b08",
+      "width": 36,
+      "height": 52,
+      "anchor": [
+        22.0,
+        38.533032688058086
+      ]
+    },
+    {
+      "key": "ref-037",
+      "file": "whole/ref-037.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-037.png",
+        "sha256": "0592fdf1a1d7eed0ec169d9d9225cec0f32ce4e94d935063ddfea85df85773a5",
+        "bytes": 3374
+      },
+      "rgbaSha256": "ceb4988bee8b7e5fda0bef4ff20ec58a02783e25ee506c3390b0787f1a32d431",
+      "width": 71,
+      "height": 52,
+      "anchor": [
+        48.0,
+        49.533032688058086
+      ]
+    },
+    {
+      "key": "ref-038",
+      "file": "whole/ref-038.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-038.png",
+        "sha256": "1dd9e57d5bce9dbf90817b5223f003ad470a0a2773b8978ea06079b86407605d",
+        "bytes": 2507
+      },
+      "rgbaSha256": "dd180ca00e1dcfcc93ea954c9a8b96dbe8c9b977854ad2b490f5f8e5b6d031ab",
+      "width": 49,
+      "height": 45,
+      "anchor": [
+        33.0,
+        44.533032688058086
+      ]
+    },
+    {
+      "key": "ref-039",
+      "file": "whole/ref-039.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-039.png",
+        "sha256": "22615bda533022f730dc38b7c1ca0ad4e33250ef6197f013d3645390b3b96e84",
+        "bytes": 2836
+      },
+      "rgbaSha256": "dd7391448fdd2c8351e56412573c3e213e85ac2631c434b797d27725eb78ac6c",
+      "width": 50,
+      "height": 45,
+      "anchor": [
+        24.0,
+        45.533032688058086
+      ]
+    },
+    {
+      "key": "ref-040",
+      "file": "whole/ref-040.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-040.png",
+        "sha256": "007a617c12b465f4c0a55bf3c7c19054a70ce6a5a59e6c28fadc6140b2a23b02",
+        "bytes": 3361
+      },
+      "rgbaSha256": "d4a34b2fee2a245f9215ff3d37640c3e1e931a2f283c2e91ef372d5f9fd1c5c0",
+      "width": 61,
+      "height": 51,
+      "anchor": [
+        29.0,
+        49.533032688058086
+      ]
+    },
+    {
+      "key": "ref-041",
+      "file": "whole/ref-041.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-041.png",
+        "sha256": "a264dc09bf1633ca3c8e59ffe9c52df50f80ad08c1b2069ef16867913b2e3b79",
+        "bytes": 3482
+      },
+      "rgbaSha256": "61f55159475e3d6f7a8642d5a58045b85daf9ebb4ed5c573135932fbf7c1a18e",
+      "width": 76,
+      "height": 48,
+      "anchor": [
+        49.0,
+        46.533032688058086
+      ]
+    },
+    {
+      "key": "ref-042",
+      "file": "whole/ref-042.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-042.png",
+        "sha256": "38a130beb3620a64ea741130882298e47a982ce07f160cf228b68aa075573488",
+        "bytes": 3031
+      },
+      "rgbaSha256": "49aa1a822cf376f59cd385d7f1d12d72b6fb2ca1a7f7511a95ea5835621d7cb1",
+      "width": 57,
+      "height": 47,
+      "anchor": [
+        34.0,
+        44.533032688058086
+      ]
+    },
+    {
+      "key": "ref-043",
+      "file": "whole/ref-043.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-043.png",
+        "sha256": "b53883c6b9abae3f966a42c68e132fc4841c9d9bea3228a9cddbd559d0674e27",
+        "bytes": 3434
+      },
+      "rgbaSha256": "8f826272071af615bf2bd6b9cc8b684209e39c753efd247010881863c86e11c4",
+      "width": 59,
+      "height": 52,
+      "anchor": [
+        35.0,
+        49.533032688058086
+      ]
+    },
+    {
+      "key": "ref-044",
+      "file": "whole/ref-044.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-044.png",
+        "sha256": "b68c5671c0d3e9c56e48a1eeddf29d6d6091f1bb041a264870ccdca17f3af0c6",
+        "bytes": 2392
+      },
+      "rgbaSha256": "967a3872792eee55c07292e955c8bca217f7c7215b3d2d6deacefcbf7cc9085d",
+      "width": 61,
+      "height": 47,
+      "anchor": [
+        24.0,
+        59.533032688058086
+      ]
+    },
+    {
+      "key": "ref-045",
+      "file": "whole/ref-045.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-045.png",
+        "sha256": "eaef492f06d55cb4c347f23fb35977b25419c435f37441875ceaf938a99dd693",
+        "bytes": 2052
+      },
+      "rgbaSha256": "d1eb95e65dff6afe06fac4e05c508e075ddfc3103a713806c50bcb872432c2f8",
+      "width": 82,
+      "height": 29,
+      "anchor": [
+        35.0,
+        45.533032688058086
+      ]
+    },
+    {
+      "key": "ref-046",
+      "file": "whole/ref-046.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-046.png",
+        "sha256": "480fa5f55674014908e1b3689bf70c67f3cf0d30fa89374137ede77e2c492115",
+        "bytes": 1844
+      },
+      "rgbaSha256": "14a85cfa7bd62276d3152499b26bd6ca85e0990e870ae44f82883b795f5db768",
+      "width": 83,
+      "height": 17,
+      "anchor": [
+        37.0,
+        31.533032688058086
+      ]
+    },
+    {
+      "key": "ref-047",
+      "file": "whole/ref-047.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-047.png",
+        "sha256": "2a2c50977d4e4d0a70288225deb4ad328db6d74016284198bf754ca55180db6e",
+        "bytes": 2995
+      },
+      "rgbaSha256": "298490b60e9802ed8167dc3fc7b0c104f4085d4497a327c24818817456b65074",
+      "width": 54,
+      "height": 53,
+      "anchor": [
+        6.0,
+        46.533032688058086
+      ]
+    },
+    {
+      "key": "ref-048",
+      "file": "whole/ref-048.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-048.png",
+        "sha256": "d55e73989db1221e335abab0b360d20d9099117c304f6e490a0c96b08a04b159",
+        "bytes": 2930
+      },
+      "rgbaSha256": "24f853939d86bd94745f9a4cda552089c6f208fd7af565b56218a2d5f0a3a6cb",
+      "width": 48,
+      "height": 55,
+      "anchor": [
+        24.0,
+        65.53303268805809
+      ]
+    },
+    {
+      "key": "ref-049",
+      "file": "whole/ref-049.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-049.png",
+        "sha256": "ffa46ff53df83ae4456b303cfd8025e77a7ac00cbc65dbf1753c9266767ac399",
+        "bytes": 1919
+      },
+      "rgbaSha256": "f52abd1ec4099a4af1da927c825eb0eeaac6415aa82a311ab9dad8b6a03b9535",
+      "width": 63,
+      "height": 23,
+      "anchor": [
+        28.0,
+        38.533032688058086
+      ]
+    },
+    {
+      "key": "ref-050",
+      "file": "whole/ref-050.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-050.png",
+        "sha256": "87b6beb46f532c535ec4dc9724a766c85968a460c571dceec8e884719087210a",
+        "bytes": 1814
+      },
+      "rgbaSha256": "f929680fbbf58b540327cce98b617846535b3bc65ce57a2c8b5a77ea66c34704",
+      "width": 63,
+      "height": 19,
+      "anchor": [
+        27.0,
+        34.533032688058086
+      ]
+    },
+    {
+      "key": "ref-051",
+      "file": "whole/ref-051.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-051.png",
+        "sha256": "bd06d427e7725b40eef484e921c56bd3723800b635b085f019ee2a6e5ac61790",
+        "bytes": 2821
+      },
+      "rgbaSha256": "f64c2a2d8fae360cd669b3103f9b6fa1dc8254fd0532bafbeeeed6e7442b0189",
+      "width": 54,
+      "height": 48,
+      "anchor": [
+        37.0,
+        47.533032688058086
+      ]
+    },
+    {
+      "key": "ref-052",
+      "file": "whole/ref-052.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-052.png",
+        "sha256": "db05b44395cfa9e07125bdf286f5822bc85a35641d7bf5cf931957a1ff1b445f",
+        "bytes": 3113
+      },
+      "rgbaSha256": "da7570be9ac6fb3063fa898a5dfbe557b9088f344f37cd09bfd8a0102928d049",
+      "width": 61,
+      "height": 49,
+      "anchor": [
+        42.0,
+        47.533032688058086
+      ]
+    },
+    {
+      "key": "ref-053",
+      "file": "whole/ref-053.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-053.png",
+        "sha256": "112006ef1c057cbdafdcb648a01a423e4ad468da83b16f3c1a4b0a51e7841316",
+        "bytes": 2980
+      },
+      "rgbaSha256": "38cb592cb9dcf0db88a5c148f729149bd3d6194872083427ded967029db05338",
+      "width": 47,
+      "height": 45,
+      "anchor": [
+        20.0,
+        44.533032688058086
+      ]
+    },
+    {
+      "key": "ref-054",
+      "file": "whole/ref-054.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-054.png",
+        "sha256": "486f7fcfa289ae5b9fddb0aae90279185c346e4481e33b910c6795ddcb58d98e",
+        "bytes": 3312
+      },
+      "rgbaSha256": "6848f0baa5624fbed273050ee63b5af414898f8b441d48ba6e58aad08a7685d0",
+      "width": 54,
+      "height": 52,
+      "anchor": [
+        26.0,
+        48.533032688058086
+      ]
+    },
+    {
+      "key": "ref-055",
+      "file": "whole/ref-055.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-055.png",
+        "sha256": "096326a9ffcf6d1dcd3b1ea81121ecfa0f4a9a93703a2a0e07a856a790f3c3af",
+        "bytes": 3031
+      },
+      "rgbaSha256": "4aaa7b88a64cf9dd4ef451dc0fb13877db4571a5b8e51cde51a17cc1fffb2a65",
+      "width": 48,
+      "height": 51,
+      "anchor": [
+        24.0,
+        49.533032688058086
+      ]
+    },
+    {
+      "key": "ref-056",
+      "file": "whole/ref-056.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-056.png",
+        "sha256": "0597ebec87c165ce18efb025731fd61de0e6bdcc9c6c78ffd6977ceb70a67be5",
+        "bytes": 3085
+      },
+      "rgbaSha256": "a3b5390db2b217d8cf97264c8e7450bcc3c04599b41b5a1dda284ebec1a7fe3b",
+      "width": 68,
+      "height": 43,
+      "anchor": [
+        35.0,
+        41.533032688058086
+      ]
+    },
+    {
+      "key": "ref-057",
+      "file": "whole/ref-057.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-057.png",
+        "sha256": "20b1de017d045b41dfd2431ad86239a32e150eb2cc99e866c7c35b1795d0c566",
+        "bytes": 2872
+      },
+      "rgbaSha256": "566f767d389625ff86a1a1b30484274a8fc5ebb3c4f552fa47eccacbb65e2a67",
+      "width": 49,
+      "height": 45,
+      "anchor": [
+        26.0,
+        42.533032688058086
+      ]
+    },
+    {
+      "key": "ref-058",
+      "file": "whole/ref-058.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-058.png",
+        "sha256": "1f23d3f6c047862f9ea7da591d95a204eb28d72f10a6d6d645cf9cbe502d5b9c",
+        "bytes": 2735
+      },
+      "rgbaSha256": "99d57798c1461d58f2efb8de7a90c1e5a4bc290abe62c42d9bafcac064f362e3",
+      "width": 49,
+      "height": 42,
+      "anchor": [
+        26.0,
+        41.533032688058086
+      ]
+    },
+    {
+      "key": "ref-059",
+      "file": "whole/ref-059.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-059.png",
+        "sha256": "ba74bef1514ef247545bca7711d6d56d10e3fe7f7ba12527e763d4b124b320f5",
+        "bytes": 3255
+      },
+      "rgbaSha256": "469e08094d53313fe6d050930f35df8ae9319451bca47745973836c5747cb14d",
+      "width": 68,
+      "height": 43,
+      "anchor": [
+        35.0,
+        41.533032688058086
+      ]
+    },
+    {
+      "key": "ref-060",
+      "file": "whole/ref-060.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-060.png",
+        "sha256": "8202db4b6c4779888383b7e07e47b6e91919ea07ccc2f749c25df3fd7af9d7a6",
+        "bytes": 3342
+      },
+      "rgbaSha256": "298e7af8ed2e5e66e4cf4a000606fcc2934ec404533eb579fc3d0ccf41fab24f",
+      "width": 60,
+      "height": 56,
+      "anchor": [
+        23.0,
+        49.533032688058086
+      ]
+    },
+    {
+      "key": "ref-061",
+      "file": "whole/ref-061.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-061.png",
+        "sha256": "ec9de20ab544a1812163503c41cf0660058c8fb777ed39f07f310998b9bc768c",
+        "bytes": 3404
+      },
+      "rgbaSha256": "9bbb2242a602630e4f5850482403f7d7a2f4a2e1c6ddcbefecf5ea48a581285f",
+      "width": 64,
+      "height": 50,
+      "anchor": [
+        33.0,
+        48.533032688058086
+      ]
+    },
+    {
+      "key": "ref-062",
+      "file": "whole/ref-062.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-062.png",
+        "sha256": "11810ee9f9486145d59226fbc9e6b5f92e66b867eba43bb99f8303b48476a544",
+        "bytes": 3330
+      },
+      "rgbaSha256": "59d14fb20d7ee1ab4c48ec92daf705394aff797ce60b71f8154e4fa7af071ae5",
+      "width": 81,
+      "height": 45,
+      "anchor": [
+        58.0,
+        45.533032688058086
+      ]
+    },
+    {
+      "key": "ref-063",
+      "file": "whole/ref-063.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-063.png",
+        "sha256": "ace19c5520208a5e0a572288b088ccc8365da55f5294b1d86ce71197ee6d59ae",
+        "bytes": 2895
+      },
+      "rgbaSha256": "d64026fcd6df71119737e1da1b31d2e905a4eb78cd805388f2e98293422dc18e",
+      "width": 49,
+      "height": 49,
+      "anchor": [
+        28.0,
+        48.533032688058086
+      ]
+    },
+    {
+      "key": "ref-064",
+      "file": "whole/ref-064.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-064.png",
+        "sha256": "feb12d7c3f8ad7d1ba444fdc7e6bd1cb20a95e8c25ad7547a7b3eb75187908bf",
+        "bytes": 3256
+      },
+      "rgbaSha256": "5a7c4dc227a78a4a12c83e823cbf246bb1a00f46443c3ee2c9293667fef7564e",
+      "width": 66,
+      "height": 53,
+      "anchor": [
+        40.0,
+        46.533032688058086
+      ]
+    },
+    {
+      "key": "ref-065",
+      "file": "whole/ref-065.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-065.png",
+        "sha256": "b29d7f531d4fb34cb7f52636ab23d59988a58c25982cc73c4fc3e9bfdebec433",
+        "bytes": 3605
+      },
+      "rgbaSha256": "11a6ab16d242dfe312fba6ff38d95881423ff1a3fb6a70e9470ed51922f6e019",
+      "width": 75,
+      "height": 59,
+      "anchor": [
+        45.0,
+        61.533032688058086
+      ]
+    },
+    {
+      "key": "ref-066",
+      "file": "whole/ref-066.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-066.png",
+        "sha256": "ecef6949c920536170e817b1d6c9a3ff376e626f2d885da812efb5630cb74382",
+        "bytes": 2787
+      },
+      "rgbaSha256": "c7e907b533f0da31eb5fc16b060c2659102afd68947ef73d3c7f7fba600668be",
+      "width": 67,
+      "height": 51,
+      "anchor": [
+        53.0,
+        49.533032688058086
+      ]
+    },
+    {
+      "key": "ref-067",
+      "file": "whole/ref-067.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-067.png",
+        "sha256": "094cbd4e382ae82e31961fcbc0d8e6c67131386f90325fefeba81696e0939921",
+        "bytes": 3700
+      },
+      "rgbaSha256": "5db19ae669717b38642b70dfc7316756f9483d74143615d4ecae0f7bfaaebb84",
+      "width": 63,
+      "height": 60,
+      "anchor": [
+        25.0,
+        48.533032688058086
+      ]
+    },
+    {
+      "key": "ref-068",
+      "file": "whole/ref-068.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-068.png",
+        "sha256": "31cbfe22a5e9f5c67d180270501abbc6e18ee450f6a0d358089b653d25a0f507",
+        "bytes": 2956
+      },
+      "rgbaSha256": "35262870d4f8a1936d3f050e059272d33e5e3bc1651d87ccf219dd6be3b5562a",
+      "width": 53,
+      "height": 56,
+      "anchor": [
+        39.0,
+        53.533032688058086
+      ]
+    },
+    {
+      "key": "ref-069",
+      "file": "whole/ref-069.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-069.png",
+        "sha256": "d23cfe45d9f9f331841ec050dcc4e5d6e1570ce0d5e9ee6a092c0743bd02e525",
+        "bytes": 3672
+      },
+      "rgbaSha256": "8feb9dde9aea947b0abaaac4cd741cdea93f2cc7e82a1277475b2269f85031d0",
+      "width": 67,
+      "height": 68,
+      "anchor": [
+        46.0,
+        56.533032688058086
+      ]
+    },
+    {
+      "key": "ref-070",
+      "file": "whole/ref-070.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-070.png",
+        "sha256": "2362393e5f2a06e85fe600eb83280dce23149d18df1f7bac09207727753e3587",
+        "bytes": 3877
+      },
+      "rgbaSha256": "cfa9e9bd37550d6b80fd63331bc26b87766884a70eca889a70d8b9faaaa6f636",
+      "width": 67,
+      "height": 57,
+      "anchor": [
+        39.0,
+        44.533032688058086
+      ]
+    },
+    {
+      "key": "ref-071",
+      "file": "whole/ref-071.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-071.png",
+        "sha256": "53910ef8c273abb0d8d44ad69ae49bbb437283a61ab56825c88cbdaacf883a96",
+        "bytes": 3687
+      },
+      "rgbaSha256": "914d2f11313d7348731ed6d98252b100da53961c8c5ba463d8ee289c2f0beccf",
+      "width": 80,
+      "height": 61,
+      "anchor": [
+        51.0,
+        48.533032688058086
+      ]
+    },
+    {
+      "key": "ref-072",
+      "file": "whole/ref-072.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-072.png",
+        "sha256": "89facb4c40fe1571665ff9b58d16b7cd6369053cfa5f8669e2fdb49ea58a6d0f",
+        "bytes": 3677
+      },
+      "rgbaSha256": "e36192d6118ba258ee93c0adfd7929926d19eecf356e79efa3a1b9d922904675",
+      "width": 80,
+      "height": 63,
+      "anchor": [
+        51.0,
+        48.533032688058086
+      ]
+    },
+    {
+      "key": "ref-073",
+      "file": "whole/ref-073.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-073.png",
+        "sha256": "a05fd2def08133d4f3441754c097f3d898cbeebec3bfe6e51a42232eca98f8a4",
+        "bytes": 3338
+      },
+      "rgbaSha256": "7d80780cb8d6fd2678372e7ef8a520940b15efa4e38d86d1e8d063e410303bfa",
+      "width": 49,
+      "height": 44,
+      "anchor": [
+        22.0,
+        41.533032688058086
+      ]
+    },
+    {
+      "key": "ref-074",
+      "file": "whole/ref-074.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-074.png",
+        "sha256": "4aede2db78200b75e861109c166ea4806902d04f5d7838fa2917dcd5071986cf",
+        "bytes": 3020
+      },
+      "rgbaSha256": "48295c41bcc82ef94c57a1b58ae2411b4dcbbbc7bcd736224a85d1061453ab20",
+      "width": 53,
+      "height": 50,
+      "anchor": [
+        26.0,
+        46.533032688058086
+      ]
+    },
+    {
+      "key": "ref-075",
+      "file": "whole/ref-075.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-075.png",
+        "sha256": "21ffe287f8798cabfff711dbc42ea72a5fd110edfa8dba54b801b91ac6fa3cc2",
+        "bytes": 3015
+      },
+      "rgbaSha256": "93cb1ee8e227aee985f4c8570c5e7ce415ba350abb6dfcaba1768611a59aa402",
+      "width": 63,
+      "height": 49,
+      "anchor": [
+        43.0,
+        47.533032688058086
+      ]
+    },
+    {
+      "key": "ref-076",
+      "file": "whole/ref-076.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-076.png",
+        "sha256": "bf74ad1140224ec09b76f244f8f348b379c1d2975962b1c943475d1b0b0bb093",
+        "bytes": 3687
+      },
+      "rgbaSha256": "61b8ac650ebaf2928a16c3c793f39232e69dc1b1cd27688a02b74b46644b4308",
+      "width": 55,
+      "height": 64,
+      "anchor": [
+        23.0,
+        49.533032688058086
+      ]
+    },
+    {
+      "key": "ref-077",
+      "file": "whole/ref-077.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-077.png",
+        "sha256": "78a66f4c3a08a2edc5bbc39eb5ea09bde91e4a5c02eedb10607c8e6d578e34f4",
+        "bytes": 3000
+      },
+      "rgbaSha256": "b9e4ed22fa0bbd827eb69472463470ec266d4a2f919dfb76c625f4fef46b69e1",
+      "width": 58,
+      "height": 88,
+      "anchor": [
+        28.0,
+        86.53303268805809
+      ]
+    },
+    {
+      "key": "ref-078",
+      "file": "whole/ref-078.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-078.png",
+        "sha256": "cf623ee2ad33000df30624c91ae2113dffa6217a9f873e90603b5b27b5776281",
+        "bytes": 3504
+      },
+      "rgbaSha256": "f4c9d8deb2b30718b0da17afe51cfc5a11eb9962f150333faa977d22036ba962",
+      "width": 93,
+      "height": 41,
+      "anchor": [
+        28.0,
+        43.533032688058086
+      ]
+    },
+    {
+      "key": "ref-079",
+      "file": "whole/ref-079.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-079.png",
+        "sha256": "6ef1e6d0a31c9fd40b3892880cd308da159cc614ca70a1029a3e6dab476612bc",
+        "bytes": 3681
+      },
+      "rgbaSha256": "5e6dc21c1d01e839e38fd4a0ace0d6b84c2c12aa6bd3d71d077415762fc779d0",
+      "width": 63,
+      "height": 63,
+      "anchor": [
+        27.0,
+        49.533032688058086
+      ]
+    },
+    {
+      "key": "ref-080",
+      "file": "whole/ref-080.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-080.png",
+        "sha256": "404f451e676609d78d5519a83e041aa7b42b7a8f5a09916f927f9249dfe2db31",
+        "bytes": 3674
+      },
+      "rgbaSha256": "45d7c2f70c2d40568c29d7fb4a28df5877b75ef64593155ba72c94437ecb5985",
+      "width": 63,
+      "height": 63,
+      "anchor": [
+        27.0,
+        49.533032688058086
+      ]
+    },
+    {
+      "key": "ref-081",
+      "file": "whole/ref-081.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-081.png",
+        "sha256": "8452571aa9e0778cb75dce1c9ea7423a07e18775701315f1337852bee9d45614",
+        "bytes": 3572
+      },
+      "rgbaSha256": "482e7381b7436b794e10a3e3ec3fd41ec71ee357fe94de7a0109958dff3f475d",
+      "width": 56,
+      "height": 68,
+      "anchor": [
+        27.0,
+        55.533032688058086
+      ]
+    },
+    {
+      "key": "ref-082",
+      "file": "whole/ref-082.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-082.png",
+        "sha256": "c73dd5c13c3f990765caa3398352df5b9a679f97a723f05e983272ddbbeba2b0",
+        "bytes": 3565
+      },
+      "rgbaSha256": "8d6d1d28e6b156876b7397d6482cd73811387b118aecd96aa2e1ddf91b35a6c1",
+      "width": 73,
+      "height": 49,
+      "anchor": [
+        44.0,
+        47.533032688058086
+      ]
+    },
+    {
+      "key": "ref-083",
+      "file": "whole/ref-083.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-083.png",
+        "sha256": "b821df131107a82051861fab9a29f643efe716c0af5ec2e18f91f7af054a4375",
+        "bytes": 3030
+      },
+      "rgbaSha256": "bebde771df32ea4dd15a572d7d77fb3e0e6cdd155466ca977b3f377cd5b8dee0",
+      "width": 62,
+      "height": 49,
+      "anchor": [
+        42.0,
+        47.533032688058086
+      ]
+    },
+    {
+      "key": "ref-084",
+      "file": "whole/ref-084.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-084.png",
+        "sha256": "154e7b81d72dc5cc8995ee2e4a299c723945afc59bb5fec9cd2acd9b3bcaeeb0",
+        "bytes": 3315
+      },
+      "rgbaSha256": "7f7d650a64f9494e008d3881966de8af2c5d56acf81b42cf4151a65a03966854",
+      "width": 69,
+      "height": 43,
+      "anchor": [
+        43.0,
+        44.533032688058086
+      ]
+    },
+    {
+      "key": "ref-085",
+      "file": "whole/ref-085.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-085.png",
+        "sha256": "6aa97b5f1a41c3f82351afb019bdf7c587fd2d0239f25fd24502ddd2a45a0f5a",
+        "bytes": 3688
+      },
+      "rgbaSha256": "880670cbfacff0e9c61f36cd2a757015b22044b59a5d9e281d3965661062f5d7",
+      "width": 55,
+      "height": 64,
+      "anchor": [
+        23.0,
+        49.533032688058086
+      ]
+    },
+    {
+      "key": "ref-086",
+      "file": "whole/ref-086.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-086.png",
+        "sha256": "6ae040dbb343e0ab621ae4ded628d8766ead781d75f41f4aae80e873b3377645",
+        "bytes": 3680
+      },
+      "rgbaSha256": "6d0b56470f6fae26a4f1b624d39302380656ef7e2385e5b54ef78ab958941e14",
+      "width": 55,
+      "height": 64,
+      "anchor": [
+        23.0,
+        49.533032688058086
+      ]
+    },
+    {
+      "key": "ref-087",
+      "file": "whole/ref-087.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-087.png",
+        "sha256": "ff27c3a406021c32af45756290da8b8040167086b4b030dad24a70619a795745",
+        "bytes": 1811
+      },
+      "rgbaSha256": "2c3ab189c968411590b903dba56eb004a593f4942f8f7c689f774f3c8e99a2ae",
+      "width": 83,
+      "height": 16,
+      "anchor": [
+        37.0,
+        31.533032688058086
+      ]
+    },
+    {
+      "key": "ref-088",
+      "file": "whole/ref-088.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-088.png",
+        "sha256": "dcc06477ee065a171dbc8bb33e89c907a4b6a6337fdc346195372b1efe201667",
+        "bytes": 3458
+      },
+      "rgbaSha256": "836af2871698b570b10356d1820acae349f8ddc0b4469f8fd295cfdf9d849d88",
+      "width": 63,
+      "height": 74,
+      "anchor": [
+        25.0,
+        69.53303268805809
+      ]
+    },
+    {
+      "key": "ref-089",
+      "file": "whole/ref-089.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-089.png",
+        "sha256": "e1c5eaddaef0bf0faf99178132d3af719b11caf4dfdf3b8e4ec682fc1ea38e30",
+        "bytes": 2670
+      },
+      "rgbaSha256": "33993aaf1163ff20dc2b68d86c1490fc0fac55042a3cadd70f89ba4ff3d89f5a",
+      "width": 43,
+      "height": 44,
+      "anchor": [
+        22.0,
+        45.533032688058086
+      ]
+    },
+    {
+      "key": "ref-090",
+      "file": "whole/ref-090.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-090.png",
+        "sha256": "1c77fc36b068bac970e6ab85e43c35eed0d5192da38f3398b532a94b577f7c09",
+        "bytes": 3342
+      },
+      "rgbaSha256": "a95bebcc2bd818ba09747ae7309363005bb84336439b2f0b535343a70e6a1c7a",
+      "width": 63,
+      "height": 49,
+      "anchor": [
+        20.0,
+        47.533032688058086
+      ]
+    },
+    {
+      "key": "ref-091",
+      "file": "whole/ref-091.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-091.png",
+        "sha256": "1329f05377ba08d974da44ec6f4d94bf34d7fbe97413a659e76085fb43af2bc2",
+        "bytes": 1819
+      },
+      "rgbaSha256": "926a055574c010676cd08b45350a0f4854fd4d41d11d11b6567e4ee8edb7a9c8",
+      "width": 63,
+      "height": 19,
+      "anchor": [
+        27.0,
+        34.533032688058086
+      ]
+    },
+    {
+      "key": "ref-092",
+      "file": "whole/ref-092.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-092.png",
+        "sha256": "ef8e76a052e2c217ef4faf49162dd5ac1412fca03f4863199bf5ca3a106d7b2a",
+        "bytes": 3438
+      },
+      "rgbaSha256": "22a8b074df6f6a166c58411819bbf27c5593b6745d7e4a3c521f88afa9faa229",
+      "width": 55,
+      "height": 86,
+      "anchor": [
+        31.0,
+        49.533032688058086
+      ]
+    },
+    {
+      "key": "ref-093",
+      "file": "whole/ref-093.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-093.png",
+        "sha256": "367bed7fc146d4195c1b9333172f2fc6be86a7349e3f7f37914ccb5fe13aac30",
+        "bytes": 3349
+      },
+      "rgbaSha256": "b72d677f3fb9e46996eb103dd50f71dc840d21ca68bebc8ccadf676ccb8b22fa",
+      "width": 81,
+      "height": 48,
+      "anchor": [
+        48.0,
+        48.533032688058086
+      ]
+    },
+    {
+      "key": "ref-094",
+      "file": "whole/ref-094.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-094.png",
+        "sha256": "f06fc869249c8174a85e189a54a2944d58338e86a51414b528d723d3f7dc2675",
+        "bytes": 2996
+      },
+      "rgbaSha256": "2aea636140572d7fb46bc60b68d3c2a395b0a6300d9c9ed2d9e3b4081dd5a92c",
+      "width": 63,
+      "height": 49,
+      "anchor": [
+        43.0,
+        47.533032688058086
+      ]
+    },
+    {
+      "key": "ref-095",
+      "file": "whole/ref-095.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-095.png",
+        "sha256": "8b7ecbe06bc1b87c5b928ad792648456c0e163a545bfa9bb49b28e1ecbdd27a8",
+        "bytes": 2486
+      },
+      "rgbaSha256": "a882c00659129ed68feda931849bd4842342cf3e09d39c2cb46ad9a67edc54fb",
+      "width": 63,
+      "height": 54,
+      "anchor": [
+        28.0,
+        50.533032688058086
+      ]
+    },
+    {
+      "key": "ref-096",
+      "file": "whole/ref-096.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-096.png",
+        "sha256": "95e4d67de24854a645d12c7be78a75f998d088fbb3a59c3978ca10befc92ca1c",
+        "bytes": 2472
+      },
+      "rgbaSha256": "966122c59ff6238971b5d22ac6ad73000387710bd0acceaacccbc044f5d36756",
+      "width": 46,
+      "height": 37,
+      "anchor": [
+        22.0,
+        43.533032688058086
+      ]
+    },
+    {
+      "key": "ref-097",
+      "file": "whole/ref-097.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-097.png",
+        "sha256": "0ae2065eaaa1d08518cb51b449d17e009215dc9a964a050d6cc31e9e3cdaa38a",
+        "bytes": 3387
+      },
+      "rgbaSha256": "911e35e8e5b540016cac62de46b0d85da8f1458f5c7135f67d7a213bab0f9662",
+      "width": 72,
+      "height": 70,
+      "anchor": [
+        37.0,
+        54.533032688058086
+      ]
+    },
+    {
+      "key": "ref-098",
+      "file": "whole/ref-098.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-098.png",
+        "sha256": "8b31370bdb3a7fc4c46f5f40edae990a7c5d9ab0a47938b39ad1a35728dd8387",
+        "bytes": 2817
+      },
+      "rgbaSha256": "0e1764c73198bad405e94aa3cedcd5aef86cb97217e1513991579510b8369e59",
+      "width": 55,
+      "height": 33,
+      "anchor": [
+        35.0,
+        36.533032688058086
+      ]
+    },
+    {
+      "key": "ref-099",
+      "file": "whole/ref-099.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-099.png",
+        "sha256": "ed0678fb7c875320573eb4d4ca3a8a0e0c969099c721535a2abd6d0f61cdddf5",
+        "bytes": 3337
+      },
+      "rgbaSha256": "0034922c67078188e7376d8efc167ba4d022e44ca354efc53b36c794797eea66",
+      "width": 63,
+      "height": 49,
+      "anchor": [
+        20.0,
+        47.533032688058086
+      ]
+    },
+    {
+      "key": "ref-100",
+      "file": "whole/ref-100.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-100.png",
+        "sha256": "8343f05f388f3d360c2fb4a7964e5caa371c7ca220ff6f5c8bc7bf16ac13846b",
+        "bytes": 3396
+      },
+      "rgbaSha256": "9b0015ee012e3e8f8d68a2ca149bd735abfb3bd6b35d94c5a6fba1c6c9a905b8",
+      "width": 51,
+      "height": 57,
+      "anchor": [
+        21.0,
+        49.533032688058086
+      ]
+    },
+    {
+      "key": "ref-101",
+      "file": "whole/ref-101.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-101.png",
+        "sha256": "6b569b96094a569ac34dc3a61eb439ee9b91ba92f8361dcdba9a3ac9ee9e90bc",
+        "bytes": 3312
+      },
+      "rgbaSha256": "c283bb7d8e3eaf44b196aa1f746f5f0bd08c2cd556917dcf8f1db011c344b649",
+      "width": 48,
+      "height": 59,
+      "anchor": [
+        20.0,
+        49.533032688058086
+      ]
+    },
+    {
+      "key": "ref-102",
+      "file": "whole/ref-102.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-102.png",
+        "sha256": "9d2ea94b9c1a5bea9917c0b06cf17ef8eeab79111c4e50a7e56b9d4dc480ab6c",
+        "bytes": 3172
+      },
+      "rgbaSha256": "66d667d1b28c58e7937c3786b66307f4710003bc475be8e1eb1923065b39f60a",
+      "width": 53,
+      "height": 55,
+      "anchor": [
+        22.0,
+        48.533032688058086
+      ]
+    },
+    {
+      "key": "ref-103",
+      "file": "whole/ref-103.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-103.png",
+        "sha256": "a32142a416f1cdb2ec5a7e1e77881e69820a210641b0ae2450585aded431fa3c",
+        "bytes": 2825
+      },
+      "rgbaSha256": "10d046f3bb8190fd211eacdbcf1f872509db2cfe7ceef171a5114625f309a29d",
+      "width": 28,
+      "height": 59,
+      "anchor": [
+        15.0,
+        50.533032688058086
+      ]
+    },
+    {
+      "key": "ref-104",
+      "file": "whole/ref-104.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-104.png",
+        "sha256": "02a650361350ca65f1f8c134ed6262c9fe90d9c01577499b6c1df73c90c31197",
+        "bytes": 3297
+      },
+      "rgbaSha256": "ed902889d30452118605d4623e71eab58c98f3f6821cf51944a2074f2c254dd8",
+      "width": 45,
+      "height": 58,
+      "anchor": [
+        16.0,
+        49.533032688058086
+      ]
+    },
+    {
+      "key": "ref-105",
+      "file": "whole/ref-105.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\factory-raven-proto-original-reference-bank-r1463-r1\\banks\\NUI_RAVEN_CLONE_PROTO\\whole\\ref-105.png",
+        "sha256": "460919afa962e790bbec3efc39f12eae1fda04e943a38048095f182477980961",
+        "bytes": 3106
+      },
+      "rgbaSha256": "9942cebc1c2427b6124bafbea7b88a4f6b32839ad6c823170859364e89863786",
+      "width": 36,
+      "height": 58,
+      "anchor": [
+        18.0,
+        49.533032688058086
+      ]
+    }
+  ],
+  "motions": [
+    {
+      "id": "Wait",
+      "sourceMotionDuration": 0.9333333373069763,
+      "sourceMotionDurationOriginal": 0.9333333333333333,
+      "phases": [
+        {
+          "sourcePose": "NUI_RAVEN_CLONE_PROTO/pose-000",
+          "paintedWholeKey": "ref-000",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 0.0,
+          "sourcePhaseClock": 0.0,
+          "anchor": [
+            43.0,
+            47.533032688058086
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        }
+      ]
+    },
+    {
+      "id": "Boss_WaitStart",
+      "sourceMotionDuration": 3.799999952316284,
+      "sourceMotionDurationOriginal": 3.8,
+      "phases": [
+        {
+          "sourcePose": "NUI_RAVEN_CLONE_PROTO/pose-001",
+          "paintedWholeKey": "ref-001",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 0.0,
+          "sourcePhaseClock": 0.0,
+          "anchor": [
+            43.0,
+            47.533032688058086
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_RAVEN_CLONE_PROTO/pose-002",
+          "paintedWholeKey": "ref-002",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 1.2666666666666666,
+          "sourcePhaseClock": 1.2666666507720947,
+          "anchor": [
+            41.0,
+            60.533032688058086
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_RAVEN_CLONE_PROTO/pose-003",
+          "paintedWholeKey": "ref-003",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 2.533333333333333,
+          "sourcePhaseClock": 2.5333333015441895,
+          "anchor": [
+            36.0,
+            66.53303268805809
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_RAVEN_CLONE_PROTO/pose-004",
+          "paintedWholeKey": "ref-004",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 3.8,
+          "sourcePhaseClock": 3.799999952316284,
+          "anchor": [
+            36.0,
+            49.533032688058086
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        }
+      ]
+    },
+    {
+      "id": "ComboZ1",
+      "sourceMotionDuration": 0.699999988079071,
+      "sourceMotionDurationOriginal": 0.7,
+      "phases": [
+        {
+          "sourcePose": "NUI_RAVEN_CLONE_PROTO/pose-005",
+          "paintedWholeKey": "ref-000",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 0.0,
+          "sourcePhaseClock": 0.0,
+          "anchor": [
+            43.0,
+            47.533032688058086
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_RAVEN_CLONE_PROTO/pose-006",
+          "paintedWholeKey": "ref-005",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 0.23333333333333334,
+          "sourcePhaseClock": 0.23333333432674408,
+          "anchor": [
+            28.0,
+            41.533032688058086
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_RAVEN_CLONE_PROTO/pose-007",
+          "paintedWholeKey": "ref-006",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 0.4666666666666667,
+          "sourcePhaseClock": 0.46666666865348816,
+          "anchor": [
+            26.0,
+            44.533032688058086
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_RAVEN_CLONE_PROTO/pose-008",
+          "paintedWholeKey": "ref-000",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 0.7,
+          "sourcePhaseClock": 0.699999988079071,
+          "anchor": [
+            43.0,
+            47.533032688058086
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        }
+      ]
+    },
+    {
+      "id": "ComboZ2",
+      "sourceMotionDuration": 0.8999999761581421,
+      "sourceMotionDurationOriginal": 0.9,
+      "phases": [
+        {
+          "sourcePose": "NUI_RAVEN_CLONE_PROTO/pose-009",
+          "paintedWholeKey": "ref-007",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 0.0,
+          "sourcePhaseClock": 0.0,
+          "anchor": [
+            28.0,
+            41.533032688058086
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_RAVEN_CLONE_PROTO/pose-010",
+          "paintedWholeKey": "ref-008",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 0.3,
+          "sourcePhaseClock": 0.30000001192092896,
+          "anchor": [
+            52.0,
+            53.533032688058086
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_RAVEN_CLONE_PROTO/pose-011",
+          "paintedWholeKey": "ref-009",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 0.6,
+          "sourcePhaseClock": 0.6000000238418579,
+          "anchor": [
+            46.0,
+            49.533032688058086
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_RAVEN_CLONE_PROTO/pose-012",
+          "paintedWholeKey": "ref-000",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 0.9,
+          "sourcePhaseClock": 0.8999999761581421,
+          "anchor": [
+            43.0,
+            47.533032688058086
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        }
+      ]
+    },
+    {
+      "id": "ComboZ3a1",
+      "sourceMotionDuration": 1.0666667222976685,
+      "sourceMotionDurationOriginal": 1.0666666666666667,
+      "phases": [
+        {
+          "sourcePose": "NUI_RAVEN_CLONE_PROTO/pose-013",
+          "paintedWholeKey": "ref-010",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 0.0,
+          "sourcePhaseClock": 0.0,
+          "anchor": [
+            47.0,
+            49.533032688058086
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_RAVEN_CLONE_PROTO/pose-014",
+          "paintedWholeKey": "ref-011",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 0.36666666666666664,
+          "sourcePhaseClock": 0.36666667461395264,
+          "anchor": [
+            27.0,
+            44.533032688058086
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_RAVEN_CLONE_PROTO/pose-015",
+          "paintedWholeKey": "ref-012",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 0.7,
+          "sourcePhaseClock": 0.699999988079071,
+          "anchor": [
+            23.0,
+            47.533032688058086
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_RAVEN_CLONE_PROTO/pose-016",
+          "paintedWholeKey": "ref-000",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 1.0666666666666667,
+          "sourcePhaseClock": 1.0666667222976685,
+          "anchor": [
+            43.0,
+            47.533032688058086
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        }
+      ]
+    },
+    {
+      "id": "ComboZ3a2",
+      "sourceMotionDuration": 1.5,
+      "sourceMotionDurationOriginal": 1.5,
+      "phases": [
+        {
+          "sourcePose": "NUI_RAVEN_CLONE_PROTO/pose-017",
+          "paintedWholeKey": "ref-013",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 0.0,
+          "sourcePhaseClock": 0.0,
+          "anchor": [
+            26.0,
+            42.533032688058086
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_RAVEN_CLONE_PROTO/pose-018",
+          "paintedWholeKey": "ref-014",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 0.5,
+          "sourcePhaseClock": 0.5,
+          "anchor": [
+            45.0,
+            47.533032688058086
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_RAVEN_CLONE_PROTO/pose-019",
+          "paintedWholeKey": "ref-015",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 1.0,
+          "sourcePhaseClock": 1.0,
+          "anchor": [
+            45.0,
+            47.533032688058086
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_RAVEN_CLONE_PROTO/pose-020",
+          "paintedWholeKey": "ref-000",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 1.5,
+          "sourcePhaseClock": 1.5,
+          "anchor": [
+            43.0,
+            47.533032688058086
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        }
+      ]
+    },
+    {
+      "id": "DamageAirDown",
+      "sourceMotionDuration": 0.2666666805744171,
+      "sourceMotionDurationOriginal": 0.26666666666666666,
+      "phases": [
+        {
+          "sourcePose": "NUI_RAVEN_CLONE_PROTO/pose-021",
+          "paintedWholeKey": "ref-016",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 0.0,
+          "sourcePhaseClock": 0.0,
+          "anchor": [
+            22.0,
+            52.533032688058086
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_RAVEN_CLONE_PROTO/pose-022",
+          "paintedWholeKey": "ref-017",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 0.1,
+          "sourcePhaseClock": 0.10000000149011612,
+          "anchor": [
+            13.0,
+            48.533032688058086
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_RAVEN_CLONE_PROTO/pose-023",
+          "paintedWholeKey": "ref-018",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 0.16666666666666666,
+          "sourcePhaseClock": 0.1666666716337204,
+          "anchor": [
+            20.0,
+            68.53303268805809
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_RAVEN_CLONE_PROTO/pose-024",
+          "paintedWholeKey": "ref-019",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 0.26666666666666666,
+          "sourcePhaseClock": 0.2666666805744171,
+          "anchor": [
+            22.0,
+            58.533032688058086
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        }
+      ]
+    },
+    {
+      "id": "DamageAirDownLanding",
+      "sourceMotionDuration": 1.5,
+      "sourceMotionDurationOriginal": 1.5,
+      "phases": [
+        {
+          "sourcePose": "NUI_RAVEN_CLONE_PROTO/pose-025",
+          "paintedWholeKey": "ref-020",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 0.0,
+          "sourcePhaseClock": 0.0,
+          "anchor": [
+            24.0,
+            61.533032688058086
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_RAVEN_CLONE_PROTO/pose-026",
+          "paintedWholeKey": "ref-021",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 0.5,
+          "sourcePhaseClock": 0.5,
+          "anchor": [
+            27.0,
+            31.533032688058086
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_RAVEN_CLONE_PROTO/pose-027",
+          "paintedWholeKey": "ref-022",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 1.0,
+          "sourcePhaseClock": 1.0,
+          "anchor": [
+            27.0,
+            36.533032688058086
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_RAVEN_CLONE_PROTO/pose-028",
+          "paintedWholeKey": "ref-023",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 1.5,
+          "sourcePhaseClock": 1.5,
+          "anchor": [
+            27.0,
+            36.533032688058086
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        }
+      ]
+    },
+    {
+      "id": "DamageAirFall",
+      "sourceMotionDuration": 0.6666666865348816,
+      "sourceMotionDurationOriginal": 0.6666666666666666,
+      "phases": [
+        {
+          "sourcePose": "NUI_RAVEN_CLONE_PROTO/pose-029",
+          "paintedWholeKey": "ref-024",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 0.0,
+          "sourcePhaseClock": 0.0,
+          "anchor": [
+            33.0,
+            54.533032688058086
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_RAVEN_CLONE_PROTO/pose-030",
+          "paintedWholeKey": "ref-025",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 0.23333333333333334,
+          "sourcePhaseClock": 0.23333333432674408,
+          "anchor": [
+            33.0,
+            54.533032688058086
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_RAVEN_CLONE_PROTO/pose-031",
+          "paintedWholeKey": "ref-025",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 0.43333333333333335,
+          "sourcePhaseClock": 0.4333333373069763,
+          "anchor": [
+            33.0,
+            54.533032688058086
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_RAVEN_CLONE_PROTO/pose-032",
+          "paintedWholeKey": "ref-024",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 0.6666666666666666,
+          "sourcePhaseClock": 0.6666666865348816,
+          "anchor": [
+            33.0,
+            54.533032688058086
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        }
+      ]
+    },
+    {
+      "id": "DamageAirFlyBack",
+      "sourceMotionDuration": 0.3333333432674408,
+      "sourceMotionDurationOriginal": 0.3333333333333333,
+      "phases": [
+        {
+          "sourcePose": "NUI_RAVEN_CLONE_PROTO/pose-033",
+          "paintedWholeKey": "ref-026",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 0.0,
+          "sourcePhaseClock": 0.0,
+          "anchor": [
+            60.0,
+            41.533032688058086
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_RAVEN_CLONE_PROTO/pose-034",
+          "paintedWholeKey": "ref-027",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 0.1,
+          "sourcePhaseClock": 0.10000000149011612,
+          "anchor": [
+            60.0,
+            41.533032688058086
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_RAVEN_CLONE_PROTO/pose-035",
+          "paintedWholeKey": "ref-028",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 0.23333333333333334,
+          "sourcePhaseClock": 0.23333333432674408,
+          "anchor": [
+            60.0,
+            41.533032688058086
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_RAVEN_CLONE_PROTO/pose-036",
+          "paintedWholeKey": "ref-026",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 0.3333333333333333,
+          "sourcePhaseClock": 0.3333333432674408,
+          "anchor": [
+            60.0,
+            41.533032688058086
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        }
+      ]
+    },
+    {
+      "id": "DamageAirFlyFront",
+      "sourceMotionDuration": 0.3333333432674408,
+      "sourceMotionDurationOriginal": 0.3333333333333333,
+      "phases": [
+        {
+          "sourcePose": "NUI_RAVEN_CLONE_PROTO/pose-037",
+          "paintedWholeKey": "ref-029",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 0.0,
+          "sourcePhaseClock": 0.0,
+          "anchor": [
+            5.0,
+            44.533032688058086
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_RAVEN_CLONE_PROTO/pose-038",
+          "paintedWholeKey": "ref-030",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 0.1,
+          "sourcePhaseClock": 0.10000000149011612,
+          "anchor": [
+            5.0,
+            44.533032688058086
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_RAVEN_CLONE_PROTO/pose-039",
+          "paintedWholeKey": "ref-030",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 0.23333333333333334,
+          "sourcePhaseClock": 0.23333333432674408,
+          "anchor": [
+            5.0,
+            44.533032688058086
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_RAVEN_CLONE_PROTO/pose-040",
+          "paintedWholeKey": "ref-029",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 0.3333333333333333,
+          "sourcePhaseClock": 0.3333333432674408,
+          "anchor": [
+            5.0,
+            44.533032688058086
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        }
+      ]
+    },
+    {
+      "id": "DamageAirSmall",
+      "sourceMotionDuration": 0.6000000238418579,
+      "sourceMotionDurationOriginal": 0.6,
+      "phases": [
+        {
+          "sourcePose": "NUI_RAVEN_CLONE_PROTO/pose-041",
+          "paintedWholeKey": "ref-016",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 0.0,
+          "sourcePhaseClock": 0.0,
+          "anchor": [
+            22.0,
+            52.533032688058086
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_RAVEN_CLONE_PROTO/pose-042",
+          "paintedWholeKey": "ref-031",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 0.2,
+          "sourcePhaseClock": 0.20000000298023224,
+          "anchor": [
+            40.0,
+            49.533032688058086
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_RAVEN_CLONE_PROTO/pose-043",
+          "paintedWholeKey": "ref-032",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 0.4,
+          "sourcePhaseClock": 0.4000000059604645,
+          "anchor": [
+            23.0,
+            46.533032688058086
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_RAVEN_CLONE_PROTO/pose-044",
+          "paintedWholeKey": "ref-033",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 0.6,
+          "sourcePhaseClock": 0.6000000238418579,
+          "anchor": [
+            28.0,
+            44.533032688058086
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        }
+      ]
+    },
+    {
+      "id": "DamageAirUp",
+      "sourceMotionDuration": 0.6666666865348816,
+      "sourceMotionDurationOriginal": 0.6666666666666666,
+      "phases": [
+        {
+          "sourcePose": "NUI_RAVEN_CLONE_PROTO/pose-045",
+          "paintedWholeKey": "ref-034",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 0.0,
+          "sourcePhaseClock": 0.0,
+          "anchor": [
+            22.0,
+            38.533032688058086
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_RAVEN_CLONE_PROTO/pose-046",
+          "paintedWholeKey": "ref-035",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 0.23333333333333334,
+          "sourcePhaseClock": 0.23333333432674408,
+          "anchor": [
+            22.0,
+            38.533032688058086
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_RAVEN_CLONE_PROTO/pose-047",
+          "paintedWholeKey": "ref-036",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 0.43333333333333335,
+          "sourcePhaseClock": 0.4333333373069763,
+          "anchor": [
+            22.0,
+            38.533032688058086
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_RAVEN_CLONE_PROTO/pose-048",
+          "paintedWholeKey": "ref-034",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 0.6666666666666666,
+          "sourcePhaseClock": 0.6666666865348816,
+          "anchor": [
+            22.0,
+            38.533032688058086
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        }
+      ]
+    },
+    {
+      "id": "DamageBigBack",
+      "sourceMotionDuration": 1.0333333015441895,
+      "sourceMotionDurationOriginal": 1.0333333333333334,
+      "phases": [
+        {
+          "sourcePose": "NUI_RAVEN_CLONE_PROTO/pose-049",
+          "paintedWholeKey": "ref-037",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 0.0,
+          "sourcePhaseClock": 0.0,
+          "anchor": [
+            48.0,
+            49.533032688058086
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_RAVEN_CLONE_PROTO/pose-050",
+          "paintedWholeKey": "ref-038",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 0.3333333333333333,
+          "sourcePhaseClock": 0.3333333432674408,
+          "anchor": [
+            33.0,
+            44.533032688058086
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_RAVEN_CLONE_PROTO/pose-051",
+          "paintedWholeKey": "ref-039",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 0.7,
+          "sourcePhaseClock": 0.699999988079071,
+          "anchor": [
+            24.0,
+            45.533032688058086
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_RAVEN_CLONE_PROTO/pose-052",
+          "paintedWholeKey": "ref-000",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 1.0333333333333334,
+          "sourcePhaseClock": 1.0333333015441895,
+          "anchor": [
+            43.0,
+            47.533032688058086
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        }
+      ]
+    },
+    {
+      "id": "DamageBigFront",
+      "sourceMotionDuration": 1.2333333492279053,
+      "sourceMotionDurationOriginal": 1.2333333333333334,
+      "phases": [
+        {
+          "sourcePose": "NUI_RAVEN_CLONE_PROTO/pose-053",
+          "paintedWholeKey": "ref-040",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 0.0,
+          "sourcePhaseClock": 0.0,
+          "anchor": [
+            29.0,
+            49.533032688058086
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_RAVEN_CLONE_PROTO/pose-054",
+          "paintedWholeKey": "ref-041",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 0.4,
+          "sourcePhaseClock": 0.4000000059604645,
+          "anchor": [
+            49.0,
+            46.533032688058086
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_RAVEN_CLONE_PROTO/pose-055",
+          "paintedWholeKey": "ref-042",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 0.8333333333333334,
+          "sourcePhaseClock": 0.8333333134651184,
+          "anchor": [
+            34.0,
+            44.533032688058086
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_RAVEN_CLONE_PROTO/pose-056",
+          "paintedWholeKey": "ref-000",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 1.2333333333333334,
+          "sourcePhaseClock": 1.2333333492279053,
+          "anchor": [
+            43.0,
+            47.533032688058086
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        }
+      ]
+    },
+    {
+      "id": "DamageDownBack",
+      "sourceMotionDuration": 1.2666666507720947,
+      "sourceMotionDurationOriginal": 1.2666666666666666,
+      "phases": [
+        {
+          "sourcePose": "NUI_RAVEN_CLONE_PROTO/pose-057",
+          "paintedWholeKey": "ref-043",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 0.0,
+          "sourcePhaseClock": 0.0,
+          "anchor": [
+            35.0,
+            49.533032688058086
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_RAVEN_CLONE_PROTO/pose-058",
+          "paintedWholeKey": "ref-044",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 0.43333333333333335,
+          "sourcePhaseClock": 0.4333333373069763,
+          "anchor": [
+            24.0,
+            59.533032688058086
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_RAVEN_CLONE_PROTO/pose-059",
+          "paintedWholeKey": "ref-045",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 0.8333333333333334,
+          "sourcePhaseClock": 0.8333333134651184,
+          "anchor": [
+            35.0,
+            45.533032688058086
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_RAVEN_CLONE_PROTO/pose-060",
+          "paintedWholeKey": "ref-046",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 1.2666666666666666,
+          "sourcePhaseClock": 1.2666666507720947,
+          "anchor": [
+            37.0,
+            31.533032688058086
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        }
+      ]
+    },
+    {
+      "id": "DamageDownFront",
+      "sourceMotionDuration": 1.2666666507720947,
+      "sourceMotionDurationOriginal": 1.2666666666666666,
+      "phases": [
+        {
+          "sourcePose": "NUI_RAVEN_CLONE_PROTO/pose-061",
+          "paintedWholeKey": "ref-047",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 0.0,
+          "sourcePhaseClock": 0.0,
+          "anchor": [
+            6.0,
+            46.533032688058086
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_RAVEN_CLONE_PROTO/pose-062",
+          "paintedWholeKey": "ref-048",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 0.43333333333333335,
+          "sourcePhaseClock": 0.4333333373069763,
+          "anchor": [
+            24.0,
+            65.53303268805809
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_RAVEN_CLONE_PROTO/pose-063",
+          "paintedWholeKey": "ref-049",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 0.8333333333333334,
+          "sourcePhaseClock": 0.8333333134651184,
+          "anchor": [
+            28.0,
+            38.533032688058086
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_RAVEN_CLONE_PROTO/pose-064",
+          "paintedWholeKey": "ref-050",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 1.2666666666666666,
+          "sourcePhaseClock": 1.2666666507720947,
+          "anchor": [
+            27.0,
+            34.533032688058086
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        }
+      ]
+    },
+    {
+      "id": "DamageSmallBack",
+      "sourceMotionDuration": 0.699999988079071,
+      "sourceMotionDurationOriginal": 0.7,
+      "phases": [
+        {
+          "sourcePose": "NUI_RAVEN_CLONE_PROTO/pose-065",
+          "paintedWholeKey": "ref-000",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 0.0,
+          "sourcePhaseClock": 0.0,
+          "anchor": [
+            43.0,
+            47.533032688058086
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_RAVEN_CLONE_PROTO/pose-066",
+          "paintedWholeKey": "ref-051",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 0.23333333333333334,
+          "sourcePhaseClock": 0.23333333432674408,
+          "anchor": [
+            37.0,
+            47.533032688058086
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_RAVEN_CLONE_PROTO/pose-067",
+          "paintedWholeKey": "ref-052",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 0.4666666666666667,
+          "sourcePhaseClock": 0.46666666865348816,
+          "anchor": [
+            42.0,
+            47.533032688058086
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_RAVEN_CLONE_PROTO/pose-068",
+          "paintedWholeKey": "ref-000",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 0.7,
+          "sourcePhaseClock": 0.699999988079071,
+          "anchor": [
+            43.0,
+            47.533032688058086
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        }
+      ]
+    },
+    {
+      "id": "DamageSmallFront",
+      "sourceMotionDuration": 0.7666666507720947,
+      "sourceMotionDurationOriginal": 0.7666666666666667,
+      "phases": [
+        {
+          "sourcePose": "NUI_RAVEN_CLONE_PROTO/pose-069",
+          "paintedWholeKey": "ref-053",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 0.0,
+          "sourcePhaseClock": 0.0,
+          "anchor": [
+            20.0,
+            44.533032688058086
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_RAVEN_CLONE_PROTO/pose-070",
+          "paintedWholeKey": "ref-054",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 0.26666666666666666,
+          "sourcePhaseClock": 0.2666666805744171,
+          "anchor": [
+            26.0,
+            48.533032688058086
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_RAVEN_CLONE_PROTO/pose-071",
+          "paintedWholeKey": "ref-055",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 0.5,
+          "sourcePhaseClock": 0.5,
+          "anchor": [
+            24.0,
+            49.533032688058086
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_RAVEN_CLONE_PROTO/pose-072",
+          "paintedWholeKey": "ref-000",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 0.7666666666666667,
+          "sourcePhaseClock": 0.7666666507720947,
+          "anchor": [
+            43.0,
+            47.533032688058086
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        }
+      ]
+    },
+    {
+      "id": "Dash",
+      "sourceMotionDuration": 0.5333333611488342,
+      "sourceMotionDurationOriginal": 0.5333333333333333,
+      "phases": [
+        {
+          "sourcePose": "NUI_RAVEN_CLONE_PROTO/pose-073",
+          "paintedWholeKey": "ref-056",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 0.0,
+          "sourcePhaseClock": 0.0,
+          "anchor": [
+            35.0,
+            41.533032688058086
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_RAVEN_CLONE_PROTO/pose-074",
+          "paintedWholeKey": "ref-057",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 0.16666666666666666,
+          "sourcePhaseClock": 0.1666666716337204,
+          "anchor": [
+            26.0,
+            42.533032688058086
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_RAVEN_CLONE_PROTO/pose-075",
+          "paintedWholeKey": "ref-058",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 0.36666666666666664,
+          "sourcePhaseClock": 0.36666667461395264,
+          "anchor": [
+            26.0,
+            41.533032688058086
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_RAVEN_CLONE_PROTO/pose-076",
+          "paintedWholeKey": "ref-059",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 0.5333333333333333,
+          "sourcePhaseClock": 0.5333333611488342,
+          "anchor": [
+            35.0,
+            41.533032688058086
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        }
+      ]
+    },
+    {
+      "id": "DashAttackX",
+      "sourceMotionDuration": 1.3333333730697632,
+      "sourceMotionDurationOriginal": 1.3333333333333333,
+      "phases": [
+        {
+          "sourcePose": "NUI_RAVEN_CLONE_PROTO/pose-077",
+          "paintedWholeKey": "ref-056",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 0.0,
+          "sourcePhaseClock": 0.0,
+          "anchor": [
+            35.0,
+            41.533032688058086
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_RAVEN_CLONE_PROTO/pose-078",
+          "paintedWholeKey": "ref-060",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 0.43333333333333335,
+          "sourcePhaseClock": 0.4333333373069763,
+          "anchor": [
+            23.0,
+            49.533032688058086
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_RAVEN_CLONE_PROTO/pose-079",
+          "paintedWholeKey": "ref-061",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 0.9,
+          "sourcePhaseClock": 0.8999999761581421,
+          "anchor": [
+            33.0,
+            48.533032688058086
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_RAVEN_CLONE_PROTO/pose-080",
+          "paintedWholeKey": "ref-000",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 1.3333333333333333,
+          "sourcePhaseClock": 1.3333333730697632,
+          "anchor": [
+            43.0,
+            47.533032688058086
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        }
+      ]
+    },
+    {
+      "id": "DashEnd",
+      "sourceMotionDuration": 0.7666666507720947,
+      "sourceMotionDurationOriginal": 0.7666666666666667,
+      "phases": [
+        {
+          "sourcePose": "NUI_RAVEN_CLONE_PROTO/pose-081",
+          "paintedWholeKey": "ref-056",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 0.0,
+          "sourcePhaseClock": 0.0,
+          "anchor": [
+            35.0,
+            41.533032688058086
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_RAVEN_CLONE_PROTO/pose-082",
+          "paintedWholeKey": "ref-062",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 0.26666666666666666,
+          "sourcePhaseClock": 0.2666666805744171,
+          "anchor": [
+            58.0,
+            45.533032688058086
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_RAVEN_CLONE_PROTO/pose-083",
+          "paintedWholeKey": "ref-063",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 0.5,
+          "sourcePhaseClock": 0.5,
+          "anchor": [
+            28.0,
+            48.533032688058086
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_RAVEN_CLONE_PROTO/pose-084",
+          "paintedWholeKey": "ref-000",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 0.7666666666666667,
+          "sourcePhaseClock": 0.7666666507720947,
+          "anchor": [
+            43.0,
+            47.533032688058086
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        }
+      ]
+    },
+    {
+      "id": "DashJumpComboZ1",
+      "sourceMotionDuration": 0.5,
+      "sourceMotionDurationOriginal": 0.5,
+      "phases": [
+        {
+          "sourcePose": "NUI_RAVEN_CLONE_PROTO/pose-085",
+          "paintedWholeKey": "ref-064",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 0.0,
+          "sourcePhaseClock": 0.0,
+          "anchor": [
+            40.0,
+            46.533032688058086
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_RAVEN_CLONE_PROTO/pose-086",
+          "paintedWholeKey": "ref-065",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 0.16666666666666666,
+          "sourcePhaseClock": 0.1666666716337204,
+          "anchor": [
+            45.0,
+            61.533032688058086
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_RAVEN_CLONE_PROTO/pose-087",
+          "paintedWholeKey": "ref-066",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 0.3333333333333333,
+          "sourcePhaseClock": 0.3333333432674408,
+          "anchor": [
+            53.0,
+            49.533032688058086
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_RAVEN_CLONE_PROTO/pose-088",
+          "paintedWholeKey": "ref-067",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 0.5,
+          "sourcePhaseClock": 0.5,
+          "anchor": [
+            25.0,
+            48.533032688058086
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        }
+      ]
+    },
+    {
+      "id": "DashJumpComboZ2",
+      "sourceMotionDuration": 0.5,
+      "sourceMotionDurationOriginal": 0.5,
+      "phases": [
+        {
+          "sourcePose": "NUI_RAVEN_CLONE_PROTO/pose-089",
+          "paintedWholeKey": "ref-068",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 0.0,
+          "sourcePhaseClock": 0.0,
+          "anchor": [
+            39.0,
+            53.533032688058086
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_RAVEN_CLONE_PROTO/pose-090",
+          "paintedWholeKey": "ref-069",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 0.16666666666666666,
+          "sourcePhaseClock": 0.1666666716337204,
+          "anchor": [
+            46.0,
+            56.533032688058086
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_RAVEN_CLONE_PROTO/pose-091",
+          "paintedWholeKey": "ref-070",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 0.3333333333333333,
+          "sourcePhaseClock": 0.3333333432674408,
+          "anchor": [
+            39.0,
+            44.533032688058086
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_RAVEN_CLONE_PROTO/pose-092",
+          "paintedWholeKey": "ref-071",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 0.5,
+          "sourcePhaseClock": 0.5,
+          "anchor": [
+            51.0,
+            48.533032688058086
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        }
+      ]
+    },
+    {
+      "id": "DashJumpComboZ2Landing",
+      "sourceMotionDuration": 0.7666666507720947,
+      "sourceMotionDurationOriginal": 0.7666666666666667,
+      "phases": [
+        {
+          "sourcePose": "NUI_RAVEN_CLONE_PROTO/pose-093",
+          "paintedWholeKey": "ref-072",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 0.0,
+          "sourcePhaseClock": 0.0,
+          "anchor": [
+            51.0,
+            48.533032688058086
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_RAVEN_CLONE_PROTO/pose-094",
+          "paintedWholeKey": "ref-073",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 0.26666666666666666,
+          "sourcePhaseClock": 0.2666666805744171,
+          "anchor": [
+            22.0,
+            41.533032688058086
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_RAVEN_CLONE_PROTO/pose-095",
+          "paintedWholeKey": "ref-074",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 0.5,
+          "sourcePhaseClock": 0.5,
+          "anchor": [
+            26.0,
+            46.533032688058086
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_RAVEN_CLONE_PROTO/pose-096",
+          "paintedWholeKey": "ref-075",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 0.7666666666666667,
+          "sourcePhaseClock": 0.7666666507720947,
+          "anchor": [
+            43.0,
+            47.533032688058086
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        }
+      ]
+    },
+    {
+      "id": "JumpAttackZ",
+      "sourceMotionDuration": 0.3333333432674408,
+      "sourceMotionDurationOriginal": 0.3333333333333333,
+      "phases": [
+        {
+          "sourcePose": "NUI_RAVEN_CLONE_PROTO/pose-097",
+          "paintedWholeKey": "ref-076",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 0.0,
+          "sourcePhaseClock": 0.0,
+          "anchor": [
+            23.0,
+            49.533032688058086
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_RAVEN_CLONE_PROTO/pose-098",
+          "paintedWholeKey": "ref-077",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 0.1,
+          "sourcePhaseClock": 0.10000000149011612,
+          "anchor": [
+            28.0,
+            86.53303268805809
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_RAVEN_CLONE_PROTO/pose-099",
+          "paintedWholeKey": "ref-078",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 0.16666666666666666,
+          "sourcePhaseClock": 0.1666666716337204,
+          "anchor": [
+            28.0,
+            43.533032688058086
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_RAVEN_CLONE_PROTO/pose-100",
+          "paintedWholeKey": "ref-078",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 0.3333333333333333,
+          "sourcePhaseClock": 0.3333333432674408,
+          "anchor": [
+            28.0,
+            43.533032688058086
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        }
+      ]
+    },
+    {
+      "id": "JumpDown",
+      "sourceMotionDuration": 1.0,
+      "sourceMotionDurationOriginal": 1.0,
+      "phases": [
+        {
+          "sourcePose": "NUI_RAVEN_CLONE_PROTO/pose-101",
+          "paintedWholeKey": "ref-079",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 0.0,
+          "sourcePhaseClock": 0.0,
+          "anchor": [
+            27.0,
+            49.533032688058086
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_RAVEN_CLONE_PROTO/pose-102",
+          "paintedWholeKey": "ref-080",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 0.3333333333333333,
+          "sourcePhaseClock": 0.3333333432674408,
+          "anchor": [
+            27.0,
+            49.533032688058086
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_RAVEN_CLONE_PROTO/pose-103",
+          "paintedWholeKey": "ref-079",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 0.6666666666666666,
+          "sourcePhaseClock": 0.6666666865348816,
+          "anchor": [
+            27.0,
+            49.533032688058086
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_RAVEN_CLONE_PROTO/pose-104",
+          "paintedWholeKey": "ref-079",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 1.0,
+          "sourcePhaseClock": 1.0,
+          "anchor": [
+            27.0,
+            49.533032688058086
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        }
+      ]
+    },
+    {
+      "id": "JumpLanding",
+      "sourceMotionDuration": 0.5,
+      "sourceMotionDurationOriginal": 0.5,
+      "phases": [
+        {
+          "sourcePose": "NUI_RAVEN_CLONE_PROTO/pose-105",
+          "paintedWholeKey": "ref-081",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 0.0,
+          "sourcePhaseClock": 0.0,
+          "anchor": [
+            27.0,
+            55.533032688058086
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_RAVEN_CLONE_PROTO/pose-106",
+          "paintedWholeKey": "ref-082",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 0.16666666666666666,
+          "sourcePhaseClock": 0.1666666716337204,
+          "anchor": [
+            44.0,
+            47.533032688058086
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_RAVEN_CLONE_PROTO/pose-107",
+          "paintedWholeKey": "ref-083",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 0.3333333333333333,
+          "sourcePhaseClock": 0.3333333432674408,
+          "anchor": [
+            42.0,
+            47.533032688058086
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_RAVEN_CLONE_PROTO/pose-108",
+          "paintedWholeKey": "ref-000",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 0.5,
+          "sourcePhaseClock": 0.5,
+          "anchor": [
+            43.0,
+            47.533032688058086
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        }
+      ]
+    },
+    {
+      "id": "JumpReady",
+      "sourceMotionDuration": 0.2666666805744171,
+      "sourceMotionDurationOriginal": 0.26666666666666666,
+      "phases": [
+        {
+          "sourcePose": "NUI_RAVEN_CLONE_PROTO/pose-109",
+          "paintedWholeKey": "ref-000",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 0.0,
+          "sourcePhaseClock": 0.0,
+          "anchor": [
+            43.0,
+            47.533032688058086
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_RAVEN_CLONE_PROTO/pose-110",
+          "paintedWholeKey": "ref-084",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 0.1,
+          "sourcePhaseClock": 0.10000000149011612,
+          "anchor": [
+            43.0,
+            44.533032688058086
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_RAVEN_CLONE_PROTO/pose-111",
+          "paintedWholeKey": "ref-084",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 0.13333333333333333,
+          "sourcePhaseClock": 0.13333334028720856,
+          "anchor": [
+            43.0,
+            44.533032688058086
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_RAVEN_CLONE_PROTO/pose-112",
+          "paintedWholeKey": "ref-084",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 0.26666666666666666,
+          "sourcePhaseClock": 0.2666666805744171,
+          "anchor": [
+            43.0,
+            44.533032688058086
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        }
+      ]
+    },
+    {
+      "id": "JumpUp",
+      "sourceMotionDuration": 1.0,
+      "sourceMotionDurationOriginal": 1.0,
+      "phases": [
+        {
+          "sourcePose": "NUI_RAVEN_CLONE_PROTO/pose-113",
+          "paintedWholeKey": "ref-085",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 0.0,
+          "sourcePhaseClock": 0.0,
+          "anchor": [
+            23.0,
+            49.533032688058086
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_RAVEN_CLONE_PROTO/pose-114",
+          "paintedWholeKey": "ref-086",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 0.3333333333333333,
+          "sourcePhaseClock": 0.3333333432674408,
+          "anchor": [
+            23.0,
+            49.533032688058086
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_RAVEN_CLONE_PROTO/pose-115",
+          "paintedWholeKey": "ref-085",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 0.6666666666666666,
+          "sourcePhaseClock": 0.6666666865348816,
+          "anchor": [
+            23.0,
+            49.533032688058086
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_RAVEN_CLONE_PROTO/pose-116",
+          "paintedWholeKey": "ref-085",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 1.0,
+          "sourcePhaseClock": 1.0,
+          "anchor": [
+            23.0,
+            49.533032688058086
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        }
+      ]
+    },
+    {
+      "id": "StandUpAttackBack",
+      "sourceMotionDuration": 1.7000000476837158,
+      "sourceMotionDurationOriginal": 1.7,
+      "phases": [
+        {
+          "sourcePose": "NUI_RAVEN_CLONE_PROTO/pose-117",
+          "paintedWholeKey": "ref-087",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 0.0,
+          "sourcePhaseClock": 0.0,
+          "anchor": [
+            37.0,
+            31.533032688058086
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_RAVEN_CLONE_PROTO/pose-118",
+          "paintedWholeKey": "ref-088",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 0.5666666666666667,
+          "sourcePhaseClock": 0.5666666626930237,
+          "anchor": [
+            25.0,
+            69.53303268805809
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_RAVEN_CLONE_PROTO/pose-119",
+          "paintedWholeKey": "ref-089",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 1.1333333333333333,
+          "sourcePhaseClock": 1.1333333253860474,
+          "anchor": [
+            22.0,
+            45.533032688058086
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_RAVEN_CLONE_PROTO/pose-120",
+          "paintedWholeKey": "ref-090",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 1.7,
+          "sourcePhaseClock": 1.7000000476837158,
+          "anchor": [
+            20.0,
+            47.533032688058086
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        }
+      ]
+    },
+    {
+      "id": "StandUpAttackFront",
+      "sourceMotionDuration": 1.600000023841858,
+      "sourceMotionDurationOriginal": 1.6,
+      "phases": [
+        {
+          "sourcePose": "NUI_RAVEN_CLONE_PROTO/pose-121",
+          "paintedWholeKey": "ref-091",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 0.0,
+          "sourcePhaseClock": 0.0,
+          "anchor": [
+            27.0,
+            34.533032688058086
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_RAVEN_CLONE_PROTO/pose-122",
+          "paintedWholeKey": "ref-092",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 0.5333333333333333,
+          "sourcePhaseClock": 0.5333333611488342,
+          "anchor": [
+            31.0,
+            49.533032688058086
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_RAVEN_CLONE_PROTO/pose-123",
+          "paintedWholeKey": "ref-093",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 1.0666666666666667,
+          "sourcePhaseClock": 1.0666667222976685,
+          "anchor": [
+            48.0,
+            48.533032688058086
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_RAVEN_CLONE_PROTO/pose-124",
+          "paintedWholeKey": "ref-094",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 1.6,
+          "sourcePhaseClock": 1.600000023841858,
+          "anchor": [
+            43.0,
+            47.533032688058086
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        }
+      ]
+    },
+    {
+      "id": "StandUpRollingBackBack",
+      "sourceMotionDuration": 1.0666667222976685,
+      "sourceMotionDurationOriginal": 1.0666666666666667,
+      "phases": [
+        {
+          "sourcePose": "NUI_RAVEN_CLONE_PROTO/pose-125",
+          "paintedWholeKey": "ref-087",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 0.0,
+          "sourcePhaseClock": 0.0,
+          "anchor": [
+            37.0,
+            31.533032688058086
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_RAVEN_CLONE_PROTO/pose-126",
+          "paintedWholeKey": "ref-095",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 0.36666666666666664,
+          "sourcePhaseClock": 0.36666667461395264,
+          "anchor": [
+            28.0,
+            50.533032688058086
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_RAVEN_CLONE_PROTO/pose-127",
+          "paintedWholeKey": "ref-096",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 0.7,
+          "sourcePhaseClock": 0.699999988079071,
+          "anchor": [
+            22.0,
+            43.533032688058086
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_RAVEN_CLONE_PROTO/pose-128",
+          "paintedWholeKey": "ref-000",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 1.0666666666666667,
+          "sourcePhaseClock": 1.0666667222976685,
+          "anchor": [
+            43.0,
+            47.533032688058086
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        }
+      ]
+    },
+    {
+      "id": "StandUpRollingFrontFront",
+      "sourceMotionDuration": 1.0666667222976685,
+      "sourceMotionDurationOriginal": 1.0666666666666667,
+      "phases": [
+        {
+          "sourcePose": "NUI_RAVEN_CLONE_PROTO/pose-129",
+          "paintedWholeKey": "ref-091",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 0.0,
+          "sourcePhaseClock": 0.0,
+          "anchor": [
+            27.0,
+            34.533032688058086
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_RAVEN_CLONE_PROTO/pose-130",
+          "paintedWholeKey": "ref-097",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 0.36666666666666664,
+          "sourcePhaseClock": 0.36666667461395264,
+          "anchor": [
+            37.0,
+            54.533032688058086
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_RAVEN_CLONE_PROTO/pose-131",
+          "paintedWholeKey": "ref-098",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 0.7,
+          "sourcePhaseClock": 0.699999988079071,
+          "anchor": [
+            35.0,
+            36.533032688058086
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_RAVEN_CLONE_PROTO/pose-132",
+          "paintedWholeKey": "ref-099",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 1.0666666666666667,
+          "sourcePhaseClock": 1.0666667222976685,
+          "anchor": [
+            20.0,
+            47.533032688058086
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        }
+      ]
+    },
+    {
+      "id": "Walk",
+      "sourceMotionDuration": 1.0,
+      "sourceMotionDurationOriginal": 1.0,
+      "phases": [
+        {
+          "sourcePose": "NUI_RAVEN_CLONE_PROTO/pose-133",
+          "paintedWholeKey": "ref-100",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 0.0,
+          "sourcePhaseClock": 0.0,
+          "anchor": [
+            21.0,
+            49.533032688058086
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_RAVEN_CLONE_PROTO/pose-134",
+          "paintedWholeKey": "ref-101",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 0.3333333333333333,
+          "sourcePhaseClock": 0.3333333432674408,
+          "anchor": [
+            20.0,
+            49.533032688058086
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_RAVEN_CLONE_PROTO/pose-135",
+          "paintedWholeKey": "ref-102",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 0.6666666666666666,
+          "sourcePhaseClock": 0.6666666865348816,
+          "anchor": [
+            22.0,
+            48.533032688058086
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_RAVEN_CLONE_PROTO/pose-136",
+          "paintedWholeKey": "ref-100",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 1.0,
+          "sourcePhaseClock": 1.0,
+          "anchor": [
+            21.0,
+            49.533032688058086
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        }
+      ]
+    },
+    {
+      "id": "Win",
+      "sourceMotionDuration": 2.0333333015441895,
+      "sourceMotionDurationOriginal": 2.033333333333333,
+      "phases": [
+        {
+          "sourcePose": "NUI_RAVEN_CLONE_PROTO/pose-137",
+          "paintedWholeKey": "ref-000",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 0.0,
+          "sourcePhaseClock": 0.0,
+          "anchor": [
+            43.0,
+            47.533032688058086
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_RAVEN_CLONE_PROTO/pose-138",
+          "paintedWholeKey": "ref-103",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 0.6666666666666666,
+          "sourcePhaseClock": 0.6666666865348816,
+          "anchor": [
+            15.0,
+            50.533032688058086
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_RAVEN_CLONE_PROTO/pose-139",
+          "paintedWholeKey": "ref-104",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 1.3666666666666667,
+          "sourcePhaseClock": 1.3666666746139526,
+          "anchor": [
+            16.0,
+            49.533032688058086
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_RAVEN_CLONE_PROTO/pose-140",
+          "paintedWholeKey": "ref-105",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 2.033333333333333,
+          "sourcePhaseClock": 2.0333333015441895,
+          "anchor": [
+            18.0,
+            49.533032688058086
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        }
+      ]
+    }
+  ],
+  "states": [
+    {
+      "state": "RAVEN_CLONE_START",
+      "modelClip": "source-boss-wait-start",
+      "sourceAnimation": "Boss_WaitStart",
+      "nextState": "",
+      "sourceStateDuration": 3.799999952316284,
+      "sourceStateDurationOriginal": 3.8,
+      "sourceMotionDuration": 3.799999952316284,
+      "sourceAnimSpeed": 1.0,
+      "sourceLoop": false,
+      "hasSourceShow": false,
+      "sourceShow": false
+    },
+    {
+      "state": "RAVEN_CLONE_WIN",
+      "modelClip": "win",
+      "sourceAnimation": "Win",
+      "nextState": "",
+      "sourceStateDuration": 2.0333333015441895,
+      "sourceStateDurationOriginal": 2.033333333333333,
+      "sourceMotionDuration": 2.0333333015441895,
+      "sourceAnimSpeed": 1.0,
+      "sourceLoop": false,
+      "hasSourceShow": false,
+      "sourceShow": false
+    },
+    {
+      "state": "RAVEN_CLONE_WAIT",
+      "modelClip": "idle",
+      "sourceAnimation": "Wait",
+      "nextState": "",
+      "sourceStateDuration": 0.9333333373069763,
+      "sourceStateDurationOriginal": 0.9333333333333333,
+      "sourceMotionDuration": 0.9333333373069763,
+      "sourceAnimSpeed": 1.0,
+      "sourceLoop": true,
+      "hasSourceShow": false,
+      "sourceShow": false
+    },
+    {
+      "state": "RAVEN_CLONE_WALK",
+      "modelClip": "walk",
+      "sourceAnimation": "Walk",
+      "nextState": "",
+      "sourceStateDuration": 1.0,
+      "sourceStateDurationOriginal": 1.0,
+      "sourceMotionDuration": 1.0,
+      "sourceAnimSpeed": 1.0,
+      "sourceLoop": true,
+      "hasSourceShow": false,
+      "sourceShow": false
+    },
+    {
+      "state": "RAVEN_CLONE_DASH",
+      "modelClip": "walk",
+      "sourceAnimation": "Dash",
+      "nextState": "",
+      "sourceStateDuration": 0.5333333611488342,
+      "sourceStateDurationOriginal": 0.5333333333333333,
+      "sourceMotionDuration": 0.5333333611488342,
+      "sourceAnimSpeed": 1.0,
+      "sourceLoop": true,
+      "hasSourceShow": false,
+      "sourceShow": false
+    },
+    {
+      "state": "RAVEN_CLONE_DASH_END",
+      "modelClip": "source-dash-end",
+      "sourceAnimation": "DashEnd",
+      "nextState": "",
+      "sourceStateDuration": 0.7666666507720947,
+      "sourceStateDurationOriginal": 0.7666666666666667,
+      "sourceMotionDuration": 0.7666666507720947,
+      "sourceAnimSpeed": 1.0,
+      "sourceLoop": false,
+      "hasSourceShow": false,
+      "sourceShow": false
+    },
+    {
+      "state": "RAVEN_CLONE_JUMP_UP_READY",
+      "modelClip": "jump-ready",
+      "sourceAnimation": "JumpReady",
+      "nextState": "",
+      "sourceStateDuration": 0.2666666805744171,
+      "sourceStateDurationOriginal": 0.26666666666666666,
+      "sourceMotionDuration": 0.2666666805744171,
+      "sourceAnimSpeed": 1.0,
+      "sourceLoop": false,
+      "hasSourceShow": false,
+      "sourceShow": false
+    },
+    {
+      "state": "RAVEN_CLONE_JUMP_UP_READY_DIR",
+      "modelClip": "jump-ready",
+      "sourceAnimation": "JumpReady",
+      "nextState": "",
+      "sourceStateDuration": 0.2666666805744171,
+      "sourceStateDurationOriginal": 0.26666666666666666,
+      "sourceMotionDuration": 0.2666666805744171,
+      "sourceAnimSpeed": 1.0,
+      "sourceLoop": false,
+      "hasSourceShow": false,
+      "sourceShow": false
+    },
+    {
+      "state": "RAVEN_CLONE_JUMP_UP_READY_FOR_ATTACK",
+      "modelClip": "jump-ready",
+      "sourceAnimation": "JumpReady",
+      "nextState": "",
+      "sourceStateDuration": 0.2666666805744171,
+      "sourceStateDurationOriginal": 0.26666666666666666,
+      "sourceMotionDuration": 0.2666666805744171,
+      "sourceAnimSpeed": 1.0,
+      "sourceLoop": false,
+      "hasSourceShow": false,
+      "sourceShow": false
+    },
+    {
+      "state": "RAVEN_CLONE_JUMP_UP",
+      "modelClip": "jump",
+      "sourceAnimation": "JumpUp",
+      "nextState": "",
+      "sourceStateDuration": 1.0,
+      "sourceStateDurationOriginal": 1.0,
+      "sourceMotionDuration": 1.0,
+      "sourceAnimSpeed": 1.0,
+      "sourceLoop": true,
+      "hasSourceShow": false,
+      "sourceShow": false
+    },
+    {
+      "state": "RAVEN_CLONE_JUMP_UP_DIR",
+      "modelClip": "jump",
+      "sourceAnimation": "JumpUp",
+      "nextState": "",
+      "sourceStateDuration": 1.0,
+      "sourceStateDurationOriginal": 1.0,
+      "sourceMotionDuration": 1.0,
+      "sourceAnimSpeed": 1.0,
+      "sourceLoop": true,
+      "hasSourceShow": false,
+      "sourceShow": false
+    },
+    {
+      "state": "RAVEN_CLONE_JUMP_UP_DIR_FOR_ATTACK",
+      "modelClip": "jump",
+      "sourceAnimation": "JumpUp",
+      "nextState": "",
+      "sourceStateDuration": 1.0,
+      "sourceStateDurationOriginal": 1.0,
+      "sourceMotionDuration": 1.0,
+      "sourceAnimSpeed": 1.0,
+      "sourceLoop": true,
+      "hasSourceShow": false,
+      "sourceShow": false
+    },
+    {
+      "state": "RAVEN_CLONE_JUMP_DOWN",
+      "modelClip": "jump-down",
+      "sourceAnimation": "JumpDown",
+      "nextState": "",
+      "sourceStateDuration": 1.0,
+      "sourceStateDurationOriginal": 1.0,
+      "sourceMotionDuration": 1.0,
+      "sourceAnimSpeed": 1.0,
+      "sourceLoop": true,
+      "hasSourceShow": false,
+      "sourceShow": false
+    },
+    {
+      "state": "RAVEN_CLONE_JUMP_DOWN_DIR",
+      "modelClip": "jump-down",
+      "sourceAnimation": "JumpDown",
+      "nextState": "",
+      "sourceStateDuration": 1.0,
+      "sourceStateDurationOriginal": 1.0,
+      "sourceMotionDuration": 1.0,
+      "sourceAnimSpeed": 1.0,
+      "sourceLoop": true,
+      "hasSourceShow": false,
+      "sourceShow": false
+    },
+    {
+      "state": "RAVEN_CLONE_JUMP_LANDING",
+      "modelClip": "jump-landing",
+      "sourceAnimation": "JumpLanding",
+      "nextState": "",
+      "sourceStateDuration": 0.5,
+      "sourceStateDurationOriginal": 0.5,
+      "sourceMotionDuration": 0.5,
+      "sourceAnimSpeed": 1.0,
+      "sourceLoop": false,
+      "hasSourceShow": false,
+      "sourceShow": false
+    },
+    {
+      "state": "RAVEN_CLONE_JUMP_ATTACK_Z",
+      "modelClip": "source-jump-attack-z",
+      "sourceAnimation": "JumpAttackZ",
+      "nextState": "",
+      "sourceStateDuration": 0.3333333432674408,
+      "sourceStateDurationOriginal": 0.3333333333333333,
+      "sourceMotionDuration": 0.3333333432674408,
+      "sourceAnimSpeed": 1.0,
+      "sourceLoop": false,
+      "hasSourceShow": false,
+      "sourceShow": false
+    },
+    {
+      "state": "RAVEN_CLONE_COMBO_Z1",
+      "modelClip": "source-combo-z1",
+      "sourceAnimation": "ComboZ1",
+      "nextState": "",
+      "sourceStateDuration": 0.699999988079071,
+      "sourceStateDurationOriginal": 0.7,
+      "sourceMotionDuration": 0.699999988079071,
+      "sourceAnimSpeed": 1.0,
+      "sourceLoop": false,
+      "hasSourceShow": false,
+      "sourceShow": false
+    },
+    {
+      "state": "RAVEN_CLONE_COMBO_Z2",
+      "modelClip": "source-combo-z2",
+      "sourceAnimation": "ComboZ2",
+      "nextState": "",
+      "sourceStateDuration": 0.8999999761581421,
+      "sourceStateDurationOriginal": 0.9,
+      "sourceMotionDuration": 0.8999999761581421,
+      "sourceAnimSpeed": 1.0,
+      "sourceLoop": false,
+      "hasSourceShow": false,
+      "sourceShow": false
+    },
+    {
+      "state": "RAVEN_CLONE_COMBO_Z3a1",
+      "modelClip": "source-combo-z3a1",
+      "sourceAnimation": "ComboZ3a1",
+      "nextState": "",
+      "sourceStateDuration": 0.8205128312110901,
+      "sourceStateDurationOriginal": 0.8205128205128205,
+      "sourceMotionDuration": 1.0666667222976685,
+      "sourceAnimSpeed": 1.2999999523162842,
+      "sourceLoop": false,
+      "hasSourceShow": false,
+      "sourceShow": false
+    },
+    {
+      "state": "RAVEN_CLONE_COMBO_Z3a2",
+      "modelClip": "source-combo-z3a2",
+      "sourceAnimation": "ComboZ3a2",
+      "nextState": "",
+      "sourceStateDuration": 1.0714285373687744,
+      "sourceStateDurationOriginal": 1.0714285714285714,
+      "sourceMotionDuration": 1.5,
+      "sourceAnimSpeed": 1.399999976158142,
+      "sourceLoop": false,
+      "hasSourceShow": false,
+      "sourceShow": false
+    },
+    {
+      "state": "RAVEN_CLONE_DASH_ATTACK_X",
+      "modelClip": "source-dash-attack-x",
+      "sourceAnimation": "DashAttackX",
+      "nextState": "",
+      "sourceStateDuration": 1.3333333730697632,
+      "sourceStateDurationOriginal": 1.3333333333333333,
+      "sourceMotionDuration": 1.3333333730697632,
+      "sourceAnimSpeed": 1.0,
+      "sourceLoop": false,
+      "hasSourceShow": false,
+      "sourceShow": false
+    },
+    {
+      "state": "RAVEN_CLONE_JUMP_UP_FOR_DASH_JUMP_COMBO_Z1",
+      "modelClip": "jump",
+      "sourceAnimation": "JumpUp",
+      "nextState": "",
+      "sourceStateDuration": 1.0,
+      "sourceStateDurationOriginal": 1.0,
+      "sourceMotionDuration": 1.0,
+      "sourceAnimSpeed": 1.0,
+      "sourceLoop": true,
+      "hasSourceShow": false,
+      "sourceShow": false
+    },
+    {
+      "state": "RAVEN_CLONE_JUMP_UP_DIR_FOR_DASH_JUMP_COMBO_Z1",
+      "modelClip": "jump",
+      "sourceAnimation": "JumpUp",
+      "nextState": "",
+      "sourceStateDuration": 1.0,
+      "sourceStateDurationOriginal": 1.0,
+      "sourceMotionDuration": 1.0,
+      "sourceAnimSpeed": 1.0,
+      "sourceLoop": true,
+      "hasSourceShow": false,
+      "sourceShow": false
+    },
+    {
+      "state": "RAVEN_CLONE_DASH_JUMP_COMBO_Z1",
+      "modelClip": "source-dash-jump-combo-z1",
+      "sourceAnimation": "DashJumpComboZ1",
+      "nextState": "",
+      "sourceStateDuration": 0.5,
+      "sourceStateDurationOriginal": 0.5,
+      "sourceMotionDuration": 0.5,
+      "sourceAnimSpeed": 1.0,
+      "sourceLoop": false,
+      "hasSourceShow": false,
+      "sourceShow": false
+    },
+    {
+      "state": "RAVEN_CLONE_DASH_JUMP_COMBO_Z2",
+      "modelClip": "source-dash-jump-combo-z2",
+      "sourceAnimation": "DashJumpComboZ2",
+      "nextState": "",
+      "sourceStateDuration": 0.5,
+      "sourceStateDurationOriginal": 0.5,
+      "sourceMotionDuration": 0.5,
+      "sourceAnimSpeed": 1.0,
+      "sourceLoop": false,
+      "hasSourceShow": false,
+      "sourceShow": false
+    },
+    {
+      "state": "RAVEN_CLONE_DASH_JUMP_COMBO_Z2_LANDING",
+      "modelClip": "source-dash-jump-combo-z2-landing",
+      "sourceAnimation": "DashJumpComboZ2Landing",
+      "nextState": "",
+      "sourceStateDuration": 0.7666666507720947,
+      "sourceStateDurationOriginal": 0.7666666666666667,
+      "sourceMotionDuration": 0.7666666507720947,
+      "sourceAnimSpeed": 1.0,
+      "sourceLoop": false,
+      "hasSourceShow": false,
+      "sourceShow": false
+    },
+    {
+      "state": "RAVEN_CLONE_DAMAGE_SMALL_FRONT",
+      "modelClip": "source-damage-small-front",
+      "sourceAnimation": "DamageSmallFront",
+      "nextState": "",
+      "sourceStateDuration": 0.7666666507720947,
+      "sourceStateDurationOriginal": 0.7666666666666667,
+      "sourceMotionDuration": 0.7666666507720947,
+      "sourceAnimSpeed": 1.0,
+      "sourceLoop": false,
+      "hasSourceShow": false,
+      "sourceShow": false
+    },
+    {
+      "state": "RAVEN_CLONE_DAMAGE_SMALL_BACK",
+      "modelClip": "source-damage-small-back",
+      "sourceAnimation": "DamageSmallBack",
+      "nextState": "",
+      "sourceStateDuration": 0.699999988079071,
+      "sourceStateDurationOriginal": 0.7,
+      "sourceMotionDuration": 0.699999988079071,
+      "sourceAnimSpeed": 1.0,
+      "sourceLoop": false,
+      "hasSourceShow": false,
+      "sourceShow": false
+    },
+    {
+      "state": "RAVEN_CLONE_DAMAGE_BIG_FRONT",
+      "modelClip": "source-damage-big-front",
+      "sourceAnimation": "DamageBigFront",
+      "nextState": "",
+      "sourceStateDuration": 1.2333333492279053,
+      "sourceStateDurationOriginal": 1.2333333333333334,
+      "sourceMotionDuration": 1.2333333492279053,
+      "sourceAnimSpeed": 1.0,
+      "sourceLoop": false,
+      "hasSourceShow": false,
+      "sourceShow": false
+    },
+    {
+      "state": "RAVEN_CLONE_DAMAGE_BIG_BACK",
+      "modelClip": "source-damage-big-back",
+      "sourceAnimation": "DamageBigBack",
+      "nextState": "",
+      "sourceStateDuration": 1.0333333015441895,
+      "sourceStateDurationOriginal": 1.0333333333333334,
+      "sourceMotionDuration": 1.0333333015441895,
+      "sourceAnimSpeed": 1.0,
+      "sourceLoop": false,
+      "hasSourceShow": false,
+      "sourceShow": false
+    },
+    {
+      "state": "RAVEN_CLONE_DAMAGE_DOWN_FRONT",
+      "modelClip": "down",
+      "sourceAnimation": "DamageDownFront",
+      "nextState": "",
+      "sourceStateDuration": 1.2666666507720947,
+      "sourceStateDurationOriginal": 1.2666666666666666,
+      "sourceMotionDuration": 1.2666666507720947,
+      "sourceAnimSpeed": 1.0,
+      "sourceLoop": false,
+      "hasSourceShow": false,
+      "sourceShow": false
+    },
+    {
+      "state": "RAVEN_CLONE_DAMAGE_DOWN_BACK",
+      "modelClip": "down-back",
+      "sourceAnimation": "DamageDownBack",
+      "nextState": "",
+      "sourceStateDuration": 1.2666666507720947,
+      "sourceStateDurationOriginal": 1.2666666666666666,
+      "sourceMotionDuration": 1.2666666507720947,
+      "sourceAnimSpeed": 1.0,
+      "sourceLoop": false,
+      "hasSourceShow": false,
+      "sourceShow": false
+    },
+    {
+      "state": "RAVEN_CLONE_DAMAGE_FLY_FRONT",
+      "modelClip": "launch-front",
+      "sourceAnimation": "DamageAirFlyFront",
+      "nextState": "",
+      "sourceStateDuration": 0.3333333432674408,
+      "sourceStateDurationOriginal": 0.3333333333333333,
+      "sourceMotionDuration": 0.3333333432674408,
+      "sourceAnimSpeed": 1.0,
+      "sourceLoop": false,
+      "hasSourceShow": false,
+      "sourceShow": false
+    },
+    {
+      "state": "RAVEN_CLONE_DAMAGE_FLY_BACK",
+      "modelClip": "launch-back",
+      "sourceAnimation": "DamageAirFlyBack",
+      "nextState": "",
+      "sourceStateDuration": 0.3333333432674408,
+      "sourceStateDurationOriginal": 0.3333333333333333,
+      "sourceMotionDuration": 0.3333333432674408,
+      "sourceAnimSpeed": 1.0,
+      "sourceLoop": false,
+      "hasSourceShow": false,
+      "sourceShow": false
+    },
+    {
+      "state": "RAVEN_CLONE_DAMAGE_AIR",
+      "modelClip": "hurt-air",
+      "sourceAnimation": "DamageAirSmall",
+      "nextState": "",
+      "sourceStateDuration": 0.6000000238418579,
+      "sourceStateDurationOriginal": 0.6,
+      "sourceMotionDuration": 0.6000000238418579,
+      "sourceAnimSpeed": 1.0,
+      "sourceLoop": false,
+      "hasSourceShow": false,
+      "sourceShow": false
+    },
+    {
+      "state": "RAVEN_CLONE_DAMAGE_AIR_UP",
+      "modelClip": "air-up",
+      "sourceAnimation": "DamageAirUp",
+      "nextState": "",
+      "sourceStateDuration": 0.6666666865348816,
+      "sourceStateDurationOriginal": 0.6666666666666666,
+      "sourceMotionDuration": 0.6666666865348816,
+      "sourceAnimSpeed": 1.0,
+      "sourceLoop": false,
+      "hasSourceShow": false,
+      "sourceShow": false
+    },
+    {
+      "state": "RAVEN_CLONE_DAMAGE_AIR_DOWN",
+      "modelClip": "air-down",
+      "sourceAnimation": "DamageAirDown",
+      "nextState": "",
+      "sourceStateDuration": 0.2666666805744171,
+      "sourceStateDurationOriginal": 0.26666666666666666,
+      "sourceMotionDuration": 0.2666666805744171,
+      "sourceAnimSpeed": 1.0,
+      "sourceLoop": false,
+      "hasSourceShow": false,
+      "sourceShow": false
+    },
+    {
+      "state": "RAVEN_CLONE_DAMAGE_AIR_FALL",
+      "modelClip": "fall",
+      "sourceAnimation": "DamageAirFall",
+      "nextState": "",
+      "sourceStateDuration": 0.6666666865348816,
+      "sourceStateDurationOriginal": 0.6666666666666666,
+      "sourceMotionDuration": 0.6666666865348816,
+      "sourceAnimSpeed": 1.0,
+      "sourceLoop": false,
+      "hasSourceShow": false,
+      "sourceShow": false
+    },
+    {
+      "state": "RAVEN_CLONE_DAMAGE_AIR_DOWN_LANDING",
+      "modelClip": "air-landing",
+      "sourceAnimation": "DamageAirDownLanding",
+      "nextState": "",
+      "sourceStateDuration": 1.5,
+      "sourceStateDurationOriginal": 1.5,
+      "sourceMotionDuration": 1.5,
+      "sourceAnimSpeed": 1.0,
+      "sourceLoop": false,
+      "hasSourceShow": false,
+      "sourceShow": false
+    },
+    {
+      "state": "RAVEN_CLONE_STAND_UP_FRONT",
+      "modelClip": "source-stand-up-rolling-front-front",
+      "sourceAnimation": "StandUpRollingFrontFront",
+      "nextState": "",
+      "sourceStateDuration": 1.0666667222976685,
+      "sourceStateDurationOriginal": 1.0666666666666667,
+      "sourceMotionDuration": 1.0666667222976685,
+      "sourceAnimSpeed": 1.0,
+      "sourceLoop": false,
+      "hasSourceShow": false,
+      "sourceShow": false
+    },
+    {
+      "state": "RAVEN_CLONE_STAND_UP_BACK",
+      "modelClip": "source-stand-up-rolling-back-back",
+      "sourceAnimation": "StandUpRollingBackBack",
+      "nextState": "",
+      "sourceStateDuration": 1.0666667222976685,
+      "sourceStateDurationOriginal": 1.0666666666666667,
+      "sourceMotionDuration": 1.0666667222976685,
+      "sourceAnimSpeed": 1.0,
+      "sourceLoop": false,
+      "hasSourceShow": false,
+      "sourceShow": false
+    },
+    {
+      "state": "RAVEN_CLONE_STAND_UP_ATTACK_FRONT",
+      "modelClip": "source-stand-up-attack-front",
+      "sourceAnimation": "StandUpAttackFront",
+      "nextState": "",
+      "sourceStateDuration": 1.600000023841858,
+      "sourceStateDurationOriginal": 1.6,
+      "sourceMotionDuration": 1.600000023841858,
+      "sourceAnimSpeed": 1.0,
+      "sourceLoop": false,
+      "hasSourceShow": false,
+      "sourceShow": false
+    },
+    {
+      "state": "RAVEN_CLONE_STAND_UP_ATTACK_BACK",
+      "modelClip": "source-stand-up-attack-back",
+      "sourceAnimation": "StandUpAttackBack",
+      "nextState": "",
+      "sourceStateDuration": 1.7000000476837158,
+      "sourceStateDurationOriginal": 1.7,
+      "sourceMotionDuration": 1.7000000476837158,
+      "sourceAnimSpeed": 1.0,
+      "sourceLoop": false,
+      "hasSourceShow": false,
+      "sourceShow": false
+    },
+    {
+      "state": "RAVEN_CLONE_DYING_LAND_FRONT",
+      "modelClip": "down",
+      "sourceAnimation": "DamageDownFront",
+      "nextState": "",
+      "sourceStateDuration": 1.2666666507720947,
+      "sourceStateDurationOriginal": 1.2666666666666666,
+      "sourceMotionDuration": 1.2666666507720947,
+      "sourceAnimSpeed": 1.0,
+      "sourceLoop": false,
+      "hasSourceShow": false,
+      "sourceShow": false
+    },
+    {
+      "state": "RAVEN_CLONE_DYING_LAND_BACK",
+      "modelClip": "down-back",
+      "sourceAnimation": "DamageDownBack",
+      "nextState": "",
+      "sourceStateDuration": 1.2666666507720947,
+      "sourceStateDurationOriginal": 1.2666666666666666,
+      "sourceMotionDuration": 1.2666666507720947,
+      "sourceAnimSpeed": 1.0,
+      "sourceLoop": false,
+      "hasSourceShow": false,
+      "sourceShow": false
+    },
+    {
+      "state": "RAVEN_CLONE_DYING_SKY",
+      "modelClip": "air-landing",
+      "sourceAnimation": "DamageAirDownLanding",
+      "nextState": "",
+      "sourceStateDuration": 1.5,
+      "sourceStateDurationOriginal": 1.5,
+      "sourceMotionDuration": 1.5,
+      "sourceAnimSpeed": 1.0,
+      "sourceLoop": false,
+      "hasSourceShow": false,
+      "sourceShow": false
+    }
+  ]
+}

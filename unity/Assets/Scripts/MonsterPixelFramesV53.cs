@@ -1,5 +1,6 @@
 using System;
 using System.Collections.Generic;
+using System.IO;
 using UnityEngine;
 
 namespace ElswordPixel {
@@ -23,12 +24,58 @@ namespace ElswordPixel {
     }
     [Serializable] internal sealed class MonsterPixelRosterV53 {public MonsterPixelActorV53[] actors;}
 
+    [Serializable] internal sealed class MonsterGroundMotion {
+        public string motion;
+        public bool down;
+        public float riseStart;
+        public float[] bodyGap;
+        public int[] supportInset;
+    }
+    [Serializable] internal sealed class MonsterGroundActor {
+        public string kind;
+        public float standingGap;
+        public MonsterGroundMotion[] motions;
+        [NonSerialized] internal Dictionary<string,MonsterGroundMotion> byMotion;
+    }
+    [Serializable] internal sealed class MonsterGroundCatalog {
+        public MonsterGroundActor[] actors;
+        static Dictionary<string,MonsterGroundActor> cache;
+
+        internal static MonsterGroundActor Find(string kind) {
+            if(cache==null){
+                var index=new Dictionary<string,MonsterGroundActor>(StringComparer.Ordinal);
+                string json=null;
+                if(!Application.isEditor&&Application.platform==RuntimePlatform.WindowsPlayer){
+                    string file=Path.Combine(Application.streamingAssetsPath,"monster-v53","ground-contact.json");
+                    if(File.Exists(file))json=File.ReadAllText(file);
+                }
+                if(json==null){
+                    var asset=Resources.Load<TextAsset>("Pixel/monster-v53/ground-contact");
+                    if(asset)json=asset.text;
+                }
+                if(json!=null){
+                    var data=JsonUtility.FromJson<MonsterGroundCatalog>(json);
+                    foreach(var actor in data.actors){
+                        actor.byMotion=new Dictionary<string,MonsterGroundMotion>(StringComparer.Ordinal);
+                        foreach(var motion in actor.motions)actor.byMotion.Add(motion.motion,motion);
+                        index.Add(actor.kind,actor);
+                    }
+                }
+                cache=index;
+            }
+            cache.TryGetValue(kind,out var result);
+            return result;
+        }
+    }
+
     internal sealed class MonsterPixelFramesV53 : IDisposable {
         internal readonly MonsterPixelActorV53 actor;
+        internal readonly MonsterGroundActor groundContact;
         internal readonly TreeBendersRasterData data;
         readonly Dictionary<string,TreeBendersRasterClip> clips=new Dictionary<string,TreeBendersRasterClip>(StringComparer.Ordinal);
         readonly Dictionary<string,Sprite[]> sprites=new Dictionary<string,Sprite[]>(StringComparer.Ordinal);
         readonly Dictionary<int,Texture2D> pages=new Dictionary<int,Texture2D>();
+        readonly HashSet<Texture2D> ownedPageOverrides=new HashSet<Texture2D>();
         readonly Dictionary<int,int> pageLastUse=new Dictionary<int,int>();
         readonly Action<UnityEngine.Object> destroy;
         struct BuiltFrame {internal Sprite[] slots;internal int index;}
@@ -43,6 +90,7 @@ namespace ElswordPixel {
         internal MonsterPixelFramesV53(MonsterPixelActorV53 actor,Action<UnityEngine.Object> destroy,TreeBendersRasterData prepared) {
             this.actor=actor;this.destroy=destroy;
             if(actor==null||string.IsNullOrEmpty(actor.root)||actor.scale<=0||(actor.authoredFacing!=1&&actor.authoredFacing!=-1))throw new InvalidOperationException("Invalid v53 actor registration");
+            groundContact=MonsterGroundCatalog.Find(actor.kind);
             if(prepared==null){
                 var text=Resources.Load<TextAsset>(actor.root.TrimEnd('/')+"/library");
                 if(!text)throw new InvalidOperationException("Missing v53 whole library "+actor.root);
@@ -81,6 +129,7 @@ namespace ElswordPixel {
             if(!pages.TryGetValue(pageIndex,out var texture)||!texture){
                 string path=PagePath(pageIndex);
                 texture=takePreparedPage?.Invoke(path);
+                if(!texture&&MonsterPixelPageOverrides.TryLoad(path,out texture))ownedPageOverrides.Add(texture);
                 if(!texture)texture=Resources.Load<Texture2D>(path);if(!texture)throw new InvalidOperationException("Missing v53 source page "+path);
                 texture.filterMode=FilterMode.Point;texture.wrapMode=TextureWrapMode.Clamp;pages[pageIndex]=texture;
             }
@@ -91,12 +140,31 @@ namespace ElswordPixel {
             built.Add(new BuiltFrame{slots=values,index=frameIndex});
             return sprite;
         }
+        readonly Dictionary<string,Sprite[]> groundCrops = new Dictionary<string,Sprite[]>(StringComparer.Ordinal);
+        internal Sprite GroundCrop(string motion,int index,int page,Sprite original,int cut){
+            if(cut<=0)return original;
+            if(!groundCrops.TryGetValue(motion,out var slots))
+                groundCrops.Add(motion,slots=new Sprite[clips[motion].frames.Length]);
+            if(slots[index])return slots[index];
+            var rect=original.rect;
+            cut=Mathf.Clamp(cut,0,(int)rect.height-1);
+            rect.y+=cut;
+            rect.height-=cut;
+            var pivot=original.pivot;
+            var sprite=Sprite.Create(original.texture,rect,new Vector2(pivot.x/rect.width,(pivot.y-cut)/rect.height),
+                original.pixelsPerUnit,0,SpriteMeshType.FullRect);
+            sprite.name=original.name;
+            slots[index]=sprite;
+            builtPages[page].Add(new BuiltFrame{slots=slots,index=index});
+            return sprite;
+        }
         internal long Trim(HashSet<int> protectedPages,int unusedFrames) {
             long bytes=0;
             var retired=new List<int>();foreach(var page in pages.Keys)if(!protectedPages.Contains(page)&&Time.frameCount-pageLastUse[page]>=unusedFrames)retired.Add(page);
             foreach(int page in retired){
                 var texture=pages[page];if(texture)bytes+=(long)texture.width*texture.height*(texture.isReadable?8:4);
                 if(builtPages.TryGetValue(page,out var built)){ReleaseBuilt(built);builtPages.Remove(page);}
+                if(texture&&ownedPageOverrides.Remove(texture))destroy(texture);
                 // v52 may still use the same Resources texture for its intro. The
                 // normal Unity unused-asset sweep releases it once all owners agree.
                 pages.Remove(page);pageLastUse.Remove(page);
@@ -106,11 +174,12 @@ namespace ElswordPixel {
         void ReleaseBuilt(List<BuiltFrame> built){
             foreach(var frame in built){var sprite=frame.slots[frame.index];if(sprite)destroy(sprite);frame.slots[frame.index]=null;}
         }
-        public void Dispose(){if(disposed)return;disposed=true;foreach(var built in builtPages.Values)ReleaseBuilt(built);builtPages.Clear();sprites.Clear();clips.Clear();pages.Clear();pageLastUse.Clear();}
+        public void Dispose(){if(disposed)return;disposed=true;foreach(var built in builtPages.Values)ReleaseBuilt(built);foreach(var texture in ownedPageOverrides)if(texture)destroy(texture);ownedPageOverrides.Clear();builtPages.Clear();sprites.Clear();clips.Clear();pages.Clear();pageLastUse.Clear();}
     }
 
     internal sealed class MonsterPixelViewV53 : IDisposable {
         internal readonly SpriteRenderer carrier,renderer;
+        internal string lastProneMotion;
         readonly Action<UnityEngine.Object> destroy;
         readonly MaterialPropertyBlock properties=new MaterialPropertyBlock();
         internal MonsterPixelViewV53(SpriteRenderer carrier,Action<UnityEngine.Object> destroy){

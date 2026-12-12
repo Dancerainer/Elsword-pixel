@@ -120,48 +120,48 @@ namespace ElswordPixel {
                     if (index == 87 && partName == "Besma_Dragon_Road_Boss_Sky.Y" && texturePath == "Pixel/native-world/dragon-road/textures/c4ede11c306a5e8a6a8b") return true;
                     return false;
                 case "WI_ALTERA_NASOD_FACTORY_STAGE2":
-                    if (index == 403 && partName == "Altera_Nasod_Factory_Stage2_Sky.Y" && texturePath == System.Environment.GetFolderPath(System.Environment.SpecialFolder.UserProfile) + "\\.codex\\runtime-drafts\\factory-native-scene-lookup-r676\\world-assets-r676\\textures\\Altera_Dungeon_Gate_Sky.png") return true;
+                    if (index == 403 && partName == "Altera_Nasod_Factory_Stage2_Sky.Y" && texturePath == "ProjectInputs/runtime-drafts\\factory-native-scene-lookup-r676\\world-assets-r676\\textures\\Altera_Dungeon_Gate_Sky.png") return true;
                     return false;
                 case "WI_ALTERA_PLAIN_STAGE1":
-                    if (index == 214 && partName == "Altera_Plain_stage1_sky.Y" && texturePath == "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Ruben_Field_Sky.png") return true;
+                    if (index == 214 && partName == "Altera_Plain_stage1_sky.Y" && texturePath == "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Ruben_Field_Sky.png") return true;
                     return false;
                 case "WI_ALTERA_PLAIN_STAGE2":
-                    if (index == 284 && partName == "Altera_Plain_stage2_sky.Y" && texturePath == "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Ruben_Field_Sky.png") return true;
+                    if (index == 284 && partName == "Altera_Plain_stage2_sky.Y" && texturePath == "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Ruben_Field_Sky.png") return true;
                     return false;
                 case "WI_ALTERA_PLAIN_STAGE3":
-                    if (index == 83 && partName == "Altera_Plain_stage Boss_Sky.Y" && texturePath == "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Ruben_Field_Sky.png") return true;
+                    if (index == 83 && partName == "Altera_Plain_stage Boss_Sky.Y" && texturePath == "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Ruben_Field_Sky.png") return true;
                     return false;
                 case "WI_ALTERA_PLAIN_RECYCLE_STAGE1":
-                    if (index == 441 && partName == "Altera_Plain_stage1_Skydom.Y" && texturePath == "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Altera_Dungeon_Gate_Sky.png") return true;
+                    if (index == 441 && partName == "Altera_Plain_stage1_Skydom.Y" && texturePath == "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Altera_Dungeon_Gate_Sky.png") return true;
                     return false;
                 case "WI_ALTERA_PLAIN_RECYCLE_STAGE2":
-                    if (index == 198 && partName == "ALTERA_PLAIN_RECYCLE_STAGE2-1B_SKY.Y" && texturePath == "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Altera_Dungeon_Gate_Sky.png") return true;
+                    if (index == 198 && partName == "ALTERA_PLAIN_RECYCLE_STAGE2-1B_SKY.Y" && texturePath == "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Altera_Dungeon_Gate_Sky.png") return true;
                     return false;
                 case "WI_ALTERA_PLAIN_RECYCLE_STAGE3":
-                    if (index == 208 && partName == "Altera_Plain_Recycle_Boss_Sky.Y" && texturePath == "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Altera_Dungeon_Gate_Sky.png") return true;
+                    if (index == 208 && partName == "Altera_Plain_Recycle_Boss_Sky.Y" && texturePath == "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Altera_Dungeon_Gate_Sky.png") return true;
                     return false;
                 case "WI_BESMA_MINE2_STAGE4":
-                    if (index == 12 && partName == "Besma_besma_Mine_s4_bg.Y" && texturePath == "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\besma_besma_mine_nightsky.png") return true;
+                    if (index == 12 && partName == "Besma_besma_Mine_s4_bg.Y" && texturePath == "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\besma_besma_mine_nightsky.png") return true;
                     return false;
                 case "WI_ALTERA_BATTLE_AIR_SHIP_STAGE1":
-                    if (index == 404 && partName == "Altera_Battle_Air_Ship_s1_sky.Y" && texturePath == "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Altera_Battle_Air_sky_night.png") return true;
+                    if (index == 404 && partName == "Altera_Battle_Air_Ship_s1_sky.Y" && texturePath == "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Altera_Battle_Air_sky_night.png") return true;
                     return false;
                 case "WI_ALTERA_BATTLE_AIR_SHIP_STAGE2":
-                    if (index == 554 && partName == "Altera_Battle_Air_Ship_s2_sky.Y" && texturePath == "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Altera_Battle_Air_sky_night.png") return true;
-                    if (index == 555 && partName == "Altera_Battle_Air_Ship_s2_sky2.Y" && texturePath == "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Altera_Battle_Air_sky_night.png") return true;
+                    if (index == 554 && partName == "Altera_Battle_Air_Ship_s2_sky.Y" && texturePath == "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Altera_Battle_Air_sky_night.png") return true;
+                    if (index == 555 && partName == "Altera_Battle_Air_Ship_s2_sky2.Y" && texturePath == "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Altera_Battle_Air_sky_night.png") return true;
                     return false;
                 case "WI_ALTERA_BATTLE_AIR_SHIP_STAGE3":
-                    if (index == 468 && partName == "Altera_Battle_Air_Ship_s3_sky.Y" && texturePath == "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Altera_Battle_Air_sky_night.png") return true;
+                    if (index == 468 && partName == "Altera_Battle_Air_Ship_s3_sky.Y" && texturePath == "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Altera_Battle_Air_sky_night.png") return true;
                     return false;
                 case "WI_ALTERA_BATTLE_AIR_SHIP_STAGE4":
-                    if (index == 525 && partName == "Altera_Battle_Air_Ship_s4_sky.Y" && texturePath == "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Altera_Battle_Air_sky_night.png") return true;
-                    if (index == 526 && partName == "Altera_Battle_Air_Ship_s4_sky_01.Y" && texturePath == "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Altera_Battle_Air_sky_night.png") return true;
+                    if (index == 525 && partName == "Altera_Battle_Air_Ship_s4_sky.Y" && texturePath == "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Altera_Battle_Air_sky_night.png") return true;
+                    if (index == 526 && partName == "Altera_Battle_Air_Ship_s4_sky_01.Y" && texturePath == "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Altera_Battle_Air_sky_night.png") return true;
                     return false;
                 case "WI_BESMA_AIRSHIP_STAGE1":
-                    if (index == 8 && partName == "Besma_Air_Ship_S2a_sky.Y" && texturePath == "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_Air_Sky01.png") return true;
+                    if (index == 8 && partName == "Besma_Air_Ship_S2a_sky.Y" && texturePath == "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_Air_Sky01.png") return true;
                     return false;
                 case "WI_BESMA_AIRSHIP_STAGE5":
-                    if (index == 69 && partName == "Besma_Air_Ship_s5_sky.Y" && texturePath == "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_Air_Sky01.png") return true;
+                    if (index == 69 && partName == "Besma_Air_Ship_s5_sky.Y" && texturePath == "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_Air_Sky01.png") return true;
                     return false;
             }
             return false;

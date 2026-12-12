@@ -28,7 +28,6 @@ namespace ElswordPixel {
   static void Mine2ProductNeedR1233(bool valid,string why){Mine2ProductResourceIndexR1211.Need(valid,why);}
   void ClearMine2ProductInputR1233(){touches.Clear();pending=new Input{skill=-1};ResetBattleGesture();if(mine2ProductModelR1233!=null)mine2ProductModelR1233.ClearBufferedInput();}
   public void BeginMine2ProductR1233(){
-   RequireDevelopmentContent();
    Mine2ProductNeedR1233(Application.isPlaying&&!plainProductSessionR1320&&openMenu=="dungeons"&&game.paused&&!mine2ProductSessionR1233&&!mine2ProductDisposingR1233&&!battleProductSessionR1325&&!cargoProductSessionR1288&&!factoryProductSessionR1179&&!coreProductSessionR1147&&!belowPlayerSessionV21&&!belowPlayerLoadingV21&&!runAutomatedPlaythrough&&!calibrationRun&&!rubenReview&&!feedbackReview&&!BossIntroductionActive&&worldCamera&&worldCamera.targetTexture==null,"ordinary idle dungeon menu required");
 #if UNITY_EDITOR
    Mine2ProductNeedR1233(!forestPreviewActive&&!forestPreviewLoading&&!factoryHostSessionR657&&string.IsNullOrEmpty(unifiedSourceSessionDescriptorV21)&&unifiedSourceLoadSessionV21==null&&unifiedSourceLoaderV21==null,"another Editor source owner is active");
@@ -71,7 +70,7 @@ namespace ElswordPixel {
    var layerTexture=LoadMine2ProductTextureR1233(p.index.Map.worldLayer.texture,256,256,"Mine2 original world layer");
    // No yield from model/borrowed binding commit through ordinary view publication.
    foreach(var a in clips){AudioClip prior;if(audioClips.TryGetValue(a.Key,out prior)){mine2ProductPriorSoundsR1233.Add(a.Key,prior);audioClips.Remove(a.Key);}mine2ProductSoundIdsR1233.Add(a.Key);}RegisterNpcSoundClips(clips);
-   Mine2ProductNeedR1233(mine2ProductModelR1233==null,"model already constructed");mine2ProductModelR1233=new GameModel();game=mine2ProductModelR1233;game.paused=true;game.ConfigureAwakening(1);
+   Mine2ProductNeedR1233(mine2ProductModelR1233==null,"model already constructed");mine2ProductModelR1233=new GameModel(mine2ProductSavedR1233.game.ProfessionId);game=mine2ProductModelR1233;game.paused=true;game.ConfigureAwakening(1);
    for(int i=0;i<GameModel.SkillSlotCount;i++)game.EquipSkill(i,mine2ProductSavedR1233.game.GetEquippedSkill(i).id);ApplyTimings();
    game.SetNpcDefinitions(p.rules);game.SetNpcEffectDefinitions(p.effects);game.SetNpcSoundDefinitions(p.sounds);game.SetNpcMechanismDefinitions(p.mechanisms);
    ConfigureMine2VisualV21(p.visualDocument,p.visualMeshes,visualTextures);

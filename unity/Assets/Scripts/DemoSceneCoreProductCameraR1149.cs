@@ -91,11 +91,11 @@ namespace ElswordPixel {
         // exact vertical convention is bottom=anchorY-h and top=anchorY.
         bool TryCoreProductStandingEnvelopeR1417(out float bottom,out float top){
             bottom=float.PositiveInfinity;top=float.NegativeInfinity;
-            if(catalog==null||catalog.hero==null||catalog.hero.clips==null||!heroView)return false;
-            AnimationData idle=null;foreach(var clip in catalog.hero.clips)if(clip!=null&&clip.id=="idle"){if(idle!=null)return false;idle=clip;}
+            if(catalog==null||catalog.hero==null||ActiveHeroArt.clips==null||!heroView)return false;
+            AnimationData idle=null;foreach(var clip in ActiveHeroArt.clips)if(clip!=null&&clip.id=="idle"){if(idle!=null)return false;idle=clip;}
             if(idle==null||idle.frames==null||idle.frames.Length==0)return false;
             float scale=Mathf.Abs(heroView.transform.lossyScale.y);if(!CoreProductFiniteR1149(scale)||scale<=0)return false;
-            foreach(var frame in idle.frames){if(frame==null||frame.h<=0)return false;float anchor=frame.hasAnchor?frame.anchorY:catalog.hero.anchorY;if(!CoreProductFiniteR1149(anchor))return false;bottom=Mathf.Min(bottom,(anchor-frame.h)*scale);top=Mathf.Max(top,anchor*scale);}
+            foreach(var frame in idle.frames){if(frame==null||frame.h<=0)return false;float anchor=frame.hasAnchor?frame.anchorY:ActiveHeroArt.anchorY;if(!CoreProductFiniteR1149(anchor))return false;bottom=Mathf.Min(bottom,(anchor-frame.h)*scale);top=Mathf.Max(top,anchor*scale);}
             return CoreProductFiniteR1149(bottom)&&CoreProductFiniteR1149(top)&&top>bottom;
         }
         public int CoreProductStableGameplayRoomR1417 {get{return CoreHardProductSessionActiveR1147&&game!=null&&ReferenceEquals(coreProductCameraRoomR1149,game.CurrentRoom)?game.room:-1;}}

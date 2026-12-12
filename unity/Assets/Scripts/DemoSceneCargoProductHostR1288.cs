@@ -28,7 +28,6 @@ namespace ElswordPixel {
   static void CargoProductNeedR1288(bool valid,string why){if(!valid)throw new InvalidOperationException("Cargo ordinary product: "+why);}
   void ClearCargoProductInputR1288(){touches.Clear();pending=new Input{skill=-1};ResetBattleGesture();if(cargoProductModelR1288!=null)cargoProductModelR1288.ClearBufferedInput();}
   public void BeginCargoProductR1288(){
-   RequireDevelopmentContent();
    CargoProductNeedR1288(Application.isPlaying&&!plainProductSessionR1320&&openMenu=="dungeons"&&game.paused&&!battleProductSessionR1325&&!cargoProductSessionR1288&&!cargoProductDisposingR1288&&!mine2ProductSessionR1233&&!factoryProductSessionR1179&&!coreProductSessionR1147&&!belowPlayerSessionV21&&!belowPlayerLoadingV21&&!runAutomatedPlaythrough&&!calibrationRun&&!rubenReview&&!feedbackReview&&!BossIntroductionActive&&worldCamera&&worldCamera.targetTexture==null,"ordinary idle dungeon menu required");
 #if UNITY_EDITOR
    CargoProductNeedR1288(!forestPreviewActive&&!forestPreviewLoading&&!factoryHostSessionR657&&string.IsNullOrEmpty(unifiedSourceSessionDescriptorV21)&&unifiedSourceLoadSessionV21==null&&unifiedSourceLoaderV21==null,"another Editor source owner is active");
@@ -71,7 +70,7 @@ namespace ElswordPixel {
    var controls=new Texture2D[3];var palettes=new Texture2D[3];for(int i=0;i<3;i++){controls[i]=LoadCargoProductTextureR1288(p.AIRMaterials[i].indexControl,0,0,true,"Cargo AIR exact index");palettes[i]=LoadCargoProductTextureR1288(p.AIRMaterials[i].paletteLUT,256,256,false,"Cargo AIR exact palette");}
    // No yield from borrowed sound/model commit through publication. All initial source state setters precede room construction.
    foreach(var a in clips){AudioClip prior;if(audioClips.TryGetValue(a.Key,out prior)){cargoProductPriorSoundsR1288.Add(a.Key,prior);audioClips.Remove(a.Key);}cargoProductSoundIdsR1288.Add(a.Key);}RegisterNpcSoundClips(clips);
-   CargoProductNeedR1288(cargoProductModelR1288==null,"model already constructed");cargoProductModelR1288=new GameModel();game=cargoProductModelR1288;game.paused=true;game.ConfigureAwakening(1);
+   CargoProductNeedR1288(cargoProductModelR1288==null,"model already constructed");cargoProductModelR1288=new GameModel(cargoProductSavedR1288.game.ProfessionId);game=cargoProductModelR1288;game.paused=true;game.ConfigureAwakening(1);
    for(int i=0;i<GameModel.SkillSlotCount;i++)game.EquipSkill(i,cargoProductSavedR1288.game.GetEquippedSkill(i).id);ApplyTimings();
    ConfigureCargoCombatV58(p);
    CargoProductNeedR1288(game.CargoSourceConfiguredV21&&game.CargoDirectorHostConfiguredV21,"complete original Cargo source/initial-state payload absent");

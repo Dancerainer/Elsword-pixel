@@ -12,10 +12,7 @@ namespace ElswordPixel {
         internal string output;
         bool finished;
 
-#if UNITY_EDITOR
         [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)]
-#endif
-        
         internal static void Attach() {
             var args = Environment.GetCommandLineArgs();
             int index = Array.IndexOf(args, "--core-review-v59");

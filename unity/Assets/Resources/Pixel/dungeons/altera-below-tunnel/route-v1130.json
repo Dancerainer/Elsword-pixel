@@ -1,0 +1,1520 @@
+{
+  "schema": "below-normal-product-resource-data-v1130",
+  "dataOnly": true,
+  "runtimeReleaseAccepted": false,
+  "pixelArtAccepted": false,
+  "naturalRouteAccepted": false,
+  "nativeEquivalent": false,
+  "sourceDungeon": "Dungeon_Altera_Below_Tunnel_Normal",
+  "currentCatalogSha256": "05a8b62aaa462f4e57de18c6bbeee89a62190dab7caf79e6d2f62203877b97b3",
+  "currentCatalogBytes": 41191929,
+  "sourceManifestSha256": "c177cf028259cd53349a9d2b28090866f87cc8898046215bf99680e8331188e5",
+  "historicalCatalogSha256": "6531cb2da405bab6a0afa3c397e6827c43f8a564cfeff351949719536b0a480b",
+  "sourceBundleSha256": "699b1f232a77a5d471d17b0053761621b6604f172343a1049e95c6148ff5ccd2",
+  "baselineRoutes": 12,
+  "baselineStages": 35,
+  "baselineContentSets": 8,
+  "appendStart": 35,
+  "roomCount": 3,
+  "births": 78,
+  "profiles": 24,
+  "states": 279,
+  "effectCount": 11,
+  "audioCount": 67,
+  "visibleLibraries": 21,
+  "runtimeAliasCount": 201,
+  "uniqueResourceCount": 194,
+  "uniqueResourceBytes": 74925692,
+  "routeId": "altera-below-tunnel",
+  "routeTitle": "BELOW TUNNEL",
+  "routeRegion": "altera",
+  "routeDescription": "Explore the underground Nasod passages.",
+  "rooms": [
+    {
+      "id": "Dungeon_Altera_Below_Tunnel_Normal-0",
+      "world": "WI_ALTERA_BELOW_TUNNEL_STAGE1",
+      "title": "AREA 1",
+      "zones": 2,
+      "spawns": 35,
+      "bgm": "music023_stage"
+    },
+    {
+      "id": "Dungeon_Altera_Below_Tunnel_Normal-1",
+      "world": "WI_ALTERA_BELOW_TUNNEL_STAGE2A",
+      "title": "AREA 2",
+      "zones": 3,
+      "spawns": 36,
+      "bgm": "music023_stage"
+    },
+    {
+      "id": "Dungeon_Altera_Below_Tunnel_Normal-2",
+      "world": "WI_ALTERA_BELOW_TUNNEL_STAGE4",
+      "title": "AREA 3",
+      "zones": 1,
+      "spawns": 7,
+      "bgm": "music015_boss"
+    }
+  ],
+  "roots": {
+    "model": {
+      "path": "ProjectInputs/tools\\runtime-drafts\\below-entry-v21\\candidate-r3\\data\\model-activation-candidate.json",
+      "sha256": "2eefc3ab819eb8042740134f101c65f091bad8e00528c86ba081bca5f8d0b39c"
+    },
+    "rules": {
+      "path": "ProjectInputs/tools\\runtime-drafts\\below-entry-v21\\candidate-r3\\data\\rules.json",
+      "sha256": "479a89b87a2e69732532ce978e3802d0047b434f2efd17785ebdc1c093233dcb"
+    },
+    "effects": {
+      "path": "ProjectInputs/tools\\runtime-drafts\\below-entry-v21\\candidate-r3\\data\\effects.json",
+      "sha256": "89e0d3e4a89d5850fd546948e2b2cf08ee2350d7503044684cbd7060c1f1fa42"
+    },
+    "sounds": {
+      "path": "ProjectInputs/tools\\runtime-drafts\\below-entry-v21\\candidate-r3\\data\\sounds.json",
+      "sha256": "76e6fac06dbb05739aebd8328c06f208e67bf48083e6d34e6cc33050ce3d9110"
+    },
+    "mechanisms": {
+      "path": "ProjectInputs/tools\\runtime-drafts\\below-entry-v21\\candidate-r3\\data\\mechanisms-with-visibility.json",
+      "sha256": "d5cad9fe5c1b9bd1d4c3cdaede21215d072172165a283c82ce273e024db4c345"
+    },
+    "soundMap": {
+      "path": "ProjectInputs/tools\\runtime-drafts\\below-entry-v21\\candidate-r3\\sound-map.json",
+      "sha256": "87d09506abbdf09958e054551ae2c5843a5aa8b1caaa21128503f711f1d63ba6"
+    },
+    "unboundPhysicalReactionPolicy": {
+      "path": "ProjectInputs/tools\\runtime-drafts\\below-entry-v21\\reaction-display-r8\\policy-r1.json",
+      "sha256": "8b1ed2ec15bd323eea6affb63e46ab4f71ab938b9b26176949b552cdff02af7a"
+    },
+    "recoveryLookupPolicy": {
+      "path": "ProjectInputs/tools\\runtime-drafts\\below-entry-v21\\air-recovery-normalization-r13\\normalization-policy-r1.json",
+      "sha256": "e46e0291881304cb190d95ea046e30577dff0cb95482a47004c4c38b12f7b006"
+    },
+    "effectPresentationBinding": {
+      "path": "ProjectInputs/runtime-drafts\\below-finite-tail-source-r294\\visual-binding-r294.json",
+      "sha256": "fbea99fa3374bf20b5f223596718b00e2fe399fa1919969e49923e2ba8a56302"
+    },
+    "bundle": {
+      "path": "below-original-ground-recovery-r1479/bundle.json",
+      "sha256": "c10a149153b4e32e6b67b9a8431a449e2b6306893de62278f7a22328896eabbd"
+    }
+  },
+  "files": [
+    {
+      "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\altera-airship-art-v19\\source-point-props-r1\\box-altera\\animations.json",
+      "sha256": "87ae19fd692b269edb361adb30402045efde85941dcb2b460d1bb7dffca69016",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/87ae19fd692b269edb361adb30402045efde85941dcb2b460d1bb7dffca69016",
+      "bytes": 53427,
+      "role": "exact-whole-library;physical-display-policy-animations"
+    },
+    {
+      "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\altera-airship-art-v19\\source-point-props-r1\\box-altera\\atlas.png",
+      "sha256": "c1c7efc6065788596c0f399c8942d04b044c7c46470de4ec4aae10cbeceaaf9c",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/c1c7efc6065788596c0f399c8942d04b044c7c46470de4ec4aae10cbeceaaf9c",
+      "bytes": 15928,
+      "role": "exact-whole-atlas;physical-display-policy-atlas"
+    },
+    {
+      "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\altera-airship-art-v19\\source-point-props-r1\\cannon-mini\\animations.json",
+      "sha256": "3c42cc57581c65284a10104e88bd30fba5652b102361886a4531bc57d2a5ab74",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/3c42cc57581c65284a10104e88bd30fba5652b102361886a4531bc57d2a5ab74",
+      "bytes": 114779,
+      "role": "exact-whole-library;physical-display-policy-animations"
+    },
+    {
+      "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\altera-airship-art-v19\\source-point-props-r1\\cannon-mini\\atlas.png",
+      "sha256": "24b6f67ae3f6ccbc4935122a36e9a66bee671994cfc52837e0ea9f6462146be7",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/24b6f67ae3f6ccbc4935122a36e9a66bee671994cfc52837e0ea9f6462146be7",
+      "bytes": 49969,
+      "role": "exact-whole-atlas;physical-display-policy-atlas"
+    },
+    {
+      "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\altera-below-fort-armor-art-v21\\initial-r1\\animations.json",
+      "sha256": "05d34a49c58ccac082f992fba05551d6e53c6bc05a6b45a7a268c77cbe989967",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/05d34a49c58ccac082f992fba05551d6e53c6bc05a6b45a7a268c77cbe989967",
+      "bytes": 138356,
+      "role": "exact-whole-library"
+    },
+    {
+      "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\altera-below-fort-armor-art-v21\\initial-r1\\atlas.png",
+      "sha256": "26fb3ea7f1ec030bad780d76a79fcfae75aaf01d84928cb164760f300cbc85ef",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/26fb3ea7f1ec030bad780d76a79fcfae75aaf01d84928cb164760f300cbc85ef",
+      "bytes": 170192,
+      "role": "exact-whole-atlas"
+    },
+    {
+      "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\altera-below-fort-body-art-v21\\initial-r1\\animations.json",
+      "sha256": "d4987241e8afe0558f995403f6d83047c50ff7a00306f0d9c52eb67e70737113",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/d4987241e8afe0558f995403f6d83047c50ff7a00306f0d9c52eb67e70737113",
+      "bytes": 170190,
+      "role": "exact-whole-library;physical-display-policy-animations"
+    },
+    {
+      "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\altera-below-fort-body-art-v21\\initial-r1\\atlas.png",
+      "sha256": "fb2890aac02a4769d4dff391b2553fc626b558da47402d95124b2fd95707e133",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/fb2890aac02a4769d4dff391b2553fc626b558da47402d95124b2fd95707e133",
+      "bytes": 311430,
+      "role": "exact-whole-atlas;physical-display-policy-atlas"
+    },
+    {
+      "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\altera-below-fort-bottom-cannon-art-v21\\initial-r1\\animations.json",
+      "sha256": "2caf3549a401edfe62b9a4347aae73dd239a358bfbd8f2975b3eb23f3608da6b",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/2caf3549a401edfe62b9a4347aae73dd239a358bfbd8f2975b3eb23f3608da6b",
+      "bytes": 62249,
+      "role": "exact-whole-library"
+    },
+    {
+      "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\altera-below-fort-bottom-cannon-art-v21\\initial-r1\\atlas.png",
+      "sha256": "b4728ce35e7c33daa2dd4c98cbc32b235eb8baa0eb0da17f171636b474dd38f8",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/b4728ce35e7c33daa2dd4c98cbc32b235eb8baa0eb0da17f171636b474dd38f8",
+      "bytes": 221110,
+      "role": "exact-whole-atlas"
+    },
+    {
+      "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\altera-below-fort-bottom-eye-art-v21\\initial-r1\\animations.json",
+      "sha256": "7fe6f4e73a0a382b166eca60201de76a7c149ad35db14b73345788dfa8c714f3",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/7fe6f4e73a0a382b166eca60201de76a7c149ad35db14b73345788dfa8c714f3",
+      "bytes": 66313,
+      "role": "exact-whole-library"
+    },
+    {
+      "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\altera-below-fort-bottom-eye-art-v21\\initial-r1\\atlas.png",
+      "sha256": "1ddde42a27ad9d4da7b2d91f847fc5cd05828cc000e128d6908300e652ba6da8",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/1ddde42a27ad9d4da7b2d91f847fc5cd05828cc000e128d6908300e652ba6da8",
+      "bytes": 198677,
+      "role": "exact-whole-atlas"
+    },
+    {
+      "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\altera-below-fort-shell-art-v21\\initial-r1\\animations.json",
+      "sha256": "e2c07df4affc61178bf89765f97530889ad03ebd1fdc07619131df2ed8c9bee0",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/e2c07df4affc61178bf89765f97530889ad03ebd1fdc07619131df2ed8c9bee0",
+      "bytes": 45048,
+      "role": "exact-whole-library"
+    },
+    {
+      "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\altera-below-fort-shell-art-v21\\initial-r1\\atlas.png",
+      "sha256": "d997229d1f31750104aa5ac23ea779058b87fd50bf5c24d45ca4025ab9485054",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/d997229d1f31750104aa5ac23ea779058b87fd50bf5c24d45ca4025ab9485054",
+      "bytes": 228924,
+      "role": "exact-whole-atlas"
+    },
+    {
+      "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\altera-below-fort-top-cannon-art-v21\\initial-r1\\animations.json",
+      "sha256": "83d9d63370127ccbcd7e87e971c712bb074c85a7fd41effb5279846c0175ad3d",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/83d9d63370127ccbcd7e87e971c712bb074c85a7fd41effb5279846c0175ad3d",
+      "bytes": 61996,
+      "role": "exact-whole-library"
+    },
+    {
+      "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\altera-below-fort-top-cannon-art-v21\\initial-r1\\atlas.png",
+      "sha256": "35bf893e82cfb5d92c610312de8d86fc64f962aa789b48b1b15b60e076ef43cd",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/35bf893e82cfb5d92c610312de8d86fc64f962aa789b48b1b15b60e076ef43cd",
+      "bytes": 234510,
+      "role": "exact-whole-atlas"
+    },
+    {
+      "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\altera-below-fort-top-eye-art-v21\\initial-r1\\animations.json",
+      "sha256": "a3405c5b9c22880a25a982540f3d4a41c4c9784bfc7c0f60cf58735d4e981983",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/a3405c5b9c22880a25a982540f3d4a41c4c9784bfc7c0f60cf58735d4e981983",
+      "bytes": 66249,
+      "role": "exact-whole-library"
+    },
+    {
+      "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\altera-below-fort-top-eye-art-v21\\initial-r1\\atlas.png",
+      "sha256": "3c4627354748658159452d26bb1e084341d8692cd4d2dbb65ce73772137d2152",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/3c4627354748658159452d26bb1e084341d8692cd4d2dbb65ce73772137d2152",
+      "bytes": 208669,
+      "role": "exact-whole-atlas"
+    },
+    {
+      "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\altera-below-mini-up-art-v21\\initial-r1\\animations.json",
+      "sha256": "d9f22797fe455e2d54eabd016216b75fd80f4ea28dc8f960e178536145aef241",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/d9f22797fe455e2d54eabd016216b75fd80f4ea28dc8f960e178536145aef241",
+      "bytes": 92346,
+      "role": "exact-whole-library;physical-display-policy-animations"
+    },
+    {
+      "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\altera-below-mini-up-art-v21\\initial-r1\\atlas.png",
+      "sha256": "24b6f67ae3f6ccbc4935122a36e9a66bee671994cfc52837e0ea9f6462146be7",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/24b6f67ae3f6ccbc4935122a36e9a66bee671994cfc52837e0ea9f6462146be7",
+      "bytes": 49969,
+      "role": "exact-whole-atlas;physical-display-policy-atlas"
+    },
+    {
+      "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\altera-below-parasite-art-v21\\initial-r1\\animations.json",
+      "sha256": "5d37b21b72f105ca3a6bc0e3a0c0fafc9700b7af78b13c98a261e6abe3ab5297",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/5d37b21b72f105ca3a6bc0e3a0c0fafc9700b7af78b13c98a261e6abe3ab5297",
+      "bytes": 92058,
+      "role": "exact-whole-library;physical-display-policy-animations"
+    },
+    {
+      "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\altera-below-parasite-art-v21\\initial-r1\\atlas.png",
+      "sha256": "42f0849aebebfd52ec9f8f500ecd084a15a52f2170c6a2eddcfbb007cd7211da",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/42f0849aebebfd52ec9f8f500ecd084a15a52f2170c6a2eddcfbb007cd7211da",
+      "bytes": 34352,
+      "role": "exact-whole-atlas;physical-display-policy-atlas"
+    },
+    {
+      "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\altera-below-parasite-house-art-v21\\initial-r1\\animations.json",
+      "sha256": "8c7f0defb22380794799415e1b05156a920d2f7aafb4f24024b3b5dc17923610",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/8c7f0defb22380794799415e1b05156a920d2f7aafb4f24024b3b5dc17923610",
+      "bytes": 119508,
+      "role": "exact-whole-library;physical-display-policy-animations"
+    },
+    {
+      "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\altera-below-parasite-house-art-v21\\initial-r1\\atlas.png",
+      "sha256": "255ae796a431f65028ec17bea53de0450e6ea1dfb3cb756ae1a53b8254dc9651",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/255ae796a431f65028ec17bea53de0450e6ea1dfb3cb756ae1a53b8254dc9651",
+      "bytes": 103703,
+      "role": "exact-whole-atlas;physical-display-policy-atlas"
+    },
+    {
+      "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\altera-below-smallgate-besma-mine-a-art-v21\\initial-r1\\animations.json",
+      "sha256": "d1ab473c5897b521b91e03e6affe14a54eb7a3bdd539bbb5668c1bd6d9d30a71",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/d1ab473c5897b521b91e03e6affe14a54eb7a3bdd539bbb5668c1bd6d9d30a71",
+      "bytes": 71442,
+      "role": "exact-whole-library"
+    },
+    {
+      "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\altera-below-smallgate-besma-mine-a-art-v21\\initial-r1\\atlas.png",
+      "sha256": "cc7093668dbeaac3f26ff16d199aed6a404591306ef96fe0b308e84ef7821b05",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/cc7093668dbeaac3f26ff16d199aed6a404591306ef96fe0b308e84ef7821b05",
+      "bytes": 67228,
+      "role": "exact-whole-atlas"
+    },
+    {
+      "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\altera-below-smallgate-post-besma-mine-a-art-v21\\initial-r1\\animations.json",
+      "sha256": "0d7bbec36c9c6ed744d1a5bf8ca76267c167a635e618bb4e208ec3f9ccb393c4",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/0d7bbec36c9c6ed744d1a5bf8ca76267c167a635e618bb4e208ec3f9ccb393c4",
+      "bytes": 71326,
+      "role": "exact-whole-library"
+    },
+    {
+      "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\altera-below-smallgate-post-besma-mine-a-art-v21\\initial-r1\\atlas.png",
+      "sha256": "eddeb3c4c854a7f1b1daa31ffd4eca44be41ed20d8f37aaf4beff098e071a5cc",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/eddeb3c4c854a7f1b1daa31ffd4eca44be41ed20d8f37aaf4beff098e071a5cc",
+      "bytes": 19909,
+      "role": "exact-whole-atlas"
+    },
+    {
+      "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\altera-below-steam-controller-art-v21\\initial-r1\\animations.json",
+      "sha256": "d094f2ecc0b46cff170274c79334ed1460322c76b8f7b3373f20571c90645c42",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/d094f2ecc0b46cff170274c79334ed1460322c76b8f7b3373f20571c90645c42",
+      "bytes": 11815,
+      "role": "exact-whole-library;physical-display-policy-animations"
+    },
+    {
+      "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\altera-below-steam-controller-art-v21\\initial-r1\\atlas.png",
+      "sha256": "82c24e0f2164386f0d361db7e58d90e03e2c00fb00725b3256e02832c6d606de",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/82c24e0f2164386f0d361db7e58d90e03e2c00fb00725b3256e02832c6d606de",
+      "bytes": 11890,
+      "role": "exact-whole-atlas;physical-display-policy-atlas"
+    },
+    {
+      "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\altera-below-tunnel-art-v21\\armadillo-earth\\library-r1\\animations.json",
+      "sha256": "9c9b0f70d1417968582ea204af655f7dab7a3dc9fdbc8144c1a39873a40c5be7",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/9c9b0f70d1417968582ea204af655f7dab7a3dc9fdbc8144c1a39873a40c5be7",
+      "bytes": 391487,
+      "role": "exact-whole-library;physical-display-policy-animations"
+    },
+    {
+      "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\altera-below-tunnel-art-v21\\armadillo-earth\\library-r1\\atlas.png",
+      "sha256": "b9ef987dba26500abfb0fb881814e3a0fc8ad2d67f6baf58300da848e5680fb2",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/b9ef987dba26500abfb0fb881814e3a0fc8ad2d67f6baf58300da848e5680fb2",
+      "bytes": 505366,
+      "role": "exact-whole-atlas;physical-display-policy-atlas"
+    },
+    {
+      "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\altera-below-tunnel-art-v21\\bat-sonic\\library-r1\\animations.json",
+      "sha256": "9b064493919f99bc360a622da7bde51e5b854be4939a045a613c63d76d4a126b",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/9b064493919f99bc360a622da7bde51e5b854be4939a045a613c63d76d4a126b",
+      "bytes": 454227,
+      "role": "exact-whole-library;physical-display-policy-animations"
+    },
+    {
+      "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\altera-below-tunnel-art-v21\\bat-sonic\\library-r1\\atlas.png",
+      "sha256": "c9df88b3f4a75d5ad42e226f7357456b3cc0a28ed3441eef5070640b8f6e9d43",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/c9df88b3f4a75d5ad42e226f7357456b3cc0a28ed3441eef5070640b8f6e9d43",
+      "bytes": 1234203,
+      "role": "exact-whole-atlas;physical-display-policy-atlas"
+    },
+    {
+      "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\altera-below-tunnel-art-v21\\nasod-miner-fat-c-defect-die\\library-r1\\animations.json",
+      "sha256": "9d54951fb34f34e13c14185b1db91fa470c2eb16e5c7801f20224dc26ceee361",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/9d54951fb34f34e13c14185b1db91fa470c2eb16e5c7801f20224dc26ceee361",
+      "bytes": 493598,
+      "role": "exact-whole-library;physical-display-policy-animations"
+    },
+    {
+      "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\altera-below-tunnel-art-v21\\nasod-miner-fat-c-defect-die\\library-r1\\atlas.png",
+      "sha256": "4ead7fb80e443ddeaab14af0a3f72a9f644db682a6e73712bbbbb3d72e0b55b6",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/4ead7fb80e443ddeaab14af0a3f72a9f644db682a6e73712bbbbb3d72e0b55b6",
+      "bytes": 2417445,
+      "role": "exact-whole-atlas;physical-display-policy-atlas"
+    },
+    {
+      "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\altera-below-tunnel-art-v21\\nasod-miner-fat-c-defect\\library-r2\\animations.json",
+      "sha256": "a89d0faae427a9d250b99ab89d0dfd18daadf52648c8eee9d0ffe78451f1164e",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/a89d0faae427a9d250b99ab89d0dfd18daadf52648c8eee9d0ffe78451f1164e",
+      "bytes": 491649,
+      "role": "exact-whole-library;physical-display-policy-animations"
+    },
+    {
+      "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\altera-below-tunnel-art-v21\\nasod-miner-fat-c-defect\\library-r2\\atlas.png",
+      "sha256": "09fcf22ad8bc103b9f17caa1cad847a9fdefbeede309d30fbc586abe7a597923",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/09fcf22ad8bc103b9f17caa1cad847a9fdefbeede309d30fbc586abe7a597923",
+      "bytes": 2540806,
+      "role": "exact-whole-atlas;physical-display-policy-atlas"
+    },
+    {
+      "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\altera-below-tunnel-art-v21\\nasod-miner-thin-defect-die\\library-r1\\animations.json",
+      "sha256": "b8118c6ef58dba7dd2c7ab78f7fab54c10cfa0dd8e503854cd921d732a090cc3",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/b8118c6ef58dba7dd2c7ab78f7fab54c10cfa0dd8e503854cd921d732a090cc3",
+      "bytes": 409586,
+      "role": "exact-whole-library;physical-display-policy-animations"
+    },
+    {
+      "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\altera-below-tunnel-art-v21\\nasod-miner-thin-defect-die\\library-r1\\atlas.png",
+      "sha256": "07b4bd067d9aee6b407122818cdd071feb51eedc1819bed7ccfd00c5d7b5b80f",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/07b4bd067d9aee6b407122818cdd071feb51eedc1819bed7ccfd00c5d7b5b80f",
+      "bytes": 747030,
+      "role": "exact-whole-atlas;physical-display-policy-atlas"
+    },
+    {
+      "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\altera-below-tunnel-art-v21\\review-r2\\nasod-miner-thin-defect\\animations.json",
+      "sha256": "03784e067aec06489e0e1103c708fba1612cd669975c677344475a871839184b",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/03784e067aec06489e0e1103c708fba1612cd669975c677344475a871839184b",
+      "bytes": 409669,
+      "role": "exact-whole-library;physical-display-policy-animations"
+    },
+    {
+      "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\altera-below-tunnel-art-v21\\review-r2\\nasod-miner-thin-defect\\atlas.png",
+      "sha256": "7a581c65d890db143263b5e0a02ec84a11c225f39c7556eb080b98bd8d3412a5",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/7a581c65d890db143263b5e0a02ec84a11c225f39c7556eb080b98bd8d3412a5",
+      "bytes": 813033,
+      "role": "exact-whole-atlas;physical-display-policy-atlas"
+    },
+    {
+      "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\altera-below-tunnel-callbacks-v20-r2\\effects.json",
+      "sha256": "89e0d3e4a89d5850fd546948e2b2cf08ee2350d7503044684cbd7060c1f1fa42",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/89e0d3e4a89d5850fd546948e2b2cf08ee2350d7503044684cbd7060c1f1fa42",
+      "bytes": 1106568,
+      "role": "typed-FX-sourceEffects"
+    },
+    {
+      "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\altera-below-tunnel-callbacks-v20-r2\\rules.json",
+      "sha256": "479a89b87a2e69732532ce978e3802d0047b434f2efd17785ebdc1c093233dcb",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/479a89b87a2e69732532ce978e3802d0047b434f2efd17785ebdc1c093233dcb",
+      "bytes": 11452169,
+      "role": "typed-FX-sourceRules"
+    },
+    {
+      "path": "below-original-ground-recovery-r1479/bundle.json",
+      "sha256": "c10a149153b4e32e6b67b9a8431a449e2b6306893de62278f7a22328896eabbd",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/c10a149153b4e32e6b67b9a8431a449e2b6306893de62278f7a22328896eabbd",
+      "bytes": 136875,
+      "role": "root-bundle"
+    },
+    {
+      "path": "ProjectInputs/runtime-drafts\\core-user-playtest-corrections-r1417\\Below-original-ground-material-recovery-data-r1479-r2\\WI_ALTERA_BELOW_TUNNEL_STAGE1\\geometry.bin",
+      "sha256": "c89d973ef96cd7bfe3d9a95eb2909a85b8d52f78bad1722a0be2fd76906db913",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/c89d973ef96cd7bfe3d9a95eb2909a85b8d52f78bad1722a0be2fd76906db913",
+      "bytes": 956820,
+      "role": "world-binary"
+    },
+    {
+      "path": "ProjectInputs/runtime-drafts\\core-user-playtest-corrections-r1417\\Below-original-ground-material-recovery-data-r1479-r2\\WI_ALTERA_BELOW_TUNNEL_STAGE1\\scene.json",
+      "sha256": "4c32823e79fcd7d4413ab4ca996f3135db9ce27673f44bd79811c1f7afdd4359",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/4c32823e79fcd7d4413ab4ca996f3135db9ce27673f44bd79811c1f7afdd4359",
+      "bytes": 419776,
+      "role": "world-scene"
+    },
+    {
+      "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\WI_ALTERA_BELOW_TUNNEL_STAGE2A\\geometry.bin",
+      "sha256": "5894b50a8a0b0f2a76c380a071954da2bdc56c7bfa74da912bc1a0df267ac9b4",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/5894b50a8a0b0f2a76c380a071954da2bdc56c7bfa74da912bc1a0df267ac9b4",
+      "bytes": 1010580,
+      "role": "world-binary"
+    },
+    {
+      "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\WI_ALTERA_BELOW_TUNNEL_STAGE2A\\scene.json",
+      "sha256": "500c73b26e5f681626c57c5ed1a96d68b5c0c5860055e36c44fba3658c7e0dcf",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/500c73b26e5f681626c57c5ed1a96d68b5c0c5860055e36c44fba3658c7e0dcf",
+      "bytes": 377538,
+      "role": "world-scene"
+    },
+    {
+      "path": "ProjectInputs/runtime-drafts\\core-user-playtest-corrections-r1417\\Below-original-ground-material-recovery-data-r1479-r1\\WI_ALTERA_BELOW_TUNNEL_STAGE4\\geometry.bin",
+      "sha256": "49a666ae153407298858ca03e4bcc15ee4c40002781a8039cd78fdcabf3aaab6",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/49a666ae153407298858ca03e4bcc15ee4c40002781a8039cd78fdcabf3aaab6",
+      "bytes": 227400,
+      "role": "world-binary"
+    },
+    {
+      "path": "ProjectInputs/runtime-drafts\\core-user-playtest-corrections-r1417\\Below-original-ground-material-recovery-data-r1479-r1\\WI_ALTERA_BELOW_TUNNEL_STAGE4\\scene.json",
+      "sha256": "c6873336e7b504b419d80ed9d071687b212ac23304083eb51a981ac623acfc20",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/c6873336e7b504b419d80ed9d071687b212ac23304083eb51a981ac623acfc20",
+      "bytes": 100513,
+      "role": "world-scene"
+    },
+    {
+      "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Altera_Village_Bank2.png",
+      "sha256": "a8f2f7ca34bf3ae202a1eead4b42bdb47c3bdc94396d572d5a0cbb2f33844d1d",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/a8f2f7ca34bf3ae202a1eead4b42bdb47c3bdc94396d572d5a0cbb2f33844d1d",
+      "bytes": 21233,
+      "role": "world-Point-texture"
+    },
+    {
+      "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Altera_Village_Road1.png",
+      "sha256": "5f25728738a96d1814d583bd508ea2767d1bd9aa7db05413532311433f3cf41f",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/5f25728738a96d1814d583bd508ea2767d1bd9aa7db05413532311433f3cf41f",
+      "bytes": 12549,
+      "role": "world-Point-texture"
+    },
+    {
+      "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Altera_Village_Top128.png",
+      "sha256": "48dc183263141d80afefff2eb2e7d037119a5852dc15e1f2140151856ef18498",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/48dc183263141d80afefff2eb2e7d037119a5852dc15e1f2140151856ef18498",
+      "bytes": 9188,
+      "role": "world-Point-texture"
+    },
+    {
+      "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Altera_Village_Weaponshop_gidung.png",
+      "sha256": "be557849bb657b862d9c4d1af926dddb017540ed6cb1217ff9b0472da223411c",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/be557849bb657b862d9c4d1af926dddb017540ed6cb1217ff9b0472da223411c",
+      "bytes": 25722,
+      "role": "world-Point-texture"
+    },
+    {
+      "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Altera_Village_Weaponshop_lightwall1.png",
+      "sha256": "27afced8e37e9ef782b59a00c3601efe07c7c5ee58f7657ead31d0a828ef33df",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/27afced8e37e9ef782b59a00c3601efe07c7c5ee58f7657ead31d0a828ef33df",
+      "bytes": 25018,
+      "role": "world-Point-texture"
+    },
+    {
+      "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Altera_Village_acc_wall3.png",
+      "sha256": "8a288e48d9b715f2174b3310c2631fdc6fe11ef2cd10f56b434a0a3b2d1219fa",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/8a288e48d9b715f2174b3310c2631fdc6fe11ef2cd10f56b434a0a3b2d1219fa",
+      "bytes": 49171,
+      "role": "world-Point-texture"
+    },
+    {
+      "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Altera_Village_bigsangin_wall2.png",
+      "sha256": "9d3066e5037967e0c6898b6a0e526cfe1eebe60ffe31364749aee31eb18d9165",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/9d3066e5037967e0c6898b6a0e526cfe1eebe60ffe31364749aee31eb18d9165",
+      "bytes": 50468,
+      "role": "world-Point-texture"
+    },
+    {
+      "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Base_Pillar01_ABT.png",
+      "sha256": "ebc9b116f5b45f49b9bd7865cb43dd570e12be9d66d673073b316a3bb7bb65ce",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/ebc9b116f5b45f49b9bd7865cb43dd570e12be9d66d673073b316a3bb7bb65ce",
+      "bytes": 39703,
+      "role": "world-Point-texture"
+    },
+    {
+      "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Base_Pillar02_ABT.png",
+      "sha256": "6bdea4b1b41614a2718b00e40b942ee8e43fa3f69f72bb7fd7ea6197b2e1e039",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/6bdea4b1b41614a2718b00e40b942ee8e43fa3f69f72bb7fd7ea6197b2e1e039",
+      "bytes": 25167,
+      "role": "world-Point-texture"
+    },
+    {
+      "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Base_Pillar03_ABT.png",
+      "sha256": "ffb9b92f69a9b43c76bc94e4afc7e5d4aba2dc73a901da84f3508d04c47f0b3c",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/ffb9b92f69a9b43c76bc94e4afc7e5d4aba2dc73a901da84f3508d04c47f0b3c",
+      "bytes": 33568,
+      "role": "world-Point-texture"
+    },
+    {
+      "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Base_Pillar04_ABT.png",
+      "sha256": "ca878df1632d35329bb83a5198c1e76543db89aae7b488078e5b7b6fbc7bebac",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/ca878df1632d35329bb83a5198c1e76543db89aae7b488078e5b7b6fbc7bebac",
+      "bytes": 30298,
+      "role": "world-Point-texture"
+    },
+    {
+      "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Besma_besma_mine_LINE.png",
+      "sha256": "93b919785eed24f92da2a912e35f435a99509d03859ad85f079e9c66c22e86bd",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/93b919785eed24f92da2a912e35f435a99509d03859ad85f079e9c66c22e86bd",
+      "bytes": 2028,
+      "role": "world-Point-texture"
+    },
+    {
+      "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Besma_besma_mine_bottom3_ABT.png",
+      "sha256": "f9277b31efeb035bf335008848f20ad17875cd9192a2e718f88ee9782db5fc35",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/f9277b31efeb035bf335008848f20ad17875cd9192a2e718f88ee9782db5fc35",
+      "bytes": 7173,
+      "role": "world-Point-texture"
+    },
+    {
+      "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Besma_besma_mine_column2.png",
+      "sha256": "5f130140f76133941c53cea7fba2322e6b7a24f6e82d689ddef1e10889c22626",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/5f130140f76133941c53cea7fba2322e6b7a24f6e82d689ddef1e10889c22626",
+      "bytes": 23775,
+      "role": "world-Point-texture"
+    },
+    {
+      "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Besma_besma_mine_column4_ABT.png",
+      "sha256": "daa67392ceed2b8528fea702cb7083edfaf9b4ca9e2e735e16bfff861ec4b7de",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/daa67392ceed2b8528fea702cb7083edfaf9b4ca9e2e735e16bfff861ec4b7de",
+      "bytes": 5787,
+      "role": "world-Point-texture"
+    },
+    {
+      "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Besma_besma_mine_columnlight1.png",
+      "sha256": "cc03cf01132ecd4db6a33a173f1f44d7d8c9bbdc7e79494539d4eef81d4435b2",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/cc03cf01132ecd4db6a33a173f1f44d7d8c9bbdc7e79494539d4eef81d4435b2",
+      "bytes": 114119,
+      "role": "world-Point-texture"
+    },
+    {
+      "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Besma_besma_mine_lamp2.png",
+      "sha256": "091e33cd5754ad6b88151b8636b01c0850a1952d55b147021bb75b4c36e11d67",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/091e33cd5754ad6b88151b8636b01c0850a1952d55b147021bb75b4c36e11d67",
+      "bytes": 3463,
+      "role": "world-Point-texture"
+    },
+    {
+      "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Bottom_Cylinder01_ABT.png",
+      "sha256": "2f50166f62b95b69ef094f3cbb0e754fec96238ec6f932c5455a89fb11c04a29",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/2f50166f62b95b69ef094f3cbb0e754fec96238ec6f932c5455a89fb11c04a29",
+      "bytes": 37324,
+      "role": "world-Point-texture"
+    },
+    {
+      "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Field_Altera_Ruin_Of_Elf_of_Road3.png",
+      "sha256": "fc96658455d1efb3d712e4caa9e7ccf610974cf0831ea0e836340ee64c38508b",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/fc96658455d1efb3d712e4caa9e7ccf610974cf0831ea0e836340ee64c38508b",
+      "bytes": 9270,
+      "role": "world-Point-texture"
+    },
+    {
+      "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Field_Altera_Ruin_Of_Elf_of_Road5.png",
+      "sha256": "11caa30d04533a43fb0ab968d5c32af45dd5242a523f1ca4e742d5fd75495f85",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/11caa30d04533a43fb0ab968d5c32af45dd5242a523f1ca4e742d5fd75495f85",
+      "bytes": 7943,
+      "role": "world-Point-texture"
+    },
+    {
+      "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Field_Altera_mine_bottom1A_ABT.png",
+      "sha256": "e4739d19855c70f97e1174af1b14828fff2bfae2cd0c2eeb848e1846c59cc7dd",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/e4739d19855c70f97e1174af1b14828fff2bfae2cd0c2eeb848e1846c59cc7dd",
+      "bytes": 24285,
+      "role": "world-Point-texture"
+    },
+    {
+      "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Field_Altera_mine_bottom1B_ABT.png",
+      "sha256": "ce19b2a350980d4a0630bf5cea4084b8c4ecd260241629894515897f3270f6de",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/ce19b2a350980d4a0630bf5cea4084b8c4ecd260241629894515897f3270f6de",
+      "bytes": 16264,
+      "role": "world-Point-texture"
+    },
+    {
+      "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Field_Altera_mine_bottom1B_ABT_A.png",
+      "sha256": "1ccc4412b651d4a4c773da9d00d2047ac18deac9e2415b914f476592c4ca306b",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/1ccc4412b651d4a4c773da9d00d2047ac18deac9e2415b914f476592c4ca306b",
+      "bytes": 29826,
+      "role": "world-Point-texture"
+    },
+    {
+      "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Field_Altera_mine_bottom1_ABT.png",
+      "sha256": "a817c329228d47d38c355bcbefa572431e0171984aa2dd52ec96ecc1e290a975",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/a817c329228d47d38c355bcbefa572431e0171984aa2dd52ec96ecc1e290a975",
+      "bytes": 25246,
+      "role": "world-Point-texture"
+    },
+    {
+      "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Field_Altera_mine_bottom2B_ABT.png",
+      "sha256": "2b5d7da3bc0c9d121668e01a9bc75430afd24e4b21a5df9568cd757ee935f6b3",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/2b5d7da3bc0c9d121668e01a9bc75430afd24e4b21a5df9568cd757ee935f6b3",
+      "bytes": 14431,
+      "role": "world-Point-texture"
+    },
+    {
+      "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Field_Altera_mine_bottom2C_ABT.png",
+      "sha256": "e69339e0329d91e8b73d9c1c95c982cb052a24f4efcd66c7b360603dac770f86",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/e69339e0329d91e8b73d9c1c95c982cb052a24f4efcd66c7b360603dac770f86",
+      "bytes": 37785,
+      "role": "world-Point-texture"
+    },
+    {
+      "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Field_Altera_mine_bottom2_ABT.png",
+      "sha256": "c6363d50f12ac2f410cb7b096056ee92a96f23cb2421cfbe603b37a9aa1dbd34",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/c6363d50f12ac2f410cb7b096056ee92a96f23cb2421cfbe603b37a9aa1dbd34",
+      "bytes": 27435,
+      "role": "world-Point-texture"
+    },
+    {
+      "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Field_Altera_mine_bottom3A_ABT.png",
+      "sha256": "8d551c3f3e85949f172b6fdadb67ae3085788b86a847f7024f2f2a303f64a987",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/8d551c3f3e85949f172b6fdadb67ae3085788b86a847f7024f2f2a303f64a987",
+      "bytes": 11273,
+      "role": "world-Point-texture"
+    },
+    {
+      "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Field_Altera_mine_bottom3B_ABT.png",
+      "sha256": "001d52d2848466e4f2bc20497a420e46824212d26e13c719f78dc19424c2f416",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/001d52d2848466e4f2bc20497a420e46824212d26e13c719f78dc19424c2f416",
+      "bytes": 15419,
+      "role": "world-Point-texture"
+    },
+    {
+      "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Field_Altera_mine_bottom3_ABT.png",
+      "sha256": "982b03b05c320bee5f2351e3baf013369b32346ebfab7be737ca880fb7ca9cbf",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/982b03b05c320bee5f2351e3baf013369b32346ebfab7be737ca880fb7ca9cbf",
+      "bytes": 21383,
+      "role": "world-Point-texture"
+    },
+    {
+      "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Field_Altera_mine_footing.png",
+      "sha256": "5d84844fae2408a9ea01860244bd7da0a69ec96fde10984c240fc7a6765e2d5d",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/5d84844fae2408a9ea01860244bd7da0a69ec96fde10984c240fc7a6765e2d5d",
+      "bytes": 27070,
+      "role": "world-Point-texture"
+    },
+    {
+      "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Flare2.png",
+      "sha256": "9400956c9be24e75f297cb6d9d6547e80de43752edc818ea560dc255ccaae293",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/9400956c9be24e75f297cb6d9d6547e80de43752edc818ea560dc255ccaae293",
+      "bytes": 3631,
+      "role": "world-Point-texture"
+    },
+    {
+      "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Front_Pillar01.png",
+      "sha256": "b7e3f9205e7ebb246c366f66ecc11ccf4e0baf3edd75a3cec3b9f3b8b4590637",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/b7e3f9205e7ebb246c366f66ecc11ccf4e0baf3edd75a3cec3b9f3b8b4590637",
+      "bytes": 21082,
+      "role": "world-Point-texture"
+    },
+    {
+      "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Front_Pillar02.png",
+      "sha256": "59144a0997607a0c2de8e1e86a9564afdcfd9c727b16751a64b793e4a07ae412",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/59144a0997607a0c2de8e1e86a9564afdcfd9c727b16751a64b793e4a07ae412",
+      "bytes": 46217,
+      "role": "world-Point-texture"
+    },
+    {
+      "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Front_Pipe01_ABT.png",
+      "sha256": "f1ab671c272567670ecab938deb14beded9b3227765d7154527436ad3d93e38d",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/f1ab671c272567670ecab938deb14beded9b3227765d7154527436ad3d93e38d",
+      "bytes": 38878,
+      "role": "world-Point-texture"
+    },
+    {
+      "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Light_Pipe01_ABT.png",
+      "sha256": "d902742b6666cdadd811caadb205fc1d8f79b8db8bdded2c528274b45741ce41",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/d902742b6666cdadd811caadb205fc1d8f79b8db8bdded2c528274b45741ce41",
+      "bytes": 41573,
+      "role": "world-Point-texture"
+    },
+    {
+      "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Long_Pipe01_ABT.png",
+      "sha256": "87ea3ac85a812abc8cbc00c7e24110697c60348f50ee2e2438a9fa279b893bad",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/87ea3ac85a812abc8cbc00c7e24110697c60348f50ee2e2438a9fa279b893bad",
+      "bytes": 38204,
+      "role": "world-Point-texture"
+    },
+    {
+      "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Small_Pipe01_ABT.png",
+      "sha256": "d2fd4ece8e9bed6048c397a85e809993e260691578b17f64d6b012af0f5b4bcc",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/d2fd4ece8e9bed6048c397a85e809993e260691578b17f64d6b012af0f5b4bcc",
+      "bytes": 6669,
+      "role": "world-Point-texture"
+    },
+    {
+      "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Upper_Pipe01_ABT.png",
+      "sha256": "9350d49d6c9c947c5911f9e926e43190f87e7ee7d5b1cf12221bfbd4699a250a",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/9350d49d6c9c947c5911f9e926e43190f87e7ee7d5b1cf12221bfbd4699a250a",
+      "bytes": 38756,
+      "role": "world-Point-texture"
+    },
+    {
+      "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Upper_Pipe02_ABT.png",
+      "sha256": "08e86ed2d0e55af964a39e435fe64b5e734e36a44d96feb7a0e9208170ddfb68",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/08e86ed2d0e55af964a39e435fe64b5e734e36a44d96feb7a0e9208170ddfb68",
+      "bytes": 33416,
+      "role": "world-Point-texture"
+    },
+    {
+      "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Web02_ABT.png",
+      "sha256": "8e859d4d98b802e2ec0420cc0df3e5402bcd0579521a8153952dd9d778f6d561",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/8e859d4d98b802e2ec0420cc0df3e5402bcd0579521a8153952dd9d778f6d561",
+      "bytes": 9450,
+      "role": "world-Point-texture"
+    },
+    {
+      "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Web03_ABT.png",
+      "sha256": "5556ae0043fdf519a85024819d27b2e5afe040d9b5823b7ba5a8d763ee171d2a",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/5556ae0043fdf519a85024819d27b2e5afe040d9b5823b7ba5a8d763ee171d2a",
+      "bytes": 60702,
+      "role": "world-Point-texture"
+    },
+    {
+      "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\besma_besma_mine_flare.png",
+      "sha256": "9400956c9be24e75f297cb6d9d6547e80de43752edc818ea560dc255ccaae293",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/9400956c9be24e75f297cb6d9d6547e80de43752edc818ea560dc255ccaae293",
+      "bytes": 3631,
+      "role": "world-Point-texture"
+    },
+    {
+      "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\besma_besma_mine_top2.png",
+      "sha256": "e111fd85a2980ae9ccec5a86e056b9adfaf78eca7746d006024f40efd3c2705b",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/e111fd85a2980ae9ccec5a86e056b9adfaf78eca7746d006024f40efd3c2705b",
+      "bytes": 20646,
+      "role": "world-Point-texture"
+    },
+    {
+      "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\field_Peita_stage0_spiderline.png",
+      "sha256": "84b4adc526a9337e6c8e0ea322893e9e44f2d0184e2d75a61c0d19d100b528d1",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/84b4adc526a9337e6c8e0ea322893e9e44f2d0184e2d75a61c0d19d100b528d1",
+      "bytes": 10634,
+      "role": "world-Point-texture"
+    },
+    {
+      "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\altera-v17\\projection\\WI_ALTERA_BELOW_TUNNEL_STAGE1.json",
+      "sha256": "13881e953e4fbe2debb967fb056753299d3e6e7aa8ea0d139768d9f19903d368",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/13881e953e4fbe2debb967fb056753299d3e6e7aa8ea0d139768d9f19903d368",
+      "bytes": 97647,
+      "role": "world-projection"
+    },
+    {
+      "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\altera-v17\\projection\\WI_ALTERA_BELOW_TUNNEL_STAGE2A.json",
+      "sha256": "49cc6412a30ed89806e100b6007b0b42aa923c3955f5dccf4dfd642eced9911d",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/49cc6412a30ed89806e100b6007b0b42aa923c3955f5dccf4dfd642eced9911d",
+      "bytes": 88558,
+      "role": "world-projection"
+    },
+    {
+      "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\altera-v17\\projection\\WI_ALTERA_BELOW_TUNNEL_STAGE4.json",
+      "sha256": "b55b8989800e73124c07d9f5be1ee84639f0c6b921737ae8696d604d0e2a68ea",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/b55b8989800e73124c07d9f5be1ee84639f0c6b921737ae8696d604d0e2a68ea",
+      "bytes": 27495,
+      "role": "world-projection"
+    },
+    {
+      "path": "ProjectInputs/runtime-drafts\\below-finite-tail-source-r294\\visual-binding-r294.json",
+      "sha256": "fbea99fa3374bf20b5f223596718b00e2fe399fa1919969e49923e2ba8a56302",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/fbea99fa3374bf20b5f223596718b00e2fe399fa1919969e49923e2ba8a56302",
+      "bytes": 6553,
+      "role": "root-effectPresentationBinding"
+    },
+    {
+      "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\below-visual-v21\\components\\effect-cannonfort-parasite-cannon-missile\\atlas-0.png",
+      "sha256": "bca0edcb2baf43b8a310437c1414f813dd29bc7dfe12f9beaca4db4a02c76a6b",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/bca0edcb2baf43b8a310437c1414f813dd29bc7dfe12f9beaca4db4a02c76a6b",
+      "bytes": 38209,
+      "role": "typed-FX-Point-texture"
+    },
+    {
+      "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\below-visual-v21\\components\\effect-cannonfort-parasite-laser-big\\atlas-0.png",
+      "sha256": "b03f7d8dc8647deff0d56529040495e5e9f99ebd9a6f392c586baefb15849742",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/b03f7d8dc8647deff0d56529040495e5e9f99ebd9a6f392c586baefb15849742",
+      "bytes": 93511,
+      "role": "typed-FX-Point-texture"
+    },
+    {
+      "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\below-visual-v21\\components\\effect-cannonfort-parasite-laser\\atlas-0.png",
+      "sha256": "b03f7d8dc8647deff0d56529040495e5e9f99ebd9a6f392c586baefb15849742",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/b03f7d8dc8647deff0d56529040495e5e9f99ebd9a6f392c586baefb15849742",
+      "bytes": 93511,
+      "role": "typed-FX-Point-texture"
+    },
+    {
+      "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\below-visual-v21\\components\\effect-damageeffect-bat-sonic-attack-attack-a\\atlas-0.png",
+      "sha256": "acdf01782c6f6380cc0db28044fea6a190360164b5297dcb0fd0bcbb28f08f67",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/acdf01782c6f6380cc0db28044fea6a190360164b5297dcb0fd0bcbb28f08f67",
+      "bytes": 174661,
+      "role": "typed-FX-Point-texture"
+    },
+    {
+      "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\below-visual-v21\\components\\effect-damageeffect-cannon-mini-attack\\atlas-0.png",
+      "sha256": "d7f15056ac29ae402f6ebfa3f287b0cfc3b6883bbd8b8b6e68c7eed66bf72d8b",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/d7f15056ac29ae402f6ebfa3f287b0cfc3b6883bbd8b8b6e68c7eed66bf72d8b",
+      "bytes": 17008,
+      "role": "typed-FX-Point-texture"
+    },
+    {
+      "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\below-visual-v21\\components\\effect-mini-cannon-ball\\atlas-0.png",
+      "sha256": "d7f15056ac29ae402f6ebfa3f287b0cfc3b6883bbd8b8b6e68c7eed66bf72d8b",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/d7f15056ac29ae402f6ebfa3f287b0cfc3b6883bbd8b8b6e68c7eed66bf72d8b",
+      "bytes": 17008,
+      "role": "typed-FX-Point-texture"
+    },
+    {
+      "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\below-visual-v21\\components\\manifest.json",
+      "sha256": "2d8e450b8985b722cebd29e50ecfe4ec617bbb73efde4f14325b296b3b522ded",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/2d8e450b8985b722cebd29e50ecfe4ec617bbb73efde4f14325b296b3b522ded",
+      "bytes": 265082,
+      "role": "typed-FX-meshManifest"
+    },
+    {
+      "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\below-visual-v21\\components\\particle-major-arrowringgreen\\atlas-0.png",
+      "sha256": "df994969e8a73d666517a186a486ca45b10322f4e80581d8a0f9e2f4be578643",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/df994969e8a73d666517a186a486ca45b10322f4e80581d8a0f9e2f4be578643",
+      "bytes": 102933,
+      "role": "typed-FX-Point-texture"
+    },
+    {
+      "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\below-visual-v21\\components\\particle-major-wally8thmissileboost\\atlas-0.png",
+      "sha256": "698170c773b5fa93cbdac830f0542c02370331903b912756b556a47320cf53cf",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/698170c773b5fa93cbdac830f0542c02370331903b912756b556a47320cf53cf",
+      "bytes": 31845,
+      "role": "typed-FX-Point-texture"
+    },
+    {
+      "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\below-visual-v21\\components\\projected-major-explode-impact-ring-red\\atlas-0.png",
+      "sha256": "ad533118dc39583d0b165e60fe8ab3d79f9ae3f934d714967473012833a8fec8",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/ad533118dc39583d0b165e60fe8ab3d79f9ae3f934d714967473012833a8fec8",
+      "bytes": 575256,
+      "role": "typed-FX-Point-texture"
+    },
+    {
+      "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\below-visual-v21\\textures\\Arme_Critical-ab54b7572e.png",
+      "sha256": "2f84fdb0b55dd558af8170eaef15174be6a8fbd3e70a91518656be42d2d0b0ec",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/2f84fdb0b55dd558af8170eaef15174be6a8fbd3e70a91518656be42d2d0b0ec",
+      "bytes": 10548,
+      "role": "typed-FX-Point-texture"
+    },
+    {
+      "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\below-visual-v21\\textures\\Arme_Damage_Center-78207cabb8.png",
+      "sha256": "9a048f98ac8d31d9e43a2e083f3e1bf3b843cf33800e900c8d0ff5873a2d0058",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/9a048f98ac8d31d9e43a2e083f3e1bf3b843cf33800e900c8d0ff5873a2d0058",
+      "bytes": 7816,
+      "role": "typed-FX-Point-texture"
+    },
+    {
+      "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\below-visual-v21\\textures\\Arme_Damage_Ring-38fda3a9ec.png",
+      "sha256": "0a99409c1b48172763b872f7ad1881efd8341dfb6a8772e88c7eb8ad792b4104",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/0a99409c1b48172763b872f7ad1881efd8341dfb6a8772e88c7eb8ad792b4104",
+      "bytes": 63631,
+      "role": "typed-FX-Point-texture"
+    },
+    {
+      "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\below-visual-v21\\textures\\Arme_smoke-d106bc56cc.png",
+      "sha256": "343cf5322c8448cf4a24e502fca390e1bf5017e9489b212db79115f348751706",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/343cf5322c8448cf4a24e502fca390e1bf5017e9489b212db79115f348751706",
+      "bytes": 2703,
+      "role": "typed-FX-Point-texture"
+    },
+    {
+      "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\below-visual-v21\\textures\\RingAlpha-2e1741d0f5.png",
+      "sha256": "faaddadd6783d1964a1e4c730e767f6dc3f21db537307819e2088f0d414a707b",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/faaddadd6783d1964a1e4c730e767f6dc3f21db537307819e2088f0d414a707b",
+      "bytes": 11509,
+      "role": "typed-FX-Point-texture"
+    },
+    {
+      "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\below-visual-v21\\textures\\smoke-cd0af4fdbd.png",
+      "sha256": "68dd2eb8a46116721ddc7d6206584fdf3aea87394d40a84a3f6f9456d289ecf5",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/68dd2eb8a46116721ddc7d6206584fdf3aea87394d40a84a3f6f9456d289ecf5",
+      "bytes": 3003,
+      "role": "typed-FX-Point-texture"
+    },
+    {
+      "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\below-visual-v21\\textures\\star2-bd6213b438.png",
+      "sha256": "29c6a76e78a019e8dc4443e821b1b3107245a0863880f0a37329de5953cd91fc",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/29c6a76e78a019e8dc4443e821b1b3107245a0863880f0a37329de5953cd91fc",
+      "bytes": 2711,
+      "role": "typed-FX-Point-texture"
+    },
+    {
+      "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\below-visual-v21\\textures\\stone-5043309909.png",
+      "sha256": "fb526d2ce58479ef9321c578a289089fabd01528fa3cd3fc7e5cef4d53e7ba16",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/fb526d2ce58479ef9321c578a289089fabd01528fa3cd3fc7e5cef4d53e7ba16",
+      "bytes": 1479,
+      "role": "typed-FX-Point-texture"
+    },
+    {
+      "path": "ProjectInputs/runtime-drafts\\below-finite-tail-source-r294\\visual-candidate-r294.json",
+      "sha256": "6a1f1fa3246be011382aede4c5e51367f8a75403e04d0be11a9b73457cb9897b",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/6a1f1fa3246be011382aede4c5e51367f8a75403e04d0be11a9b73457cb9897b",
+      "bytes": 116338,
+      "role": "typed-FX-document"
+    },
+    {
+      "path": "ProjectInputs/tools\\runtime-drafts\\below-entry-v21\\air-recovery-normalization-r13\\normalization-policy-r1.json",
+      "sha256": "e46e0291881304cb190d95ea046e30577dff0cb95482a47004c4c38b12f7b006",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/e46e0291881304cb190d95ea046e30577dff0cb95482a47004c4c38b12f7b006",
+      "bytes": 174846,
+      "role": "root-recoveryLookupPolicy"
+    },
+    {
+      "path": "ProjectInputs/tools\\runtime-drafts\\below-entry-v21\\candidate-r3\\audio\\music023_stage.wav",
+      "sha256": "7dfc40ddd4a4dc03aa99345a228bf069a8b981ebf6e31a65136e2612fe580e7f",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/7dfc40ddd4a4dc03aa99345a228bf069a8b981ebf6e31a65136e2612fe580e7f",
+      "bytes": 32350252,
+      "role": "original-decoded-BGM-PCM16"
+    },
+    {
+      "path": "ProjectInputs/tools\\runtime-drafts\\below-entry-v21\\candidate-r3\\audio\\npc-armadillo_attack.wav",
+      "sha256": "b3d796e1930ebc97a6bf82f4164cda076676e07c3e8be2e10605d737d757b1b4",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/b3d796e1930ebc97a6bf82f4164cda076676e07c3e8be2e10605d737d757b1b4",
+      "bytes": 20926,
+      "role": "original-decoded-NPC-PCM16"
+    },
+    {
+      "path": "ProjectInputs/tools\\runtime-drafts\\below-entry-v21\\candidate-r3\\audio\\npc-armadillo_voice2.wav",
+      "sha256": "2cf2bdda03cb278cbfb45d796b53421b39b2a89852816337bac61bf1c6a81a59",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/2cf2bdda03cb278cbfb45d796b53421b39b2a89852816337bac61bf1c6a81a59",
+      "bytes": 21442,
+      "role": "original-decoded-NPC-PCM16"
+    },
+    {
+      "path": "ProjectInputs/tools\\runtime-drafts\\below-entry-v21\\candidate-r3\\audio\\npc-armadillo_walk.wav",
+      "sha256": "555a30f923b03b908e4e16e8f0d83f8da8a865b9c43e7c1056685005bb75fb0d",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/555a30f923b03b908e4e16e8f0d83f8da8a865b9c43e7c1056685005bb75fb0d",
+      "bytes": 22084,
+      "role": "original-decoded-NPC-PCM16"
+    },
+    {
+      "path": "ProjectInputs/tools\\runtime-drafts\\below-entry-v21\\candidate-r3\\audio\\npc-batbig_cry.wav",
+      "sha256": "7b1f91cef372bded9a2f677a69c43c4be6ef05a170dbe6715b477811ff80b4df",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/7b1f91cef372bded9a2f677a69c43c4be6ef05a170dbe6715b477811ff80b4df",
+      "bytes": 101924,
+      "role": "original-decoded-NPC-PCM16"
+    },
+    {
+      "path": "ProjectInputs/tools\\runtime-drafts\\below-entry-v21\\candidate-r3\\audio\\npc-batbig_downland.wav",
+      "sha256": "7bc1aecf8a2eb4c3df7f13fdacb76227a76235796ff8c83988e4ad4ddb0f0f48",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/7bc1aecf8a2eb4c3df7f13fdacb76227a76235796ff8c83988e4ad4ddb0f0f48",
+      "bytes": 45398,
+      "role": "original-decoded-NPC-PCM16"
+    },
+    {
+      "path": "ProjectInputs/tools\\runtime-drafts\\below-entry-v21\\candidate-r3\\audio\\npc-batbig_fly2.wav",
+      "sha256": "d35224de9f666cd91c4ba95a2636916ea6c7262325e9c5168d5b7e5c75ab40ea",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/d35224de9f666cd91c4ba95a2636916ea6c7262325e9c5168d5b7e5c75ab40ea",
+      "bytes": 30784,
+      "role": "original-decoded-NPC-PCM16"
+    },
+    {
+      "path": "ProjectInputs/tools\\runtime-drafts\\below-entry-v21\\candidate-r3\\audio\\npc-batbig_fly3.wav",
+      "sha256": "6d2c8be5fd492998ed5559b54538f25bdf4221e705c2145bf323e725ae16809e",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/6d2c8be5fd492998ed5559b54538f25bdf4221e705c2145bf323e725ae16809e",
+      "bytes": 29620,
+      "role": "original-decoded-NPC-PCM16"
+    },
+    {
+      "path": "ProjectInputs/tools\\runtime-drafts\\below-entry-v21\\candidate-r3\\audio\\npc-batbig_sonar.wav",
+      "sha256": "e934f10ba5c5f30f4234fa05d9627b573877e925a5ee5bcd6aebaaca610694a4",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/e934f10ba5c5f30f4234fa05d9627b573877e925a5ee5bcd6aebaaca610694a4",
+      "bytes": 56534,
+      "role": "original-decoded-NPC-PCM16"
+    },
+    {
+      "path": "ProjectInputs/tools\\runtime-drafts\\below-entry-v21\\candidate-r3\\audio\\npc-broken_wood_1.wav",
+      "sha256": "86e56c36bd32a11645eaad408987e6f626b22db451cdd920b4be84dede40be02",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/86e56c36bd32a11645eaad408987e6f626b22db451cdd920b4be84dede40be02",
+      "bytes": 113548,
+      "role": "original-decoded-NPC-PCM16"
+    },
+    {
+      "path": "ProjectInputs/tools\\runtime-drafts\\below-entry-v21\\candidate-r3\\audio\\npc-cannonfort_cacon_attack.wav",
+      "sha256": "ab9d541891843c13254c6108a42c390b2bef3fdd32aafb2df39177e403116fae",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/ab9d541891843c13254c6108a42c390b2bef3fdd32aafb2df39177e403116fae",
+      "bytes": 81512,
+      "role": "original-decoded-NPC-PCM16"
+    },
+    {
+      "path": "ProjectInputs/tools\\runtime-drafts\\below-entry-v21\\candidate-r3\\audio\\npc-cannonfort_cacon_close1.wav",
+      "sha256": "b534a2e34f7fc159a336923381d371f9e6b15bbe4b1af8eb02c520014b2e946d",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/b534a2e34f7fc159a336923381d371f9e6b15bbe4b1af8eb02c520014b2e946d",
+      "bytes": 22762,
+      "role": "original-decoded-NPC-PCM16"
+    },
+    {
+      "path": "ProjectInputs/tools\\runtime-drafts\\below-entry-v21\\candidate-r3\\audio\\npc-cannonfort_cacon_close2.wav",
+      "sha256": "3ba3d2f7ca3d5f95ad04f4882bf1afd56ee9342a264382aa93e70d9e9664f6d8",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/3ba3d2f7ca3d5f95ad04f4882bf1afd56ee9342a264382aa93e70d9e9664f6d8",
+      "bytes": 21960,
+      "role": "original-decoded-NPC-PCM16"
+    },
+    {
+      "path": "ProjectInputs/tools\\runtime-drafts\\below-entry-v21\\candidate-r3\\audio\\npc-cannonfort_cacon_missilefly.wav",
+      "sha256": "cb8b096aad69e226260ecaf71e28bc23b89ba86dadd18fb0a27526c8e04904b6",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/cb8b096aad69e226260ecaf71e28bc23b89ba86dadd18fb0a27526c8e04904b6",
+      "bytes": 162084,
+      "role": "original-decoded-NPC-PCM16"
+    },
+    {
+      "path": "ProjectInputs/tools\\runtime-drafts\\below-entry-v21\\candidate-r3\\audio\\npc-cannonfort_cacon_open1.wav",
+      "sha256": "bd9a1c6a6fb84d8fabb786873176baddf949b561986dd796320ed1a3f0b56e37",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/bd9a1c6a6fb84d8fabb786873176baddf949b561986dd796320ed1a3f0b56e37",
+      "bytes": 20334,
+      "role": "original-decoded-NPC-PCM16"
+    },
+    {
+      "path": "ProjectInputs/tools\\runtime-drafts\\below-entry-v21\\candidate-r3\\audio\\npc-cannonfort_cacon_open2.wav",
+      "sha256": "eef22ae7ab9faccc75256bd8069a8a0e4dd586e7e85c3edcd92e8e7b816c2fbc",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/eef22ae7ab9faccc75256bd8069a8a0e4dd586e7e85c3edcd92e8e7b816c2fbc",
+      "bytes": 22762,
+      "role": "original-decoded-NPC-PCM16"
+    },
+    {
+      "path": "ProjectInputs/tools\\runtime-drafts\\below-entry-v21\\candidate-r3\\audio\\npc-cannonfort_cacon_readyattack.wav",
+      "sha256": "c2101204f365739d2cc4d1793a366f44e3d894ddaf5a6902a75d5fb9fdc0cb0c",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/c2101204f365739d2cc4d1793a366f44e3d894ddaf5a6902a75d5fb9fdc0cb0c",
+      "bytes": 66838,
+      "role": "original-decoded-NPC-PCM16"
+    },
+    {
+      "path": "ProjectInputs/tools\\runtime-drafts\\below-entry-v21\\candidate-r3\\audio\\npc-cannonfort_eye_summon.wav",
+      "sha256": "a4a3d41b5eb4f79c606e1458baff3551c12b8acc605dbc1e6a6e6fbc056ed140",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/a4a3d41b5eb4f79c606e1458baff3551c12b8acc605dbc1e6a6e6fbc056ed140",
+      "bytes": 182316,
+      "role": "original-decoded-NPC-PCM16"
+    },
+    {
+      "path": "ProjectInputs/tools\\runtime-drafts\\below-entry-v21\\candidate-r3\\audio\\npc-cannonfort_eye_waitstart1.wav",
+      "sha256": "0b7556dde4578c06f795d70d7dda40f46d27744747e5825dd17901495b5c67ca",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/0b7556dde4578c06f795d70d7dda40f46d27744747e5825dd17901495b5c67ca",
+      "bytes": 204310,
+      "role": "original-decoded-NPC-PCM16"
+    },
+    {
+      "path": "ProjectInputs/tools\\runtime-drafts\\below-entry-v21\\candidate-r3\\audio\\npc-cannonfort_eye_waitstart2.wav",
+      "sha256": "e3d093d7ef8f3ce63df0593c2eee4419ad32b413dac03d4646ccc11e285e0de2",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/e3d093d7ef8f3ce63df0593c2eee4419ad32b413dac03d4646ccc11e285e0de2",
+      "bytes": 150038,
+      "role": "original-decoded-NPC-PCM16"
+    },
+    {
+      "path": "ProjectInputs/tools\\runtime-drafts\\below-entry-v21\\candidate-r3\\audio\\npc-cannonfort_eye_waitstart3.wav",
+      "sha256": "bb0dd9ac300c02322a05915a74a9cb315c3971b1457a5971686a1170e41001f0",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/bb0dd9ac300c02322a05915a74a9cb315c3971b1457a5971686a1170e41001f0",
+      "bytes": 47006,
+      "role": "original-decoded-NPC-PCM16"
+    },
+    {
+      "path": "ProjectInputs/tools\\runtime-drafts\\below-entry-v21\\candidate-r3\\audio\\npc-cannonfort_eye_waitstart4.wav",
+      "sha256": "f59ec384ee0f741b6a81233d6c6b933e53e366f85d590b354f98a0bf8a596609",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/f59ec384ee0f741b6a81233d6c6b933e53e366f85d590b354f98a0bf8a596609",
+      "bytes": 81942,
+      "role": "original-decoded-NPC-PCM16"
+    },
+    {
+      "path": "ProjectInputs/tools\\runtime-drafts\\below-entry-v21\\candidate-r3\\audio\\npc-cannonfort_gate_waitstart1.wav",
+      "sha256": "9cd285a7818b4539bde12cff5eceacc83c196b62e8e23b93b41265579cf87a3a",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/9cd285a7818b4539bde12cff5eceacc83c196b62e8e23b93b41265579cf87a3a",
+      "bytes": 17050,
+      "role": "original-decoded-NPC-PCM16"
+    },
+    {
+      "path": "ProjectInputs/tools\\runtime-drafts\\below-entry-v21\\candidate-r3\\audio\\npc-cannonfort_gate_waitstart2.wav",
+      "sha256": "9c9d59d66500f80ef1e46f19946d6f826bea7812da03fdb4d83a13d7c6bb338f",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/9c9d59d66500f80ef1e46f19946d6f826bea7812da03fdb4d83a13d7c6bb338f",
+      "bytes": 34020,
+      "role": "original-decoded-NPC-PCM16"
+    },
+    {
+      "path": "ProjectInputs/tools\\runtime-drafts\\below-entry-v21\\candidate-r3\\audio\\npc-cannonfort_gate_waitstart3.wav",
+      "sha256": "b96d3f4362c62e9afb714dd706a3620191c6b3cfe8311ad67168dd64400b8f80",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/b96d3f4362c62e9afb714dd706a3620191c6b3cfe8311ad67168dd64400b8f80",
+      "bytes": 28794,
+      "role": "original-decoded-NPC-PCM16"
+    },
+    {
+      "path": "ProjectInputs/tools\\runtime-drafts\\below-entry-v21\\candidate-r3\\audio\\npc-cannonfort_gate_waitstart4.wav",
+      "sha256": "70585d1f1bf60c9fd53a8c157577f863f8cff6697a673204f9c0534e1dd8eb54",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/70585d1f1bf60c9fd53a8c157577f863f8cff6697a673204f9c0534e1dd8eb54",
+      "bytes": 16508,
+      "role": "original-decoded-NPC-PCM16"
+    },
+    {
+      "path": "ProjectInputs/tools\\runtime-drafts\\below-entry-v21\\candidate-r3\\audio\\npc-cannonfort_laser.wav",
+      "sha256": "5c0181964446d9ffdc23a439ff3c009c17d7d18913f8c7a2f0a0a7da78c912c2",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/5c0181964446d9ffdc23a439ff3c009c17d7d18913f8c7a2f0a0a7da78c912c2",
+      "bytes": 128790,
+      "role": "original-decoded-NPC-PCM16"
+    },
+    {
+      "path": "ProjectInputs/tools\\runtime-drafts\\below-entry-v21\\candidate-r3\\audio\\npc-dielight.wav",
+      "sha256": "023973263c593123405d7a4925d5a3dddd9f0ffadec1ef5077ecaac19dcab91a",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/023973263c593123405d7a4925d5a3dddd9f0ffadec1ef5077ecaac19dcab91a",
+      "bytes": 350388,
+      "role": "original-decoded-NPC-PCM16"
+    },
+    {
+      "path": "ProjectInputs/tools\\runtime-drafts\\below-entry-v21\\candidate-r3\\audio\\npc-down.wav",
+      "sha256": "4c1895646e8f840edd3c6b6efe5cc0e69afaf9409118a7a09330577cc0bee8a8",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/4c1895646e8f840edd3c6b6efe5cc0e69afaf9409118a7a09330577cc0bee8a8",
+      "bytes": 20524,
+      "role": "original-decoded-NPC-PCM16"
+    },
+    {
+      "path": "ProjectInputs/tools\\runtime-drafts\\below-entry-v21\\candidate-r3\\audio\\npc-energy.wav",
+      "sha256": "d5de8df66fd39947e47a03bfabad561c2e5c13d72924a55187ffa2dfdfc4eee1",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/d5de8df66fd39947e47a03bfabad561c2e5c13d72924a55187ffa2dfdfc4eee1",
+      "bytes": 43640,
+      "role": "original-decoded-NPC-PCM16"
+    },
+    {
+      "path": "ProjectInputs/tools\\runtime-drafts\\below-entry-v21\\candidate-r3\\audio\\npc-explosion.wav",
+      "sha256": "9f691504e9d55e0408bdb8287ec969ffb7110da69c06393d0fd3c6fbac2985bb",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/9f691504e9d55e0408bdb8287ec969ffb7110da69c06393d0fd3c6fbac2985bb",
+      "bytes": 161836,
+      "role": "original-decoded-NPC-PCM16"
+    },
+    {
+      "path": "ProjectInputs/tools\\runtime-drafts\\below-entry-v21\\candidate-r3\\audio\\npc-minecountdown.wav",
+      "sha256": "3c2e11bc8caee803ab1429b4bce61d831e140ee5a5e51f46bfb7924919db7d64",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/3c2e11bc8caee803ab1429b4bce61d831e140ee5a5e51f46bfb7924919db7d64",
+      "bytes": 2278,
+      "role": "original-decoded-NPC-PCM16"
+    },
+    {
+      "path": "ProjectInputs/tools\\runtime-drafts\\below-entry-v21\\candidate-r3\\audio\\npc-minicannon_attackfire.wav",
+      "sha256": "20eaf2a0d687e18b17f2dcf56a2a2891faf441523c9edd5d76250a87d269a65d",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/20eaf2a0d687e18b17f2dcf56a2a2891faf441523c9edd5d76250a87d269a65d",
+      "bytes": 124182,
+      "role": "original-decoded-NPC-PCM16"
+    },
+    {
+      "path": "ProjectInputs/tools\\runtime-drafts\\below-entry-v21\\candidate-r3\\audio\\npc-minicannon_attackmoving.wav",
+      "sha256": "dde94d651b1125a4585cde0f9e6a98cedef7408e80b8f9b87186ac5939eb9f8a",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/dde94d651b1125a4585cde0f9e6a98cedef7408e80b8f9b87186ac5939eb9f8a",
+      "bytes": 54106,
+      "role": "original-decoded-NPC-PCM16"
+    },
+    {
+      "path": "ProjectInputs/tools\\runtime-drafts\\below-entry-v21\\candidate-r3\\audio\\npc-minicannon_attacksmoke.wav",
+      "sha256": "37c5a3f2b2ec5f3fade9944571d69f89814d4ca4dcf979a4274ca188e6042db0",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/37c5a3f2b2ec5f3fade9944571d69f89814d4ca4dcf979a4274ca188e6042db0",
+      "bytes": 55638,
+      "role": "original-decoded-NPC-PCM16"
+    },
+    {
+      "path": "ProjectInputs/tools\\runtime-drafts\\below-entry-v21\\candidate-r3\\audio\\npc-minicannon_waitstart1.wav",
+      "sha256": "ec094553bafdc38da840a45b6001a9f1797f18156858763f7c722367d39e013a",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/ec094553bafdc38da840a45b6001a9f1797f18156858763f7c722367d39e013a",
+      "bytes": 30614,
+      "role": "original-decoded-NPC-PCM16"
+    },
+    {
+      "path": "ProjectInputs/tools\\runtime-drafts\\below-entry-v21\\candidate-r3\\audio\\npc-minicannon_waitstart2.wav",
+      "sha256": "d4bae130f2936983c5991dcc1c6e505a459236a70cee695486d6fefb3686e529",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/d4bae130f2936983c5991dcc1c6e505a459236a70cee695486d6fefb3686e529",
+      "bytes": 45718,
+      "role": "original-decoded-NPC-PCM16"
+    },
+    {
+      "path": "ProjectInputs/tools\\runtime-drafts\\below-entry-v21\\candidate-r3\\audio\\npc-minicannon_waitstart3.wav",
+      "sha256": "1094e0068c328feb6f8924aafcbb2a39ff1d3ce69b395cc13ceb0941a145f2c6",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/1094e0068c328feb6f8924aafcbb2a39ff1d3ce69b395cc13ceb0941a145f2c6",
+      "bytes": 33302,
+      "role": "original-decoded-NPC-PCM16"
+    },
+    {
+      "path": "ProjectInputs/tools\\runtime-drafts\\below-entry-v21\\candidate-r3\\audio\\npc-minicannonball_shot.wav",
+      "sha256": "05356cfadb91e8225d64cecd798edfcd28f67dac9a47108d20a32f5e2b2544ff",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/05356cfadb91e8225d64cecd798edfcd28f67dac9a47108d20a32f5e2b2544ff",
+      "bytes": 68118,
+      "role": "original-decoded-NPC-PCM16"
+    },
+    {
+      "path": "ProjectInputs/tools\\runtime-drafts\\below-entry-v21\\candidate-r3\\audio\\npc-nasod_engine_big.wav",
+      "sha256": "5df6fdfdb5735a76ba6225dd5e9022e4f966372106ad96fc8d4eeed46338e5ad",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/5df6fdfdb5735a76ba6225dd5e9022e4f966372106ad96fc8d4eeed46338e5ad",
+      "bytes": 67452,
+      "role": "original-decoded-NPC-PCM16"
+    },
+    {
+      "path": "ProjectInputs/tools\\runtime-drafts\\below-entry-v21\\candidate-r3\\audio\\npc-nasod_engine_small.wav",
+      "sha256": "e612a59d5f414bcccca69e47cfa12f7acbd1be057594f7f141b5984e48e3a220",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/e612a59d5f414bcccca69e47cfa12f7acbd1be057594f7f141b5984e48e3a220",
+      "bytes": 62464,
+      "role": "original-decoded-NPC-PCM16"
+    },
+    {
+      "path": "ProjectInputs/tools\\runtime-drafts\\below-entry-v21\\candidate-r3\\audio\\npc-nasod_miner_fat_attack.wav",
+      "sha256": "ead1504247da35d50d35396dc9f4713df6bb9be7038ff309d012f6178427b123",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/ead1504247da35d50d35396dc9f4713df6bb9be7038ff309d012f6178427b123",
+      "bytes": 22042,
+      "role": "original-decoded-NPC-PCM16"
+    },
+    {
+      "path": "ProjectInputs/tools\\runtime-drafts\\below-entry-v21\\candidate-r3\\audio\\npc-nasod_miner_fat_attack2.wav",
+      "sha256": "471176ad109c8b5c8d4be53f9147a69c9c60c0c7e0afda7e85e22c1243b51c03",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/471176ad109c8b5c8d4be53f9147a69c9c60c0c7e0afda7e85e22c1243b51c03",
+      "bytes": 14504,
+      "role": "original-decoded-NPC-PCM16"
+    },
+    {
+      "path": "ProjectInputs/tools\\runtime-drafts\\below-entry-v21\\candidate-r3\\audio\\npc-nasod_miner_fat_comboc.wav",
+      "sha256": "851f9b23eeacd8fd05bccb2381dabe3c26325d894d16d2a0cd8851a3964d81eb",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/851f9b23eeacd8fd05bccb2381dabe3c26325d894d16d2a0cd8851a3964d81eb",
+      "bytes": 35734,
+      "role": "original-decoded-NPC-PCM16"
+    },
+    {
+      "path": "ProjectInputs/tools\\runtime-drafts\\below-entry-v21\\candidate-r3\\audio\\npc-nasod_miner_fat_damagestandupback1.wav",
+      "sha256": "3e742d358bcfafbc158d0fd708c85b571d5b5ed635e3d642c2c8d4c58149f3ff",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/3e742d358bcfafbc158d0fd708c85b571d5b5ed635e3d642c2c8d4c58149f3ff",
+      "bytes": 72966,
+      "role": "original-decoded-NPC-PCM16"
+    },
+    {
+      "path": "ProjectInputs/tools\\runtime-drafts\\below-entry-v21\\candidate-r3\\audio\\npc-nasod_miner_fat_damagestandupback2.wav",
+      "sha256": "ccc031f9e5da9211e721e92f847d64679cd4bdc7337b0acd23bfdee2d1628d85",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/ccc031f9e5da9211e721e92f847d64679cd4bdc7337b0acd23bfdee2d1628d85",
+      "bytes": 27158,
+      "role": "original-decoded-NPC-PCM16"
+    },
+    {
+      "path": "ProjectInputs/tools\\runtime-drafts\\below-entry-v21\\candidate-r3\\audio\\npc-nasod_miner_fat_damagestandupfront.wav",
+      "sha256": "4f64cec759951b23626ad23eb14dc1ee63642328947b39a862923f87e1d4530c",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/4f64cec759951b23626ad23eb14dc1ee63642328947b39a862923f87e1d4530c",
+      "bytes": 41750,
+      "role": "original-decoded-NPC-PCM16"
+    },
+    {
+      "path": "ProjectInputs/tools\\runtime-drafts\\below-entry-v21\\candidate-r3\\audio\\npc-nasod_miner_fat_groundhit2.wav",
+      "sha256": "2aeac1e4628472e11a171f2aae42b0105164427898c24ca45bfc33e88cfbb5c9",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/2aeac1e4628472e11a171f2aae42b0105164427898c24ca45bfc33e88cfbb5c9",
+      "bytes": 34628,
+      "role": "original-decoded-NPC-PCM16"
+    },
+    {
+      "path": "ProjectInputs/tools\\runtime-drafts\\below-entry-v21\\candidate-r3\\audio\\npc-nasod_miner_fat_walk.wav",
+      "sha256": "8aae10eabb7218e6ba0e73a1743cbe68be424e5682218bdbb290deb9f46eca81",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/8aae10eabb7218e6ba0e73a1743cbe68be424e5682218bdbb290deb9f46eca81",
+      "bytes": 26550,
+      "role": "original-decoded-NPC-PCM16"
+    },
+    {
+      "path": "ProjectInputs/tools\\runtime-drafts\\below-entry-v21\\candidate-r3\\audio\\npc-nasod_miner_thin_attack.wav",
+      "sha256": "bef1057b2cae329d8695cead6712f12931deca5d54cb9cb83d6bca933c9e1874",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/bef1057b2cae329d8695cead6712f12931deca5d54cb9cb83d6bca933c9e1874",
+      "bytes": 27502,
+      "role": "original-decoded-NPC-PCM16"
+    },
+    {
+      "path": "ProjectInputs/tools\\runtime-drafts\\below-entry-v21\\candidate-r3\\audio\\npc-nasod_miner_thin_down.wav",
+      "sha256": "1b318a223f5827f4601624c5cf30db0ca07d274ff6d60301ea64539251ede4e1",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/1b318a223f5827f4601624c5cf30db0ca07d274ff6d60301ea64539251ede4e1",
+      "bytes": 42852,
+      "role": "original-decoded-NPC-PCM16"
+    },
+    {
+      "path": "ProjectInputs/tools\\runtime-drafts\\below-entry-v21\\candidate-r3\\audio\\npc-nasod_miner_thin_fall.wav",
+      "sha256": "be46f27ef412e763de2ffd2fff3b5b5fe6dce0da67000d084d0ddf3e27c2a7b4",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/be46f27ef412e763de2ffd2fff3b5b5fe6dce0da67000d084d0ddf3e27c2a7b4",
+      "bytes": 31692,
+      "role": "original-decoded-NPC-PCM16"
+    },
+    {
+      "path": "ProjectInputs/tools\\runtime-drafts\\below-entry-v21\\candidate-r3\\audio\\npc-nasod_miner_thin_jumpland.wav",
+      "sha256": "5a5d8103b546fc21c49fdacb53c0245bd2750c30febaaba0b188eafc5d6b3201",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/5a5d8103b546fc21c49fdacb53c0245bd2750c30febaaba0b188eafc5d6b3201",
+      "bytes": 31692,
+      "role": "original-decoded-NPC-PCM16"
+    },
+    {
+      "path": "ProjectInputs/tools\\runtime-drafts\\below-entry-v21\\candidate-r3\\audio\\npc-nasod_miner_thin_waitstart.wav",
+      "sha256": "b8cdd2039336db3340b94a21275e8b63b03e10bfcc466760abe8a2bb9d2f668e",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/b8cdd2039336db3340b94a21275e8b63b03e10bfcc466760abe8a2bb9d2f668e",
+      "bytes": 47182,
+      "role": "original-decoded-NPC-PCM16"
+    },
+    {
+      "path": "ProjectInputs/tools\\runtime-drafts\\below-entry-v21\\candidate-r3\\audio\\npc-nasod_miner_thin_walk.wav",
+      "sha256": "7c419728cb08f57dac5a4c4daaefae9a439051adebd4929b8fa4f25e1a63952d",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/7c419728cb08f57dac5a4c4daaefae9a439051adebd4929b8fa4f25e1a63952d",
+      "bytes": 13712,
+      "role": "original-decoded-NPC-PCM16"
+    },
+    {
+      "path": "ProjectInputs/tools\\runtime-drafts\\below-entry-v21\\candidate-r3\\audio\\npc-nasod_minerc_fat_down.wav",
+      "sha256": "64c4879eb7ac7835a2b1def6929f019d265ed5db81ce66f8279b59a995d144a7",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/64c4879eb7ac7835a2b1def6929f019d265ed5db81ce66f8279b59a995d144a7",
+      "bytes": 33638,
+      "role": "original-decoded-NPC-PCM16"
+    },
+    {
+      "path": "ProjectInputs/tools\\runtime-drafts\\below-entry-v21\\candidate-r3\\audio\\npc-nasod_minerc_fat_down2.wav",
+      "sha256": "f11529d073c052aeb4aebd3fcf1d44d47969f0aacac5d9dda74aa40d89c4750a",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/f11529d073c052aeb4aebd3fcf1d44d47969f0aacac5d9dda74aa40d89c4750a",
+      "bytes": 39382,
+      "role": "original-decoded-NPC-PCM16"
+    },
+    {
+      "path": "ProjectInputs/tools\\runtime-drafts\\below-entry-v21\\candidate-r3\\audio\\npc-nasod_minerc_steplanding.wav",
+      "sha256": "24f8015b65f3873b95525d4696e6e124eff90a3f913c0f2e8110887d60834c9c",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/24f8015b65f3873b95525d4696e6e124eff90a3f913c0f2e8110887d60834c9c",
+      "bytes": 29282,
+      "role": "original-decoded-NPC-PCM16"
+    },
+    {
+      "path": "ProjectInputs/tools\\runtime-drafts\\below-entry-v21\\candidate-r3\\audio\\npc-parasite_house_damage.wav",
+      "sha256": "d3a372449cc38df72a9f022fb00a021599f2500e27850fc62792dc424192e793",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/d3a372449cc38df72a9f022fb00a021599f2500e27850fc62792dc424192e793",
+      "bytes": 28786,
+      "role": "original-decoded-NPC-PCM16"
+    },
+    {
+      "path": "ProjectInputs/tools\\runtime-drafts\\below-entry-v21\\candidate-r3\\audio\\npc-parasite_house_death.wav",
+      "sha256": "6a9ae8095526a43885b537bdd91e0d7beacd6d16b0aec8dc959d97216401eaa4",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/6a9ae8095526a43885b537bdd91e0d7beacd6d16b0aec8dc959d97216401eaa4",
+      "bytes": 94486,
+      "role": "original-decoded-NPC-PCM16"
+    },
+    {
+      "path": "ProjectInputs/tools\\runtime-drafts\\below-entry-v21\\candidate-r3\\audio\\npc-parasite_house_summon.wav",
+      "sha256": "a4a3d41b5eb4f79c606e1458baff3551c12b8acc605dbc1e6a6e6fbc056ed140",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/a4a3d41b5eb4f79c606e1458baff3551c12b8acc605dbc1e6a6e6fbc056ed140",
+      "bytes": 182316,
+      "role": "original-decoded-NPC-PCM16"
+    },
+    {
+      "path": "ProjectInputs/tools\\runtime-drafts\\below-entry-v21\\candidate-r3\\audio\\npc-parasite_house_waitstart1.wav",
+      "sha256": "5dbffa3fcc721015b191c81693f78844a2fa431cbb4bd51db19cb0c0120c2610",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/5dbffa3fcc721015b191c81693f78844a2fa431cbb4bd51db19cb0c0120c2610",
+      "bytes": 58902,
+      "role": "original-decoded-NPC-PCM16"
+    },
+    {
+      "path": "ProjectInputs/tools\\runtime-drafts\\below-entry-v21\\candidate-r3\\audio\\npc-parasite_house_waitstart2.wav",
+      "sha256": "4a1f0ad348383af0de115b0f4fc9dfbce3c04c37cf1187c1134081b99c48f2e0",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/4a1f0ad348383af0de115b0f4fc9dfbce3c04c37cf1187c1134081b99c48f2e0",
+      "bytes": 45622,
+      "role": "original-decoded-NPC-PCM16"
+    },
+    {
+      "path": "ProjectInputs/tools\\runtime-drafts\\below-entry-v21\\candidate-r3\\audio\\npc-steam_fire.wav",
+      "sha256": "c56a88b98a3a1f9ddaedcb5ec929364606122533609598c838c0d7d53fcc1d1b",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/c56a88b98a3a1f9ddaedcb5ec929364606122533609598c838c0d7d53fcc1d1b",
+      "bytes": 338598,
+      "role": "original-decoded-NPC-PCM16"
+    },
+    {
+      "path": "ProjectInputs/tools\\runtime-drafts\\below-entry-v21\\candidate-r3\\audio\\npc-steam_ready.wav",
+      "sha256": "77119e7404d6f756d9a41660e368246b4ac9678546cf0933c49bfd60d1354ece",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/77119e7404d6f756d9a41660e368246b4ac9678546cf0933c49bfd60d1354ece",
+      "bytes": 163992,
+      "role": "original-decoded-NPC-PCM16"
+    },
+    {
+      "path": "ProjectInputs/tools\\runtime-drafts\\below-entry-v21\\candidate-r3\\audio\\npc-steam_shotdown.wav",
+      "sha256": "778ac92bd94041595e4891058d1118674ab11bd0129e5df670760abd3dec5972",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/778ac92bd94041595e4891058d1118674ab11bd0129e5df670760abd3dec5972",
+      "bytes": 233864,
+      "role": "original-decoded-NPC-PCM16"
+    },
+    {
+      "path": "ProjectInputs/tools\\runtime-drafts\\below-entry-v21\\candidate-r3\\audio\\npc-steamtrap_fire.wav",
+      "sha256": "6f4dab12e5ba09d82fdebd3e46074fbf5f69f773a32c788aa0b31a167d7e4543",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/6f4dab12e5ba09d82fdebd3e46074fbf5f69f773a32c788aa0b31a167d7e4543",
+      "bytes": 305964,
+      "role": "original-decoded-NPC-PCM16"
+    },
+    {
+      "path": "ProjectInputs/tools\\runtime-drafts\\below-entry-v21\\candidate-r3\\audio\\npc-steamtrap_stop.wav",
+      "sha256": "db22c4ea46326ffc153aaec242605de338be4ff7082591207d63502dd48c1d4a",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/db22c4ea46326ffc153aaec242605de338be4ff7082591207d63502dd48c1d4a",
+      "bytes": 130860,
+      "role": "original-decoded-NPC-PCM16"
+    },
+    {
+      "path": "ProjectInputs/tools\\runtime-drafts\\below-entry-v21\\candidate-r3\\data\\effects.json",
+      "sha256": "89e0d3e4a89d5850fd546948e2b2cf08ee2350d7503044684cbd7060c1f1fa42",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/89e0d3e4a89d5850fd546948e2b2cf08ee2350d7503044684cbd7060c1f1fa42",
+      "bytes": 1106568,
+      "role": "root-effects"
+    },
+    {
+      "path": "ProjectInputs/tools\\runtime-drafts\\below-entry-v21\\candidate-r3\\data\\mechanisms-with-visibility.json",
+      "sha256": "d5cad9fe5c1b9bd1d4c3cdaede21215d072172165a283c82ce273e024db4c345",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/d5cad9fe5c1b9bd1d4c3cdaede21215d072172165a283c82ce273e024db4c345",
+      "bytes": 3886206,
+      "role": "root-mechanisms"
+    },
+    {
+      "path": "ProjectInputs/tools\\runtime-drafts\\below-entry-v21\\candidate-r3\\data\\model-activation-candidate.json",
+      "sha256": "2eefc3ab819eb8042740134f101c65f091bad8e00528c86ba081bca5f8d0b39c",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/2eefc3ab819eb8042740134f101c65f091bad8e00528c86ba081bca5f8d0b39c",
+      "bytes": 233554,
+      "role": "root-model;source-preservation-activationModel"
+    },
+    {
+      "path": "ProjectInputs/tools\\runtime-drafts\\below-entry-v21\\candidate-r3\\data\\rules.json",
+      "sha256": "479a89b87a2e69732532ce978e3802d0047b434f2efd17785ebdc1c093233dcb",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/479a89b87a2e69732532ce978e3802d0047b434f2efd17785ebdc1c093233dcb",
+      "bytes": 11452169,
+      "role": "root-rules"
+    },
+    {
+      "path": "ProjectInputs/tools\\runtime-drafts\\below-entry-v21\\candidate-r3\\data\\sounds.json",
+      "sha256": "76e6fac06dbb05739aebd8328c06f208e67bf48083e6d34e6cc33050ce3d9110",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/76e6fac06dbb05739aebd8328c06f208e67bf48083e6d34e6cc33050ce3d9110",
+      "bytes": 344921,
+      "role": "root-sounds"
+    },
+    {
+      "path": "ProjectInputs/tools\\runtime-drafts\\below-entry-v21\\candidate-r3\\sound-map.json",
+      "sha256": "87d09506abbdf09958e054551ae2c5843a5aa8b1caaa21128503f711f1d63ba6",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/87d09506abbdf09958e054551ae2c5843a5aa8b1caaa21128503f711f1d63ba6",
+      "bytes": 59767,
+      "role": "root-soundMap"
+    },
+    {
+      "path": "ProjectInputs/tools\\runtime-drafts\\below-entry-v21\\reaction-display-r8\\policy-r1.json",
+      "sha256": "8b1ed2ec15bd323eea6affb63e46ab4f71ab938b9b26176949b552cdff02af7a",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/8b1ed2ec15bd323eea6affb63e46ab4f71ab938b9b26176949b552cdff02af7a",
+      "bytes": 137072,
+      "role": "root-unboundPhysicalReactionPolicy"
+    },
+    {
+      "path": "ProjectInputs/runtime-drafts\\core-user-playtest-corrections-r1417\\Below-original-ground-material-recovery-data-r1479-r1\\textures\\Besma_besma_mine_bottom4.png",
+      "sha256": "d6e978d555a04d14ded15521b0f9f73792d485438a07edfd0aba9e89165398bd",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/d6e978d555a04d14ded15521b0f9f73792d485438a07edfd0aba9e89165398bd",
+      "bytes": 7270,
+      "role": "world-Point-texture"
+    },
+    {
+      "path": "ProjectInputs/runtime-drafts\\core-user-playtest-corrections-r1417\\Below-original-ground-material-recovery-data-r1479-r1\\textures\\Besma_besma_mine_footing.png",
+      "sha256": "9585f1e0c94cc362ba589904c77e05da61938a394e53b6a63be62c7934b4b69b",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/9585f1e0c94cc362ba589904c77e05da61938a394e53b6a63be62c7934b4b69b",
+      "bytes": 31600,
+      "role": "world-Point-texture"
+    },
+    {
+      "path": "ProjectInputs/runtime-drafts\\core-user-playtest-corrections-r1417\\Below-original-ground-material-recovery-data-r1479-r1\\textures\\Besma_besma_mine_gate.png",
+      "sha256": "dc0fa152e88427083debe5967e0c835041d412186dd6887af35cfbbb0a87deea",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/dc0fa152e88427083debe5967e0c835041d412186dd6887af35cfbbb0a87deea",
+      "bytes": 126198,
+      "role": "world-Point-texture"
+    },
+    {
+      "path": "ProjectInputs/runtime-drafts\\core-user-playtest-corrections-r1417\\Below-original-ground-material-recovery-data-r1479-r1\\textures\\Besma_besma_mine_stone.png",
+      "sha256": "63d6c20412559940917b88b15a4eb5f284075a7283b1c12636bac9cf163131f1",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/63d6c20412559940917b88b15a4eb5f284075a7283b1c12636bac9cf163131f1",
+      "bytes": 2154,
+      "role": "world-Point-texture"
+    },
+    {
+      "path": "ProjectInputs/runtime-drafts\\core-user-playtest-corrections-r1417\\Below-original-ground-material-recovery-data-r1479-r1\\textures\\Field_Altera_mine_bottom2C_ABT_B.png",
+      "sha256": "cbb84abc889f67def7f2afa826510587d877c4d2caf21a887b576f8c94c111d6",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/cbb84abc889f67def7f2afa826510587d877c4d2caf21a887b576f8c94c111d6",
+      "bytes": 37926,
+      "role": "world-Point-texture"
+    },
+    {
+      "path": "ProjectInputs/runtime-drafts\\core-user-playtest-corrections-r1417\\Below-original-ground-material-recovery-data-r1479-r1\\textures\\Steam_Bar01_ABT.png",
+      "sha256": "f1096a98ab23e89317cd64953ee08bfc57fa7187d3b26a2107ec3571e1403f09",
+      "resource": "Pixel/dungeons/altera-below-tunnel/data/f1096a98ab23e89317cd64953ee08bfc57fa7187d3b26a2107ec3571e1403f09",
+      "bytes": 7371,
+      "role": "world-Point-texture"
+    }
+  ],
+  "groundMaterialRecoveryR1479": {
+    "sourceBundleSha256": "699b1f232a77a5d471d17b0053761621b6604f172343a1049e95c6148ff5ccd2",
+    "originalGeometryRestored": true,
+    "completeOriginalMaterials": false,
+    "remainingMissingMaterial": "Field_Altera_Ruin_Of_Elf_of_Road4.dds",
+    "temporaryDisplayMaterial": "Field_Altera_Ruin_Of_Elf_of_Road3.dds",
+    "remainingMissingFaces": 0,
+    "missingOriginalTextureFaces": 49,
+    "fallbackRenderFaces": 49,
+    "pixelArtAccepted": false
+  }
+}

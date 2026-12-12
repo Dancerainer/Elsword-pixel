@@ -54,10 +54,7 @@ namespace ElswordPixel {
         static void Need(bool ok,string reason){if(!ok)throw new InvalidOperationException("Structure Player V41 "+reason);}
         static object Field(object o,string name){var f=o.GetType().GetField(name,Fields);Need(f!=null,name);return f.GetValue(o);}
         static void Call(object o,string name,params object[] args){var m=o.GetType().GetMethod(name,Fields);Need(m!=null,name);m.Invoke(o,args);}
-#if UNITY_EDITOR
         [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)]
-#endif
-        
         static void Attach() {
             var args=Environment.GetCommandLineArgs();
             int flag=Array.IndexOf(args,Flag);if(flag<0)return;

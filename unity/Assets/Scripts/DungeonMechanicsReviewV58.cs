@@ -42,10 +42,7 @@ namespace ElswordPixel {
             UnityEditor.SceneManagement.EditorSceneManager.OpenScene(EditorBuildSettings.scenes[0].path);
             EditorApplication.EnterPlaymode();
         }
-#if UNITY_EDITOR
-        [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)]
-#endif
-        static void Attach() {
+        [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)] static void Attach() {
             string[] args=Environment.GetCommandLineArgs();int i=Array.IndexOf(args,"--mechanics-v58");
             if(i<0)return;
             var review=new GameObject("Dungeon mechanics review").AddComponent<DungeonMechanicsReviewV58>();

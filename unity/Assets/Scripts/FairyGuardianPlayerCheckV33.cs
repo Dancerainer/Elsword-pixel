@@ -40,10 +40,7 @@ namespace ElswordPixel {
   readonly HashSet<int> seenSerials=new HashSet<int>();
   DemoScene scene;GameModel game;Enemy target;FairyAuthoredPartsV33 owner;string output;
   Report report=new Report();RenderTexture observationTarget;int worldFrame=-1;bool pairRender,finished,backgroundBefore;double started;
-#if UNITY_EDITOR
-  [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)]
-#endif
-  static void Attach(){
+  [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)] static void Attach(){
    var args=Environment.GetCommandLineArgs();int flags=0,outputs=0;string path=null;
    for(int i=0;i<args.Length;i++){if(args[i]==Flag)flags++;if(args[i]==OutputFlag){outputs++;if(i+1<args.Length)path=args[++i];}}
    if(flags==0)return;
@@ -51,7 +48,7 @@ namespace ElswordPixel {
     Need(flags==1&&outputs==1&&!string.IsNullOrWhiteSpace(path),"exact explicit check and output");
     Need(!Application.isEditor&&SystemInfo.graphicsDeviceType!=UnityEngine.Rendering.GraphicsDeviceType.Null,"standalone GPU");
     string full=Path.GetFullPath(path);
-    Need(full.StartsWith(System.Environment.GetFolderPath(System.Environment.SpecialFolder.UserProfile) + @"\.codex\runtime-drafts\",StringComparison.OrdinalIgnoreCase)&&!Directory.Exists(full)&&!File.Exists(full),"fresh C runtime-drafts child");
+    Need(full.StartsWith(@"ProjectInputs/runtime-drafts\",StringComparison.OrdinalIgnoreCase)&&!Directory.Exists(full)&&!File.Exists(full),"fresh C runtime-drafts child");
     foreach(var a in args)Need(a!="--root-core-reaction-check-v32"&&a!="--root-a1-chicken-check-v32"&&a!="--root-factory-sheriff-check-v32","one driving fixture per process");
     Directory.CreateDirectory(full);new GameObject("Explicit original Fairy birth review V33").AddComponent<FairyGuardianPlayerCheckV33>().output=full;
    }catch(Exception e){Debug.LogException(e);Application.Quit(2);}

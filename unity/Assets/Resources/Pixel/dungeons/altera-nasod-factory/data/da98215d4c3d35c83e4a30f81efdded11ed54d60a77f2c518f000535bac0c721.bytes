@@ -1,0 +1,2439 @@
+{
+  "schema": "source-phase-whole-library-candidate-v21-r1",
+  "id": "nasod-guard-pixel-finite-r1264",
+  "sourceNPC": "NUI_NASOD_GUARD",
+  "sourceRulesSha256": "087c43182d0eb4afc82eff88fcd41162e42c58aede057bbf6b635f54d80ea159",
+  "fixedSourceFacing": "reference-model-yaw0-fixed-no-spawn-mirror",
+  "logicalScale": 1,
+  "expectedModelVisualScale": 1,
+  "sourceVisualSampleEpsilon": 1e-06,
+  "paintedWholeKeys": 40,
+  "sourceMotionCount": 20,
+  "sourceStateCount": 27,
+  "sourcePoseSamples": 77,
+  "automaticSpawnFacingMirror": false,
+  "sourceOriginAlreadyRegistered": true,
+  "sourceClockChanged": false,
+  "artApproved": true,
+  "sampledPhaseSequenceApproved": true,
+  "animationLibraryComplete": true,
+  "animationLibraryApproved": false,
+  "nativeEquivalent": false,
+  "runtimeAdmitted": false,
+  "artAndSampledPhaseReview": {
+    "path": "C:/Users/shiry/.codex/runtime-drafts/factory-maker-guard-finite-pixel-source-package-r1264/review/guard-finite77-external-review-scope-r1264.json",
+    "sha256": "206ac096056d28d9b519cc53ec9c76efc842dc34cf8a546b5e435df7df641288"
+  },
+  "originalSourceReferenceDiagnostic": false,
+  "sourceReferenceEvidence": {
+    "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\factory-nine-original-reference-library-r718\\banks\\NUI_NASOD_GUARD\\source-reference-evidence-r718.json",
+    "sha256": "bf8f52f89bde45ceb684442856ebb7a4ab39a63eadf88bd12cba92ccb1424227",
+    "bytes": 153174
+  },
+  "keys": [
+    {
+      "key": "ref-000",
+      "file": "whole/ref-000.png",
+      "png": {
+        "path": "C:/Users/shiry/.codex/art-drafts/factory-nasod-guard-neutral-candidate-r1244/normalized/ref-000.png",
+        "sha256": "19b7975ad0a112287fa979e58331b70ee0af9263adebe8bf98333293e7130cb8"
+      },
+      "rgbaSha256": "f5406c5b3f9a79d7b3485b500df4337d16ad324a2a29f2aae8d7cc941fd7d140",
+      "width": 59,
+      "height": 59,
+      "anchor": [
+        21.0,
+        58.11768914998578
+      ]
+    },
+    {
+      "key": "ref-001",
+      "file": "whole/ref-001.png",
+      "png": {
+        "path": "C:/Users/shiry/.codex/art-drafts/factory-nasod-guard-g2-g6-and009-candidates-r1244d/G2-repair001002003005/normalized/ref-001.png",
+        "sha256": "2b48bb7f872dc66bfda2c0992a2f881c1335f3ad5fdeb40b96b7d822553c1ec4"
+      },
+      "rgbaSha256": "b17085767f903f2973e616af873a447a96913c5e803f9cfbdc716abbba066a4d",
+      "width": 93,
+      "height": 67,
+      "anchor": [
+        52.0,
+        65.11768914998578
+      ]
+    },
+    {
+      "key": "ref-002",
+      "file": "whole/ref-002.png",
+      "png": {
+        "path": "C:/Users/shiry/.codex/art-drafts/factory-nasod-guard-g2-g6-and009-candidates-r1244d/G2-repair001002003005/normalized/ref-002.png",
+        "sha256": "0e042cc60991f3b7ad0d17c933316f672cebf94027ac2550e90f85c6389a8fef"
+      },
+      "rgbaSha256": "e12e75142cedc478bb12ac3b787282b3cda1ccfb771a6eadfd551dfb395aa222",
+      "width": 99,
+      "height": 56,
+      "anchor": [
+        23.0,
+        54.11768914998578
+      ]
+    },
+    {
+      "key": "ref-003",
+      "file": "whole/ref-003.png",
+      "png": {
+        "path": "C:/Users/shiry/.codex/art-drafts/factory-nasod-guard-g2-g6-and009-candidates-r1244d/G2-repair001002003005/normalized/ref-003.png",
+        "sha256": "04b35870ca3d3566ba913c9d230cbf015f8243937fd55d5b30ea857a2017e8e1"
+      },
+      "rgbaSha256": "453d9f5c189f4ed9028b4167c0e2fdd5b46c97475c1c1ea87ca268b67b4dc3a8",
+      "width": 89,
+      "height": 60,
+      "anchor": [
+        19.0,
+        55.11768914998578
+      ]
+    },
+    {
+      "key": "ref-004",
+      "file": "whole/ref-004.png",
+      "png": {
+        "path": "C:/Users/shiry/.codex/art-drafts/factory-nasod-guard-g2-g6-and009-candidates-r1244d/G2-attackA/normalized/ref-004.png",
+        "sha256": "c7b57284843918ec4c38392d868ad276a5f6738469406aeb17e98d99386df96f"
+      },
+      "rgbaSha256": "29bcc6463e2b184525b93b9403b6ad42458eb6df506cdff01e27a0700b845955",
+      "width": 80,
+      "height": 66,
+      "anchor": [
+        35.0,
+        62.11768914998578
+      ]
+    },
+    {
+      "key": "ref-005",
+      "file": "whole/ref-005.png",
+      "png": {
+        "path": "C:/Users/shiry/.codex/art-drafts/factory-nasod-guard-g2-g6-and009-candidates-r1244d/G2-repair001002003005/normalized/ref-005.png",
+        "sha256": "7e81bca15d9e98bb250225fee4794f943f66cbd7ccf8249f08ad5b0343556809"
+      },
+      "rgbaSha256": "0991be0825a29019191ce7f82f048c2e3a595405808d4aea937e54b940637f96",
+      "width": 90,
+      "height": 64,
+      "anchor": [
+        50.0,
+        63.11768914998578
+      ]
+    },
+    {
+      "key": "ref-006",
+      "file": "whole/ref-006.png",
+      "png": {
+        "path": "C:/Users/shiry/.codex/art-drafts/factory-nasod-guard-G1-pilot-candidate-r1244c/normalized/ref-006.png",
+        "sha256": "e448d9d35a8802727ed0c2bbbc14e27a0d27988f89b82b47603c7aeaece5d8b7"
+      },
+      "rgbaSha256": "ba06f612733dba2c36afd0dcee3b5e6a2554208a23bd465af97da21f6f72b0b3",
+      "width": 58,
+      "height": 59,
+      "anchor": [
+        21.0,
+        58.11768914998578
+      ]
+    },
+    {
+      "key": "ref-007",
+      "file": "whole/ref-007.png",
+      "png": {
+        "path": "C:/Users/shiry/.codex/art-drafts/factory-nasod-guard-G1-pilot-candidate-r1244c/normalized/ref-007.png",
+        "sha256": "d86b4d65827331d29986c82829d804a768c4e738f778cc8fb7e612a4c209de09"
+      },
+      "rgbaSha256": "dcf9716fe78e908f6b0900171cec8a44311343b56d941b9f0d1502e7f725be25",
+      "width": 62,
+      "height": 61,
+      "anchor": [
+        26.0,
+        60.11768914998578
+      ]
+    },
+    {
+      "key": "ref-008",
+      "file": "whole/ref-008.png",
+      "png": {
+        "path": "C:/Users/shiry/.codex/art-drafts/factory-nasod-guard-G1-pilot-candidate-r1244c/normalized/ref-008.png",
+        "sha256": "79bafd2cd6c84aa410f4399487a71766c24ebe514de3c361b142e83f59764a65"
+      },
+      "rgbaSha256": "3fa1ee3935490ecba358dfe2a51680995f3c0f33ecef6f8c0eaf02e31f582ed3",
+      "width": 64,
+      "height": 61,
+      "anchor": [
+        23.0,
+        60.11768914998578
+      ]
+    },
+    {
+      "key": "ref-009",
+      "file": "whole/ref-009.png",
+      "png": {
+        "path": "C:/Users/shiry/.codex/art-drafts/factory-nasod-guard-g2-g6-and009-candidates-r1244d/repair009/normalized/ref-009.png",
+        "sha256": "b28e938806bddcb573b3cd7524b2458b982906dfcd318ea5a194e52a1506fa75"
+      },
+      "rgbaSha256": "318c41595862902943dca0c45b6e18ca66361b95dc2d22e7cfde65c9b0fecd4e",
+      "width": 65,
+      "height": 65,
+      "anchor": [
+        23.0,
+        64.11768914998578
+      ]
+    },
+    {
+      "key": "ref-010",
+      "file": "whole/ref-010.png",
+      "png": {
+        "path": "C:/Users/shiry/.codex/art-drafts/factory-nasod-guard-g2-g6-and009-candidates-r1244d/G4-air-and-jump/normalized/ref-010.png",
+        "sha256": "db6d7cee06fe6e5a6639a203b11b0c2f6f3eb504aeafdbc5bfe0f0411d7d5c80"
+      },
+      "rgbaSha256": "782511468ef4c6113d2f726c2b44c6152d62ae1e4e31caa4f7ba1a9042399b6e",
+      "width": 59,
+      "height": 57,
+      "anchor": [
+        19.0,
+        57.11768914998578
+      ]
+    },
+    {
+      "key": "ref-011",
+      "file": "whole/ref-011.png",
+      "png": {
+        "path": "C:/Users/shiry/.codex/art-drafts/factory-nasod-guard-g2-g6-and009-candidates-r1244d/G4-air-and-jump/normalized/ref-011.png",
+        "sha256": "27aa8a0e7b7107f27cbb61eb1a4ff6da846d81fa903611c1e3f39898251a22fa"
+      },
+      "rgbaSha256": "44b5e9379aacea5de6a0b9aaeae552375453c30c614a194cff001883ba256392",
+      "width": 58,
+      "height": 65,
+      "anchor": [
+        20.0,
+        59.11768914998578
+      ]
+    },
+    {
+      "key": "ref-012",
+      "file": "whole/ref-012.png",
+      "png": {
+        "path": "C:/Users/shiry/.codex/art-drafts/factory-nasod-guard-g2-g6-and009-candidates-r1244d/G4-air-and-jump/normalized/ref-012.png",
+        "sha256": "68fe86866db8d6cfdde4762a5737aeed21042e41e827fb37cfd4b7748d99a0b2"
+      },
+      "rgbaSha256": "0ca66f84c19067ab81c9b2c4dfc5114154e6fd06e77f917dd85d6f1b20502363",
+      "width": 61,
+      "height": 68,
+      "anchor": [
+        36.0,
+        70.11768914998578
+      ]
+    },
+    {
+      "key": "ref-013",
+      "file": "whole/ref-013.png",
+      "png": {
+        "path": "C:/Users/shiry/.codex/art-drafts/factory-nasod-guard-g2-g6-and009-candidates-r1244d/G5-front-fall-and-land/normalized/ref-013.png",
+        "sha256": "fe75f7edb310cce45899aab4e39c31cc20818ef32b104b619f6e91d0b56cdb8d"
+      },
+      "rgbaSha256": "15cb690c87cc0388413c45e9f576c1f4515287f5a4f7117dd037f504be8ef956",
+      "width": 64,
+      "height": 59,
+      "anchor": [
+        46.0,
+        62.11768914998578
+      ]
+    },
+    {
+      "key": "ref-014",
+      "file": "whole/ref-014.png",
+      "png": {
+        "path": "C:/Users/shiry/.codex/art-drafts/factory-nasod-guard-g2-g6-and009-candidates-r1244d/G5-front-fall-and-land/normalized/ref-014.png",
+        "sha256": "103aacbf0f9f858c3a86d15260a2549946a3ca031126058aa875d88a6bca3dcd"
+      },
+      "rgbaSha256": "3bc00927ca7438911360bad2a971c0023225845533d628f428c5c04fa83877c2",
+      "width": 86,
+      "height": 41,
+      "anchor": [
+        64.0,
+        44.11768914998578
+      ]
+    },
+    {
+      "key": "ref-015",
+      "file": "whole/ref-015.png",
+      "png": {
+        "path": "C:/Users/shiry/.codex/art-drafts/factory-nasod-guard-g2-g6-and009-candidates-r1244d/G5-front-fall-and-land/normalized/ref-015.png",
+        "sha256": "7afee91bb98c6754e4175d31d8e2637c12147801acd06b0081efd0f29dc9b60f"
+      },
+      "rgbaSha256": "bd29a55d2a973f581eb59beb927d055a39914ccab70493a09effe6d4211c2eea",
+      "width": 89,
+      "height": 31,
+      "anchor": [
+        67.0,
+        32.11768914998578
+      ]
+    },
+    {
+      "key": "ref-016",
+      "file": "whole/ref-016.png",
+      "png": {
+        "path": "C:/Users/shiry/.codex/art-drafts/factory-nasod-guard-g2-g6-and009-candidates-r1244d/G4-air-and-jump/normalized/ref-016.png",
+        "sha256": "e2af1367868ae5eb006667595d1ceb9c2de9459b6a8c6ffc7e63d309a80bb873"
+      },
+      "rgbaSha256": "e7a25a67137f4044e2e21ebca6b9c5a75f5ccc57e2d588225647aa2d0c3e3ff6",
+      "width": 73,
+      "height": 62,
+      "anchor": [
+        34.0,
+        57.11768914998578
+      ]
+    },
+    {
+      "key": "ref-017",
+      "file": "whole/ref-017.png",
+      "png": {
+        "path": "C:/Users/shiry/.codex/art-drafts/factory-nasod-guard-g2-g6-and009-candidates-r1244d/G4-air-and-jump/normalized/ref-017.png",
+        "sha256": "8d59fa5312fad9bf0f2c59878e3ab4d903a46776133d5b24e2b65cef2bc55546"
+      },
+      "rgbaSha256": "142c1850c60daf18718242674534f3ad63d0b510b97142dc50fd549a4089a778",
+      "width": 65,
+      "height": 77,
+      "anchor": [
+        35.0,
+        55.11768914998578
+      ]
+    },
+    {
+      "key": "ref-018",
+      "file": "whole/ref-018.png",
+      "png": {
+        "path": "C:/Users/shiry/.codex/art-drafts/factory-nasod-guard-g2-g6-and009-candidates-r1244d/G6-back-damage-and-rise/normalized/ref-018.png",
+        "sha256": "023e219410be329f7d680a6b2399fed1e078673eb612128068c27203009c6b8c"
+      },
+      "rgbaSha256": "4f8bb05cbea051c763cd846f352af054bc22b6cf8eefe48c9d056a84494fa0f5",
+      "width": 70,
+      "height": 58,
+      "anchor": [
+        31.0,
+        56.11768914998578
+      ]
+    },
+    {
+      "key": "ref-019",
+      "file": "whole/ref-019.png",
+      "png": {
+        "path": "C:/Users/shiry/.codex/art-drafts/factory-nasod-guard-g2-g6-and009-candidates-r1244d/G6-back-damage-and-rise/normalized/ref-019.png",
+        "sha256": "9e3aa5d83817383737a3d494b82d30ea018cb6f069bd86556d41a244b37c9dda"
+      },
+      "rgbaSha256": "d36c12e91bc490b383f7b8f357883f740cd83414712f7bee4cdb15bd9fe9c35b",
+      "width": 78,
+      "height": 57,
+      "anchor": [
+        30.0,
+        56.11768914998578
+      ]
+    },
+    {
+      "key": "ref-020",
+      "file": "whole/ref-020.png",
+      "png": {
+        "path": "C:/Users/shiry/.codex/art-drafts/factory-nasod-guard-g2-g6-and009-candidates-r1244d/G6-back-damage-and-rise/normalized/ref-020.png",
+        "sha256": "adf6728b92800e74373a6e943e876a3935ac046929f243152faaac301b15a92b"
+      },
+      "rgbaSha256": "fdfe6403fded0953d2b2a09bc262a1a54ea0c75cf720363ea38255367f752bf9",
+      "width": 56,
+      "height": 60,
+      "anchor": [
+        18.0,
+        59.11768914998578
+      ]
+    },
+    {
+      "key": "ref-021",
+      "file": "whole/ref-021.png",
+      "png": {
+        "path": "C:/Users/shiry/.codex/art-drafts/factory-nasod-guard-g2-g6-and009-candidates-r1244d/G6-back-damage-and-rise/normalized/ref-021.png",
+        "sha256": "11e3e7d07252829a75a3564cfc15f27e0e566fdb587bb19b51671a2a2811cefa"
+      },
+      "rgbaSha256": "c864a696191c3be7dfb5acd8bb25acd3451172312bd333368b5de0d7abcfc880",
+      "width": 68,
+      "height": 31,
+      "anchor": [
+        20.0,
+        31.11768914998578
+      ]
+    },
+    {
+      "key": "ref-022",
+      "file": "whole/ref-022.png",
+      "png": {
+        "path": "C:/Users/shiry/.codex/art-drafts/factory-nasod-guard-g2-g6-and009-candidates-r1244d/G6-back-damage-and-rise/normalized/ref-022.png",
+        "sha256": "d85afa4027c477365806a253290ac2f16c51b71c5e2686005367794f496c7e67"
+      },
+      "rgbaSha256": "269361ef5ea1f77b855dada88daa1ca2c7e4bb06c8b8dd05262708d86c9d9611",
+      "width": 70,
+      "height": 30,
+      "anchor": [
+        19.0,
+        30.11768914998578
+      ]
+    },
+    {
+      "key": "ref-023",
+      "file": "whole/ref-023.png",
+      "png": {
+        "path": "C:/Users/shiry/.codex/art-drafts/factory-nasod-guard-g2-g6-and009-candidates-r1244d/G6-back-damage-and-rise/normalized/ref-023.png",
+        "sha256": "adda13fd7942c02d27cf569e67551b7d62efab4a8a8764bb244693be63532e5b"
+      },
+      "rgbaSha256": "316ac2890bcf5389efec148b6119c6bc85f5d0d0e120d9d49fd58f7597042e61",
+      "width": 70,
+      "height": 30,
+      "anchor": [
+        19.0,
+        30.11768914998578
+      ]
+    },
+    {
+      "key": "ref-024",
+      "file": "whole/ref-024.png",
+      "png": {
+        "path": "C:/Users/shiry/.codex/art-drafts/factory-nasod-guard-g2-g6-and009-candidates-r1244d/G6-back-damage-and-rise/normalized/ref-024.png",
+        "sha256": "bc51ea2dff5b8568bee97db495cf2f401aba774d2ca27ab7f258b696992d687b"
+      },
+      "rgbaSha256": "e417e38c9a6c4fcfda765ff86a9ca4fb154217a40119a31f9a5d7070c0048962",
+      "width": 74,
+      "height": 44,
+      "anchor": [
+        13.0,
+        43.11768914998578
+      ]
+    },
+    {
+      "key": "ref-025",
+      "file": "whole/ref-025.png",
+      "png": {
+        "path": "C:/Users/shiry/.codex/art-drafts/factory-nasod-guard-g2-g6-and009-candidates-r1244d/G6-back-damage-and-rise/normalized/ref-025.png",
+        "sha256": "a5cc8656fec734e828546d8bede7a358d3fdcfcfadfece7677ae7be7bbb47884"
+      },
+      "rgbaSha256": "595a3bd97dd9562d64e217e7530a274a0ba71e0b726a13b749a175797165412a",
+      "width": 62,
+      "height": 66,
+      "anchor": [
+        14.0,
+        58.11768914998578
+      ]
+    },
+    {
+      "key": "ref-026",
+      "file": "whole/ref-026.png",
+      "png": {
+        "path": "C:/Users/shiry/.codex/art-drafts/factory-nasod-guard-g2-g6-and009-candidates-r1244d/G5-front-fall-and-land/normalized/ref-026.png",
+        "sha256": "8a0d2b0d7009909446f1e76f9ed8afc67f22d3efed5e5c2fd359f142ef043ece"
+      },
+      "rgbaSha256": "78e7e10e945a202adb157cec3c9ad5e863fbf30be6d4804028dff5187f8e8f9f",
+      "width": 89,
+      "height": 31,
+      "anchor": [
+        67.0,
+        32.11768914998578
+      ]
+    },
+    {
+      "key": "ref-027",
+      "file": "whole/ref-027.png",
+      "png": {
+        "path": "C:/Users/shiry/.codex/art-drafts/factory-nasod-guard-g2-g6-and009-candidates-r1244d/G5-front-fall-and-land/normalized/ref-027.png",
+        "sha256": "06ad25938c4f6702c8b74ba2a97818d17a027e456d78102d6cb6cbb1cdca427f"
+      },
+      "rgbaSha256": "6f6a44d502264782f1f510e7d1ddcc46845a7a3952b861e1c21df322412c7cb1",
+      "width": 57,
+      "height": 59,
+      "anchor": [
+        40.0,
+        53.11768914998578
+      ]
+    },
+    {
+      "key": "ref-028",
+      "file": "whole/ref-028.png",
+      "png": {
+        "path": "C:/Users/shiry/.codex/art-drafts/factory-nasod-guard-g2-g6-and009-candidates-r1244d/repair028/normalized/ref-028.png",
+        "sha256": "87040de577a7ae85a7dc06c353ca22e1c1fe81843152e88ed898e27d54b89438"
+      },
+      "rgbaSha256": "7cb8b1eb703f07076eb323465de5322c7be39b442ecd8946b5b0ea5316c905af",
+      "width": 61,
+      "height": 53,
+      "anchor": [
+        13.0,
+        48.11768914998578
+      ]
+    },
+    {
+      "key": "ref-029",
+      "file": "whole/ref-029.png",
+      "png": {
+        "path": "C:/Users/shiry/.codex/art-drafts/factory-nasod-guard-g2-g6-and009-candidates-r1244d/G4-air-and-jump/normalized/ref-029.png",
+        "sha256": "5b845287fcd499cf24c961df41cb1496dfa2ca75c22aacdf1d1ed9bcb2ad6dc8"
+      },
+      "rgbaSha256": "23e78c3334be17916996589edcb2184ff8cd411ea884c0bd1cb17549478bb805",
+      "width": 70,
+      "height": 71,
+      "anchor": [
+        26.0,
+        65.11768914998578
+      ]
+    },
+    {
+      "key": "ref-030",
+      "file": "whole/ref-030.png",
+      "png": {
+        "path": "C:/Users/shiry/.codex/art-drafts/factory-nasod-guard-g2-g6-and009-candidates-r1244d/G5-front-fall-and-land/normalized/ref-030.png",
+        "sha256": "06a527f1e9c6e882e0c73d5ec14612b83fab2a2b5d2269cf5cc01ca107764b3f"
+      },
+      "rgbaSha256": "d18491f9648065b4cea8e542a609e8ae073932f599ae43bd4189d76fd5ccc37c",
+      "width": 64,
+      "height": 62,
+      "anchor": [
+        27.0,
+        59.11768914998578
+      ]
+    },
+    {
+      "key": "ref-031",
+      "file": "whole/ref-031.png",
+      "png": {
+        "path": "C:/Users/shiry/.codex/art-drafts/factory-nasod-guard-g2-g6-and009-candidates-r1244d/G5-front-fall-and-land/normalized/ref-031.png",
+        "sha256": "d868b718ab0402adcf755284af1146472dbc3f1bc4d9d416de46fa3b71725043"
+      },
+      "rgbaSha256": "3c18e831e12bddd1a61eb2405d9e2d28d9dd194f3dc50e7b12a30990c6a163b7",
+      "width": 61,
+      "height": 61,
+      "anchor": [
+        23.0,
+        59.11768914998578
+      ]
+    },
+    {
+      "key": "ref-032",
+      "file": "whole/ref-032.png",
+      "png": {
+        "path": "C:/Users/shiry/.codex/art-drafts/factory-nasod-guard-g2-g6-and009-candidates-r1244d/G4-air-and-jump/normalized/ref-032.png",
+        "sha256": "cb7d575849d45a1ca8997f7a2f0c94ac8a95342c8fd9fd1d027ebfaf443eebe7"
+      },
+      "rgbaSha256": "41db2157416f8d991bdeb42f3fc925204b215bd6d7b53c7be3df6db25c76f4be",
+      "width": 65,
+      "height": 66,
+      "anchor": [
+        27.0,
+        57.11768914998578
+      ]
+    },
+    {
+      "key": "ref-033",
+      "file": "whole/ref-033.png",
+      "png": {
+        "path": "C:/Users/shiry/.codex/art-drafts/factory-nasod-guard-g2-g6-and009-candidates-r1244d/G3-walk-habit-start/normalized/ref-033.png",
+        "sha256": "b8f17ac1368cb960107470f2ff8ade00183377a0790ea43a1a4af0592d72a182"
+      },
+      "rgbaSha256": "305cee7f46a135f88142bb78334728cc4c89feba8aa599aa4a83e180c2c51cf7",
+      "width": 52,
+      "height": 60,
+      "anchor": [
+        18.0,
+        59.11768914998578
+      ]
+    },
+    {
+      "key": "ref-034",
+      "file": "whole/ref-034.png",
+      "png": {
+        "path": "C:/Users/shiry/.codex/art-drafts/factory-nasod-guard-g2-g6-and009-candidates-r1244d/G3-walk-habit-start/normalized/ref-034.png",
+        "sha256": "b80fe267fb94ce83de404122923deba429fd8c466035f39a06a3684aab34ae85"
+      },
+      "rgbaSha256": "fe21df41248a884530a7069d0844ed617a4c389298d049cabdfc88a17e2d2b52",
+      "width": 52,
+      "height": 60,
+      "anchor": [
+        18.0,
+        59.11768914998578
+      ]
+    },
+    {
+      "key": "ref-035",
+      "file": "whole/ref-035.png",
+      "png": {
+        "path": "C:/Users/shiry/.codex/art-drafts/factory-nasod-guard-g2-g6-and009-candidates-r1244d/G3-walk-habit-start/normalized/ref-035.png",
+        "sha256": "b6f3df1046ebcea4074d320614e9f82934c2a47012b2b6c93b4bc126eebb96be"
+      },
+      "rgbaSha256": "e9fe8ac1c3f8d29877921f7df1b248ea884c10353ad03e4eeab8fd800bfef819",
+      "width": 63,
+      "height": 63,
+      "anchor": [
+        23.0,
+        61.11768914998578
+      ]
+    },
+    {
+      "key": "ref-036",
+      "file": "whole/ref-036.png",
+      "png": {
+        "path": "C:/Users/shiry/.codex/art-drafts/factory-nasod-guard-g2-g6-and009-candidates-r1244d/G3-walk-habit-start/normalized/ref-036.png",
+        "sha256": "03c71db7f240ffa0c10cda01e079c2cc377469d023a2f02c7d6acb740642179b"
+      },
+      "rgbaSha256": "a0aa599beddbb551fdf7ca431f3de089fb204b6b05f96bf9d0872956636e9045",
+      "width": 79,
+      "height": 78,
+      "anchor": [
+        35.0,
+        76.11768914998578
+      ]
+    },
+    {
+      "key": "ref-037",
+      "file": "whole/ref-037.png",
+      "png": {
+        "path": "C:/Users/shiry/.codex/art-drafts/factory-nasod-guard-g2-g6-and009-candidates-r1244d/G3-walk-habit-start/normalized/ref-037.png",
+        "sha256": "53da9f36991015f9a15aabeccebd071d7615fb3fc6eb5a96c3e9aa0b89bc55e3"
+      },
+      "rgbaSha256": "60ecf8c97c51ceb2477e7558a9e99634a3a398f01117405e232b9481d9782907",
+      "width": 61,
+      "height": 61,
+      "anchor": [
+        22.0,
+        58.11768914998578
+      ]
+    },
+    {
+      "key": "ref-038",
+      "file": "whole/ref-038.png",
+      "png": {
+        "path": "C:/Users/shiry/.codex/art-drafts/factory-nasod-guard-g2-g6-and009-candidates-r1244d/G3-walk-habit-start/normalized/ref-038.png",
+        "sha256": "198fd7f8e9b1881f99c5dfe73b21c420794bc993c94deaa3d1a930985e2f868e"
+      },
+      "rgbaSha256": "bf3d662473ad5209ce944ec2f79fdf8e6aa747f03356b2af16ec0d2dad364abb",
+      "width": 58,
+      "height": 62,
+      "anchor": [
+        21.0,
+        59.11768914998578
+      ]
+    },
+    {
+      "key": "ref-039",
+      "file": "whole/ref-039.png",
+      "png": {
+        "path": "C:/Users/shiry/.codex/art-drafts/factory-nasod-guard-g2-g6-and009-candidates-r1244d/G3-walk-habit-start/normalized/ref-039.png",
+        "sha256": "9a1e0583c7c871418d71a5b7e18290c22d1f27426ce2513cbf06baf55f5e73a6"
+      },
+      "rgbaSha256": "5884e1065d1947c91f750cd4e6656296d5cef71f9abef2e9f8aaf7db17ad3f93",
+      "width": 59,
+      "height": 59,
+      "anchor": [
+        21.0,
+        58.11768914998578
+      ]
+    }
+  ],
+  "motions": [
+    {
+      "id": "Wait",
+      "sourceMotionDuration": 1.0,
+      "sourceMotionDurationOriginal": 1.0,
+      "phases": [
+        {
+          "sourcePose": "NUI_NASOD_GUARD/pose-000",
+          "paintedWholeKey": "ref-000",
+          "reuseBasis": "Retain original pose/time, exact signed anchor and independent phase identity; reuse the same finite pixel key only. No equality with original source RGBA is asserted.",
+          "sourceTimeOriginal": 0.0,
+          "sourcePhaseClock": 0.0,
+          "anchor": [
+            21.0,
+            58.11768914998578
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        }
+      ]
+    },
+    {
+      "id": "AttackA_Fire",
+      "sourceMotionDuration": 2.4666666984558105,
+      "sourceMotionDurationOriginal": 2.466666666666667,
+      "phases": [
+        {
+          "sourcePose": "NUI_NASOD_GUARD/pose-001",
+          "paintedWholeKey": "ref-001",
+          "reuseBasis": "Retain original pose/time, exact signed anchor and independent phase identity; reuse the same finite pixel key only. No equality with original source RGBA is asserted.",
+          "sourceTimeOriginal": 0.0,
+          "sourcePhaseClock": 0.0,
+          "anchor": [
+            52.0,
+            65.11768914998578
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_NASOD_GUARD/pose-002",
+          "paintedWholeKey": "ref-002",
+          "reuseBasis": "Retain original pose/time, exact signed anchor and independent phase identity; reuse the same finite pixel key only. No equality with original source RGBA is asserted.",
+          "sourceTimeOriginal": 0.8140000000000001,
+          "sourcePhaseClock": 0.8140000104904175,
+          "anchor": [
+            23.0,
+            54.11768914998578
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_NASOD_GUARD/pose-003",
+          "paintedWholeKey": "ref-003",
+          "reuseBasis": "Retain original pose/time, exact signed anchor and independent phase identity; reuse the same finite pixel key only. No equality with original source RGBA is asserted.",
+          "sourceTimeOriginal": 1.6280000000000001,
+          "sourcePhaseClock": 1.628000020980835,
+          "anchor": [
+            19.0,
+            55.11768914998578
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_NASOD_GUARD/pose-004",
+          "paintedWholeKey": "ref-000",
+          "reuseBasis": "Retain original pose/time, exact signed anchor and independent phase identity; reuse the same finite pixel key only. No equality with original source RGBA is asserted.",
+          "sourceTimeOriginal": 2.466666666666667,
+          "sourcePhaseClock": 2.4666666984558105,
+          "anchor": [
+            21.0,
+            58.11768914998578
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        }
+      ]
+    },
+    {
+      "id": "AttackA_Ready",
+      "sourceMotionDuration": 1.7999999523162842,
+      "sourceMotionDurationOriginal": 1.8,
+      "phases": [
+        {
+          "sourcePose": "NUI_NASOD_GUARD/pose-005",
+          "paintedWholeKey": "ref-000",
+          "reuseBasis": "Retain original pose/time, exact signed anchor and independent phase identity; reuse the same finite pixel key only. No equality with original source RGBA is asserted.",
+          "sourceTimeOriginal": 0.0,
+          "sourcePhaseClock": 0.0,
+          "anchor": [
+            21.0,
+            58.11768914998578
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_NASOD_GUARD/pose-006",
+          "paintedWholeKey": "ref-004",
+          "reuseBasis": "Retain original pose/time, exact signed anchor and independent phase identity; reuse the same finite pixel key only. No equality with original source RGBA is asserted.",
+          "sourceTimeOriginal": 0.5940000000000001,
+          "sourcePhaseClock": 0.593999981880188,
+          "anchor": [
+            35.0,
+            62.11768914998578
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_NASOD_GUARD/pose-007",
+          "paintedWholeKey": "ref-005",
+          "reuseBasis": "Retain original pose/time, exact signed anchor and independent phase identity; reuse the same finite pixel key only. No equality with original source RGBA is asserted.",
+          "sourceTimeOriginal": 1.1880000000000002,
+          "sourcePhaseClock": 1.187999963760376,
+          "anchor": [
+            50.0,
+            63.11768914998578
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_NASOD_GUARD/pose-008",
+          "paintedWholeKey": "ref-001",
+          "reuseBasis": "Retain original pose/time, exact signed anchor and independent phase identity; reuse the same finite pixel key only. No equality with original source RGBA is asserted.",
+          "sourceTimeOriginal": 1.8,
+          "sourcePhaseClock": 1.7999999523162842,
+          "anchor": [
+            52.0,
+            65.11768914998578
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        }
+      ]
+    },
+    {
+      "id": "AttackB_Fire",
+      "sourceMotionDuration": 2.5,
+      "sourceMotionDurationOriginal": 2.5,
+      "phases": [
+        {
+          "sourcePose": "NUI_NASOD_GUARD/pose-009",
+          "paintedWholeKey": "ref-000",
+          "reuseBasis": "Retain original pose/time, exact signed anchor and independent phase identity; reuse the same finite pixel key only. No equality with original source RGBA is asserted.",
+          "sourceTimeOriginal": 0.0,
+          "sourcePhaseClock": 0.0,
+          "anchor": [
+            21.0,
+            58.11768914998578
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_NASOD_GUARD/pose-010",
+          "paintedWholeKey": "ref-006",
+          "reuseBasis": "Retain original pose/time, exact signed anchor and independent phase identity; reuse the same finite pixel key only. No equality with original source RGBA is asserted.",
+          "sourceTimeOriginal": 0.8250000000000001,
+          "sourcePhaseClock": 0.824999988079071,
+          "anchor": [
+            21.0,
+            58.11768914998578
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_NASOD_GUARD/pose-011",
+          "paintedWholeKey": "ref-007",
+          "reuseBasis": "Retain original pose/time, exact signed anchor and independent phase identity; reuse the same finite pixel key only. No equality with original source RGBA is asserted.",
+          "sourceTimeOriginal": 1.6500000000000001,
+          "sourcePhaseClock": 1.649999976158142,
+          "anchor": [
+            26.0,
+            60.11768914998578
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_NASOD_GUARD/pose-012",
+          "paintedWholeKey": "ref-000",
+          "reuseBasis": "Retain original pose/time, exact signed anchor and independent phase identity; reuse the same finite pixel key only. No equality with original source RGBA is asserted.",
+          "sourceTimeOriginal": 2.5,
+          "sourcePhaseClock": 2.5,
+          "anchor": [
+            21.0,
+            58.11768914998578
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        }
+      ]
+    },
+    {
+      "id": "AttackB_Ready",
+      "sourceMotionDuration": 1.7999999523162842,
+      "sourceMotionDurationOriginal": 1.8,
+      "phases": [
+        {
+          "sourcePose": "NUI_NASOD_GUARD/pose-013",
+          "paintedWholeKey": "ref-000",
+          "reuseBasis": "Retain original pose/time, exact signed anchor and independent phase identity; reuse the same finite pixel key only. No equality with original source RGBA is asserted.",
+          "sourceTimeOriginal": 0.0,
+          "sourcePhaseClock": 0.0,
+          "anchor": [
+            21.0,
+            58.11768914998578
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_NASOD_GUARD/pose-014",
+          "paintedWholeKey": "ref-008",
+          "reuseBasis": "Retain original pose/time, exact signed anchor and independent phase identity; reuse the same finite pixel key only. No equality with original source RGBA is asserted.",
+          "sourceTimeOriginal": 0.5940000000000001,
+          "sourcePhaseClock": 0.593999981880188,
+          "anchor": [
+            23.0,
+            60.11768914998578
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_NASOD_GUARD/pose-015",
+          "paintedWholeKey": "ref-009",
+          "reuseBasis": "Retain original pose/time, exact signed anchor and independent phase identity; reuse the same finite pixel key only. No equality with original source RGBA is asserted.",
+          "sourceTimeOriginal": 1.1880000000000002,
+          "sourcePhaseClock": 1.187999963760376,
+          "anchor": [
+            23.0,
+            64.11768914998578
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_NASOD_GUARD/pose-016",
+          "paintedWholeKey": "ref-000",
+          "reuseBasis": "Retain original pose/time, exact signed anchor and independent phase identity; reuse the same finite pixel key only. No equality with original source RGBA is asserted.",
+          "sourceTimeOriginal": 1.8,
+          "sourcePhaseClock": 1.7999999523162842,
+          "anchor": [
+            21.0,
+            58.11768914998578
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        }
+      ]
+    },
+    {
+      "id": "DamageAirDown",
+      "sourceMotionDuration": 0.4000000059604645,
+      "sourceMotionDurationOriginal": 0.4,
+      "phases": [
+        {
+          "sourcePose": "NUI_NASOD_GUARD/pose-017",
+          "paintedWholeKey": "ref-010",
+          "reuseBasis": "Retain original pose/time, exact signed anchor and independent phase identity; reuse the same finite pixel key only. No equality with original source RGBA is asserted.",
+          "sourceTimeOriginal": 0.0,
+          "sourcePhaseClock": 0.0,
+          "anchor": [
+            19.0,
+            57.11768914998578
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_NASOD_GUARD/pose-018",
+          "paintedWholeKey": "ref-011",
+          "reuseBasis": "Retain original pose/time, exact signed anchor and independent phase identity; reuse the same finite pixel key only. No equality with original source RGBA is asserted.",
+          "sourceTimeOriginal": 0.132,
+          "sourcePhaseClock": 0.13199999928474426,
+          "anchor": [
+            20.0,
+            59.11768914998578
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_NASOD_GUARD/pose-019",
+          "paintedWholeKey": "ref-012",
+          "reuseBasis": "Retain original pose/time, exact signed anchor and independent phase identity; reuse the same finite pixel key only. No equality with original source RGBA is asserted.",
+          "sourceTimeOriginal": 0.264,
+          "sourcePhaseClock": 0.2639999985694885,
+          "anchor": [
+            36.0,
+            70.11768914998578
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_NASOD_GUARD/pose-020",
+          "paintedWholeKey": "ref-012",
+          "reuseBasis": "Retain original pose/time, exact signed anchor and independent phase identity; reuse the same finite pixel key only. No equality with original source RGBA is asserted.",
+          "sourceTimeOriginal": 0.4,
+          "sourcePhaseClock": 0.4000000059604645,
+          "anchor": [
+            36.0,
+            70.11768914998578
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        }
+      ]
+    },
+    {
+      "id": "DamageAirDownLanding",
+      "sourceMotionDuration": 1.4666666984558105,
+      "sourceMotionDurationOriginal": 1.4666666666666666,
+      "phases": [
+        {
+          "sourcePose": "NUI_NASOD_GUARD/pose-021",
+          "paintedWholeKey": "ref-012",
+          "reuseBasis": "Retain original pose/time, exact signed anchor and independent phase identity; reuse the same finite pixel key only. No equality with original source RGBA is asserted.",
+          "sourceTimeOriginal": 0.0,
+          "sourcePhaseClock": 0.0,
+          "anchor": [
+            36.0,
+            70.11768914998578
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_NASOD_GUARD/pose-022",
+          "paintedWholeKey": "ref-013",
+          "reuseBasis": "Retain original pose/time, exact signed anchor and independent phase identity; reuse the same finite pixel key only. No equality with original source RGBA is asserted.",
+          "sourceTimeOriginal": 0.484,
+          "sourcePhaseClock": 0.48399999737739563,
+          "anchor": [
+            46.0,
+            62.11768914998578
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_NASOD_GUARD/pose-023",
+          "paintedWholeKey": "ref-014",
+          "reuseBasis": "Retain original pose/time, exact signed anchor and independent phase identity; reuse the same finite pixel key only. No equality with original source RGBA is asserted.",
+          "sourceTimeOriginal": 0.968,
+          "sourcePhaseClock": 0.9679999947547913,
+          "anchor": [
+            64.0,
+            44.11768914998578
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_NASOD_GUARD/pose-024",
+          "paintedWholeKey": "ref-015",
+          "reuseBasis": "Retain original pose/time, exact signed anchor and independent phase identity; reuse the same finite pixel key only. No equality with original source RGBA is asserted.",
+          "sourceTimeOriginal": 1.4666666666666666,
+          "sourcePhaseClock": 1.4666666984558105,
+          "anchor": [
+            67.0,
+            32.11768914998578
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        }
+      ]
+    },
+    {
+      "id": "DamageAirFall",
+      "sourceMotionDuration": 1.0,
+      "sourceMotionDurationOriginal": 1.0,
+      "phases": [
+        {
+          "sourcePose": "NUI_NASOD_GUARD/pose-025",
+          "paintedWholeKey": "ref-012",
+          "reuseBasis": "Retain original pose/time, exact signed anchor and independent phase identity; reuse the same finite pixel key only. No equality with original source RGBA is asserted.",
+          "sourceTimeOriginal": 0.0,
+          "sourcePhaseClock": 0.0,
+          "anchor": [
+            36.0,
+            70.11768914998578
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_NASOD_GUARD/pose-026",
+          "paintedWholeKey": "ref-012",
+          "reuseBasis": "Retain original pose/time, exact signed anchor and independent phase identity; reuse the same finite pixel key only. No equality with original source RGBA is asserted.",
+          "sourceTimeOriginal": 0.33,
+          "sourcePhaseClock": 0.33000001311302185,
+          "anchor": [
+            36.0,
+            70.11768914998578
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_NASOD_GUARD/pose-027",
+          "paintedWholeKey": "ref-012",
+          "reuseBasis": "Retain original pose/time, exact signed anchor and independent phase identity; reuse the same finite pixel key only. No equality with original source RGBA is asserted.",
+          "sourceTimeOriginal": 0.66,
+          "sourcePhaseClock": 0.6600000262260437,
+          "anchor": [
+            36.0,
+            70.11768914998578
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_NASOD_GUARD/pose-028",
+          "paintedWholeKey": "ref-012",
+          "reuseBasis": "Retain original pose/time, exact signed anchor and independent phase identity; reuse the same finite pixel key only. No equality with original source RGBA is asserted.",
+          "sourceTimeOriginal": 1.0,
+          "sourcePhaseClock": 1.0,
+          "anchor": [
+            36.0,
+            70.11768914998578
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        }
+      ]
+    },
+    {
+      "id": "DamageAirFlyBack",
+      "sourceMotionDuration": 1.0,
+      "sourceMotionDurationOriginal": 1.0,
+      "phases": [
+        {
+          "sourcePose": "NUI_NASOD_GUARD/pose-029",
+          "paintedWholeKey": "ref-016",
+          "reuseBasis": "Retain original pose/time, exact signed anchor and independent phase identity; reuse the same finite pixel key only. No equality with original source RGBA is asserted.",
+          "sourceTimeOriginal": 0.0,
+          "sourcePhaseClock": 0.0,
+          "anchor": [
+            34.0,
+            57.11768914998578
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_NASOD_GUARD/pose-030",
+          "paintedWholeKey": "ref-016",
+          "reuseBasis": "Retain original pose/time, exact signed anchor and independent phase identity; reuse the same finite pixel key only. No equality with original source RGBA is asserted.",
+          "sourceTimeOriginal": 0.33,
+          "sourcePhaseClock": 0.33000001311302185,
+          "anchor": [
+            34.0,
+            57.11768914998578
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_NASOD_GUARD/pose-031",
+          "paintedWholeKey": "ref-016",
+          "reuseBasis": "Retain original pose/time, exact signed anchor and independent phase identity; reuse the same finite pixel key only. No equality with original source RGBA is asserted.",
+          "sourceTimeOriginal": 0.66,
+          "sourcePhaseClock": 0.6600000262260437,
+          "anchor": [
+            34.0,
+            57.11768914998578
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_NASOD_GUARD/pose-032",
+          "paintedWholeKey": "ref-016",
+          "reuseBasis": "Retain original pose/time, exact signed anchor and independent phase identity; reuse the same finite pixel key only. No equality with original source RGBA is asserted.",
+          "sourceTimeOriginal": 1.0,
+          "sourcePhaseClock": 1.0,
+          "anchor": [
+            34.0,
+            57.11768914998578
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        }
+      ]
+    },
+    {
+      "id": "DamageAirUp",
+      "sourceMotionDuration": 1.0,
+      "sourceMotionDurationOriginal": 1.0,
+      "phases": [
+        {
+          "sourcePose": "NUI_NASOD_GUARD/pose-033",
+          "paintedWholeKey": "ref-017",
+          "reuseBasis": "Retain original pose/time, exact signed anchor and independent phase identity; reuse the same finite pixel key only. No equality with original source RGBA is asserted.",
+          "sourceTimeOriginal": 0.0,
+          "sourcePhaseClock": 0.0,
+          "anchor": [
+            35.0,
+            55.11768914998578
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_NASOD_GUARD/pose-034",
+          "paintedWholeKey": "ref-017",
+          "reuseBasis": "Retain original pose/time, exact signed anchor and independent phase identity; reuse the same finite pixel key only. No equality with original source RGBA is asserted.",
+          "sourceTimeOriginal": 0.33,
+          "sourcePhaseClock": 0.33000001311302185,
+          "anchor": [
+            35.0,
+            55.11768914998578
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_NASOD_GUARD/pose-035",
+          "paintedWholeKey": "ref-017",
+          "reuseBasis": "Retain original pose/time, exact signed anchor and independent phase identity; reuse the same finite pixel key only. No equality with original source RGBA is asserted.",
+          "sourceTimeOriginal": 0.66,
+          "sourcePhaseClock": 0.6600000262260437,
+          "anchor": [
+            35.0,
+            55.11768914998578
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_NASOD_GUARD/pose-036",
+          "paintedWholeKey": "ref-017",
+          "reuseBasis": "Retain original pose/time, exact signed anchor and independent phase identity; reuse the same finite pixel key only. No equality with original source RGBA is asserted.",
+          "sourceTimeOriginal": 1.0,
+          "sourcePhaseClock": 1.0,
+          "anchor": [
+            35.0,
+            55.11768914998578
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        }
+      ]
+    },
+    {
+      "id": "DamageBack",
+      "sourceMotionDuration": 1.1666666269302368,
+      "sourceMotionDurationOriginal": 1.1666666666666667,
+      "phases": [
+        {
+          "sourcePose": "NUI_NASOD_GUARD/pose-037",
+          "paintedWholeKey": "ref-018",
+          "reuseBasis": "Retain original pose/time, exact signed anchor and independent phase identity; reuse the same finite pixel key only. No equality with original source RGBA is asserted.",
+          "sourceTimeOriginal": 0.0,
+          "sourcePhaseClock": 0.0,
+          "anchor": [
+            31.0,
+            56.11768914998578
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_NASOD_GUARD/pose-038",
+          "paintedWholeKey": "ref-019",
+          "reuseBasis": "Retain original pose/time, exact signed anchor and independent phase identity; reuse the same finite pixel key only. No equality with original source RGBA is asserted.",
+          "sourceTimeOriginal": 0.38500000000000006,
+          "sourcePhaseClock": 0.38499999046325684,
+          "anchor": [
+            30.0,
+            56.11768914998578
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_NASOD_GUARD/pose-039",
+          "paintedWholeKey": "ref-020",
+          "reuseBasis": "Retain original pose/time, exact signed anchor and independent phase identity; reuse the same finite pixel key only. No equality with original source RGBA is asserted.",
+          "sourceTimeOriginal": 0.7700000000000001,
+          "sourcePhaseClock": 0.7699999809265137,
+          "anchor": [
+            18.0,
+            59.11768914998578
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_NASOD_GUARD/pose-040",
+          "paintedWholeKey": "ref-000",
+          "reuseBasis": "Retain original pose/time, exact signed anchor and independent phase identity; reuse the same finite pixel key only. No equality with original source RGBA is asserted.",
+          "sourceTimeOriginal": 1.1666666666666667,
+          "sourcePhaseClock": 1.1666666269302368,
+          "anchor": [
+            21.0,
+            58.11768914998578
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        }
+      ]
+    },
+    {
+      "id": "DamageDownBack",
+      "sourceMotionDuration": 1.600000023841858,
+      "sourceMotionDurationOriginal": 1.6,
+      "phases": [
+        {
+          "sourcePose": "NUI_NASOD_GUARD/pose-041",
+          "paintedWholeKey": "ref-016",
+          "reuseBasis": "Retain original pose/time, exact signed anchor and independent phase identity; reuse the same finite pixel key only. No equality with original source RGBA is asserted.",
+          "sourceTimeOriginal": 0.0,
+          "sourcePhaseClock": 0.0,
+          "anchor": [
+            34.0,
+            57.11768914998578
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_NASOD_GUARD/pose-042",
+          "paintedWholeKey": "ref-021",
+          "reuseBasis": "Retain original pose/time, exact signed anchor and independent phase identity; reuse the same finite pixel key only. No equality with original source RGBA is asserted.",
+          "sourceTimeOriginal": 0.528,
+          "sourcePhaseClock": 0.527999997138977,
+          "anchor": [
+            20.0,
+            31.11768914998578
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_NASOD_GUARD/pose-043",
+          "paintedWholeKey": "ref-022",
+          "reuseBasis": "Retain original pose/time, exact signed anchor and independent phase identity; reuse the same finite pixel key only. No equality with original source RGBA is asserted.",
+          "sourceTimeOriginal": 1.056,
+          "sourcePhaseClock": 1.055999994277954,
+          "anchor": [
+            19.0,
+            30.11768914998578
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_NASOD_GUARD/pose-044",
+          "paintedWholeKey": "ref-023",
+          "reuseBasis": "Retain original pose/time, exact signed anchor and independent phase identity; reuse the same finite pixel key only. No equality with original source RGBA is asserted.",
+          "sourceTimeOriginal": 1.6,
+          "sourcePhaseClock": 1.600000023841858,
+          "anchor": [
+            19.0,
+            30.11768914998578
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        }
+      ]
+    },
+    {
+      "id": "DamageStandUpBack",
+      "sourceMotionDuration": 1.3333333730697632,
+      "sourceMotionDurationOriginal": 1.3333333333333333,
+      "phases": [
+        {
+          "sourcePose": "NUI_NASOD_GUARD/pose-045",
+          "paintedWholeKey": "ref-023",
+          "reuseBasis": "Retain original pose/time, exact signed anchor and independent phase identity; reuse the same finite pixel key only. No equality with original source RGBA is asserted.",
+          "sourceTimeOriginal": 0.0,
+          "sourcePhaseClock": 0.0,
+          "anchor": [
+            19.0,
+            30.11768914998578
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_NASOD_GUARD/pose-046",
+          "paintedWholeKey": "ref-024",
+          "reuseBasis": "Retain original pose/time, exact signed anchor and independent phase identity; reuse the same finite pixel key only. No equality with original source RGBA is asserted.",
+          "sourceTimeOriginal": 0.44,
+          "sourcePhaseClock": 0.4399999976158142,
+          "anchor": [
+            13.0,
+            43.11768914998578
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_NASOD_GUARD/pose-047",
+          "paintedWholeKey": "ref-025",
+          "reuseBasis": "Retain original pose/time, exact signed anchor and independent phase identity; reuse the same finite pixel key only. No equality with original source RGBA is asserted.",
+          "sourceTimeOriginal": 0.88,
+          "sourcePhaseClock": 0.8799999952316284,
+          "anchor": [
+            14.0,
+            58.11768914998578
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_NASOD_GUARD/pose-048",
+          "paintedWholeKey": "ref-000",
+          "reuseBasis": "Retain original pose/time, exact signed anchor and independent phase identity; reuse the same finite pixel key only. No equality with original source RGBA is asserted.",
+          "sourceTimeOriginal": 1.3333333333333333,
+          "sourcePhaseClock": 1.3333333730697632,
+          "anchor": [
+            21.0,
+            58.11768914998578
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        }
+      ]
+    },
+    {
+      "id": "DamageStandUpFront",
+      "sourceMotionDuration": 1.899999976158142,
+      "sourceMotionDurationOriginal": 1.9,
+      "phases": [
+        {
+          "sourcePose": "NUI_NASOD_GUARD/pose-049",
+          "paintedWholeKey": "ref-026",
+          "reuseBasis": "Retain original pose/time, exact signed anchor and independent phase identity; reuse the same finite pixel key only. No equality with original source RGBA is asserted.",
+          "sourceTimeOriginal": 0.0,
+          "sourcePhaseClock": 0.0,
+          "anchor": [
+            67.0,
+            32.11768914998578
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_NASOD_GUARD/pose-050",
+          "paintedWholeKey": "ref-027",
+          "reuseBasis": "Retain original pose/time, exact signed anchor and independent phase identity; reuse the same finite pixel key only. No equality with original source RGBA is asserted.",
+          "sourceTimeOriginal": 0.627,
+          "sourcePhaseClock": 0.6269999742507935,
+          "anchor": [
+            40.0,
+            53.11768914998578
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_NASOD_GUARD/pose-051",
+          "paintedWholeKey": "ref-028",
+          "reuseBasis": "Retain original pose/time, exact signed anchor and independent phase identity; reuse the same finite pixel key only. No equality with original source RGBA is asserted.",
+          "sourceTimeOriginal": 1.254,
+          "sourcePhaseClock": 1.253999948501587,
+          "anchor": [
+            13.0,
+            48.11768914998578
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_NASOD_GUARD/pose-052",
+          "paintedWholeKey": "ref-000",
+          "reuseBasis": "Retain original pose/time, exact signed anchor and independent phase identity; reuse the same finite pixel key only. No equality with original source RGBA is asserted.",
+          "sourceTimeOriginal": 1.9,
+          "sourcePhaseClock": 1.899999976158142,
+          "anchor": [
+            21.0,
+            58.11768914998578
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        }
+      ]
+    },
+    {
+      "id": "JumpDown",
+      "sourceMotionDuration": 1.0,
+      "sourceMotionDurationOriginal": 1.0,
+      "phases": [
+        {
+          "sourcePose": "NUI_NASOD_GUARD/pose-053",
+          "paintedWholeKey": "ref-029",
+          "reuseBasis": "Retain original pose/time, exact signed anchor and independent phase identity; reuse the same finite pixel key only. No equality with original source RGBA is asserted.",
+          "sourceTimeOriginal": 0.0,
+          "sourcePhaseClock": 0.0,
+          "anchor": [
+            26.0,
+            65.11768914998578
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_NASOD_GUARD/pose-054",
+          "paintedWholeKey": "ref-029",
+          "reuseBasis": "Retain original pose/time, exact signed anchor and independent phase identity; reuse the same finite pixel key only. No equality with original source RGBA is asserted.",
+          "sourceTimeOriginal": 0.33,
+          "sourcePhaseClock": 0.33000001311302185,
+          "anchor": [
+            26.0,
+            65.11768914998578
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_NASOD_GUARD/pose-055",
+          "paintedWholeKey": "ref-029",
+          "reuseBasis": "Retain original pose/time, exact signed anchor and independent phase identity; reuse the same finite pixel key only. No equality with original source RGBA is asserted.",
+          "sourceTimeOriginal": 0.66,
+          "sourcePhaseClock": 0.6600000262260437,
+          "anchor": [
+            26.0,
+            65.11768914998578
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_NASOD_GUARD/pose-056",
+          "paintedWholeKey": "ref-029",
+          "reuseBasis": "Retain original pose/time, exact signed anchor and independent phase identity; reuse the same finite pixel key only. No equality with original source RGBA is asserted.",
+          "sourceTimeOriginal": 1.0,
+          "sourcePhaseClock": 1.0,
+          "anchor": [
+            26.0,
+            65.11768914998578
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        }
+      ]
+    },
+    {
+      "id": "JumpLanding",
+      "sourceMotionDuration": 1.4333332777023315,
+      "sourceMotionDurationOriginal": 1.4333333333333333,
+      "phases": [
+        {
+          "sourcePose": "NUI_NASOD_GUARD/pose-057",
+          "paintedWholeKey": "ref-029",
+          "reuseBasis": "Retain original pose/time, exact signed anchor and independent phase identity; reuse the same finite pixel key only. No equality with original source RGBA is asserted.",
+          "sourceTimeOriginal": 0.0,
+          "sourcePhaseClock": 0.0,
+          "anchor": [
+            26.0,
+            65.11768914998578
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_NASOD_GUARD/pose-058",
+          "paintedWholeKey": "ref-030",
+          "reuseBasis": "Retain original pose/time, exact signed anchor and independent phase identity; reuse the same finite pixel key only. No equality with original source RGBA is asserted.",
+          "sourceTimeOriginal": 0.47300000000000003,
+          "sourcePhaseClock": 0.4729999899864197,
+          "anchor": [
+            27.0,
+            59.11768914998578
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_NASOD_GUARD/pose-059",
+          "paintedWholeKey": "ref-031",
+          "reuseBasis": "Retain original pose/time, exact signed anchor and independent phase identity; reuse the same finite pixel key only. No equality with original source RGBA is asserted.",
+          "sourceTimeOriginal": 0.9460000000000001,
+          "sourcePhaseClock": 0.9459999799728394,
+          "anchor": [
+            23.0,
+            59.11768914998578
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_NASOD_GUARD/pose-060",
+          "paintedWholeKey": "ref-000",
+          "reuseBasis": "Retain original pose/time, exact signed anchor and independent phase identity; reuse the same finite pixel key only. No equality with original source RGBA is asserted.",
+          "sourceTimeOriginal": 1.4333333333333333,
+          "sourcePhaseClock": 1.4333332777023315,
+          "anchor": [
+            21.0,
+            58.11768914998578
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        }
+      ]
+    },
+    {
+      "id": "JumpUp",
+      "sourceMotionDuration": 1.0,
+      "sourceMotionDurationOriginal": 1.0,
+      "phases": [
+        {
+          "sourcePose": "NUI_NASOD_GUARD/pose-061",
+          "paintedWholeKey": "ref-032",
+          "reuseBasis": "Retain original pose/time, exact signed anchor and independent phase identity; reuse the same finite pixel key only. No equality with original source RGBA is asserted.",
+          "sourceTimeOriginal": 0.0,
+          "sourcePhaseClock": 0.0,
+          "anchor": [
+            27.0,
+            57.11768914998578
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_NASOD_GUARD/pose-062",
+          "paintedWholeKey": "ref-032",
+          "reuseBasis": "Retain original pose/time, exact signed anchor and independent phase identity; reuse the same finite pixel key only. No equality with original source RGBA is asserted.",
+          "sourceTimeOriginal": 0.33,
+          "sourcePhaseClock": 0.33000001311302185,
+          "anchor": [
+            27.0,
+            57.11768914998578
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_NASOD_GUARD/pose-063",
+          "paintedWholeKey": "ref-032",
+          "reuseBasis": "Retain original pose/time, exact signed anchor and independent phase identity; reuse the same finite pixel key only. No equality with original source RGBA is asserted.",
+          "sourceTimeOriginal": 0.66,
+          "sourcePhaseClock": 0.6600000262260437,
+          "anchor": [
+            27.0,
+            57.11768914998578
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_NASOD_GUARD/pose-064",
+          "paintedWholeKey": "ref-032",
+          "reuseBasis": "Retain original pose/time, exact signed anchor and independent phase identity; reuse the same finite pixel key only. No equality with original source RGBA is asserted.",
+          "sourceTimeOriginal": 1.0,
+          "sourcePhaseClock": 1.0,
+          "anchor": [
+            27.0,
+            57.11768914998578
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        }
+      ]
+    },
+    {
+      "id": "WaitHabit",
+      "sourceMotionDuration": 3.0999999046325684,
+      "sourceMotionDurationOriginal": 3.1,
+      "phases": [
+        {
+          "sourcePose": "NUI_NASOD_GUARD/pose-065",
+          "paintedWholeKey": "ref-000",
+          "reuseBasis": "Retain original pose/time, exact signed anchor and independent phase identity; reuse the same finite pixel key only. No equality with original source RGBA is asserted.",
+          "sourceTimeOriginal": 0.0,
+          "sourcePhaseClock": 0.0,
+          "anchor": [
+            21.0,
+            58.11768914998578
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_NASOD_GUARD/pose-066",
+          "paintedWholeKey": "ref-033",
+          "reuseBasis": "Retain original pose/time, exact signed anchor and independent phase identity; reuse the same finite pixel key only. No equality with original source RGBA is asserted.",
+          "sourceTimeOriginal": 1.0230000000000001,
+          "sourcePhaseClock": 1.0230000019073486,
+          "anchor": [
+            18.0,
+            59.11768914998578
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_NASOD_GUARD/pose-067",
+          "paintedWholeKey": "ref-034",
+          "reuseBasis": "Retain original pose/time, exact signed anchor and independent phase identity; reuse the same finite pixel key only. No equality with original source RGBA is asserted.",
+          "sourceTimeOriginal": 2.0460000000000003,
+          "sourcePhaseClock": 2.0460000038146973,
+          "anchor": [
+            18.0,
+            59.11768914998578
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_NASOD_GUARD/pose-068",
+          "paintedWholeKey": "ref-000",
+          "reuseBasis": "Retain original pose/time, exact signed anchor and independent phase identity; reuse the same finite pixel key only. No equality with original source RGBA is asserted.",
+          "sourceTimeOriginal": 3.1,
+          "sourcePhaseClock": 3.0999999046325684,
+          "anchor": [
+            21.0,
+            58.11768914998578
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        }
+      ]
+    },
+    {
+      "id": "WaitStart",
+      "sourceMotionDuration": 3.1666667461395264,
+      "sourceMotionDurationOriginal": 3.1666666666666665,
+      "phases": [
+        {
+          "sourcePose": "NUI_NASOD_GUARD/pose-069",
+          "paintedWholeKey": "ref-000",
+          "reuseBasis": "Retain original pose/time, exact signed anchor and independent phase identity; reuse the same finite pixel key only. No equality with original source RGBA is asserted.",
+          "sourceTimeOriginal": 0.0,
+          "sourcePhaseClock": 0.0,
+          "anchor": [
+            21.0,
+            58.11768914998578
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_NASOD_GUARD/pose-070",
+          "paintedWholeKey": "ref-035",
+          "reuseBasis": "Retain original pose/time, exact signed anchor and independent phase identity; reuse the same finite pixel key only. No equality with original source RGBA is asserted.",
+          "sourceTimeOriginal": 1.045,
+          "sourcePhaseClock": 1.0449999570846558,
+          "anchor": [
+            23.0,
+            61.11768914998578
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_NASOD_GUARD/pose-071",
+          "paintedWholeKey": "ref-036",
+          "reuseBasis": "Retain original pose/time, exact signed anchor and independent phase identity; reuse the same finite pixel key only. No equality with original source RGBA is asserted.",
+          "sourceTimeOriginal": 2.09,
+          "sourcePhaseClock": 2.0899999141693115,
+          "anchor": [
+            35.0,
+            76.11768914998578
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_NASOD_GUARD/pose-072",
+          "paintedWholeKey": "ref-000",
+          "reuseBasis": "Retain original pose/time, exact signed anchor and independent phase identity; reuse the same finite pixel key only. No equality with original source RGBA is asserted.",
+          "sourceTimeOriginal": 3.1666666666666665,
+          "sourcePhaseClock": 3.1666667461395264,
+          "anchor": [
+            21.0,
+            58.11768914998578
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        }
+      ]
+    },
+    {
+      "id": "Walk",
+      "sourceMotionDuration": 1.2000000476837158,
+      "sourceMotionDurationOriginal": 1.2,
+      "phases": [
+        {
+          "sourcePose": "NUI_NASOD_GUARD/pose-073",
+          "paintedWholeKey": "ref-037",
+          "reuseBasis": "Retain original pose/time, exact signed anchor and independent phase identity; reuse the same finite pixel key only. No equality with original source RGBA is asserted.",
+          "sourceTimeOriginal": 0.0,
+          "sourcePhaseClock": 0.0,
+          "anchor": [
+            22.0,
+            58.11768914998578
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_NASOD_GUARD/pose-074",
+          "paintedWholeKey": "ref-038",
+          "reuseBasis": "Retain original pose/time, exact signed anchor and independent phase identity; reuse the same finite pixel key only. No equality with original source RGBA is asserted.",
+          "sourceTimeOriginal": 0.396,
+          "sourcePhaseClock": 0.3959999978542328,
+          "anchor": [
+            21.0,
+            59.11768914998578
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_NASOD_GUARD/pose-075",
+          "paintedWholeKey": "ref-039",
+          "reuseBasis": "Retain original pose/time, exact signed anchor and independent phase identity; reuse the same finite pixel key only. No equality with original source RGBA is asserted.",
+          "sourceTimeOriginal": 0.792,
+          "sourcePhaseClock": 0.7919999957084656,
+          "anchor": [
+            21.0,
+            58.11768914998578
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_NASOD_GUARD/pose-076",
+          "paintedWholeKey": "ref-037",
+          "reuseBasis": "Retain original pose/time, exact signed anchor and independent phase identity; reuse the same finite pixel key only. No equality with original source RGBA is asserted.",
+          "sourceTimeOriginal": 1.2,
+          "sourcePhaseClock": 1.2000000476837158,
+          "anchor": [
+            22.0,
+            58.11768914998578
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        }
+      ]
+    }
+  ],
+  "states": [
+    {
+      "state": "NASOD_GUARD_START",
+      "modelClip": "start",
+      "sourceAnimation": "WaitStart",
+      "nextState": "",
+      "sourceStateDuration": 3.1666667461395264,
+      "sourceStateDurationOriginal": 3.1666666666666665,
+      "sourceMotionDuration": 3.1666667461395264,
+      "sourceAnimSpeed": 1.0,
+      "sourceLoop": false,
+      "hasSourceShow": false,
+      "sourceShow": false
+    },
+    {
+      "state": "NASOD_GUARD_WAIT_START",
+      "modelClip": "start",
+      "sourceAnimation": "WaitStart",
+      "nextState": "",
+      "sourceStateDuration": 3.1666667461395264,
+      "sourceStateDurationOriginal": 3.1666666666666665,
+      "sourceMotionDuration": 3.1666667461395264,
+      "sourceAnimSpeed": 1.0,
+      "sourceLoop": false,
+      "hasSourceShow": false,
+      "sourceShow": false
+    },
+    {
+      "state": "NASOD_GUARD_WAIT",
+      "modelClip": "idle",
+      "sourceAnimation": "Wait",
+      "nextState": "",
+      "sourceStateDuration": 1.0,
+      "sourceStateDurationOriginal": 1.0,
+      "sourceMotionDuration": 1.0,
+      "sourceAnimSpeed": 1.0,
+      "sourceLoop": true,
+      "hasSourceShow": false,
+      "sourceShow": false
+    },
+    {
+      "state": "NASOD_GUARD_WALK",
+      "modelClip": "walk",
+      "sourceAnimation": "Walk",
+      "nextState": "",
+      "sourceStateDuration": 1.2000000476837158,
+      "sourceStateDurationOriginal": 1.2,
+      "sourceMotionDuration": 1.2000000476837158,
+      "sourceAnimSpeed": 1.0,
+      "sourceLoop": true,
+      "hasSourceShow": false,
+      "sourceShow": false
+    },
+    {
+      "state": "NASOD_GUARD_ATTACK_A_READY",
+      "modelClip": "attack-a-ready",
+      "sourceAnimation": "AttackA_Ready",
+      "nextState": "",
+      "sourceStateDuration": 1.7999999523162842,
+      "sourceStateDurationOriginal": 1.8,
+      "sourceMotionDuration": 1.7999999523162842,
+      "sourceAnimSpeed": 1.0,
+      "sourceLoop": false,
+      "hasSourceShow": false,
+      "sourceShow": false
+    },
+    {
+      "state": "NASOD_GUARD_ATTACK_A",
+      "modelClip": "attack-a",
+      "sourceAnimation": "AttackA_Fire",
+      "nextState": "",
+      "sourceStateDuration": 2.4666666984558105,
+      "sourceStateDurationOriginal": 2.466666666666667,
+      "sourceMotionDuration": 2.4666666984558105,
+      "sourceAnimSpeed": 1.0,
+      "sourceLoop": false,
+      "hasSourceShow": false,
+      "sourceShow": false
+    },
+    {
+      "state": "NASOD_GUARD_ATTACK_B_READY",
+      "modelClip": "attack-b-ready",
+      "sourceAnimation": "AttackB_Ready",
+      "nextState": "",
+      "sourceStateDuration": 1.7999999523162842,
+      "sourceStateDurationOriginal": 1.8,
+      "sourceMotionDuration": 1.7999999523162842,
+      "sourceAnimSpeed": 1.0,
+      "sourceLoop": false,
+      "hasSourceShow": false,
+      "sourceShow": false
+    },
+    {
+      "state": "NASOD_GUARD_ATTACK_B",
+      "modelClip": "attack-b",
+      "sourceAnimation": "AttackB_Fire",
+      "nextState": "",
+      "sourceStateDuration": 2.5,
+      "sourceStateDurationOriginal": 2.5,
+      "sourceMotionDuration": 2.5,
+      "sourceAnimSpeed": 1.0,
+      "sourceLoop": false,
+      "hasSourceShow": false,
+      "sourceShow": false
+    },
+    {
+      "state": "NASOD_GUARD_JUMP_UP",
+      "modelClip": "jump",
+      "sourceAnimation": "JumpUp",
+      "nextState": "",
+      "sourceStateDuration": 1.0,
+      "sourceStateDurationOriginal": 1.0,
+      "sourceMotionDuration": 1.0,
+      "sourceAnimSpeed": 1.0,
+      "sourceLoop": true,
+      "hasSourceShow": false,
+      "sourceShow": false
+    },
+    {
+      "state": "NASOD_GUARD_JUMP_DOWN",
+      "modelClip": "jump-down",
+      "sourceAnimation": "JumpDown",
+      "nextState": "",
+      "sourceStateDuration": 1.0,
+      "sourceStateDurationOriginal": 1.0,
+      "sourceMotionDuration": 1.0,
+      "sourceAnimSpeed": 1.0,
+      "sourceLoop": true,
+      "hasSourceShow": false,
+      "sourceShow": false
+    },
+    {
+      "state": "NASOD_GUARD_JUMP_UP_DIR",
+      "modelClip": "jump",
+      "sourceAnimation": "JumpUp",
+      "nextState": "",
+      "sourceStateDuration": 1.0,
+      "sourceStateDurationOriginal": 1.0,
+      "sourceMotionDuration": 1.0,
+      "sourceAnimSpeed": 1.0,
+      "sourceLoop": true,
+      "hasSourceShow": false,
+      "sourceShow": false
+    },
+    {
+      "state": "NASOD_GUARD_JUMP_DOWN_DIR",
+      "modelClip": "jump-down",
+      "sourceAnimation": "JumpDown",
+      "nextState": "",
+      "sourceStateDuration": 1.0,
+      "sourceStateDurationOriginal": 1.0,
+      "sourceMotionDuration": 1.0,
+      "sourceAnimSpeed": 1.0,
+      "sourceLoop": true,
+      "hasSourceShow": false,
+      "sourceShow": false
+    },
+    {
+      "state": "NASOD_GUARD_JUMP_LANDING",
+      "modelClip": "jump-landing",
+      "sourceAnimation": "JumpLanding",
+      "nextState": "",
+      "sourceStateDuration": 1.4333332777023315,
+      "sourceStateDurationOriginal": 1.4333333333333333,
+      "sourceMotionDuration": 1.4333332777023315,
+      "sourceAnimSpeed": 1.0,
+      "sourceLoop": false,
+      "hasSourceShow": false,
+      "sourceShow": false
+    },
+    {
+      "state": "NASOD_GUARD_DAMAGE_BIG",
+      "modelClip": "hurt-back",
+      "sourceAnimation": "DamageBack",
+      "nextState": "",
+      "sourceStateDuration": 1.1666666269302368,
+      "sourceStateDurationOriginal": 1.1666666666666667,
+      "sourceMotionDuration": 1.1666666269302368,
+      "sourceAnimSpeed": 1.0,
+      "sourceLoop": false,
+      "hasSourceShow": false,
+      "sourceShow": false
+    },
+    {
+      "state": "NASOD_GUARD_DAMAGE_GUARD",
+      "modelClip": "idle-habit",
+      "sourceAnimation": "WaitHabit",
+      "nextState": "",
+      "sourceStateDuration": 3.0999999046325684,
+      "sourceStateDurationOriginal": 3.1,
+      "sourceMotionDuration": 3.0999999046325684,
+      "sourceAnimSpeed": 1.0,
+      "sourceLoop": false,
+      "hasSourceShow": false,
+      "sourceShow": false
+    },
+    {
+      "state": "NASOD_GUARD_DAMAGE_DOWN_BACK",
+      "modelClip": "down-back",
+      "sourceAnimation": "DamageDownBack",
+      "nextState": "",
+      "sourceStateDuration": 1.600000023841858,
+      "sourceStateDurationOriginal": 1.6,
+      "sourceMotionDuration": 1.600000023841858,
+      "sourceAnimSpeed": 1.0,
+      "sourceLoop": false,
+      "hasSourceShow": false,
+      "sourceShow": false
+    },
+    {
+      "state": "NASOD_GUARD_DAMAGE_FLY_BACK",
+      "modelClip": "launch-back",
+      "sourceAnimation": "DamageAirFlyBack",
+      "nextState": "",
+      "sourceStateDuration": 1.0,
+      "sourceStateDurationOriginal": 1.0,
+      "sourceMotionDuration": 1.0,
+      "sourceAnimSpeed": 1.0,
+      "sourceLoop": false,
+      "hasSourceShow": false,
+      "sourceShow": false
+    },
+    {
+      "state": "NASOD_GUARD_DAMAGE_AIR",
+      "modelClip": "air-up",
+      "sourceAnimation": "DamageAirUp",
+      "nextState": "",
+      "sourceStateDuration": 1.0,
+      "sourceStateDurationOriginal": 1.0,
+      "sourceMotionDuration": 1.0,
+      "sourceAnimSpeed": 1.0,
+      "sourceLoop": false,
+      "hasSourceShow": false,
+      "sourceShow": false
+    },
+    {
+      "state": "NASOD_GUARD_DAMAGE_AIR_DOWN",
+      "modelClip": "air-down",
+      "sourceAnimation": "DamageAirDown",
+      "nextState": "",
+      "sourceStateDuration": 0.4000000059604645,
+      "sourceStateDurationOriginal": 0.4,
+      "sourceMotionDuration": 0.4000000059604645,
+      "sourceAnimSpeed": 1.0,
+      "sourceLoop": false,
+      "hasSourceShow": false,
+      "sourceShow": false
+    },
+    {
+      "state": "NASOD_GUARD_DAMAGE_AIR_UP",
+      "modelClip": "air-up",
+      "sourceAnimation": "DamageAirUp",
+      "nextState": "",
+      "sourceStateDuration": 1.0,
+      "sourceStateDurationOriginal": 1.0,
+      "sourceMotionDuration": 1.0,
+      "sourceAnimSpeed": 1.0,
+      "sourceLoop": false,
+      "hasSourceShow": false,
+      "sourceShow": false
+    },
+    {
+      "state": "NASOD_GUARD_DAMAGE_AIR_FALL",
+      "modelClip": "fall",
+      "sourceAnimation": "DamageAirFall",
+      "nextState": "",
+      "sourceStateDuration": 1.0,
+      "sourceStateDurationOriginal": 1.0,
+      "sourceMotionDuration": 1.0,
+      "sourceAnimSpeed": 1.0,
+      "sourceLoop": false,
+      "hasSourceShow": false,
+      "sourceShow": false
+    },
+    {
+      "state": "NASOD_GUARD_DAMAGE_AIR_DOWN_LANDING",
+      "modelClip": "air-landing",
+      "sourceAnimation": "DamageAirDownLanding",
+      "nextState": "",
+      "sourceStateDuration": 1.4666666984558105,
+      "sourceStateDurationOriginal": 1.4666666666666666,
+      "sourceMotionDuration": 1.4666666984558105,
+      "sourceAnimSpeed": 1.0,
+      "sourceLoop": false,
+      "hasSourceShow": false,
+      "sourceShow": false
+    },
+    {
+      "state": "NASOD_GUARD_STAND_UP_FRONT",
+      "modelClip": "get-up",
+      "sourceAnimation": "DamageStandUpFront",
+      "nextState": "",
+      "sourceStateDuration": 1.899999976158142,
+      "sourceStateDurationOriginal": 1.9,
+      "sourceMotionDuration": 1.899999976158142,
+      "sourceAnimSpeed": 1.0,
+      "sourceLoop": false,
+      "hasSourceShow": false,
+      "sourceShow": false
+    },
+    {
+      "state": "NASOD_GUARD_STAND_UP_BACK",
+      "modelClip": "get-up-back",
+      "sourceAnimation": "DamageStandUpBack",
+      "nextState": "",
+      "sourceStateDuration": 1.3333333730697632,
+      "sourceStateDurationOriginal": 1.3333333333333333,
+      "sourceMotionDuration": 1.3333333730697632,
+      "sourceAnimSpeed": 1.0,
+      "sourceLoop": false,
+      "hasSourceShow": false,
+      "sourceShow": false
+    },
+    {
+      "state": "NASOD_GUARD_DYING_LAND_FRONT",
+      "modelClip": "down-back",
+      "sourceAnimation": "DamageDownBack",
+      "nextState": "",
+      "sourceStateDuration": 1.600000023841858,
+      "sourceStateDurationOriginal": 1.6,
+      "sourceMotionDuration": 1.600000023841858,
+      "sourceAnimSpeed": 1.0,
+      "sourceLoop": false,
+      "hasSourceShow": false,
+      "sourceShow": false
+    },
+    {
+      "state": "NASOD_GUARD_DYING_LAND_BACK",
+      "modelClip": "down-back",
+      "sourceAnimation": "DamageDownBack",
+      "nextState": "",
+      "sourceStateDuration": 1.600000023841858,
+      "sourceStateDurationOriginal": 1.6,
+      "sourceMotionDuration": 1.600000023841858,
+      "sourceAnimSpeed": 1.0,
+      "sourceLoop": false,
+      "hasSourceShow": false,
+      "sourceShow": false
+    },
+    {
+      "state": "NASOD_GUARD_DYING_SKY",
+      "modelClip": "air-landing",
+      "sourceAnimation": "DamageAirDownLanding",
+      "nextState": "",
+      "sourceStateDuration": 1.4666666984558105,
+      "sourceStateDurationOriginal": 1.4666666666666666,
+      "sourceMotionDuration": 1.4666666984558105,
+      "sourceAnimSpeed": 1.0,
+      "sourceLoop": false,
+      "hasSourceShow": false,
+      "sourceShow": false
+    }
+  ]
+}

@@ -1,0 +1,5450 @@
+{
+  "schema": "below-bounded-recovery-local-lookup-policy-v21",
+  "producer": "size_review",
+  "sourceRulesSha256": "479a89b87a2e69732532ce978e3802d0047b434f2efd17785ebdc1c093233dcb",
+  "sourceNativeEquivalent": false,
+  "runtimeAdmitted": false,
+  "actualUnityVerified": false,
+  "modelChanges": 0,
+  "newImages": 0,
+  "sourceStatePriority": "Nonempty exact source-state cache plus six frozen selectors always wins; unknown source state rejects.",
+  "descendingJumpRows": [
+    {
+      "npc": "NUI_ARMADILLO_EARTH",
+      "kind": "armadillo-earth",
+      "sourceStateMustBeEmpty": true,
+      "physicalState": "Airborne",
+      "modelClip": "jump",
+      "maximumVy": 0,
+      "lookupClip": "fall",
+      "fallResolution": "existing-approved-library-clip",
+      "displayClip": "fall",
+      "nativeEquivalent": false,
+      "newImageCount": 0,
+      "timePolicy": "unchanged existing fall clip semantics; frozen policy36 fall rows play once then hold",
+      "reason": "Actual SourceHit Launch336, real Step to apex, SourceHit Hurt then Hurt expiry emits generic jump while vy<=0. Normalize LOCAL lookup only; preserve original physical state/clip/vy/clock. Explicit source-state resolution remains first.",
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-below-tunnel-art-v21\\armadillo-earth\\library-r1\\animations.json",
+        "sha256": "9c9b0f70d1417968582ea204af655f7dab7a3dc9fdbc8144c1a39873a40c5be7"
+      },
+      "atlas": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-below-tunnel-art-v21\\armadillo-earth\\library-r1\\atlas.png",
+        "sha256": "b9ef987dba26500abfb0fb881814e3a0fc8ad2d67f6baf58300da848e5680fb2"
+      },
+      "sourceApprovedLibrary": {
+        "path": "D:\\elsword_pixel\\tools\\runtime-drafts\\below-entry-v21\\candidate-r3\\art-approval-bindings\\NUI_ARMADILLO_EARTH.json",
+        "sha256": "962d1c90f3f0a03dcb32684307766e4f91e3df3d9de0664f8ab8edf2738143af"
+      },
+      "frozenFallRow": null,
+      "actualReproduction": {
+        "execution": {
+          "path": "D:\\elsword_pixel\\tools\\runtime-drafts\\below-entry-v21\\air-recovery-normalization-r13\\compound-actual-observations-r3\\execution-binding.json",
+          "sha256": "49f344f9c0f06c29fb05f3db99c6be3e920b369fddc2bb7a40d89133752ec372"
+        },
+        "report": {
+          "path": "D:\\elsword_pixel\\tools\\runtime-drafts\\below-entry-v21\\air-recovery-normalization-r13\\compound-actual-observations-r3\\report.json",
+          "sha256": "77683b9c4c4c4c213911b32cc3bef44a4b43f6b5ff4be38f5fd9d5b600f70f7b"
+        },
+        "observations": [
+          {
+            "observationIndex": 3,
+            "snapshot": {
+              "time": 0.6666668,
+              "npc": "NUI_ARMADILLO_EARTH",
+              "kind": "armadillo-earth",
+              "sourceState": "",
+              "physicalState": "Airborne",
+              "modelClip": "jump",
+              "clock": 0.0333333351,
+              "sourceClock": 0,
+              "x": 300,
+              "y": 72.66663,
+              "vx": 0,
+              "vy": -224.000092,
+              "hp": 998,
+              "active": true,
+              "grounded": false,
+              "stun": 0,
+              "knockdownOnLanding": false,
+              "pendingState": null,
+              "isGate": false,
+              "ai": true
+            },
+            "phase": "apex",
+            "hz": 30,
+            "selected": "jump",
+            "hold": false,
+            "error": null
+          },
+          {
+            "observationIndex": 10,
+            "snapshot": {
+              "time": 2.99999857,
+              "npc": "NUI_ARMADILLO_EARTH",
+              "kind": "armadillo-earth",
+              "sourceState": "",
+              "physicalState": "Airborne",
+              "modelClip": "jump",
+              "clock": 0.0333333351,
+              "sourceClock": 0,
+              "x": 300,
+              "y": 72.66663,
+              "vx": 0,
+              "vy": -224.000092,
+              "hp": 998,
+              "active": true,
+              "grounded": false,
+              "stun": 0,
+              "knockdownOnLanding": false,
+              "pendingState": null,
+              "isGate": false,
+              "ai": true
+            },
+            "phase": "apex",
+            "hz": 30,
+            "selected": "jump",
+            "hold": false,
+            "error": null
+          },
+          {
+            "observationIndex": 31,
+            "snapshot": {
+              "time": 0.650000036,
+              "npc": "NUI_ARMADILLO_EARTH",
+              "kind": "armadillo-earth",
+              "sourceState": "",
+              "physicalState": "Airborne",
+              "modelClip": "jump",
+              "clock": 0.0166666675,
+              "sourceClock": 0,
+              "x": 300,
+              "y": 81.06668,
+              "vx": 0,
+              "vy": -205.333389,
+              "hp": 998,
+              "active": true,
+              "grounded": false,
+              "stun": 0,
+              "knockdownOnLanding": false,
+              "pendingState": null,
+              "isGate": false,
+              "ai": true
+            },
+            "phase": "apex",
+            "hz": 60,
+            "selected": "jump",
+            "hold": false,
+            "error": null
+          },
+          {
+            "observationIndex": 38,
+            "snapshot": {
+              "time": 2.9833312,
+              "npc": "NUI_ARMADILLO_EARTH",
+              "kind": "armadillo-earth",
+              "sourceState": "",
+              "physicalState": "Airborne",
+              "modelClip": "jump",
+              "clock": 0.0166666675,
+              "sourceClock": 0,
+              "x": 300,
+              "y": 81.06668,
+              "vx": 0,
+              "vy": -205.333389,
+              "hp": 998,
+              "active": true,
+              "grounded": false,
+              "stun": 0,
+              "knockdownOnLanding": false,
+              "pendingState": null,
+              "isGate": false,
+              "ai": true
+            },
+            "phase": "apex",
+            "hz": 60,
+            "selected": "jump",
+            "hold": false,
+            "error": null
+          },
+          {
+            "observationIndex": 59,
+            "snapshot": {
+              "time": 0.649999738,
+              "npc": "NUI_ARMADILLO_EARTH",
+              "kind": "armadillo-earth",
+              "sourceState": "",
+              "physicalState": "Airborne",
+              "modelClip": "jump",
+              "clock": 0.008333334,
+              "sourceClock": 0,
+              "x": 300,
+              "y": 83.3222046,
+              "vx": 0,
+              "vy": -205.333359,
+              "hp": 998,
+              "active": true,
+              "grounded": false,
+              "stun": 0,
+              "knockdownOnLanding": false,
+              "pendingState": null,
+              "isGate": false,
+              "ai": true
+            },
+            "phase": "apex",
+            "hz": 120,
+            "selected": "jump",
+            "hold": false,
+            "error": null
+          },
+          {
+            "observationIndex": 66,
+            "snapshot": {
+              "time": 2.98334479,
+              "npc": "NUI_ARMADILLO_EARTH",
+              "kind": "armadillo-earth",
+              "sourceState": "",
+              "physicalState": "Airborne",
+              "modelClip": "jump",
+              "clock": 0.008333334,
+              "sourceClock": 0,
+              "x": 300,
+              "y": 83.3222046,
+              "vx": 0,
+              "vy": -205.333359,
+              "hp": 998,
+              "active": true,
+              "grounded": false,
+              "stun": 0,
+              "knockdownOnLanding": false,
+              "pendingState": null,
+              "isGate": false,
+              "ai": true
+            },
+            "phase": "apex",
+            "hz": 120,
+            "selected": "jump",
+            "hold": false,
+            "error": null
+          }
+        ]
+      }
+    },
+    {
+      "npc": "NUI_BAT_SONIC",
+      "kind": "bat-sonic",
+      "sourceStateMustBeEmpty": true,
+      "physicalState": "Airborne",
+      "modelClip": "jump",
+      "maximumVy": 0,
+      "lookupClip": "fall",
+      "fallResolution": "existing-approved-library-clip",
+      "displayClip": "fall",
+      "nativeEquivalent": false,
+      "newImageCount": 0,
+      "timePolicy": "unchanged existing fall clip semantics; frozen policy36 fall rows play once then hold",
+      "reason": "Actual SourceHit Launch336, real Step to apex, SourceHit Hurt then Hurt expiry emits generic jump while vy<=0. Normalize LOCAL lookup only; preserve original physical state/clip/vy/clock. Explicit source-state resolution remains first.",
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-below-tunnel-art-v21\\bat-sonic\\library-r1\\animations.json",
+        "sha256": "9b064493919f99bc360a622da7bde51e5b854be4939a045a613c63d76d4a126b"
+      },
+      "atlas": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-below-tunnel-art-v21\\bat-sonic\\library-r1\\atlas.png",
+        "sha256": "c9df88b3f4a75d5ad42e226f7357456b3cc0a28ed3441eef5070640b8f6e9d43"
+      },
+      "sourceApprovedLibrary": {
+        "path": "D:\\elsword_pixel\\tools\\runtime-drafts\\below-entry-v21\\candidate-r3\\art-approval-bindings\\NUI_BAT_SONIC.json",
+        "sha256": "1cacb762850e0f044a520f6ac3802d879f6a6fe61b3cd89f7aa65adb87d3b790"
+      },
+      "frozenFallRow": null,
+      "actualReproduction": {
+        "execution": {
+          "path": "D:\\elsword_pixel\\tools\\runtime-drafts\\below-entry-v21\\air-recovery-normalization-r13\\compound-actual-observations-r3\\execution-binding.json",
+          "sha256": "49f344f9c0f06c29fb05f3db99c6be3e920b369fddc2bb7a40d89133752ec372"
+        },
+        "report": {
+          "path": "D:\\elsword_pixel\\tools\\runtime-drafts\\below-entry-v21\\air-recovery-normalization-r13\\compound-actual-observations-r3\\report.json",
+          "sha256": "77683b9c4c4c4c213911b32cc3bef44a4b43f6b5ff4be38f5fd9d5b600f70f7b"
+        },
+        "observations": [
+          {
+            "observationIndex": 87,
+            "snapshot": {
+              "time": 0.6666668,
+              "npc": "NUI_BAT_SONIC",
+              "kind": "bat-sonic",
+              "sourceState": "",
+              "physicalState": "Airborne",
+              "modelClip": "jump",
+              "clock": 0.0333333351,
+              "sourceClock": 0,
+              "x": 300,
+              "y": 72.66663,
+              "vx": 0,
+              "vy": -224.000092,
+              "hp": 998,
+              "active": true,
+              "grounded": false,
+              "stun": 0,
+              "knockdownOnLanding": false,
+              "pendingState": null,
+              "isGate": false,
+              "ai": true
+            },
+            "phase": "apex",
+            "hz": 30,
+            "selected": "jump",
+            "hold": false,
+            "error": null
+          },
+          {
+            "observationIndex": 94,
+            "snapshot": {
+              "time": 2.99999857,
+              "npc": "NUI_BAT_SONIC",
+              "kind": "bat-sonic",
+              "sourceState": "",
+              "physicalState": "Airborne",
+              "modelClip": "jump",
+              "clock": 0.0333333351,
+              "sourceClock": 0,
+              "x": 300,
+              "y": 72.66663,
+              "vx": 0,
+              "vy": -224.000092,
+              "hp": 998,
+              "active": true,
+              "grounded": false,
+              "stun": 0,
+              "knockdownOnLanding": false,
+              "pendingState": null,
+              "isGate": false,
+              "ai": true
+            },
+            "phase": "apex",
+            "hz": 30,
+            "selected": "jump",
+            "hold": false,
+            "error": null
+          },
+          {
+            "observationIndex": 115,
+            "snapshot": {
+              "time": 0.650000036,
+              "npc": "NUI_BAT_SONIC",
+              "kind": "bat-sonic",
+              "sourceState": "",
+              "physicalState": "Airborne",
+              "modelClip": "jump",
+              "clock": 0.0166666675,
+              "sourceClock": 0,
+              "x": 300,
+              "y": 81.06668,
+              "vx": 0,
+              "vy": -205.333389,
+              "hp": 998,
+              "active": true,
+              "grounded": false,
+              "stun": 0,
+              "knockdownOnLanding": false,
+              "pendingState": null,
+              "isGate": false,
+              "ai": true
+            },
+            "phase": "apex",
+            "hz": 60,
+            "selected": "jump",
+            "hold": false,
+            "error": null
+          },
+          {
+            "observationIndex": 122,
+            "snapshot": {
+              "time": 2.9833312,
+              "npc": "NUI_BAT_SONIC",
+              "kind": "bat-sonic",
+              "sourceState": "",
+              "physicalState": "Airborne",
+              "modelClip": "jump",
+              "clock": 0.0166666675,
+              "sourceClock": 0,
+              "x": 300,
+              "y": 81.06668,
+              "vx": 0,
+              "vy": -205.333389,
+              "hp": 998,
+              "active": true,
+              "grounded": false,
+              "stun": 0,
+              "knockdownOnLanding": false,
+              "pendingState": null,
+              "isGate": false,
+              "ai": true
+            },
+            "phase": "apex",
+            "hz": 60,
+            "selected": "jump",
+            "hold": false,
+            "error": null
+          },
+          {
+            "observationIndex": 143,
+            "snapshot": {
+              "time": 0.649999738,
+              "npc": "NUI_BAT_SONIC",
+              "kind": "bat-sonic",
+              "sourceState": "",
+              "physicalState": "Airborne",
+              "modelClip": "jump",
+              "clock": 0.008333334,
+              "sourceClock": 0,
+              "x": 300,
+              "y": 83.3222046,
+              "vx": 0,
+              "vy": -205.333359,
+              "hp": 998,
+              "active": true,
+              "grounded": false,
+              "stun": 0,
+              "knockdownOnLanding": false,
+              "pendingState": null,
+              "isGate": false,
+              "ai": true
+            },
+            "phase": "apex",
+            "hz": 120,
+            "selected": "jump",
+            "hold": false,
+            "error": null
+          },
+          {
+            "observationIndex": 150,
+            "snapshot": {
+              "time": 2.98334479,
+              "npc": "NUI_BAT_SONIC",
+              "kind": "bat-sonic",
+              "sourceState": "",
+              "physicalState": "Airborne",
+              "modelClip": "jump",
+              "clock": 0.008333334,
+              "sourceClock": 0,
+              "x": 300,
+              "y": 83.3222046,
+              "vx": 0,
+              "vy": -205.333359,
+              "hp": 998,
+              "active": true,
+              "grounded": false,
+              "stun": 0,
+              "knockdownOnLanding": false,
+              "pendingState": null,
+              "isGate": false,
+              "ai": true
+            },
+            "phase": "apex",
+            "hz": 120,
+            "selected": "jump",
+            "hold": false,
+            "error": null
+          }
+        ]
+      }
+    },
+    {
+      "npc": "NUI_CANNON_MINI",
+      "kind": "cannon-mini",
+      "sourceStateMustBeEmpty": true,
+      "physicalState": "Airborne",
+      "modelClip": "jump",
+      "maximumVy": 0,
+      "lookupClip": "fall",
+      "fallResolution": "existing-frozen-policy36-fall-row",
+      "displayClip": "idle",
+      "nativeEquivalent": false,
+      "newImageCount": 0,
+      "timePolicy": "unchanged existing fall clip semantics; frozen policy36 fall rows play once then hold",
+      "reason": "Actual SourceHit Launch336, real Step to apex, SourceHit Hurt then Hurt expiry emits generic jump while vy<=0. Normalize LOCAL lookup only; preserve original physical state/clip/vy/clock. Explicit source-state resolution remains first.",
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-art-v19\\source-point-props-r1\\cannon-mini\\animations.json",
+        "sha256": "3c42cc57581c65284a10104e88bd30fba5652b102361886a4531bc57d2a5ab74"
+      },
+      "atlas": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-art-v19\\source-point-props-r1\\cannon-mini\\atlas.png",
+        "sha256": "24b6f67ae3f6ccbc4935122a36e9a66bee671994cfc52837e0ea9f6462146be7"
+      },
+      "sourceApprovedLibrary": {
+        "path": "D:\\elsword_pixel\\tools\\runtime-drafts\\below-entry-v21\\candidate-r3\\art-approval-bindings\\NUI_CANNON_MINI.json",
+        "sha256": "e7347e2edc2fc01146abcfc120f181a6f761281f2d754354429c6e8445cde6c3"
+      },
+      "frozenFallRow": {
+        "npc": "NUI_CANNON_MINI",
+        "kind": "cannon-mini",
+        "physicalState": 1,
+        "physicalStateName": "Airborne",
+        "modelClip": "fall",
+        "sourceState": "CANNON_MINI_DAMAGE_SMALL",
+        "sourceAnimation": "Wait",
+        "displayClip": "idle",
+        "libraryDurationSeconds": 1.0,
+        "libraryLoop": true,
+        "reason": "No original matching generic physical motion is declared for this exact identity. Reuse its approved Wait whole clip for this observed model state/clip only; keep physics/HP/source state expiry unchanged, play available clip once and hold final frame.",
+        "nativeEquivalent": false,
+        "timePolicy": "play-approved-clip-once-then-hold-final-frame",
+        "animations": {
+          "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-art-v19\\source-point-props-r1\\cannon-mini\\animations.json",
+          "sha256": "3c42cc57581c65284a10104e88bd30fba5652b102361886a4531bc57d2a5ab74"
+        },
+        "atlas": {
+          "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-art-v19\\source-point-props-r1\\cannon-mini\\atlas.png",
+          "sha256": "24b6f67ae3f6ccbc4935122a36e9a66bee671994cfc52837e0ea9f6462146be7"
+        },
+        "actualReproduction": {
+          "report": {
+            "path": "D:\\elsword_pixel\\tools\\runtime-drafts\\below-entry-v21\\reaction-gap-probe-r1\\report.json",
+            "sha256": "fbf76002f8bc41fdb1d04d3b3b56e6dbf545ae40972165dba682edc9139ec2b7"
+          },
+          "observations": [
+            {
+              "reaction": "Launch",
+              "observation": 2,
+              "time": 0.25,
+              "physicalState": "Airborne",
+              "modelClip": "fall"
+            }
+          ]
+        },
+        "sourceApprovedLibrary": {
+          "path": "D:\\elsword_pixel\\tools\\runtime-drafts\\below-entry-v21\\candidate-r3\\art-approval-bindings\\NUI_CANNON_MINI.json",
+          "sha256": "e7347e2edc2fc01146abcfc120f181a6f761281f2d754354429c6e8445cde6c3"
+        },
+        "sourceNativeMotionSeconds": 1.0,
+        "sourceAnimSpeed": 1,
+        "sourceEffectivePlaybackSeconds": 1.0,
+        "genericPhysicalStateDurationIsNotSourceMotionDuration": true
+      },
+      "actualReproduction": {
+        "execution": {
+          "path": "D:\\elsword_pixel\\tools\\runtime-drafts\\below-entry-v21\\air-recovery-normalization-r13\\compound-actual-observations-r3\\execution-binding.json",
+          "sha256": "49f344f9c0f06c29fb05f3db99c6be3e920b369fddc2bb7a40d89133752ec372"
+        },
+        "report": {
+          "path": "D:\\elsword_pixel\\tools\\runtime-drafts\\below-entry-v21\\air-recovery-normalization-r13\\compound-actual-observations-r3\\report.json",
+          "sha256": "77683b9c4c4c4c213911b32cc3bef44a4b43f6b5ff4be38f5fd9d5b600f70f7b"
+        },
+        "observations": [
+          {
+            "observationIndex": 321,
+            "snapshot": {
+              "time": 0.6666668,
+              "npc": "NUI_CANNON_MINI",
+              "kind": "cannon-mini",
+              "sourceState": "",
+              "physicalState": "Airborne",
+              "modelClip": "jump",
+              "clock": 0.0333333351,
+              "sourceClock": 0,
+              "x": 300,
+              "y": 72.66663,
+              "vx": 0,
+              "vy": -224.000092,
+              "hp": 998,
+              "active": true,
+              "grounded": false,
+              "stun": 0,
+              "knockdownOnLanding": false,
+              "pendingState": null,
+              "isGate": false,
+              "ai": true
+            },
+            "phase": "apex",
+            "hz": 30,
+            "selected": null,
+            "hold": false,
+            "error": "Below unknown unbound physical reaction NUI_CANNON_MINI/Airborne/jump"
+          },
+          {
+            "observationIndex": 330,
+            "snapshot": {
+              "time": 2.99999857,
+              "npc": "NUI_CANNON_MINI",
+              "kind": "cannon-mini",
+              "sourceState": "",
+              "physicalState": "Airborne",
+              "modelClip": "jump",
+              "clock": 0.0333333351,
+              "sourceClock": 0,
+              "x": 300,
+              "y": 72.66663,
+              "vx": 0,
+              "vy": -224.000092,
+              "hp": 998,
+              "active": true,
+              "grounded": false,
+              "stun": 0,
+              "knockdownOnLanding": false,
+              "pendingState": null,
+              "isGate": false,
+              "ai": true
+            },
+            "phase": "apex",
+            "hz": 30,
+            "selected": null,
+            "hold": false,
+            "error": "Below unknown unbound physical reaction NUI_CANNON_MINI/Airborne/jump"
+          },
+          {
+            "observationIndex": 357,
+            "snapshot": {
+              "time": 0.650000036,
+              "npc": "NUI_CANNON_MINI",
+              "kind": "cannon-mini",
+              "sourceState": "",
+              "physicalState": "Airborne",
+              "modelClip": "jump",
+              "clock": 0.0166666675,
+              "sourceClock": 0,
+              "x": 300,
+              "y": 81.06668,
+              "vx": 0,
+              "vy": -205.333389,
+              "hp": 998,
+              "active": true,
+              "grounded": false,
+              "stun": 0,
+              "knockdownOnLanding": false,
+              "pendingState": null,
+              "isGate": false,
+              "ai": true
+            },
+            "phase": "apex",
+            "hz": 60,
+            "selected": null,
+            "hold": false,
+            "error": "Below unknown unbound physical reaction NUI_CANNON_MINI/Airborne/jump"
+          },
+          {
+            "observationIndex": 365,
+            "snapshot": {
+              "time": 2.9833312,
+              "npc": "NUI_CANNON_MINI",
+              "kind": "cannon-mini",
+              "sourceState": "",
+              "physicalState": "Airborne",
+              "modelClip": "jump",
+              "clock": 0.0166666675,
+              "sourceClock": 0,
+              "x": 300,
+              "y": 81.06668,
+              "vx": 0,
+              "vy": -205.333389,
+              "hp": 998,
+              "active": true,
+              "grounded": false,
+              "stun": 0,
+              "knockdownOnLanding": false,
+              "pendingState": null,
+              "isGate": false,
+              "ai": true
+            },
+            "phase": "apex",
+            "hz": 60,
+            "selected": null,
+            "hold": false,
+            "error": "Below unknown unbound physical reaction NUI_CANNON_MINI/Airborne/jump"
+          },
+          {
+            "observationIndex": 391,
+            "snapshot": {
+              "time": 0.649999738,
+              "npc": "NUI_CANNON_MINI",
+              "kind": "cannon-mini",
+              "sourceState": "",
+              "physicalState": "Airborne",
+              "modelClip": "jump",
+              "clock": 0.008333334,
+              "sourceClock": 0,
+              "x": 300,
+              "y": 83.3222046,
+              "vx": 0,
+              "vy": -205.333359,
+              "hp": 998,
+              "active": true,
+              "grounded": false,
+              "stun": 0,
+              "knockdownOnLanding": false,
+              "pendingState": null,
+              "isGate": false,
+              "ai": true
+            },
+            "phase": "apex",
+            "hz": 120,
+            "selected": null,
+            "hold": false,
+            "error": "Below unknown unbound physical reaction NUI_CANNON_MINI/Airborne/jump"
+          },
+          {
+            "observationIndex": 399,
+            "snapshot": {
+              "time": 2.98334479,
+              "npc": "NUI_CANNON_MINI",
+              "kind": "cannon-mini",
+              "sourceState": "",
+              "physicalState": "Airborne",
+              "modelClip": "jump",
+              "clock": 0.008333334,
+              "sourceClock": 0,
+              "x": 300,
+              "y": 83.3222046,
+              "vx": 0,
+              "vy": -205.333359,
+              "hp": 998,
+              "active": true,
+              "grounded": false,
+              "stun": 0,
+              "knockdownOnLanding": false,
+              "pendingState": null,
+              "isGate": false,
+              "ai": true
+            },
+            "phase": "apex",
+            "hz": 120,
+            "selected": null,
+            "hold": false,
+            "error": "Below unknown unbound physical reaction NUI_CANNON_MINI/Airborne/jump"
+          }
+        ]
+      }
+    },
+    {
+      "npc": "NUI_CANNON_MINI_UP",
+      "kind": "cannon-mini-up",
+      "sourceStateMustBeEmpty": true,
+      "physicalState": "Airborne",
+      "modelClip": "jump",
+      "maximumVy": 0,
+      "lookupClip": "fall",
+      "fallResolution": "existing-frozen-policy36-fall-row",
+      "displayClip": "idle",
+      "nativeEquivalent": false,
+      "newImageCount": 0,
+      "timePolicy": "unchanged existing fall clip semantics; frozen policy36 fall rows play once then hold",
+      "reason": "Actual SourceHit Launch336, real Step to apex, SourceHit Hurt then Hurt expiry emits generic jump while vy<=0. Normalize LOCAL lookup only; preserve original physical state/clip/vy/clock. Explicit source-state resolution remains first.",
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-below-mini-up-art-v21\\initial-r1\\animations.json",
+        "sha256": "d9f22797fe455e2d54eabd016216b75fd80f4ea28dc8f960e178536145aef241"
+      },
+      "atlas": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-below-mini-up-art-v21\\initial-r1\\atlas.png",
+        "sha256": "24b6f67ae3f6ccbc4935122a36e9a66bee671994cfc52837e0ea9f6462146be7"
+      },
+      "sourceApprovedLibrary": {
+        "path": "D:\\elsword_pixel\\tools\\runtime-drafts\\below-entry-v21\\candidate-r3\\art-approval-bindings\\NUI_CANNON_MINI_UP.json",
+        "sha256": "1a4f3075cda2f2ac585c57911cd644a3a31d09dcaf9d928b9c83685445968d7c"
+      },
+      "frozenFallRow": {
+        "npc": "NUI_CANNON_MINI_UP",
+        "kind": "cannon-mini-up",
+        "physicalState": 1,
+        "physicalStateName": "Airborne",
+        "modelClip": "fall",
+        "sourceState": "CANNON_MINI_UP_DAMAGE_SMALL",
+        "sourceAnimation": "Wait",
+        "displayClip": "idle",
+        "libraryDurationSeconds": 1.0,
+        "libraryLoop": true,
+        "reason": "No original matching generic physical motion is declared for this exact identity. Reuse its approved Wait whole clip for this observed model state/clip only; keep physics/HP/source state expiry unchanged, play available clip once and hold final frame.",
+        "nativeEquivalent": false,
+        "timePolicy": "play-approved-clip-once-then-hold-final-frame",
+        "animations": {
+          "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-below-mini-up-art-v21\\initial-r1\\animations.json",
+          "sha256": "d9f22797fe455e2d54eabd016216b75fd80f4ea28dc8f960e178536145aef241"
+        },
+        "atlas": {
+          "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-below-mini-up-art-v21\\initial-r1\\atlas.png",
+          "sha256": "24b6f67ae3f6ccbc4935122a36e9a66bee671994cfc52837e0ea9f6462146be7"
+        },
+        "actualReproduction": {
+          "report": {
+            "path": "D:\\elsword_pixel\\tools\\runtime-drafts\\below-entry-v21\\reaction-gap-probe-r1\\report.json",
+            "sha256": "fbf76002f8bc41fdb1d04d3b3b56e6dbf545ae40972165dba682edc9139ec2b7"
+          },
+          "observations": [
+            {
+              "reaction": "Launch",
+              "observation": 2,
+              "time": 0.25,
+              "physicalState": "Airborne",
+              "modelClip": "fall"
+            }
+          ]
+        },
+        "sourceApprovedLibrary": {
+          "path": "D:\\elsword_pixel\\tools\\runtime-drafts\\below-entry-v21\\candidate-r3\\art-approval-bindings\\NUI_CANNON_MINI_UP.json",
+          "sha256": "1a4f3075cda2f2ac585c57911cd644a3a31d09dcaf9d928b9c83685445968d7c"
+        },
+        "sourceNativeMotionSeconds": 1.0,
+        "sourceAnimSpeed": 1,
+        "sourceEffectivePlaybackSeconds": 1.0,
+        "genericPhysicalStateDurationIsNotSourceMotionDuration": true
+      },
+      "actualReproduction": {
+        "execution": {
+          "path": "D:\\elsword_pixel\\tools\\runtime-drafts\\below-entry-v21\\air-recovery-normalization-r13\\compound-actual-observations-r3\\execution-binding.json",
+          "sha256": "49f344f9c0f06c29fb05f3db99c6be3e920b369fddc2bb7a40d89133752ec372"
+        },
+        "report": {
+          "path": "D:\\elsword_pixel\\tools\\runtime-drafts\\below-entry-v21\\air-recovery-normalization-r13\\compound-actual-observations-r3\\report.json",
+          "sha256": "77683b9c4c4c4c213911b32cc3bef44a4b43f6b5ff4be38f5fd9d5b600f70f7b"
+        },
+        "observations": [
+          {
+            "observationIndex": 425,
+            "snapshot": {
+              "time": 0.6666668,
+              "npc": "NUI_CANNON_MINI_UP",
+              "kind": "cannon-mini-up",
+              "sourceState": "",
+              "physicalState": "Airborne",
+              "modelClip": "jump",
+              "clock": 0.0333333351,
+              "sourceClock": 0,
+              "x": 300,
+              "y": 72.66663,
+              "vx": 0,
+              "vy": -224.000092,
+              "hp": 998,
+              "active": true,
+              "grounded": false,
+              "stun": 0,
+              "knockdownOnLanding": false,
+              "pendingState": null,
+              "isGate": false,
+              "ai": true
+            },
+            "phase": "apex",
+            "hz": 30,
+            "selected": null,
+            "hold": false,
+            "error": "Below unknown unbound physical reaction NUI_CANNON_MINI_UP/Airborne/jump"
+          },
+          {
+            "observationIndex": 443,
+            "snapshot": {
+              "time": 0.650000036,
+              "npc": "NUI_CANNON_MINI_UP",
+              "kind": "cannon-mini-up",
+              "sourceState": "",
+              "physicalState": "Airborne",
+              "modelClip": "jump",
+              "clock": 0.0166666675,
+              "sourceClock": 0,
+              "x": 300,
+              "y": 81.06668,
+              "vx": 0,
+              "vy": -205.333389,
+              "hp": 998,
+              "active": true,
+              "grounded": false,
+              "stun": 0,
+              "knockdownOnLanding": false,
+              "pendingState": null,
+              "isGate": false,
+              "ai": true
+            },
+            "phase": "apex",
+            "hz": 60,
+            "selected": null,
+            "hold": false,
+            "error": "Below unknown unbound physical reaction NUI_CANNON_MINI_UP/Airborne/jump"
+          },
+          {
+            "observationIndex": 461,
+            "snapshot": {
+              "time": 0.649999738,
+              "npc": "NUI_CANNON_MINI_UP",
+              "kind": "cannon-mini-up",
+              "sourceState": "",
+              "physicalState": "Airborne",
+              "modelClip": "jump",
+              "clock": 0.008333334,
+              "sourceClock": 0,
+              "x": 300,
+              "y": 83.3222046,
+              "vx": 0,
+              "vy": -205.333359,
+              "hp": 998,
+              "active": true,
+              "grounded": false,
+              "stun": 0,
+              "knockdownOnLanding": false,
+              "pendingState": null,
+              "isGate": false,
+              "ai": true
+            },
+            "phase": "apex",
+            "hz": 120,
+            "selected": null,
+            "hold": false,
+            "error": "Below unknown unbound physical reaction NUI_CANNON_MINI_UP/Airborne/jump"
+          }
+        ]
+      }
+    },
+    {
+      "npc": "NUI_NASOD_MINER_FAT_C_DEFECT",
+      "kind": "nasod-miner-fat-c-defect",
+      "sourceStateMustBeEmpty": true,
+      "physicalState": "Airborne",
+      "modelClip": "jump",
+      "maximumVy": 0,
+      "lookupClip": "fall",
+      "fallResolution": "existing-approved-library-clip",
+      "displayClip": "fall",
+      "nativeEquivalent": false,
+      "newImageCount": 0,
+      "timePolicy": "unchanged existing fall clip semantics; frozen policy36 fall rows play once then hold",
+      "reason": "Actual SourceHit Launch336, real Step to apex, SourceHit Hurt then Hurt expiry emits generic jump while vy<=0. Normalize LOCAL lookup only; preserve original physical state/clip/vy/clock. Explicit source-state resolution remains first.",
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-below-tunnel-art-v21\\nasod-miner-fat-c-defect\\library-r2\\animations.json",
+        "sha256": "a89d0faae427a9d250b99ab89d0dfd18daadf52648c8eee9d0ffe78451f1164e"
+      },
+      "atlas": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-below-tunnel-art-v21\\nasod-miner-fat-c-defect\\library-r2\\atlas.png",
+        "sha256": "09fcf22ad8bc103b9f17caa1cad847a9fdefbeede309d30fbc586abe7a597923"
+      },
+      "sourceApprovedLibrary": {
+        "path": "D:\\elsword_pixel\\tools\\runtime-drafts\\below-entry-v21\\candidate-r3\\art-approval-bindings\\NUI_NASOD_MINER_FAT_C_DEFECT.json",
+        "sha256": "be092094614a5d39be46805b4a2d552939c3a2dd25904e2e175d4b3519504239"
+      },
+      "frozenFallRow": null,
+      "actualReproduction": {
+        "execution": {
+          "path": "D:\\elsword_pixel\\tools\\runtime-drafts\\below-entry-v21\\air-recovery-normalization-r13\\compound-actual-observations-r3\\execution-binding.json",
+          "sha256": "49f344f9c0f06c29fb05f3db99c6be3e920b369fddc2bb7a40d89133752ec372"
+        },
+        "report": {
+          "path": "D:\\elsword_pixel\\tools\\runtime-drafts\\below-entry-v21\\air-recovery-normalization-r13\\compound-actual-observations-r3\\report.json",
+          "sha256": "77683b9c4c4c4c213911b32cc3bef44a4b43f6b5ff4be38f5fd9d5b600f70f7b"
+        },
+        "observations": [
+          {
+            "observationIndex": 479,
+            "snapshot": {
+              "time": 0.6666668,
+              "npc": "NUI_NASOD_MINER_FAT_C_DEFECT",
+              "kind": "nasod-miner-fat-c-defect",
+              "sourceState": "",
+              "physicalState": "Airborne",
+              "modelClip": "jump",
+              "clock": 0.0333333351,
+              "sourceClock": 0,
+              "x": 300,
+              "y": 72.66663,
+              "vx": 0,
+              "vy": -224.000092,
+              "hp": 998,
+              "active": true,
+              "grounded": false,
+              "stun": 0,
+              "knockdownOnLanding": false,
+              "pendingState": null,
+              "isGate": false,
+              "ai": true
+            },
+            "phase": "apex",
+            "hz": 30,
+            "selected": "jump",
+            "hold": false,
+            "error": null
+          },
+          {
+            "observationIndex": 486,
+            "snapshot": {
+              "time": 2.99999857,
+              "npc": "NUI_NASOD_MINER_FAT_C_DEFECT",
+              "kind": "nasod-miner-fat-c-defect",
+              "sourceState": "",
+              "physicalState": "Airborne",
+              "modelClip": "jump",
+              "clock": 0.0333333351,
+              "sourceClock": 0,
+              "x": 300,
+              "y": 72.66663,
+              "vx": 0,
+              "vy": -224.000092,
+              "hp": 998,
+              "active": true,
+              "grounded": false,
+              "stun": 0,
+              "knockdownOnLanding": false,
+              "pendingState": null,
+              "isGate": false,
+              "ai": true
+            },
+            "phase": "apex",
+            "hz": 30,
+            "selected": "jump",
+            "hold": false,
+            "error": null
+          },
+          {
+            "observationIndex": 507,
+            "snapshot": {
+              "time": 0.650000036,
+              "npc": "NUI_NASOD_MINER_FAT_C_DEFECT",
+              "kind": "nasod-miner-fat-c-defect",
+              "sourceState": "",
+              "physicalState": "Airborne",
+              "modelClip": "jump",
+              "clock": 0.0166666675,
+              "sourceClock": 0,
+              "x": 300,
+              "y": 81.06668,
+              "vx": 0,
+              "vy": -205.333389,
+              "hp": 998,
+              "active": true,
+              "grounded": false,
+              "stun": 0,
+              "knockdownOnLanding": false,
+              "pendingState": null,
+              "isGate": false,
+              "ai": true
+            },
+            "phase": "apex",
+            "hz": 60,
+            "selected": "jump",
+            "hold": false,
+            "error": null
+          },
+          {
+            "observationIndex": 514,
+            "snapshot": {
+              "time": 2.9833312,
+              "npc": "NUI_NASOD_MINER_FAT_C_DEFECT",
+              "kind": "nasod-miner-fat-c-defect",
+              "sourceState": "",
+              "physicalState": "Airborne",
+              "modelClip": "jump",
+              "clock": 0.0166666675,
+              "sourceClock": 0,
+              "x": 300,
+              "y": 81.06668,
+              "vx": 0,
+              "vy": -205.333389,
+              "hp": 998,
+              "active": true,
+              "grounded": false,
+              "stun": 0,
+              "knockdownOnLanding": false,
+              "pendingState": null,
+              "isGate": false,
+              "ai": true
+            },
+            "phase": "apex",
+            "hz": 60,
+            "selected": "jump",
+            "hold": false,
+            "error": null
+          },
+          {
+            "observationIndex": 535,
+            "snapshot": {
+              "time": 0.649999738,
+              "npc": "NUI_NASOD_MINER_FAT_C_DEFECT",
+              "kind": "nasod-miner-fat-c-defect",
+              "sourceState": "",
+              "physicalState": "Airborne",
+              "modelClip": "jump",
+              "clock": 0.008333334,
+              "sourceClock": 0,
+              "x": 300,
+              "y": 83.3222046,
+              "vx": 0,
+              "vy": -205.333359,
+              "hp": 998,
+              "active": true,
+              "grounded": false,
+              "stun": 0,
+              "knockdownOnLanding": false,
+              "pendingState": null,
+              "isGate": false,
+              "ai": true
+            },
+            "phase": "apex",
+            "hz": 120,
+            "selected": "jump",
+            "hold": false,
+            "error": null
+          },
+          {
+            "observationIndex": 542,
+            "snapshot": {
+              "time": 2.98334479,
+              "npc": "NUI_NASOD_MINER_FAT_C_DEFECT",
+              "kind": "nasod-miner-fat-c-defect",
+              "sourceState": "",
+              "physicalState": "Airborne",
+              "modelClip": "jump",
+              "clock": 0.008333334,
+              "sourceClock": 0,
+              "x": 300,
+              "y": 83.3222046,
+              "vx": 0,
+              "vy": -205.333359,
+              "hp": 998,
+              "active": true,
+              "grounded": false,
+              "stun": 0,
+              "knockdownOnLanding": false,
+              "pendingState": null,
+              "isGate": false,
+              "ai": true
+            },
+            "phase": "apex",
+            "hz": 120,
+            "selected": "jump",
+            "hold": false,
+            "error": null
+          }
+        ]
+      }
+    },
+    {
+      "npc": "NUI_NASOD_MINER_THIN_DEFECT",
+      "kind": "nasod-miner-thin-defect",
+      "sourceStateMustBeEmpty": true,
+      "physicalState": "Airborne",
+      "modelClip": "jump",
+      "maximumVy": 0,
+      "lookupClip": "fall",
+      "fallResolution": "existing-approved-library-clip",
+      "displayClip": "fall",
+      "nativeEquivalent": false,
+      "newImageCount": 0,
+      "timePolicy": "unchanged existing fall clip semantics; frozen policy36 fall rows play once then hold",
+      "reason": "Actual SourceHit Launch336, real Step to apex, SourceHit Hurt then Hurt expiry emits generic jump while vy<=0. Normalize LOCAL lookup only; preserve original physical state/clip/vy/clock. Explicit source-state resolution remains first.",
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-below-tunnel-art-v21\\review-r2\\nasod-miner-thin-defect\\animations.json",
+        "sha256": "03784e067aec06489e0e1103c708fba1612cd669975c677344475a871839184b"
+      },
+      "atlas": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-below-tunnel-art-v21\\review-r2\\nasod-miner-thin-defect\\atlas.png",
+        "sha256": "7a581c65d890db143263b5e0a02ec84a11c225f39c7556eb080b98bd8d3412a5"
+      },
+      "sourceApprovedLibrary": {
+        "path": "D:\\elsword_pixel\\tools\\runtime-drafts\\below-entry-v21\\candidate-r3\\art-approval-bindings\\NUI_NASOD_MINER_THIN_DEFECT.json",
+        "sha256": "6538ec7485fae53952635081a41feb289d17f6c1f19dd7eabfb4b371cf64419d"
+      },
+      "frozenFallRow": null,
+      "actualReproduction": {
+        "execution": {
+          "path": "D:\\elsword_pixel\\tools\\runtime-drafts\\below-entry-v21\\air-recovery-normalization-r13\\compound-actual-observations-r3\\execution-binding.json",
+          "sha256": "49f344f9c0f06c29fb05f3db99c6be3e920b369fddc2bb7a40d89133752ec372"
+        },
+        "report": {
+          "path": "D:\\elsword_pixel\\tools\\runtime-drafts\\below-entry-v21\\air-recovery-normalization-r13\\compound-actual-observations-r3\\report.json",
+          "sha256": "77683b9c4c4c4c213911b32cc3bef44a4b43f6b5ff4be38f5fd9d5b600f70f7b"
+        },
+        "observations": [
+          {
+            "observationIndex": 581,
+            "snapshot": {
+              "time": 0.6666668,
+              "npc": "NUI_NASOD_MINER_THIN_DEFECT",
+              "kind": "nasod-miner-thin-defect",
+              "sourceState": "",
+              "physicalState": "Airborne",
+              "modelClip": "jump",
+              "clock": 0.0333333351,
+              "sourceClock": 0,
+              "x": 300,
+              "y": 72.66663,
+              "vx": 0,
+              "vy": -224.000092,
+              "hp": 998,
+              "active": true,
+              "grounded": false,
+              "stun": 0,
+              "knockdownOnLanding": false,
+              "pendingState": null,
+              "isGate": false,
+              "ai": true
+            },
+            "phase": "apex",
+            "hz": 30,
+            "selected": "jump",
+            "hold": false,
+            "error": null
+          },
+          {
+            "observationIndex": 588,
+            "snapshot": {
+              "time": 2.99999857,
+              "npc": "NUI_NASOD_MINER_THIN_DEFECT",
+              "kind": "nasod-miner-thin-defect",
+              "sourceState": "",
+              "physicalState": "Airborne",
+              "modelClip": "jump",
+              "clock": 0.0333333351,
+              "sourceClock": 0,
+              "x": 300,
+              "y": 72.66663,
+              "vx": 0,
+              "vy": -224.000092,
+              "hp": 998,
+              "active": true,
+              "grounded": false,
+              "stun": 0,
+              "knockdownOnLanding": false,
+              "pendingState": null,
+              "isGate": false,
+              "ai": true
+            },
+            "phase": "apex",
+            "hz": 30,
+            "selected": "jump",
+            "hold": false,
+            "error": null
+          },
+          {
+            "observationIndex": 609,
+            "snapshot": {
+              "time": 0.650000036,
+              "npc": "NUI_NASOD_MINER_THIN_DEFECT",
+              "kind": "nasod-miner-thin-defect",
+              "sourceState": "",
+              "physicalState": "Airborne",
+              "modelClip": "jump",
+              "clock": 0.0166666675,
+              "sourceClock": 0,
+              "x": 300,
+              "y": 81.06668,
+              "vx": 0,
+              "vy": -205.333389,
+              "hp": 998,
+              "active": true,
+              "grounded": false,
+              "stun": 0,
+              "knockdownOnLanding": false,
+              "pendingState": null,
+              "isGate": false,
+              "ai": true
+            },
+            "phase": "apex",
+            "hz": 60,
+            "selected": "jump",
+            "hold": false,
+            "error": null
+          },
+          {
+            "observationIndex": 616,
+            "snapshot": {
+              "time": 2.9833312,
+              "npc": "NUI_NASOD_MINER_THIN_DEFECT",
+              "kind": "nasod-miner-thin-defect",
+              "sourceState": "",
+              "physicalState": "Airborne",
+              "modelClip": "jump",
+              "clock": 0.0166666675,
+              "sourceClock": 0,
+              "x": 300,
+              "y": 81.06668,
+              "vx": 0,
+              "vy": -205.333389,
+              "hp": 998,
+              "active": true,
+              "grounded": false,
+              "stun": 0,
+              "knockdownOnLanding": false,
+              "pendingState": null,
+              "isGate": false,
+              "ai": true
+            },
+            "phase": "apex",
+            "hz": 60,
+            "selected": "jump",
+            "hold": false,
+            "error": null
+          },
+          {
+            "observationIndex": 637,
+            "snapshot": {
+              "time": 0.649999738,
+              "npc": "NUI_NASOD_MINER_THIN_DEFECT",
+              "kind": "nasod-miner-thin-defect",
+              "sourceState": "",
+              "physicalState": "Airborne",
+              "modelClip": "jump",
+              "clock": 0.008333334,
+              "sourceClock": 0,
+              "x": 300,
+              "y": 83.3222046,
+              "vx": 0,
+              "vy": -205.333359,
+              "hp": 998,
+              "active": true,
+              "grounded": false,
+              "stun": 0,
+              "knockdownOnLanding": false,
+              "pendingState": null,
+              "isGate": false,
+              "ai": true
+            },
+            "phase": "apex",
+            "hz": 120,
+            "selected": "jump",
+            "hold": false,
+            "error": null
+          },
+          {
+            "observationIndex": 644,
+            "snapshot": {
+              "time": 2.98334479,
+              "npc": "NUI_NASOD_MINER_THIN_DEFECT",
+              "kind": "nasod-miner-thin-defect",
+              "sourceState": "",
+              "physicalState": "Airborne",
+              "modelClip": "jump",
+              "clock": 0.008333334,
+              "sourceClock": 0,
+              "x": 300,
+              "y": 83.3222046,
+              "vx": 0,
+              "vy": -205.333359,
+              "hp": 998,
+              "active": true,
+              "grounded": false,
+              "stun": 0,
+              "knockdownOnLanding": false,
+              "pendingState": null,
+              "isGate": false,
+              "ai": true
+            },
+            "phase": "apex",
+            "hz": 120,
+            "selected": "jump",
+            "hold": false,
+            "error": null
+          }
+        ]
+      }
+    },
+    {
+      "npc": "NUI_PARASITE_HOUSE",
+      "kind": "parasite-house",
+      "sourceStateMustBeEmpty": true,
+      "physicalState": "Airborne",
+      "modelClip": "jump",
+      "maximumVy": 0,
+      "lookupClip": "fall",
+      "fallResolution": "existing-frozen-policy36-fall-row",
+      "displayClip": "hurt",
+      "nativeEquivalent": false,
+      "newImageCount": 0,
+      "timePolicy": "unchanged existing fall clip semantics; frozen policy36 fall rows play once then hold",
+      "reason": "Actual SourceHit Launch336, real Step to apex, SourceHit Hurt then Hurt expiry emits generic jump while vy<=0. Normalize LOCAL lookup only; preserve original physical state/clip/vy/clock. Explicit source-state resolution remains first.",
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-below-parasite-house-art-v21\\initial-r1\\animations.json",
+        "sha256": "8c7f0defb22380794799415e1b05156a920d2f7aafb4f24024b3b5dc17923610"
+      },
+      "atlas": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-below-parasite-house-art-v21\\initial-r1\\atlas.png",
+        "sha256": "255ae796a431f65028ec17bea53de0450e6ea1dfb3cb756ae1a53b8254dc9651"
+      },
+      "sourceApprovedLibrary": {
+        "path": "D:\\elsword_pixel\\tools\\runtime-drafts\\below-entry-v21\\candidate-r3\\art-approval-bindings\\NUI_PARASITE_HOUSE.json",
+        "sha256": "34d80db397d0ec745f119530d8791a49b8fa7d7ccc7c2c248af617595ca622e9"
+      },
+      "frozenFallRow": {
+        "npc": "NUI_PARASITE_HOUSE",
+        "kind": "parasite-house",
+        "physicalState": 1,
+        "physicalStateName": "Airborne",
+        "modelClip": "fall",
+        "sourceState": "PARASITE_HOUSE_DAMAGE",
+        "sourceAnimation": "Damage",
+        "displayClip": "hurt",
+        "libraryDurationSeconds": 0.6,
+        "libraryLoop": false,
+        "reason": "Actual initialized source actor public Launch lifecycle reaches descending Airborne/fall with empty npcState. Reuse the same approved source Damage whole clip once, then hold its final frame; no native falling-motion equivalence or physics/HP/source duration change.",
+        "nativeEquivalent": false,
+        "timePolicy": "play-approved-clip-once-then-hold-final-frame",
+        "animations": {
+          "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-below-parasite-house-art-v21\\initial-r1\\animations.json",
+          "sha256": "8c7f0defb22380794799415e1b05156a920d2f7aafb4f24024b3b5dc17923610"
+        },
+        "atlas": {
+          "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-below-parasite-house-art-v21\\initial-r1\\atlas.png",
+          "sha256": "255ae796a431f65028ec17bea53de0450e6ea1dfb3cb756ae1a53b8254dc9651"
+        },
+        "actualReproduction": {
+          "report": {
+            "path": "D:\\elsword_pixel\\tools\\runtime-drafts\\below-entry-v21\\reaction-lifecycle-probe-r2\\report.json",
+            "sha256": "ceaa1a630598e301157513517e736270964012d8ab2eb9113eb8272c72bcacff"
+          },
+          "observations": [
+            {
+              "case": 65,
+              "reaction": "Launch",
+              "observation": 2,
+              "time": 0.4166668,
+              "y": 86.66669,
+              "vy": -4.57763672e-05,
+              "preHitSourceState": "PARASITE_HOUSE_START",
+              "actualLifecycleElapsed": 6.16669226,
+              "actualStepCalls": 360,
+              "completion": "six-actual-model-seconds"
+            }
+          ]
+        },
+        "sourceApprovedLibrary": {
+          "path": "D:\\elsword_pixel\\tools\\runtime-drafts\\below-entry-v21\\candidate-r3\\art-approval-bindings\\NUI_PARASITE_HOUSE.json",
+          "sha256": "34d80db397d0ec745f119530d8791a49b8fa7d7ccc7c2c248af617595ca622e9"
+        },
+        "sourceNativeMotionSeconds": 0.6,
+        "sourceAnimSpeed": 1,
+        "sourceEffectivePlaybackSeconds": 0.6,
+        "genericPhysicalStateDurationIsNotSourceMotionDuration": true
+      },
+      "actualReproduction": {
+        "execution": {
+          "path": "D:\\elsword_pixel\\tools\\runtime-drafts\\below-entry-v21\\air-recovery-normalization-r13\\compound-actual-observations-r3\\execution-binding.json",
+          "sha256": "49f344f9c0f06c29fb05f3db99c6be3e920b369fddc2bb7a40d89133752ec372"
+        },
+        "report": {
+          "path": "D:\\elsword_pixel\\tools\\runtime-drafts\\below-entry-v21\\air-recovery-normalization-r13\\compound-actual-observations-r3\\report.json",
+          "sha256": "77683b9c4c4c4c213911b32cc3bef44a4b43f6b5ff4be38f5fd9d5b600f70f7b"
+        },
+        "observations": [
+          {
+            "observationIndex": 683,
+            "snapshot": {
+              "time": 0.6666668,
+              "npc": "NUI_PARASITE_HOUSE",
+              "kind": "parasite-house",
+              "sourceState": "",
+              "physicalState": "Airborne",
+              "modelClip": "jump",
+              "clock": 0.0333333351,
+              "sourceClock": 0,
+              "x": 300,
+              "y": 72.66663,
+              "vx": 0,
+              "vy": -224.000092,
+              "hp": 1248,
+              "active": true,
+              "grounded": false,
+              "stun": 0,
+              "knockdownOnLanding": false,
+              "pendingState": null,
+              "isGate": false,
+              "ai": true
+            },
+            "phase": "apex",
+            "hz": 30,
+            "selected": null,
+            "hold": false,
+            "error": "Below unknown unbound physical reaction NUI_PARASITE_HOUSE/Airborne/jump"
+          },
+          {
+            "observationIndex": 689,
+            "snapshot": {
+              "time": 2.99999857,
+              "npc": "NUI_PARASITE_HOUSE",
+              "kind": "parasite-house",
+              "sourceState": "",
+              "physicalState": "Airborne",
+              "modelClip": "jump",
+              "clock": 0.0333333351,
+              "sourceClock": 0,
+              "x": 300,
+              "y": 72.66663,
+              "vx": 0,
+              "vy": -224.000092,
+              "hp": 1248,
+              "active": true,
+              "grounded": false,
+              "stun": 0,
+              "knockdownOnLanding": false,
+              "pendingState": null,
+              "isGate": false,
+              "ai": true
+            },
+            "phase": "apex",
+            "hz": 30,
+            "selected": null,
+            "hold": false,
+            "error": "Below unknown unbound physical reaction NUI_PARASITE_HOUSE/Airborne/jump"
+          },
+          {
+            "observationIndex": 707,
+            "snapshot": {
+              "time": 0.650000036,
+              "npc": "NUI_PARASITE_HOUSE",
+              "kind": "parasite-house",
+              "sourceState": "",
+              "physicalState": "Airborne",
+              "modelClip": "jump",
+              "clock": 0.0166666675,
+              "sourceClock": 0,
+              "x": 300,
+              "y": 81.06668,
+              "vx": 0,
+              "vy": -205.333389,
+              "hp": 1248,
+              "active": true,
+              "grounded": false,
+              "stun": 0,
+              "knockdownOnLanding": false,
+              "pendingState": null,
+              "isGate": false,
+              "ai": true
+            },
+            "phase": "apex",
+            "hz": 60,
+            "selected": null,
+            "hold": false,
+            "error": "Below unknown unbound physical reaction NUI_PARASITE_HOUSE/Airborne/jump"
+          },
+          {
+            "observationIndex": 713,
+            "snapshot": {
+              "time": 2.9833312,
+              "npc": "NUI_PARASITE_HOUSE",
+              "kind": "parasite-house",
+              "sourceState": "",
+              "physicalState": "Airborne",
+              "modelClip": "jump",
+              "clock": 0.0166666675,
+              "sourceClock": 0,
+              "x": 300,
+              "y": 81.06668,
+              "vx": 0,
+              "vy": -205.333389,
+              "hp": 1248,
+              "active": true,
+              "grounded": false,
+              "stun": 0,
+              "knockdownOnLanding": false,
+              "pendingState": null,
+              "isGate": false,
+              "ai": true
+            },
+            "phase": "apex",
+            "hz": 60,
+            "selected": null,
+            "hold": false,
+            "error": "Below unknown unbound physical reaction NUI_PARASITE_HOUSE/Airborne/jump"
+          },
+          {
+            "observationIndex": 731,
+            "snapshot": {
+              "time": 0.649999738,
+              "npc": "NUI_PARASITE_HOUSE",
+              "kind": "parasite-house",
+              "sourceState": "",
+              "physicalState": "Airborne",
+              "modelClip": "jump",
+              "clock": 0.008333334,
+              "sourceClock": 0,
+              "x": 300,
+              "y": 83.3222046,
+              "vx": 0,
+              "vy": -205.333359,
+              "hp": 1248,
+              "active": true,
+              "grounded": false,
+              "stun": 0,
+              "knockdownOnLanding": false,
+              "pendingState": null,
+              "isGate": false,
+              "ai": true
+            },
+            "phase": "apex",
+            "hz": 120,
+            "selected": null,
+            "hold": false,
+            "error": "Below unknown unbound physical reaction NUI_PARASITE_HOUSE/Airborne/jump"
+          },
+          {
+            "observationIndex": 737,
+            "snapshot": {
+              "time": 2.98334479,
+              "npc": "NUI_PARASITE_HOUSE",
+              "kind": "parasite-house",
+              "sourceState": "",
+              "physicalState": "Airborne",
+              "modelClip": "jump",
+              "clock": 0.008333334,
+              "sourceClock": 0,
+              "x": 300,
+              "y": 83.3222046,
+              "vx": 0,
+              "vy": -205.333359,
+              "hp": 1248,
+              "active": true,
+              "grounded": false,
+              "stun": 0,
+              "knockdownOnLanding": false,
+              "pendingState": null,
+              "isGate": false,
+              "ai": true
+            },
+            "phase": "apex",
+            "hz": 120,
+            "selected": null,
+            "hold": false,
+            "error": "Below unknown unbound physical reaction NUI_PARASITE_HOUSE/Airborne/jump"
+          }
+        ]
+      }
+    },
+    {
+      "npc": "NUI_PARASITE",
+      "kind": "parasite",
+      "sourceStateMustBeEmpty": true,
+      "physicalState": "Airborne",
+      "modelClip": "jump",
+      "maximumVy": 0,
+      "lookupClip": "fall",
+      "fallResolution": "existing-frozen-policy36-fall-row",
+      "displayClip": "hurt",
+      "nativeEquivalent": false,
+      "newImageCount": 0,
+      "timePolicy": "unchanged existing fall clip semantics; frozen policy36 fall rows play once then hold",
+      "reason": "Actual SourceHit Launch336, real Step to apex, SourceHit Hurt then Hurt expiry emits generic jump while vy<=0. Normalize LOCAL lookup only; preserve original physical state/clip/vy/clock. Explicit source-state resolution remains first.",
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-below-parasite-art-v21\\initial-r1\\animations.json",
+        "sha256": "5d37b21b72f105ca3a6bc0e3a0c0fafc9700b7af78b13c98a261e6abe3ab5297"
+      },
+      "atlas": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-below-parasite-art-v21\\initial-r1\\atlas.png",
+        "sha256": "42f0849aebebfd52ec9f8f500ecd084a15a52f2170c6a2eddcfbb007cd7211da"
+      },
+      "sourceApprovedLibrary": {
+        "path": "D:\\elsword_pixel\\tools\\runtime-drafts\\below-entry-v21\\candidate-r3\\art-approval-bindings\\NUI_PARASITE.json",
+        "sha256": "5904b941e86e1a963ba44949d4bbbe21672be68bdde23b700f8d9d261129bded"
+      },
+      "frozenFallRow": {
+        "npc": "NUI_PARASITE",
+        "kind": "parasite",
+        "physicalState": 1,
+        "physicalStateName": "Airborne",
+        "modelClip": "fall",
+        "sourceState": "PARASITE_DAMAGE",
+        "sourceAnimation": "Damage",
+        "displayClip": "hurt",
+        "libraryDurationSeconds": 0.23333333333333334,
+        "libraryLoop": false,
+        "reason": "Actual initialized source actor public Launch lifecycle reaches descending Airborne/fall with empty npcState. Reuse the same approved source Damage whole clip once, then hold its final frame; no native falling-motion equivalence or physics/HP/source duration change.",
+        "nativeEquivalent": false,
+        "timePolicy": "play-approved-clip-once-then-hold-final-frame",
+        "animations": {
+          "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-below-parasite-art-v21\\initial-r1\\animations.json",
+          "sha256": "5d37b21b72f105ca3a6bc0e3a0c0fafc9700b7af78b13c98a261e6abe3ab5297"
+        },
+        "atlas": {
+          "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-below-parasite-art-v21\\initial-r1\\atlas.png",
+          "sha256": "42f0849aebebfd52ec9f8f500ecd084a15a52f2170c6a2eddcfbb007cd7211da"
+        },
+        "actualReproduction": {
+          "report": {
+            "path": "D:\\elsword_pixel\\tools\\runtime-drafts\\below-entry-v21\\reaction-lifecycle-probe-r2\\report.json",
+            "sha256": "ceaa1a630598e301157513517e736270964012d8ab2eb9113eb8272c72bcacff"
+          },
+          "observations": [
+            {
+              "case": 69,
+              "reaction": "Launch",
+              "observation": 2,
+              "time": 0.4166668,
+              "y": 86.66669,
+              "vy": -4.57763672e-05,
+              "preHitSourceState": "PARASITE_START",
+              "actualLifecycleElapsed": 6.16669226,
+              "actualStepCalls": 360,
+              "completion": "six-actual-model-seconds"
+            }
+          ]
+        },
+        "sourceApprovedLibrary": {
+          "path": "D:\\elsword_pixel\\tools\\runtime-drafts\\below-entry-v21\\candidate-r3\\art-approval-bindings\\NUI_PARASITE.json",
+          "sha256": "5904b941e86e1a963ba44949d4bbbe21672be68bdde23b700f8d9d261129bded"
+        },
+        "sourceNativeMotionSeconds": 0.23333333333333334,
+        "sourceAnimSpeed": 1,
+        "sourceEffectivePlaybackSeconds": 0.23333333333333334,
+        "genericPhysicalStateDurationIsNotSourceMotionDuration": true
+      },
+      "actualReproduction": {
+        "execution": {
+          "path": "D:\\elsword_pixel\\tools\\runtime-drafts\\below-entry-v21\\air-recovery-normalization-r13\\compound-actual-observations-r3\\execution-binding.json",
+          "sha256": "49f344f9c0f06c29fb05f3db99c6be3e920b369fddc2bb7a40d89133752ec372"
+        },
+        "report": {
+          "path": "D:\\elsword_pixel\\tools\\runtime-drafts\\below-entry-v21\\air-recovery-normalization-r13\\compound-actual-observations-r3\\report.json",
+          "sha256": "77683b9c4c4c4c213911b32cc3bef44a4b43f6b5ff4be38f5fd9d5b600f70f7b"
+        },
+        "observations": [
+          {
+            "observationIndex": 755,
+            "snapshot": {
+              "time": 0.6666668,
+              "npc": "NUI_PARASITE",
+              "kind": "parasite",
+              "sourceState": "",
+              "physicalState": "Airborne",
+              "modelClip": "jump",
+              "clock": 0.0333333351,
+              "sourceClock": 0,
+              "x": 300,
+              "y": 72.66663,
+              "vx": 0,
+              "vy": -224.000092,
+              "hp": 998,
+              "active": true,
+              "grounded": false,
+              "stun": 0,
+              "knockdownOnLanding": false,
+              "pendingState": null,
+              "isGate": false,
+              "ai": true
+            },
+            "phase": "apex",
+            "hz": 30,
+            "selected": null,
+            "hold": false,
+            "error": "Below unknown unbound physical reaction NUI_PARASITE/Airborne/jump"
+          },
+          {
+            "observationIndex": 760,
+            "snapshot": {
+              "time": 2.99999857,
+              "npc": "NUI_PARASITE",
+              "kind": "parasite",
+              "sourceState": "",
+              "physicalState": "Airborne",
+              "modelClip": "jump",
+              "clock": 0.0333333351,
+              "sourceClock": 0,
+              "x": 300,
+              "y": 72.66663,
+              "vx": 0,
+              "vy": -224.000092,
+              "hp": 998,
+              "active": true,
+              "grounded": false,
+              "stun": 0,
+              "knockdownOnLanding": false,
+              "pendingState": null,
+              "isGate": false,
+              "ai": true
+            },
+            "phase": "apex",
+            "hz": 30,
+            "selected": null,
+            "hold": false,
+            "error": "Below unknown unbound physical reaction NUI_PARASITE/Airborne/jump"
+          },
+          {
+            "observationIndex": 775,
+            "snapshot": {
+              "time": 0.650000036,
+              "npc": "NUI_PARASITE",
+              "kind": "parasite",
+              "sourceState": "",
+              "physicalState": "Airborne",
+              "modelClip": "jump",
+              "clock": 0.0166666675,
+              "sourceClock": 0,
+              "x": 300,
+              "y": 81.06668,
+              "vx": 0,
+              "vy": -205.333389,
+              "hp": 998,
+              "active": true,
+              "grounded": false,
+              "stun": 0,
+              "knockdownOnLanding": false,
+              "pendingState": null,
+              "isGate": false,
+              "ai": true
+            },
+            "phase": "apex",
+            "hz": 60,
+            "selected": null,
+            "hold": false,
+            "error": "Below unknown unbound physical reaction NUI_PARASITE/Airborne/jump"
+          },
+          {
+            "observationIndex": 780,
+            "snapshot": {
+              "time": 2.9833312,
+              "npc": "NUI_PARASITE",
+              "kind": "parasite",
+              "sourceState": "",
+              "physicalState": "Airborne",
+              "modelClip": "jump",
+              "clock": 0.0166666675,
+              "sourceClock": 0,
+              "x": 300,
+              "y": 81.06668,
+              "vx": 0,
+              "vy": -205.333389,
+              "hp": 998,
+              "active": true,
+              "grounded": false,
+              "stun": 0,
+              "knockdownOnLanding": false,
+              "pendingState": null,
+              "isGate": false,
+              "ai": true
+            },
+            "phase": "apex",
+            "hz": 60,
+            "selected": null,
+            "hold": false,
+            "error": "Below unknown unbound physical reaction NUI_PARASITE/Airborne/jump"
+          },
+          {
+            "observationIndex": 795,
+            "snapshot": {
+              "time": 0.649999738,
+              "npc": "NUI_PARASITE",
+              "kind": "parasite",
+              "sourceState": "",
+              "physicalState": "Airborne",
+              "modelClip": "jump",
+              "clock": 0.008333334,
+              "sourceClock": 0,
+              "x": 300,
+              "y": 83.3222046,
+              "vx": 0,
+              "vy": -205.333359,
+              "hp": 998,
+              "active": true,
+              "grounded": false,
+              "stun": 0,
+              "knockdownOnLanding": false,
+              "pendingState": null,
+              "isGate": false,
+              "ai": true
+            },
+            "phase": "apex",
+            "hz": 120,
+            "selected": null,
+            "hold": false,
+            "error": "Below unknown unbound physical reaction NUI_PARASITE/Airborne/jump"
+          },
+          {
+            "observationIndex": 800,
+            "snapshot": {
+              "time": 2.98334479,
+              "npc": "NUI_PARASITE",
+              "kind": "parasite",
+              "sourceState": "",
+              "physicalState": "Airborne",
+              "modelClip": "jump",
+              "clock": 0.008333334,
+              "sourceClock": 0,
+              "x": 300,
+              "y": 83.3222046,
+              "vx": 0,
+              "vy": -205.333359,
+              "hp": 998,
+              "active": true,
+              "grounded": false,
+              "stun": 0,
+              "knockdownOnLanding": false,
+              "pendingState": null,
+              "isGate": false,
+              "ai": true
+            },
+            "phase": "apex",
+            "hz": 120,
+            "selected": null,
+            "hold": false,
+            "error": "Below unknown unbound physical reaction NUI_PARASITE/Airborne/jump"
+          }
+        ]
+      }
+    }
+  ],
+  "groundedMiniTransitionRows": [
+    {
+      "npc": "NUI_CANNON_MINI",
+      "kind": "cannon-mini",
+      "sourceStateMustBeEmpty": true,
+      "physicalState": "Normal",
+      "modelClip": "hurt",
+      "requiresPreviouslyVerifiedNonemptySourceState": true,
+      "requiresNativeGrounded": true,
+      "requiredVy": 0,
+      "requiresPositiveResidualStun": true,
+      "requiresNoPendingStateRequest": true,
+      "requiresNoKnockdownOnLanding": true,
+      "lookupMeaning": "declared-Hurt-source-reaction-display-only",
+      "sourceReactionState": "CANNON_MINI_DAMAGE_SMALL",
+      "sourceAnimation": "Wait",
+      "displayClip": "idle",
+      "sourceNativeMotionSeconds": 1.0,
+      "nativeEquivalent": false,
+      "timePolicy": "play-approved-declared-reaction-clip-once-then-hold-final-frame",
+      "reason": "Actual low-descending SourceHit Hurt lands through IntegrateNativeBody, which sets Normal/vy0 while retaining hurt. Positive residual stun makes TickEnemyCore return before TickNpcRule can re-enter exact WAIT. Use this identity declared Damage_SMALL->Wait complete clip locally; do not rewrite state, clip, stun, source clock or queue. This is residual-stun deferred source WAIT, not a fabricated source reaction.",
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-art-v19\\source-point-props-r1\\cannon-mini\\animations.json",
+        "sha256": "3c42cc57581c65284a10104e88bd30fba5652b102361886a4531bc57d2a5ab74"
+      },
+      "atlas": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-art-v19\\source-point-props-r1\\cannon-mini\\atlas.png",
+        "sha256": "24b6f67ae3f6ccbc4935122a36e9a66bee671994cfc52837e0ea9f6462146be7"
+      },
+      "sourceApprovedLibrary": {
+        "path": "D:\\elsword_pixel\\tools\\runtime-drafts\\below-entry-v21\\candidate-r3\\art-approval-bindings\\NUI_CANNON_MINI.json",
+        "sha256": "e7347e2edc2fc01146abcfc120f181a6f761281f2d754354429c6e8445cde6c3"
+      },
+      "actualReproduction": {
+        "execution": {
+          "path": "D:\\elsword_pixel\\tools\\runtime-drafts\\below-entry-v21\\air-recovery-normalization-r13\\compound-actual-observations-r3\\execution-binding.json",
+          "sha256": "49f344f9c0f06c29fb05f3db99c6be3e920b369fddc2bb7a40d89133752ec372"
+        },
+        "report": {
+          "path": "D:\\elsword_pixel\\tools\\runtime-drafts\\below-entry-v21\\air-recovery-normalization-r13\\compound-actual-observations-r3\\report.json",
+          "sha256": "77683b9c4c4c4c213911b32cc3bef44a4b43f6b5ff4be38f5fd9d5b600f70f7b"
+        },
+        "observations": [
+          {
+            "observationIndex": 339,
+            "snapshot": {
+              "time": 0.7333335,
+              "npc": "NUI_CANNON_MINI",
+              "kind": "cannon-mini",
+              "sourceState": "",
+              "physicalState": "Normal",
+              "modelClip": "hurt",
+              "clock": 0.06666667,
+              "sourceClock": 0,
+              "x": 300,
+              "y": 54,
+              "vx": 0,
+              "vy": 0,
+              "hp": 998,
+              "active": true,
+              "grounded": true,
+              "stun": 0.113333344,
+              "knockdownOnLanding": false,
+              "pendingState": null,
+              "isGate": false,
+              "ai": true
+            },
+            "phase": "low-descending",
+            "hz": 30,
+            "selected": null,
+            "hold": false,
+            "error": "Below unknown unbound physical reaction NUI_CANNON_MINI/Normal/hurt"
+          },
+          {
+            "observationIndex": 348,
+            "snapshot": {
+              "time": 3.06666517,
+              "npc": "NUI_CANNON_MINI",
+              "kind": "cannon-mini",
+              "sourceState": "",
+              "physicalState": "Normal",
+              "modelClip": "hurt",
+              "clock": 0.06666667,
+              "sourceClock": 0,
+              "x": 300,
+              "y": 54,
+              "vx": 0,
+              "vy": 0,
+              "hp": 998,
+              "active": true,
+              "grounded": true,
+              "stun": 0.113333344,
+              "knockdownOnLanding": false,
+              "pendingState": null,
+              "isGate": false,
+              "ai": true
+            },
+            "phase": "low-descending",
+            "hz": 30,
+            "selected": null,
+            "hold": false,
+            "error": "Below unknown unbound physical reaction NUI_CANNON_MINI/Normal/hurt"
+          },
+          {
+            "observationIndex": 373,
+            "snapshot": {
+              "time": 0.74999994,
+              "npc": "NUI_CANNON_MINI",
+              "kind": "cannon-mini",
+              "sourceState": "",
+              "physicalState": "Normal",
+              "modelClip": "hurt",
+              "clock": 0.0833333358,
+              "sourceClock": 0,
+              "x": 300,
+              "y": 54,
+              "vx": 0,
+              "vy": 0,
+              "hp": 998,
+              "active": true,
+              "grounded": true,
+              "stun": 0.09666668,
+              "knockdownOnLanding": false,
+              "pendingState": null,
+              "isGate": false,
+              "ai": true
+            },
+            "phase": "low-descending",
+            "hz": 60,
+            "selected": null,
+            "hold": false,
+            "error": "Below unknown unbound physical reaction NUI_CANNON_MINI/Normal/hurt"
+          },
+          {
+            "observationIndex": 382,
+            "snapshot": {
+              "time": 3.083331,
+              "npc": "NUI_CANNON_MINI",
+              "kind": "cannon-mini",
+              "sourceState": "",
+              "physicalState": "Normal",
+              "modelClip": "hurt",
+              "clock": 0.0833333358,
+              "sourceClock": 0,
+              "x": 300,
+              "y": 54,
+              "vx": 0,
+              "vy": 0,
+              "hp": 998,
+              "active": true,
+              "grounded": true,
+              "stun": 0.09666668,
+              "knockdownOnLanding": false,
+              "pendingState": null,
+              "isGate": false,
+              "ai": true
+            },
+            "phase": "low-descending",
+            "hz": 60,
+            "selected": null,
+            "hold": false,
+            "error": "Below unknown unbound physical reaction NUI_CANNON_MINI/Normal/hurt"
+          },
+          {
+            "observationIndex": 407,
+            "snapshot": {
+              "time": 0.758332968,
+              "npc": "NUI_CANNON_MINI",
+              "kind": "cannon-mini",
+              "sourceState": "",
+              "physicalState": "Normal",
+              "modelClip": "hurt",
+              "clock": 0.0833333358,
+              "sourceClock": 0,
+              "x": 300,
+              "y": 54,
+              "vx": 0,
+              "vy": 0,
+              "hp": 998,
+              "active": true,
+              "grounded": true,
+              "stun": 0.0966666341,
+              "knockdownOnLanding": false,
+              "pendingState": null,
+              "isGate": false,
+              "ai": true
+            },
+            "phase": "low-descending",
+            "hz": 120,
+            "selected": null,
+            "hold": false,
+            "error": "Below unknown unbound physical reaction NUI_CANNON_MINI/Normal/hurt"
+          },
+          {
+            "observationIndex": 416,
+            "snapshot": {
+              "time": 3.09167957,
+              "npc": "NUI_CANNON_MINI",
+              "kind": "cannon-mini",
+              "sourceState": "",
+              "physicalState": "Normal",
+              "modelClip": "hurt",
+              "clock": 0.0833333358,
+              "sourceClock": 0,
+              "x": 300,
+              "y": 54,
+              "vx": 0,
+              "vy": 0,
+              "hp": 998,
+              "active": true,
+              "grounded": true,
+              "stun": 0.0966666341,
+              "knockdownOnLanding": false,
+              "pendingState": null,
+              "isGate": false,
+              "ai": true
+            },
+            "phase": "low-descending",
+            "hz": 120,
+            "selected": null,
+            "hold": false,
+            "error": "Below unknown unbound physical reaction NUI_CANNON_MINI/Normal/hurt"
+          }
+        ],
+        "initializedCaseSnapshots": [
+          {
+            "caseIndex": 122,
+            "initial": {
+              "time": 0.166666672,
+              "npc": "NUI_CANNON_MINI",
+              "kind": "cannon-mini",
+              "sourceState": "CANNON_MINI_WAIT",
+              "physicalState": "Normal",
+              "modelClip": "idle",
+              "clock": 0.13333334,
+              "sourceClock": 0.166666672,
+              "x": 300,
+              "y": 54,
+              "vx": 0,
+              "vy": 0,
+              "hp": 1000,
+              "active": true,
+              "grounded": true,
+              "stun": 0,
+              "knockdownOnLanding": false,
+              "pendingState": null,
+              "isGate": false,
+              "ai": true
+            },
+            "after": {
+              "time": 6.66666174,
+              "npc": "NUI_CANNON_MINI",
+              "kind": "cannon-mini",
+              "sourceState": "CANNON_MINI_ATTACK_2",
+              "physicalState": "Normal",
+              "modelClip": "attack-a",
+              "clock": 0.06666667,
+              "sourceClock": 0.06666667,
+              "x": 300,
+              "y": 54,
+              "vx": 0,
+              "vy": 0,
+              "hp": 998,
+              "active": true,
+              "grounded": true,
+              "stun": 0,
+              "knockdownOnLanding": false,
+              "pendingState": null,
+              "isGate": false,
+              "ai": true
+            }
+          },
+          {
+            "caseIndex": 123,
+            "initial": {
+              "time": 2.499999,
+              "npc": "NUI_CANNON_MINI",
+              "kind": "cannon-mini",
+              "sourceState": "CANNON_MINI_ATTACK_A1_READY",
+              "physicalState": "Normal",
+              "modelClip": "attack-a-ready",
+              "clock": 1.69999969,
+              "sourceClock": 1.69999969,
+              "x": 300,
+              "y": 54,
+              "vx": 0,
+              "vy": 0,
+              "hp": 1000,
+              "active": true,
+              "grounded": true,
+              "stun": 0,
+              "knockdownOnLanding": false,
+              "pendingState": null,
+              "isGate": false,
+              "ai": true
+            },
+            "after": {
+              "time": 9.000007,
+              "npc": "NUI_CANNON_MINI",
+              "kind": "cannon-mini",
+              "sourceState": "CANNON_MINI_ATTACK_2",
+              "physicalState": "Normal",
+              "modelClip": "attack-a",
+              "clock": 0.06666667,
+              "sourceClock": 0.06666667,
+              "x": 300,
+              "y": 54,
+              "vx": 0,
+              "vy": 0,
+              "hp": 998,
+              "active": true,
+              "grounded": true,
+              "stun": 0,
+              "knockdownOnLanding": false,
+              "pendingState": null,
+              "isGate": false,
+              "ai": true
+            }
+          },
+          {
+            "caseIndex": 126,
+            "initial": {
+              "time": 0.166666672,
+              "npc": "NUI_CANNON_MINI",
+              "kind": "cannon-mini",
+              "sourceState": "CANNON_MINI_WAIT",
+              "physicalState": "Normal",
+              "modelClip": "idle",
+              "clock": 0.15,
+              "sourceClock": 0.166666672,
+              "x": 300,
+              "y": 54,
+              "vx": 0,
+              "vy": 0,
+              "hp": 1000,
+              "active": true,
+              "grounded": true,
+              "stun": 0,
+              "knockdownOnLanding": false,
+              "pendingState": null,
+              "isGate": false,
+              "ai": true
+            },
+            "after": {
+              "time": 6.666699,
+              "npc": "NUI_CANNON_MINI",
+              "kind": "cannon-mini",
+              "sourceState": "CANNON_MINI_ATTACK_2",
+              "physicalState": "Normal",
+              "modelClip": "attack-a",
+              "clock": 0.06666667,
+              "sourceClock": 0.06666667,
+              "x": 300,
+              "y": 54,
+              "vx": 0,
+              "vy": 0,
+              "hp": 998,
+              "active": true,
+              "grounded": true,
+              "stun": 0,
+              "knockdownOnLanding": false,
+              "pendingState": null,
+              "isGate": false,
+              "ai": true
+            }
+          },
+          {
+            "caseIndex": 127,
+            "initial": {
+              "time": 2.49999833,
+              "npc": "NUI_CANNON_MINI",
+              "kind": "cannon-mini",
+              "sourceState": "CANNON_MINI_ATTACK_A1_READY",
+              "physicalState": "Normal",
+              "modelClip": "attack-a-ready",
+              "clock": 1.69999909,
+              "sourceClock": 1.69999909,
+              "x": 300,
+              "y": 54,
+              "vx": 0,
+              "vy": 0,
+              "hp": 1000,
+              "active": true,
+              "grounded": true,
+              "stun": 0,
+              "knockdownOnLanding": false,
+              "pendingState": null,
+              "isGate": false,
+              "ai": true
+            },
+            "after": {
+              "time": 9.000034,
+              "npc": "NUI_CANNON_MINI",
+              "kind": "cannon-mini",
+              "sourceState": "CANNON_MINI_ATTACK_2",
+              "physicalState": "Normal",
+              "modelClip": "attack-a",
+              "clock": 0.06666667,
+              "sourceClock": 0.06666667,
+              "x": 300,
+              "y": 54,
+              "vx": 0,
+              "vy": 0,
+              "hp": 998,
+              "active": true,
+              "grounded": true,
+              "stun": 0,
+              "knockdownOnLanding": false,
+              "pendingState": null,
+              "isGate": false,
+              "ai": true
+            }
+          },
+          {
+            "caseIndex": 130,
+            "initial": {
+              "time": 0.1666667,
+              "npc": "NUI_CANNON_MINI",
+              "kind": "cannon-mini",
+              "sourceState": "CANNON_MINI_WAIT",
+              "physicalState": "Normal",
+              "modelClip": "idle",
+              "clock": 0.158333361,
+              "sourceClock": 0.1666667,
+              "x": 300,
+              "y": 54,
+              "vx": 0,
+              "vy": 0,
+              "hp": 1000,
+              "active": true,
+              "grounded": true,
+              "stun": 0,
+              "knockdownOnLanding": false,
+              "pendingState": null,
+              "isGate": false,
+              "ai": true
+            },
+            "after": {
+              "time": 6.674984,
+              "npc": "NUI_CANNON_MINI",
+              "kind": "cannon-mini",
+              "sourceState": "CANNON_MINI_ATTACK_2",
+              "physicalState": "Normal",
+              "modelClip": "attack-a",
+              "clock": 0.0416666679,
+              "sourceClock": 0.0416666679,
+              "x": 300,
+              "y": 54,
+              "vx": 0,
+              "vy": 0,
+              "hp": 998,
+              "active": true,
+              "grounded": true,
+              "stun": 0,
+              "knockdownOnLanding": false,
+              "pendingState": null,
+              "isGate": false,
+              "ai": true
+            }
+          },
+          {
+            "caseIndex": 131,
+            "initial": {
+              "time": 2.500005,
+              "npc": "NUI_CANNON_MINI",
+              "kind": "cannon-mini",
+              "sourceState": "CANNON_MINI_ATTACK_A1_READY",
+              "physicalState": "Normal",
+              "modelClip": "attack-a-ready",
+              "clock": 1.69999874,
+              "sourceClock": 1.69999874,
+              "x": 300,
+              "y": 54,
+              "vx": 0,
+              "vy": 0,
+              "hp": 1000,
+              "active": true,
+              "grounded": true,
+              "stun": 0,
+              "knockdownOnLanding": false,
+              "pendingState": null,
+              "isGate": false,
+              "ai": true
+            },
+            "after": {
+              "time": 9.008282,
+              "npc": "NUI_CANNON_MINI",
+              "kind": "cannon-mini",
+              "sourceState": "CANNON_MINI_ATTACK_2",
+              "physicalState": "Normal",
+              "modelClip": "attack-a",
+              "clock": 0.0416666679,
+              "sourceClock": 0.0416666679,
+              "x": 300,
+              "y": 54,
+              "vx": 0,
+              "vy": 0,
+              "hp": 998,
+              "active": true,
+              "grounded": true,
+              "stun": 0,
+              "knockdownOnLanding": false,
+              "pendingState": null,
+              "isGate": false,
+              "ai": true
+            }
+          }
+        ]
+      }
+    },
+    {
+      "npc": "NUI_CANNON_MINI_UP",
+      "kind": "cannon-mini-up",
+      "sourceStateMustBeEmpty": true,
+      "physicalState": "Normal",
+      "modelClip": "hurt",
+      "requiresPreviouslyVerifiedNonemptySourceState": true,
+      "requiresNativeGrounded": true,
+      "requiredVy": 0,
+      "requiresPositiveResidualStun": true,
+      "requiresNoPendingStateRequest": true,
+      "requiresNoKnockdownOnLanding": true,
+      "lookupMeaning": "declared-Hurt-source-reaction-display-only",
+      "sourceReactionState": "CANNON_MINI_UP_DAMAGE_SMALL",
+      "sourceAnimation": "Wait",
+      "displayClip": "idle",
+      "sourceNativeMotionSeconds": 1.0,
+      "nativeEquivalent": false,
+      "timePolicy": "play-approved-declared-reaction-clip-once-then-hold-final-frame",
+      "reason": "Actual low-descending SourceHit Hurt lands through IntegrateNativeBody, which sets Normal/vy0 while retaining hurt. Positive residual stun makes TickEnemyCore return before TickNpcRule can re-enter exact WAIT. Use this identity declared Damage_SMALL->Wait complete clip locally; do not rewrite state, clip, stun, source clock or queue. This is residual-stun deferred source WAIT, not a fabricated source reaction.",
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-below-mini-up-art-v21\\initial-r1\\animations.json",
+        "sha256": "d9f22797fe455e2d54eabd016216b75fd80f4ea28dc8f960e178536145aef241"
+      },
+      "atlas": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-below-mini-up-art-v21\\initial-r1\\atlas.png",
+        "sha256": "24b6f67ae3f6ccbc4935122a36e9a66bee671994cfc52837e0ea9f6462146be7"
+      },
+      "sourceApprovedLibrary": {
+        "path": "D:\\elsword_pixel\\tools\\runtime-drafts\\below-entry-v21\\candidate-r3\\art-approval-bindings\\NUI_CANNON_MINI_UP.json",
+        "sha256": "1a4f3075cda2f2ac585c57911cd644a3a31d09dcaf9d928b9c83685445968d7c"
+      },
+      "actualReproduction": {
+        "execution": {
+          "path": "D:\\elsword_pixel\\tools\\runtime-drafts\\below-entry-v21\\air-recovery-normalization-r13\\compound-actual-observations-r3\\execution-binding.json",
+          "sha256": "49f344f9c0f06c29fb05f3db99c6be3e920b369fddc2bb7a40d89133752ec372"
+        },
+        "report": {
+          "path": "D:\\elsword_pixel\\tools\\runtime-drafts\\below-entry-v21\\air-recovery-normalization-r13\\compound-actual-observations-r3\\report.json",
+          "sha256": "77683b9c4c4c4c213911b32cc3bef44a4b43f6b5ff4be38f5fd9d5b600f70f7b"
+        },
+        "observations": [
+          {
+            "observationIndex": 434,
+            "snapshot": {
+              "time": 0.7333335,
+              "npc": "NUI_CANNON_MINI_UP",
+              "kind": "cannon-mini-up",
+              "sourceState": "",
+              "physicalState": "Normal",
+              "modelClip": "hurt",
+              "clock": 0.06666667,
+              "sourceClock": 0,
+              "x": 300,
+              "y": 54,
+              "vx": 0,
+              "vy": 0,
+              "hp": 998,
+              "active": true,
+              "grounded": true,
+              "stun": 0.113333344,
+              "knockdownOnLanding": false,
+              "pendingState": null,
+              "isGate": false,
+              "ai": true
+            },
+            "phase": "low-descending",
+            "hz": 30,
+            "selected": null,
+            "hold": false,
+            "error": "Below unknown unbound physical reaction NUI_CANNON_MINI_UP/Normal/hurt"
+          },
+          {
+            "observationIndex": 452,
+            "snapshot": {
+              "time": 0.74999994,
+              "npc": "NUI_CANNON_MINI_UP",
+              "kind": "cannon-mini-up",
+              "sourceState": "",
+              "physicalState": "Normal",
+              "modelClip": "hurt",
+              "clock": 0.0833333358,
+              "sourceClock": 0,
+              "x": 300,
+              "y": 54,
+              "vx": 0,
+              "vy": 0,
+              "hp": 998,
+              "active": true,
+              "grounded": true,
+              "stun": 0.09666668,
+              "knockdownOnLanding": false,
+              "pendingState": null,
+              "isGate": false,
+              "ai": true
+            },
+            "phase": "low-descending",
+            "hz": 60,
+            "selected": null,
+            "hold": false,
+            "error": "Below unknown unbound physical reaction NUI_CANNON_MINI_UP/Normal/hurt"
+          },
+          {
+            "observationIndex": 470,
+            "snapshot": {
+              "time": 0.758332968,
+              "npc": "NUI_CANNON_MINI_UP",
+              "kind": "cannon-mini-up",
+              "sourceState": "",
+              "physicalState": "Normal",
+              "modelClip": "hurt",
+              "clock": 0.0833333358,
+              "sourceClock": 0,
+              "x": 300,
+              "y": 54,
+              "vx": 0,
+              "vy": 0,
+              "hp": 998,
+              "active": true,
+              "grounded": true,
+              "stun": 0.0966666341,
+              "knockdownOnLanding": false,
+              "pendingState": null,
+              "isGate": false,
+              "ai": true
+            },
+            "phase": "low-descending",
+            "hz": 120,
+            "selected": null,
+            "hold": false,
+            "error": "Below unknown unbound physical reaction NUI_CANNON_MINI_UP/Normal/hurt"
+          }
+        ],
+        "initializedCaseSnapshots": [
+          {
+            "caseIndex": 134,
+            "initial": {
+              "time": 0.166666672,
+              "npc": "NUI_CANNON_MINI_UP",
+              "kind": "cannon-mini-up",
+              "sourceState": "CANNON_MINI_UP_WAIT",
+              "physicalState": "Normal",
+              "modelClip": "idle",
+              "clock": 0.13333334,
+              "sourceClock": 0.166666672,
+              "x": 300,
+              "y": 54,
+              "vx": 0,
+              "vy": 0,
+              "hp": 1000,
+              "active": true,
+              "grounded": true,
+              "stun": 0,
+              "knockdownOnLanding": false,
+              "pendingState": null,
+              "isGate": false,
+              "ai": true
+            },
+            "after": {
+              "time": 6.66666174,
+              "npc": "NUI_CANNON_MINI_UP",
+              "kind": "cannon-mini-up",
+              "sourceState": "CANNON_MINI_UP_WAIT",
+              "physicalState": "Normal",
+              "modelClip": "idle",
+              "clock": 1.8999995,
+              "sourceClock": 0.9000007,
+              "x": 300,
+              "y": 54,
+              "vx": 0,
+              "vy": 0,
+              "hp": 998,
+              "active": true,
+              "grounded": true,
+              "stun": 0,
+              "knockdownOnLanding": false,
+              "pendingState": null,
+              "isGate": false,
+              "ai": true
+            }
+          },
+          {
+            "caseIndex": 138,
+            "initial": {
+              "time": 0.166666672,
+              "npc": "NUI_CANNON_MINI_UP",
+              "kind": "cannon-mini-up",
+              "sourceState": "CANNON_MINI_UP_WAIT",
+              "physicalState": "Normal",
+              "modelClip": "idle",
+              "clock": 0.15,
+              "sourceClock": 0.166666672,
+              "x": 300,
+              "y": 54,
+              "vx": 0,
+              "vy": 0,
+              "hp": 1000,
+              "active": true,
+              "grounded": true,
+              "stun": 0,
+              "knockdownOnLanding": false,
+              "pendingState": null,
+              "isGate": false,
+              "ai": true
+            },
+            "after": {
+              "time": 6.666699,
+              "npc": "NUI_CANNON_MINI_UP",
+              "kind": "cannon-mini-up",
+              "sourceState": "CANNON_MINI_UP_WAIT",
+              "physicalState": "Normal",
+              "modelClip": "idle",
+              "clock": 1.8999989,
+              "sourceClock": 0.899999559,
+              "x": 300,
+              "y": 54,
+              "vx": 0,
+              "vy": 0,
+              "hp": 998,
+              "active": true,
+              "grounded": true,
+              "stun": 0,
+              "knockdownOnLanding": false,
+              "pendingState": null,
+              "isGate": false,
+              "ai": true
+            }
+          },
+          {
+            "caseIndex": 142,
+            "initial": {
+              "time": 0.1666667,
+              "npc": "NUI_CANNON_MINI_UP",
+              "kind": "cannon-mini-up",
+              "sourceState": "CANNON_MINI_UP_WAIT",
+              "physicalState": "Normal",
+              "modelClip": "idle",
+              "clock": 0.158333361,
+              "sourceClock": 0.1666667,
+              "x": 300,
+              "y": 54,
+              "vx": 0,
+              "vy": 0,
+              "hp": 1000,
+              "active": true,
+              "grounded": true,
+              "stun": 0,
+              "knockdownOnLanding": false,
+              "pendingState": null,
+              "isGate": false,
+              "ai": true
+            },
+            "after": {
+              "time": 6.674984,
+              "npc": "NUI_CANNON_MINI_UP",
+              "kind": "cannon-mini-up",
+              "sourceState": "CANNON_MINI_UP_WAIT",
+              "physicalState": "Normal",
+              "modelClip": "idle",
+              "clock": 1.90833187,
+              "sourceClock": 0.9083322,
+              "x": 300,
+              "y": 54,
+              "vx": 0,
+              "vy": 0,
+              "hp": 998,
+              "active": true,
+              "grounded": true,
+              "stun": 0,
+              "knockdownOnLanding": false,
+              "pendingState": null,
+              "isGate": false,
+              "ai": true
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "frozenPhysicalPolicy": {
+    "path": "D:\\elsword_pixel\\tools\\runtime-drafts\\below-entry-v21\\reaction-display-r8\\policy-r1.json",
+    "sha256": "8b1ed2ec15bd323eea6affb63e46ab4f71ab938b9b26176949b552cdff02af7a"
+  },
+  "frozenPhysicalPolicyReview": {
+    "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-below-reaction-display-independent-root-v21-r8\\policy-review-root-v21.json",
+    "sha256": "87a85fd26d68d271f59cf220f930d487d78e220253cca8cdbc1327aa0bed5b8a"
+  },
+  "actualCompoundExecution": {
+    "path": "D:\\elsword_pixel\\tools\\runtime-drafts\\below-entry-v21\\air-recovery-normalization-r13\\compound-actual-observations-r3\\execution-binding.json",
+    "sha256": "49f344f9c0f06c29fb05f3db99c6be3e920b369fddc2bb7a40d89133752ec372"
+  },
+  "actualModel": {
+    "path": "D:\\elsword_pixel\\unity\\Reports\\below-tunnel-v21\\entry-model-r13\\execution-binding.json",
+    "sha256": "e405cee56ef87ea4dfa89905de04e9f8466c827b15aad79ab1f827f6cd71e913"
+  },
+  "identityCaseSummary": [
+    {
+      "npc": "NUI_ARMADILLO_EARTH",
+      "kind": "armadillo-earth",
+      "cases": 12,
+      "actuallyLaunchedCases": 12,
+      "reachedRequestedAirPhase": 12,
+      "descendingJumpCases": 6,
+      "damageDealt": [
+        {
+          "caseIndex": 0,
+          "hz": 30,
+          "warmup": 0.166666672,
+          "phase": "apex",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 180,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 1,
+          "hz": 30,
+          "warmup": 2.5,
+          "phase": "apex",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 180,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 2,
+          "hz": 30,
+          "warmup": 0.166666672,
+          "phase": "low-descending",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 180,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 3,
+          "hz": 30,
+          "warmup": 2.5,
+          "phase": "low-descending",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 180,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 4,
+          "hz": 60,
+          "warmup": 0.166666672,
+          "phase": "apex",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 360,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 5,
+          "hz": 60,
+          "warmup": 2.5,
+          "phase": "apex",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 360,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 6,
+          "hz": 60,
+          "warmup": 0.166666672,
+          "phase": "low-descending",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 360,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 7,
+          "hz": 60,
+          "warmup": 2.5,
+          "phase": "low-descending",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 360,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 8,
+          "hz": 120,
+          "warmup": 0.166666672,
+          "phase": "apex",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 720,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 9,
+          "hz": 120,
+          "warmup": 2.5,
+          "phase": "apex",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 720,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 10,
+          "hz": 120,
+          "warmup": 0.166666672,
+          "phase": "low-descending",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 720,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 11,
+          "hz": 120,
+          "warmup": 2.5,
+          "phase": "low-descending",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 720,
+          "completion": "six-actual-seconds"
+        }
+      ]
+    },
+    {
+      "npc": "NUI_BAT_SONIC",
+      "kind": "bat-sonic",
+      "cases": 12,
+      "actuallyLaunchedCases": 12,
+      "reachedRequestedAirPhase": 12,
+      "descendingJumpCases": 6,
+      "damageDealt": [
+        {
+          "caseIndex": 12,
+          "hz": 30,
+          "warmup": 0.166666672,
+          "phase": "apex",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 180,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 13,
+          "hz": 30,
+          "warmup": 2.5,
+          "phase": "apex",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 180,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 14,
+          "hz": 30,
+          "warmup": 0.166666672,
+          "phase": "low-descending",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 180,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 15,
+          "hz": 30,
+          "warmup": 2.5,
+          "phase": "low-descending",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 180,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 16,
+          "hz": 60,
+          "warmup": 0.166666672,
+          "phase": "apex",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 360,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 17,
+          "hz": 60,
+          "warmup": 2.5,
+          "phase": "apex",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 360,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 18,
+          "hz": 60,
+          "warmup": 0.166666672,
+          "phase": "low-descending",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 360,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 19,
+          "hz": 60,
+          "warmup": 2.5,
+          "phase": "low-descending",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 360,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 20,
+          "hz": 120,
+          "warmup": 0.166666672,
+          "phase": "apex",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 720,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 21,
+          "hz": 120,
+          "warmup": 2.5,
+          "phase": "apex",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 720,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 22,
+          "hz": 120,
+          "warmup": 0.166666672,
+          "phase": "low-descending",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 720,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 23,
+          "hz": 120,
+          "warmup": 2.5,
+          "phase": "low-descending",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 720,
+          "completion": "six-actual-seconds"
+        }
+      ]
+    },
+    {
+      "npc": "NUI_BOX_ALTERA",
+      "kind": "box-altera",
+      "cases": 12,
+      "actuallyLaunchedCases": 0,
+      "reachedRequestedAirPhase": 0,
+      "descendingJumpCases": 0,
+      "damageDealt": [
+        {
+          "caseIndex": 24,
+          "hz": 30,
+          "warmup": 0.166666672,
+          "phase": "apex",
+          "launch": 0,
+          "hurt": 0,
+          "actualRecoverySteps": 180,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 25,
+          "hz": 30,
+          "warmup": 2.5,
+          "phase": "apex",
+          "launch": 0,
+          "hurt": 0,
+          "actualRecoverySteps": 180,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 26,
+          "hz": 30,
+          "warmup": 0.166666672,
+          "phase": "low-descending",
+          "launch": 0,
+          "hurt": 0,
+          "actualRecoverySteps": 180,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 27,
+          "hz": 30,
+          "warmup": 2.5,
+          "phase": "low-descending",
+          "launch": 0,
+          "hurt": 0,
+          "actualRecoverySteps": 180,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 28,
+          "hz": 60,
+          "warmup": 0.166666672,
+          "phase": "apex",
+          "launch": 0,
+          "hurt": 0,
+          "actualRecoverySteps": 360,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 29,
+          "hz": 60,
+          "warmup": 2.5,
+          "phase": "apex",
+          "launch": 0,
+          "hurt": 0,
+          "actualRecoverySteps": 360,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 30,
+          "hz": 60,
+          "warmup": 0.166666672,
+          "phase": "low-descending",
+          "launch": 0,
+          "hurt": 0,
+          "actualRecoverySteps": 360,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 31,
+          "hz": 60,
+          "warmup": 2.5,
+          "phase": "low-descending",
+          "launch": 0,
+          "hurt": 0,
+          "actualRecoverySteps": 360,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 32,
+          "hz": 120,
+          "warmup": 0.166666672,
+          "phase": "apex",
+          "launch": 0,
+          "hurt": 0,
+          "actualRecoverySteps": 720,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 33,
+          "hz": 120,
+          "warmup": 2.5,
+          "phase": "apex",
+          "launch": 0,
+          "hurt": 0,
+          "actualRecoverySteps": 720,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 34,
+          "hz": 120,
+          "warmup": 0.166666672,
+          "phase": "low-descending",
+          "launch": 0,
+          "hurt": 0,
+          "actualRecoverySteps": 720,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 35,
+          "hz": 120,
+          "warmup": 2.5,
+          "phase": "low-descending",
+          "launch": 0,
+          "hurt": 0,
+          "actualRecoverySteps": 720,
+          "completion": "six-actual-seconds"
+        }
+      ]
+    },
+    {
+      "npc": "NUI_CANNON_FORT_PARASITE_BODY",
+      "kind": "cannon-fort-parasite-body",
+      "cases": 12,
+      "actuallyLaunchedCases": 0,
+      "reachedRequestedAirPhase": 0,
+      "descendingJumpCases": 0,
+      "damageDealt": [
+        {
+          "caseIndex": 36,
+          "hz": 30,
+          "warmup": 0.166666672,
+          "phase": "apex",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 180,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 37,
+          "hz": 30,
+          "warmup": 2.5,
+          "phase": "apex",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 180,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 38,
+          "hz": 30,
+          "warmup": 0.166666672,
+          "phase": "low-descending",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 180,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 39,
+          "hz": 30,
+          "warmup": 2.5,
+          "phase": "low-descending",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 180,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 40,
+          "hz": 60,
+          "warmup": 0.166666672,
+          "phase": "apex",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 360,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 41,
+          "hz": 60,
+          "warmup": 2.5,
+          "phase": "apex",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 360,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 42,
+          "hz": 60,
+          "warmup": 0.166666672,
+          "phase": "low-descending",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 360,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 43,
+          "hz": 60,
+          "warmup": 2.5,
+          "phase": "low-descending",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 360,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 44,
+          "hz": 120,
+          "warmup": 0.166666672,
+          "phase": "apex",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 720,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 45,
+          "hz": 120,
+          "warmup": 2.5,
+          "phase": "apex",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 720,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 46,
+          "hz": 120,
+          "warmup": 0.166666672,
+          "phase": "low-descending",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 720,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 47,
+          "hz": 120,
+          "warmup": 2.5,
+          "phase": "low-descending",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 720,
+          "completion": "six-actual-seconds"
+        }
+      ]
+    },
+    {
+      "npc": "NUI_CANNON_FORT_PARASITE_BODY_ARMOR",
+      "kind": "cannon-fort-parasite-body-armor",
+      "cases": 12,
+      "actuallyLaunchedCases": 12,
+      "reachedRequestedAirPhase": 0,
+      "descendingJumpCases": 0,
+      "damageDealt": [
+        {
+          "caseIndex": 48,
+          "hz": 30,
+          "warmup": 0.166666672,
+          "phase": "apex",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 180,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 49,
+          "hz": 30,
+          "warmup": 2.5,
+          "phase": "apex",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 180,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 50,
+          "hz": 30,
+          "warmup": 0.166666672,
+          "phase": "low-descending",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 180,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 51,
+          "hz": 30,
+          "warmup": 2.5,
+          "phase": "low-descending",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 180,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 52,
+          "hz": 60,
+          "warmup": 0.166666672,
+          "phase": "apex",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 360,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 53,
+          "hz": 60,
+          "warmup": 2.5,
+          "phase": "apex",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 360,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 54,
+          "hz": 60,
+          "warmup": 0.166666672,
+          "phase": "low-descending",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 360,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 55,
+          "hz": 60,
+          "warmup": 2.5,
+          "phase": "low-descending",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 360,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 56,
+          "hz": 120,
+          "warmup": 0.166666672,
+          "phase": "apex",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 720,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 57,
+          "hz": 120,
+          "warmup": 2.5,
+          "phase": "apex",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 720,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 58,
+          "hz": 120,
+          "warmup": 0.166666672,
+          "phase": "low-descending",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 720,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 59,
+          "hz": 120,
+          "warmup": 2.5,
+          "phase": "low-descending",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 720,
+          "completion": "six-actual-seconds"
+        }
+      ]
+    },
+    {
+      "npc": "NUI_CANNON_FORT_PARASITE_BODY_SHELL",
+      "kind": "cannon-fort-parasite-body-shell",
+      "cases": 12,
+      "actuallyLaunchedCases": 0,
+      "reachedRequestedAirPhase": 0,
+      "descendingJumpCases": 0,
+      "damageDealt": [
+        {
+          "caseIndex": 60,
+          "hz": 30,
+          "warmup": 0.166666672,
+          "phase": "apex",
+          "launch": 0,
+          "hurt": 0,
+          "actualRecoverySteps": 180,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 61,
+          "hz": 30,
+          "warmup": 2.5,
+          "phase": "apex",
+          "launch": 0,
+          "hurt": 0,
+          "actualRecoverySteps": 180,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 62,
+          "hz": 30,
+          "warmup": 0.166666672,
+          "phase": "low-descending",
+          "launch": 0,
+          "hurt": 0,
+          "actualRecoverySteps": 180,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 63,
+          "hz": 30,
+          "warmup": 2.5,
+          "phase": "low-descending",
+          "launch": 0,
+          "hurt": 0,
+          "actualRecoverySteps": 180,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 64,
+          "hz": 60,
+          "warmup": 0.166666672,
+          "phase": "apex",
+          "launch": 0,
+          "hurt": 0,
+          "actualRecoverySteps": 360,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 65,
+          "hz": 60,
+          "warmup": 2.5,
+          "phase": "apex",
+          "launch": 0,
+          "hurt": 0,
+          "actualRecoverySteps": 360,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 66,
+          "hz": 60,
+          "warmup": 0.166666672,
+          "phase": "low-descending",
+          "launch": 0,
+          "hurt": 0,
+          "actualRecoverySteps": 360,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 67,
+          "hz": 60,
+          "warmup": 2.5,
+          "phase": "low-descending",
+          "launch": 0,
+          "hurt": 0,
+          "actualRecoverySteps": 360,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 68,
+          "hz": 120,
+          "warmup": 0.166666672,
+          "phase": "apex",
+          "launch": 0,
+          "hurt": 0,
+          "actualRecoverySteps": 720,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 69,
+          "hz": 120,
+          "warmup": 2.5,
+          "phase": "apex",
+          "launch": 0,
+          "hurt": 0,
+          "actualRecoverySteps": 720,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 70,
+          "hz": 120,
+          "warmup": 0.166666672,
+          "phase": "low-descending",
+          "launch": 0,
+          "hurt": 0,
+          "actualRecoverySteps": 720,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 71,
+          "hz": 120,
+          "warmup": 2.5,
+          "phase": "low-descending",
+          "launch": 0,
+          "hurt": 0,
+          "actualRecoverySteps": 720,
+          "completion": "six-actual-seconds"
+        }
+      ]
+    },
+    {
+      "npc": "NUI_CANNON_FORT_PARASITE_BOTTOM_CANNON",
+      "kind": "cannon-fort-parasite-bottom-cannon",
+      "cases": 12,
+      "actuallyLaunchedCases": 0,
+      "reachedRequestedAirPhase": 0,
+      "descendingJumpCases": 0,
+      "damageDealt": [
+        {
+          "caseIndex": 72,
+          "hz": 30,
+          "warmup": 0.166666672,
+          "phase": "apex",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 180,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 73,
+          "hz": 30,
+          "warmup": 2.5,
+          "phase": "apex",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 180,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 74,
+          "hz": 30,
+          "warmup": 0.166666672,
+          "phase": "low-descending",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 180,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 75,
+          "hz": 30,
+          "warmup": 2.5,
+          "phase": "low-descending",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 180,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 76,
+          "hz": 60,
+          "warmup": 0.166666672,
+          "phase": "apex",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 360,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 77,
+          "hz": 60,
+          "warmup": 2.5,
+          "phase": "apex",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 360,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 78,
+          "hz": 60,
+          "warmup": 0.166666672,
+          "phase": "low-descending",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 360,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 79,
+          "hz": 60,
+          "warmup": 2.5,
+          "phase": "low-descending",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 360,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 80,
+          "hz": 120,
+          "warmup": 0.166666672,
+          "phase": "apex",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 720,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 81,
+          "hz": 120,
+          "warmup": 2.5,
+          "phase": "apex",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 720,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 82,
+          "hz": 120,
+          "warmup": 0.166666672,
+          "phase": "low-descending",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 720,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 83,
+          "hz": 120,
+          "warmup": 2.5,
+          "phase": "low-descending",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 720,
+          "completion": "six-actual-seconds"
+        }
+      ]
+    },
+    {
+      "npc": "NUI_CANNON_FORT_PARASITE_BOTTOM_EYE",
+      "kind": "cannon-fort-parasite-bottom-eye",
+      "cases": 12,
+      "actuallyLaunchedCases": 0,
+      "reachedRequestedAirPhase": 0,
+      "descendingJumpCases": 0,
+      "damageDealt": [
+        {
+          "caseIndex": 84,
+          "hz": 30,
+          "warmup": 0.166666672,
+          "phase": "apex",
+          "launch": 0,
+          "hurt": 0,
+          "actualRecoverySteps": 180,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 85,
+          "hz": 30,
+          "warmup": 2.5,
+          "phase": "apex",
+          "launch": 0,
+          "hurt": 0,
+          "actualRecoverySteps": 180,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 86,
+          "hz": 30,
+          "warmup": 0.166666672,
+          "phase": "low-descending",
+          "launch": 0,
+          "hurt": 0,
+          "actualRecoverySteps": 180,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 87,
+          "hz": 30,
+          "warmup": 2.5,
+          "phase": "low-descending",
+          "launch": 0,
+          "hurt": 0,
+          "actualRecoverySteps": 180,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 88,
+          "hz": 60,
+          "warmup": 0.166666672,
+          "phase": "apex",
+          "launch": 0,
+          "hurt": 0,
+          "actualRecoverySteps": 360,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 89,
+          "hz": 60,
+          "warmup": 2.5,
+          "phase": "apex",
+          "launch": 0,
+          "hurt": 0,
+          "actualRecoverySteps": 360,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 90,
+          "hz": 60,
+          "warmup": 0.166666672,
+          "phase": "low-descending",
+          "launch": 0,
+          "hurt": 0,
+          "actualRecoverySteps": 360,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 91,
+          "hz": 60,
+          "warmup": 2.5,
+          "phase": "low-descending",
+          "launch": 0,
+          "hurt": 0,
+          "actualRecoverySteps": 360,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 92,
+          "hz": 120,
+          "warmup": 0.166666672,
+          "phase": "apex",
+          "launch": 0,
+          "hurt": 0,
+          "actualRecoverySteps": 720,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 93,
+          "hz": 120,
+          "warmup": 2.5,
+          "phase": "apex",
+          "launch": 0,
+          "hurt": 0,
+          "actualRecoverySteps": 720,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 94,
+          "hz": 120,
+          "warmup": 0.166666672,
+          "phase": "low-descending",
+          "launch": 0,
+          "hurt": 0,
+          "actualRecoverySteps": 720,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 95,
+          "hz": 120,
+          "warmup": 2.5,
+          "phase": "low-descending",
+          "launch": 0,
+          "hurt": 0,
+          "actualRecoverySteps": 720,
+          "completion": "six-actual-seconds"
+        }
+      ]
+    },
+    {
+      "npc": "NUI_CANNON_FORT_PARASITE_TOP_CANNON",
+      "kind": "cannon-fort-parasite-top-cannon",
+      "cases": 12,
+      "actuallyLaunchedCases": 0,
+      "reachedRequestedAirPhase": 0,
+      "descendingJumpCases": 0,
+      "damageDealt": [
+        {
+          "caseIndex": 96,
+          "hz": 30,
+          "warmup": 0.166666672,
+          "phase": "apex",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 180,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 97,
+          "hz": 30,
+          "warmup": 2.5,
+          "phase": "apex",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 180,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 98,
+          "hz": 30,
+          "warmup": 0.166666672,
+          "phase": "low-descending",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 180,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 99,
+          "hz": 30,
+          "warmup": 2.5,
+          "phase": "low-descending",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 180,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 100,
+          "hz": 60,
+          "warmup": 0.166666672,
+          "phase": "apex",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 360,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 101,
+          "hz": 60,
+          "warmup": 2.5,
+          "phase": "apex",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 360,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 102,
+          "hz": 60,
+          "warmup": 0.166666672,
+          "phase": "low-descending",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 360,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 103,
+          "hz": 60,
+          "warmup": 2.5,
+          "phase": "low-descending",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 360,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 104,
+          "hz": 120,
+          "warmup": 0.166666672,
+          "phase": "apex",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 720,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 105,
+          "hz": 120,
+          "warmup": 2.5,
+          "phase": "apex",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 720,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 106,
+          "hz": 120,
+          "warmup": 0.166666672,
+          "phase": "low-descending",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 720,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 107,
+          "hz": 120,
+          "warmup": 2.5,
+          "phase": "low-descending",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 720,
+          "completion": "six-actual-seconds"
+        }
+      ]
+    },
+    {
+      "npc": "NUI_CANNON_FORT_PARASITE_TOP_EYE",
+      "kind": "cannon-fort-parasite-top-eye",
+      "cases": 12,
+      "actuallyLaunchedCases": 0,
+      "reachedRequestedAirPhase": 0,
+      "descendingJumpCases": 0,
+      "damageDealt": [
+        {
+          "caseIndex": 108,
+          "hz": 30,
+          "warmup": 0.166666672,
+          "phase": "apex",
+          "launch": 0,
+          "hurt": 0,
+          "actualRecoverySteps": 180,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 109,
+          "hz": 30,
+          "warmup": 2.5,
+          "phase": "apex",
+          "launch": 0,
+          "hurt": 0,
+          "actualRecoverySteps": 180,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 110,
+          "hz": 30,
+          "warmup": 0.166666672,
+          "phase": "low-descending",
+          "launch": 0,
+          "hurt": 0,
+          "actualRecoverySteps": 180,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 111,
+          "hz": 30,
+          "warmup": 2.5,
+          "phase": "low-descending",
+          "launch": 0,
+          "hurt": 0,
+          "actualRecoverySteps": 180,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 112,
+          "hz": 60,
+          "warmup": 0.166666672,
+          "phase": "apex",
+          "launch": 0,
+          "hurt": 0,
+          "actualRecoverySteps": 360,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 113,
+          "hz": 60,
+          "warmup": 2.5,
+          "phase": "apex",
+          "launch": 0,
+          "hurt": 0,
+          "actualRecoverySteps": 360,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 114,
+          "hz": 60,
+          "warmup": 0.166666672,
+          "phase": "low-descending",
+          "launch": 0,
+          "hurt": 0,
+          "actualRecoverySteps": 360,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 115,
+          "hz": 60,
+          "warmup": 2.5,
+          "phase": "low-descending",
+          "launch": 0,
+          "hurt": 0,
+          "actualRecoverySteps": 360,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 116,
+          "hz": 120,
+          "warmup": 0.166666672,
+          "phase": "apex",
+          "launch": 0,
+          "hurt": 0,
+          "actualRecoverySteps": 720,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 117,
+          "hz": 120,
+          "warmup": 2.5,
+          "phase": "apex",
+          "launch": 0,
+          "hurt": 0,
+          "actualRecoverySteps": 720,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 118,
+          "hz": 120,
+          "warmup": 0.166666672,
+          "phase": "low-descending",
+          "launch": 0,
+          "hurt": 0,
+          "actualRecoverySteps": 720,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 119,
+          "hz": 120,
+          "warmup": 2.5,
+          "phase": "low-descending",
+          "launch": 0,
+          "hurt": 0,
+          "actualRecoverySteps": 720,
+          "completion": "six-actual-seconds"
+        }
+      ]
+    },
+    {
+      "npc": "NUI_CANNON_MINI",
+      "kind": "cannon-mini",
+      "cases": 12,
+      "actuallyLaunchedCases": 12,
+      "reachedRequestedAirPhase": 12,
+      "descendingJumpCases": 6,
+      "damageDealt": [
+        {
+          "caseIndex": 120,
+          "hz": 30,
+          "warmup": 0.166666672,
+          "phase": "apex",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 180,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 121,
+          "hz": 30,
+          "warmup": 2.5,
+          "phase": "apex",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 180,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 122,
+          "hz": 30,
+          "warmup": 0.166666672,
+          "phase": "low-descending",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 180,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 123,
+          "hz": 30,
+          "warmup": 2.5,
+          "phase": "low-descending",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 180,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 124,
+          "hz": 60,
+          "warmup": 0.166666672,
+          "phase": "apex",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 360,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 125,
+          "hz": 60,
+          "warmup": 2.5,
+          "phase": "apex",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 360,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 126,
+          "hz": 60,
+          "warmup": 0.166666672,
+          "phase": "low-descending",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 360,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 127,
+          "hz": 60,
+          "warmup": 2.5,
+          "phase": "low-descending",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 360,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 128,
+          "hz": 120,
+          "warmup": 0.166666672,
+          "phase": "apex",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 720,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 129,
+          "hz": 120,
+          "warmup": 2.5,
+          "phase": "apex",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 720,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 130,
+          "hz": 120,
+          "warmup": 0.166666672,
+          "phase": "low-descending",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 720,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 131,
+          "hz": 120,
+          "warmup": 2.5,
+          "phase": "low-descending",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 720,
+          "completion": "six-actual-seconds"
+        }
+      ]
+    },
+    {
+      "npc": "NUI_CANNON_MINI_UP",
+      "kind": "cannon-mini-up",
+      "cases": 12,
+      "actuallyLaunchedCases": 6,
+      "reachedRequestedAirPhase": 6,
+      "descendingJumpCases": 3,
+      "damageDealt": [
+        {
+          "caseIndex": 132,
+          "hz": 30,
+          "warmup": 0.166666672,
+          "phase": "apex",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 180,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 133,
+          "hz": 30,
+          "warmup": 2.5,
+          "phase": "apex",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 180,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 134,
+          "hz": 30,
+          "warmup": 0.166666672,
+          "phase": "low-descending",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 180,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 135,
+          "hz": 30,
+          "warmup": 2.5,
+          "phase": "low-descending",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 180,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 136,
+          "hz": 60,
+          "warmup": 0.166666672,
+          "phase": "apex",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 360,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 137,
+          "hz": 60,
+          "warmup": 2.5,
+          "phase": "apex",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 360,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 138,
+          "hz": 60,
+          "warmup": 0.166666672,
+          "phase": "low-descending",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 360,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 139,
+          "hz": 60,
+          "warmup": 2.5,
+          "phase": "low-descending",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 360,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 140,
+          "hz": 120,
+          "warmup": 0.166666672,
+          "phase": "apex",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 720,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 141,
+          "hz": 120,
+          "warmup": 2.5,
+          "phase": "apex",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 720,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 142,
+          "hz": 120,
+          "warmup": 0.166666672,
+          "phase": "low-descending",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 720,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 143,
+          "hz": 120,
+          "warmup": 2.5,
+          "phase": "low-descending",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 720,
+          "completion": "six-actual-seconds"
+        }
+      ]
+    },
+    {
+      "npc": "NUI_NASOD_MINER_FAT_C_DEFECT",
+      "kind": "nasod-miner-fat-c-defect",
+      "cases": 12,
+      "actuallyLaunchedCases": 12,
+      "reachedRequestedAirPhase": 12,
+      "descendingJumpCases": 6,
+      "damageDealt": [
+        {
+          "caseIndex": 144,
+          "hz": 30,
+          "warmup": 0.166666672,
+          "phase": "apex",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 180,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 145,
+          "hz": 30,
+          "warmup": 2.5,
+          "phase": "apex",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 180,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 146,
+          "hz": 30,
+          "warmup": 0.166666672,
+          "phase": "low-descending",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 180,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 147,
+          "hz": 30,
+          "warmup": 2.5,
+          "phase": "low-descending",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 180,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 148,
+          "hz": 60,
+          "warmup": 0.166666672,
+          "phase": "apex",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 360,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 149,
+          "hz": 60,
+          "warmup": 2.5,
+          "phase": "apex",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 360,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 150,
+          "hz": 60,
+          "warmup": 0.166666672,
+          "phase": "low-descending",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 360,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 151,
+          "hz": 60,
+          "warmup": 2.5,
+          "phase": "low-descending",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 360,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 152,
+          "hz": 120,
+          "warmup": 0.166666672,
+          "phase": "apex",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 720,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 153,
+          "hz": 120,
+          "warmup": 2.5,
+          "phase": "apex",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 720,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 154,
+          "hz": 120,
+          "warmup": 0.166666672,
+          "phase": "low-descending",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 720,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 155,
+          "hz": 120,
+          "warmup": 2.5,
+          "phase": "low-descending",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 720,
+          "completion": "six-actual-seconds"
+        }
+      ]
+    },
+    {
+      "npc": "NUI_NASOD_MINER_FAT_C_DEFECT_DIE",
+      "kind": "nasod-miner-fat-c-defect-die",
+      "cases": 12,
+      "actuallyLaunchedCases": 0,
+      "reachedRequestedAirPhase": 0,
+      "descendingJumpCases": 0,
+      "damageDealt": [
+        {
+          "caseIndex": 156,
+          "hz": 30,
+          "warmup": 0.166666672,
+          "phase": "apex",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 180,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 157,
+          "hz": 30,
+          "warmup": 2.5,
+          "phase": "apex",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 180,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 158,
+          "hz": 30,
+          "warmup": 0.166666672,
+          "phase": "low-descending",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 180,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 159,
+          "hz": 30,
+          "warmup": 2.5,
+          "phase": "low-descending",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 180,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 160,
+          "hz": 60,
+          "warmup": 0.166666672,
+          "phase": "apex",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 360,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 161,
+          "hz": 60,
+          "warmup": 2.5,
+          "phase": "apex",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 360,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 162,
+          "hz": 60,
+          "warmup": 0.166666672,
+          "phase": "low-descending",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 360,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 163,
+          "hz": 60,
+          "warmup": 2.5,
+          "phase": "low-descending",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 360,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 164,
+          "hz": 120,
+          "warmup": 0.166666672,
+          "phase": "apex",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 720,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 165,
+          "hz": 120,
+          "warmup": 2.5,
+          "phase": "apex",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 720,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 166,
+          "hz": 120,
+          "warmup": 0.166666672,
+          "phase": "low-descending",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 720,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 167,
+          "hz": 120,
+          "warmup": 2.5,
+          "phase": "low-descending",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 720,
+          "completion": "six-actual-seconds"
+        }
+      ]
+    },
+    {
+      "npc": "NUI_NASOD_MINER_THIN_DEFECT",
+      "kind": "nasod-miner-thin-defect",
+      "cases": 12,
+      "actuallyLaunchedCases": 12,
+      "reachedRequestedAirPhase": 12,
+      "descendingJumpCases": 6,
+      "damageDealt": [
+        {
+          "caseIndex": 168,
+          "hz": 30,
+          "warmup": 0.166666672,
+          "phase": "apex",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 180,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 169,
+          "hz": 30,
+          "warmup": 2.5,
+          "phase": "apex",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 180,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 170,
+          "hz": 30,
+          "warmup": 0.166666672,
+          "phase": "low-descending",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 180,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 171,
+          "hz": 30,
+          "warmup": 2.5,
+          "phase": "low-descending",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 180,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 172,
+          "hz": 60,
+          "warmup": 0.166666672,
+          "phase": "apex",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 360,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 173,
+          "hz": 60,
+          "warmup": 2.5,
+          "phase": "apex",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 360,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 174,
+          "hz": 60,
+          "warmup": 0.166666672,
+          "phase": "low-descending",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 360,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 175,
+          "hz": 60,
+          "warmup": 2.5,
+          "phase": "low-descending",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 360,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 176,
+          "hz": 120,
+          "warmup": 0.166666672,
+          "phase": "apex",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 720,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 177,
+          "hz": 120,
+          "warmup": 2.5,
+          "phase": "apex",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 720,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 178,
+          "hz": 120,
+          "warmup": 0.166666672,
+          "phase": "low-descending",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 720,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 179,
+          "hz": 120,
+          "warmup": 2.5,
+          "phase": "low-descending",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 720,
+          "completion": "six-actual-seconds"
+        }
+      ]
+    },
+    {
+      "npc": "NUI_NASOD_MINER_THIN_DEFECT_DIE",
+      "kind": "nasod-miner-thin-defect-die",
+      "cases": 12,
+      "actuallyLaunchedCases": 0,
+      "reachedRequestedAirPhase": 0,
+      "descendingJumpCases": 0,
+      "damageDealt": [
+        {
+          "caseIndex": 180,
+          "hz": 30,
+          "warmup": 0.166666672,
+          "phase": "apex",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 180,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 181,
+          "hz": 30,
+          "warmup": 2.5,
+          "phase": "apex",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 180,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 182,
+          "hz": 30,
+          "warmup": 0.166666672,
+          "phase": "low-descending",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 180,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 183,
+          "hz": 30,
+          "warmup": 2.5,
+          "phase": "low-descending",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 180,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 184,
+          "hz": 60,
+          "warmup": 0.166666672,
+          "phase": "apex",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 360,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 185,
+          "hz": 60,
+          "warmup": 2.5,
+          "phase": "apex",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 360,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 186,
+          "hz": 60,
+          "warmup": 0.166666672,
+          "phase": "low-descending",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 360,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 187,
+          "hz": 60,
+          "warmup": 2.5,
+          "phase": "low-descending",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 360,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 188,
+          "hz": 120,
+          "warmup": 0.166666672,
+          "phase": "apex",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 720,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 189,
+          "hz": 120,
+          "warmup": 2.5,
+          "phase": "apex",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 720,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 190,
+          "hz": 120,
+          "warmup": 0.166666672,
+          "phase": "low-descending",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 720,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 191,
+          "hz": 120,
+          "warmup": 2.5,
+          "phase": "low-descending",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 720,
+          "completion": "six-actual-seconds"
+        }
+      ]
+    },
+    {
+      "npc": "NUI_PARASITE_HOUSE",
+      "kind": "parasite-house",
+      "cases": 12,
+      "actuallyLaunchedCases": 12,
+      "reachedRequestedAirPhase": 12,
+      "descendingJumpCases": 6,
+      "damageDealt": [
+        {
+          "caseIndex": 192,
+          "hz": 30,
+          "warmup": 0.166666672,
+          "phase": "apex",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 180,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 193,
+          "hz": 30,
+          "warmup": 2.5,
+          "phase": "apex",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 180,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 194,
+          "hz": 30,
+          "warmup": 0.166666672,
+          "phase": "low-descending",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 180,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 195,
+          "hz": 30,
+          "warmup": 2.5,
+          "phase": "low-descending",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 180,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 196,
+          "hz": 60,
+          "warmup": 0.166666672,
+          "phase": "apex",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 360,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 197,
+          "hz": 60,
+          "warmup": 2.5,
+          "phase": "apex",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 360,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 198,
+          "hz": 60,
+          "warmup": 0.166666672,
+          "phase": "low-descending",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 360,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 199,
+          "hz": 60,
+          "warmup": 2.5,
+          "phase": "low-descending",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 360,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 200,
+          "hz": 120,
+          "warmup": 0.166666672,
+          "phase": "apex",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 720,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 201,
+          "hz": 120,
+          "warmup": 2.5,
+          "phase": "apex",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 720,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 202,
+          "hz": 120,
+          "warmup": 0.166666672,
+          "phase": "low-descending",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 720,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 203,
+          "hz": 120,
+          "warmup": 2.5,
+          "phase": "low-descending",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 720,
+          "completion": "six-actual-seconds"
+        }
+      ]
+    },
+    {
+      "npc": "NUI_PARASITE",
+      "kind": "parasite",
+      "cases": 12,
+      "actuallyLaunchedCases": 12,
+      "reachedRequestedAirPhase": 12,
+      "descendingJumpCases": 6,
+      "damageDealt": [
+        {
+          "caseIndex": 204,
+          "hz": 30,
+          "warmup": 0.166666672,
+          "phase": "apex",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 180,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 205,
+          "hz": 30,
+          "warmup": 2.5,
+          "phase": "apex",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 180,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 206,
+          "hz": 30,
+          "warmup": 0.166666672,
+          "phase": "low-descending",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 180,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 207,
+          "hz": 30,
+          "warmup": 2.5,
+          "phase": "low-descending",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 180,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 208,
+          "hz": 60,
+          "warmup": 0.166666672,
+          "phase": "apex",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 360,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 209,
+          "hz": 60,
+          "warmup": 2.5,
+          "phase": "apex",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 360,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 210,
+          "hz": 60,
+          "warmup": 0.166666672,
+          "phase": "low-descending",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 360,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 211,
+          "hz": 60,
+          "warmup": 2.5,
+          "phase": "low-descending",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 360,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 212,
+          "hz": 120,
+          "warmup": 0.166666672,
+          "phase": "apex",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 720,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 213,
+          "hz": 120,
+          "warmup": 2.5,
+          "phase": "apex",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 720,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 214,
+          "hz": 120,
+          "warmup": 0.166666672,
+          "phase": "low-descending",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 720,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 215,
+          "hz": 120,
+          "warmup": 2.5,
+          "phase": "low-descending",
+          "launch": 1,
+          "hurt": 1,
+          "actualRecoverySteps": 720,
+          "completion": "six-actual-seconds"
+        }
+      ]
+    },
+    {
+      "npc": "NUI_SMALLGATE_BESMA_MINE_A",
+      "kind": "smallgate-besma-mine-a",
+      "cases": 12,
+      "actuallyLaunchedCases": 0,
+      "reachedRequestedAirPhase": 0,
+      "descendingJumpCases": 0,
+      "damageDealt": [
+        {
+          "caseIndex": 216,
+          "hz": 30,
+          "warmup": 0.166666672,
+          "phase": "apex",
+          "launch": 0,
+          "hurt": 0,
+          "actualRecoverySteps": 180,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 217,
+          "hz": 30,
+          "warmup": 2.5,
+          "phase": "apex",
+          "launch": 0,
+          "hurt": 0,
+          "actualRecoverySteps": 180,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 218,
+          "hz": 30,
+          "warmup": 0.166666672,
+          "phase": "low-descending",
+          "launch": 0,
+          "hurt": 0,
+          "actualRecoverySteps": 180,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 219,
+          "hz": 30,
+          "warmup": 2.5,
+          "phase": "low-descending",
+          "launch": 0,
+          "hurt": 0,
+          "actualRecoverySteps": 180,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 220,
+          "hz": 60,
+          "warmup": 0.166666672,
+          "phase": "apex",
+          "launch": 0,
+          "hurt": 0,
+          "actualRecoverySteps": 360,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 221,
+          "hz": 60,
+          "warmup": 2.5,
+          "phase": "apex",
+          "launch": 0,
+          "hurt": 0,
+          "actualRecoverySteps": 360,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 222,
+          "hz": 60,
+          "warmup": 0.166666672,
+          "phase": "low-descending",
+          "launch": 0,
+          "hurt": 0,
+          "actualRecoverySteps": 360,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 223,
+          "hz": 60,
+          "warmup": 2.5,
+          "phase": "low-descending",
+          "launch": 0,
+          "hurt": 0,
+          "actualRecoverySteps": 360,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 224,
+          "hz": 120,
+          "warmup": 0.166666672,
+          "phase": "apex",
+          "launch": 0,
+          "hurt": 0,
+          "actualRecoverySteps": 720,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 225,
+          "hz": 120,
+          "warmup": 2.5,
+          "phase": "apex",
+          "launch": 0,
+          "hurt": 0,
+          "actualRecoverySteps": 720,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 226,
+          "hz": 120,
+          "warmup": 0.166666672,
+          "phase": "low-descending",
+          "launch": 0,
+          "hurt": 0,
+          "actualRecoverySteps": 720,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 227,
+          "hz": 120,
+          "warmup": 2.5,
+          "phase": "low-descending",
+          "launch": 0,
+          "hurt": 0,
+          "actualRecoverySteps": 720,
+          "completion": "six-actual-seconds"
+        }
+      ]
+    },
+    {
+      "npc": "NUI_SMALLGATE_POST_BESMA_MINE_A",
+      "kind": "smallgate-post-besma-mine-a",
+      "cases": 12,
+      "actuallyLaunchedCases": 0,
+      "reachedRequestedAirPhase": 0,
+      "descendingJumpCases": 0,
+      "damageDealt": [
+        {
+          "caseIndex": 228,
+          "hz": 30,
+          "warmup": 0.166666672,
+          "phase": "apex",
+          "launch": 0,
+          "hurt": 0,
+          "actualRecoverySteps": 180,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 229,
+          "hz": 30,
+          "warmup": 2.5,
+          "phase": "apex",
+          "launch": 0,
+          "hurt": 0,
+          "actualRecoverySteps": 180,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 230,
+          "hz": 30,
+          "warmup": 0.166666672,
+          "phase": "low-descending",
+          "launch": 0,
+          "hurt": 0,
+          "actualRecoverySteps": 180,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 231,
+          "hz": 30,
+          "warmup": 2.5,
+          "phase": "low-descending",
+          "launch": 0,
+          "hurt": 0,
+          "actualRecoverySteps": 180,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 232,
+          "hz": 60,
+          "warmup": 0.166666672,
+          "phase": "apex",
+          "launch": 0,
+          "hurt": 0,
+          "actualRecoverySteps": 360,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 233,
+          "hz": 60,
+          "warmup": 2.5,
+          "phase": "apex",
+          "launch": 0,
+          "hurt": 0,
+          "actualRecoverySteps": 360,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 234,
+          "hz": 60,
+          "warmup": 0.166666672,
+          "phase": "low-descending",
+          "launch": 0,
+          "hurt": 0,
+          "actualRecoverySteps": 360,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 235,
+          "hz": 60,
+          "warmup": 2.5,
+          "phase": "low-descending",
+          "launch": 0,
+          "hurt": 0,
+          "actualRecoverySteps": 360,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 236,
+          "hz": 120,
+          "warmup": 0.166666672,
+          "phase": "apex",
+          "launch": 0,
+          "hurt": 0,
+          "actualRecoverySteps": 720,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 237,
+          "hz": 120,
+          "warmup": 2.5,
+          "phase": "apex",
+          "launch": 0,
+          "hurt": 0,
+          "actualRecoverySteps": 720,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 238,
+          "hz": 120,
+          "warmup": 0.166666672,
+          "phase": "low-descending",
+          "launch": 0,
+          "hurt": 0,
+          "actualRecoverySteps": 720,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 239,
+          "hz": 120,
+          "warmup": 2.5,
+          "phase": "low-descending",
+          "launch": 0,
+          "hurt": 0,
+          "actualRecoverySteps": 720,
+          "completion": "six-actual-seconds"
+        }
+      ]
+    },
+    {
+      "npc": "NUI_STEAM_CONTROLER",
+      "kind": "steam-controler",
+      "cases": 12,
+      "actuallyLaunchedCases": 0,
+      "reachedRequestedAirPhase": 0,
+      "descendingJumpCases": 0,
+      "damageDealt": [
+        {
+          "caseIndex": 240,
+          "hz": 30,
+          "warmup": 0.166666672,
+          "phase": "apex",
+          "launch": 0,
+          "hurt": 0,
+          "actualRecoverySteps": 180,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 241,
+          "hz": 30,
+          "warmup": 2.5,
+          "phase": "apex",
+          "launch": 0,
+          "hurt": 0,
+          "actualRecoverySteps": 180,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 242,
+          "hz": 30,
+          "warmup": 0.166666672,
+          "phase": "low-descending",
+          "launch": 0,
+          "hurt": 0,
+          "actualRecoverySteps": 180,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 243,
+          "hz": 30,
+          "warmup": 2.5,
+          "phase": "low-descending",
+          "launch": 0,
+          "hurt": 0,
+          "actualRecoverySteps": 180,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 244,
+          "hz": 60,
+          "warmup": 0.166666672,
+          "phase": "apex",
+          "launch": 0,
+          "hurt": 0,
+          "actualRecoverySteps": 360,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 245,
+          "hz": 60,
+          "warmup": 2.5,
+          "phase": "apex",
+          "launch": 0,
+          "hurt": 0,
+          "actualRecoverySteps": 360,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 246,
+          "hz": 60,
+          "warmup": 0.166666672,
+          "phase": "low-descending",
+          "launch": 0,
+          "hurt": 0,
+          "actualRecoverySteps": 360,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 247,
+          "hz": 60,
+          "warmup": 2.5,
+          "phase": "low-descending",
+          "launch": 0,
+          "hurt": 0,
+          "actualRecoverySteps": 360,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 248,
+          "hz": 120,
+          "warmup": 0.166666672,
+          "phase": "apex",
+          "launch": 0,
+          "hurt": 0,
+          "actualRecoverySteps": 720,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 249,
+          "hz": 120,
+          "warmup": 2.5,
+          "phase": "apex",
+          "launch": 0,
+          "hurt": 0,
+          "actualRecoverySteps": 720,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 250,
+          "hz": 120,
+          "warmup": 0.166666672,
+          "phase": "low-descending",
+          "launch": 0,
+          "hurt": 0,
+          "actualRecoverySteps": 720,
+          "completion": "six-actual-seconds"
+        },
+        {
+          "caseIndex": 251,
+          "hz": 120,
+          "warmup": 2.5,
+          "phase": "low-descending",
+          "launch": 0,
+          "hurt": 0,
+          "actualRecoverySteps": 720,
+          "completion": "six-actual-seconds"
+        }
+      ]
+    }
+  ],
+  "sourceExplanationPins": [
+    {
+      "path": "D:\\elsword_pixel\\unity\\Assets\\Scripts\\GameModel.cs",
+      "sha256": "59ee5c27ea4e284a9979c759d13968631ac8bf9a313a851c6caedde8861af498"
+    },
+    {
+      "path": "D:\\elsword_pixel\\unity\\Assets\\Scripts\\GameModelCommands.cs",
+      "sha256": "3fc7546ba9865bc2902aed16a538a1b74d4702074edc3e2084bf4ff5795b3230"
+    },
+    {
+      "path": "D:\\elsword_pixel\\unity\\Assets\\Scripts\\GameModelNativeTerrain.cs",
+      "sha256": "cdd568da54a114e01e5b8295dd0cc0ed0c70596af3db97a060b4847c66b9a568"
+    },
+    {
+      "path": "D:\\elsword_pixel\\unity\\Assets\\Scripts\\GameModelNpcRules.cs",
+      "sha256": "19e553d6a584592ab44cfe8f888cdc95e6c275b45e546b023e8ccd94749e52d3"
+    }
+  ],
+  "sourceReadpoints": [
+    "GameModel.TickState: Hurt expiry retains actual physics but labels Airborne as jump.",
+    "GameModelNativeTerrain.IntegrateNativeBody: genuine landing sets Normal/vy0 without renaming a non-knockdown hurt clip.",
+    "GameModel.TickEnemyCore: stun>0 returns before TickNpcRule exact source WAIT re-entry.",
+    "GameModelNpcRules.TickNpcRule: when source state absent, exact profile.waitState enters through existing source mechanism queue."
+  ],
+  "fixtureBoundary": "Isolated flat initial fixture copied source spawn HP/gate/AI/sourceActive where available; dynamic identities explicit1000HP. Initial x300/y54/line1 and sentinel phoru prevent clear/freeze. SourceHit reflection calls existing actual private method; all post-hit actor movement/state derives from real Step. Launch336 then apex or <=24px descending Hurt, six seconds recovery. Protected/not-launched actors retained honestly, never forced Airborne. This is diagnostic observation, not render closure or natural route.",
+  "caseCount": 252,
+  "frequencyCases": [
+    30,
+    60,
+    120
+  ],
+  "warmupSeconds": [
+    0.16666666666666666,
+    2.5
+  ],
+  "observedTupleCount": 848,
+  "observationChecks": 109206,
+  "observationChecksAreMostlyPerStepGuards": true,
+  "unknownIdentitiesAndTuples": "reject; protected unentered identities have no normalization row",
+  "reviewStatus": "pending independent Root exact-policy review"
+}

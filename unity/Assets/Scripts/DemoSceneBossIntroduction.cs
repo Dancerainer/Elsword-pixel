@@ -14,6 +14,7 @@ namespace ElswordPixel {
   int bossIntroductionRoom=-1;
   bool bossIntroductionCapture,bossIntroductionCaptured,bossIntroductionReadyCapture;
   readonly HashSet<Enemy> dangerShownActors=new HashSet<Enemy>();
+  readonly HashSet<Enemy> discoveredElites=new HashSet<Enemy>();
   GameModel dangerModel;
   string bossIntroductionKind="";
   public bool BossIntroductionActive {get{return bossIntroductionRemaining>0;}}
@@ -47,13 +48,16 @@ namespace ElswordPixel {
    bossIntroductionRoot.gameObject.SetActive(false);
   }
   Enemy BossIntroductionSubject(){
-   if(!ReferenceEquals(dangerModel,game)){dangerShownActors.Clear();dangerModel=game;}
+   if(!ReferenceEquals(dangerModel,game)){dangerShownActors.Clear();discoveredElites.Clear();dangerModel=game;}
    dangerShownActors.RemoveWhere(e=>!game.enemies.Contains(e));
+   discoveredElites.RemoveWhere(e=>!game.enemies.Contains(e));
    Enemy selected=null;
    foreach(var enemy in game.enemies){
     if(!enemy.active||enemy.dormant||enemy.encounterIndex!=game.EncounterIndex||enemy.hp<=0||dangerShownActors.Contains(enemy))continue;
-    if(!game.IsBossIntroductionActor(enemy))continue;
-    if(!game.IsDungeonBoss(enemy)&&Math.Abs(enemy.x-game.player.x)>360)continue;
+    if(!game.IsBossIntroductionActor(enemy)){
+     if(Math.Abs(enemy.x-game.player.x)<=360 && game.IsEliteGaugeActor(enemy))discoveredElites.Add(enemy);
+     continue;
+    }
     if(selected==null||enemy.maxHp>selected.maxHp)selected=enemy;
    }
    return selected;
@@ -62,22 +66,24 @@ namespace ElswordPixel {
    CancelBossIntroduction();
    if(!adventureStarted||calibrationRun||rubenReview||monsterArtReview||game.victory)return;
    var boss=BossIntroductionSubject();if(boss==null)return;
-   foreach(var actor in game.enemies)if(actor.active&&!actor.dormant&&actor.encounterIndex==game.EncounterIndex&&actor.hp>0&&game.IsBossIntroductionActor(actor)&&(game.IsDungeonBoss(actor)||Math.Abs(actor.x-game.player.x)<=360))dangerShownActors.Add(actor);
-   dangerShownActors.Add(boss);
+   foreach(var actor in game.enemies)if(actor.active&&!actor.dormant&&actor.encounterIndex==game.EncounterIndex&&actor.hp>0&&game.IsBossIntroductionActor(actor))dangerShownActors.Add(actor);
    foreach(var successor in game.enemies)
     if(successor.dormant && successor.encounterIndex==boss.encounterIndex && successor.spawnAfterDeath==boss.kind && game.IsBossIntroductionActor(successor))
      dangerShownActors.Add(successor);
    EnsureBossIntroduction();bossIntroductionKind=boss.kind;bossIntroductionRoom=game.room;
    bossIntroductionName.text=BossIntroductionDisplayName(boss);
-   bossIntroductionRole.text=game.IsDungeonBoss(boss)?"BOSS ENCOUNTER":"ELITE ENCOUNTER";
+   bossIntroductionRole.text="BOSS ENCOUNTER";
    bool ancient=game.CurrentRoom.id=="swamp-3"&&boss.sourceNPC==AncientRigV35.Npc&&boss.kind==AncientRigV35.Kind;
-   Sprite portrait=null;bool wholePortrait=TryMonsterPixelPortraitV53(boss,out portrait);
+   Sprite portrait=RegionalBossPortrait(boss);bool wholePortrait=portrait||TryMonsterPixelPortraitV53(boss,out portrait);
    if(!wholePortrait&&!ancient){
     if(boss.sourceNPC=="NUI_BENDERS_NORMAL")portrait=TreeBendersFrames.StandingSprite;
     else if(libraries.TryGetValue(boss.kind,out var library)&&library.frames.TryGetValue("idle",out var idle)&&idle.Length>0)portrait=GiantWilliamIntroductionV39(boss,idle[0]);
    }
    bossIntroductionPortrait.sprite=portrait;bossIntroductionPortrait.enabled=portrait;bossIntroductionPortrait.color=Color.white;
-   bool left=ancient?boss.facing>0:boss.facing<0;bossIntroductionPortrait.rectTransform.localScale=new Vector3(left?-1:1,1,1);
+   // The portrait sits to the right of the warning. Its facing follows the
+   // atlas convention, independently of the live actor's direction.
+   bool left=MonsterPixelRegisteredV53(boss,out var art)?art.authoredFacing>0:!ancient;
+   bossIntroductionPortrait.rectTransform.localScale=new Vector3(left?-1:1,1,1);
    // Every actor has its own tightly cropped idle rectangle. Fit that actual
    // rectangle, rather than applying the old Benders-specific negative offset.
    var portraitSize=portrait?portrait.rect.size:Vector2.one;float portraitScale=Mathf.Min(276/Mathf.Max(1,portraitSize.x),280/Mathf.Max(1,portraitSize.y));
@@ -123,7 +129,9 @@ namespace ElswordPixel {
    if(!BossIntroductionActive)return false;
    if(game.room!=bossIntroductionRoom||!adventureStarted||game.victory||game.player.hp<=0||!string.IsNullOrEmpty(openMenu)){CancelBossIntroduction();return false;}
    if(!game.paused){
-    bossIntroductionRemaining=Mathf.Max(0,bossIntroductionRemaining-Time.unscaledDeltaTime);
+    // The first update may include seconds spent loading the new room.
+    // Do not spend the entire banner while the player still sees a loading frame.
+    bossIntroductionRemaining=Mathf.Max(0,bossIntroductionRemaining-Mathf.Min(Time.unscaledDeltaTime,.1f));
     if(!BossIntroductionActive){bossIntroductionReadyCapture=bossIntroductionCapture;ClearInput();Debug.Log("BOSS_INTRO_COMPLETE room="+game.room+" actor="+bossIntroductionKind+" modelTime="+game.elapsed);}
    }
    return BossIntroductionActive;
@@ -182,17 +190,67 @@ namespace ElswordPixel {
   string BossGaugeName(Enemy boss){
    int copies=0,index=0;
    foreach(var actor in game.enemies){
-    if(actor.encounterIndex!=boss.encounterIndex||actor.kind!=boss.kind||!game.IsBossIntroductionActor(actor))continue;
+    if(actor.encounterIndex!=boss.encounterIndex||actor.kind!=boss.kind||
+       !(game.IsDungeonBoss(actor)||game.IsEliteGaugeActor(actor)))continue;
     copies++;if(actor==boss)index=copies;
    }
    string title=(game.IsDungeonBoss(boss)?"":"ELITE / ")+BossIntroductionDisplayName(boss);
    return copies>1?title+" "+index:title;
   }
+  Sprite RegionalBossPortrait(Enemy actor){
+   if(!regionalSession||!libraries.TryGetValue(actor.kind,out var art))return null;
+   // Several neutral poses expose only the rear armor. Use a readable
+   // exposure from the same skin for both the warning and the HUD.
+   string clip;int frame;
+   switch(actor.kind){
+    case "unohound":clip="peita-src-attacka_ready";frame=2;break;
+    case "victor":case "victor_last":clip="peita-src-waitstart_end";frame=2;break;
+    case "darkelf_boss":clip="peita-src-attacka_ready";frame=1;break;
+    case "ran":clip="peita-src-starta";frame=6;break;
+    default:return null;
+   }
+   return art.frames.TryFrameCount(clip,out int count)&&count>frame?art.frames.At(clip,frame,out _):null;
+  }
+  // Normalized focal point in the uncropped sprite, measured from bottom left.
+  static Vector2 GaugePortraitFocus(string kind){
+   switch(kind){
+    case "ancient-phoru":return new Vector2(.28f,.78f);
+    case "anger-forest-ent":return new Vector2(.43f,.57f);
+    case "william":case "pporu-william-b":case "pporu-william-c":return new Vector2(.34f,.79f);
+    case "lizardman-high":case "lizardman-high-dark":case "lizardman-high-dark-new":return new Vector2(.66f,.64f);
+    case "lizardman-older":return new Vector2(.68f,.63f);
+    case "lizardman-shaman-king":return new Vector2(.62f,.77f);
+    case "wally-8th":case "wally-8th-mk2":return new Vector2(.34f,.80f);
+    case "nasod-driller-cannon":return new Vector2(.65f,.63f);
+    case "cannon-fort-parasite-body":return new Vector2(.76f,.47f);
+    case "raven":return new Vector2(.62f,.67f);
+    case "raven-clone":case "raven-clone-b":return new Vector2(.61f,.73f);
+    case "wally-9th":case "wally-9th-type2":return new Vector2(.62f,.75f);
+    case "cuttysark":return new Vector2(.74f,.49f);
+    case "plant_overload":case "plant_overload_quest":return new Vector2(.5f,.45f);
+    case "gliter_vanguard":case "magmanta":return new Vector2(.54f,.52f);
+    case "dark_nephilim":return new Vector2(.82f,.21f);
+    case "taranvash_the_shine":return new Vector2(.79f,.51f);
+    case "spriggan_small":return new Vector2(.63f,.47f);
+    case "coral_serpent":return new Vector2(.75f,.73f);
+    case "summon_boss_a":return new Vector2(.81f,.58f);
+    case "amethyst":return new Vector2(.69f,.85f);
+    case "golem_boss":return new Vector2(.65f,.72f);
+    case "ran":return new Vector2(.66f,.76f);
+    case "avalanche":return new Vector2(.58f,.85f);
+    case "shadow_master":return new Vector2(.52f,.70f);
+    case "darkelf_boss":return new Vector2(.57f,.68f);
+    case "unohound":return new Vector2(.56f,.74f);
+    case "crazy_puppet":return new Vector2(.43f,.70f);
+    default:return new Vector2(.5f,.79f);
+   }
+  }
   void BindBossGauge(BossGauge row,Enemy actor){
    row.owner=actor;row.lastHealth=-1;row.name.text=BossGaugeName(actor);
    Sprite portrait=null;row.portraitLibrary=null;
    bool ancient=actor.sourceNPC==AncientRigV35.Npc&&actor.kind==AncientRigV35.Kind;
-   TryMonsterPixelPortraitV53(actor,out portrait,out row.portraitLibrary,out row.portraitPage);
+   portrait=RegionalBossPortrait(actor);
+   if(!portrait)TryMonsterPixelPortraitV53(actor,out portrait,out row.portraitLibrary,out row.portraitPage);
    if(!portrait&&!ancient&&libraries.TryGetValue(actor.kind,out var available)&&available.frames.TryGetValue("idle",out var idle)&&idle.Length>0)portrait=idle[0];
    if(!portrait&&!ancient){
     int index=game.enemies.IndexOf(actor);
@@ -202,9 +260,10 @@ namespace ElswordPixel {
    row.portraitFallback.text=game.IsDungeonBoss(actor)?"BOSS":"ELITE";
    row.portraitFallback.gameObject.SetActive(!portrait);
    if(portrait){
-    float scale=Mathf.Max(54/portrait.rect.width,42/portrait.rect.height);
+    float scale=Mathf.Max(64/portrait.rect.width,58/portrait.rect.height);
     var size=portrait.rect.size*scale;row.portrait.rectTransform.sizeDelta=size;
-    row.portrait.rectTransform.anchoredPosition=new Vector2((38-size.x)*.5f,Mathf.Clamp(10-size.y*.64f,20-size.y,0));
+    var focus=GaugePortraitFocus(actor.kind);
+    row.portrait.rectTransform.anchoredPosition=new Vector2(Mathf.Clamp(19-size.x*focus.x,38-size.x,0),Mathf.Clamp(10-size.y*focus.y,20-size.y,0));
    }
   }
   void LayoutBossGauge(BossGauge row,int index,int count){
@@ -239,7 +298,7 @@ namespace ElswordPixel {
    if(adventureStarted&&!settingsOpen&&!game.paused&&!game.victory&&game.player.hp>0&&string.IsNullOrEmpty(openMenu)&&!BossIntroductionActive){
     foreach(var actor in game.enemies)
      if(actor.active&&!actor.dormant&&actor.encounterIndex==game.EncounterIndex&&actor.hp>0&&
-        (game.IsDungeonBoss(actor)||dangerShownActors.Contains(actor)&&game.IsBossIntroductionActor(actor)))bossHudSubjects.Add(actor);
+        (game.IsDungeonBoss(actor)||discoveredElites.Contains(actor)&&game.IsEliteGaugeActor(actor)))bossHudSubjects.Add(actor);
    }
    bool showing=bossHudSubjects.Count>0;
    if(showing||bossPauseMoved){

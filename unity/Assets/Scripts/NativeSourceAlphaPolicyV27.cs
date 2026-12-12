@@ -64,9 +64,7 @@ namespace ElswordPixel {
             bool cargoDeck=sceneId=="WI_BESMA_AIRSHIP_STAGE1",cargoBoss=sceneId=="WI_BESMA_AIRSHIP_STAGE5";
             if((cargoDeck && index==8 && partName=="Besma_Air_Ship_S2a_sky.Y") ||
                 (cargoBoss && index==69 && partName=="Besma_Air_Ship_s5_sky.Y")){
-#if !UNITY_ANDROID || UNITY_EDITOR
                 material.renderQueue=(int)UnityEngine.Rendering.RenderQueue.Background;
-#endif
                 return;
             }
             if(!Matches(sceneId,index,partName,texturePath))return;
@@ -80,9 +78,7 @@ namespace ElswordPixel {
             for(int i=0;i<values.Length;i++)material.SetFloat(floats[i],values[i]);
             // The ship's clouds belong to the source sky layers, even when the
             // linked deck turns and puts their geometry in front of the camera.
-#if !UNITY_ANDROID || UNITY_EDITOR
             if(cargoDeck || cargoBoss)material.renderQueue=(int)UnityEngine.Rendering.RenderQueue.Background+(cargoBoss && index==0 ? 2 : 1);
-#endif
         }
     }
 }

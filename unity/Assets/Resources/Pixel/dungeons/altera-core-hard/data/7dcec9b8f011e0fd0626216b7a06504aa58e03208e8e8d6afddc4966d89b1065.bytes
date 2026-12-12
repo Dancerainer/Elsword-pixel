@@ -1,0 +1,779 @@
+{
+  "schema": "core-hard-internal85-entry-activation-draft-v21",
+  "sourceRulesSha256": "863c195c11bd11aef5c7a57bddbf0e05a27590369b7fbcf5e7b9d72675f5ae72",
+  "sourceModelSha256": "6d0a134a37c7affd31473051c067757b8a1b0fbfc9a51b7f4a45be4fce30eeba",
+  "policy": "after-unchanged-fresh-birth-and-authored-balance;ordinary-Step-source-initial-state;ACTIVE-generic-only;STOP-and8managed-owned",
+  "difficultyValue": 1,
+  "npcLevel": 37,
+  "enabled": true,
+  "runtimeAdmitted": false,
+  "nativeEquivalent": false,
+  "births": [
+    {
+      "room": 0,
+      "order": 0,
+      "npc": "NUI_NASOD_WATCH",
+      "initialState": "NASOD_WATCH_START",
+      "sourceActive": true,
+      "sourceStopAtStart": false,
+      "managed": false
+    },
+    {
+      "room": 0,
+      "order": 1,
+      "npc": "NUI_NASOD_WATCH",
+      "initialState": "NASOD_WATCH_START",
+      "sourceActive": true,
+      "sourceStopAtStart": false,
+      "managed": false
+    },
+    {
+      "room": 0,
+      "order": 2,
+      "npc": "NUI_WALLY_9TH_TYPE2",
+      "initialState": "WALLY_9TH_TYPE2_WAIT",
+      "sourceActive": true,
+      "sourceStopAtStart": false,
+      "managed": false
+    },
+    {
+      "room": 0,
+      "order": 3,
+      "npc": "NUI_NASOD_ELITE_SHERIFF",
+      "initialState": "NASOD_ELITE_SHERIFF_START",
+      "sourceActive": true,
+      "sourceStopAtStart": false,
+      "managed": false
+    },
+    {
+      "room": 0,
+      "order": 4,
+      "npc": "NUI_NASOD_ELITE_SHERIFF",
+      "initialState": "NASOD_ELITE_SHERIFF_START",
+      "sourceActive": true,
+      "sourceStopAtStart": false,
+      "managed": false
+    },
+    {
+      "room": 0,
+      "order": 5,
+      "npc": "NUI_WALLY_9TH_TYPE2",
+      "initialState": "WALLY_9TH_TYPE2_WAIT",
+      "sourceActive": true,
+      "sourceStopAtStart": false,
+      "managed": false
+    },
+    {
+      "room": 0,
+      "order": 6,
+      "npc": "NUI_WALLY_9TH_TYPE2",
+      "initialState": "WALLY_9TH_TYPE2_WAIT",
+      "sourceActive": true,
+      "sourceStopAtStart": false,
+      "managed": false
+    },
+    {
+      "room": 0,
+      "order": 7,
+      "npc": "NUI_ALARM_SYSTEM_C",
+      "initialState": "ALARM_SYSTEMC_START",
+      "sourceActive": false,
+      "sourceStopAtStart": false,
+      "managed": false
+    },
+    {
+      "room": 0,
+      "order": 8,
+      "npc": "NUI_ALARM_SYSTEM_B",
+      "initialState": "ALARM_SYSTEMB_START",
+      "sourceActive": false,
+      "sourceStopAtStart": false,
+      "managed": false
+    },
+    {
+      "room": 0,
+      "order": 9,
+      "npc": "NUI_ALARM_SYSTEM_A",
+      "initialState": "ALARM_SYSTEMA_START",
+      "sourceActive": false,
+      "sourceStopAtStart": false,
+      "managed": false
+    },
+    {
+      "room": 0,
+      "order": 10,
+      "npc": "NUI_ALARM_SYSTEM_C_MOVE",
+      "initialState": "ALARM_SYSTEMC_MOVE_START",
+      "sourceActive": false,
+      "sourceStopAtStart": false,
+      "managed": false
+    },
+    {
+      "room": 0,
+      "order": 11,
+      "npc": "NUI_WALLY_9TH_TYPE2",
+      "initialState": "WALLY_9TH_TYPE2_WAIT",
+      "sourceActive": true,
+      "sourceStopAtStart": false,
+      "managed": false
+    },
+    {
+      "room": 0,
+      "order": 12,
+      "npc": "NUI_NASOD_HEALER_BLADER",
+      "initialState": "NASOD_HEALER_BLADER_WAIT",
+      "sourceActive": true,
+      "sourceStopAtStart": false,
+      "managed": false
+    },
+    {
+      "room": 0,
+      "order": 13,
+      "npc": "NUI_NASOD_HEALER_BLADER",
+      "initialState": "NASOD_HEALER_BLADER_WAIT",
+      "sourceActive": true,
+      "sourceStopAtStart": false,
+      "managed": false
+    },
+    {
+      "room": 0,
+      "order": 14,
+      "npc": "NUI_NASOD_ELITE_SHERIFF",
+      "initialState": "NASOD_ELITE_SHERIFF_START",
+      "sourceActive": true,
+      "sourceStopAtStart": false,
+      "managed": false
+    },
+    {
+      "room": 0,
+      "order": 15,
+      "npc": "NUI_WALLY_9TH_TYPE2",
+      "initialState": "WALLY_9TH_TYPE2_WAIT",
+      "sourceActive": true,
+      "sourceStopAtStart": false,
+      "managed": false
+    },
+    {
+      "room": 0,
+      "order": 16,
+      "npc": "NUI_WALLY_9TH_TYPE2",
+      "initialState": "WALLY_9TH_TYPE2_WAIT",
+      "sourceActive": true,
+      "sourceStopAtStart": false,
+      "managed": false
+    },
+    {
+      "room": 0,
+      "order": 17,
+      "npc": "NUI_WALLY_9TH_TYPE2",
+      "initialState": "WALLY_9TH_TYPE2_WAIT",
+      "sourceActive": true,
+      "sourceStopAtStart": false,
+      "managed": false
+    },
+    {
+      "room": 0,
+      "order": 18,
+      "npc": "NUI_WALLY_9TH_TYPE2",
+      "initialState": "WALLY_9TH_TYPE2_WAIT",
+      "sourceActive": true,
+      "sourceStopAtStart": false,
+      "managed": false
+    },
+    {
+      "room": 0,
+      "order": 19,
+      "npc": "NUI_NASOD_WATCH",
+      "initialState": "NASOD_WATCH_START",
+      "sourceActive": true,
+      "sourceStopAtStart": false,
+      "managed": false
+    },
+    {
+      "room": 0,
+      "order": 20,
+      "npc": "NUI_NASOD_ELITE_SHERIFF",
+      "initialState": "NASOD_ELITE_SHERIFF_START",
+      "sourceActive": true,
+      "sourceStopAtStart": false,
+      "managed": false
+    },
+    {
+      "room": 0,
+      "order": 21,
+      "npc": "NUI_NASOD_ELITE_SHERIFF",
+      "initialState": "NASOD_ELITE_SHERIFF_START",
+      "sourceActive": true,
+      "sourceStopAtStart": false,
+      "managed": false
+    },
+    {
+      "room": 0,
+      "order": 22,
+      "npc": "NUI_WALLY_9TH_TYPE2",
+      "initialState": "WALLY_9TH_TYPE2_WAIT",
+      "sourceActive": true,
+      "sourceStopAtStart": false,
+      "managed": false
+    },
+    {
+      "room": 0,
+      "order": 23,
+      "npc": "NUI_EL_EXTRACTOR_NORMAL_B",
+      "initialState": "EL_EXTRACTOR_NORMAL_B_START",
+      "sourceActive": true,
+      "sourceStopAtStart": false,
+      "managed": false
+    },
+    {
+      "room": 0,
+      "order": 24,
+      "npc": "NUI_WALLY_9TH_TYPE2",
+      "initialState": "WALLY_9TH_TYPE2_WAIT",
+      "sourceActive": true,
+      "sourceStopAtStart": false,
+      "managed": false
+    },
+    {
+      "room": 0,
+      "order": 25,
+      "npc": "NUI_NASOD_HEALER_BLADER",
+      "initialState": "NASOD_HEALER_BLADER_WAIT",
+      "sourceActive": true,
+      "sourceStopAtStart": false,
+      "managed": false
+    },
+    {
+      "room": 0,
+      "order": 26,
+      "npc": "NUI_WALLY_9TH_TYPE2",
+      "initialState": "WALLY_9TH_TYPE2_WAIT",
+      "sourceActive": true,
+      "sourceStopAtStart": false,
+      "managed": false
+    },
+    {
+      "room": 0,
+      "order": 27,
+      "npc": "NUI_WALLY_9TH_TYPE2",
+      "initialState": "WALLY_9TH_TYPE2_WAIT",
+      "sourceActive": true,
+      "sourceStopAtStart": false,
+      "managed": false
+    },
+    {
+      "room": 0,
+      "order": 28,
+      "npc": "NUI_WALLY_9TH_TYPE2",
+      "initialState": "WALLY_9TH_TYPE2_WAIT",
+      "sourceActive": true,
+      "sourceStopAtStart": false,
+      "managed": false
+    },
+    {
+      "room": 0,
+      "order": 29,
+      "npc": "NUI_NASOD_ELITE_SHERIFF",
+      "initialState": "NASOD_ELITE_SHERIFF_START",
+      "sourceActive": true,
+      "sourceStopAtStart": false,
+      "managed": false
+    },
+    {
+      "room": 0,
+      "order": 30,
+      "npc": "NUI_NASOD_ELITE_SHERIFF",
+      "initialState": "NASOD_ELITE_SHERIFF_START",
+      "sourceActive": true,
+      "sourceStopAtStart": false,
+      "managed": false
+    },
+    {
+      "room": 0,
+      "order": 31,
+      "npc": "NUI_NASOD_ELITE_SHERIFF",
+      "initialState": "NASOD_ELITE_SHERIFF_START",
+      "sourceActive": true,
+      "sourceStopAtStart": false,
+      "managed": false
+    },
+    {
+      "room": 0,
+      "order": 32,
+      "npc": "NUI_RAVEN_CLONE_B",
+      "initialState": "RAVEN_CLONE_B_START",
+      "sourceActive": true,
+      "sourceStopAtStart": true,
+      "managed": false
+    },
+    {
+      "room": 2,
+      "order": 0,
+      "npc": "NUI_NASOD_WATCH",
+      "initialState": "NASOD_WATCH_START",
+      "sourceActive": true,
+      "sourceStopAtStart": false,
+      "managed": false
+    },
+    {
+      "room": 2,
+      "order": 1,
+      "npc": "NUI_WALLY_9TH_TYPE2",
+      "initialState": "WALLY_9TH_TYPE2_WAIT",
+      "sourceActive": true,
+      "sourceStopAtStart": false,
+      "managed": false
+    },
+    {
+      "room": 2,
+      "order": 2,
+      "npc": "NUI_EL_EXTRACTOR_NORMAL_A",
+      "initialState": "EL_EXTRACTOR_NORMAL_A_START",
+      "sourceActive": true,
+      "sourceStopAtStart": false,
+      "managed": false
+    },
+    {
+      "room": 2,
+      "order": 3,
+      "npc": "NUI_NASOD_WATCH",
+      "initialState": "NASOD_WATCH_START",
+      "sourceActive": true,
+      "sourceStopAtStart": false,
+      "managed": false
+    },
+    {
+      "room": 2,
+      "order": 4,
+      "npc": "NUI_WALLY_9TH_TYPE2",
+      "initialState": "WALLY_9TH_TYPE2_WAIT",
+      "sourceActive": true,
+      "sourceStopAtStart": false,
+      "managed": false
+    },
+    {
+      "room": 2,
+      "order": 5,
+      "npc": "NUI_NASOD_ELITE_GUARD",
+      "initialState": "NASOD_ELITE_GUARD_START",
+      "sourceActive": true,
+      "sourceStopAtStart": false,
+      "managed": false
+    },
+    {
+      "room": 2,
+      "order": 6,
+      "npc": "NUI_NASOD_HEALER_BLADER",
+      "initialState": "NASOD_HEALER_BLADER_WAIT",
+      "sourceActive": true,
+      "sourceStopAtStart": false,
+      "managed": false
+    },
+    {
+      "room": 2,
+      "order": 7,
+      "npc": "NUI_NASOD_SPRAY_ICE",
+      "initialState": "NASOD_SPRAY_ICE_START",
+      "sourceActive": true,
+      "sourceStopAtStart": false,
+      "managed": false
+    },
+    {
+      "room": 2,
+      "order": 8,
+      "npc": "NUI_ALARM_SYSTEM_A",
+      "initialState": "ALARM_SYSTEMA_START",
+      "sourceActive": false,
+      "sourceStopAtStart": false,
+      "managed": false
+    },
+    {
+      "room": 2,
+      "order": 9,
+      "npc": "NUI_ALARM_SYSTEM_C",
+      "initialState": "ALARM_SYSTEMC_START",
+      "sourceActive": false,
+      "sourceStopAtStart": false,
+      "managed": false
+    },
+    {
+      "room": 2,
+      "order": 10,
+      "npc": "NUI_ALARM_SYSTEM_B",
+      "initialState": "ALARM_SYSTEMB_START",
+      "sourceActive": false,
+      "sourceStopAtStart": false,
+      "managed": false
+    },
+    {
+      "room": 2,
+      "order": 11,
+      "npc": "NUI_ALARM_SYSTEM_C",
+      "initialState": "ALARM_SYSTEMC_START",
+      "sourceActive": false,
+      "sourceStopAtStart": false,
+      "managed": false
+    },
+    {
+      "room": 2,
+      "order": 12,
+      "npc": "NUI_EL_EXTRACTOR_NORMAL_B",
+      "initialState": "EL_EXTRACTOR_NORMAL_B_START",
+      "sourceActive": true,
+      "sourceStopAtStart": false,
+      "managed": false
+    },
+    {
+      "room": 2,
+      "order": 13,
+      "npc": "NUI_EL_EXTRACTOR_NORMAL_A",
+      "initialState": "EL_EXTRACTOR_NORMAL_A_START",
+      "sourceActive": true,
+      "sourceStopAtStart": false,
+      "managed": false
+    },
+    {
+      "room": 2,
+      "order": 14,
+      "npc": "NUI_NASOD_HEALER_BLADER",
+      "initialState": "NASOD_HEALER_BLADER_WAIT",
+      "sourceActive": true,
+      "sourceStopAtStart": false,
+      "managed": false
+    },
+    {
+      "room": 2,
+      "order": 15,
+      "npc": "NUI_NASOD_HEALER_BLADER",
+      "initialState": "NASOD_HEALER_BLADER_WAIT",
+      "sourceActive": true,
+      "sourceStopAtStart": false,
+      "managed": false
+    },
+    {
+      "room": 2,
+      "order": 16,
+      "npc": "NUI_WALLY_9TH_TYPE2",
+      "initialState": "WALLY_9TH_TYPE2_WAIT",
+      "sourceActive": true,
+      "sourceStopAtStart": false,
+      "managed": false
+    },
+    {
+      "room": 2,
+      "order": 17,
+      "npc": "NUI_NASOD_SPRAY_ICE",
+      "initialState": "NASOD_SPRAY_ICE_START",
+      "sourceActive": true,
+      "sourceStopAtStart": false,
+      "managed": false
+    },
+    {
+      "room": 2,
+      "order": 18,
+      "npc": "NUI_WALLY_9TH_TYPE2",
+      "initialState": "WALLY_9TH_TYPE2_WAIT",
+      "sourceActive": true,
+      "sourceStopAtStart": false,
+      "managed": false
+    },
+    {
+      "room": 2,
+      "order": 19,
+      "npc": "NUI_NASOD_SPRAY_ICE",
+      "initialState": "NASOD_SPRAY_ICE_START",
+      "sourceActive": true,
+      "sourceStopAtStart": false,
+      "managed": false
+    },
+    {
+      "room": 2,
+      "order": 20,
+      "npc": "NUI_NASOD_ELITE_SHERIFF",
+      "initialState": "NASOD_ELITE_SHERIFF_START",
+      "sourceActive": true,
+      "sourceStopAtStart": false,
+      "managed": false
+    },
+    {
+      "room": 2,
+      "order": 21,
+      "npc": "NUI_NASOD_SPRAY_ICE",
+      "initialState": "NASOD_SPRAY_ICE_START",
+      "sourceActive": true,
+      "sourceStopAtStart": false,
+      "managed": false
+    },
+    {
+      "room": 2,
+      "order": 22,
+      "npc": "NUI_NASOD_ELITE_GUARD",
+      "initialState": "NASOD_ELITE_GUARD_START",
+      "sourceActive": true,
+      "sourceStopAtStart": false,
+      "managed": false
+    },
+    {
+      "room": 2,
+      "order": 23,
+      "npc": "NUI_ALARM_SYSTEM_A",
+      "initialState": "ALARM_SYSTEMA_START",
+      "sourceActive": false,
+      "sourceStopAtStart": false,
+      "managed": false
+    },
+    {
+      "room": 2,
+      "order": 24,
+      "npc": "NUI_EL_EXTRACTOR_NORMAL_B",
+      "initialState": "EL_EXTRACTOR_NORMAL_B_START",
+      "sourceActive": true,
+      "sourceStopAtStart": false,
+      "managed": false
+    },
+    {
+      "room": 2,
+      "order": 25,
+      "npc": "NUI_NASOD_SPRAY_ICE",
+      "initialState": "NASOD_SPRAY_ICE_START",
+      "sourceActive": true,
+      "sourceStopAtStart": false,
+      "managed": false
+    },
+    {
+      "room": 2,
+      "order": 26,
+      "npc": "NUI_NASOD_SPRAY_ICE",
+      "initialState": "NASOD_SPRAY_ICE_START",
+      "sourceActive": true,
+      "sourceStopAtStart": false,
+      "managed": false
+    },
+    {
+      "room": 2,
+      "order": 27,
+      "npc": "NUI_NASOD_ELITE_GUARD",
+      "initialState": "NASOD_ELITE_GUARD_START",
+      "sourceActive": true,
+      "sourceStopAtStart": false,
+      "managed": false
+    },
+    {
+      "room": 2,
+      "order": 28,
+      "npc": "NUI_NASOD_HEALER_BLADER",
+      "initialState": "NASOD_HEALER_BLADER_WAIT",
+      "sourceActive": true,
+      "sourceStopAtStart": false,
+      "managed": false
+    },
+    {
+      "room": 2,
+      "order": 29,
+      "npc": "NUI_NASOD_HEALER_BLADER",
+      "initialState": "NASOD_HEALER_BLADER_WAIT",
+      "sourceActive": true,
+      "sourceStopAtStart": false,
+      "managed": false
+    },
+    {
+      "room": 2,
+      "order": 30,
+      "npc": "NUI_NASOD_ELEMENT_FIRE_B",
+      "initialState": "NASOD_ELEMENT_FIRE_SOLO_B_START",
+      "sourceActive": true,
+      "sourceStopAtStart": true,
+      "managed": false
+    },
+    {
+      "room": 2,
+      "order": 31,
+      "npc": "NUI_NASOD_ELITE_GUARD",
+      "initialState": "NASOD_ELITE_GUARD_START",
+      "sourceActive": true,
+      "sourceStopAtStart": false,
+      "managed": false
+    },
+    {
+      "room": 2,
+      "order": 32,
+      "npc": "NUI_NASOD_ELITE_GUARD",
+      "initialState": "NASOD_ELITE_GUARD_START",
+      "sourceActive": true,
+      "sourceStopAtStart": false,
+      "managed": false
+    },
+    {
+      "room": 2,
+      "order": 33,
+      "npc": "NUI_WALLY_9TH_TYPE2",
+      "initialState": "WALLY_9TH_TYPE2_WAIT",
+      "sourceActive": true,
+      "sourceStopAtStart": false,
+      "managed": false
+    },
+    {
+      "room": 2,
+      "order": 34,
+      "npc": "NUI_ALARM_SYSTEM_A",
+      "initialState": "ALARM_SYSTEMA_START",
+      "sourceActive": false,
+      "sourceStopAtStart": false,
+      "managed": false
+    },
+    {
+      "room": 2,
+      "order": 35,
+      "npc": "NUI_ALARM_SYSTEM_A",
+      "initialState": "ALARM_SYSTEMA_START",
+      "sourceActive": false,
+      "sourceStopAtStart": false,
+      "managed": false
+    },
+    {
+      "room": 2,
+      "order": 36,
+      "npc": "NUI_WALLY_9TH_TYPE2",
+      "initialState": "WALLY_9TH_TYPE2_WAIT",
+      "sourceActive": true,
+      "sourceStopAtStart": false,
+      "managed": false
+    },
+    {
+      "room": 2,
+      "order": 37,
+      "npc": "NUI_WALLY_9TH_TYPE2",
+      "initialState": "WALLY_9TH_TYPE2_WAIT",
+      "sourceActive": true,
+      "sourceStopAtStart": false,
+      "managed": false
+    },
+    {
+      "room": 2,
+      "order": 38,
+      "npc": "NUI_NASOD_ELITE_GUARD",
+      "initialState": "NASOD_ELITE_GUARD_START",
+      "sourceActive": true,
+      "sourceStopAtStart": false,
+      "managed": false
+    },
+    {
+      "room": 2,
+      "order": 39,
+      "npc": "NUI_NASOD_ELITE_GUARD",
+      "initialState": "NASOD_ELITE_GUARD_START",
+      "sourceActive": true,
+      "sourceStopAtStart": false,
+      "managed": false
+    },
+    {
+      "room": 2,
+      "order": 40,
+      "npc": "NUI_NASOD_HEALER_BLADER",
+      "initialState": "NASOD_HEALER_BLADER_WAIT",
+      "sourceActive": true,
+      "sourceStopAtStart": false,
+      "managed": false
+    },
+    {
+      "room": 2,
+      "order": 41,
+      "npc": "NUI_NASOD_ELEMENT_ICE_B",
+      "initialState": "NASOD_ELEMENT_ICE_SOLO_B_START",
+      "sourceActive": true,
+      "sourceStopAtStart": true,
+      "managed": false
+    },
+    {
+      "room": 2,
+      "order": 42,
+      "npc": "NUI_NASOD_HEALER_BLADER",
+      "initialState": "NASOD_HEALER_BLADER_WAIT",
+      "sourceActive": true,
+      "sourceStopAtStart": false,
+      "managed": false
+    },
+    {
+      "room": 2,
+      "order": 43,
+      "npc": "NUI_WALLY_9TH_TYPE2",
+      "initialState": "WALLY_9TH_TYPE2_WAIT",
+      "sourceActive": true,
+      "sourceStopAtStart": false,
+      "managed": false
+    },
+    {
+      "room": 3,
+      "order": 0,
+      "npc": "NUI_PD_MONSTER",
+      "initialState": "PD_MONSTER_START",
+      "sourceActive": true,
+      "sourceStopAtStart": false,
+      "managed": true
+    },
+    {
+      "room": 4,
+      "order": 0,
+      "npc": "NUI_EL_EXTRACTOR_EARTH",
+      "initialState": "EL_EXTRACTOR_EARTH_START",
+      "sourceActive": false,
+      "sourceStopAtStart": false,
+      "managed": true
+    },
+    {
+      "room": 4,
+      "order": 1,
+      "npc": "NUI_EL_EXTRACTOR_FIRE",
+      "initialState": "EL_EXTRACTOR_FIRE_START",
+      "sourceActive": false,
+      "sourceStopAtStart": false,
+      "managed": true
+    },
+    {
+      "room": 4,
+      "order": 2,
+      "npc": "NUI_EL_EXTRACTOR_NOVA",
+      "initialState": "EL_EXTRACTOR_NOVA_START",
+      "sourceActive": false,
+      "sourceStopAtStart": false,
+      "managed": true
+    },
+    {
+      "room": 4,
+      "order": 3,
+      "npc": "NUI_EL_EXTRACTOR_ICE",
+      "initialState": "EL_EXTRACTOR_ICE_START",
+      "sourceActive": false,
+      "sourceStopAtStart": false,
+      "managed": true
+    },
+    {
+      "room": 4,
+      "order": 4,
+      "npc": "NUI_EL_POWER_PLANT",
+      "initialState": "EL_POWER_PLANT_START",
+      "sourceActive": true,
+      "sourceStopAtStart": false,
+      "managed": true
+    },
+    {
+      "room": 4,
+      "order": 5,
+      "npc": "NUI_NASOD_KING",
+      "initialState": "NASOD_KING_START_READY",
+      "sourceActive": false,
+      "sourceStopAtStart": true,
+      "managed": true
+    },
+    {
+      "room": 4,
+      "order": 6,
+      "npc": "NUI_EVENT_NPC_ALTERA_CORE_BOSS",
+      "initialState": "EVENT_NPC_ALTERA_CORE_BOSS_START",
+      "sourceActive": false,
+      "sourceStopAtStart": false,
+      "managed": true
+    }
+  ],
+  "receipt": "e660b4b1c44a202b322cd79dc780e37dfabdf42fc82bd6c3451bec058c06535c"
+}

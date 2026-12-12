@@ -62,7 +62,7 @@ namespace ElswordPixel {public sealed partial class DemoScene {
   string displayState;float displayTime;
   if(!TryCoreReactionDisplayV32(e,out displayState,out displayTime)){renderer.enabled=false;renderer.sprite=null;CoreWatchWholeMissingStateHoldsV21++;return true;}
   PreviewRequire(e.kind=="nasod-watch"&&e.visualScale==1,"Core Watch original source actor identity/scale");var selected=coreWatchWholeLookupV21.Select(displayState,displayTime);var key=selected.Whole;
-  RecordMonsterPixelSourceV53(e,renderer,"Core/Watch",displayState,selected.State.Motion,(float)selected.SourceMotionClock,1);
+  RecordMonsterPixelSourceV53(e,renderer,"Core/Watch",displayState,selected.State.Motion,(float)selected.SourceMotionClock);
   renderer.enabled=true;renderer.sprite=coreWatchWholeSpritesV21[key.Key];renderer.flipX=renderer.flipY=false;renderer.transform.localScale=Vector3.one;renderer.transform.localRotation=Quaternion.identity;
   // Selected signed whole anchor includes the Root-approved Start cap registration.
   // No SpriteOffset/floor/whole offset is added again; no actor/model field is mutated.

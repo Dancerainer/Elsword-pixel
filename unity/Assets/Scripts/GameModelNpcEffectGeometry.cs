@@ -43,10 +43,13 @@ namespace ElswordPixel {
                 result[i+2]=e.z+(-x*sn+z*cs)*e.ownerScale;
             }
             if(count==6&&UsesWaterwayNasodEye(e.owner,e.id)){
-                // The source line has a moving local start of its own. Keep its full
-                // animated vector, with the first damaging point exactly at the eye.
-                result[3]=e.x+(result[3]-result[0]);
-                result[4]=e.y+(result[4]-result[1]);
+                // Preserve the authored extension. Both collision and rendering use
+                // this eye-anchored sweep, including the hold at the top of the arc.
+                float dx=result[3]-result[0],dy=result[4]-result[1];
+                double length=Math.Sqrt(dx*dx+dy*dy);
+                double pitch=WaterwayNasodEye.SweepRadians(e.age);
+                result[3]=e.x+e.facing*(float)(length*Math.Cos(pitch));
+                result[4]=e.y+(float)(length*Math.Sin(pitch));
                 result[5]=e.z+(result[5]-result[2]);
                 result[0]=e.x;result[1]=e.y;result[2]=e.z;
             }

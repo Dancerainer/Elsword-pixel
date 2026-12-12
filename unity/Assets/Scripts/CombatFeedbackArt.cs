@@ -160,6 +160,7 @@ namespace ElswordPixel {
         readonly List<Color32> colors=new List<Color32>(40);
         readonly List<int> indices=new List<int>(60);
         Effect current;
+        int glyphWidth;
         static readonly int Tint=Shader.PropertyToID("_Color");
         internal CombatNumberView(Transform parent,Material material){
             root=new GameObject("Pixel combat amount");root.transform.SetParent(parent,false);
@@ -173,22 +174,23 @@ namespace ElswordPixel {
             float lift=Mathf.Round(age*(24-8*age))+e.numberLane*10;
             float x=e.numberLane%2==0?0:6;
             float opacity=Mathf.Clamp01((1-age)*4);
+            float size=e.numberKind==CombatNumberKind.Critical?1.24f:1;
+            size*=1+.16f*Mathf.Clamp01(1-age*6);
             if(e.numberKind==CombatNumberKind.Damage||e.numberKind==CombatNumberKind.Critical){
-                if(nearby>=4){
-                    // The first four amounts fit their existing lanes. In a longer burst,
-                    // spread the cluster around its target and retire superseded amounts first.
-                    float crowd=Mathf.Clamp01((nearby-3)/4f);
-                    float older=Mathf.Clamp01((newer-1)/5f);
-                    float spread=Mathf.Round(crowd*(10+8*older));
-                    x+=e.numberLane%2==0?-spread:spread;
-                    lift+=Mathf.Round(crowd*(6+8*older));
-                    float fadeEnd=Mathf.Lerp(1,.34f,crowd*older);
-                    opacity=Mathf.Min(opacity,Mathf.Clamp01((fadeEnd-age)/.24f));
+                // The old 10-unit offset was smaller than the glyphs. Use four
+                // rows with paired middle slots and a fixed origin per impact.
+                int lane=e.numberLane;
+                x=lane==0||lane==5?0:lane%2==1?23:-23;
+                lift=10+22*((lane+1)/2)+Mathf.Round(6*age);
+                if(nearby>0){
+                    size=Mathf.Min(size,e.numberKind==CombatNumberKind.Critical?1.03f:.91f);
+                    if(lane>0&&lane<5)size=Mathf.Min(size,41f/Mathf.Max(1,glyphWidth));
+                    if(newer>=6)opacity=0;
+                    else if(newer>=4)opacity*=newer==4?.80f:.52f;
                 }
             }
             root.transform.localPosition=new Vector3(x,lift,0);
-            float size=e.numberKind==CombatNumberKind.Critical?1.24f:1;
-            root.transform.localScale=Vector3.one*(size*(1+.16f*Mathf.Clamp01(1-age*6)));
+            root.transform.localScale=Vector3.one*size;
             properties.SetColor(Tint,new Color(1,1,1,opacity));renderer.SetPropertyBlock(properties);
         }
         internal static string Label(Effect e){
@@ -201,6 +203,7 @@ namespace ElswordPixel {
         void SetGlyphs(string text,CombatNumberKind kind){
             vertices.Clear();uvs.Clear();colors.Clear();indices.Clear();
             int width=0;foreach(char c in text)width+=CombatFeedbackArt.Advance(c);
+            glyphWidth=width;
             float left=-Mathf.Round(width*.5f);
             foreach(char c in text){
                 Rect uv=CombatFeedbackArt.Uv(c,kind);int j=vertices.Count;
@@ -237,8 +240,7 @@ namespace ElswordPixel {
                 if(e.numberKind==CombatNumberKind.Damage||e.numberKind==CombatNumberKind.Critical)
                     combatDamageNumbers.Add(i);
             }
-            // A cluster only changes its layout when four other amounts overlap.
-            if(combatDamageNumbers.Count<5)return;
+            if(combatDamageNumbers.Count<2)return;
             for(int a=0;a<combatDamageNumbers.Count;a++){
                 int i=combatDamageNumbers[a];var first=effects[i];
                 for(int b=a+1;b<combatDamageNumbers.Count;b++){

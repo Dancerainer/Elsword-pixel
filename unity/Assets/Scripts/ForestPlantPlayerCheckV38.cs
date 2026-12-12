@@ -15,10 +15,7 @@ namespace ElswordPixel {
         }
         readonly Report proof=new Report();DemoScene scene;GameModel game;Enemy actor;SpriteRenderer view;string dest;bool oldBackground;
         double start;bool ent;
-#if UNITY_EDITOR
         [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)]
-#endif
-        
         static void Attach(){
             var args=Environment.GetCommandLineArgs();int f=Array.IndexOf(args,"--root-forest-plant-v38");if(f<0)return;
             try{

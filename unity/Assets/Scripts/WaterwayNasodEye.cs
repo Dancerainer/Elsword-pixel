@@ -2,6 +2,13 @@ using System;
 
 namespace ElswordPixel {
     public static class WaterwayNasodEye {
+        // Effect time begins after the wind-up. Extend low, sweep upwards
+        // during the head lift, then hold the final aim until the beam expires.
+        public static double SweepRadians(float effectSeconds) {
+            double progress = Math.Max(0, Math.Min(1, (effectSeconds - .05) / .72));
+            return (progress * progress * (3 - 2 * progress) - .5) * (Math.PI / 2);
+        }
+
         // SpecialAttackA_Fire, sampled at the same 60 Hz as MonsterPixelFramesV53.
         // Each pair is the centre of the iris texel relative to that frame's signed
         // atlas pivot, in half pixels. The original faces right, at 0.8 pixels/unit.

@@ -1,0 +1,4231 @@
+{
+  "id": "smallgate-boss-besma-mine",
+  "sourceNPC": "NUI_SMALLGATE_BOSS_BESMA_MINE",
+  "artVersion": "mine2-source-point-props-v20-r1",
+  "artMethod": "source-rendered-point-sprites",
+  "runtimeAdmitted": false,
+  "animationLibraryApproved": false,
+  "internalPlaytestArtAccepted": false,
+  "logicalScale": 1,
+  "standingHeight": 97.03515121459962,
+  "sourceGeometryIncludesNpcScale": true,
+  "expectedModelVisualScale": 1,
+  "sourceNativeUnitScale": 1,
+  "sourceLogicalUnit": 0.28,
+  "sourceRulesSha256": "f4866ebd2e654a5674d69bd523b547c80207c90fc93192e525914f87e20e8f49",
+  "sourceArtContract": {
+    "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-mine2-art-v20\\art-source-clip-contract-v20.json",
+    "sha256": "1a16cb0a767cb77746fe793d09911c40321d67b7ff847c86ec807f6c1ff9bb68"
+  },
+  "displayAliasProof": {
+    "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\besma-mine2-callbacks-v20\\display-alias-proof.json",
+    "sha256": "f989c6adc1568d3fb17189454dd05c613c4795675cb7d3ac3a0ebebd521c2020"
+  },
+  "sourceReferenceIdentity": {
+    "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\npc-identity-v20-besma-mine2-r1\\NUI_SMALLGATE_BOSS_BESMA_MINE\\identity.json",
+    "sha256": "c4b55c81e36fd95fe41fe7c44613f51b4c973ede1ed23dc58af72b1534020b2f"
+  },
+  "sourceMotion": {
+    "path": "D:\\elsword_2016\\asset_work\\raw\\data\\data005.kom\\Motion_Common_Gate_Boss.x",
+    "sha256": "3a4f3f5eedf479d52b1f9841edd98193aa751d791b2f4faa24303c2c2294a46e"
+  },
+  "atlas": {
+    "image": "atlas.png",
+    "frameWidth": 163,
+    "frameHeight": 101,
+    "groundAnchor": [
+      15.0,
+      99
+    ]
+  },
+  "paintedPoseCount": 0,
+  "sourcePoseCount": 9,
+  "uniqueSourceRGBAWithRootCount": 6,
+  "referenceYaw": 0,
+  "poses": [
+    {
+      "id": "pose-000",
+      "sourceAnimation": "Boss_Wait",
+      "sourceTime": 0.0,
+      "sourceDuration": 1.4333333333333333,
+      "source": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\npc-identity-v20-besma-mine2-r1\\NUI_SMALLGATE_BOSS_BESMA_MINE\\reference-views-cpu-forward-x\\pose-000.png",
+        "sha256": "26edef052bdc3f059444a86c8c24b7ec369a086c81e58be43c84aba898dd9f89"
+      },
+      "sourceRect": [
+        241,
+        349,
+        271,
+        450
+      ],
+      "originalAlphaBounds": [
+        243,
+        351,
+        269,
+        448
+      ],
+      "anchor": [
+        15.0,
+        99
+      ],
+      "rgbaSha256": "4237d6d8a74485de1744347d931cd8e02bc8546d028a8a1fd1a12cb71103643c",
+      "rect": [
+        0,
+        0,
+        30,
+        101
+      ]
+    },
+    {
+      "id": "pose-001",
+      "sourceAnimation": "Boss_Broken",
+      "sourceTime": 0.0,
+      "sourceDuration": 1.4333333333333333,
+      "source": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\npc-identity-v20-besma-mine2-r1\\NUI_SMALLGATE_BOSS_BESMA_MINE\\reference-views-cpu-forward-x\\pose-001.png",
+        "sha256": "26edef052bdc3f059444a86c8c24b7ec369a086c81e58be43c84aba898dd9f89"
+      },
+      "sourceRect": [
+        241,
+        349,
+        271,
+        450
+      ],
+      "originalAlphaBounds": [
+        243,
+        351,
+        269,
+        448
+      ],
+      "anchor": [
+        15.0,
+        99
+      ],
+      "rgbaSha256": "4237d6d8a74485de1744347d931cd8e02bc8546d028a8a1fd1a12cb71103643c",
+      "rect": [
+        165,
+        0,
+        30,
+        101
+      ]
+    },
+    {
+      "id": "pose-002",
+      "sourceAnimation": "Boss_Broken",
+      "sourceTime": 0.47300000000000003,
+      "sourceDuration": 1.4333333333333333,
+      "source": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\npc-identity-v20-besma-mine2-r1\\NUI_SMALLGATE_BOSS_BESMA_MINE\\reference-views-cpu-forward-x\\pose-002.png",
+        "sha256": "544c67bf1269f78aaae3223e86e97e08eb81e74f5e24437a36d904ef9b3e7e4f"
+      },
+      "sourceRect": [
+        137,
+        398,
+        271,
+        454
+      ],
+      "originalAlphaBounds": [
+        139,
+        400,
+        269,
+        452
+      ],
+      "anchor": [
+        119.0,
+        50
+      ],
+      "rgbaSha256": "43dc760ea0c0e07635be8b667a5ac8bd00676d6634810914cbc060e084e70e48",
+      "rect": [
+        330,
+        0,
+        134,
+        56
+      ]
+    },
+    {
+      "id": "pose-003",
+      "sourceAnimation": "Boss_Broken",
+      "sourceTime": 0.9460000000000001,
+      "sourceDuration": 1.4333333333333333,
+      "source": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\npc-identity-v20-besma-mine2-r1\\NUI_SMALLGATE_BOSS_BESMA_MINE\\reference-views-cpu-forward-x\\pose-003.png",
+        "sha256": "9ee4149f333d102be9808f1eb01e8d77f21d0278f9fff277d3dc9fd66b12dfac"
+      },
+      "sourceRect": [
+        111,
+        436,
+        273,
+        450
+      ],
+      "originalAlphaBounds": [
+        113,
+        438,
+        271,
+        448
+      ],
+      "anchor": [
+        145.0,
+        12
+      ],
+      "rgbaSha256": "d2ac836ba74eb345ec7583c4f641a596062ce645f5418c56792ee6495cf40325",
+      "rect": [
+        495,
+        0,
+        162,
+        14
+      ]
+    },
+    {
+      "id": "pose-004",
+      "sourceAnimation": "Boss_Broken",
+      "sourceTime": 1.4333333333333333,
+      "sourceDuration": 1.4333333333333333,
+      "source": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\npc-identity-v20-besma-mine2-r1\\NUI_SMALLGATE_BOSS_BESMA_MINE\\reference-views-cpu-forward-x\\pose-004.png",
+        "sha256": "396b3f065f0925c60038e5f52990c1dfbda3fa94cd4d7e67d76e3666fdbf4b69"
+      },
+      "sourceRect": [
+        110,
+        437,
+        273,
+        450
+      ],
+      "originalAlphaBounds": [
+        112,
+        439,
+        271,
+        448
+      ],
+      "anchor": [
+        146.0,
+        11
+      ],
+      "rgbaSha256": "48fe0a80c98ea7764a1d70b15bca31f086ac03a9e9bc22a861e1767a2f69ca27",
+      "rect": [
+        0,
+        103,
+        163,
+        13
+      ]
+    },
+    {
+      "id": "pose-005",
+      "sourceAnimation": "Boss_Damage",
+      "sourceTime": 0.0,
+      "sourceDuration": 0.5,
+      "source": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\npc-identity-v20-besma-mine2-r1\\NUI_SMALLGATE_BOSS_BESMA_MINE\\reference-views-cpu-forward-x\\pose-005.png",
+        "sha256": "26edef052bdc3f059444a86c8c24b7ec369a086c81e58be43c84aba898dd9f89"
+      },
+      "sourceRect": [
+        241,
+        349,
+        271,
+        450
+      ],
+      "originalAlphaBounds": [
+        243,
+        351,
+        269,
+        448
+      ],
+      "anchor": [
+        15.0,
+        99
+      ],
+      "rgbaSha256": "4237d6d8a74485de1744347d931cd8e02bc8546d028a8a1fd1a12cb71103643c",
+      "rect": [
+        165,
+        103,
+        30,
+        101
+      ]
+    },
+    {
+      "id": "pose-006",
+      "sourceAnimation": "Boss_Damage",
+      "sourceTime": 0.165,
+      "sourceDuration": 0.5,
+      "source": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\npc-identity-v20-besma-mine2-r1\\NUI_SMALLGATE_BOSS_BESMA_MINE\\reference-views-cpu-forward-x\\pose-006.png",
+        "sha256": "2eff1db47d4c1dad694889567e8415aba2b96928920e40ef7c0ff684e4bc5b33"
+      },
+      "sourceRect": [
+        242,
+        349,
+        271,
+        450
+      ],
+      "originalAlphaBounds": [
+        244,
+        351,
+        269,
+        448
+      ],
+      "anchor": [
+        14.0,
+        99
+      ],
+      "rgbaSha256": "1ea3a49332c20f0c60f4265697eb550885f372cb0feb4c4b6316350e942ce0b0",
+      "rect": [
+        330,
+        103,
+        29,
+        101
+      ]
+    },
+    {
+      "id": "pose-007",
+      "sourceAnimation": "Boss_Damage",
+      "sourceTime": 0.33,
+      "sourceDuration": 0.5,
+      "source": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\npc-identity-v20-besma-mine2-r1\\NUI_SMALLGATE_BOSS_BESMA_MINE\\reference-views-cpu-forward-x\\pose-007.png",
+        "sha256": "efd4af0e4918167c66ac414f95d98bb03b57e4297efdaa06ed522ca68a841026"
+      },
+      "sourceRect": [
+        241,
+        349,
+        271,
+        450
+      ],
+      "originalAlphaBounds": [
+        243,
+        351,
+        269,
+        448
+      ],
+      "anchor": [
+        15.0,
+        99
+      ],
+      "rgbaSha256": "6fbf1db6ebd888a13cc09b9b32eac199678fdddc30e962fe06f816db25d3cf8d",
+      "rect": [
+        495,
+        103,
+        30,
+        101
+      ]
+    },
+    {
+      "id": "pose-008",
+      "sourceAnimation": "Boss_Damage",
+      "sourceTime": 0.5,
+      "sourceDuration": 0.5,
+      "source": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\npc-identity-v20-besma-mine2-r1\\NUI_SMALLGATE_BOSS_BESMA_MINE\\reference-views-cpu-forward-x\\pose-008.png",
+        "sha256": "26edef052bdc3f059444a86c8c24b7ec369a086c81e58be43c84aba898dd9f89"
+      },
+      "sourceRect": [
+        241,
+        349,
+        271,
+        450
+      ],
+      "originalAlphaBounds": [
+        243,
+        351,
+        269,
+        448
+      ],
+      "anchor": [
+        15.0,
+        99
+      ],
+      "rgbaSha256": "4237d6d8a74485de1744347d931cd8e02bc8546d028a8a1fd1a12cb71103643c",
+      "rect": [
+        0,
+        206,
+        30,
+        101
+      ]
+    }
+  ],
+  "clips": [
+    {
+      "id": "source-boss-wait",
+      "fps": 60,
+      "durationSeconds": 1.4333333333333333,
+      "loop": false,
+      "sourceAnimation": "Boss_Wait",
+      "sourceAnimSpeed": 1,
+      "sourceMotionDuration": 1.4333333333333333,
+      "sourceState": "SMALL_GATE_BOSS_RED_WAIT_INVINCIBLE",
+      "sourceStates": [
+        "SMALL_GATE_BOSS_RED_WAIT_INVINCIBLE",
+        "SMALL_GATE_BOSS_RED_WAIT"
+      ],
+      "frames": [
+        {
+          "rect": [
+            0,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 0
+        },
+        {
+          "rect": [
+            0,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 0
+        },
+        {
+          "rect": [
+            0,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 0
+        },
+        {
+          "rect": [
+            0,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 0
+        },
+        {
+          "rect": [
+            0,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 0
+        },
+        {
+          "rect": [
+            0,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 0
+        },
+        {
+          "rect": [
+            0,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 0
+        },
+        {
+          "rect": [
+            0,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 0
+        },
+        {
+          "rect": [
+            0,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 0
+        },
+        {
+          "rect": [
+            0,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 0
+        },
+        {
+          "rect": [
+            0,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 0
+        },
+        {
+          "rect": [
+            0,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 0
+        },
+        {
+          "rect": [
+            0,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 0
+        },
+        {
+          "rect": [
+            0,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 0
+        },
+        {
+          "rect": [
+            0,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 0
+        },
+        {
+          "rect": [
+            0,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 0
+        },
+        {
+          "rect": [
+            0,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 0
+        },
+        {
+          "rect": [
+            0,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 0
+        },
+        {
+          "rect": [
+            0,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 0
+        },
+        {
+          "rect": [
+            0,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 0
+        },
+        {
+          "rect": [
+            0,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 0
+        },
+        {
+          "rect": [
+            0,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 0
+        },
+        {
+          "rect": [
+            0,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 0
+        },
+        {
+          "rect": [
+            0,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 0
+        },
+        {
+          "rect": [
+            0,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 0
+        },
+        {
+          "rect": [
+            0,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 0
+        },
+        {
+          "rect": [
+            0,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 0
+        },
+        {
+          "rect": [
+            0,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 0
+        },
+        {
+          "rect": [
+            0,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 0
+        },
+        {
+          "rect": [
+            0,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 0
+        },
+        {
+          "rect": [
+            0,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 0
+        },
+        {
+          "rect": [
+            0,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 0
+        },
+        {
+          "rect": [
+            0,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 0
+        },
+        {
+          "rect": [
+            0,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 0
+        },
+        {
+          "rect": [
+            0,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 0
+        },
+        {
+          "rect": [
+            0,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 0
+        },
+        {
+          "rect": [
+            0,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 0
+        },
+        {
+          "rect": [
+            0,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 0
+        },
+        {
+          "rect": [
+            0,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 0
+        },
+        {
+          "rect": [
+            0,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 0
+        },
+        {
+          "rect": [
+            0,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 0
+        },
+        {
+          "rect": [
+            0,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 0
+        },
+        {
+          "rect": [
+            0,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 0
+        },
+        {
+          "rect": [
+            0,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 0
+        },
+        {
+          "rect": [
+            0,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 0
+        },
+        {
+          "rect": [
+            0,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 0
+        },
+        {
+          "rect": [
+            0,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 0
+        },
+        {
+          "rect": [
+            0,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 0
+        },
+        {
+          "rect": [
+            0,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 0
+        },
+        {
+          "rect": [
+            0,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 0
+        },
+        {
+          "rect": [
+            0,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 0
+        },
+        {
+          "rect": [
+            0,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 0
+        },
+        {
+          "rect": [
+            0,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 0
+        },
+        {
+          "rect": [
+            0,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 0
+        },
+        {
+          "rect": [
+            0,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 0
+        },
+        {
+          "rect": [
+            0,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 0
+        },
+        {
+          "rect": [
+            0,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 0
+        },
+        {
+          "rect": [
+            0,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 0
+        },
+        {
+          "rect": [
+            0,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 0
+        },
+        {
+          "rect": [
+            0,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 0
+        },
+        {
+          "rect": [
+            0,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 0
+        },
+        {
+          "rect": [
+            0,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 0
+        },
+        {
+          "rect": [
+            0,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 0
+        },
+        {
+          "rect": [
+            0,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 0
+        },
+        {
+          "rect": [
+            0,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 0
+        },
+        {
+          "rect": [
+            0,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 0
+        },
+        {
+          "rect": [
+            0,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 0
+        },
+        {
+          "rect": [
+            0,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 0
+        },
+        {
+          "rect": [
+            0,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 0
+        },
+        {
+          "rect": [
+            0,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 0
+        },
+        {
+          "rect": [
+            0,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 0
+        },
+        {
+          "rect": [
+            0,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 0
+        },
+        {
+          "rect": [
+            0,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 0
+        },
+        {
+          "rect": [
+            0,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 0
+        },
+        {
+          "rect": [
+            0,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 0
+        },
+        {
+          "rect": [
+            0,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 0
+        },
+        {
+          "rect": [
+            0,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 0
+        },
+        {
+          "rect": [
+            0,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 0
+        },
+        {
+          "rect": [
+            0,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 0
+        },
+        {
+          "rect": [
+            0,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 0
+        },
+        {
+          "rect": [
+            0,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 0
+        },
+        {
+          "rect": [
+            0,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 0
+        },
+        {
+          "rect": [
+            0,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 0
+        },
+        {
+          "rect": [
+            0,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 0
+        },
+        {
+          "rect": [
+            0,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 0
+        },
+        {
+          "rect": [
+            0,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 0
+        }
+      ],
+      "hits": [],
+      "sourceSampleCount": 1,
+      "independentPaintedPoseCount": 0,
+      "timingScope": "Native motion/speed clock. Sparse source samples held at bounded reference times; 60Hz exposure count is not drawings or full native playback."
+    },
+    {
+      "id": "source-boss-damage",
+      "fps": 60,
+      "durationSeconds": 0.5,
+      "loop": false,
+      "sourceAnimation": "Boss_Damage",
+      "sourceAnimSpeed": 1,
+      "sourceMotionDuration": 0.5,
+      "sourceState": "SMALL_GATE_BOSS_RED_DAMAGE",
+      "sourceStates": [
+        "SMALL_GATE_BOSS_RED_DAMAGE"
+      ],
+      "frames": [
+        {
+          "rect": [
+            165,
+            103,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 5
+        },
+        {
+          "rect": [
+            165,
+            103,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 5
+        },
+        {
+          "rect": [
+            165,
+            103,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 5
+        },
+        {
+          "rect": [
+            165,
+            103,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 5
+        },
+        {
+          "rect": [
+            165,
+            103,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 5
+        },
+        {
+          "rect": [
+            165,
+            103,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 5
+        },
+        {
+          "rect": [
+            165,
+            103,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 5
+        },
+        {
+          "rect": [
+            165,
+            103,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 5
+        },
+        {
+          "rect": [
+            165,
+            103,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 5
+        },
+        {
+          "rect": [
+            165,
+            103,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 5
+        },
+        {
+          "rect": [
+            330,
+            103,
+            29,
+            101
+          ],
+          "anchor": [
+            14.0,
+            99
+          ],
+          "sourcePose": 6
+        },
+        {
+          "rect": [
+            330,
+            103,
+            29,
+            101
+          ],
+          "anchor": [
+            14.0,
+            99
+          ],
+          "sourcePose": 6
+        },
+        {
+          "rect": [
+            330,
+            103,
+            29,
+            101
+          ],
+          "anchor": [
+            14.0,
+            99
+          ],
+          "sourcePose": 6
+        },
+        {
+          "rect": [
+            330,
+            103,
+            29,
+            101
+          ],
+          "anchor": [
+            14.0,
+            99
+          ],
+          "sourcePose": 6
+        },
+        {
+          "rect": [
+            330,
+            103,
+            29,
+            101
+          ],
+          "anchor": [
+            14.0,
+            99
+          ],
+          "sourcePose": 6
+        },
+        {
+          "rect": [
+            330,
+            103,
+            29,
+            101
+          ],
+          "anchor": [
+            14.0,
+            99
+          ],
+          "sourcePose": 6
+        },
+        {
+          "rect": [
+            330,
+            103,
+            29,
+            101
+          ],
+          "anchor": [
+            14.0,
+            99
+          ],
+          "sourcePose": 6
+        },
+        {
+          "rect": [
+            330,
+            103,
+            29,
+            101
+          ],
+          "anchor": [
+            14.0,
+            99
+          ],
+          "sourcePose": 6
+        },
+        {
+          "rect": [
+            330,
+            103,
+            29,
+            101
+          ],
+          "anchor": [
+            14.0,
+            99
+          ],
+          "sourcePose": 6
+        },
+        {
+          "rect": [
+            330,
+            103,
+            29,
+            101
+          ],
+          "anchor": [
+            14.0,
+            99
+          ],
+          "sourcePose": 6
+        },
+        {
+          "rect": [
+            495,
+            103,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 7
+        },
+        {
+          "rect": [
+            495,
+            103,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 7
+        },
+        {
+          "rect": [
+            495,
+            103,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 7
+        },
+        {
+          "rect": [
+            495,
+            103,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 7
+        },
+        {
+          "rect": [
+            495,
+            103,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 7
+        },
+        {
+          "rect": [
+            495,
+            103,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 7
+        },
+        {
+          "rect": [
+            495,
+            103,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 7
+        },
+        {
+          "rect": [
+            495,
+            103,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 7
+        },
+        {
+          "rect": [
+            495,
+            103,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 7
+        },
+        {
+          "rect": [
+            0,
+            206,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 8
+        }
+      ],
+      "hits": [],
+      "sourceSampleCount": 4,
+      "independentPaintedPoseCount": 0,
+      "timingScope": "Native motion/speed clock. Sparse source samples held at bounded reference times; 60Hz exposure count is not drawings or full native playback."
+    },
+    {
+      "id": "source-boss-broken",
+      "fps": 60,
+      "durationSeconds": 1.4333333333333333,
+      "loop": false,
+      "sourceAnimation": "Boss_Broken",
+      "sourceAnimSpeed": 1,
+      "sourceMotionDuration": 1.4333333333333333,
+      "sourceState": "SMALL_GATE_BOSS_RED_DYING",
+      "sourceStates": [
+        "SMALL_GATE_BOSS_RED_DYING"
+      ],
+      "frames": [
+        {
+          "rect": [
+            165,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 1
+        },
+        {
+          "rect": [
+            165,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 1
+        },
+        {
+          "rect": [
+            165,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 1
+        },
+        {
+          "rect": [
+            165,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 1
+        },
+        {
+          "rect": [
+            165,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 1
+        },
+        {
+          "rect": [
+            165,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 1
+        },
+        {
+          "rect": [
+            165,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 1
+        },
+        {
+          "rect": [
+            165,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 1
+        },
+        {
+          "rect": [
+            165,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 1
+        },
+        {
+          "rect": [
+            165,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 1
+        },
+        {
+          "rect": [
+            165,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 1
+        },
+        {
+          "rect": [
+            165,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 1
+        },
+        {
+          "rect": [
+            165,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 1
+        },
+        {
+          "rect": [
+            165,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 1
+        },
+        {
+          "rect": [
+            165,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 1
+        },
+        {
+          "rect": [
+            165,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 1
+        },
+        {
+          "rect": [
+            165,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 1
+        },
+        {
+          "rect": [
+            165,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 1
+        },
+        {
+          "rect": [
+            165,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 1
+        },
+        {
+          "rect": [
+            165,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 1
+        },
+        {
+          "rect": [
+            165,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 1
+        },
+        {
+          "rect": [
+            165,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 1
+        },
+        {
+          "rect": [
+            165,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 1
+        },
+        {
+          "rect": [
+            165,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 1
+        },
+        {
+          "rect": [
+            165,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 1
+        },
+        {
+          "rect": [
+            165,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 1
+        },
+        {
+          "rect": [
+            165,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 1
+        },
+        {
+          "rect": [
+            165,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 1
+        },
+        {
+          "rect": [
+            165,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 1
+        },
+        {
+          "rect": [
+            330,
+            0,
+            134,
+            56
+          ],
+          "anchor": [
+            119.0,
+            50
+          ],
+          "sourcePose": 2
+        },
+        {
+          "rect": [
+            330,
+            0,
+            134,
+            56
+          ],
+          "anchor": [
+            119.0,
+            50
+          ],
+          "sourcePose": 2
+        },
+        {
+          "rect": [
+            330,
+            0,
+            134,
+            56
+          ],
+          "anchor": [
+            119.0,
+            50
+          ],
+          "sourcePose": 2
+        },
+        {
+          "rect": [
+            330,
+            0,
+            134,
+            56
+          ],
+          "anchor": [
+            119.0,
+            50
+          ],
+          "sourcePose": 2
+        },
+        {
+          "rect": [
+            330,
+            0,
+            134,
+            56
+          ],
+          "anchor": [
+            119.0,
+            50
+          ],
+          "sourcePose": 2
+        },
+        {
+          "rect": [
+            330,
+            0,
+            134,
+            56
+          ],
+          "anchor": [
+            119.0,
+            50
+          ],
+          "sourcePose": 2
+        },
+        {
+          "rect": [
+            330,
+            0,
+            134,
+            56
+          ],
+          "anchor": [
+            119.0,
+            50
+          ],
+          "sourcePose": 2
+        },
+        {
+          "rect": [
+            330,
+            0,
+            134,
+            56
+          ],
+          "anchor": [
+            119.0,
+            50
+          ],
+          "sourcePose": 2
+        },
+        {
+          "rect": [
+            330,
+            0,
+            134,
+            56
+          ],
+          "anchor": [
+            119.0,
+            50
+          ],
+          "sourcePose": 2
+        },
+        {
+          "rect": [
+            330,
+            0,
+            134,
+            56
+          ],
+          "anchor": [
+            119.0,
+            50
+          ],
+          "sourcePose": 2
+        },
+        {
+          "rect": [
+            330,
+            0,
+            134,
+            56
+          ],
+          "anchor": [
+            119.0,
+            50
+          ],
+          "sourcePose": 2
+        },
+        {
+          "rect": [
+            330,
+            0,
+            134,
+            56
+          ],
+          "anchor": [
+            119.0,
+            50
+          ],
+          "sourcePose": 2
+        },
+        {
+          "rect": [
+            330,
+            0,
+            134,
+            56
+          ],
+          "anchor": [
+            119.0,
+            50
+          ],
+          "sourcePose": 2
+        },
+        {
+          "rect": [
+            330,
+            0,
+            134,
+            56
+          ],
+          "anchor": [
+            119.0,
+            50
+          ],
+          "sourcePose": 2
+        },
+        {
+          "rect": [
+            330,
+            0,
+            134,
+            56
+          ],
+          "anchor": [
+            119.0,
+            50
+          ],
+          "sourcePose": 2
+        },
+        {
+          "rect": [
+            330,
+            0,
+            134,
+            56
+          ],
+          "anchor": [
+            119.0,
+            50
+          ],
+          "sourcePose": 2
+        },
+        {
+          "rect": [
+            330,
+            0,
+            134,
+            56
+          ],
+          "anchor": [
+            119.0,
+            50
+          ],
+          "sourcePose": 2
+        },
+        {
+          "rect": [
+            330,
+            0,
+            134,
+            56
+          ],
+          "anchor": [
+            119.0,
+            50
+          ],
+          "sourcePose": 2
+        },
+        {
+          "rect": [
+            330,
+            0,
+            134,
+            56
+          ],
+          "anchor": [
+            119.0,
+            50
+          ],
+          "sourcePose": 2
+        },
+        {
+          "rect": [
+            330,
+            0,
+            134,
+            56
+          ],
+          "anchor": [
+            119.0,
+            50
+          ],
+          "sourcePose": 2
+        },
+        {
+          "rect": [
+            330,
+            0,
+            134,
+            56
+          ],
+          "anchor": [
+            119.0,
+            50
+          ],
+          "sourcePose": 2
+        },
+        {
+          "rect": [
+            330,
+            0,
+            134,
+            56
+          ],
+          "anchor": [
+            119.0,
+            50
+          ],
+          "sourcePose": 2
+        },
+        {
+          "rect": [
+            330,
+            0,
+            134,
+            56
+          ],
+          "anchor": [
+            119.0,
+            50
+          ],
+          "sourcePose": 2
+        },
+        {
+          "rect": [
+            330,
+            0,
+            134,
+            56
+          ],
+          "anchor": [
+            119.0,
+            50
+          ],
+          "sourcePose": 2
+        },
+        {
+          "rect": [
+            330,
+            0,
+            134,
+            56
+          ],
+          "anchor": [
+            119.0,
+            50
+          ],
+          "sourcePose": 2
+        },
+        {
+          "rect": [
+            330,
+            0,
+            134,
+            56
+          ],
+          "anchor": [
+            119.0,
+            50
+          ],
+          "sourcePose": 2
+        },
+        {
+          "rect": [
+            330,
+            0,
+            134,
+            56
+          ],
+          "anchor": [
+            119.0,
+            50
+          ],
+          "sourcePose": 2
+        },
+        {
+          "rect": [
+            330,
+            0,
+            134,
+            56
+          ],
+          "anchor": [
+            119.0,
+            50
+          ],
+          "sourcePose": 2
+        },
+        {
+          "rect": [
+            495,
+            0,
+            162,
+            14
+          ],
+          "anchor": [
+            145.0,
+            12
+          ],
+          "sourcePose": 3
+        },
+        {
+          "rect": [
+            495,
+            0,
+            162,
+            14
+          ],
+          "anchor": [
+            145.0,
+            12
+          ],
+          "sourcePose": 3
+        },
+        {
+          "rect": [
+            495,
+            0,
+            162,
+            14
+          ],
+          "anchor": [
+            145.0,
+            12
+          ],
+          "sourcePose": 3
+        },
+        {
+          "rect": [
+            495,
+            0,
+            162,
+            14
+          ],
+          "anchor": [
+            145.0,
+            12
+          ],
+          "sourcePose": 3
+        },
+        {
+          "rect": [
+            495,
+            0,
+            162,
+            14
+          ],
+          "anchor": [
+            145.0,
+            12
+          ],
+          "sourcePose": 3
+        },
+        {
+          "rect": [
+            495,
+            0,
+            162,
+            14
+          ],
+          "anchor": [
+            145.0,
+            12
+          ],
+          "sourcePose": 3
+        },
+        {
+          "rect": [
+            495,
+            0,
+            162,
+            14
+          ],
+          "anchor": [
+            145.0,
+            12
+          ],
+          "sourcePose": 3
+        },
+        {
+          "rect": [
+            495,
+            0,
+            162,
+            14
+          ],
+          "anchor": [
+            145.0,
+            12
+          ],
+          "sourcePose": 3
+        },
+        {
+          "rect": [
+            495,
+            0,
+            162,
+            14
+          ],
+          "anchor": [
+            145.0,
+            12
+          ],
+          "sourcePose": 3
+        },
+        {
+          "rect": [
+            495,
+            0,
+            162,
+            14
+          ],
+          "anchor": [
+            145.0,
+            12
+          ],
+          "sourcePose": 3
+        },
+        {
+          "rect": [
+            495,
+            0,
+            162,
+            14
+          ],
+          "anchor": [
+            145.0,
+            12
+          ],
+          "sourcePose": 3
+        },
+        {
+          "rect": [
+            495,
+            0,
+            162,
+            14
+          ],
+          "anchor": [
+            145.0,
+            12
+          ],
+          "sourcePose": 3
+        },
+        {
+          "rect": [
+            495,
+            0,
+            162,
+            14
+          ],
+          "anchor": [
+            145.0,
+            12
+          ],
+          "sourcePose": 3
+        },
+        {
+          "rect": [
+            495,
+            0,
+            162,
+            14
+          ],
+          "anchor": [
+            145.0,
+            12
+          ],
+          "sourcePose": 3
+        },
+        {
+          "rect": [
+            495,
+            0,
+            162,
+            14
+          ],
+          "anchor": [
+            145.0,
+            12
+          ],
+          "sourcePose": 3
+        },
+        {
+          "rect": [
+            495,
+            0,
+            162,
+            14
+          ],
+          "anchor": [
+            145.0,
+            12
+          ],
+          "sourcePose": 3
+        },
+        {
+          "rect": [
+            495,
+            0,
+            162,
+            14
+          ],
+          "anchor": [
+            145.0,
+            12
+          ],
+          "sourcePose": 3
+        },
+        {
+          "rect": [
+            495,
+            0,
+            162,
+            14
+          ],
+          "anchor": [
+            145.0,
+            12
+          ],
+          "sourcePose": 3
+        },
+        {
+          "rect": [
+            495,
+            0,
+            162,
+            14
+          ],
+          "anchor": [
+            145.0,
+            12
+          ],
+          "sourcePose": 3
+        },
+        {
+          "rect": [
+            495,
+            0,
+            162,
+            14
+          ],
+          "anchor": [
+            145.0,
+            12
+          ],
+          "sourcePose": 3
+        },
+        {
+          "rect": [
+            495,
+            0,
+            162,
+            14
+          ],
+          "anchor": [
+            145.0,
+            12
+          ],
+          "sourcePose": 3
+        },
+        {
+          "rect": [
+            495,
+            0,
+            162,
+            14
+          ],
+          "anchor": [
+            145.0,
+            12
+          ],
+          "sourcePose": 3
+        },
+        {
+          "rect": [
+            495,
+            0,
+            162,
+            14
+          ],
+          "anchor": [
+            145.0,
+            12
+          ],
+          "sourcePose": 3
+        },
+        {
+          "rect": [
+            495,
+            0,
+            162,
+            14
+          ],
+          "anchor": [
+            145.0,
+            12
+          ],
+          "sourcePose": 3
+        },
+        {
+          "rect": [
+            495,
+            0,
+            162,
+            14
+          ],
+          "anchor": [
+            145.0,
+            12
+          ],
+          "sourcePose": 3
+        },
+        {
+          "rect": [
+            495,
+            0,
+            162,
+            14
+          ],
+          "anchor": [
+            145.0,
+            12
+          ],
+          "sourcePose": 3
+        },
+        {
+          "rect": [
+            495,
+            0,
+            162,
+            14
+          ],
+          "anchor": [
+            145.0,
+            12
+          ],
+          "sourcePose": 3
+        },
+        {
+          "rect": [
+            495,
+            0,
+            162,
+            14
+          ],
+          "anchor": [
+            145.0,
+            12
+          ],
+          "sourcePose": 3
+        },
+        {
+          "rect": [
+            0,
+            103,
+            163,
+            13
+          ],
+          "anchor": [
+            146.0,
+            11
+          ],
+          "sourcePose": 4
+        }
+      ],
+      "hits": [],
+      "sourceSampleCount": 4,
+      "independentPaintedPoseCount": 0,
+      "timingScope": "Native motion/speed clock. Sparse source samples held at bounded reference times; 60Hz exposure count is not drawings or full native playback."
+    },
+    {
+      "id": "death",
+      "fps": 60,
+      "durationSeconds": 1.4333333333333333,
+      "loop": false,
+      "sourceAnimation": "Boss_Broken",
+      "sourceAnimSpeed": 1,
+      "sourceMotionDuration": 1.4333333333333333,
+      "sourceState": "SMALL_GATE_BOSS_RED_DYING",
+      "sourceStates": [
+        "SMALL_GATE_BOSS_RED_DYING"
+      ],
+      "frames": [
+        {
+          "rect": [
+            165,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 1
+        },
+        {
+          "rect": [
+            165,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 1
+        },
+        {
+          "rect": [
+            165,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 1
+        },
+        {
+          "rect": [
+            165,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 1
+        },
+        {
+          "rect": [
+            165,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 1
+        },
+        {
+          "rect": [
+            165,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 1
+        },
+        {
+          "rect": [
+            165,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 1
+        },
+        {
+          "rect": [
+            165,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 1
+        },
+        {
+          "rect": [
+            165,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 1
+        },
+        {
+          "rect": [
+            165,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 1
+        },
+        {
+          "rect": [
+            165,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 1
+        },
+        {
+          "rect": [
+            165,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 1
+        },
+        {
+          "rect": [
+            165,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 1
+        },
+        {
+          "rect": [
+            165,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 1
+        },
+        {
+          "rect": [
+            165,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 1
+        },
+        {
+          "rect": [
+            165,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 1
+        },
+        {
+          "rect": [
+            165,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 1
+        },
+        {
+          "rect": [
+            165,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 1
+        },
+        {
+          "rect": [
+            165,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 1
+        },
+        {
+          "rect": [
+            165,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 1
+        },
+        {
+          "rect": [
+            165,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 1
+        },
+        {
+          "rect": [
+            165,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 1
+        },
+        {
+          "rect": [
+            165,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 1
+        },
+        {
+          "rect": [
+            165,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 1
+        },
+        {
+          "rect": [
+            165,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 1
+        },
+        {
+          "rect": [
+            165,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 1
+        },
+        {
+          "rect": [
+            165,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 1
+        },
+        {
+          "rect": [
+            165,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 1
+        },
+        {
+          "rect": [
+            165,
+            0,
+            30,
+            101
+          ],
+          "anchor": [
+            15.0,
+            99
+          ],
+          "sourcePose": 1
+        },
+        {
+          "rect": [
+            330,
+            0,
+            134,
+            56
+          ],
+          "anchor": [
+            119.0,
+            50
+          ],
+          "sourcePose": 2
+        },
+        {
+          "rect": [
+            330,
+            0,
+            134,
+            56
+          ],
+          "anchor": [
+            119.0,
+            50
+          ],
+          "sourcePose": 2
+        },
+        {
+          "rect": [
+            330,
+            0,
+            134,
+            56
+          ],
+          "anchor": [
+            119.0,
+            50
+          ],
+          "sourcePose": 2
+        },
+        {
+          "rect": [
+            330,
+            0,
+            134,
+            56
+          ],
+          "anchor": [
+            119.0,
+            50
+          ],
+          "sourcePose": 2
+        },
+        {
+          "rect": [
+            330,
+            0,
+            134,
+            56
+          ],
+          "anchor": [
+            119.0,
+            50
+          ],
+          "sourcePose": 2
+        },
+        {
+          "rect": [
+            330,
+            0,
+            134,
+            56
+          ],
+          "anchor": [
+            119.0,
+            50
+          ],
+          "sourcePose": 2
+        },
+        {
+          "rect": [
+            330,
+            0,
+            134,
+            56
+          ],
+          "anchor": [
+            119.0,
+            50
+          ],
+          "sourcePose": 2
+        },
+        {
+          "rect": [
+            330,
+            0,
+            134,
+            56
+          ],
+          "anchor": [
+            119.0,
+            50
+          ],
+          "sourcePose": 2
+        },
+        {
+          "rect": [
+            330,
+            0,
+            134,
+            56
+          ],
+          "anchor": [
+            119.0,
+            50
+          ],
+          "sourcePose": 2
+        },
+        {
+          "rect": [
+            330,
+            0,
+            134,
+            56
+          ],
+          "anchor": [
+            119.0,
+            50
+          ],
+          "sourcePose": 2
+        },
+        {
+          "rect": [
+            330,
+            0,
+            134,
+            56
+          ],
+          "anchor": [
+            119.0,
+            50
+          ],
+          "sourcePose": 2
+        },
+        {
+          "rect": [
+            330,
+            0,
+            134,
+            56
+          ],
+          "anchor": [
+            119.0,
+            50
+          ],
+          "sourcePose": 2
+        },
+        {
+          "rect": [
+            330,
+            0,
+            134,
+            56
+          ],
+          "anchor": [
+            119.0,
+            50
+          ],
+          "sourcePose": 2
+        },
+        {
+          "rect": [
+            330,
+            0,
+            134,
+            56
+          ],
+          "anchor": [
+            119.0,
+            50
+          ],
+          "sourcePose": 2
+        },
+        {
+          "rect": [
+            330,
+            0,
+            134,
+            56
+          ],
+          "anchor": [
+            119.0,
+            50
+          ],
+          "sourcePose": 2
+        },
+        {
+          "rect": [
+            330,
+            0,
+            134,
+            56
+          ],
+          "anchor": [
+            119.0,
+            50
+          ],
+          "sourcePose": 2
+        },
+        {
+          "rect": [
+            330,
+            0,
+            134,
+            56
+          ],
+          "anchor": [
+            119.0,
+            50
+          ],
+          "sourcePose": 2
+        },
+        {
+          "rect": [
+            330,
+            0,
+            134,
+            56
+          ],
+          "anchor": [
+            119.0,
+            50
+          ],
+          "sourcePose": 2
+        },
+        {
+          "rect": [
+            330,
+            0,
+            134,
+            56
+          ],
+          "anchor": [
+            119.0,
+            50
+          ],
+          "sourcePose": 2
+        },
+        {
+          "rect": [
+            330,
+            0,
+            134,
+            56
+          ],
+          "anchor": [
+            119.0,
+            50
+          ],
+          "sourcePose": 2
+        },
+        {
+          "rect": [
+            330,
+            0,
+            134,
+            56
+          ],
+          "anchor": [
+            119.0,
+            50
+          ],
+          "sourcePose": 2
+        },
+        {
+          "rect": [
+            330,
+            0,
+            134,
+            56
+          ],
+          "anchor": [
+            119.0,
+            50
+          ],
+          "sourcePose": 2
+        },
+        {
+          "rect": [
+            330,
+            0,
+            134,
+            56
+          ],
+          "anchor": [
+            119.0,
+            50
+          ],
+          "sourcePose": 2
+        },
+        {
+          "rect": [
+            330,
+            0,
+            134,
+            56
+          ],
+          "anchor": [
+            119.0,
+            50
+          ],
+          "sourcePose": 2
+        },
+        {
+          "rect": [
+            330,
+            0,
+            134,
+            56
+          ],
+          "anchor": [
+            119.0,
+            50
+          ],
+          "sourcePose": 2
+        },
+        {
+          "rect": [
+            330,
+            0,
+            134,
+            56
+          ],
+          "anchor": [
+            119.0,
+            50
+          ],
+          "sourcePose": 2
+        },
+        {
+          "rect": [
+            330,
+            0,
+            134,
+            56
+          ],
+          "anchor": [
+            119.0,
+            50
+          ],
+          "sourcePose": 2
+        },
+        {
+          "rect": [
+            330,
+            0,
+            134,
+            56
+          ],
+          "anchor": [
+            119.0,
+            50
+          ],
+          "sourcePose": 2
+        },
+        {
+          "rect": [
+            495,
+            0,
+            162,
+            14
+          ],
+          "anchor": [
+            145.0,
+            12
+          ],
+          "sourcePose": 3
+        },
+        {
+          "rect": [
+            495,
+            0,
+            162,
+            14
+          ],
+          "anchor": [
+            145.0,
+            12
+          ],
+          "sourcePose": 3
+        },
+        {
+          "rect": [
+            495,
+            0,
+            162,
+            14
+          ],
+          "anchor": [
+            145.0,
+            12
+          ],
+          "sourcePose": 3
+        },
+        {
+          "rect": [
+            495,
+            0,
+            162,
+            14
+          ],
+          "anchor": [
+            145.0,
+            12
+          ],
+          "sourcePose": 3
+        },
+        {
+          "rect": [
+            495,
+            0,
+            162,
+            14
+          ],
+          "anchor": [
+            145.0,
+            12
+          ],
+          "sourcePose": 3
+        },
+        {
+          "rect": [
+            495,
+            0,
+            162,
+            14
+          ],
+          "anchor": [
+            145.0,
+            12
+          ],
+          "sourcePose": 3
+        },
+        {
+          "rect": [
+            495,
+            0,
+            162,
+            14
+          ],
+          "anchor": [
+            145.0,
+            12
+          ],
+          "sourcePose": 3
+        },
+        {
+          "rect": [
+            495,
+            0,
+            162,
+            14
+          ],
+          "anchor": [
+            145.0,
+            12
+          ],
+          "sourcePose": 3
+        },
+        {
+          "rect": [
+            495,
+            0,
+            162,
+            14
+          ],
+          "anchor": [
+            145.0,
+            12
+          ],
+          "sourcePose": 3
+        },
+        {
+          "rect": [
+            495,
+            0,
+            162,
+            14
+          ],
+          "anchor": [
+            145.0,
+            12
+          ],
+          "sourcePose": 3
+        },
+        {
+          "rect": [
+            495,
+            0,
+            162,
+            14
+          ],
+          "anchor": [
+            145.0,
+            12
+          ],
+          "sourcePose": 3
+        },
+        {
+          "rect": [
+            495,
+            0,
+            162,
+            14
+          ],
+          "anchor": [
+            145.0,
+            12
+          ],
+          "sourcePose": 3
+        },
+        {
+          "rect": [
+            495,
+            0,
+            162,
+            14
+          ],
+          "anchor": [
+            145.0,
+            12
+          ],
+          "sourcePose": 3
+        },
+        {
+          "rect": [
+            495,
+            0,
+            162,
+            14
+          ],
+          "anchor": [
+            145.0,
+            12
+          ],
+          "sourcePose": 3
+        },
+        {
+          "rect": [
+            495,
+            0,
+            162,
+            14
+          ],
+          "anchor": [
+            145.0,
+            12
+          ],
+          "sourcePose": 3
+        },
+        {
+          "rect": [
+            495,
+            0,
+            162,
+            14
+          ],
+          "anchor": [
+            145.0,
+            12
+          ],
+          "sourcePose": 3
+        },
+        {
+          "rect": [
+            495,
+            0,
+            162,
+            14
+          ],
+          "anchor": [
+            145.0,
+            12
+          ],
+          "sourcePose": 3
+        },
+        {
+          "rect": [
+            495,
+            0,
+            162,
+            14
+          ],
+          "anchor": [
+            145.0,
+            12
+          ],
+          "sourcePose": 3
+        },
+        {
+          "rect": [
+            495,
+            0,
+            162,
+            14
+          ],
+          "anchor": [
+            145.0,
+            12
+          ],
+          "sourcePose": 3
+        },
+        {
+          "rect": [
+            495,
+            0,
+            162,
+            14
+          ],
+          "anchor": [
+            145.0,
+            12
+          ],
+          "sourcePose": 3
+        },
+        {
+          "rect": [
+            495,
+            0,
+            162,
+            14
+          ],
+          "anchor": [
+            145.0,
+            12
+          ],
+          "sourcePose": 3
+        },
+        {
+          "rect": [
+            495,
+            0,
+            162,
+            14
+          ],
+          "anchor": [
+            145.0,
+            12
+          ],
+          "sourcePose": 3
+        },
+        {
+          "rect": [
+            495,
+            0,
+            162,
+            14
+          ],
+          "anchor": [
+            145.0,
+            12
+          ],
+          "sourcePose": 3
+        },
+        {
+          "rect": [
+            495,
+            0,
+            162,
+            14
+          ],
+          "anchor": [
+            145.0,
+            12
+          ],
+          "sourcePose": 3
+        },
+        {
+          "rect": [
+            495,
+            0,
+            162,
+            14
+          ],
+          "anchor": [
+            145.0,
+            12
+          ],
+          "sourcePose": 3
+        },
+        {
+          "rect": [
+            495,
+            0,
+            162,
+            14
+          ],
+          "anchor": [
+            145.0,
+            12
+          ],
+          "sourcePose": 3
+        },
+        {
+          "rect": [
+            495,
+            0,
+            162,
+            14
+          ],
+          "anchor": [
+            145.0,
+            12
+          ],
+          "sourcePose": 3
+        },
+        {
+          "rect": [
+            495,
+            0,
+            162,
+            14
+          ],
+          "anchor": [
+            145.0,
+            12
+          ],
+          "sourcePose": 3
+        },
+        {
+          "rect": [
+            0,
+            103,
+            163,
+            13
+          ],
+          "anchor": [
+            146.0,
+            11
+          ],
+          "sourcePose": 4
+        }
+      ],
+      "hits": [],
+      "sourceSampleCount": 4,
+      "independentPaintedPoseCount": 0,
+      "timingScope": "Native motion/speed clock. Sparse source samples held at bounded reference times; 60Hz exposure count is not drawings or full native playback.",
+      "aliasOf": "source-boss-broken",
+      "displayOnlySameIdentityAlias": true
+    }
+  ],
+  "originalStateClocks": [
+    {
+      "id": "SMALL_GATE_BOSS_RED_WAIT_INVINCIBLE",
+      "clip": "source-boss-wait",
+      "sourceAnimation": "Boss_Wait",
+      "sourceAnimSpeed": 1,
+      "sourceMotionDuration": 1.4333333333333333,
+      "duration": 1.4333333333333333,
+      "loop": false,
+      "holdForSourceEvent": false
+    },
+    {
+      "id": "SMALL_GATE_BOSS_RED_WAIT",
+      "clip": "source-boss-wait",
+      "sourceAnimation": "Boss_Wait",
+      "sourceAnimSpeed": 1,
+      "sourceMotionDuration": 1.4333333333333333,
+      "duration": 1.4333333333333333,
+      "loop": false,
+      "holdForSourceEvent": false
+    },
+    {
+      "id": "SMALL_GATE_BOSS_RED_DAMAGE",
+      "clip": "source-boss-damage",
+      "sourceAnimation": "Boss_Damage",
+      "sourceAnimSpeed": 1,
+      "sourceMotionDuration": 0.5,
+      "duration": 0.5,
+      "loop": false,
+      "holdForSourceEvent": false
+    },
+    {
+      "id": "SMALL_GATE_BOSS_RED_DYING",
+      "clip": "source-boss-broken",
+      "sourceAnimation": "Boss_Broken",
+      "sourceAnimSpeed": 1,
+      "sourceMotionDuration": 1.4333333333333333,
+      "duration": 1.4333333333333333,
+      "loop": false,
+      "holdForSourceEvent": false
+    }
+  ],
+  "sourceRole": "prop",
+  "sourceEnvironmentKind": "source-gate",
+  "anchorPolicy": {
+    "sourceCanvas": 512,
+    "originalWaitFloor": [
+      256.0,
+      448
+    ],
+    "rootPolicy": "Source actor root translation removed, shared original WAIT floor, all body pieces and declared equipment preserved.",
+    "scope": "Shared original source floor retained through crop, including fragments below floor. No alpha-centroid/root correction."
+  },
+  "materialBoundary": "Original actual mesh defaults retained for all unmatched replacement and ANI names; no invented texture alias or expression animation.",
+  "boundaries": [
+    "Original complete body/equipment/material reference only, not independently painted pixel art.",
+    "Exact RGBA crop and packing; no recolor, alpha hardening, interpolation, body-part editing or redrawing.",
+    "Native source clock/speed/loop and independent state expiry retained; candidate model integration remains separate.",
+    "Sparse source poses held. No claim of all native animation frames or original GPU camera/material playback.",
+    "ANI/MULTI material timing and lock overlays are not reconstructed; complete original source material evidence retained.",
+    "Independent root art review PENDING. No Unity render, natural route, runtime admission or release claim."
+  ]
+}

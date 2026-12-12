@@ -86,6 +86,8 @@ namespace ElswordPixel {
 
         void Keyboard() {
             if (!HardwareKeyboardEnabled || !keyboardFocus.Active) return;
+            if (HandleReleaseUpdateKeyboard()) return;
+            if (HandleProfessionKeyboard()) return;
             if (HardwareDown(KeyCode.Escape)) {
                 if (AndroidKeyboard) AndroidBack();
                 else if (settingsOpen) Action("settings-close");

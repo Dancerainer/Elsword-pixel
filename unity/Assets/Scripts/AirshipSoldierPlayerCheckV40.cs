@@ -21,10 +21,7 @@ namespace ElswordPixel {
         [Serializable] sealed class Report {public bool passed; public string error="",last="",gpu;public List<string> steps=new List<string>();public List<Shot> shots=new List<Shot>();}
         readonly Report report=new Report();string mode,output,run,kind,route,id; DemoScene scene;GameModel game,menuGame;
         object menuLibrary;Proof proof;Birth birth;Enemy actor;SpriteRenderer view;
-#if UNITY_EDITOR
         [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)]
-#endif
-        
         static void Attach(){
             var args=Environment.GetCommandLineArgs();int f=Array.IndexOf(args,Flag);if(f<0)return;
             try {int o=Array.IndexOf(args,Output);Need(f+1<args.Length&&o>=0&&o+1<args.Length&&SystemInfo.graphicsDeviceType==GraphicsDeviceType.Direct3D11,"D3D11 / explicit output");

@@ -9,7 +9,7 @@ namespace ElswordPixel.Editor
     public static class DemoBuilder
     {
         const string ScenePath = "Assets/Scenes/TreeOfEl.unity";
-        const string ApkPath = "Builds/Android/Elsword-Pixel-1.0.2.apk";
+        const string ApkPath = "Builds/Android/Elsword-Pixel-1.1.0.apk";
 
         [MenuItem("Elsword Pixel/Build Android APK")]
         public static void BuildAndroid()
@@ -17,12 +17,12 @@ namespace ElswordPixel.Editor
             if (!File.Exists(ScenePath) || !AssetDatabase.LoadAssetAtPath<TextAsset>("Assets/Resources/Pixel/runtime-catalog.json"))
                 throw new BuildFailedException("The release scene and catalog are required.");
 
-            PlayerSettings.productName = "Elsword Pixel Ruben and Elder";
-            PlayerSettings.bundleVersion = "1.0.2";
+            PlayerSettings.productName = "Elsword Pixel";
+            PlayerSettings.bundleVersion = "1.1.0";
             PlayerSettings.SetApplicationIdentifier(NamedBuildTarget.Android, "com.elswordpixel.rubenelder");
             PlayerSettings.SetScriptingBackend(NamedBuildTarget.Android, ScriptingImplementation.IL2CPP);
             PlayerSettings.SetIl2CppCompilerConfiguration(NamedBuildTarget.Android, Il2CppCompilerConfiguration.Master);
-            PlayerSettings.Android.bundleVersionCode = 3;
+            PlayerSettings.Android.bundleVersionCode = 4;
             PlayerSettings.Android.minSdkVersion = AndroidSdkVersions.AndroidApiLevel23;
             PlayerSettings.Android.targetSdkVersion = AndroidSdkVersions.AndroidApiLevelAuto;
             PlayerSettings.Android.targetArchitectures = AndroidArchitecture.ARM64 | AndroidArchitecture.ARMv7 | AndroidArchitecture.X86_64;

@@ -1,0 +1,525 @@
+{
+  "schema": "core-Extractor-six-ID-five-whole-standard-library-index-v21-r1",
+  "producer": "/root/king_runtime_library",
+  "sourceNPCs": [
+    "NUI_EL_EXTRACTOR_EARTH",
+    "NUI_EL_EXTRACTOR_FIRE",
+    "NUI_EL_EXTRACTOR_ICE",
+    "NUI_EL_EXTRACTOR_NOVA",
+    "NUI_EL_EXTRACTOR_NORMAL_A",
+    "NUI_EL_EXTRACTOR_NORMAL_B"
+  ],
+  "sourceStates": 26,
+  "displayClips": 13,
+  "storedFrameRecords": 13,
+  "uniqueWholePNGAssets": 5,
+  "newWholeDrawings": 5,
+  "staticArtApproval": {
+    "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-core-extractors-independent-root-v21\\review-r1.json",
+    "sha256": "22c0a2f31a87a62f133f6636813519d6c723101c64bda6b9b70368fe1d186a0f"
+  },
+  "sourceRules": {
+    "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-core-hard-mechanisms-v21\\rules.json",
+    "sha256": "863c195c11bd11aef5c7a57bddbf0e05a27590369b7fbcf5e7b9d72675f5ae72"
+  },
+  "sourceRegistrationPlan": {
+    "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-core-extractors-art-v21\\registration-plan-root-r1\\plan.json",
+    "sha256": "b9c95448133bb626deb576974184e1af90925e196399040176f91346d781ea74"
+  },
+  "approvedPackedHandoff": {
+    "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-core-extractors-art-v21\\packed-registration-root-r1\\handoff.json",
+    "sha256": "5b39f8cbdcdabfa22971c4e3f7b21758e47dbacb817f08722bcffd8719f6ca2c"
+  },
+  "stateClips": {
+    "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-core-extractors-art-v21\\library-r1\\state-clips.json",
+    "sha256": "a0361da86e98fc120f68941d2bfb5f8ee194e3d394c75db9f7f92bfd6561cc9b"
+  },
+  "mechanismBoundary": {
+    "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-core-extractors-art-v21\\library-r1\\mechanism-boundary.json",
+    "sha256": "bd0113818e0d5916ac6012207ff266645d3cb65c1987cdaefcc51152c1cfa971"
+  },
+  "wholeAtlases": [
+    {
+      "asset": "earth",
+      "atlas": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-core-extractors-art-v21\\library-r1\\shared\\earth.png",
+        "sha256": "c205c6da337a4419c0c00fc810ae8ceb0e4834686783d60bf30883b455ec9eef"
+      },
+      "approvedPackedHandoff": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-core-extractors-art-v21\\packed-registration-root-r1\\earth\\handoff.json",
+        "sha256": "c48376fbbc7e39fcfac01b7dca5533fa3460dc997fea23085cb154a43b163c09"
+      },
+      "approvedNative": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-core-extractors-art-v21\\packed-registration-root-r1\\earth\\whole-native.png",
+        "sha256": "c205c6da337a4419c0c00fc810ae8ceb0e4834686783d60bf30883b455ec9eef"
+      },
+      "approvedCanvas": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-core-extractors-art-v21\\packed-registration-root-r1\\earth\\whole-512-root256-448.png",
+        "sha256": "ff57b9530051ff416163275c87a5a4ac61522fadf36e856c251f3af63e9ecf21"
+      },
+      "width": 46,
+      "height": 76,
+      "nativeAnchor": [
+        23.0,
+        76
+      ],
+      "canvasAnchor": [
+        256,
+        448
+      ],
+      "rgbaSha256": "2e30f64ca8e2622a6b3e238bba1098358276ce242c4b74bc2baff6377eb4985d"
+    },
+    {
+      "asset": "fire",
+      "atlas": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-core-extractors-art-v21\\library-r1\\shared\\fire.png",
+        "sha256": "0b58ce30d2fa0331a1cf4c693dcfa19168f6822ba19c4066a661ca1e198bc134"
+      },
+      "approvedPackedHandoff": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-core-extractors-art-v21\\packed-registration-root-r1\\fire\\handoff.json",
+        "sha256": "fca45951d229fc2a4280ea37c305ece1ae658cca2b61f3c3bc36b6ca2fa2c8d1"
+      },
+      "approvedNative": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-core-extractors-art-v21\\packed-registration-root-r1\\fire\\whole-native.png",
+        "sha256": "0b58ce30d2fa0331a1cf4c693dcfa19168f6822ba19c4066a661ca1e198bc134"
+      },
+      "approvedCanvas": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-core-extractors-art-v21\\packed-registration-root-r1\\fire\\whole-512-root256-448.png",
+        "sha256": "758c3e7aa293803dff1f7b2fef1eea15020d91458dd1913e7b78d376d18b9676"
+      },
+      "width": 46,
+      "height": 76,
+      "nativeAnchor": [
+        23.0,
+        76
+      ],
+      "canvasAnchor": [
+        256,
+        448
+      ],
+      "rgbaSha256": "c3b078923ebe1d4814a59a90d34fdb8cc9af3a51520a6ef9af7bee096cc97e0c"
+    },
+    {
+      "asset": "ice",
+      "atlas": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-core-extractors-art-v21\\library-r1\\shared\\ice.png",
+        "sha256": "250babfed5f0359d64480ab953073f79077d94bae58f6d7f9bef810e22a6c35e"
+      },
+      "approvedPackedHandoff": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-core-extractors-art-v21\\packed-registration-root-r1\\ice\\handoff.json",
+        "sha256": "627e17c86aaf20020ea8d0a68c4fe455e1a2ade7d3821dcf16165329fe45cb57"
+      },
+      "approvedNative": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-core-extractors-art-v21\\packed-registration-root-r1\\ice\\whole-native.png",
+        "sha256": "250babfed5f0359d64480ab953073f79077d94bae58f6d7f9bef810e22a6c35e"
+      },
+      "approvedCanvas": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-core-extractors-art-v21\\packed-registration-root-r1\\ice\\whole-512-root256-448.png",
+        "sha256": "529412e9a27468f04f957d52e45e92b50aab496a2a4cb41dc041458f68289c9d"
+      },
+      "width": 46,
+      "height": 76,
+      "nativeAnchor": [
+        23.0,
+        76
+      ],
+      "canvasAnchor": [
+        256,
+        448
+      ],
+      "rgbaSha256": "e1851a99af2ff4b315ebdb3fc15109b2b8912bfd58fd4b41f3add59b45579783"
+    },
+    {
+      "asset": "nova",
+      "atlas": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-core-extractors-art-v21\\library-r1\\shared\\nova.png",
+        "sha256": "6ada41c8b010df596d5f8074cf69c9fa74727dbcf5e0a35fbdc958ec409a271d"
+      },
+      "approvedPackedHandoff": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-core-extractors-art-v21\\packed-registration-root-r1\\nova\\handoff.json",
+        "sha256": "3beceb64107203cc699947a7a66081a0c9f6ac44bdea2d1d237a9ffa68dd5c68"
+      },
+      "approvedNative": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-core-extractors-art-v21\\packed-registration-root-r1\\nova\\whole-native.png",
+        "sha256": "6ada41c8b010df596d5f8074cf69c9fa74727dbcf5e0a35fbdc958ec409a271d"
+      },
+      "approvedCanvas": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-core-extractors-art-v21\\packed-registration-root-r1\\nova\\whole-512-root256-448.png",
+        "sha256": "6249344f76f818a5cab17c2b9693832feb4e515045aa17afee96cc65afd9c85b"
+      },
+      "width": 46,
+      "height": 76,
+      "nativeAnchor": [
+        23.0,
+        76
+      ],
+      "canvasAnchor": [
+        256,
+        448
+      ],
+      "rgbaSha256": "dda2f77917b69d91cdb3e128838ba5ef70bceac5f462cf67342e3f063a004e89"
+    },
+    {
+      "asset": "normal-ab",
+      "atlas": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-core-extractors-art-v21\\library-r1\\shared\\normal-ab.png",
+        "sha256": "d1696392e33362c42cd6a10931d7d94fd960143308f48162526f362e4999cf3f"
+      },
+      "approvedPackedHandoff": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-core-extractors-art-v21\\packed-registration-root-r1\\normal-ab\\handoff.json",
+        "sha256": "16f3f2babd9d0b6fec2d60e858b78c6ae5d000de9b19a2f4dbb3ca525a02226e"
+      },
+      "approvedNative": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-core-extractors-art-v21\\packed-registration-root-r1\\normal-ab\\whole-native.png",
+        "sha256": "d1696392e33362c42cd6a10931d7d94fd960143308f48162526f362e4999cf3f"
+      },
+      "approvedCanvas": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-core-extractors-art-v21\\packed-registration-root-r1\\normal-ab\\whole-512-root256-448.png",
+        "sha256": "15c2bc1a736a9086497254fb7c27172343fd2f1c18d012b72aa10d583329641e"
+      },
+      "width": 34,
+      "height": 78,
+      "nativeAnchor": [
+        17.0,
+        78
+      ],
+      "canvasAnchor": [
+        256,
+        448
+      ],
+      "rgbaSha256": "17e90523b3d6c9b2c87855d44d366009a0a9199098451df4944c50d96099415a"
+    }
+  ],
+  "sprites": [
+    {
+      "id": "el-extractor-earth",
+      "sourceNPC": "NUI_EL_EXTRACTOR_EARTH",
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-core-extractors-art-v21\\library-r1\\actors\\el-extractor-earth\\animations.json",
+        "sha256": "259d73d2fa4fa0143a1929077a92cff632b45b43144b96beabb30dc6d724bd4c"
+      },
+      "atlas": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-core-extractors-art-v21\\library-r1\\shared\\earth.png",
+        "sha256": "c205c6da337a4419c0c00fc810ae8ceb0e4834686783d60bf30883b455ec9eef"
+      },
+      "relativeAnimations": "actors/el-extractor-earth/animations.json",
+      "wholeAsset": "earth",
+      "sharedPaintedPoseAssetId": "extractor-earth-whole-v21-r1",
+      "newDrawingContribution": 1,
+      "sourceStates": 4,
+      "displayClips": 3,
+      "sourceOriginEvidence": {
+        "sourceIdentity": {
+          "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\remaining-art-v21\\geometry\\NUI_EL_EXTRACTOR_EARTH\\identity.json",
+          "sha256": "af386dce8dc7cb070f228c36d5f8272dabceb6a8320f951ed7a6edc16986a68e"
+        },
+        "sourceContract": {
+          "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-mechanics-v16\\npcs\\NUI_EL_EXTRACTOR_EARTH.json",
+          "sha256": "f3316919c04b5ce7b10fa5fdf4ceb92b9cc168b1a49213a29dbac2b5b042048a"
+        },
+        "sourceCommonReferenceOffset": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "sourceWaitFloorNative": -0.2291621507392847,
+        "sourceWaitFloorLogical": -0.06416540220699972,
+        "sourceDisplayRotationY": 0.0,
+        "sourceCanvas": [
+          512,
+          512
+        ],
+        "sourceCanvasRoot": [
+          256,
+          448
+        ],
+        "nativeFrameAnchor": [
+          23.0,
+          76
+        ],
+        "sourceOriginAdapterChanged": false,
+        "additionalWholeOffsetApplied": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "el-extractor-fire",
+      "sourceNPC": "NUI_EL_EXTRACTOR_FIRE",
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-core-extractors-art-v21\\library-r1\\actors\\el-extractor-fire\\animations.json",
+        "sha256": "d7d50768a463cde498d9cf330b53d16a3c7c612cef78f15530a33a18321c111f"
+      },
+      "atlas": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-core-extractors-art-v21\\library-r1\\shared\\fire.png",
+        "sha256": "0b58ce30d2fa0331a1cf4c693dcfa19168f6822ba19c4066a661ca1e198bc134"
+      },
+      "relativeAnimations": "actors/el-extractor-fire/animations.json",
+      "wholeAsset": "fire",
+      "sharedPaintedPoseAssetId": "extractor-fire-whole-v21-r1",
+      "newDrawingContribution": 1,
+      "sourceStates": 4,
+      "displayClips": 2,
+      "sourceOriginEvidence": {
+        "sourceIdentity": {
+          "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\remaining-art-v21\\geometry\\NUI_EL_EXTRACTOR_FIRE\\identity.json",
+          "sha256": "6dade3a84d7af6c791cf62f7e1c6a1bac91b980b7681ee4f5c1c027b5630dac9"
+        },
+        "sourceContract": {
+          "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-mechanics-v16\\npcs\\NUI_EL_EXTRACTOR_FIRE.json",
+          "sha256": "e02123bdbd8ffded359c7c47dc2c5fce61ac777441a554a34e0ecc45d3a8279b"
+        },
+        "sourceCommonReferenceOffset": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "sourceWaitFloorNative": -0.2291621507392847,
+        "sourceWaitFloorLogical": -0.06416540220699972,
+        "sourceDisplayRotationY": 0.0,
+        "sourceCanvas": [
+          512,
+          512
+        ],
+        "sourceCanvasRoot": [
+          256,
+          448
+        ],
+        "nativeFrameAnchor": [
+          23.0,
+          76
+        ],
+        "sourceOriginAdapterChanged": false,
+        "additionalWholeOffsetApplied": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "el-extractor-ice",
+      "sourceNPC": "NUI_EL_EXTRACTOR_ICE",
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-core-extractors-art-v21\\library-r1\\actors\\el-extractor-ice\\animations.json",
+        "sha256": "cc7e8acbcf917469857dd48b9e0b722c47a9a9c8cbfa424070d0caf9a34d8182"
+      },
+      "atlas": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-core-extractors-art-v21\\library-r1\\shared\\ice.png",
+        "sha256": "250babfed5f0359d64480ab953073f79077d94bae58f6d7f9bef810e22a6c35e"
+      },
+      "relativeAnimations": "actors/el-extractor-ice/animations.json",
+      "wholeAsset": "ice",
+      "sharedPaintedPoseAssetId": "extractor-ice-whole-v21-r1",
+      "newDrawingContribution": 1,
+      "sourceStates": 4,
+      "displayClips": 2,
+      "sourceOriginEvidence": {
+        "sourceIdentity": {
+          "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\remaining-art-v21\\geometry\\NUI_EL_EXTRACTOR_ICE\\identity.json",
+          "sha256": "6f99961649dceb178c97a841a9d40904a19900cc2ba9ac6605910e6d4b813fbb"
+        },
+        "sourceContract": {
+          "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-mechanics-v16\\npcs\\NUI_EL_EXTRACTOR_ICE.json",
+          "sha256": "437124156305f4fca1b8bdd4c3d4416554bd2b419d76c64e9f1e6245bc7489cf"
+        },
+        "sourceCommonReferenceOffset": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "sourceWaitFloorNative": -0.2291621507392847,
+        "sourceWaitFloorLogical": -0.06416540220699972,
+        "sourceDisplayRotationY": 0.0,
+        "sourceCanvas": [
+          512,
+          512
+        ],
+        "sourceCanvasRoot": [
+          256,
+          448
+        ],
+        "nativeFrameAnchor": [
+          23.0,
+          76
+        ],
+        "sourceOriginAdapterChanged": false,
+        "additionalWholeOffsetApplied": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "el-extractor-nova",
+      "sourceNPC": "NUI_EL_EXTRACTOR_NOVA",
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-core-extractors-art-v21\\library-r1\\actors\\el-extractor-nova\\animations.json",
+        "sha256": "abef1d8f0867f7382bfc392a434eb0bf26d5c1974abd40316380c19c334f482c"
+      },
+      "atlas": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-core-extractors-art-v21\\library-r1\\shared\\nova.png",
+        "sha256": "6ada41c8b010df596d5f8074cf69c9fa74727dbcf5e0a35fbdc958ec409a271d"
+      },
+      "relativeAnimations": "actors/el-extractor-nova/animations.json",
+      "wholeAsset": "nova",
+      "sharedPaintedPoseAssetId": "extractor-nova-whole-v21-r1",
+      "newDrawingContribution": 1,
+      "sourceStates": 4,
+      "displayClips": 2,
+      "sourceOriginEvidence": {
+        "sourceIdentity": {
+          "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\remaining-art-v21\\geometry\\NUI_EL_EXTRACTOR_NOVA\\identity.json",
+          "sha256": "50272589c80a2f4c1daed50a0f6596e5d67b17faf6839b69a6f00b962387a120"
+        },
+        "sourceContract": {
+          "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-mechanics-v16\\npcs\\NUI_EL_EXTRACTOR_NOVA.json",
+          "sha256": "19ee7fc9dcca3d1f87b55d113dab4d0e1595fc29d7a72058b1cb7c793cd555af"
+        },
+        "sourceCommonReferenceOffset": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "sourceWaitFloorNative": -0.2291621507392847,
+        "sourceWaitFloorLogical": -0.06416540220699972,
+        "sourceDisplayRotationY": 0.0,
+        "sourceCanvas": [
+          512,
+          512
+        ],
+        "sourceCanvasRoot": [
+          256,
+          448
+        ],
+        "nativeFrameAnchor": [
+          23.0,
+          76
+        ],
+        "sourceOriginAdapterChanged": false,
+        "additionalWholeOffsetApplied": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "el-extractor-normal-a",
+      "sourceNPC": "NUI_EL_EXTRACTOR_NORMAL_A",
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-core-extractors-art-v21\\library-r1\\actors\\el-extractor-normal-a\\animations.json",
+        "sha256": "e334cab07cafc1fca427358585a616d1ca3133964c0b8b62b25f58b80a27597f"
+      },
+      "atlas": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-core-extractors-art-v21\\library-r1\\shared\\normal-ab.png",
+        "sha256": "d1696392e33362c42cd6a10931d7d94fd960143308f48162526f362e4999cf3f"
+      },
+      "relativeAnimations": "actors/el-extractor-normal-a/animations.json",
+      "wholeAsset": "normal-ab",
+      "sharedPaintedPoseAssetId": "extractor-normal-ab-whole-v21-r1",
+      "newDrawingContribution": 1,
+      "sourceStates": 5,
+      "displayClips": 2,
+      "sourceOriginEvidence": {
+        "sourceIdentity": {
+          "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\remaining-art-v21\\geometry\\NUI_EL_EXTRACTOR_NORMAL_A\\identity.json",
+          "sha256": "f719d532b76baa676c371381a7eb961a89b662b18e30aa174aa7dc95e94bcd04"
+        },
+        "sourceContract": {
+          "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-mechanics-v16\\npcs\\NUI_EL_EXTRACTOR_NORMAL_A.json",
+          "sha256": "2a8a120811eacb35d656f0fdc687af81dc92847edab1f0c3daa8ab672e0eafaa"
+        },
+        "sourceCommonReferenceOffset": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "sourceWaitFloorNative": -3.282473016952281e-06,
+        "sourceWaitFloorLogical": -9.190924447466387e-07,
+        "sourceDisplayRotationY": 0.0,
+        "sourceCanvas": [
+          512,
+          512
+        ],
+        "sourceCanvasRoot": [
+          256,
+          448
+        ],
+        "nativeFrameAnchor": [
+          17.0,
+          78
+        ],
+        "sourceOriginAdapterChanged": false,
+        "additionalWholeOffsetApplied": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "el-extractor-normal-b",
+      "sourceNPC": "NUI_EL_EXTRACTOR_NORMAL_B",
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-core-extractors-art-v21\\library-r1\\actors\\el-extractor-normal-b\\animations.json",
+        "sha256": "3fac922597de1217c9618798ac65bd259a42ead3d150b48fed544c64c1c3a1fa"
+      },
+      "atlas": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-core-extractors-art-v21\\library-r1\\shared\\normal-ab.png",
+        "sha256": "d1696392e33362c42cd6a10931d7d94fd960143308f48162526f362e4999cf3f"
+      },
+      "relativeAnimations": "actors/el-extractor-normal-b/animations.json",
+      "wholeAsset": "normal-ab",
+      "sharedPaintedPoseAssetId": "extractor-normal-ab-whole-v21-r1",
+      "newDrawingContribution": 0,
+      "sourceStates": 5,
+      "displayClips": 2,
+      "sourceOriginEvidence": {
+        "sourceIdentity": {
+          "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\remaining-art-v21\\geometry\\NUI_EL_EXTRACTOR_NORMAL_B\\identity.json",
+          "sha256": "3a01b5e54e14e7f7417236eef6795b098da97969fd3e8a8a2424ca83a0ff69aa"
+        },
+        "sourceContract": {
+          "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-mechanics-v16\\npcs\\NUI_EL_EXTRACTOR_NORMAL_B.json",
+          "sha256": "e11ca4e5793e685936e8e75cacf9d5579673c14bbe0d6da0e0e076a3d2972813"
+        },
+        "sourceCommonReferenceOffset": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "sourceWaitFloorNative": -3.282473016952281e-06,
+        "sourceWaitFloorLogical": -9.190924447466387e-07,
+        "sourceDisplayRotationY": 0.0,
+        "sourceCanvas": [
+          512,
+          512
+        ],
+        "sourceCanvasRoot": [
+          256,
+          448
+        ],
+        "nativeFrameAnchor": [
+          17.0,
+          78
+        ],
+        "sourceOriginAdapterChanged": false,
+        "additionalWholeOffsetApplied": [
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "requiresStateMapConsumer": true,
+  "requiresFixedSourceFacing": true,
+  "requiresOriginalVisibilityColorAndFxOwners": true,
+  "hostMustNotApplySourceFloorOrFrameOffsetTwice": true,
+  "earthStartExpirySeconds": 2,
+  "earthStartMotionSeconds": 1,
+  "consumerIntegrationImplementedHere": false,
+  "animationLibraryComplete": true,
+  "animationLibraryApproved": false,
+  "independentAnimationReview": false,
+  "actualUnityExecuted": false,
+  "runtimeAdmitted": false
+}

@@ -31,10 +31,7 @@ namespace ElswordPixel {
   }
   DemoScene scene; GameModel game; string output; Report report=new Report();bool readabilityR1482;
   readonly HashSet<string> foregroundObserved=new HashSet<string>();int worldFrame=-1; bool finished,backgroundBefore; double started;
-#if UNITY_EDITOR
   [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)]
-#endif
-  
   static void Attach(){
    var args=Environment.GetCommandLineArgs();int count=0,readability=0,outputs=0;string path=null;
    for(int i=0;i<args.Length;i++){if(args[i]==Flag)count++;if(args[i]==ReadabilityFlagR1482)readability++;if(args[i]==OutputFlag){outputs++;if(i+1<args.Length)path=args[++i];}}
@@ -42,7 +39,7 @@ namespace ElswordPixel {
    try{
     Need(count+readability==1&&outputs==1&&!string.IsNullOrWhiteSpace(path),"Exactly one occlusion/readability diagnostic flag and one output required");
     Need(!Application.isEditor&&!Application.isBatchMode,"Visible standalone Player required");
-    var full=Path.GetFullPath(path);Need(full.StartsWith(System.Environment.GetFolderPath(System.Environment.SpecialFolder.UserProfile) + @"\.codex\runtime-drafts\",StringComparison.OrdinalIgnoreCase),"Diagnostic output outside owned C drafts");
+    var full=Path.GetFullPath(path);Need(full.StartsWith(@"ProjectInputs/runtime-drafts\",StringComparison.OrdinalIgnoreCase),"Diagnostic output outside owned C drafts");
     Need(!Directory.Exists(full)&&!File.Exists(full),"Fresh diagnostic output required");Directory.CreateDirectory(full);
     var check=new GameObject(readability==1?"Explicit Below/Core controlled visual check R1482":"Explicit Cargo/Battle occlusion check R1462").AddComponent<NativeOcclusionPlayerCheckR1462>();check.output=full;check.readabilityR1482=readability==1;
     if(check.readabilityR1482){check.report.schema="BELOW_CORE_ORDINARY_ENTRY_CONTROLLED_BOSS_VISUAL_REGRESSION_R1482";check.report.controlledRoomSetupR1482=true;check.report.visualRegressionOnlyR1482=true;check.report.modelStateAssigned=true;}

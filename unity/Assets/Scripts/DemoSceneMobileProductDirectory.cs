@@ -48,7 +48,7 @@ namespace ElswordPixel {
             if (!UseMobileProductDirectory || openMenu != "dungeons" || mapSelected < 0 || mapSelected >= mapDungeons.Count)
                 return false;
             var row=mapDungeons[mapSelected];
-            if (row.region != mapRegion || !IsReleaseDungeon(row.runtimeIndex,row.id)) return false;
+            if (row.region != mapRegion || (row.runtimeIndex < 0 && !mobileProductPreviews.ContainsKey(row.id))) return false;
             if (!mobileProductEntryRunning && !mobileProductFailures.ContainsKey(row.id))
                 StartCoroutine(EnterMobileProduct(row));
             return true;
@@ -58,16 +58,19 @@ namespace ElswordPixel {
         IEnumerator EnterMobileProduct(CandidateDungeonArt row) {
             mobileProductEntryRunning=true;
             mobileCancelEntry=false;
+            string professionAtEntry=SelectedProfessionId;
             var window=ShowMobileLoadingWindow("LOADING DUNGEON");
             try {
                 yield return null;
                 yield return null;
                 if (mobileCancelEntry) yield break;
-                if (openMenu != "dungeons" || mapSelected < 0 || mapSelected >= mapDungeons.Count || !ReferenceEquals(mapDungeons[mapSelected],row)) yield break;
+                if (openMenu != "dungeons" || SelectedProfessionId!=professionAtEntry || mapSelected < 0 || mapSelected >= mapDungeons.Count || !ReferenceEquals(mapDungeons[mapSelected],row)) yield break;
+                if (mobileProductPreviews.TryGetValue(row.id,out var preview) && ReferenceEquals(row,preview) && !ResolveMobileProduct(row)) yield break;
+                row=mapDungeons[mapSelected]; // ResolveMobileProduct replaces its preview with the admitted row.
                 // Warm the first visible monster poses while this loading overlay owns input.
                 yield return WarmHeroOpeners();
                 yield return WarmEntryMonsters(row);
-                if(mobileCancelEntry || openMenu!="dungeons" || mapSelected<0 || mapSelected>=mapDungeons.Count ||
+                if(mobileCancelEntry || openMenu!="dungeons" || SelectedProfessionId!=professionAtEntry || mapSelected<0 || mapSelected>=mapDungeons.Count ||
                    !ReferenceEquals(mapDungeons[mapSelected],row)){ResetMonsterStream();yield break;}
                 EnterSelectedDungeonNow();
                 while (belowPlayerLoadingV21 || Mine2ProductSessionLoadingR1233 || FactoryProductSessionLoadingR1179 ||

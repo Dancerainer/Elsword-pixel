@@ -55,8 +55,9 @@ namespace ElswordPixel {
             return false;
         }
 
+        internal const float PlayerHurtboxHalfWidth = 9.8f, PlayerHurtboxHeight = 42f;
         AttackBox PeitaPlayerBox() {
-            return new AttackBox {left=player.x-9.8f,right=player.x+9.8f,bottom=player.y,top=player.y+42};
+            return new AttackBox {left=player.x-PlayerHurtboxHalfWidth,right=player.x+PlayerHurtboxHalfWidth,bottom=player.y,top=player.y+PlayerHurtboxHeight};
         }
 
         bool EmitPeitaSpell(Enemy e,PeitaAttack action,float from,float to) {

@@ -79,6 +79,10 @@ namespace ElswordPixel {
         void ApplyVelderSquadImpact(Enemy e,HitReaction reaction,int raw) {
             var a=e.regionActor;
             if(a==null)return;
+            // The post-hit callbacks must respect the same armor as ApplyHit.
+            // A stagger here used to reset a firing cannon or dismount a rider
+            // even though the damage packet preserved their armored action.
+            if(e.hp>0&&EnemyHasSuperArmor(e))return;
             if(e.hp<=0||raw==3||raw==4||raw==5||raw==16||reaction==HitReaction.Knockdown||reaction==HitReaction.Launch)
                 UnseatVelderRider(e);
             if(e.kind!="cannon_demon"||e.hp<=0)return;

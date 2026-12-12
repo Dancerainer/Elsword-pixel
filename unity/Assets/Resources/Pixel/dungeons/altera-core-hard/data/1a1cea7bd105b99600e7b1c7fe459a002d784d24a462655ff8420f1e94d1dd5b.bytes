@@ -1,0 +1,386 @@
+{
+  "schema": "core-hard-battle-plane-combat-v21",
+  "sourceDifficulty": "Hard",
+  "dungeonId": "DI_ALTERA_CORE_HARD",
+  "npcLevel": 37,
+  "enumValue": 1,
+  "phase1MechanismsSha256": "ef37ff6b1f5d03ab3e804dcf4502d1de856ceed72ac80974622edb5d6f2eabf0",
+  "phase1RulesSha256": "863c195c11bd11aef5c7a57bddbf0e05a27590369b7fbcf5e7b9d72675f5ae72",
+  "phase1CoreAfterSha256": "128574a9b783993bd74e02a976d467c085c306bd7d468818a1d6144681999ec8",
+  "nativeExecuted": false,
+  "runtimeAdmitted": false,
+  "productionBalanceApproved": false,
+  "enabled": true,
+  "clockPolicy": "source-loop-pose-mod-duration;unwrapped-source-callback-clock-retained;native-clock-ABI-unexecuted",
+  "hitPolicy": "Internal85-orthographic-source-spheres;canonical-right-signed-push;chronological-phase-splits;shared-one-target-memory;source-ClearHitUnitList-only",
+  "states": [
+    {
+      "state": "NASOD_KING_ATTACK1_LEFT",
+      "duration": 8.833333333333334,
+      "sourceAnimation": "Attack1_Left",
+      "sourceAnimSpeed": 1,
+      "sourceHitWindows": [
+        {
+          "start": 1.5,
+          "end": 1.9999998807907104,
+          "damageProfile": "DAMAGE_DATA",
+          "physical": 1,
+          "magic": 0,
+          "reaction": 2,
+          "launch": 1120.0,
+          "push": 420.00000000000006,
+          "stopAttacker": 0,
+          "stopDefender": 0,
+          "repeat": false,
+          "repeatGap": 0.1
+        },
+        {
+          "start": 2.5,
+          "end": 3.999999761581421,
+          "damageProfile": "DAMAGE_DATA_PRE",
+          "physical": 0.2,
+          "magic": 0,
+          "reaction": 1,
+          "launch": 0.0,
+          "push": 364.00000000000006,
+          "stopAttacker": 0,
+          "stopDefender": 0,
+          "repeat": true,
+          "repeatGap": 0.8
+        },
+        {
+          "start": 4.0,
+          "end": 4.899999618530273,
+          "damageProfile": "DAMAGE_DATA_NEXT",
+          "physical": 0.2,
+          "magic": 0,
+          "reaction": 1,
+          "launch": 0.0,
+          "push": 655.2,
+          "stopAttacker": 0,
+          "stopDefender": 0,
+          "repeat": true,
+          "repeatGap": 0.07
+        },
+        {
+          "start": 4.9,
+          "end": 5.5,
+          "damageProfile": "DAMAGE_DATA_LAST",
+          "physical": 1,
+          "magic": 0,
+          "reaction": 3,
+          "launch": 0.0,
+          "push": 0.0,
+          "stopAttacker": 0,
+          "stopDefender": 0,
+          "repeat": false,
+          "repeatGap": 0.1
+        }
+      ],
+      "sourceDamageChanges": [
+        {
+          "time": 2.0,
+          "sourceAnimationTime": 2,
+          "damageProfile": "DAMAGE_DATA_PRE",
+          "clearHitList": true,
+          "sourceCallback": "NASOD_KING_ATTACK1_LEFT_FRAME_MOVE",
+          "sourceInstructionsSha256": "46496be433ac1141fc0d0effdb8f7a94ccd68ac3ecd2351ef7b46659d15c2c05",
+          "sourceTimerInstruction": 1,
+          "sourceDamageSetterInstruction": 10
+        },
+        {
+          "time": 4.0,
+          "sourceAnimationTime": 4,
+          "damageProfile": "DAMAGE_DATA_NEXT",
+          "clearHitList": true,
+          "sourceCallback": "NASOD_KING_ATTACK1_LEFT_FRAME_MOVE",
+          "sourceInstructionsSha256": "46496be433ac1141fc0d0effdb8f7a94ccd68ac3ecd2351ef7b46659d15c2c05",
+          "sourceTimerInstruction": 14,
+          "sourceDamageSetterInstruction": 23
+        },
+        {
+          "time": 4.9,
+          "sourceAnimationTime": 4.9,
+          "damageProfile": "DAMAGE_DATA_LAST",
+          "clearHitList": true,
+          "sourceCallback": "NASOD_KING_ATTACK1_LEFT_FRAME_MOVE",
+          "sourceInstructionsSha256": "46496be433ac1141fc0d0effdb8f7a94ccd68ac3ecd2351ef7b46659d15c2c05",
+          "sourceTimerInstruction": 27,
+          "sourceDamageSetterInstruction": 36
+        }
+      ],
+      "cameraCallbacks": "HOLD AttackCameraCrash original presentation; no artificial collision shape",
+      "nativeParity": false,
+      "sourceHelperReceipt": "e51129a4e51c157a921c4bc8b4f653fe628e5a81fd01e366b5ec137e39389829"
+    },
+    {
+      "state": "NASOD_KING_ATTACK1_RIGHT",
+      "duration": 8.833333333333334,
+      "sourceAnimation": "Attack1_Right",
+      "sourceAnimSpeed": 1,
+      "sourceHitWindows": [
+        {
+          "start": 1.5,
+          "end": 1.9999998807907104,
+          "damageProfile": "DAMAGE_DATA",
+          "physical": 1,
+          "magic": 0,
+          "reaction": 2,
+          "launch": 1120.0,
+          "push": -420.00000000000006,
+          "stopAttacker": 0,
+          "stopDefender": 0,
+          "repeat": false,
+          "repeatGap": 0.1
+        },
+        {
+          "start": 2.5,
+          "end": 3.999999761581421,
+          "damageProfile": "DAMAGE_DATA_PRE",
+          "physical": 0.2,
+          "magic": 0,
+          "reaction": 1,
+          "launch": 0.0,
+          "push": -364.00000000000006,
+          "stopAttacker": 0,
+          "stopDefender": 0,
+          "repeat": true,
+          "repeatGap": 0.8
+        },
+        {
+          "start": 4.0,
+          "end": 4.899999618530273,
+          "damageProfile": "DAMAGE_DATA_NEXT",
+          "physical": 0.2,
+          "magic": 0,
+          "reaction": 1,
+          "launch": 0.0,
+          "push": -655.2,
+          "stopAttacker": 0,
+          "stopDefender": 0,
+          "repeat": true,
+          "repeatGap": 0.07
+        },
+        {
+          "start": 4.9,
+          "end": 5.5,
+          "damageProfile": "DAMAGE_DATA_LAST",
+          "physical": 1,
+          "magic": 0,
+          "reaction": 3,
+          "launch": 0.0,
+          "push": 0.0,
+          "stopAttacker": 0,
+          "stopDefender": 0,
+          "repeat": false,
+          "repeatGap": 0.1
+        }
+      ],
+      "sourceDamageChanges": [
+        {
+          "time": 2.0,
+          "sourceAnimationTime": 2,
+          "damageProfile": "DAMAGE_DATA_PRE",
+          "clearHitList": true,
+          "sourceCallback": "NASOD_KING_ATTACK1_RIGHT_FRAME_MOVE",
+          "sourceInstructionsSha256": "46496be433ac1141fc0d0effdb8f7a94ccd68ac3ecd2351ef7b46659d15c2c05",
+          "sourceTimerInstruction": 1,
+          "sourceDamageSetterInstruction": 10
+        },
+        {
+          "time": 4.0,
+          "sourceAnimationTime": 4,
+          "damageProfile": "DAMAGE_DATA_NEXT",
+          "clearHitList": true,
+          "sourceCallback": "NASOD_KING_ATTACK1_RIGHT_FRAME_MOVE",
+          "sourceInstructionsSha256": "46496be433ac1141fc0d0effdb8f7a94ccd68ac3ecd2351ef7b46659d15c2c05",
+          "sourceTimerInstruction": 14,
+          "sourceDamageSetterInstruction": 23
+        },
+        {
+          "time": 4.9,
+          "sourceAnimationTime": 4.9,
+          "damageProfile": "DAMAGE_DATA_LAST",
+          "clearHitList": true,
+          "sourceCallback": "NASOD_KING_ATTACK1_RIGHT_FRAME_MOVE",
+          "sourceInstructionsSha256": "46496be433ac1141fc0d0effdb8f7a94ccd68ac3ecd2351ef7b46659d15c2c05",
+          "sourceTimerInstruction": 27,
+          "sourceDamageSetterInstruction": 36
+        }
+      ],
+      "cameraCallbacks": "HOLD AttackCameraCrash original presentation; no artificial collision shape",
+      "nativeParity": false,
+      "sourceHelperReceipt": "636a7543ee85eed7dd4f360c7798e0302d512104730dd51d44e41ac2c28fb5ce"
+    },
+    {
+      "state": "NASOD_KING_ATTACK3_LEFT",
+      "duration": 8.833333333333334,
+      "sourceAnimation": "Attack3_Left",
+      "sourceAnimSpeed": 1,
+      "sourceHitWindows": [
+        {
+          "start": 1.5,
+          "end": 1.9999998807907104,
+          "damageProfile": "DAMAGE_DATA",
+          "physical": 1,
+          "magic": 0,
+          "reaction": 2,
+          "launch": 1120.0,
+          "push": 560.0,
+          "stopAttacker": 0,
+          "stopDefender": 0,
+          "repeat": false,
+          "repeatGap": 0.1
+        },
+        {
+          "start": 2.5,
+          "end": 3.999999761581421,
+          "damageProfile": "DAMAGE_DATA_NEXT",
+          "physical": 0.2,
+          "magic": 0,
+          "reaction": 1,
+          "launch": 0.0,
+          "push": 364.00000000000006,
+          "stopAttacker": 0,
+          "stopDefender": 0,
+          "repeat": true,
+          "repeatGap": 0.8
+        },
+        {
+          "start": 4.0,
+          "end": 5.5,
+          "damageProfile": "DAMAGE_DATA_LAST",
+          "physical": 1,
+          "magic": 0,
+          "reaction": 2,
+          "launch": 840.0000000000001,
+          "push": 1680.0000000000002,
+          "stopAttacker": 0,
+          "stopDefender": 0,
+          "repeat": false,
+          "repeatGap": 0.1
+        }
+      ],
+      "sourceDamageChanges": [
+        {
+          "time": 2.0,
+          "sourceAnimationTime": 2,
+          "damageProfile": "DAMAGE_DATA_NEXT",
+          "clearHitList": true,
+          "sourceCallback": "NASOD_KING_ATTACK3_LEFT_FRAME_MOVE",
+          "sourceInstructionsSha256": "a3bb1a26f7719c79b057d98a0c14b6f14dbc5d90654b4d36d019161780650ca9",
+          "sourceTimerInstruction": 1,
+          "sourceDamageSetterInstruction": 10
+        },
+        {
+          "time": 4.0,
+          "sourceAnimationTime": 4,
+          "damageProfile": "DAMAGE_DATA_LAST",
+          "clearHitList": true,
+          "sourceCallback": "NASOD_KING_ATTACK3_LEFT_FRAME_MOVE",
+          "sourceInstructionsSha256": "a3bb1a26f7719c79b057d98a0c14b6f14dbc5d90654b4d36d019161780650ca9",
+          "sourceTimerInstruction": 14,
+          "sourceDamageSetterInstruction": 23
+        }
+      ],
+      "cameraCallbacks": "HOLD AttackCameraCrash original presentation; no artificial collision shape",
+      "nativeParity": false,
+      "sourceHelperReceipt": "d3fa0961db686445f2c90fd7af757b4e89fbddfed2a90e68d58fd341f33515ce"
+    },
+    {
+      "state": "NASOD_KING_ATTACK3_RIGHT",
+      "duration": 8.833333333333334,
+      "sourceAnimation": "Attack3_Right",
+      "sourceAnimSpeed": 1,
+      "sourceHitWindows": [
+        {
+          "start": 1.5,
+          "end": 1.9999998807907104,
+          "damageProfile": "DAMAGE_DATA",
+          "physical": 1,
+          "magic": 0,
+          "reaction": 2,
+          "launch": 1120.0,
+          "push": -560.0,
+          "stopAttacker": 0,
+          "stopDefender": 0,
+          "repeat": false,
+          "repeatGap": 0.1
+        },
+        {
+          "start": 2.5,
+          "end": 3.999999761581421,
+          "damageProfile": "DAMAGE_DATA_NEXT",
+          "physical": 0.2,
+          "magic": 0,
+          "reaction": 1,
+          "launch": 0.0,
+          "push": -364.00000000000006,
+          "stopAttacker": 0,
+          "stopDefender": 0,
+          "repeat": true,
+          "repeatGap": 0.8
+        },
+        {
+          "start": 4.0,
+          "end": 5.5,
+          "damageProfile": "DAMAGE_DATA_LAST",
+          "physical": 1,
+          "magic": 0,
+          "reaction": 2,
+          "launch": 840.0000000000001,
+          "push": -2800.0000000000005,
+          "stopAttacker": 0,
+          "stopDefender": 0,
+          "repeat": false,
+          "repeatGap": 0.1
+        }
+      ],
+      "sourceDamageChanges": [
+        {
+          "time": 2.0,
+          "sourceAnimationTime": 2,
+          "damageProfile": "DAMAGE_DATA_NEXT",
+          "clearHitList": true,
+          "sourceCallback": "NASOD_KING_ATTACK3_RIGHT_FRAME_MOVE",
+          "sourceInstructionsSha256": "a3bb1a26f7719c79b057d98a0c14b6f14dbc5d90654b4d36d019161780650ca9",
+          "sourceTimerInstruction": 1,
+          "sourceDamageSetterInstruction": 10
+        },
+        {
+          "time": 4.0,
+          "sourceAnimationTime": 4,
+          "damageProfile": "DAMAGE_DATA_LAST",
+          "clearHitList": true,
+          "sourceCallback": "NASOD_KING_ATTACK3_RIGHT_FRAME_MOVE",
+          "sourceInstructionsSha256": "a3bb1a26f7719c79b057d98a0c14b6f14dbc5d90654b4d36d019161780650ca9",
+          "sourceTimerInstruction": 14,
+          "sourceDamageSetterInstruction": 23
+        }
+      ],
+      "cameraCallbacks": "HOLD AttackCameraCrash original presentation; no artificial collision shape",
+      "nativeParity": false,
+      "sourceHelperReceipt": "25859bc0fcd25fac35f24a27d46ee8b1e4b2f2e600877f8e8ef418df7028f742"
+    }
+  ],
+  "basisPolicy": "Internal85-orthographic-canonical-source-right-v21",
+  "helperPolicy": "original-spheres-unchanged-radius-and-XYZ-no-lines",
+  "sourceBasisProof": {
+    "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-core-hard-combat-v21\\basis-source-proof-r1.json",
+    "sha256": "cb160ebc7214304cf6685767cf8c470e9d8560e6b4afca9a34d53fd3fb9c1e48"
+  },
+  "basisProposal": {
+    "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-core-hard-combat-v21\\basis-proposal-r1.json",
+    "sha256": "c9c170452a2869f777684e6bc00eaf76396526c56bcfc39ba894111aee02701d"
+  },
+  "reviewStatus": "DIRECTION_ACCEPTED_PENDING_FINAL_REVIEW",
+  "nativeEquivalent": false,
+  "actorX": 897.4031467452892,
+  "actorY": 54.0,
+  "actorDepth": -2993.311130822349,
+  "actorFacing": -1,
+  "actorLine": 42,
+  "roomIndex": 4,
+  "sourceSpawnNumber": 54,
+  "actorVisualScale": 1
+}

@@ -1,0 +1,32 @@
+{
+  "schema": "altera-airship-authored-hp-only-v19",
+  "authoredDemoBalance": true,
+  "runtimeAdmitted": false,
+  "fieldsApplied": [
+    "hp"
+  ],
+  "hpBySourceNPC": {
+    "NUI_AIRSHIP_SOLDIER_GUNNER": 260,
+    "NUI_AIRSHIP_SOLDIER_HIGH": 380,
+    "NUI_AIRSHIP_SOLDIER_REPAIRMAN": 240,
+    "NUI_AIRSHIP_SOLDIER_SWORDMAN": 320,
+    "NUI_BOX_ALTERA": 60,
+    "NUI_CANNON_BIG": 1400,
+    "NUI_CANNON_BIG_DOWN": 42,
+    "NUI_CANNON_HEAVY_MACHINE_GUN": 900,
+    "NUI_CANNON_MINI": 540,
+    "NUI_RAVEN": 6500,
+    "NUI_SMALLGATE_BESMA_AIR_SHIP": 42,
+    "NUI_SMALLGATE_POST_BESMA_AIR_SHIP": 42
+  },
+  "sourceModel": {
+    "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\models\\Dungeon_Altera_Battle_Air_Ship_Normal.json",
+    "sha256": "527f2c989bfae505f9179c8f4802d5f12910d897f26e04f955552a99a529400a"
+  },
+  "sourceRules": {
+    "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v18\\battle-air-ship\\rules.json",
+    "sha256": "04415c253e02fd9916e3b1656f4908cdf4c81709a9590b728108f548ce798f07"
+  },
+  "actualPlayBalanceVerified": false,
+  "scope": "Internal normal preview HP only, following existingNight trash260..380/boss6500 range. Not original server HP. Source attack powers, timings, speeds, probabilities, spawn coordinates, inactive declarations, mechanics, clear clauses and107supports unchanged. Intro script actor retains source30000HP."
+}

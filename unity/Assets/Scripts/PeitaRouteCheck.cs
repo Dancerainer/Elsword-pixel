@@ -17,10 +17,7 @@ namespace ElswordPixel {
             public List<string> terrainEvents = new List<string>();
         }
 
-#if UNITY_EDITOR
         [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)]
-#endif
-        
         static void StartPeitaCheck() {
             var args = Environment.GetCommandLineArgs();
             int flag = Array.IndexOf(args, "--check-region-routes");

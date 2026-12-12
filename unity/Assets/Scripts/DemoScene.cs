@@ -90,27 +90,47 @@ namespace ElswordPixel {
             RestoreWindowSkin();
             PrepareMenuLayout();
             BuildBattleControls();BindViews();RestoreSceneArt();
+            bool automatedLaunch=Environment.GetEnvironmentVariable("EL_DEMO_AUTOTEST")=="1"||Array.IndexOf(Environment.GetCommandLineArgs(),"--smoke")>=0;
+#if UNITY_EDITOR
+            runAutomatedPlaythrough|=automatedLaunch;
+#else
+            // A saved editor/preview flag must not start the test pilot in a normal player.
+            runAutomatedPlaythrough=automatedLaunch;
+#endif
+            rubenReview=Array.IndexOf(Environment.GetCommandLineArgs(),"--ruben-review")>=0;
+            feedbackReview=Array.IndexOf(Environment.GetCommandLineArgs(),"--feedback-review")>=0;
+            calibrationRun=feedbackReview||Array.IndexOf(Environment.GetCommandLineArgs(),"--calibration")>=0;
+            captureDir=Environment.GetEnvironmentVariable("EL_DEMO_CAPTURE_DIR");
+            if(string.IsNullOrEmpty(captureDir))captureDir=Path.Combine(Application.persistentDataPath,"Captures");
             InitializePlayerSettings();
-            Application.targetFrameRate=Application.isMobilePlatform?60:120;
-            QualitySettings.vSyncCount=1;Screen.sleepTimeout=SleepTimeout.NeverSleep;
-            SelectStartupDungeon();
-            ConfigureRooms();game.ConfigureAwakening(1);LoadLoadout();ApplyTimings();
-            if(Application.isMobilePlatform){stagesRoot.gameObject.SetActive(false);waitingForFirstMobileRoom=true;}
-            else RebuildRoom();
+            EnsureProfessionSelection();
+            Application.runInBackground=runAutomatedPlaythrough||calibrationRun||rubenReview||Array.IndexOf(Environment.GetCommandLineArgs(),"--candidate-map-review")>=0;
+            Application.targetFrameRate=calibrationRun||Application.isMobilePlatform?60:120;
+            combatFrameProbe=CombatFrameProbe.FromLaunchIntent();
+            QualitySettings.vSyncCount=calibrationRun?0:1;Screen.sleepTimeout=SleepTimeout.NeverSleep;
+            SelectStartupDungeon();adventureStarted=runAutomatedPlaythrough||calibrationRun;ConfigureRooms();game.ConfigureAwakening(1);if(!runAutomatedPlaythrough&&!calibrationRun&&!rubenReview)LoadLoadout();ApplyTimings();
+            // Entry paths build the chosen room before accepting input. Opening
+            // the mobile directory doesn't need Tree of El geometry or actors.
+            if(Application.isMobilePlatform&&!adventureStarted&&!rubenReview){stagesRoot.gameObject.SetActive(false);waitingForFirstMobileRoom=true;}else RebuildRoom();
             InitAudio();
-            OpenStartupDungeonMap();
+            if(feedbackReview)BeginFeedbackReview();else if(rubenReview){adventureStarted=false;BeginRubenReview();}else if(calibrationRun)BeginCalibration();else if(!runAutomatedPlaythrough)OpenStartupDungeonMap();
+            if(Array.IndexOf(Environment.GetCommandLineArgs(),"--benders-art-review")>=0)StartCoroutine(ReviewBendersArt());
+            if(Array.IndexOf(Environment.GetCommandLineArgs(),"--monster-art-review")>=0)StartCoroutine(ReviewAllMonsterArt());
+            if(Array.IndexOf(Environment.GetCommandLineArgs(),"--motion-art-review")>=0)StartCoroutine(ReviewAllMonsterArt(true));
+            if(Array.IndexOf(Environment.GetCommandLineArgs(),"--outskirts-art-review")>=0)StartCoroutine(ReviewAllMonsterArt(true,true));
+            if(Array.IndexOf(Environment.GetCommandLineArgs(),"--music-review")>=0)StartCoroutine(ReviewSceneMusic());
         }
         void LoadArt(){
             if(catalog!=null&&white&&catalog.hero!=null&&libraries.ContainsKey(catalog.hero.id))return;
             libraries.Clear();staticSprites.Clear();
             var json=Resources.Load<TextAsset>("Pixel/runtime-catalog");
             if(!json)throw new InvalidOperationException("Missing Pixel/runtime-catalog. Run node tools/art/stage_unity_assets.mjs.");
-            // Validate the release catalog before adding the approved sprite and rules delta.
+            // All product admission checks use the same immutable 41 MB asset.
             byte[] baseBytes=json.bytes;
             installedCatalogDigest=new CatalogDigest(baseBytes);
             string baseText=System.Text.Encoding.UTF8.GetString(baseBytes);
             catalog=JsonUtility.FromJson<ArtCatalog>(baseText);
-            ValidateReleaseCatalog();
+            CaptureMine2ProductMainBaselineR1233(installedCatalogDigest,catalog);CaptureCargoProductMainBaselineR1288(installedCatalogDigest,catalog);CaptureBattleProductMainBaselineR1325(installedCatalogDigest,catalog);CapturePlainProductMainBaselineR1320(installedCatalogDigest,catalog);
             catalog=ApplyCompletedRedrawCatalogV31(installedCatalogDigest,baseText,catalog);
             foreach(var route in catalog.dungeons)if(route.id=="tree")route.boss="BOSS / BENDERS";
             // Unity materializes absent inline serializable classes as empty objects.
@@ -193,17 +213,23 @@ namespace ElswordPixel {
             var f=OutskirtsPaintExposureV40.Frame(clip,drawing,index);
             string path=string.IsNullOrEmpty(f.texture)?fallback:BluePoruInkV45.Resource(data.id,f.texture);
             var page=AtlasTexture(path);
+            if(data.id=="elsword")AlignHeroTurn(clip.id,index,ref f,ref page);
             if(!page||f.w<=0||f.h<=0||f.x<0||f.y<0||f.x+f.w>page.width||f.y+f.h>page.height)
                 throw new InvalidOperationException("Atlas rect is outside imported texture: "+data.id+"/"+clip.id+"/"+index+" path="+path+" rect="+f.x+","+f.y+","+f.w+","+f.h+" page="+(page?page.width+"x"+page.height:"missing")+". Check texture lifetime, max size and NPOT import settings.");
-            var sprite=Sprite.Create(page,new Rect(f.x,page.height-f.y-f.h,f.w,f.h),f.hasAnchor?new Vector2(.5f,.5f):new Vector2(data.anchorX/f.w,1-data.anchorY/f.h),1,0,SpriteMeshType.FullRect);
+            // Distant archers on curved bridges must project the foot point.
+            // A moving frame centre would rotate the entire depth offset.
+            bool footPivot=f.hasAnchor&&data.id=="gliter_archer_great_trap";
+            var pivot=footPivot?new Vector2(f.anchorX/f.w,1-f.anchorY/f.h):
+                f.hasAnchor?new Vector2(.5f,.5f):new Vector2(data.anchorX/f.w,1-data.anchorY/f.h);
+            var sprite=Sprite.Create(page,new Rect(f.x,page.height-f.y-f.h,f.w,f.h),pivot,1,0,SpriteMeshType.FullRect);
             if(mobile==null)TrackBelowPlayerSpriteV21(sprite);
             else{mobile.pages.Add(path);mobileCatalogPages.Add(path);}
-            if(f.hasAnchor)spriteOffsets[sprite]=new Vector2(f.w*.5f-f.anchorX,f.anchorY-f.h*.5f);
+            if(f.hasAnchor&&!footPivot)spriteOffsets[sprite]=new Vector2(f.w*.5f-f.anchorX,f.anchorY-f.h*.5f);
             if(path.StartsWith("Pixel/motion-v45/",StringComparison.Ordinal))RegisterTightMotionBoundsV45(sprite);
             sprite.name=data.id+"/"+clip.id+"/"+index;
             return sprite;
         }
-        Texture2D AtlasTexture(string path){if(!atlasTextures.TryGetValue(path,out var t)){if(TryPrivateAtlasV53(path,out t))return t;t=LoadCastleBunkerV41(path)??CombatMachineArtV40.LoadBase(path)??TakeMonsterStreamPage(path)??Resources.Load<Texture2D>(path);if(t)t.filterMode=FilterMode.Point;atlasTextures[path]=t;}return t;}
+        Texture2D AtlasTexture(string path){if(!atlasTextures.TryGetValue(path,out var t)){if(TryPrivateAtlasV53(path,out t))return t;t=LoadBladeMasterAtlas(path)??LoadCastleBunkerV41(path)??CombatMachineArtV40.LoadBase(path)??TakeMonsterStreamPage(path)??Resources.Load<Texture2D>(path);if(t)t.filterMode=FilterMode.Point;atlasTextures[path]=t;}return t;}
         Vector2 SpriteOffset(SpriteRenderer renderer){return renderer.sprite&&spriteOffsets.TryGetValue(renderer.sprite,out var offset)?new Vector2(offset.x*(renderer.flipX?-1:1),offset.y):Vector2.zero;}
         Sprite Picture(string path){
             return CachedPicture(staticSprites,path);
@@ -227,6 +253,14 @@ namespace ElswordPixel {
         public void BuildForEditor(){DisposeBatBPaintV41();
             DisposeTreeKnightA1ViewsV30();DisposeChickenA1ViewsV31();DisposeBatViewsV34();DisposeCannonViewsV35();DisposeAncientViewsV35();DisposeBendersViewsV36();DisposeReusablePaintV37();DisposeFairyAuthoredViewsV33();DisposeHealerBladerViewsV35();DisposeFactoryRavenViewsV35();DisposeMachineViewsV35();
             LoadArt();
+            // An older serialized scene can retain the generated hierarchy while
+            // its component references are unbound. Retire only this builder's
+            // own direct children before rebuilding, including their raycasters.
+            for(int i=transform.childCount-1;i>=0;i--){
+                var child=transform.GetChild(i);
+                if(child.name=="World"&&child!=worldRoot||child.name=="HUD - editable uGUI"&&(!hudCanvas||child!=hudCanvas.transform))
+                    RemoveSceneObject(child.gameObject);
+            }
             if(worldRoot)RemoveSceneObject(worldRoot.gameObject);if(hudCanvas)RemoveSceneObject(hudCanvas.gameObject);
             worldRoot=Group("World",transform);stagesRoot=Group("Dungeon Stages",worldRoot);actorsRoot=Group("Actors",worldRoot);effectsRoot=Group("Effects",worldRoot);
             var cameraObject=new GameObject("Pixel Camera");cameraObject.transform.SetParent(worldRoot,false);cameraObject.transform.localPosition=new Vector3(320,180,-100);
@@ -306,28 +340,55 @@ namespace ElswordPixel {
                 var fg=room.Find("Ground Foreground");
                 if(fg){var renderer=fg.GetComponent<SpriteRenderer>();renderer.sprite=StreamMobileArt?null:Picture(catalog.stages[i].foreground);FitStageSprite(renderer,catalog.stages[i].width,catalog.stages[i].height);}
             }
-            if(images.TryGetValue("Portrait",out var portrait))portrait.sprite=Picture("Pixel/ui/portrait");
-            if(images.TryGetValue("Buff Icon",out var buff))buff.sprite=SkillIcon("iron-body");
+            if(images.TryGetValue("Portrait",out var portrait))portrait.sprite=ProfessionPortrait(game.ProfessionId);
             for(int i=0;i<GameModel.SkillSlotCount;i++)if(images.TryGetValue("Skill Icon "+i,out var icon))icon.sprite=SkillIcon(game.GetEquippedSkill(i).id);
             foreach(var label in labels.Values)if(!label.font)label.font=font;
         }
         void ApplyTimings(){
-            foreach(var c in libraries[catalog.hero.id].clips.Values){
-                var t=new ClipTiming();t.duration=c.duration;t.travel=Math.Abs(c.rootDistance);t.fps=c.fps;t.loop=c.loop;t.command=c.command;foreach(var f in c.frames){t.rootCurve.Add(f.rootX);var geometry=f.attackGeometry;if(geometry!=null&&geometry.weaponAttackStart!=null&&geometry.weaponAttackEnd!=null)t.geometry.Add(new AttackGeometry{weaponBaseX=geometry.weaponBase[0],weaponBaseY=geometry.weaponBase[1],weaponStartX=geometry.weaponAttackStart[0],weaponStartY=geometry.weaponAttackStart[1],weaponEndX=geometry.weaponAttackEnd[0],weaponEndY=geometry.weaponAttackEnd[1],radius=3,rightFootStartX=geometry.rightFootStart[0],rightFootStartY=geometry.rightFootStart[1],rightFootEndX=geometry.rightFootEnd[0],rightFootEndY=geometry.rightFootEnd[1],leftFootStartX=geometry.leftFootStart[0],leftFootStartY=geometry.leftFootStart[1],leftFootEndX=geometry.leftFootEnd[0],leftFootEndY=geometry.leftFootEnd[1]});}
+            foreach(var c in libraries[ActiveHeroArt.id].clips.Values){
+                var t=new ClipTiming();t.duration=c.duration;t.travel=Math.Abs(c.rootDistance);t.fps=c.fps;t.loop=c.loop;t.command=c.command;
+                foreach(var f in c.frames){
+                    t.rootCurve.Add(f.rootX);var geometry=f.attackGeometry;
+                    if(geometry!=null&&geometry.weaponAttackStart!=null&&geometry.weaponAttackEnd!=null)t.geometry.Add(new AttackGeometry{
+                        weaponBaseX=GeometryCoordinate(geometry.weaponBase,0),weaponBaseY=GeometryCoordinate(geometry.weaponBase,1),
+                        weaponStartX=GeometryCoordinate(geometry.weaponAttackStart,0),weaponStartY=GeometryCoordinate(geometry.weaponAttackStart,1),
+                        weaponEndX=GeometryCoordinate(geometry.weaponAttackEnd,0),weaponEndY=GeometryCoordinate(geometry.weaponAttackEnd,1),radius=3,
+                        rightFootStartX=GeometryCoordinate(geometry.rightFootStart,0),rightFootStartY=GeometryCoordinate(geometry.rightFootStart,1),
+                        rightFootEndX=GeometryCoordinate(geometry.rightFootEnd,0),rightFootEndY=GeometryCoordinate(geometry.rightFootEnd,1),
+                        leftFootStartX=GeometryCoordinate(geometry.leftFootStart,0),leftFootStartY=GeometryCoordinate(geometry.leftFootStart,1),
+                        leftFootEndX=GeometryCoordinate(geometry.leftFootEnd,0),leftFootEndY=GeometryCoordinate(geometry.leftFootEnd,1),
+                        leftHandStartX=GeometryCoordinate(geometry.leftHandStart,0),leftHandStartY=GeometryCoordinate(geometry.leftHandStart,1),
+                        leftHandEndX=GeometryCoordinate(geometry.leftHandEnd,0),leftHandEndY=GeometryCoordinate(geometry.leftHandEnd,1),
+                        rightHandStartX=GeometryCoordinate(geometry.rightHandStart,0),rightHandStartY=GeometryCoordinate(geometry.rightHandStart,1),
+                        rightHandEndX=GeometryCoordinate(geometry.rightHandEnd,0),rightHandEndY=GeometryCoordinate(geometry.rightHandEnd,1)});
+                }
                 if(c.hits!=null&&c.hits.Length>0){t.hitStart=c.hits[0].start;t.hitEnd=c.hits[c.hits.Length-1].end;foreach(var h in c.hits)t.hitWindows.Add(new DamageWindow {start=h.start,end=h.end,rawReaction=h.rawReaction,repeatInterval=h.repeatInterval,damageScale=h.damageScale,damageDefined=h.damageDefined,enabledAttackBoxes=h.enabledAttackBoxes});}else{t.hitStart=100;t.hitEnd=100;}
                 game.SetClipTiming(c.id,t);
             }
         }
+        static float GeometryCoordinate(float[] point,int axis){return point!=null&&point.Length>axis?point[axis]:0;}
         void Pose(SpriteRenderer renderer,string id,string clip,float clock,Enemy cannonSource=null){
             if(!libraries.TryGetValue(id,out var lib))return;
             string requestedClip=clip;bool idleFallback=false;
-            if(id!=catalog.hero.id&&!lib.frames.ContainsKey(clip)){if(clip=="launched"||clip=="fall")clip="launch";if(clip=="knockdown")clip="down";if(clip=="getup")clip="get-up";}
+            if(id!=ActiveHeroArt.id&&!lib.frames.ContainsKey(clip)){if(clip=="launched"||clip=="fall")clip="launch";if(clip=="knockdown")clip="down";if(clip=="getup")clip="get-up";}
+            if(regionalSession&&cannonSource!=null)clip=RegionalReactionAlias(cannonSource,lib,clip);
             if(!lib.frames.ContainsKey(clip)){idleFallback=true;clip="idle";if(!lib.frames.ContainsKey(clip))return;}
-            var info=lib.clips[clip];if(info.loop&&info.duration>0)clock=Mathf.Repeat(clock,info.duration);
-            int requestedFrame=Mathf.FloorToInt(clock*info.fps);if(renderer==heroView&&id==catalog.hero.id)requestedFrame=HeroPoseFrame(info,requestedFrame,RenderPlayerClock);
+            var info=lib.clips[clip];
+            if(regionalSession&&cannonSource!=null)clock=RegionalReactionClock(cannonSource,info,clock);
+            if(info.loop&&info.duration>0)clock=Mathf.Repeat(clock,info.duration);
+            int requestedFrame=Mathf.FloorToInt(clock*info.fps);if(renderer==heroView&&id==ActiveHeroArt.id)requestedFrame=HeroPoseFrame(info,requestedFrame,RenderPlayerClock);
             renderer.sprite=lib.frames.At(clip,requestedFrame,out int index);RecordMonsterPixelAliasV53(cannonSource,renderer,clip,clock,info,requestedClip,idleFallback);TraceLegacyPaintSelectionV40(cannonSource,renderer,clip,clock,index);RecordMineMachinePoseV35(renderer,id,clip,clock);if(cannonSource!=null)RecordCannonPoseV35(cannonSource,renderer,clip,clock);
+            if(cannonSource!=null&&cannonSource.sourceNPC=="NUI_SPIKEBOARD_HERB"&&renderer.sprite)
+                renderer.sprite=GroundedSpikeboard(cannonSource,renderer.sprite.texture);
+            if(cannonSource!=null&&cannonSource.sourceNPC=="NUI_WOOD_POST_TRAP"&&renderer.sprite)
+                renderer.sprite=GroundedWoodPost(cannonSource,renderer.sprite);
         }
         void RebuildRoom(){
+            pressHeads.Clear();
+            // Returning from a stage host restores a projection snapshot. Unity
+            // then ignores orthographicSize until the next room restores automatic
+            // projection. Keep the separate native scenery camera untouched.
+            if(worldCamera&&worldCamera.orthographic)worldCamera.ResetProjectionMatrix();
             ReleaseMonsterPixelRoom(StreamMobileArt);
             game.EnableSimpleDangerIntroductions();
             DisposeAirshipSoldiersV40();
@@ -364,6 +425,7 @@ namespace ElswordPixel {
             }else shownRoom=game.room;
             foreach(var e in enemyViews)Destroy(e.gameObject);foreach(var b in enemyBars)Destroy(b.gameObject);foreach(var w in warnings)Destroy(w.gameObject);foreach(var d in enemyDebuffViews)Destroy(d.gameObject);enemyViews.Clear();enemyBars.Clear();warnings.Clear();enemyDebuffViews.Clear();
             armorBreakIcons.Clear();
+            enemyStatusRows.Clear();
             EnsureEnemyViews();
             curtainRoom = null;
             RebuildNativeWorld();
@@ -375,6 +437,7 @@ namespace ElswordPixel {
         void ClearInput(){keyboardFocus.ClearCombat();ClearKeySelection();touches.Clear();verticalPresses.Clear();pending=new Input{skill=-1};tappedDashDirection=0;ResetBattleGesture();game.ClearBufferedInput();}
         void Action(string action){
             if(string.IsNullOrEmpty(action))return;
+            if(HandleReleaseUpdateAction(action))return;
             bool menuButton=IsMenuButtonAction(action);
             if(HandleSettingsAction(action)){if(menuButton)PlayMenuButtonSound();return;}
             if(BossIntroductionActive&&action!="pause"&&action!="sound"&&action!="touch")return;
@@ -516,6 +579,8 @@ namespace ElswordPixel {
             if(AndroidKeyboard)keyboardFocus.BeginFrame(SceneKeys,PhysicalHeld,PhysicalDown);
             if(mobileLoadingWindowCount>0){HandleLoadingKeyboard();return;}
             try{
+            TickReleaseUpdates();
+            if(ReleaseUpdatePromptOpen){Keyboard();TickAudio();return;}
             if(TryReturnAfterClear()){TickAudio();return;}
             if(settingsOpen){Keyboard();TickAudio();return;}
             if(PlainProductSessionLoadingR1320){if(CancelLoadingWithKeyboard())EndPlainProductR1320();return;}if(BattleProductSessionLoadingR1325){if(CancelLoadingWithKeyboard())EndBattleProductR1325();return;}if(CargoProductSessionLoadingR1288){if(CancelLoadingWithKeyboard())EndCargoProductR1288();return;}
@@ -556,7 +621,7 @@ namespace ElswordPixel {
 #endif
                 return;
             }
-            
+
 #if UNITY_EDITOR || ROOT_REDRAW_CHECK_V32
             if(routeCheckOwnsInput)accumulator=0;else
 #endif
@@ -623,7 +688,7 @@ namespace ElswordPixel {
 #endif
             EnsureEnemyViews();
             float clock=game.player.clock;string clip=game.player.clip;
-            Pose(heroView,catalog.hero.id,clip,RenderPlayerClock);heroView.flipX=game.player.facing<0;var heroPosition=RenderPlayerPosition+SpriteOffset(heroView);heroView.transform.localPosition=new Vector3(heroPosition.x,heroPosition.y,0);heroView.color=Color.white;
+            Pose(heroView,ActiveHeroArt.id,clip,RenderPlayerClock);heroView.flipX=game.player.facing<0;var heroPosition=RenderPlayerPosition+SpriteOffset(heroView);heroView.transform.localPosition=new Vector3(heroPosition.x,heroPosition.y,0);heroView.color=Color.white;
             PrepareCameraFramingV25();UpdateWorldCamera();ApplyCameraFramingV25();
             DrawGlassCurtain();
             nearestGuideEnemy=null;
@@ -708,6 +773,7 @@ if(!kingWhole&&!sourceDiagnostic)ApplyMagicianSkinV38(e,s,enemyClip,enemyClock);
         EffectView CreateEffect(){var root=new GameObject("Pooled combat effect");root.transform.SetParent(effectsRoot,false);var s=root.AddComponent<SpriteRenderer>();s.sortingOrder=45;
             return new EffectView{root=root,sprite=s};}
         void RenderEffects(){
+            AdvanceTrailClock();
             npcEffectDepths.Clear();
             WarmCurrentHeroSkill();
             PrepareCombatNumberLanes();
@@ -762,12 +828,12 @@ if(!kingWhole&&!sourceDiagnostic)ApplyMagicianSkinV38(e,s,enemyClip,enemyClock);
             RenderSkillAttachments();
             RenderNpcEffects();
             RenderRecoveryDrops();
+            RenderBladeMasterCommands();
         }
         void TextValue(string id,string text){if(labels.TryGetValue(id,out var t)&&t.text!=text)t.text=text;}
         void Visible(string id,bool visible){if(images.TryGetValue(id,out var i)&&i.gameObject.activeSelf!=visible)i.gameObject.SetActive(visible);if(labels.TryGetValue(id,out var t)&&t.gameObject.activeSelf!=visible)t.gameObject.SetActive(visible);}
         void Width(string id,float width){if(images.TryGetValue(id,out var i)){var rt=i.rectTransform;if(Mathf.Abs(rt.rect.width-width)>.001f)rt.SetSizeWithCurrentAnchors(RectTransform.Axis.Horizontal,width);}}
         static string Number(float n){return Mathf.CeilToInt(Mathf.Max(0,n)).ToString();}
-        static readonly string[] BuffWidgets={"Buff Panel","Buff Icon","Buff","Buff Timer"};
         static readonly string[] BannerWidgets={"Banner Panel","Banner","Banner Sub"};
         int lastHudHealth=-1,lastHudMana=-1,lastHudRoom=-1,lastHudCount=-1;
         string lastHudTitle,lastHudRegion,lastHudStage;
@@ -801,7 +867,7 @@ if(!kingWhole&&!sourceDiagnostic)ApplyMagicianSkinV38(e,s,enemyClip,enemyClock);
             string cue=showLink?CancelCue(game.CurrentCancelWindow):"";
             TextValue("Link Window",showLink?game.CurrentPhase.ToUpperInvariant()+(cue.Length>0?"  |  LINK: "+cue:""):"");if(labels.TryGetValue("Link Window",out var linkLabel))linkLabel.color=cue.Length>0?C(0x90f7b9):C(0xb9cfce);
             TextValue("Skill Phase",string.IsNullOrEmpty(game.ActiveSkillId)?"":game.SkillPhaseLabel);
-            foreach(string name in BuffWidgets)Visible(name,game.armor>0);if(game.armor>0){Width("Buff Timer",204*game.armor/GameModel.ArmorDuration);TextValue("Buff","IRON BODY  "+Number(game.armor)+"s  /  DMG -38.6%");}
+            RenderBattleEffects();
             TextValue("Combat State",game.player.state==CombatState.Knockdown?"KNOCKED DOWN / INVULNERABLE":game.player.state==CombatState.GettingUp?"GETTING UP / INVULNERABLE":game.player.invincible>0?"INVULNERABLE":!game.Grounded(game.player)?"AIRBORNE":"");
             Visible("Charge Track",game.IsCharging||game.IsSkillCharging);Visible("Charge Fill",game.IsCharging||game.IsSkillCharging);Width("Charge Fill",140*(game.IsSkillCharging?game.SkillChargeAmount:game.ChargeAmount));
             RenderComboReadout();TextValue("Gate Prompt",ExitGatePrompt());
@@ -828,17 +894,20 @@ if(!kingWhole&&!sourceDiagnostic)ApplyMagicianSkinV38(e,s,enemyClip,enemyClock);
         // prevents the unscaled Awake canvas from supplying a second HUD scale.
         void LateUpdate(){if(mobileStartupPending)return;FitScreen();RenderEnemyGuide();MaybeCapturePackagedDragonNestV20();}
         internal int HudGeometryVersion {get;private set;}
+        bool lastFullWidth;
         void FitScreen(){
             var size=new Vector2(Screen.width,Screen.height);Rect safe=Screen.safeArea;
             if(size.x<=0||size.y<=0||!hudCanvas||!safeRoot||!worldCamera)return;
             var canvasTransform=hudCanvas.GetComponent<RectTransform>();
             var canvasSize=canvasTransform.rect.size;float canvasScale=hudCanvas.scaleFactor;
-            if(size==lastSize&&safe==lastSafeArea&&canvasSize==lastCanvasSize&&Mathf.Approximately(canvasScale,lastCanvasScale))return;
-            float aspect=CameraFramingPolicyV25.Aspect,actual=size.x/size.y;Rect viewport=Application.isMobilePlatform?new Rect(0,0,1,1):actual>aspect?new Rect((1-aspect/actual)*.5f,0,aspect/actual,1):new Rect(0,(1-actual/aspect)*.5f,1,actual/aspect);
+            float aspect=CameraFramingPolicyV25.Aspect,actual=size.x/size.y;
+            bool fullWidth=Application.isMobilePlatform||!KeyboardMode&&actual>aspect;
+            if(size==lastSize&&safe==lastSafeArea&&canvasSize==lastCanvasSize&&Mathf.Approximately(canvasScale,lastCanvasScale)&&lastFullWidth==fullWidth)return;
+            Rect viewport=fullWidth?new Rect(0,0,1,1):actual>aspect?new Rect((1-aspect/actual)*.5f,0,aspect/actual,1):new Rect(0,(1-actual/aspect)*.5f,1,actual/aspect);
             // Keep display and HUD safe-area calculations on whole screen pixels.
             int pixelWidth=Mathf.Clamp(Mathf.RoundToInt(viewport.width*size.x),1,(int)size.x),pixelHeight=Mathf.Clamp(Mathf.RoundToInt(viewport.height*size.y),1,(int)size.y);
             int pixelX=Mathf.RoundToInt((size.x-pixelWidth)*.5f),pixelY=Mathf.RoundToInt((size.y-pixelHeight)*.5f);
-            SetWorldSurface(new Rect(pixelX,pixelY,pixelWidth,pixelHeight),Application.isMobilePlatform);
+            SetWorldSurface(new Rect(pixelX,pixelY,pixelWidth,pixelHeight),fullWidth);
             viewport=worldCamera.rect; // The existing HUD safe-area fit follows the actual camera viewport.
             if(safe.width<=0||safe.height<=0)safe=new Rect(0,0,size.x,size.y);
             Vector2 min=new Vector2(Mathf.Max(viewport.x,safe.x/size.x),Mathf.Max(viewport.y,safe.y/size.y));
@@ -847,13 +916,13 @@ if(!kingWhole&&!sourceDiagnostic)ApplyMagicianSkinV38(e,s,enemyClip,enemyClock);
             Canvas.ForceUpdateCanvases();var canvasRect=canvasTransform.rect;
             Vector2 available=new Vector2(canvasRect.width*(max.x-min.x),canvasRect.height*(max.y-min.y));
             float scale=Mathf.Min(available.x/960,available.y/540);if(scale<=0)return;
-            // Keep all authored HUD coordinates in one 960x540 logical space.
-            // Stretching only the safe-area parent would leave fixed-position
-            // right/top controls outside its bounds on 20:9 and notched phones.
+            // Keep the authored 960x540 scale for centered content. Edge widgets
+            // use the spare safe width so they stay reachable on wide displays.
             safeRoot.anchorMin=safeRoot.anchorMax=min;safeRoot.pivot=Vector2.zero;safeRoot.sizeDelta=new Vector2(960,540);
             safeRoot.localScale=new Vector3(scale,scale,1);
             safeRoot.anchoredPosition=new Vector2((available.x-960*scale)*.5f,(available.y-540*scale)*.5f);
-            lastSize=size;lastSafeArea=Screen.safeArea;lastCanvasSize=canvasRect.size;lastCanvasScale=hudCanvas.scaleFactor;
+            FitBattleEdges(Mathf.Max(0,available.x/scale-960));
+            lastSize=size;lastSafeArea=Screen.safeArea;lastCanvasSize=canvasRect.size;lastCanvasScale=hudCanvas.scaleFactor;lastFullWidth=fullWidth;
             HudGeometryVersion++;
             FitMenuBackdrops();
         }
@@ -876,7 +945,7 @@ if(!kingWhole&&!sourceDiagnostic)ApplyMagicianSkinV38(e,s,enemyClip,enemyClock);
 #endif
         }
         IEnumerator QuitAfterCapture(){WritePerformanceReport();yield return new WaitForSecondsRealtime(1);Application.Quit();}
-    
+
         internal static string FormatBelowCannonFractionalNumberR901A2(float amount){
             if(float.IsNaN(amount)||float.IsInfinity(amount)||amount<=0)return "?";
             if(amount<.01f)return "<0.01";

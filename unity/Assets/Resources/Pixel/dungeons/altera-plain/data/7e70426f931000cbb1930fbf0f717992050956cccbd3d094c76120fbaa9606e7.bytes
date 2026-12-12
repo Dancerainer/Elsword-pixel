@@ -1,0 +1,4624 @@
+{
+  "id": "WI_ALTERA_PLAIN_STAGE3",
+  "referenceOnly": true,
+  "pixelSceneryApproved": false,
+  "sourceWorldSha256": "bce15e880a57e9fc8390f48f68752a8e838f14c65f5a93b23038b8cfe00f045f",
+  "sourceScene": "Altera_Plain_Stage3.lua",
+  "sourceLineMap": "Altera_Plain_Stage3_LineMap.lua",
+  "binary": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\WI_ALTERA_PLAIN_STAGE3\\geometry.bin",
+  "binarySha256": "c39c7c143eda4e15339f08355879ed25e80b24a9916b33043dde4f864d18d3e8",
+  "parts": [
+    {
+      "name": "Altera_Plain_stage Boss_Alpha_01.Y",
+      "sourceObject": "object-34",
+      "sourceMeshSha256": "2ce331581556c8bf55405ca79e866d7592bae23c94f45f8380ed654792cc9ee8",
+      "offset": 0,
+      "count": 72,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Altera_Dungeon_Gate_ScarpB.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_OBJECT_0",
+      "textureAliases": [],
+      "renderParameters": {
+        "bAlphaTestEnable": true
+      },
+      "fogNear": 0,
+      "fogFar": 6400,
+      "fogHeightStart": 0,
+      "fogHeightEnd": 0,
+      "fogColor": [
+        0.709804,
+        0.878431,
+        1,
+        1
+      ],
+      "fogBias": -0.24
+    },
+    {
+      "name": "Altera_Plain_stage Boss_Alpha_01.Y",
+      "sourceObject": "object-34",
+      "sourceMeshSha256": "2ce331581556c8bf55405ca79e866d7592bae23c94f45f8380ed654792cc9ee8",
+      "offset": 1440,
+      "count": 48,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Altera_Dungeon_Gate_ScarpA.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_OBJECT_0",
+      "textureAliases": [],
+      "renderParameters": {
+        "bAlphaTestEnable": true
+      },
+      "fogNear": 0,
+      "fogFar": 6400,
+      "fogHeightStart": 0,
+      "fogHeightEnd": 0,
+      "fogColor": [
+        0.709804,
+        0.878431,
+        1,
+        1
+      ],
+      "fogBias": -0.24
+    },
+    {
+      "name": "Altera_Plain_stage Boss_Alpha_01.Y",
+      "sourceObject": "object-34",
+      "sourceMeshSha256": "2ce331581556c8bf55405ca79e866d7592bae23c94f45f8380ed654792cc9ee8",
+      "offset": 2400,
+      "count": 48,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Altera_Dungeon_Gate_ScarpA.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_OBJECT_0",
+      "textureAliases": [],
+      "renderParameters": {
+        "bAlphaTestEnable": true
+      },
+      "fogNear": 0,
+      "fogFar": 6400,
+      "fogHeightStart": 0,
+      "fogHeightEnd": 0,
+      "fogColor": [
+        0.709804,
+        0.878431,
+        1,
+        1
+      ],
+      "fogBias": -0.24
+    },
+    {
+      "name": "Altera_Plain_stage Boss_Alpha_01.Y",
+      "sourceObject": "object-34",
+      "sourceMeshSha256": "2ce331581556c8bf55405ca79e866d7592bae23c94f45f8380ed654792cc9ee8",
+      "offset": 3360,
+      "count": 72,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Altera_Dungeon_Gate_ScarpB.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_OBJECT_0",
+      "textureAliases": [],
+      "renderParameters": {
+        "bAlphaTestEnable": true
+      },
+      "fogNear": 0,
+      "fogFar": 6400,
+      "fogHeightStart": 0,
+      "fogHeightEnd": 0,
+      "fogColor": [
+        0.709804,
+        0.878431,
+        1,
+        1
+      ],
+      "fogBias": -0.24
+    },
+    {
+      "name": "Altera_Plain_stage Boss_C01.Y",
+      "sourceObject": "object-49",
+      "sourceMeshSha256": "f86a462ac94fa776b2b053bab910adc0eabf0eb507f90a690250a33ae4c83d8c",
+      "offset": 4800,
+      "count": 108,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Hamel_DG_Cloud_Low.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {
+        "bAlphaBlend": true,
+        "srcBlend": {
+          "symbol": "D3DBLEND.D3DBLEND_SRCALPHA",
+          "resolved": false
+        },
+        "destBlend": {
+          "symbol": "D3DBLEND.D3DBLEND_DESTALPHA",
+          "resolved": false
+        }
+      },
+      "fogNear": 0,
+      "fogFar": 6400,
+      "fogHeightStart": 0,
+      "fogHeightEnd": 0,
+      "fogColor": [
+        0.709804,
+        0.878431,
+        1,
+        1
+      ],
+      "fogBias": -0.24
+    },
+    {
+      "name": "Altera_Plain_stage Boss_C02.Y",
+      "sourceObject": "object-66",
+      "sourceMeshSha256": "842583a260f80a03f2d7e5928523a29cacdbee8256ea4ce70d1ffbfed4911d32",
+      "offset": 6960,
+      "count": 108,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Hamel_DG_Cloud_Low.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_1",
+      "textureAliases": [],
+      "renderParameters": {
+        "bAlphaBlend": true,
+        "srcBlend": {
+          "symbol": "D3DBLEND.D3DBLEND_SRCALPHA",
+          "resolved": false
+        },
+        "destBlend": {
+          "symbol": "D3DBLEND.D3DBLEND_DESTALPHA",
+          "resolved": false
+        }
+      },
+      "fogNear": 0,
+      "fogFar": 6400,
+      "fogHeightStart": 0,
+      "fogHeightEnd": 0,
+      "fogColor": [
+        0.709804,
+        0.878431,
+        1,
+        1
+      ],
+      "fogBias": -0.24
+    },
+    {
+      "name": "Altera_Plain_stage Boss_F01.Y",
+      "sourceObject": "object-83",
+      "sourceMeshSha256": "15bbc0c9f5276e4f06d5b0f72c548fac97aa1eb958574a459a3eb9ecd685ddc9",
+      "offset": 9120,
+      "count": 18,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Altera_Dungeon_Gate_Herb.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {
+        "bAlphaTestEnable": true
+      },
+      "fogNear": 0,
+      "fogFar": 6400,
+      "fogHeightStart": 0,
+      "fogHeightEnd": 0,
+      "fogColor": [
+        0.709804,
+        0.878431,
+        1,
+        1
+      ],
+      "fogBias": -0.24
+    },
+    {
+      "name": "Altera_Plain_stage Boss_F01.Y",
+      "sourceObject": "object-83",
+      "sourceMeshSha256": "15bbc0c9f5276e4f06d5b0f72c548fac97aa1eb958574a459a3eb9ecd685ddc9",
+      "offset": 9480,
+      "count": 174,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Altera_Dungeon_Gate_Herb.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {
+        "bAlphaTestEnable": true
+      },
+      "fogNear": 0,
+      "fogFar": 6400,
+      "fogHeightStart": 0,
+      "fogHeightEnd": 0,
+      "fogColor": [
+        0.709804,
+        0.878431,
+        1,
+        1
+      ],
+      "fogBias": -0.24
+    },
+    {
+      "name": "Altera_Plain_stage Boss_F01.Y",
+      "sourceObject": "object-83",
+      "sourceMeshSha256": "15bbc0c9f5276e4f06d5b0f72c548fac97aa1eb958574a459a3eb9ecd685ddc9",
+      "offset": 12960,
+      "count": 42,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Altera_Dungeon_Gate_Herb.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {
+        "bAlphaTestEnable": true
+      },
+      "fogNear": 0,
+      "fogFar": 6400,
+      "fogHeightStart": 0,
+      "fogHeightEnd": 0,
+      "fogColor": [
+        0.709804,
+        0.878431,
+        1,
+        1
+      ],
+      "fogBias": -0.24
+    },
+    {
+      "name": "Altera_Plain_stage Boss_F02.Y",
+      "sourceObject": "object-98",
+      "sourceMeshSha256": "b649e356839465a1ce92521bac1d593d063fcffdff3c5a6b312588cd953ee9e6",
+      "offset": 13800,
+      "count": 48,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Field_Altera_Dungeon_Gate_ScarpB.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {
+        "bAlphaTestEnable": true
+      },
+      "fogNear": 0,
+      "fogFar": 6400,
+      "fogHeightStart": 0,
+      "fogHeightEnd": 0,
+      "fogColor": [
+        0.709804,
+        0.878431,
+        1,
+        1
+      ],
+      "fogBias": -0.24
+    },
+    {
+      "name": "Altera_Plain_stage Boss_F02.Y",
+      "sourceObject": "object-98",
+      "sourceMeshSha256": "b649e356839465a1ce92521bac1d593d063fcffdff3c5a6b312588cd953ee9e6",
+      "offset": 14760,
+      "count": 72,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Field_Altera_Dungeon_Gate_ScarpB.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {
+        "bAlphaTestEnable": true
+      },
+      "fogNear": 0,
+      "fogFar": 6400,
+      "fogHeightStart": 0,
+      "fogHeightEnd": 0,
+      "fogColor": [
+        0.709804,
+        0.878431,
+        1,
+        1
+      ],
+      "fogBias": -0.24
+    },
+    {
+      "name": "Altera_Plain_stage Boss_G01.Y",
+      "sourceObject": "object-113",
+      "sourceMeshSha256": "6f909c8c84d6f5f6c928393b4cf6c9fa8ca8fd3425a24782a30c2f0eea792134",
+      "offset": 16200,
+      "count": 72,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Field_Altera_water_ground.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 0,
+      "fogFar": 6400,
+      "fogHeightStart": 0,
+      "fogHeightEnd": 0,
+      "fogColor": [
+        0.709804,
+        0.878431,
+        1,
+        1
+      ],
+      "fogBias": -0.24
+    },
+    {
+      "name": "Altera_Plain_stage Boss_G01.Y",
+      "sourceObject": "object-113",
+      "sourceMeshSha256": "6f909c8c84d6f5f6c928393b4cf6c9fa8ca8fd3425a24782a30c2f0eea792134",
+      "offset": 17640,
+      "count": 18,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Field_Altera_villeage_Road3.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 0,
+      "fogFar": 6400,
+      "fogHeightStart": 0,
+      "fogHeightEnd": 0,
+      "fogColor": [
+        0.709804,
+        0.878431,
+        1,
+        1
+      ],
+      "fogBias": -0.24
+    },
+    {
+      "name": "Altera_Plain_stage Boss_G01.Y",
+      "sourceObject": "object-113",
+      "sourceMeshSha256": "6f909c8c84d6f5f6c928393b4cf6c9fa8ca8fd3425a24782a30c2f0eea792134",
+      "offset": 18000,
+      "count": 12,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Field_Altera_villeage_Road5.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 0,
+      "fogFar": 6400,
+      "fogHeightStart": 0,
+      "fogHeightEnd": 0,
+      "fogColor": [
+        0.709804,
+        0.878431,
+        1,
+        1
+      ],
+      "fogBias": -0.24
+    },
+    {
+      "name": "Altera_Plain_stage Boss_G01.Y",
+      "sourceObject": "object-113",
+      "sourceMeshSha256": "6f909c8c84d6f5f6c928393b4cf6c9fa8ca8fd3425a24782a30c2f0eea792134",
+      "offset": 18240,
+      "count": 6,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Field_Altera_villeage_Road4.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 0,
+      "fogFar": 6400,
+      "fogHeightStart": 0,
+      "fogHeightEnd": 0,
+      "fogColor": [
+        0.709804,
+        0.878431,
+        1,
+        1
+      ],
+      "fogBias": -0.24
+    },
+    {
+      "name": "Altera_Plain_stage Boss_G01.Y",
+      "sourceObject": "object-113",
+      "sourceMeshSha256": "6f909c8c84d6f5f6c928393b4cf6c9fa8ca8fd3425a24782a30c2f0eea792134",
+      "offset": 18360,
+      "count": 24,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Field_Altera_villeage_Road2.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 0,
+      "fogFar": 6400,
+      "fogHeightStart": 0,
+      "fogHeightEnd": 0,
+      "fogColor": [
+        0.709804,
+        0.878431,
+        1,
+        1
+      ],
+      "fogBias": -0.24
+    },
+    {
+      "name": "Altera_Plain_stage Boss_G01.Y",
+      "sourceObject": "object-113",
+      "sourceMeshSha256": "6f909c8c84d6f5f6c928393b4cf6c9fa8ca8fd3425a24782a30c2f0eea792134",
+      "offset": 18840,
+      "count": 18,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Altera_Plain_oldairship_Maindeck01.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 0,
+      "fogFar": 6400,
+      "fogHeightStart": 0,
+      "fogHeightEnd": 0,
+      "fogColor": [
+        0.709804,
+        0.878431,
+        1,
+        1
+      ],
+      "fogBias": -0.24
+    },
+    {
+      "name": "Altera_Plain_stage Boss_G01.Y",
+      "sourceObject": "object-113",
+      "sourceMeshSha256": "6f909c8c84d6f5f6c928393b4cf6c9fa8ca8fd3425a24782a30c2f0eea792134",
+      "offset": 19200,
+      "count": 6,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Altera_Plain_oldairship_cross.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 0,
+      "fogFar": 6400,
+      "fogHeightStart": 0,
+      "fogHeightEnd": 0,
+      "fogColor": [
+        0.709804,
+        0.878431,
+        1,
+        1
+      ],
+      "fogBias": -0.24
+    },
+    {
+      "name": "Altera_Plain_stage Boss_G01.Y",
+      "sourceObject": "object-113",
+      "sourceMeshSha256": "6f909c8c84d6f5f6c928393b4cf6c9fa8ca8fd3425a24782a30c2f0eea792134",
+      "offset": 19320,
+      "count": 6,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Altera_Plain_oldairship_Sidedeck02.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 0,
+      "fogFar": 6400,
+      "fogHeightStart": 0,
+      "fogHeightEnd": 0,
+      "fogColor": [
+        0.709804,
+        0.878431,
+        1,
+        1
+      ],
+      "fogBias": -0.24
+    },
+    {
+      "name": "Altera_Plain_stage Boss_G01.Y",
+      "sourceObject": "object-113",
+      "sourceMeshSha256": "6f909c8c84d6f5f6c928393b4cf6c9fa8ca8fd3425a24782a30c2f0eea792134",
+      "offset": 19440,
+      "count": 192,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Field_Altera_Ground6.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 0,
+      "fogFar": 6400,
+      "fogHeightStart": 0,
+      "fogHeightEnd": 0,
+      "fogColor": [
+        0.709804,
+        0.878431,
+        1,
+        1
+      ],
+      "fogBias": -0.24
+    },
+    {
+      "name": "Altera_Plain_stage Boss_G01.Y",
+      "sourceObject": "object-113",
+      "sourceMeshSha256": "6f909c8c84d6f5f6c928393b4cf6c9fa8ca8fd3425a24782a30c2f0eea792134",
+      "offset": 23280,
+      "count": 60,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Field_Altera_water_ground.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 0,
+      "fogFar": 6400,
+      "fogHeightStart": 0,
+      "fogHeightEnd": 0,
+      "fogColor": [
+        0.709804,
+        0.878431,
+        1,
+        1
+      ],
+      "fogBias": -0.24
+    },
+    {
+      "name": "Altera_Plain_stage Boss_G01.Y",
+      "sourceObject": "object-113",
+      "sourceMeshSha256": "6f909c8c84d6f5f6c928393b4cf6c9fa8ca8fd3425a24782a30c2f0eea792134",
+      "offset": 24480,
+      "count": 45,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Field_Altera_villeage_Road5.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 0,
+      "fogFar": 6400,
+      "fogHeightStart": 0,
+      "fogHeightEnd": 0,
+      "fogColor": [
+        0.709804,
+        0.878431,
+        1,
+        1
+      ],
+      "fogBias": -0.24
+    },
+    {
+      "name": "Altera_Plain_stage Boss_G01.Y",
+      "sourceObject": "object-113",
+      "sourceMeshSha256": "6f909c8c84d6f5f6c928393b4cf6c9fa8ca8fd3425a24782a30c2f0eea792134",
+      "offset": 25380,
+      "count": 54,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Field_Altera_water_ground.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 0,
+      "fogFar": 6400,
+      "fogHeightStart": 0,
+      "fogHeightEnd": 0,
+      "fogColor": [
+        0.709804,
+        0.878431,
+        1,
+        1
+      ],
+      "fogBias": -0.24
+    },
+    {
+      "name": "Altera_Plain_stage Boss_G01.Y",
+      "sourceObject": "object-113",
+      "sourceMeshSha256": "6f909c8c84d6f5f6c928393b4cf6c9fa8ca8fd3425a24782a30c2f0eea792134",
+      "offset": 26460,
+      "count": 45,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Field_Altera_villeage_Road5.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 0,
+      "fogFar": 6400,
+      "fogHeightStart": 0,
+      "fogHeightEnd": 0,
+      "fogColor": [
+        0.709804,
+        0.878431,
+        1,
+        1
+      ],
+      "fogBias": -0.24
+    },
+    {
+      "name": "Altera_Plain_stage Boss_G01.Y",
+      "sourceObject": "object-113",
+      "sourceMeshSha256": "6f909c8c84d6f5f6c928393b4cf6c9fa8ca8fd3425a24782a30c2f0eea792134",
+      "offset": 27360,
+      "count": 18,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Altera_Plain_oldairship_Maindeck01.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 0,
+      "fogFar": 6400,
+      "fogHeightStart": 0,
+      "fogHeightEnd": 0,
+      "fogColor": [
+        0.709804,
+        0.878431,
+        1,
+        1
+      ],
+      "fogBias": -0.24
+    },
+    {
+      "name": "Altera_Plain_stage Boss_G01.Y",
+      "sourceObject": "object-113",
+      "sourceMeshSha256": "6f909c8c84d6f5f6c928393b4cf6c9fa8ca8fd3425a24782a30c2f0eea792134",
+      "offset": 27720,
+      "count": 6,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Altera_Plain_oldairship_cross.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 0,
+      "fogFar": 6400,
+      "fogHeightStart": 0,
+      "fogHeightEnd": 0,
+      "fogColor": [
+        0.709804,
+        0.878431,
+        1,
+        1
+      ],
+      "fogBias": -0.24
+    },
+    {
+      "name": "Altera_Plain_stage Boss_G01.Y",
+      "sourceObject": "object-113",
+      "sourceMeshSha256": "6f909c8c84d6f5f6c928393b4cf6c9fa8ca8fd3425a24782a30c2f0eea792134",
+      "offset": 27840,
+      "count": 6,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Altera_Plain_oldairship_Sidedeck02.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 0,
+      "fogFar": 6400,
+      "fogHeightStart": 0,
+      "fogHeightEnd": 0,
+      "fogColor": [
+        0.709804,
+        0.878431,
+        1,
+        1
+      ],
+      "fogBias": -0.24
+    },
+    {
+      "name": "Altera_Plain_stage Boss_G01.Y",
+      "sourceObject": "object-113",
+      "sourceMeshSha256": "6f909c8c84d6f5f6c928393b4cf6c9fa8ca8fd3425a24782a30c2f0eea792134",
+      "offset": 27960,
+      "count": 72,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Altera_Dungeon_Gate_Stone.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 0,
+      "fogFar": 6400,
+      "fogHeightStart": 0,
+      "fogHeightEnd": 0,
+      "fogColor": [
+        0.709804,
+        0.878431,
+        1,
+        1
+      ],
+      "fogBias": -0.24
+    },
+    {
+      "name": "Altera_Plain_stage Boss_G01.Y",
+      "sourceObject": "object-113",
+      "sourceMeshSha256": "6f909c8c84d6f5f6c928393b4cf6c9fa8ca8fd3425a24782a30c2f0eea792134",
+      "offset": 29400,
+      "count": 42,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Altera_Dungeon_Gate_Stone.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 0,
+      "fogFar": 6400,
+      "fogHeightStart": 0,
+      "fogHeightEnd": 0,
+      "fogColor": [
+        0.709804,
+        0.878431,
+        1,
+        1
+      ],
+      "fogBias": -0.24
+    },
+    {
+      "name": "Altera_Plain_stage Boss_G01.Y",
+      "sourceObject": "object-113",
+      "sourceMeshSha256": "6f909c8c84d6f5f6c928393b4cf6c9fa8ca8fd3425a24782a30c2f0eea792134",
+      "offset": 30240,
+      "count": 72,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Altera_Dungeon_Gate_Stone.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 0,
+      "fogFar": 6400,
+      "fogHeightStart": 0,
+      "fogHeightEnd": 0,
+      "fogColor": [
+        0.709804,
+        0.878431,
+        1,
+        1
+      ],
+      "fogBias": -0.24
+    },
+    {
+      "name": "Altera_Plain_stage Boss_G01.Y",
+      "sourceObject": "object-113",
+      "sourceMeshSha256": "6f909c8c84d6f5f6c928393b4cf6c9fa8ca8fd3425a24782a30c2f0eea792134",
+      "offset": 31680,
+      "count": 60,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Field_Altera_water_ground.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 0,
+      "fogFar": 6400,
+      "fogHeightStart": 0,
+      "fogHeightEnd": 0,
+      "fogColor": [
+        0.709804,
+        0.878431,
+        1,
+        1
+      ],
+      "fogBias": -0.24
+    },
+    {
+      "name": "Altera_Plain_stage Boss_G01.Y",
+      "sourceObject": "object-113",
+      "sourceMeshSha256": "6f909c8c84d6f5f6c928393b4cf6c9fa8ca8fd3425a24782a30c2f0eea792134",
+      "offset": 32880,
+      "count": 18,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Field_Altera_villeage_Road5.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 0,
+      "fogFar": 6400,
+      "fogHeightStart": 0,
+      "fogHeightEnd": 0,
+      "fogColor": [
+        0.709804,
+        0.878431,
+        1,
+        1
+      ],
+      "fogBias": -0.24
+    },
+    {
+      "name": "Altera_Plain_stage Boss_G01.Y",
+      "sourceObject": "object-113",
+      "sourceMeshSha256": "6f909c8c84d6f5f6c928393b4cf6c9fa8ca8fd3425a24782a30c2f0eea792134",
+      "offset": 33240,
+      "count": 27,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Field_Altera_Ground6.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 0,
+      "fogFar": 6400,
+      "fogHeightStart": 0,
+      "fogHeightEnd": 0,
+      "fogColor": [
+        0.709804,
+        0.878431,
+        1,
+        1
+      ],
+      "fogBias": -0.24
+    },
+    {
+      "name": "Altera_Plain_stage Boss_G01.Y",
+      "sourceObject": "object-113",
+      "sourceMeshSha256": "6f909c8c84d6f5f6c928393b4cf6c9fa8ca8fd3425a24782a30c2f0eea792134",
+      "offset": 33780,
+      "count": 60,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Field_Altera_water_ground.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 0,
+      "fogFar": 6400,
+      "fogHeightStart": 0,
+      "fogHeightEnd": 0,
+      "fogColor": [
+        0.709804,
+        0.878431,
+        1,
+        1
+      ],
+      "fogBias": -0.24
+    },
+    {
+      "name": "Altera_Plain_stage Boss_G01.Y",
+      "sourceObject": "object-113",
+      "sourceMeshSha256": "6f909c8c84d6f5f6c928393b4cf6c9fa8ca8fd3425a24782a30c2f0eea792134",
+      "offset": 34980,
+      "count": 18,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Field_Altera_villeage_Road5.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 0,
+      "fogFar": 6400,
+      "fogHeightStart": 0,
+      "fogHeightEnd": 0,
+      "fogColor": [
+        0.709804,
+        0.878431,
+        1,
+        1
+      ],
+      "fogBias": -0.24
+    },
+    {
+      "name": "Altera_Plain_stage Boss_G01.Y",
+      "sourceObject": "object-113",
+      "sourceMeshSha256": "6f909c8c84d6f5f6c928393b4cf6c9fa8ca8fd3425a24782a30c2f0eea792134",
+      "offset": 35340,
+      "count": 27,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Field_Altera_Ground6.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 0,
+      "fogFar": 6400,
+      "fogHeightStart": 0,
+      "fogHeightEnd": 0,
+      "fogColor": [
+        0.709804,
+        0.878431,
+        1,
+        1
+      ],
+      "fogBias": -0.24
+    },
+    {
+      "name": "Altera_Plain_stage Boss_G01.Y",
+      "sourceObject": "object-113",
+      "sourceMeshSha256": "6f909c8c84d6f5f6c928393b4cf6c9fa8ca8fd3425a24782a30c2f0eea792134",
+      "offset": 35880,
+      "count": 60,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Field_Altera_water_ground.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 0,
+      "fogFar": 6400,
+      "fogHeightStart": 0,
+      "fogHeightEnd": 0,
+      "fogColor": [
+        0.709804,
+        0.878431,
+        1,
+        1
+      ],
+      "fogBias": -0.24
+    },
+    {
+      "name": "Altera_Plain_stage Boss_G01.Y",
+      "sourceObject": "object-113",
+      "sourceMeshSha256": "6f909c8c84d6f5f6c928393b4cf6c9fa8ca8fd3425a24782a30c2f0eea792134",
+      "offset": 37080,
+      "count": 18,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Field_Altera_villeage_Road5.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 0,
+      "fogFar": 6400,
+      "fogHeightStart": 0,
+      "fogHeightEnd": 0,
+      "fogColor": [
+        0.709804,
+        0.878431,
+        1,
+        1
+      ],
+      "fogBias": -0.24
+    },
+    {
+      "name": "Altera_Plain_stage Boss_G01.Y",
+      "sourceObject": "object-113",
+      "sourceMeshSha256": "6f909c8c84d6f5f6c928393b4cf6c9fa8ca8fd3425a24782a30c2f0eea792134",
+      "offset": 37440,
+      "count": 27,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Field_Altera_Ground6.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 0,
+      "fogFar": 6400,
+      "fogHeightStart": 0,
+      "fogHeightEnd": 0,
+      "fogColor": [
+        0.709804,
+        0.878431,
+        1,
+        1
+      ],
+      "fogBias": -0.24
+    },
+    {
+      "name": "Altera_Plain_stage Boss_G01.Y",
+      "sourceObject": "object-113",
+      "sourceMeshSha256": "6f909c8c84d6f5f6c928393b4cf6c9fa8ca8fd3425a24782a30c2f0eea792134",
+      "offset": 37980,
+      "count": 60,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Field_Altera_water_ground.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 0,
+      "fogFar": 6400,
+      "fogHeightStart": 0,
+      "fogHeightEnd": 0,
+      "fogColor": [
+        0.709804,
+        0.878431,
+        1,
+        1
+      ],
+      "fogBias": -0.24
+    },
+    {
+      "name": "Altera_Plain_stage Boss_G01.Y",
+      "sourceObject": "object-113",
+      "sourceMeshSha256": "6f909c8c84d6f5f6c928393b4cf6c9fa8ca8fd3425a24782a30c2f0eea792134",
+      "offset": 39180,
+      "count": 18,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Field_Altera_villeage_Road5.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 0,
+      "fogFar": 6400,
+      "fogHeightStart": 0,
+      "fogHeightEnd": 0,
+      "fogColor": [
+        0.709804,
+        0.878431,
+        1,
+        1
+      ],
+      "fogBias": -0.24
+    },
+    {
+      "name": "Altera_Plain_stage Boss_G01.Y",
+      "sourceObject": "object-113",
+      "sourceMeshSha256": "6f909c8c84d6f5f6c928393b4cf6c9fa8ca8fd3425a24782a30c2f0eea792134",
+      "offset": 39540,
+      "count": 27,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Field_Altera_Ground6.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 0,
+      "fogFar": 6400,
+      "fogHeightStart": 0,
+      "fogHeightEnd": 0,
+      "fogColor": [
+        0.709804,
+        0.878431,
+        1,
+        1
+      ],
+      "fogBias": -0.24
+    },
+    {
+      "name": "Altera_Plain_stage Boss_G01.Y",
+      "sourceObject": "object-113",
+      "sourceMeshSha256": "6f909c8c84d6f5f6c928393b4cf6c9fa8ca8fd3425a24782a30c2f0eea792134",
+      "offset": 40080,
+      "count": 60,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Field_Altera_water_ground.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 0,
+      "fogFar": 6400,
+      "fogHeightStart": 0,
+      "fogHeightEnd": 0,
+      "fogColor": [
+        0.709804,
+        0.878431,
+        1,
+        1
+      ],
+      "fogBias": -0.24
+    },
+    {
+      "name": "Altera_Plain_stage Boss_G01.Y",
+      "sourceObject": "object-113",
+      "sourceMeshSha256": "6f909c8c84d6f5f6c928393b4cf6c9fa8ca8fd3425a24782a30c2f0eea792134",
+      "offset": 41280,
+      "count": 45,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Field_Altera_Ground6.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 0,
+      "fogFar": 6400,
+      "fogHeightStart": 0,
+      "fogHeightEnd": 0,
+      "fogColor": [
+        0.709804,
+        0.878431,
+        1,
+        1
+      ],
+      "fogBias": -0.24
+    },
+    {
+      "name": "Altera_Plain_stage Boss_G01.Y",
+      "sourceObject": "object-113",
+      "sourceMeshSha256": "6f909c8c84d6f5f6c928393b4cf6c9fa8ca8fd3425a24782a30c2f0eea792134",
+      "offset": 42180,
+      "count": 378,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Field_Altera_Dungeon_Gate_Stone.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 0,
+      "fogFar": 6400,
+      "fogHeightStart": 0,
+      "fogHeightEnd": 0,
+      "fogColor": [
+        0.709804,
+        0.878431,
+        1,
+        1
+      ],
+      "fogBias": -0.24
+    },
+    {
+      "name": "Altera_Plain_stage Boss_G01.Y",
+      "sourceObject": "object-113",
+      "sourceMeshSha256": "6f909c8c84d6f5f6c928393b4cf6c9fa8ca8fd3425a24782a30c2f0eea792134",
+      "offset": 49740,
+      "count": 72,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Altera_Dungeon_Gate_Stone.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 0,
+      "fogFar": 6400,
+      "fogHeightStart": 0,
+      "fogHeightEnd": 0,
+      "fogColor": [
+        0.709804,
+        0.878431,
+        1,
+        1
+      ],
+      "fogBias": -0.24
+    },
+    {
+      "name": "Altera_Plain_stage Boss_G01.Y",
+      "sourceObject": "object-113",
+      "sourceMeshSha256": "6f909c8c84d6f5f6c928393b4cf6c9fa8ca8fd3425a24782a30c2f0eea792134",
+      "offset": 51180,
+      "count": 72,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Altera_Dungeon_Gate_Stone.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 0,
+      "fogFar": 6400,
+      "fogHeightStart": 0,
+      "fogHeightEnd": 0,
+      "fogColor": [
+        0.709804,
+        0.878431,
+        1,
+        1
+      ],
+      "fogBias": -0.24
+    },
+    {
+      "name": "Altera_Plain_stage Boss_G01.Y",
+      "sourceObject": "object-113",
+      "sourceMeshSha256": "6f909c8c84d6f5f6c928393b4cf6c9fa8ca8fd3425a24782a30c2f0eea792134",
+      "offset": 52620,
+      "count": 42,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Altera_Dungeon_Gate_Stone.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 0,
+      "fogFar": 6400,
+      "fogHeightStart": 0,
+      "fogHeightEnd": 0,
+      "fogColor": [
+        0.709804,
+        0.878431,
+        1,
+        1
+      ],
+      "fogBias": -0.24
+    },
+    {
+      "name": "Altera_Plain_stage Boss_G01.Y",
+      "sourceObject": "object-113",
+      "sourceMeshSha256": "6f909c8c84d6f5f6c928393b4cf6c9fa8ca8fd3425a24782a30c2f0eea792134",
+      "offset": 53460,
+      "count": 378,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Field_Altera_Dungeon_Gate_Stone.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 0,
+      "fogFar": 6400,
+      "fogHeightStart": 0,
+      "fogHeightEnd": 0,
+      "fogColor": [
+        0.709804,
+        0.878431,
+        1,
+        1
+      ],
+      "fogBias": -0.24
+    },
+    {
+      "name": "Altera_Plain_stage Boss_G01_back.Y",
+      "sourceObject": "object-128",
+      "sourceMeshSha256": "dbfba42f99139b1c077e07457b9f76ee35c8517f627960bcef1805b277a5cc5d",
+      "offset": 61020,
+      "count": 1302,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Altera_Dungeon_Gate_Bigstone.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 0,
+      "fogFar": 6400,
+      "fogHeightStart": 0,
+      "fogHeightEnd": 0,
+      "fogColor": [
+        0.709804,
+        0.878431,
+        1,
+        1
+      ],
+      "fogBias": -0.24
+    },
+    {
+      "name": "Altera_Plain_stage Boss_G01_back.Y",
+      "sourceObject": "object-128",
+      "sourceMeshSha256": "dbfba42f99139b1c077e07457b9f76ee35c8517f627960bcef1805b277a5cc5d",
+      "offset": 87060,
+      "count": 129,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Field_Altera_Plain_Floor_1_shadow.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 0,
+      "fogFar": 6400,
+      "fogHeightStart": 0,
+      "fogHeightEnd": 0,
+      "fogColor": [
+        0.709804,
+        0.878431,
+        1,
+        1
+      ],
+      "fogBias": -0.24
+    },
+    {
+      "name": "Altera_Plain_stage Boss_G01_back.Y",
+      "sourceObject": "object-128",
+      "sourceMeshSha256": "dbfba42f99139b1c077e07457b9f76ee35c8517f627960bcef1805b277a5cc5d",
+      "offset": 89640,
+      "count": 1143,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Field_Altera_Plain_Floor_1.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 0,
+      "fogFar": 6400,
+      "fogHeightStart": 0,
+      "fogHeightEnd": 0,
+      "fogColor": [
+        0.709804,
+        0.878431,
+        1,
+        1
+      ],
+      "fogBias": -0.24
+    },
+    {
+      "name": "Altera_Plain_stage Boss_G01_back.Y",
+      "sourceObject": "object-128",
+      "sourceMeshSha256": "dbfba42f99139b1c077e07457b9f76ee35c8517f627960bcef1805b277a5cc5d",
+      "offset": 112500,
+      "count": 177,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Field_Altera_Plain_Floor_3.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 0,
+      "fogFar": 6400,
+      "fogHeightStart": 0,
+      "fogHeightEnd": 0,
+      "fogColor": [
+        0.709804,
+        0.878431,
+        1,
+        1
+      ],
+      "fogBias": -0.24
+    },
+    {
+      "name": "Altera_Plain_stage Boss_G01_back.Y",
+      "sourceObject": "object-128",
+      "sourceMeshSha256": "dbfba42f99139b1c077e07457b9f76ee35c8517f627960bcef1805b277a5cc5d",
+      "offset": 116040,
+      "count": 360,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Field_Altera_Ground6A.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 0,
+      "fogFar": 6400,
+      "fogHeightStart": 0,
+      "fogHeightEnd": 0,
+      "fogColor": [
+        0.709804,
+        0.878431,
+        1,
+        1
+      ],
+      "fogBias": -0.24
+    },
+    {
+      "name": "Altera_Plain_stage Boss_G01_back.Y",
+      "sourceObject": "object-128",
+      "sourceMeshSha256": "dbfba42f99139b1c077e07457b9f76ee35c8517f627960bcef1805b277a5cc5d",
+      "offset": 123240,
+      "count": 2580,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Field_Altera_Of_Elf_of_water_tree_ground.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 0,
+      "fogFar": 6400,
+      "fogHeightStart": 0,
+      "fogHeightEnd": 0,
+      "fogColor": [
+        0.709804,
+        0.878431,
+        1,
+        1
+      ],
+      "fogBias": -0.24
+    },
+    {
+      "name": "Altera_Plain_stage Boss_G01_back.Y",
+      "sourceObject": "object-128",
+      "sourceMeshSha256": "dbfba42f99139b1c077e07457b9f76ee35c8517f627960bcef1805b277a5cc5d",
+      "offset": 174840,
+      "count": 807,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Altera_Dungeon_Gate_Road.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 0,
+      "fogFar": 6400,
+      "fogHeightStart": 0,
+      "fogHeightEnd": 0,
+      "fogColor": [
+        0.709804,
+        0.878431,
+        1,
+        1
+      ],
+      "fogBias": -0.24
+    },
+    {
+      "name": "Altera_Plain_stage Boss_G01_back.Y",
+      "sourceObject": "object-128",
+      "sourceMeshSha256": "dbfba42f99139b1c077e07457b9f76ee35c8517f627960bcef1805b277a5cc5d",
+      "offset": 190980,
+      "count": 78,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Field_Altera_Dungeon_Gate_RoadB.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 0,
+      "fogFar": 6400,
+      "fogHeightStart": 0,
+      "fogHeightEnd": 0,
+      "fogColor": [
+        0.709804,
+        0.878431,
+        1,
+        1
+      ],
+      "fogBias": -0.24
+    },
+    {
+      "name": "Altera_Plain_stage Boss_G01_back.Y",
+      "sourceObject": "object-128",
+      "sourceMeshSha256": "dbfba42f99139b1c077e07457b9f76ee35c8517f627960bcef1805b277a5cc5d",
+      "offset": 192540,
+      "count": 3,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Field_Altera_villeage_Road5.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 0,
+      "fogFar": 6400,
+      "fogHeightStart": 0,
+      "fogHeightEnd": 0,
+      "fogColor": [
+        0.709804,
+        0.878431,
+        1,
+        1
+      ],
+      "fogBias": -0.24
+    },
+    {
+      "name": "Altera_Plain_stage Boss_G02.Y",
+      "sourceObject": "object-143",
+      "sourceMeshSha256": "33ee490ee3d38a157650123d3da6ef53260c0d4094271c1eb1317b561e26a426",
+      "offset": 192600,
+      "count": 114,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Field_Altera_Plain_Floor_1_shadow.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 0,
+      "fogFar": 6400,
+      "fogHeightStart": 0,
+      "fogHeightEnd": 0,
+      "fogColor": [
+        0.709804,
+        0.878431,
+        1,
+        1
+      ],
+      "fogBias": -0.24
+    },
+    {
+      "name": "Altera_Plain_stage Boss_G02.Y",
+      "sourceObject": "object-143",
+      "sourceMeshSha256": "33ee490ee3d38a157650123d3da6ef53260c0d4094271c1eb1317b561e26a426",
+      "offset": 194880,
+      "count": 231,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Field_Altera_Plain_Floor_1.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 0,
+      "fogFar": 6400,
+      "fogHeightStart": 0,
+      "fogHeightEnd": 0,
+      "fogColor": [
+        0.709804,
+        0.878431,
+        1,
+        1
+      ],
+      "fogBias": -0.24
+    },
+    {
+      "name": "Altera_Plain_stage Boss_G02.Y",
+      "sourceObject": "object-143",
+      "sourceMeshSha256": "33ee490ee3d38a157650123d3da6ef53260c0d4094271c1eb1317b561e26a426",
+      "offset": 199500,
+      "count": 3,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Field_Altera_Plain_Floor_3.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 0,
+      "fogFar": 6400,
+      "fogHeightStart": 0,
+      "fogHeightEnd": 0,
+      "fogColor": [
+        0.709804,
+        0.878431,
+        1,
+        1
+      ],
+      "fogBias": -0.24
+    },
+    {
+      "name": "Altera_Plain_stage Boss_G02.Y",
+      "sourceObject": "object-143",
+      "sourceMeshSha256": "33ee490ee3d38a157650123d3da6ef53260c0d4094271c1eb1317b561e26a426",
+      "offset": 199560,
+      "count": 591,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Field_Altera_water_ground.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 0,
+      "fogFar": 6400,
+      "fogHeightStart": 0,
+      "fogHeightEnd": 0,
+      "fogColor": [
+        0.709804,
+        0.878431,
+        1,
+        1
+      ],
+      "fogBias": -0.24
+    },
+    {
+      "name": "Altera_Plain_stage Boss_G02.Y",
+      "sourceObject": "object-143",
+      "sourceMeshSha256": "33ee490ee3d38a157650123d3da6ef53260c0d4094271c1eb1317b561e26a426",
+      "offset": 211380,
+      "count": 174,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Field_Altera_water_ground2.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 0,
+      "fogFar": 6400,
+      "fogHeightStart": 0,
+      "fogHeightEnd": 0,
+      "fogColor": [
+        0.709804,
+        0.878431,
+        1,
+        1
+      ],
+      "fogBias": -0.24
+    },
+    {
+      "name": "Altera_Plain_stage Boss_G02.Y",
+      "sourceObject": "object-143",
+      "sourceMeshSha256": "33ee490ee3d38a157650123d3da6ef53260c0d4094271c1eb1317b561e26a426",
+      "offset": 214860,
+      "count": 114,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Field_Altera_Road9.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 0,
+      "fogFar": 6400,
+      "fogHeightStart": 0,
+      "fogHeightEnd": 0,
+      "fogColor": [
+        0.709804,
+        0.878431,
+        1,
+        1
+      ],
+      "fogBias": -0.24
+    },
+    {
+      "name": "Altera_Plain_stage Boss_G02.Y",
+      "sourceObject": "object-143",
+      "sourceMeshSha256": "33ee490ee3d38a157650123d3da6ef53260c0d4094271c1eb1317b561e26a426",
+      "offset": 217140,
+      "count": 75,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Field_Altera_water_ground2dark.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 0,
+      "fogFar": 6400,
+      "fogHeightStart": 0,
+      "fogHeightEnd": 0,
+      "fogColor": [
+        0.709804,
+        0.878431,
+        1,
+        1
+      ],
+      "fogBias": -0.24
+    },
+    {
+      "name": "Altera_Plain_stage Boss_G02.Y",
+      "sourceObject": "object-143",
+      "sourceMeshSha256": "33ee490ee3d38a157650123d3da6ef53260c0d4094271c1eb1317b561e26a426",
+      "offset": 218640,
+      "count": 1005,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Field_Altera_water_ground2A.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 0,
+      "fogFar": 6400,
+      "fogHeightStart": 0,
+      "fogHeightEnd": 0,
+      "fogColor": [
+        0.709804,
+        0.878431,
+        1,
+        1
+      ],
+      "fogBias": -0.24
+    },
+    {
+      "name": "Altera_Plain_stage Boss_G02.Y",
+      "sourceObject": "object-143",
+      "sourceMeshSha256": "33ee490ee3d38a157650123d3da6ef53260c0d4094271c1eb1317b561e26a426",
+      "offset": 238740,
+      "count": 99,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Field_Altera_Plain_Floor_1_shadow.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 0,
+      "fogFar": 6400,
+      "fogHeightStart": 0,
+      "fogHeightEnd": 0,
+      "fogColor": [
+        0.709804,
+        0.878431,
+        1,
+        1
+      ],
+      "fogBias": -0.24
+    },
+    {
+      "name": "Altera_Plain_stage Boss_G02.Y",
+      "sourceObject": "object-143",
+      "sourceMeshSha256": "33ee490ee3d38a157650123d3da6ef53260c0d4094271c1eb1317b561e26a426",
+      "offset": 240720,
+      "count": 402,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Field_Altera_water_ground2A.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 0,
+      "fogFar": 6400,
+      "fogHeightStart": 0,
+      "fogHeightEnd": 0,
+      "fogColor": [
+        0.709804,
+        0.878431,
+        1,
+        1
+      ],
+      "fogBias": -0.24
+    },
+    {
+      "name": "Altera_Plain_stage Boss_G02.Y",
+      "sourceObject": "object-143",
+      "sourceMeshSha256": "33ee490ee3d38a157650123d3da6ef53260c0d4094271c1eb1317b561e26a426",
+      "offset": 248760,
+      "count": 69,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Field_Altera_Plain_Floor_1_shadow.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 0,
+      "fogFar": 6400,
+      "fogHeightStart": 0,
+      "fogHeightEnd": 0,
+      "fogColor": [
+        0.709804,
+        0.878431,
+        1,
+        1
+      ],
+      "fogBias": -0.24
+    },
+    {
+      "name": "Altera_Plain_stage Boss_G02.Y",
+      "sourceObject": "object-143",
+      "sourceMeshSha256": "33ee490ee3d38a157650123d3da6ef53260c0d4094271c1eb1317b561e26a426",
+      "offset": 250140,
+      "count": 87,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Field_Altera_water_ground2A.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 0,
+      "fogFar": 6400,
+      "fogHeightStart": 0,
+      "fogHeightEnd": 0,
+      "fogColor": [
+        0.709804,
+        0.878431,
+        1,
+        1
+      ],
+      "fogBias": -0.24
+    },
+    {
+      "name": "Altera_Plain_stage Boss_G02.Y",
+      "sourceObject": "object-143",
+      "sourceMeshSha256": "33ee490ee3d38a157650123d3da6ef53260c0d4094271c1eb1317b561e26a426",
+      "offset": 251880,
+      "count": 84,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Field_Altera_Plain_Floor_1_shadow.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 0,
+      "fogFar": 6400,
+      "fogHeightStart": 0,
+      "fogHeightEnd": 0,
+      "fogColor": [
+        0.709804,
+        0.878431,
+        1,
+        1
+      ],
+      "fogBias": -0.24
+    },
+    {
+      "name": "Altera_Plain_stage Boss_G02.Y",
+      "sourceObject": "object-143",
+      "sourceMeshSha256": "33ee490ee3d38a157650123d3da6ef53260c0d4094271c1eb1317b561e26a426",
+      "offset": 253560,
+      "count": 108,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Field_Altera_water_ground2A.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 0,
+      "fogFar": 6400,
+      "fogHeightStart": 0,
+      "fogHeightEnd": 0,
+      "fogColor": [
+        0.709804,
+        0.878431,
+        1,
+        1
+      ],
+      "fogBias": -0.24
+    },
+    {
+      "name": "Altera_Plain_stage Boss_G02.Y",
+      "sourceObject": "object-143",
+      "sourceMeshSha256": "33ee490ee3d38a157650123d3da6ef53260c0d4094271c1eb1317b561e26a426",
+      "offset": 255720,
+      "count": 24,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Field_Altera_Plain_Floor_1_shadow.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 0,
+      "fogFar": 6400,
+      "fogHeightStart": 0,
+      "fogHeightEnd": 0,
+      "fogColor": [
+        0.709804,
+        0.878431,
+        1,
+        1
+      ],
+      "fogBias": -0.24
+    },
+    {
+      "name": "Altera_Plain_stage Boss_G02.Y",
+      "sourceObject": "object-143",
+      "sourceMeshSha256": "33ee490ee3d38a157650123d3da6ef53260c0d4094271c1eb1317b561e26a426",
+      "offset": 256200,
+      "count": 72,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Field_Altera_water_ground2A.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 0,
+      "fogFar": 6400,
+      "fogHeightStart": 0,
+      "fogHeightEnd": 0,
+      "fogColor": [
+        0.709804,
+        0.878431,
+        1,
+        1
+      ],
+      "fogBias": -0.24
+    },
+    {
+      "name": "Altera_Plain_stage Boss_G03.Y",
+      "sourceObject": "object-158",
+      "sourceMeshSha256": "381bd8373ab0b055c967c22ee1005025ba9f6e5b0fd744b8c2ea6899b33ac3d0",
+      "offset": 257640,
+      "count": 303,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Field_Altera_Plain_Floor_1.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 0,
+      "fogFar": 6400,
+      "fogHeightStart": 0,
+      "fogHeightEnd": 0,
+      "fogColor": [
+        0.709804,
+        0.878431,
+        1,
+        1
+      ],
+      "fogBias": -0.24
+    },
+    {
+      "name": "Altera_Plain_stage Boss_G03.Y",
+      "sourceObject": "object-158",
+      "sourceMeshSha256": "381bd8373ab0b055c967c22ee1005025ba9f6e5b0fd744b8c2ea6899b33ac3d0",
+      "offset": 263700,
+      "count": 24,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Field_Altera_water_ground3.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 0,
+      "fogFar": 6400,
+      "fogHeightStart": 0,
+      "fogHeightEnd": 0,
+      "fogColor": [
+        0.709804,
+        0.878431,
+        1,
+        1
+      ],
+      "fogBias": -0.24
+    },
+    {
+      "name": "Altera_Plain_stage Boss_G03.Y",
+      "sourceObject": "object-158",
+      "sourceMeshSha256": "381bd8373ab0b055c967c22ee1005025ba9f6e5b0fd744b8c2ea6899b33ac3d0",
+      "offset": 264180,
+      "count": 921,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Field_Altera_water_ground.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 0,
+      "fogFar": 6400,
+      "fogHeightStart": 0,
+      "fogHeightEnd": 0,
+      "fogColor": [
+        0.709804,
+        0.878431,
+        1,
+        1
+      ],
+      "fogBias": -0.24
+    },
+    {
+      "name": "Altera_Plain_stage Boss_G03.Y",
+      "sourceObject": "object-158",
+      "sourceMeshSha256": "381bd8373ab0b055c967c22ee1005025ba9f6e5b0fd744b8c2ea6899b33ac3d0",
+      "offset": 282600,
+      "count": 366,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Field_Altera_Road9.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 0,
+      "fogFar": 6400,
+      "fogHeightStart": 0,
+      "fogHeightEnd": 0,
+      "fogColor": [
+        0.709804,
+        0.878431,
+        1,
+        1
+      ],
+      "fogBias": -0.24
+    },
+    {
+      "name": "Altera_Plain_stage Boss_G03.Y",
+      "sourceObject": "object-158",
+      "sourceMeshSha256": "381bd8373ab0b055c967c22ee1005025ba9f6e5b0fd744b8c2ea6899b33ac3d0",
+      "offset": 289920,
+      "count": 195,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Field_Altera_Ground6.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 0,
+      "fogFar": 6400,
+      "fogHeightStart": 0,
+      "fogHeightEnd": 0,
+      "fogColor": [
+        0.709804,
+        0.878431,
+        1,
+        1
+      ],
+      "fogBias": -0.24
+    },
+    {
+      "name": "Altera_Plain_stage Boss_G03.Y",
+      "sourceObject": "object-158",
+      "sourceMeshSha256": "381bd8373ab0b055c967c22ee1005025ba9f6e5b0fd744b8c2ea6899b33ac3d0",
+      "offset": 293820,
+      "count": 24,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Field_Altera_Ground6A.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 0,
+      "fogFar": 6400,
+      "fogHeightStart": 0,
+      "fogHeightEnd": 0,
+      "fogColor": [
+        0.709804,
+        0.878431,
+        1,
+        1
+      ],
+      "fogBias": -0.24
+    },
+    {
+      "name": "Altera_Plain_stage Boss_G04.Y",
+      "sourceObject": "object-173",
+      "sourceMeshSha256": "39934964dc56f81cb3ab64e14666f4d9bf1622396dcc17032ba40f7f167fa2a8",
+      "offset": 294300,
+      "count": 951,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Field_Altera_water_ground.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 0,
+      "fogFar": 6400,
+      "fogHeightStart": 0,
+      "fogHeightEnd": 0,
+      "fogColor": [
+        0.709804,
+        0.878431,
+        1,
+        1
+      ],
+      "fogBias": -0.24
+    },
+    {
+      "name": "Altera_Plain_stage Boss_G04.Y",
+      "sourceObject": "object-173",
+      "sourceMeshSha256": "39934964dc56f81cb3ab64e14666f4d9bf1622396dcc17032ba40f7f167fa2a8",
+      "offset": 313320,
+      "count": 786,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Field_Altera_Ground6.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 0,
+      "fogFar": 6400,
+      "fogHeightStart": 0,
+      "fogHeightEnd": 0,
+      "fogColor": [
+        0.709804,
+        0.878431,
+        1,
+        1
+      ],
+      "fogBias": -0.24
+    },
+    {
+      "name": "Altera_Plain_stage Boss_G04.Y",
+      "sourceObject": "object-173",
+      "sourceMeshSha256": "39934964dc56f81cb3ab64e14666f4d9bf1622396dcc17032ba40f7f167fa2a8",
+      "offset": 329040,
+      "count": 30,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Field_Altear_SWAMP_MT1.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 0,
+      "fogFar": 6400,
+      "fogHeightStart": 0,
+      "fogHeightEnd": 0,
+      "fogColor": [
+        0.709804,
+        0.878431,
+        1,
+        1
+      ],
+      "fogBias": -0.24
+    },
+    {
+      "name": "Altera_Plain_stage Boss_Sky.Y",
+      "sourceObject": "object-188",
+      "sourceMeshSha256": "84d89e90f9b5754d683a6a083ab2c900216f6b72c77a296f917587afdda7ba1b",
+      "offset": 329640,
+      "count": 540,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Ruben_Field_Sky.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {
+        "bAlphaBlend": true,
+        "srcBlend": {
+          "symbol": "D3DBLEND.D3DBLEND_SRCALPHA",
+          "resolved": false
+        },
+        "destBlend": {
+          "symbol": "D3DBLEND.D3DBLEND_DESTALPHA",
+          "resolved": false
+        }
+      },
+      "fogNear": 0,
+      "fogFar": 6400,
+      "fogHeightStart": 0,
+      "fogHeightEnd": 0,
+      "fogColor": [
+        0.709804,
+        0.878431,
+        1,
+        1
+      ],
+      "fogBias": -0.24
+    },
+    {
+      "name": "Altera_Plain_stage Boss_T01.Y",
+      "sourceObject": "object-205",
+      "sourceMeshSha256": "ab1cdd064717ce25c88e72848e2e66f14145e8fc9b805339158c224a9b561f2d",
+      "offset": 340440,
+      "count": 3531,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Field_Altera_LeafB.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_DOME_2",
+      "textureAliases": [],
+      "renderParameters": {
+        "bAlphaTestEnable": true,
+        "cullMode": {
+          "symbol": "D3DCULL.D3DCULL_NONE",
+          "resolved": false
+        }
+      },
+      "fogNear": 0,
+      "fogFar": 6400,
+      "fogHeightStart": 0,
+      "fogHeightEnd": 0,
+      "fogColor": [
+        0.709804,
+        0.878431,
+        1,
+        1
+      ],
+      "fogBias": -0.24
+    },
+    {
+      "name": "Altera_Plain_stage Boss_T01.Y",
+      "sourceObject": "object-205",
+      "sourceMeshSha256": "ab1cdd064717ce25c88e72848e2e66f14145e8fc9b805339158c224a9b561f2d",
+      "offset": 411060,
+      "count": 810,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Altera_Dungeon_Gate_TreeA.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_DOME_2",
+      "textureAliases": [],
+      "renderParameters": {
+        "bAlphaTestEnable": true,
+        "cullMode": {
+          "symbol": "D3DCULL.D3DCULL_NONE",
+          "resolved": false
+        }
+      },
+      "fogNear": 0,
+      "fogFar": 6400,
+      "fogHeightStart": 0,
+      "fogHeightEnd": 0,
+      "fogColor": [
+        0.709804,
+        0.878431,
+        1,
+        1
+      ],
+      "fogBias": -0.24
+    }
+  ],
+  "collision": {
+    "schemaVersion": 1,
+    "sceneId": "WI_ALTERA_PLAIN_STAGE3",
+    "coordinateSystem": "nativeXYZ",
+    "source": {
+      "name": "Altera_Plain_Stage3_LineMap.lua"
+    },
+    "lines": [
+      {
+        "lineId": 0,
+        "start": [
+          3000,
+          240,
+          0
+        ],
+        "end": [
+          3500,
+          240,
+          0
+        ],
+        "type": "LINE_TYPE.LT_NORMAL",
+        "beforeLine": -1,
+        "nextLine": -1,
+        "lineSet": 0,
+        "nativeFields": {
+          "LINE_SET": 0,
+          "NEXT_LINE": -1,
+          "JUMP_REL_UP_KEYSTOP_TIME": 0,
+          "LINE_NUM": 0,
+          "BEFORE_LINE": -1,
+          "POTAL_GROUP": 0,
+          "LINE_TYPE": {
+            "symbol": "LINE_TYPE.LT_NORMAL",
+            "resolved": false
+          },
+          "LINEMAP_DIRECTION_OPTION": {
+            "symbol": "LINEMAP_DIRECTION_OPTION.LDO_NONE",
+            "resolved": false
+          },
+          "START_POS": [
+            3000,
+            240,
+            0
+          ],
+          "END_POS": [
+            3500,
+            240,
+            0
+          ]
+        },
+        "sourcePc": 327
+      },
+      {
+        "lineId": 1,
+        "start": [
+          500,
+          0,
+          0
+        ],
+        "end": [
+          3000,
+          0,
+          0
+        ],
+        "type": "LINE_TYPE.LT_NORMAL",
+        "beforeLine": -1,
+        "nextLine": -1,
+        "lineSet": 0,
+        "nativeFields": {
+          "LINE_SET": 0,
+          "NEXT_LINE": -1,
+          "JUMP_REL_UP_KEYSTOP_TIME": 0,
+          "LINE_NUM": 1,
+          "BEFORE_LINE": -1,
+          "POTAL_GROUP": 0,
+          "LINE_TYPE": {
+            "symbol": "LINE_TYPE.LT_NORMAL",
+            "resolved": false
+          },
+          "LINEMAP_DIRECTION_OPTION": {
+            "symbol": "LINEMAP_DIRECTION_OPTION.LDO_NONE",
+            "resolved": false
+          },
+          "START_POS": [
+            500,
+            0,
+            0
+          ],
+          "END_POS": [
+            3000,
+            0,
+            0
+          ]
+        },
+        "sourcePc": 350
+      },
+      {
+        "lineId": 2,
+        "start": [
+          0,
+          240,
+          0
+        ],
+        "end": [
+          500,
+          240,
+          0
+        ],
+        "type": "LINE_TYPE.LT_NORMAL",
+        "beforeLine": -1,
+        "nextLine": -1,
+        "lineSet": 0,
+        "nativeFields": {
+          "LINE_SET": 0,
+          "NEXT_LINE": -1,
+          "JUMP_REL_UP_KEYSTOP_TIME": 0,
+          "LINE_NUM": 2,
+          "BEFORE_LINE": -1,
+          "POTAL_GROUP": 0,
+          "LINE_TYPE": {
+            "symbol": "LINE_TYPE.LT_NORMAL",
+            "resolved": false
+          },
+          "LINEMAP_DIRECTION_OPTION": {
+            "symbol": "LINEMAP_DIRECTION_OPTION.LDO_NONE",
+            "resolved": false
+          },
+          "START_POS": [
+            0,
+            240,
+            0
+          ],
+          "END_POS": [
+            500,
+            240,
+            0
+          ]
+        },
+        "sourcePc": 373
+      },
+      {
+        "lineId": 3,
+        "start": [
+          500,
+          480,
+          0
+        ],
+        "end": [
+          1000,
+          480,
+          0
+        ],
+        "type": "LINE_TYPE.LT_NORMAL",
+        "beforeLine": -1,
+        "nextLine": -1,
+        "lineSet": 0,
+        "nativeFields": {
+          "LINE_SET": 0,
+          "NEXT_LINE": -1,
+          "JUMP_REL_UP_KEYSTOP_TIME": 0,
+          "LINE_NUM": 3,
+          "BEFORE_LINE": -1,
+          "POTAL_GROUP": 0,
+          "LINE_TYPE": {
+            "symbol": "LINE_TYPE.LT_NORMAL",
+            "resolved": false
+          },
+          "LINEMAP_DIRECTION_OPTION": {
+            "symbol": "LINEMAP_DIRECTION_OPTION.LDO_NONE",
+            "resolved": false
+          },
+          "START_POS": [
+            500,
+            480,
+            0
+          ],
+          "END_POS": [
+            1000,
+            480,
+            0
+          ]
+        },
+        "sourcePc": 396
+      },
+      {
+        "lineId": 4,
+        "start": [
+          2500,
+          480,
+          0
+        ],
+        "end": [
+          3000,
+          480,
+          0
+        ],
+        "type": "LINE_TYPE.LT_NORMAL",
+        "beforeLine": -1,
+        "nextLine": -1,
+        "lineSet": 0,
+        "nativeFields": {
+          "LINE_SET": 0,
+          "NEXT_LINE": -1,
+          "JUMP_REL_UP_KEYSTOP_TIME": 0,
+          "LINE_NUM": 4,
+          "BEFORE_LINE": -1,
+          "POTAL_GROUP": 0,
+          "LINE_TYPE": {
+            "symbol": "LINE_TYPE.LT_NORMAL",
+            "resolved": false
+          },
+          "LINEMAP_DIRECTION_OPTION": {
+            "symbol": "LINEMAP_DIRECTION_OPTION.LDO_NONE",
+            "resolved": false
+          },
+          "START_POS": [
+            2500,
+            480,
+            0
+          ],
+          "END_POS": [
+            3000,
+            480,
+            0
+          ]
+        },
+        "sourcePc": 419
+      }
+    ],
+    "starts": [
+      {
+        "kind": "SetTeamStartPos",
+        "index": 0,
+        "position": [
+          342.657,
+          240,
+          0
+        ],
+        "facingRight": true,
+        "lineId": 2,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": true,
+        "spawnNumber": null,
+        "arguments": [
+          true,
+          [
+            342.657,
+            240,
+            0
+          ],
+          true,
+          2
+        ],
+        "sourcePc": 16
+      },
+      {
+        "kind": "SetTeamStartPos",
+        "index": 1,
+        "position": [
+          118.927,
+          240,
+          0
+        ],
+        "facingRight": true,
+        "lineId": 2,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": true,
+        "spawnNumber": null,
+        "arguments": [
+          true,
+          [
+            118.927,
+            240,
+            0
+          ],
+          true,
+          2
+        ],
+        "sourcePc": 28
+      },
+      {
+        "kind": "SetTeamStartPos",
+        "index": 2,
+        "position": [
+          3156.39,
+          240,
+          0
+        ],
+        "facingRight": false,
+        "lineId": 0,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": true,
+        "spawnNumber": null,
+        "arguments": [
+          true,
+          [
+            3156.39,
+            240,
+            0
+          ],
+          false,
+          0
+        ],
+        "sourcePc": 40
+      },
+      {
+        "kind": "SetTeamStartPos",
+        "index": 3,
+        "position": [
+          3398.54,
+          240,
+          0
+        ],
+        "facingRight": false,
+        "lineId": 0,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": true,
+        "spawnNumber": null,
+        "arguments": [
+          true,
+          [
+            3398.54,
+            240,
+            0
+          ],
+          false,
+          0
+        ],
+        "sourcePc": 52
+      },
+      {
+        "kind": "AddStartPos",
+        "index": 4,
+        "position": [
+          650,
+          0,
+          0
+        ],
+        "facingRight": false,
+        "lineId": 1,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": null,
+        "spawnNumber": 1,
+        "arguments": [
+          1,
+          [
+            650,
+            0,
+            0
+          ],
+          false,
+          1
+        ],
+        "sourcePc": 64
+      },
+      {
+        "kind": "AddStartPos",
+        "index": 5,
+        "position": [
+          800,
+          0,
+          0
+        ],
+        "facingRight": false,
+        "lineId": 1,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": null,
+        "spawnNumber": 2,
+        "arguments": [
+          2,
+          [
+            800,
+            0,
+            0
+          ],
+          false,
+          1
+        ],
+        "sourcePc": 76
+      },
+      {
+        "kind": "AddStartPos",
+        "index": 6,
+        "position": [
+          950,
+          0,
+          0
+        ],
+        "facingRight": false,
+        "lineId": 1,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": null,
+        "spawnNumber": 3,
+        "arguments": [
+          3,
+          [
+            950,
+            0,
+            0
+          ],
+          false,
+          1
+        ],
+        "sourcePc": 88
+      },
+      {
+        "kind": "AddStartPos",
+        "index": 7,
+        "position": [
+          1100,
+          0,
+          0
+        ],
+        "facingRight": false,
+        "lineId": 1,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": null,
+        "spawnNumber": 4,
+        "arguments": [
+          4,
+          [
+            1100,
+            0,
+            0
+          ],
+          false,
+          1
+        ],
+        "sourcePc": 100
+      },
+      {
+        "kind": "AddStartPos",
+        "index": 8,
+        "position": [
+          1250,
+          0,
+          0
+        ],
+        "facingRight": false,
+        "lineId": 1,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": null,
+        "spawnNumber": 5,
+        "arguments": [
+          5,
+          [
+            1250,
+            0,
+            0
+          ],
+          false,
+          1
+        ],
+        "sourcePc": 112
+      },
+      {
+        "kind": "AddStartPos",
+        "index": 9,
+        "position": [
+          1400,
+          0,
+          0
+        ],
+        "facingRight": false,
+        "lineId": 1,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": null,
+        "spawnNumber": 6,
+        "arguments": [
+          6,
+          [
+            1400,
+            0,
+            0
+          ],
+          false,
+          1
+        ],
+        "sourcePc": 124
+      },
+      {
+        "kind": "AddStartPos",
+        "index": 10,
+        "position": [
+          1550,
+          0,
+          0
+        ],
+        "facingRight": false,
+        "lineId": 1,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": null,
+        "spawnNumber": 7,
+        "arguments": [
+          7,
+          [
+            1550,
+            0,
+            0
+          ],
+          false,
+          1
+        ],
+        "sourcePc": 136
+      },
+      {
+        "kind": "AddStartPos",
+        "index": 11,
+        "position": [
+          1700,
+          0,
+          0
+        ],
+        "facingRight": false,
+        "lineId": 1,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": null,
+        "spawnNumber": 8,
+        "arguments": [
+          8,
+          [
+            1700,
+            0,
+            0
+          ],
+          false,
+          1
+        ],
+        "sourcePc": 148
+      },
+      {
+        "kind": "AddStartPos",
+        "index": 12,
+        "position": [
+          1850,
+          0,
+          0
+        ],
+        "facingRight": false,
+        "lineId": 1,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": null,
+        "spawnNumber": 9,
+        "arguments": [
+          9,
+          [
+            1850,
+            0,
+            0
+          ],
+          false,
+          1
+        ],
+        "sourcePc": 160
+      },
+      {
+        "kind": "AddStartPos",
+        "index": 13,
+        "position": [
+          2000,
+          0,
+          0
+        ],
+        "facingRight": false,
+        "lineId": 1,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": null,
+        "spawnNumber": 10,
+        "arguments": [
+          10,
+          [
+            2000,
+            0,
+            0
+          ],
+          false,
+          1
+        ],
+        "sourcePc": 172
+      },
+      {
+        "kind": "AddStartPos",
+        "index": 14,
+        "position": [
+          2146.28,
+          0,
+          0
+        ],
+        "facingRight": true,
+        "lineId": 1,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": null,
+        "spawnNumber": 11,
+        "arguments": [
+          11,
+          [
+            2146.28,
+            0,
+            0
+          ],
+          true,
+          1
+        ],
+        "sourcePc": 184
+      },
+      {
+        "kind": "AddStartPos",
+        "index": 15,
+        "position": [
+          2373.11,
+          0,
+          0
+        ],
+        "facingRight": true,
+        "lineId": 1,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": null,
+        "spawnNumber": 12,
+        "arguments": [
+          12,
+          [
+            2373.11,
+            0,
+            0
+          ],
+          true,
+          1
+        ],
+        "sourcePc": 196
+      },
+      {
+        "kind": "AddStartPos",
+        "index": 16,
+        "position": [
+          2535.2,
+          0,
+          0
+        ],
+        "facingRight": true,
+        "lineId": 1,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": null,
+        "spawnNumber": 13,
+        "arguments": [
+          13,
+          [
+            2535.2,
+            0,
+            0
+          ],
+          true,
+          1
+        ],
+        "sourcePc": 208
+      },
+      {
+        "kind": "AddStartPos",
+        "index": 17,
+        "position": [
+          2714.98,
+          0,
+          0
+        ],
+        "facingRight": true,
+        "lineId": 1,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": null,
+        "spawnNumber": 14,
+        "arguments": [
+          14,
+          [
+            2714.98,
+            0,
+            0
+          ],
+          true,
+          1
+        ],
+        "sourcePc": 220
+      },
+      {
+        "kind": "AddStartPos",
+        "index": 18,
+        "position": [
+          2909.77,
+          0,
+          0
+        ],
+        "facingRight": true,
+        "lineId": 1,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": null,
+        "spawnNumber": 15,
+        "arguments": [
+          15,
+          [
+            2909.77,
+            0,
+            0
+          ],
+          true,
+          1
+        ],
+        "sourcePc": 232
+      },
+      {
+        "kind": "AddStartPos",
+        "index": 19,
+        "position": [
+          650,
+          480,
+          0
+        ],
+        "facingRight": false,
+        "lineId": 3,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": null,
+        "spawnNumber": 17,
+        "arguments": [
+          17,
+          [
+            650,
+            480,
+            0
+          ],
+          false,
+          3
+        ],
+        "sourcePc": 244
+      },
+      {
+        "kind": "AddStartPos",
+        "index": 20,
+        "position": [
+          800,
+          480,
+          0
+        ],
+        "facingRight": false,
+        "lineId": 3,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": null,
+        "spawnNumber": 18,
+        "arguments": [
+          18,
+          [
+            800,
+            480,
+            0
+          ],
+          false,
+          3
+        ],
+        "sourcePc": 256
+      },
+      {
+        "kind": "AddStartPos",
+        "index": 21,
+        "position": [
+          950,
+          480,
+          0
+        ],
+        "facingRight": false,
+        "lineId": 3,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": null,
+        "spawnNumber": 19,
+        "arguments": [
+          19,
+          [
+            950,
+            480,
+            0
+          ],
+          false,
+          3
+        ],
+        "sourcePc": 268
+      },
+      {
+        "kind": "AddStartPos",
+        "index": 22,
+        "position": [
+          2650,
+          480,
+          0
+        ],
+        "facingRight": false,
+        "lineId": 4,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": null,
+        "spawnNumber": 20,
+        "arguments": [
+          20,
+          [
+            2650,
+            480,
+            0
+          ],
+          false,
+          4
+        ],
+        "sourcePc": 280
+      },
+      {
+        "kind": "AddStartPos",
+        "index": 23,
+        "position": [
+          2800,
+          480,
+          0
+        ],
+        "facingRight": false,
+        "lineId": 4,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": null,
+        "spawnNumber": 21,
+        "arguments": [
+          21,
+          [
+            2800,
+            480,
+            0
+          ],
+          false,
+          4
+        ],
+        "sourcePc": 292
+      },
+      {
+        "kind": "AddStartPos",
+        "index": 24,
+        "position": [
+          2950,
+          480,
+          0
+        ],
+        "facingRight": false,
+        "lineId": 4,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": null,
+        "spawnNumber": 22,
+        "arguments": [
+          22,
+          [
+            2950,
+            480,
+            0
+          ],
+          false,
+          4
+        ],
+        "sourcePc": 304
+      }
+    ],
+    "spawns": [
+      {
+        "kind": "SetTeamStartPos",
+        "index": 0,
+        "position": [
+          342.657,
+          240,
+          0
+        ],
+        "facingRight": true,
+        "lineId": 2,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": true,
+        "spawnNumber": null,
+        "arguments": [
+          true,
+          [
+            342.657,
+            240,
+            0
+          ],
+          true,
+          2
+        ],
+        "sourcePc": 16
+      },
+      {
+        "kind": "SetTeamStartPos",
+        "index": 1,
+        "position": [
+          118.927,
+          240,
+          0
+        ],
+        "facingRight": true,
+        "lineId": 2,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": true,
+        "spawnNumber": null,
+        "arguments": [
+          true,
+          [
+            118.927,
+            240,
+            0
+          ],
+          true,
+          2
+        ],
+        "sourcePc": 28
+      },
+      {
+        "kind": "SetTeamStartPos",
+        "index": 2,
+        "position": [
+          3156.39,
+          240,
+          0
+        ],
+        "facingRight": false,
+        "lineId": 0,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": true,
+        "spawnNumber": null,
+        "arguments": [
+          true,
+          [
+            3156.39,
+            240,
+            0
+          ],
+          false,
+          0
+        ],
+        "sourcePc": 40
+      },
+      {
+        "kind": "SetTeamStartPos",
+        "index": 3,
+        "position": [
+          3398.54,
+          240,
+          0
+        ],
+        "facingRight": false,
+        "lineId": 0,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": true,
+        "spawnNumber": null,
+        "arguments": [
+          true,
+          [
+            3398.54,
+            240,
+            0
+          ],
+          false,
+          0
+        ],
+        "sourcePc": 52
+      },
+      {
+        "kind": "AddStartPos",
+        "index": 4,
+        "position": [
+          650,
+          0,
+          0
+        ],
+        "facingRight": false,
+        "lineId": 1,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": null,
+        "spawnNumber": 1,
+        "arguments": [
+          1,
+          [
+            650,
+            0,
+            0
+          ],
+          false,
+          1
+        ],
+        "sourcePc": 64
+      },
+      {
+        "kind": "AddStartPos",
+        "index": 5,
+        "position": [
+          800,
+          0,
+          0
+        ],
+        "facingRight": false,
+        "lineId": 1,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": null,
+        "spawnNumber": 2,
+        "arguments": [
+          2,
+          [
+            800,
+            0,
+            0
+          ],
+          false,
+          1
+        ],
+        "sourcePc": 76
+      },
+      {
+        "kind": "AddStartPos",
+        "index": 6,
+        "position": [
+          950,
+          0,
+          0
+        ],
+        "facingRight": false,
+        "lineId": 1,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": null,
+        "spawnNumber": 3,
+        "arguments": [
+          3,
+          [
+            950,
+            0,
+            0
+          ],
+          false,
+          1
+        ],
+        "sourcePc": 88
+      },
+      {
+        "kind": "AddStartPos",
+        "index": 7,
+        "position": [
+          1100,
+          0,
+          0
+        ],
+        "facingRight": false,
+        "lineId": 1,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": null,
+        "spawnNumber": 4,
+        "arguments": [
+          4,
+          [
+            1100,
+            0,
+            0
+          ],
+          false,
+          1
+        ],
+        "sourcePc": 100
+      },
+      {
+        "kind": "AddStartPos",
+        "index": 8,
+        "position": [
+          1250,
+          0,
+          0
+        ],
+        "facingRight": false,
+        "lineId": 1,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": null,
+        "spawnNumber": 5,
+        "arguments": [
+          5,
+          [
+            1250,
+            0,
+            0
+          ],
+          false,
+          1
+        ],
+        "sourcePc": 112
+      },
+      {
+        "kind": "AddStartPos",
+        "index": 9,
+        "position": [
+          1400,
+          0,
+          0
+        ],
+        "facingRight": false,
+        "lineId": 1,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": null,
+        "spawnNumber": 6,
+        "arguments": [
+          6,
+          [
+            1400,
+            0,
+            0
+          ],
+          false,
+          1
+        ],
+        "sourcePc": 124
+      },
+      {
+        "kind": "AddStartPos",
+        "index": 10,
+        "position": [
+          1550,
+          0,
+          0
+        ],
+        "facingRight": false,
+        "lineId": 1,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": null,
+        "spawnNumber": 7,
+        "arguments": [
+          7,
+          [
+            1550,
+            0,
+            0
+          ],
+          false,
+          1
+        ],
+        "sourcePc": 136
+      },
+      {
+        "kind": "AddStartPos",
+        "index": 11,
+        "position": [
+          1700,
+          0,
+          0
+        ],
+        "facingRight": false,
+        "lineId": 1,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": null,
+        "spawnNumber": 8,
+        "arguments": [
+          8,
+          [
+            1700,
+            0,
+            0
+          ],
+          false,
+          1
+        ],
+        "sourcePc": 148
+      },
+      {
+        "kind": "AddStartPos",
+        "index": 12,
+        "position": [
+          1850,
+          0,
+          0
+        ],
+        "facingRight": false,
+        "lineId": 1,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": null,
+        "spawnNumber": 9,
+        "arguments": [
+          9,
+          [
+            1850,
+            0,
+            0
+          ],
+          false,
+          1
+        ],
+        "sourcePc": 160
+      },
+      {
+        "kind": "AddStartPos",
+        "index": 13,
+        "position": [
+          2000,
+          0,
+          0
+        ],
+        "facingRight": false,
+        "lineId": 1,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": null,
+        "spawnNumber": 10,
+        "arguments": [
+          10,
+          [
+            2000,
+            0,
+            0
+          ],
+          false,
+          1
+        ],
+        "sourcePc": 172
+      },
+      {
+        "kind": "AddStartPos",
+        "index": 14,
+        "position": [
+          2146.28,
+          0,
+          0
+        ],
+        "facingRight": true,
+        "lineId": 1,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": null,
+        "spawnNumber": 11,
+        "arguments": [
+          11,
+          [
+            2146.28,
+            0,
+            0
+          ],
+          true,
+          1
+        ],
+        "sourcePc": 184
+      },
+      {
+        "kind": "AddStartPos",
+        "index": 15,
+        "position": [
+          2373.11,
+          0,
+          0
+        ],
+        "facingRight": true,
+        "lineId": 1,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": null,
+        "spawnNumber": 12,
+        "arguments": [
+          12,
+          [
+            2373.11,
+            0,
+            0
+          ],
+          true,
+          1
+        ],
+        "sourcePc": 196
+      },
+      {
+        "kind": "AddStartPos",
+        "index": 16,
+        "position": [
+          2535.2,
+          0,
+          0
+        ],
+        "facingRight": true,
+        "lineId": 1,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": null,
+        "spawnNumber": 13,
+        "arguments": [
+          13,
+          [
+            2535.2,
+            0,
+            0
+          ],
+          true,
+          1
+        ],
+        "sourcePc": 208
+      },
+      {
+        "kind": "AddStartPos",
+        "index": 17,
+        "position": [
+          2714.98,
+          0,
+          0
+        ],
+        "facingRight": true,
+        "lineId": 1,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": null,
+        "spawnNumber": 14,
+        "arguments": [
+          14,
+          [
+            2714.98,
+            0,
+            0
+          ],
+          true,
+          1
+        ],
+        "sourcePc": 220
+      },
+      {
+        "kind": "AddStartPos",
+        "index": 18,
+        "position": [
+          2909.77,
+          0,
+          0
+        ],
+        "facingRight": true,
+        "lineId": 1,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": null,
+        "spawnNumber": 15,
+        "arguments": [
+          15,
+          [
+            2909.77,
+            0,
+            0
+          ],
+          true,
+          1
+        ],
+        "sourcePc": 232
+      },
+      {
+        "kind": "AddStartPos",
+        "index": 19,
+        "position": [
+          650,
+          480,
+          0
+        ],
+        "facingRight": false,
+        "lineId": 3,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": null,
+        "spawnNumber": 17,
+        "arguments": [
+          17,
+          [
+            650,
+            480,
+            0
+          ],
+          false,
+          3
+        ],
+        "sourcePc": 244
+      },
+      {
+        "kind": "AddStartPos",
+        "index": 20,
+        "position": [
+          800,
+          480,
+          0
+        ],
+        "facingRight": false,
+        "lineId": 3,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": null,
+        "spawnNumber": 18,
+        "arguments": [
+          18,
+          [
+            800,
+            480,
+            0
+          ],
+          false,
+          3
+        ],
+        "sourcePc": 256
+      },
+      {
+        "kind": "AddStartPos",
+        "index": 21,
+        "position": [
+          950,
+          480,
+          0
+        ],
+        "facingRight": false,
+        "lineId": 3,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": null,
+        "spawnNumber": 19,
+        "arguments": [
+          19,
+          [
+            950,
+            480,
+            0
+          ],
+          false,
+          3
+        ],
+        "sourcePc": 268
+      },
+      {
+        "kind": "AddStartPos",
+        "index": 22,
+        "position": [
+          2650,
+          480,
+          0
+        ],
+        "facingRight": false,
+        "lineId": 4,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": null,
+        "spawnNumber": 20,
+        "arguments": [
+          20,
+          [
+            2650,
+            480,
+            0
+          ],
+          false,
+          4
+        ],
+        "sourcePc": 280
+      },
+      {
+        "kind": "AddStartPos",
+        "index": 23,
+        "position": [
+          2800,
+          480,
+          0
+        ],
+        "facingRight": false,
+        "lineId": 4,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": null,
+        "spawnNumber": 21,
+        "arguments": [
+          21,
+          [
+            2800,
+            480,
+            0
+          ],
+          false,
+          4
+        ],
+        "sourcePc": 292
+      },
+      {
+        "kind": "AddStartPos",
+        "index": 24,
+        "position": [
+          2950,
+          480,
+          0
+        ],
+        "facingRight": false,
+        "lineId": 4,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": null,
+        "spawnNumber": 22,
+        "arguments": [
+          22,
+          [
+            2950,
+            480,
+            0
+          ],
+          false,
+          4
+        ],
+        "sourcePc": 304
+      }
+    ],
+    "cameraSlots": [],
+    "worldSettings": [
+      {
+        "callee": "SetLandHeight",
+        "arguments": [
+          -100
+        ],
+        "sourcePc": 4
+      }
+    ],
+    "bounds": {
+      "min": [
+        0,
+        0,
+        0
+      ],
+      "max": [
+        3500,
+        480,
+        0
+      ]
+    },
+    "unknownSemantics": [
+      "2016 native platform collision algorithm and tolerances",
+      "LT_JUMP_UP_REL activation/velocity/input semantics",
+      "native defaults for omitted line fields",
+      "teamFlag false/true mapping to red/blue names"
+    ],
+    "evidence": "original KL82 declaration recovery; client unmeasured",
+    "nativeExecuted": false
+  },
+  "encounters": [
+    {
+      "dungeonFile": "Dungeon_Altera_Plain_Normal.lua",
+      "stage": "STAGE2",
+      "substage": "SUB_STAGE0",
+      "declaration": {
+        "MAIN_LINE_SET": 0,
+        "START_LINE_SET": -1,
+        "END_LINE_SET": -1,
+        "GO_TYPE": {
+          "$symbol": "GO_TYPE.GT_RIGHT",
+          "$unsupported": "native/global value not resolved"
+        },
+        "CLEAR_COND0": {
+          "1": {
+            "$symbol": "CLEAR_CONDITION.CC_KILL_ALL_ACTIVE_NPC",
+            "$unsupported": "native/global value not resolved"
+          },
+          "NEXT_STAGE0": {
+            "2": 0,
+            "3": 0,
+            "4": 100,
+            "1": {
+              "$symbol": "CLEAR_TYPE.CT_GAME",
+              "$unsupported": "native/global value not resolved"
+            }
+          }
+        },
+        "NPC_GROUP": {
+          "1": {
+            "MONSTER_GRADE": 1,
+            "BOSS_GAUGE_HP_LINES": 3,
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_NASOD_ELEMENT_FIRE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 4
+            },
+            "HAVE_BOSS_GAGE": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "SHOW_BOSS_NAME": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "FOCUS_CAMERA": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "STOP_AT_START_STATE": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            }
+          },
+          "2": {
+            "BOSS_GAUGE_HP_LINES": 3,
+            "MONSTER_GRADE": 1,
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_NASOD_ELEMENT_ICE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 12
+            },
+            "HAVE_BOSS_GAGE": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            }
+          },
+          "3": {
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_BARRIERMACHINE_FIRE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 18
+            },
+            "ACTIVE": {
+              "$symbol": "FALSE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "GAGE_BAR": {
+              "$symbol": "FALSE",
+              "$unsupported": "native/global value not resolved"
+            }
+          },
+          "4": {
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_BARRIERMACHINE_ICE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 21
+            },
+            "ACTIVE": {
+              "$symbol": "FALSE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "GAGE_BAR": {
+              "$symbol": "FALSE",
+              "$unsupported": "native/global value not resolved"
+            }
+          }
+        },
+        "TRIGGER_LIST": {}
+      },
+      "spawns": [
+        {
+          "sourceOrder": "1",
+          "npc": "NPC_UNIT_ID.NUI_NASOD_ELEMENT_FIRE",
+          "declaration": {
+            "MONSTER_GRADE": 1,
+            "BOSS_GAUGE_HP_LINES": 3,
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_NASOD_ELEMENT_FIRE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 4
+            },
+            "HAVE_BOSS_GAGE": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "SHOW_BOSS_NAME": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "FOCUS_CAMERA": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "STOP_AT_START_STATE": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            }
+          },
+          "positions": [
+            {
+              "choice": "1",
+              "kind": "AddStartPos",
+              "index": 7,
+              "position": [
+                1100,
+                0,
+                0
+              ],
+              "facingRight": false,
+              "lineId": 1,
+              "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+              "teamFlag": null,
+              "spawnNumber": 4,
+              "arguments": [
+                4,
+                [
+                  1100,
+                  0,
+                  0
+                ],
+                false,
+                1
+              ],
+              "sourcePc": 100
+            }
+          ]
+        },
+        {
+          "sourceOrder": "2",
+          "npc": "NPC_UNIT_ID.NUI_NASOD_ELEMENT_ICE",
+          "declaration": {
+            "BOSS_GAUGE_HP_LINES": 3,
+            "MONSTER_GRADE": 1,
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_NASOD_ELEMENT_ICE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 12
+            },
+            "HAVE_BOSS_GAGE": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            }
+          },
+          "positions": [
+            {
+              "choice": "1",
+              "kind": "AddStartPos",
+              "index": 15,
+              "position": [
+                2373.11,
+                0,
+                0
+              ],
+              "facingRight": true,
+              "lineId": 1,
+              "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+              "teamFlag": null,
+              "spawnNumber": 12,
+              "arguments": [
+                12,
+                [
+                  2373.11,
+                  0,
+                  0
+                ],
+                true,
+                1
+              ],
+              "sourcePc": 196
+            }
+          ]
+        },
+        {
+          "sourceOrder": "3",
+          "npc": "NPC_UNIT_ID.NUI_BARRIERMACHINE_FIRE",
+          "declaration": {
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_BARRIERMACHINE_FIRE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 18
+            },
+            "ACTIVE": {
+              "$symbol": "FALSE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "GAGE_BAR": {
+              "$symbol": "FALSE",
+              "$unsupported": "native/global value not resolved"
+            }
+          },
+          "positions": [
+            {
+              "choice": "1",
+              "kind": "AddStartPos",
+              "index": 20,
+              "position": [
+                800,
+                480,
+                0
+              ],
+              "facingRight": false,
+              "lineId": 3,
+              "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+              "teamFlag": null,
+              "spawnNumber": 18,
+              "arguments": [
+                18,
+                [
+                  800,
+                  480,
+                  0
+                ],
+                false,
+                3
+              ],
+              "sourcePc": 256
+            }
+          ]
+        },
+        {
+          "sourceOrder": "4",
+          "npc": "NPC_UNIT_ID.NUI_BARRIERMACHINE_ICE",
+          "declaration": {
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_BARRIERMACHINE_ICE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 21
+            },
+            "ACTIVE": {
+              "$symbol": "FALSE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "GAGE_BAR": {
+              "$symbol": "FALSE",
+              "$unsupported": "native/global value not resolved"
+            }
+          },
+          "positions": [
+            {
+              "choice": "1",
+              "kind": "AddStartPos",
+              "index": 23,
+              "position": [
+                2800,
+                480,
+                0
+              ],
+              "facingRight": false,
+              "lineId": 4,
+              "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+              "teamFlag": null,
+              "spawnNumber": 21,
+              "arguments": [
+                21,
+                [
+                  2800,
+                  480,
+                  0
+                ],
+                false,
+                4
+              ],
+              "sourcePc": 292
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "cameraSamples": [
+    {
+      "id": "entry",
+      "position": [
+        342.657,
+        240,
+        0
+      ],
+      "lineId": 2,
+      "lineSet": 0,
+      "tangent": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "line-0",
+      "position": [
+        3250.0,
+        240.0,
+        0.0
+      ],
+      "lineId": 0,
+      "lineSet": 0,
+      "tangent": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "line-1",
+      "position": [
+        1750.0,
+        0.0,
+        0.0
+      ],
+      "lineId": 1,
+      "lineSet": 0,
+      "tangent": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "line-2",
+      "position": [
+        250.0,
+        240.0,
+        0.0
+      ],
+      "lineId": 2,
+      "lineSet": 0,
+      "tangent": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "line-3",
+      "position": [
+        750.0,
+        480.0,
+        0.0
+      ],
+      "lineId": 3,
+      "lineSet": 0,
+      "tangent": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "line-4",
+      "position": [
+        2750.0,
+        480.0,
+        0.0
+      ],
+      "lineId": 4,
+      "lineSet": 0,
+      "tangent": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "music": [
+    "Music011_Boss.ogg"
+  ],
+  "ambience": [
+    "Amb_Altera_Recycle_Plain_Wind.ogg",
+    "Amb_Altera_Plain_Insects.ogg"
+  ],
+  "unrenderedObjects": [
+    {
+      "id": "object-10",
+      "kind": "CreateWorldLayer",
+      "sourcePc": 70,
+      "declarations": [
+        {
+          "callee": "SetLayer",
+          "arguments": [
+            {
+              "symbol": "X2_LAYER.XL_SKY_WORLD_OBJECT_OVER_EFFECT_0",
+              "resolved": false
+            }
+          ],
+          "pc": 77
+        },
+        {
+          "callee": "SetBlendType",
+          "arguments": [
+            0
+          ],
+          "pc": 82
+        },
+        {
+          "callee": "SetTex",
+          "arguments": [
+            "WorldLayer_Alpha.tga"
+          ],
+          "pc": 87
+        },
+        {
+          "callee": "SetAlphaObject",
+          "arguments": [
+            true
+          ],
+          "pc": 92
+        },
+        {
+          "callee": "SetPos",
+          "arguments": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "pc": 100
+        },
+        {
+          "callee": "SetColor",
+          "arguments": [
+            [
+              1,
+              1,
+              1,
+              0.101961
+            ]
+          ],
+          "pc": 110
+        },
+        {
+          "callee": "SetTexUV",
+          "arguments": [
+            0,
+            0
+          ],
+          "pc": 116
+        },
+        {
+          "callee": "SetFeedBackUV",
+          "arguments": [
+            0,
+            0
+          ],
+          "pc": 122
+        },
+        {
+          "callee": "SetLayerId",
+          "arguments": [
+            0
+          ],
+          "pc": 127
+        },
+        {
+          "callee": "SetInitShow",
+          "arguments": [
+            true
+          ],
+          "pc": 132
+        }
+      ],
+      "renderParameters": {},
+      "nativePosition": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "nativeScale": null,
+      "rotation": null,
+      "useWorldColor": true,
+      "useWorldColorEvidence": "fixedV5 CX2WorldObject constructor m_bUseWorldColor(true); blob 56ecae457beed4c973f4d393187dcfb1a604d0b8; target client unmeasured",
+      "layer": "X2_LAYER.XL_SKY_WORLD_OBJECT_OVER_EFFECT_0",
+      "alphaObject": true
+    },
+    {
+      "id": "object-22",
+      "kind": "CreateWorldLayer",
+      "sourcePc": 136,
+      "declarations": [
+        {
+          "callee": "SetLayer",
+          "arguments": [
+            {
+              "symbol": "X2_LAYER.XL_SKY_WORLD_OBJECT_OVER_EFFECT_0",
+              "resolved": false
+            }
+          ],
+          "pc": 143
+        },
+        {
+          "callee": "SetBlendType",
+          "arguments": [
+            0
+          ],
+          "pc": 148
+        },
+        {
+          "callee": "SetTex",
+          "arguments": [
+            "SNOW_FOG.tga"
+          ],
+          "pc": 153
+        },
+        {
+          "callee": "SetAlphaObject",
+          "arguments": [
+            true
+          ],
+          "pc": 158
+        },
+        {
+          "callee": "SetPos",
+          "arguments": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "pc": 166
+        },
+        {
+          "callee": "SetColor",
+          "arguments": [
+            [
+              1,
+              1,
+              1,
+              0.380392
+            ]
+          ],
+          "pc": 176
+        },
+        {
+          "callee": "SetTexUV",
+          "arguments": [
+            0,
+            0
+          ],
+          "pc": 182
+        },
+        {
+          "callee": "SetFeedBackUV",
+          "arguments": [
+            0,
+            0
+          ],
+          "pc": 188
+        },
+        {
+          "callee": "SetLayerId",
+          "arguments": [
+            1
+          ],
+          "pc": 193
+        },
+        {
+          "callee": "SetInitShow",
+          "arguments": [
+            true
+          ],
+          "pc": 198
+        }
+      ],
+      "renderParameters": {},
+      "nativePosition": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "nativeScale": null,
+      "rotation": null,
+      "useWorldColor": true,
+      "useWorldColorEvidence": "fixedV5 CX2WorldObject constructor m_bUseWorldColor(true); blob 56ecae457beed4c973f4d393187dcfb1a604d0b8; target client unmeasured",
+      "layer": "X2_LAYER.XL_SKY_WORLD_OBJECT_OVER_EFFECT_0",
+      "alphaObject": true
+    }
+  ],
+  "meshGaps": [],
+  "renderEvidence": "Original static geometry. Camera samples use source ground tangents; original client camera and world-layer composition are not verified.",
+  "sourceV16Scene": {
+    "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\native-altera-v16\\WI_ALTERA_PLAIN_STAGE3\\scene.json",
+    "sha256": "23c56f7c67a98cdfe9b3f1a1735985e23c0e39d1e50fb1d1ff097df2846e4ef6"
+  },
+  "sourceRepairBoundary": "Original KSM world-object declared animation at t=0; no source collision/spawn/mesh edit, pixel repaint, or animated playback admission."
+}

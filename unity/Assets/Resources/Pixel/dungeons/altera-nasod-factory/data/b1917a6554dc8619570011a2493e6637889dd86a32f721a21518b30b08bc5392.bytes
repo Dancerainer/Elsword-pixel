@@ -1,0 +1,328 @@
+{
+  "schema": "factory-source-owned-controller-role-r554",
+  "npc": "NUI_EVENT_NPC_NASOD_FACTORY",
+  "ownerModule": "GameModelFactoryEventStartV21",
+  "genericProfileRequired": false,
+  "sourceNoBrain": true,
+  "sourceBodySha256": "d66c1da2ecc777859c705670ebe611ad93365eccc46b2e45b148bb4207bad84b",
+  "sourceContractSha256": "8bf4f25fc56d318b6c6e5f4e13da16bb6c5c44f4aa7464afa545195ed3496146",
+  "sourceBindingSha256": "10818476cd32c8264d5bd85ab2c686792dfbe36a72845ab21edda60195d7913c",
+  "sourceMaxHp": 30000,
+  "states": [
+    {
+      "id": "EVENT_NPC_NASOD_FACTORY_START_READY",
+      "sourceAnimation": "Dying",
+      "sourceMotionSeconds": 0.36666666666666664,
+      "logicalSeconds": 5,
+      "loop": true,
+      "owner": "GameModelFactoryEventStartV21",
+      "sourceStateTable": {
+        "ANIM_NAME": "Dying",
+        "SPEED_Y": 0,
+        "SPEED_X": 0,
+        "PLAY_TYPE": {
+          "$symbol": "XSKIN_ANIM_PLAYTYPE.XAP_LOOP",
+          "$unsupported": "native/global value not resolved"
+        },
+        "TRANSITION": {
+          "$symbol": "TRUE",
+          "$unsupported": "native/global value not resolved"
+        },
+        "CAN_PUSH_UNIT": {
+          "$symbol": "FALSE",
+          "$unsupported": "native/global value not resolved"
+        },
+        "CAN_PASS_UNIT": {
+          "$symbol": "TRUE",
+          "$unsupported": "native/global value not resolved"
+        },
+        "NEVER_MOVE": {
+          "$symbol": "TRUE",
+          "$unsupported": "native/global value not resolved"
+        },
+        "SUPER_ARMOR": {
+          "$symbol": "TRUE",
+          "$unsupported": "native/global value not resolved"
+        },
+        "SUPER_ARMOR_NOT_RED": {
+          "$symbol": "TRUE",
+          "$unsupported": "native/global value not resolved"
+        },
+        "INVINCIBLE": {
+          "1": 0,
+          "2": 100
+        },
+        "IMMADIATE_PACKET_SEND": {
+          "$symbol": "TRUE",
+          "$unsupported": "native/global value not resolved"
+        },
+        "STOP_AT_CURRENT_STATE": {
+          "$symbol": "TRUE",
+          "$unsupported": "native/global value not resolved"
+        },
+        "EVENT_PROCESS": {
+          "1": {
+            "2": "EVENT_NPC_NASOD_FACTORY_START",
+            "3": "CT_EVENT_NPC_NASOD_FACTORY_START",
+            "1": {
+              "$symbol": "STATE_CHANGE_TYPE.SCT_CONDITION_TABLE",
+              "$unsupported": "native/global value not resolved"
+            }
+          }
+        },
+        "CT_EVENT_NPC_NASOD_FACTORY_START": {
+          "STATE_TIME_OVER": 5
+        }
+      },
+      "sourceInitDeclaration": {
+        "STATE_NAME": "EVENT_NPC_NASOD_FACTORY_START_READY"
+      }
+    },
+    {
+      "id": "EVENT_NPC_NASOD_FACTORY_START",
+      "sourceAnimation": "Start",
+      "sourceMotionSeconds": 11.6,
+      "logicalSeconds": 11.6,
+      "loop": false,
+      "owner": "GameModelFactoryEventStartV21",
+      "sourceStateTable": {
+        "ANIM_NAME": "Start",
+        "PLAY_TYPE": {
+          "$symbol": "XSKIN_ANIM_PLAYTYPE.XAP_ONE_WAIT",
+          "$unsupported": "native/global value not resolved"
+        },
+        "TRANSITION": {
+          "$symbol": "FALSE",
+          "$unsupported": "native/global value not resolved"
+        },
+        "LAND_CONNECT": {
+          "$symbol": "FALSE",
+          "$unsupported": "native/global value not resolved"
+        },
+        "INVINCIBLE": {
+          "1": 0,
+          "2": 100
+        },
+        "CAN_PUSH_UNIT": {
+          "$symbol": "FALSE",
+          "$unsupported": "native/global value not resolved"
+        },
+        "CAN_PASS_UNIT": {
+          "$symbol": "TRUE",
+          "$unsupported": "native/global value not resolved"
+        },
+        "NEVER_MOVE": {
+          "$symbol": "TRUE",
+          "$unsupported": "native/global value not resolved"
+        },
+        "RIGHT": {
+          "$symbol": "TRUE",
+          "$unsupported": "native/global value not resolved"
+        },
+        "IMMADIATE_PACKET_SEND": {
+          "$symbol": "TRUE",
+          "$unsupported": "native/global value not resolved"
+        },
+        "FOCUS_CAMERA_AT_CURRENT_STATE": {
+          "$symbol": "TRUE",
+          "$unsupported": "native/global value not resolved"
+        },
+        "STOP_AT_CURRENT_STATE": {
+          "$symbol": "TRUE",
+          "$unsupported": "native/global value not resolved"
+        },
+        "DIRECTION_STATE": {
+          "$symbol": "TRUE",
+          "$unsupported": "native/global value not resolved"
+        },
+        "CAMERA": {
+          "SUB_CAMERA_TIMING": {
+            "1": 20
+          },
+          "SUB_CAMERA0": {
+            "LOOK_PARTS": "Dummy_Camera_Target",
+            "EYE_PARTS": "Dummy_Camera01",
+            "CAMERA_TYPE": {
+              "$symbol": "CAMERA_TYPE.CT_PARTS_LOOK_DIRECT",
+              "$unsupported": "native/global value not resolved"
+            },
+            "LOOK_TYPE": {
+              "$symbol": "LOOK_TYPE.LT_BONE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "EYE_TYPE": {
+              "$symbol": "EYE_TYPE.ET_BONE",
+              "$unsupported": "native/global value not resolved"
+            }
+          }
+        },
+        "SOUND_PLAY0": {
+          "1": 0.1,
+          "2": "AlteraCutScene_LiftMove.ogg",
+          "3": 100,
+          "5": 99999,
+          "4": {
+            "$symbol": "FALSE",
+            "$unsupported": "native/global value not resolved"
+          },
+          "6": {
+            "$symbol": "FALSE",
+            "$unsupported": "native/global value not resolved"
+          }
+        },
+        "SOUND_PLAY1": {
+          "1": 3.5,
+          "2": "AlteraCutScene_RobotFall.ogg",
+          "3": 100,
+          "5": 99999,
+          "4": {
+            "$symbol": "FALSE",
+            "$unsupported": "native/global value not resolved"
+          },
+          "6": {
+            "$symbol": "FALSE",
+            "$unsupported": "native/global value not resolved"
+          }
+        },
+        "SOUND_PLAY2": {
+          "1": 6.4,
+          "2": "AlteraCutScene_RobotAssemble.ogg",
+          "3": 100,
+          "5": 99999,
+          "4": {
+            "$symbol": "FALSE",
+            "$unsupported": "native/global value not resolved"
+          },
+          "6": {
+            "$symbol": "FALSE",
+            "$unsupported": "native/global value not resolved"
+          }
+        },
+        "SOUND_PLAY3": {
+          "1": 8.93,
+          "2": "AlteraCutScene_RobotAssemble.ogg",
+          "3": 100,
+          "5": 99999,
+          "4": {
+            "$symbol": "FALSE",
+            "$unsupported": "native/global value not resolved"
+          },
+          "6": {
+            "$symbol": "FALSE",
+            "$unsupported": "native/global value not resolved"
+          }
+        },
+        "EVENT_PROCESS": {
+          "1": {
+            "2": "EVENT_NPC_NASOD_FACTORY_DYING",
+            "1": {
+              "$symbol": "STATE_CHANGE_TYPE.SCT_MOTION_END",
+              "$unsupported": "native/global value not resolved"
+            }
+          }
+        }
+      },
+      "sourceInitDeclaration": {
+        "STATE_NAME": "EVENT_NPC_NASOD_FACTORY_START",
+        "LUA_FRAME_MOVE_FUNC": "EVENT_NPC_NASOD_FACTORY_FRAME_MOVE",
+        "LUA_STATE_START_FUNC": "EVENT_NPC_NASOD_FACTORY_STATE_START"
+      }
+    },
+    {
+      "id": "EVENT_NPC_NASOD_FACTORY_DYING",
+      "sourceAnimation": "Dying",
+      "sourceMotionSeconds": 0.36666666666666664,
+      "logicalSeconds": 0.36666666666666664,
+      "loop": false,
+      "owner": "GameModelFactoryEventStartV21",
+      "sourceStateTable": {
+        "ANIM_NAME": "Dying",
+        "PLAY_TYPE": {
+          "$symbol": "XSKIN_ANIM_PLAYTYPE.XAP_ONE_WAIT",
+          "$unsupported": "native/global value not resolved"
+        },
+        "TRANSITION": {
+          "$symbol": "FALSE",
+          "$unsupported": "native/global value not resolved"
+        },
+        "LAND_CONNECT": {
+          "$symbol": "FALSE",
+          "$unsupported": "native/global value not resolved"
+        },
+        "INVINCIBLE": {
+          "1": 0,
+          "2": 100
+        },
+        "CAN_PUSH_UNIT": {
+          "$symbol": "FALSE",
+          "$unsupported": "native/global value not resolved"
+        },
+        "CAN_PASS_UNIT": {
+          "$symbol": "TRUE",
+          "$unsupported": "native/global value not resolved"
+        },
+        "DYING_END": {
+          "$symbol": "TRUE",
+          "$unsupported": "native/global value not resolved"
+        },
+        "IMMADIATE_PACKET_SEND": {
+          "$symbol": "TRUE",
+          "$unsupported": "native/global value not resolved"
+        }
+      },
+      "sourceInitDeclaration": {
+        "STATE_NAME": "EVENT_NPC_NASOD_FACTORY_DYING",
+        "LUA_STATE_START_FUNC": "EVENT_NPC_NASOD_FACTORY_DYING_START_START"
+      }
+    }
+  ],
+  "callbackDeclarations": [
+    {
+      "name": "EVENT_NPC_NASOD_FACTORY_STATE_START",
+      "prototype": 0,
+      "params": 3,
+      "instructionCount": 9,
+      "instructionsSha256": "53abb2ab1ba6872c762983f2902fe77375241208bdc35da4556f4567bd303d19",
+      "stringConstants": [
+        "D3DXVECTOR3",
+        "SetPositionForce"
+      ],
+      "numbers": [],
+      "executed": false,
+      "implementationPending": true
+    },
+    {
+      "name": "EVENT_NPC_NASOD_FACTORY_FRAME_MOVE",
+      "prototype": 1,
+      "params": 3,
+      "instructionCount": 24,
+      "instructionsSha256": "25c09e72f8f2e6ccc4872e17ecb3a61926735950224f41f5cf44b12e41f808e7",
+      "stringConstants": [
+        "STR_ID_31536",
+        "STR_ID_31535",
+        "SetMovieDescriptionData",
+        "AnimEventTimer_LUA"
+      ],
+      "numbers": [
+        1.5
+      ],
+      "executed": false,
+      "implementationPending": true
+    },
+    {
+      "name": "EVENT_NPC_NASOD_FACTORY_DYING_START_START",
+      "prototype": 2,
+      "params": 3,
+      "instructionCount": 9,
+      "instructionsSha256": "9b7f0c6a488a80661f886f8462ef8f21390b6d1685263b833b64315de8cd772e",
+      "stringConstants": [
+        "D3DXVECTOR3",
+        "SetPositionForce"
+      ],
+      "numbers": [],
+      "executed": false,
+      "implementationPending": true
+    }
+  ],
+  "nativePositionCameraRetirementConsumersImplemented": false
+}

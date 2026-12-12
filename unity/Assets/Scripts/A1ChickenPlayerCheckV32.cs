@@ -42,16 +42,13 @@ namespace ElswordPixel {
   DemoScene scene;GameModel game;Enemy target;ChickenAuthoredPartsV31 owner;Report report=new Report();
   string output;bool finished,pairRender,backgroundBefore;double started;int worldFrame=-1;FrameRow previous;RenderTexture observationTarget;
 
-#if UNITY_EDITOR
-  [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)]
-#endif
-  static void Attach(){
+  [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)] static void Attach(){
    var args=Environment.GetCommandLineArgs();int flags=0,outputs=0;string path=null;
    for(int i=0;i<args.Length;i++){if(args[i]==Flag)flags++;if(args[i]==OutFlag){outputs++;if(i+1<args.Length)path=args[++i];}}
    if(flags==0)return;
    try{
     Need(flags==1&&outputs==1&&!string.IsNullOrEmpty(path),"Exactly one explicit check/output pair");Need(!Application.isEditor&&SystemInfo.graphicsDeviceType!=UnityEngine.Rendering.GraphicsDeviceType.Null,"GPU standalone required; batchmode with D3D11 is supported");
-    string full=Path.GetFullPath(path);Need(full.StartsWith(System.Environment.GetFolderPath(System.Environment.SpecialFolder.UserProfile) + @"\.codex\runtime-drafts\",StringComparison.OrdinalIgnoreCase),"Owned C runtime-drafts output required");Need(!Directory.Exists(full)&&!File.Exists(full),"Fresh output required");
+    string full=Path.GetFullPath(path);Need(full.StartsWith(@"ProjectInputs/runtime-drafts\",StringComparison.OrdinalIgnoreCase),"Owned C runtime-drafts output required");Need(!Directory.Exists(full)&&!File.Exists(full),"Fresh output required");
     foreach(string arg in args)Need(arg!="--root-core-reaction-check-v32","Do not combine mutually driving fixtures");
     Directory.CreateDirectory(full);new GameObject("Explicit A1 chicken actual parts check V32").AddComponent<A1ChickenPlayerCheckV32>().output=full;
    }catch(Exception e){Debug.LogException(e);Application.Quit(2);}

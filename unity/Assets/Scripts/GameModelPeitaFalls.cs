@@ -67,7 +67,7 @@ namespace ElswordPixel {
         RoomDefinition objectiveBoundsRoom;
         EncounterDefinition objectiveBoundsEncounter;
         GroundSurface[] objectiveBoundsSurfaces;
-        float objectiveBottom;
+        float objectiveBottom, objectiveBottomWithNpcRoads;
 
         bool IsEncounterObjective(Enemy enemy) {
             if (enemy.countsForClear) return true;
@@ -95,43 +95,63 @@ namespace ElswordPixel {
                 objectiveBoundsRoom = level;
                 objectiveBoundsEncounter = encounter;
                 objectiveBoundsSurfaces = level.surfaces;
-                objectiveBottom = float.PositiveInfinity;
+                objectiveBottom = objectiveBottomWithNpcRoads = float.PositiveInfinity;
                 if (NativeTerrain) {
                     foreach (var s in level.surfaces) {
                         float lo = Math.Max(left, s.x1), hi = Math.Min(right, s.x2);
-                        if (lo <= hi) objectiveBottom = Math.Min(objectiveBottom, Math.Min(s.Y(lo), s.Y(hi)));
+                        if (lo > hi) continue;
+                        float bottom = Math.Min(s.Y(lo), s.Y(hi));
+                        objectiveBottomWithNpcRoads = Math.Min(objectiveBottomWithNpcRoads, bottom);
+                        if (!s.npcOnly) objectiveBottom = Math.Min(objectiveBottom, bottom);
                     }
                 } else {
                     objectiveBottom = Math.Min(GroundAt(level,left), GroundAt(level,right));
                     foreach (var n in level.groundNodes)
                         if (n.x >= left && n.x <= right) objectiveBottom = Math.Min(objectiveBottom,n.y);
+                    objectiveBottomWithNpcRoads = objectiveBottom;
                 }
             }
             bool outside = enemy.x < left - 1 || enemy.x > right + 1;
-            bool below = objectiveBottom != float.PositiveInfinity && enemy.y < objectiveBottom - 60;
+            float allowedBottom = enemy.usesNpcRoad ? objectiveBottomWithNpcRoads : objectiveBottom;
+            bool below = allowedBottom != float.PositiveInfinity && enemy.y < allowedBottom - 60;
             bool bungee = enemy.groundLine >= 0 && level.bungeeLineIds != null &&
                 Array.IndexOf(level.bungeeLineIds,enemy.groundLine) >= 0 && NativeGrounded(enemy);
-            if ((!outside && !below && !bungee) || !IsEncounterObjective(enemy)) return;
+            if (!outside && !below && !bungee) return;
+            // Fixed hazards and summoned actors may run their own update without
+            // integrating a native body. Restore them before that update can
+            // cache a below-map position as their permanent anchor.
+            if (!IsEncounterObjective(enemy) && !(NativeTerrain && below && enemy.y < -120)) return;
             // Richie Mine owns its ordinary NPC pit defeat through its damage path.
-            if (below && !outside && mine2MechanismsV21 != null && level.id.StartsWith("Dungeon_Besma_MINE2_Normal-",StringComparison.Ordinal)) return;
+            if (below && !outside && Mine2OrdinaryPitTarget(enemy) && mine2MechanismsV21 != null &&
+                level.id.StartsWith("Dungeon_Besma_MINE2_Normal-",StringComparison.Ordinal)) return;
 
+            ReturnEnemyToFloor(enemy,left,right);
+        }
+
+        void ReturnEnemyToFloor(Enemy enemy,float left,float right) {
             var spawn = enemy.recoverySpawn;
             float nearPlayer = Clamp(player.x + 42 * player.facing, left + .03f, right - .03f);
             if (!NativeTerrain) {
                 float x = spawn != null && spawn.x >= left && spawn.x <= right ? spawn.x : nearPlayer;
-                ResetFallenFighter(enemy,x,GroundAt(level,x),-1);
+                ResetFallenFighter(enemy,x,GroundAt(CurrentRoom,x),-1);
                 return;
             }
             var origin = spawn == null ? null : Surface(spawn.groundLine);
-            if (origin != null && !origin.hamelDisabled && !origin.npcOnly && !IsFallSurface(origin) &&
+            if (origin != null && !origin.hamelDisabled && (!origin.npcOnly || enemy.usesNpcRoad) && !IsFallSurface(origin) &&
                 spawn.x >= left && spawn.x <= right && spawn.x >= origin.x1 && spawn.x <= origin.x2 &&
                 spawn.y + .1f >= origin.Y(spawn.x)) {
-                PlacePeitaFighter(enemy,origin,spawn.x);
+                var profile = NpcProfile(enemy);
+                // The source nozzle can be mounted above its collision line.
+                // Keep that socket and its emitted steam at the authored height.
+                if (IsBelowTunnelZeroBodySteamV20(profile) || IsAlteraSteamZeroBodyV18(profile))
+                    ResetFallenFighter(enemy,spawn.x,spawn.y,origin.id);
+                else
+                    PlacePeitaFighter(enemy,origin,spawn.x);
                 return;
             }
             GroundSurface best = null;
             float bestDistance = float.PositiveInfinity, bestX = 0;
-            foreach (var s in level.surfaces) {
+            foreach (var s in CurrentRoom.surfaces) {
                 if (s.hamelDisabled || s.npcOnly || IsFallSurface(s)) continue;
                 float lo = Math.Max(left+.03f,s.x1+.03f), hi = Math.Min(right-.03f,s.x2-.03f);
                 if (lo > hi) continue;

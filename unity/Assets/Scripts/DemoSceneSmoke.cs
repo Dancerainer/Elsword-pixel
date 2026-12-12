@@ -5,10 +5,11 @@ namespace ElswordPixel {
             var args=System.Environment.GetCommandLineArgs();
             for(int i=0;i<args.Length;i++){
                 string value=null;var arg=args[i];
-                if(arg=="--dungeon"&&i+1<args.Length)value=args[++i];
+                if(arg=="--dungeon"||arg=="--smoke-dungeon"){if(i+1>=args.Length)throw new System.ArgumentException(arg+" requires a zero-based dungeon index");value=args[++i];}
                 else if(arg.StartsWith("--dungeon=",System.StringComparison.Ordinal))value=arg.Substring(10);
-                if(value==null)continue;
-                if(!int.TryParse(value,out int index)||index<0||index>=catalog.dungeons.Length)continue;
+                else if(arg.StartsWith("--smoke-dungeon=",System.StringComparison.Ordinal))value=arg.Substring(16);
+                if(value==null)continue;int index;
+                if(!int.TryParse(value,out index)||index<0||catalog.dungeons==null||index>=catalog.dungeons.Length)throw new System.ArgumentException("Dungeon index is not present in this build: "+value);
                 selectedDungeon=previewDungeon=index;
                 if(mapDungeons.Count>0)SelectRuntimeDungeonOnMap(index);
                 Debug.Log("STARTUP_DUNGEON index="+index+" id="+catalog.dungeons[index].id+" rooms="+catalog.dungeons[index].count);

@@ -29,10 +29,7 @@ namespace ElswordPixel {
             if(!active||active.scene!=scene||!ReferenceEquals(active.actor,e))return;
             active.selectedFrame=Time.frameCount;active.carrier=r;active.selectedState=state;active.selectedMotion=m;active.selectedClock=clock;active.sourcePose=pose;
         }
-#if UNITY_EDITOR
         [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)]
-#endif
-        
         static void Attach(){
             var args=Environment.GetCommandLineArgs();int f=Array.IndexOf(args,Flag);if(f<0)return;
             try{int o=Array.IndexOf(args,Out);Need(f+1<args.Length&&o>=0&&o+1<args.Length,"Original Plain mode/output");

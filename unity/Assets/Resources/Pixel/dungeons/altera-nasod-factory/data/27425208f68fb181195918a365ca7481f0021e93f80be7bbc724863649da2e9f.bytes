@@ -1,0 +1,760 @@
+{
+  "schema": "factory-v17-future-placeholder-count-policy-v21",
+  "enabled": true,
+  "nativeExecuted": false,
+  "nativeEquivalent": false,
+  "runtimeAdmitted": false,
+  "route": "Dungeon_Altera_Nasod_Factory_Normal",
+  "roomIndex": 1,
+  "roomId": "Dungeon_Altera_Nasod_Factory_Normal-1",
+  "world": "WI_ALTERA_NASOD_FACTORY_STAGE2",
+  "npc": "NUI_NASOD_MAKER",
+  "spawnNpc": "NUI_WALLY_9TH_TYPE2",
+  "sourceCountMethod": "LiveNPCNumType_LUA",
+  "sourceExclusiveMaximum": 5,
+  "sourceFrameMoveAt": 2,
+  "sourceConditionHash": "c790bdf950e4675f63f3b844f20b88b34e214924308b4533281a4b5eea8ad317",
+  "sourceFrameHash": "7038248db52ca5c17d219305d6a05ee31d066c9eb928eff048f55dbf5efdfbcb",
+  "adapter": "exclude-only-unentered-future-inactive-v17-placeholders-factory-room1-v21",
+  "sourceModel": {
+    "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-factory-recycle-v21\\source-r1\\models\\Dungeon_Altera_Nasod_Factory_Normal.json",
+    "sha256": "3c7ecf2fb085ea6cff567ab8fe3853ac951d2ac40acf5f51a8018e7a6ca81890"
+  },
+  "sourceNPC": {
+    "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-mechanics-v16\\npcs\\NUI_NASOD_MAKER.json",
+    "sha256": "0b77ab585acfaa1ca23160a21a6ec2a7fc8635fb9782b094eb4f6c3fc7e91063"
+  },
+  "sourceLua": {
+    "name": "Nasod_Maker.lua",
+    "sha256": "dfce6a668c5ffda211f8f3ef64db046f28a79fd22e01f8943554dee72944eca6",
+    "archive": "D:\\elsword-na-2016\\data\\data037.kom",
+    "ordinal": 1540,
+    "rawPath": "raw/data/data037.kom/Nasod_Maker.lua",
+    "bytes": 6683,
+    "equivalentSources": [
+      {
+        "archive": "data/data037.kom",
+        "ordinal": 1540
+      }
+    ],
+    "offset": 7904953,
+    "compressedSha256": "4d767b5d681103a07930da95e1040c48ce9aa8f7355874d9bfeca47d6174503c",
+    "verifiedTargetSha256": "dfce6a668c5ffda211f8f3ef64db046f28a79fd22e01f8943554dee72944eca6"
+  },
+  "sourceCondition": {
+    "npc": "NUI_NASOD_MAKER",
+    "callback": "CF_NASOD_MAKER_RESPAWN",
+    "source": {
+      "name": "Nasod_Maker.lua",
+      "sha256": "dfce6a668c5ffda211f8f3ef64db046f28a79fd22e01f8943554dee72944eca6",
+      "archive": "D:\\elsword-na-2016\\data\\data037.kom",
+      "ordinal": 1540,
+      "rawPath": "raw/data/data037.kom/Nasod_Maker.lua",
+      "bytes": 6683,
+      "equivalentSources": [
+        {
+          "archive": "data/data037.kom",
+          "ordinal": 1540
+        }
+      ],
+      "offset": 7904953,
+      "compressedSha256": "4d767b5d681103a07930da95e1040c48ce9aa8f7355874d9bfeca47d6174503c",
+      "verifiedTargetSha256": "dfce6a668c5ffda211f8f3ef64db046f28a79fd22e01f8943554dee72944eca6"
+    },
+    "instructionsSha256": "c790bdf950e4675f63f3b844f20b88b34e214924308b4533281a4b5eea8ad317",
+    "instructions": [
+      {
+        "pc": 0,
+        "word": 66572,
+        "hex": "0001040c",
+        "op": "MOV",
+        "a": 4,
+        "b": 0,
+        "c": 1,
+        "d": 1
+      },
+      {
+        "pc": 1,
+        "word": 16778047,
+        "hex": "0100033f",
+        "op": "TGETS",
+        "a": 3,
+        "b": 1,
+        "c": 0,
+        "d": 256,
+        "constant": "LiveNPCNumType_LUA"
+      },
+      {
+        "pc": 2,
+        "word": 66876,
+        "hex": "0001053c",
+        "op": "GGET",
+        "a": 5,
+        "b": 0,
+        "c": 1,
+        "d": 1,
+        "constant": "NPC_UNIT_ID"
+      },
+      {
+        "pc": 3,
+        "word": 84018495,
+        "hex": "0502053f",
+        "op": "TGETS",
+        "a": 5,
+        "b": 5,
+        "c": 2,
+        "d": 1282,
+        "constant": "NUI_WALLY_9TH_TYPE2"
+      },
+      {
+        "pc": 4,
+        "word": 33751852,
+        "hex": "0203032c",
+        "op": "CALL",
+        "a": 3,
+        "b": 2,
+        "c": 3,
+        "d": 515
+      },
+      {
+        "pc": 5,
+        "word": 197437,
+        "hex": "0003033d",
+        "op": "GSET",
+        "a": 3,
+        "b": 0,
+        "c": 3,
+        "d": 3
+      },
+      {
+        "pc": 6,
+        "word": 197436,
+        "hex": "0003033c",
+        "op": "GGET",
+        "a": 3,
+        "b": 0,
+        "c": 3,
+        "d": 3,
+        "constant": "nNPC"
+      },
+      {
+        "pc": 7,
+        "word": 328726,
+        "hex": "00050416",
+        "op": "KSHORT",
+        "a": 4,
+        "b": 0,
+        "c": 5,
+        "d": 5,
+        "constant": 5
+      },
+      {
+        "pc": 8,
+        "word": 262913,
+        "hex": "00040301",
+        "op": "ISGE",
+        "a": 3,
+        "b": 0,
+        "c": 4,
+        "d": 4
+      },
+      {
+        "pc": 9,
+        "word": 2147681108,
+        "hex": "80030354",
+        "op": "JMP",
+        "a": 3,
+        "b": 128,
+        "c": 3,
+        "d": 32771,
+        "targetPc": 13
+      },
+      {
+        "pc": 10,
+        "word": 131864,
+        "hex": "00020318",
+        "op": "KPRI",
+        "a": 3,
+        "b": 0,
+        "c": 2,
+        "d": 2
+      },
+      {
+        "pc": 11,
+        "word": 131912,
+        "hex": "00020348",
+        "op": "unknown-48",
+        "a": 3,
+        "b": 0,
+        "c": 2,
+        "d": 2
+      },
+      {
+        "pc": 12,
+        "word": 2147615572,
+        "hex": "80020354",
+        "op": "JMP",
+        "a": 3,
+        "b": 128,
+        "c": 2,
+        "d": 32770,
+        "targetPc": 15
+      },
+      {
+        "pc": 13,
+        "word": 66328,
+        "hex": "00010318",
+        "op": "KPRI",
+        "a": 3,
+        "b": 0,
+        "c": 1,
+        "d": 1
+      },
+      {
+        "pc": 14,
+        "word": 131912,
+        "hex": "00020348",
+        "op": "unknown-48",
+        "a": 3,
+        "b": 0,
+        "c": 2,
+        "d": 2
+      },
+      {
+        "pc": 15,
+        "word": 131864,
+        "hex": "00020318",
+        "op": "KPRI",
+        "a": 3,
+        "b": 0,
+        "c": 2,
+        "d": 2
+      },
+      {
+        "pc": 16,
+        "word": 131912,
+        "hex": "00020348",
+        "op": "unknown-48",
+        "a": 3,
+        "b": 0,
+        "c": 2,
+        "d": 2
+      }
+    ],
+    "sourceNumbers": [],
+    "sourceStrings": [
+      "nNPC",
+      "NUI_WALLY_9TH_TYPE2",
+      "NPC_UNIT_ID",
+      "LiveNPCNumType_LUA"
+    ],
+    "executed": false
+  },
+  "sourceFrame": {
+    "npc": "NUI_NASOD_MAKER",
+    "callback": "NASOD_MAKER_RESPAWN_FRAME_MOVE",
+    "source": {
+      "name": "Nasod_Maker.lua",
+      "sha256": "dfce6a668c5ffda211f8f3ef64db046f28a79fd22e01f8943554dee72944eca6",
+      "archive": "D:\\elsword-na-2016\\data\\data037.kom",
+      "ordinal": 1540,
+      "rawPath": "raw/data/data037.kom/Nasod_Maker.lua",
+      "bytes": 6683,
+      "equivalentSources": [
+        {
+          "archive": "data/data037.kom",
+          "ordinal": 1540
+        }
+      ],
+      "offset": 7904953,
+      "compressedSha256": "4d767b5d681103a07930da95e1040c48ce9aa8f7355874d9bfeca47d6174503c",
+      "verifiedTargetSha256": "dfce6a668c5ffda211f8f3ef64db046f28a79fd22e01f8943554dee72944eca6"
+    },
+    "instructionsSha256": "7038248db52ca5c17d219305d6a05ee31d066c9eb928eff048f55dbf5efdfbcb",
+    "instructions": [
+      {
+        "pc": 0,
+        "word": 132108,
+        "hex": "0002040c",
+        "op": "MOV",
+        "a": 4,
+        "b": 0,
+        "c": 2,
+        "d": 2
+      },
+      {
+        "pc": 1,
+        "word": 33555263,
+        "hex": "0200033f",
+        "op": "TGETS",
+        "a": 3,
+        "b": 2,
+        "c": 0,
+        "d": 512,
+        "constant": "AnimEventTimer_LUA"
+      },
+      {
+        "pc": 2,
+        "word": 132374,
+        "hex": "00020516",
+        "op": "KSHORT",
+        "a": 5,
+        "b": 0,
+        "c": 2,
+        "d": 2,
+        "constant": 2
+      },
+      {
+        "pc": 3,
+        "word": 33751852,
+        "hex": "0203032c",
+        "op": "CALL",
+        "a": 3,
+        "b": 2,
+        "c": 3,
+        "d": 515
+      },
+      {
+        "pc": 4,
+        "word": 196627,
+        "hex": "00030013",
+        "op": "unknown-13",
+        "a": 0,
+        "b": 0,
+        "c": 3,
+        "d": 3
+      },
+      {
+        "pc": 5,
+        "word": 2148729940,
+        "hex": "80130454",
+        "op": "JMP",
+        "a": 4,
+        "b": 128,
+        "c": 19,
+        "d": 32787,
+        "targetPc": 25
+      },
+      {
+        "pc": 6,
+        "word": 132108,
+        "hex": "0002040c",
+        "op": "MOV",
+        "a": 4,
+        "b": 0,
+        "c": 2,
+        "d": 2
+      },
+      {
+        "pc": 7,
+        "word": 33620799,
+        "hex": "0201033f",
+        "op": "TGETS",
+        "a": 3,
+        "b": 2,
+        "c": 1,
+        "d": 513,
+        "constant": "GetPos"
+      },
+      {
+        "pc": 8,
+        "word": 33686316,
+        "hex": "0202032c",
+        "op": "CALL",
+        "a": 3,
+        "b": 2,
+        "c": 2,
+        "d": 514
+      },
+      {
+        "pc": 9,
+        "word": 131901,
+        "hex": "0002033d",
+        "op": "GSET",
+        "a": 3,
+        "b": 0,
+        "c": 2,
+        "d": 2
+      },
+      {
+        "pc": 10,
+        "word": 66572,
+        "hex": "0001040c",
+        "op": "MOV",
+        "a": 4,
+        "b": 0,
+        "c": 1,
+        "d": 1
+      },
+      {
+        "pc": 11,
+        "word": 16974655,
+        "hex": "0103033f",
+        "op": "TGETS",
+        "a": 3,
+        "b": 1,
+        "c": 3,
+        "d": 259,
+        "constant": "CreateNPCReq_LUA"
+      },
+      {
+        "pc": 12,
+        "word": 263484,
+        "hex": "0004053c",
+        "op": "GGET",
+        "a": 5,
+        "b": 0,
+        "c": 4,
+        "d": 4,
+        "constant": "NPC_UNIT_ID"
+      },
+      {
+        "pc": 13,
+        "word": 84215103,
+        "hex": "0505053f",
+        "op": "TGETS",
+        "a": 5,
+        "b": 5,
+        "c": 5,
+        "d": 1285,
+        "constant": "NUI_WALLY_9TH_TYPE2"
+      },
+      {
+        "pc": 14,
+        "word": 132876,
+        "hex": "0002070c",
+        "op": "MOV",
+        "a": 7,
+        "b": 0,
+        "c": 2,
+        "d": 2
+      },
+      {
+        "pc": 15,
+        "word": 33949247,
+        "hex": "0206063f",
+        "op": "TGETS",
+        "a": 6,
+        "b": 2,
+        "c": 6,
+        "d": 518,
+        "constant": "GetHardLevel"
+      },
+      {
+        "pc": 16,
+        "word": 33687084,
+        "hex": "0202062c",
+        "op": "CALL",
+        "a": 6,
+        "b": 2,
+        "c": 2,
+        "d": 514
+      },
+      {
+        "pc": 17,
+        "word": 460604,
+        "hex": "0007073c",
+        "op": "GGET",
+        "a": 7,
+        "b": 0,
+        "c": 7,
+        "d": 7,
+        "constant": "TRUE"
+      },
+      {
+        "pc": 18,
+        "word": 133180,
+        "hex": "0002083c",
+        "op": "GGET",
+        "a": 8,
+        "b": 0,
+        "c": 2,
+        "d": 2,
+        "constant": "pos"
+      },
+      {
+        "pc": 19,
+        "word": 133644,
+        "hex": "00020a0c",
+        "op": "MOV",
+        "a": 10,
+        "b": 0,
+        "c": 2,
+        "d": 2
+      },
+      {
+        "pc": 20,
+        "word": 34081087,
+        "hex": "0208093f",
+        "op": "TGETS",
+        "a": 9,
+        "b": 2,
+        "c": 8,
+        "d": 520,
+        "constant": "GetIsRight"
+      },
+      {
+        "pc": 21,
+        "word": 33687852,
+        "hex": "0202092c",
+        "op": "CALL",
+        "a": 9,
+        "b": 2,
+        "c": 2,
+        "d": 514
+      },
+      {
+        "pc": 22,
+        "word": 2582,
+        "hex": "00000a16",
+        "op": "KSHORT",
+        "a": 10,
+        "b": 0,
+        "c": 0,
+        "d": 0,
+        "constant": 0
+      },
+      {
+        "pc": 23,
+        "word": 133912,
+        "hex": "00020b18",
+        "op": "KPRI",
+        "a": 11,
+        "b": 0,
+        "c": 2,
+        "d": 2
+      },
+      {
+        "pc": 24,
+        "word": 17367852,
+        "hex": "0109032c",
+        "op": "CALL",
+        "a": 3,
+        "b": 1,
+        "c": 9,
+        "d": 265
+      },
+      {
+        "pc": 25,
+        "word": 65607,
+        "hex": "00010047",
+        "op": "RET0",
+        "a": 0,
+        "b": 0,
+        "c": 1,
+        "d": 1
+      }
+    ],
+    "sourceNumbers": [],
+    "sourceStrings": [
+      "GetIsRight",
+      "TRUE",
+      "GetHardLevel",
+      "NUI_WALLY_9TH_TYPE2",
+      "NPC_UNIT_ID",
+      "CreateNPCReq_LUA",
+      "pos",
+      "GetPos",
+      "AnimEventTimer_LUA"
+    ],
+    "executed": false
+  },
+  "futureOriginalBirths": [
+    {
+      "sourceSpawnIndex": 43,
+      "encounterIndex": 1,
+      "sourceActive": true,
+      "sourceDeclaration": {
+        "NPC_ID": {
+          "$symbol": "NPC_UNIT_ID.NUI_WALLY_9TH_TYPE2",
+          "$unsupported": "native/global value not resolved"
+        },
+        "START_POS": {
+          "1": 43
+        }
+      },
+      "sourceActiveExplicitlyDeclared": false,
+      "x": 2811.4312000000004,
+      "y": 54.0,
+      "groundLine": 7,
+      "hp": 1000,
+      "hpBasis": "unbalanced-placeholder-not-original-stat"
+    },
+    {
+      "sourceSpawnIndex": 76,
+      "encounterIndex": 1,
+      "sourceActive": true,
+      "sourceDeclaration": {
+        "NPC_ID": {
+          "$symbol": "NPC_UNIT_ID.NUI_WALLY_9TH_TYPE2",
+          "$unsupported": "native/global value not resolved"
+        },
+        "START_POS": {
+          "1": 76
+        }
+      },
+      "sourceActiveExplicitlyDeclared": false,
+      "x": 2973.3831999999998,
+      "y": 121.2,
+      "groundLine": 20,
+      "hp": 1000,
+      "hpBasis": "unbalanced-placeholder-not-original-stat"
+    },
+    {
+      "sourceSpawnIndex": 84,
+      "encounterIndex": 1,
+      "sourceActive": true,
+      "sourceDeclaration": {
+        "NPC_ID": {
+          "$symbol": "NPC_UNIT_ID.NUI_WALLY_9TH_TYPE2",
+          "$unsupported": "native/global value not resolved"
+        },
+        "START_POS": {
+          "1": 84
+        }
+      },
+      "sourceActiveExplicitlyDeclared": false,
+      "x": 3630.6832,
+      "y": 121.2,
+      "groundLine": 5,
+      "hp": 1000,
+      "hpBasis": "unbalanced-placeholder-not-original-stat"
+    },
+    {
+      "sourceSpawnIndex": 92,
+      "encounterIndex": 1,
+      "sourceActive": true,
+      "sourceDeclaration": {
+        "NPC_ID": {
+          "$symbol": "NPC_UNIT_ID.NUI_WALLY_9TH_TYPE2",
+          "$unsupported": "native/global value not resolved"
+        },
+        "START_POS": {
+          "1": 92
+        }
+      },
+      "sourceActiveExplicitlyDeclared": false,
+      "x": 3966.6766431987835,
+      "y": 121.2,
+      "groundLine": 21,
+      "hp": 1000,
+      "hpBasis": "unbalanced-placeholder-not-original-stat"
+    },
+    {
+      "sourceSpawnIndex": 95,
+      "encounterIndex": 2,
+      "sourceActive": true,
+      "sourceDeclaration": {
+        "NPC_ID": {
+          "$symbol": "NPC_UNIT_ID.NUI_WALLY_9TH_TYPE2",
+          "$unsupported": "native/global value not resolved"
+        },
+        "START_POS": {
+          "1": 95
+        }
+      },
+      "sourceActiveExplicitlyDeclared": false,
+      "x": 4134.662003037805,
+      "y": 54.0,
+      "groundLine": 0,
+      "hp": 1000,
+      "hpBasis": "unbalanced-placeholder-not-original-stat"
+    },
+    {
+      "sourceSpawnIndex": 110,
+      "encounterIndex": 2,
+      "sourceActive": true,
+      "sourceDeclaration": {
+        "NPC_ID": {
+          "$symbol": "NPC_UNIT_ID.NUI_WALLY_9TH_TYPE2",
+          "$unsupported": "native/global value not resolved"
+        },
+        "START_POS": {
+          "1": 110
+        }
+      },
+      "sourceActiveExplicitlyDeclared": false,
+      "x": 4834.690785481339,
+      "y": 54.0,
+      "groundLine": 2,
+      "hp": 1000,
+      "hpBasis": "unbalanced-placeholder-not-original-stat"
+    }
+  ],
+  "originalNativeLiveQueryMeaningVerified": false,
+  "sourceDungeon": {
+    "name": "Dungeon_Altera_Nasod_Factory_Normal.lua",
+    "sha256": "b8ba98f020ca8a2bb01d06c80e6d0113be4a633b2559fe1297d3253d38d6f27f",
+    "archive": "D:\\elsword-na-2016\\data\\data035.kom",
+    "ordinal": 12,
+    "rawPath": "raw/data/data035.kom/Dungeon_Altera_Nasod_Factory_Normal.lua",
+    "bytes": 6273,
+    "equivalentSources": [
+      {
+        "archive": "data/data035.kom",
+        "ordinal": 12
+      }
+    ],
+    "offset": 109876,
+    "compressedSha256": "9483c6a75aeab3e7647d8b8d78f92309421f796c985c6b969edeb453a7b6f26d",
+    "verifiedTargetSha256": "b8ba98f020ca8a2bb01d06c80e6d0113be4a633b2559fe1297d3253d38d6f27f"
+  },
+  "sourceOwnerInitSystem": {
+    "UNIT_HEIGHT": 150,
+    "UNIT_SCALE": 1,
+    "UNIT_WIDTH": 150,
+    "UNIT_LAYER": {
+      "$symbol": "X2_LAYER.XL_UNIT_0",
+      "$unsupported": "native/global value not resolved"
+    },
+    "RENDER_PARAM": {
+      "$symbol": "RENDER_TYPE.RT_CARTOON",
+      "$unsupported": "native/global value not resolved"
+    }
+  },
+  "sourceOwnerComponents": {
+    "SHADOW_FILE_NAME": "shadow.dds",
+    "MAX_HP": 4000,
+    "MP_CHANGE_RATE": 0,
+    "MP_CHARGE_RATE": 0,
+    "SMALL_HP_BAR_RED": "Small_HP_bar_Red.TGA",
+    "MAX_HYPER_MODE_TIME": 30,
+    "SMALL_HP_BAR_BLUE": "Small_HP_bar_Blue.TGA",
+    "EXCLAMATION_MARK_SEQ": "",
+    "HEAD_BONE_NAME": "Bone02",
+    "HYPER_MODE_COUNT": 0,
+    "QUESTION_MARK_SEQ": "",
+    "SHADOW_SIZE": 0,
+    "SMALL_HP_BAR_YELLOW": "Small_HP_bar_Yellow.TGA",
+    "USE_SLASH_TRACE": {
+      "$symbol": "FALSE",
+      "$unsupported": "native/global value not resolved"
+    },
+    "HITTED_TYPE": {
+      "$symbol": "HITTED_TYPE.HTD_METAL",
+      "$unsupported": "native/global value not resolved"
+    },
+    "DAMAGE_DOWN": {
+      "$symbol": "FALSE",
+      "$unsupported": "native/global value not resolved"
+    }
+  },
+  "sourceOwnerInitAI": {
+    "TARGET": {
+      "TARGET_NEAR_RANGE": 0,
+      "TARGET_LOST_RANGE": 0,
+      "TARGET_SUCCESS_RATE": 0,
+      "PRESERVE_LAST_TARGET_RATE": 0,
+      "TARGET_INTERVAL": 99999,
+      "TARGET_RANGE": 0,
+      "ATTACK_TARGET_RATE": 0,
+      "TARGET_PRIORITY": {
+        "$symbol": "TARGET_PRIORITY.TP_LOW_HP_FIRST",
+        "$unsupported": "native/global value not resolved"
+      }
+    }
+  },
+  "sourceActiveInterpretation": "All six original future NPC_GROUP rows omit ACTIVE. Existing v17 export projects sourceActive=true by its default policy; that field is not an explicit Lua TRUE or native query measurement.",
+  "scope": "Explicit authored2Dsource-model composition. Source call is typed LiveNPCNumType_LUA(type),not total/currentactive getter. Six original future rows omit ACTIVE; v17 default sourceActive=true is retained as exporter interpretation. The v17 host precreates all room actors and deactivates future encounters; only those future inactive placeholders are excluded here. Current/past inactive actors remain counted; already-issued same-room requests remain counted. No original NPC/callback/geometry/position/key/balance changed.",
+  "finalAdmissionHold": "Current source Wally1000 is explicitly unbalanced-placeholder-not-original-stat. This policy is not final balance, art, full Factory mechanics, native ABI parity or route admission."
+}

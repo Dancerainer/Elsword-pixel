@@ -83,7 +83,7 @@ namespace ElswordPixel {
   List<CoreArenaActorObservationV21> CoreArenaCollectV21(bool projected){
    if(coreArenaSourceRulesV21==null)coreArenaSourceRulesV21=CoreEntryJsonV21<CoreHardMechanismDocumentV21>(coreEntryScopeV21.mechanisms);if(coreArenaSourceClosureV40==null)coreArenaSourceClosureV40=CoreEntryJsonV21<CoreHardClosureDocumentV21>(coreEntryScopeV21.closure);var population=ValidateCoreArenaPopulationV40(game,coreArenaSourceRulesV21,coreArenaSourceClosureV40);int expectedWhole=0;foreach(var member in population)if(member.collectWhole&&!CoreArenaHiddenMovieV53(member.actor))expectedWhole++;
    var rows=new List<CoreArenaActorObservationV21>();
-   CoreArenaAddBoundsV21(rows,"LK",catalog.hero.id,"",false,1,CoreArenaDenseBoundsV21(heroView),heroView.transform.position,heroView.transform.localScale,RenderPlayerPosition.x,RenderPlayerPosition.y,0,1,projected);
+   CoreArenaAddBoundsV21(rows,game.ProfessionId.ToUpperInvariant(),ActiveHeroArt.id,"",false,1,CoreArenaDenseBoundsV21(heroView),heroView.transform.position,heroView.transform.localScale,RenderPlayerPosition.x,RenderPlayerPosition.y,0,1,projected);
    rows[0].fullRectLogicalMin=heroView.bounds.min;rows[0].fullRectLogicalMax=heroView.bounds.max;
    rows[0].visible=true;rows[0].includedInFit=true;rows[0].fitPolicy="Always preserve actual LK body, original logical standing height67";
    for(int i=0;i<game.enemies.Count;i++){var e=game.enemies[i];var member=population[i];if(!member.collectWhole||CoreArenaHiddenMovieV53(e))continue;
@@ -181,7 +181,7 @@ namespace ElswordPixel {
    PreviewRequire(CoreArenaScopeV21(),"Core arena observation outside exact scope");
    var population=ValidateCoreArenaPopulationV40(game,coreArenaSourceRulesV21,coreArenaSourceClosureV40);var projected=new HashSet<Transform>();foreach(var p in projectionRestore)if(p.transform)projected.Add(p.transform);
    var actors=new List<CoreArenaActorObservationV21>();var hero=CoreArenaDenseBoundsV21(heroView);
-   actors.Add(new CoreArenaActorObservationV21{identity="LK",kind=catalog.hero.id,visible=heroView.gameObject.activeInHierarchy&&heroView.enabled,participatedInProjection=projected.Contains(heroView.transform),projectedMin=hero.min,projectedMax=hero.max,fullRectProjectedMin=heroView.bounds.min,fullRectProjectedMax=heroView.bounds.max,rendererScale=heroView.transform.localScale,visualScale=1,sourceParts=1});
+   actors.Add(new CoreArenaActorObservationV21{identity=game.ProfessionId.ToUpperInvariant(),kind=ActiveHeroArt.id,visible=heroView.gameObject.activeInHierarchy&&heroView.enabled,participatedInProjection=projected.Contains(heroView.transform),projectedMin=hero.min,projectedMax=hero.max,fullRectProjectedMin=heroView.bounds.min,fullRectProjectedMax=heroView.bounds.max,rendererScale=heroView.transform.localScale,visualScale=1,sourceParts=1});
    int hiddenMovies=0;
    for(int i=0;i<game.enemies.Count;i++){var e=game.enemies[i];var member=population[i];if(!member.collectWhole)continue;if(CoreArenaHiddenMovieV53(e)){hiddenMovies++;continue;}
     var sprite=enemyViews[i];bool pixel=monsterPixelSelectionsV53.TryGetValue(e,out var selected);

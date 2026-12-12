@@ -1,0 +1,3129 @@
+{
+  "schema": "altera-airship-verified-pcm-sound-map-v19",
+  "runtimeAdmitted": false,
+  "sourceSounds": {
+    "path": "D:\\elsword_pixel\\tools\\runtime-drafts\\altera-raven-v18\\missile-rain-r1\\sounds-candidate.json",
+    "sha256": "91a96daa54341d705de0e153df478c7ac7d27ffccaeeaf52a0aa494d40832ad4"
+  },
+  "rows": [
+    {
+      "id": "npc-airship_swordman_slash1",
+      "sourceNames": [
+        "AirShip_SwordMan_Slash1.ogg"
+      ],
+      "source": {
+        "path": "D:\\elsword_2016\\asset_work\\raw\\data\\data074.kom\\Airship_SwordMan_Slash1.ogg",
+        "sha256": "19f4b8e90481456ce8365a0b8c7d3c9dc3562c22d264671f91b72f01f7c470e0"
+      },
+      "original": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\original\\npc-airship_swordman_slash1.ogg",
+        "sha256": "19f4b8e90481456ce8365a0b8c7d3c9dc3562c22d264671f91b72f01f7c470e0"
+      },
+      "pcm": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\pcm\\npc-airship_swordman_slash1.wav",
+        "sha256": "d296a4d70f73ec8f4e99057cdc185064bbdefd7278b9d10322a268112cbba81d"
+      },
+      "sourcePcmFrames": 8725,
+      "channels": 1,
+      "sampleRate": 22050,
+      "durationSeconds": 0.3956916099773243,
+      "peakPcm16": 29385,
+      "firstAudiblePcm16Threshold16Seconds": 0.0,
+      "lastAudiblePcm16Threshold16Seconds": 0.39564625850340135,
+      "decodedPcm16Sha256": "2ef609c28b1a81b72edc8bbb8089d5377432af99026c2036e53bbfd0f8d524a1",
+      "pcmRoundtripIdentical": true,
+      "resampled": false,
+      "normalized": false,
+      "trimmed": false,
+      "decoded": true,
+      "audibleUnityPlaybackVerified": false
+    },
+    {
+      "id": "npc-airship_swordman_stabdown",
+      "sourceNames": [
+        "AirShip_SwordMan_StabDown.ogg"
+      ],
+      "source": {
+        "path": "D:\\elsword_2016\\asset_work\\raw\\data\\data074.kom\\Airship_SwordMan_StabDown.ogg",
+        "sha256": "1ceafe05cd05247b25829c7464335a7b0c8025a0d8dc01f3a568b0ae70155019"
+      },
+      "original": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\original\\npc-airship_swordman_stabdown.ogg",
+        "sha256": "1ceafe05cd05247b25829c7464335a7b0c8025a0d8dc01f3a568b0ae70155019"
+      },
+      "pcm": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\pcm\\npc-airship_swordman_stabdown.wav",
+        "sha256": "8476e866303af279aeb744ecb9ab128708827342d2a9c2a8f8d9e92b51bed768"
+      },
+      "sourcePcmFrames": 7397,
+      "channels": 1,
+      "sampleRate": 22050,
+      "durationSeconds": 0.33546485260770975,
+      "peakPcm16": 19799,
+      "firstAudiblePcm16Threshold16Seconds": 4.5351473922902495e-05,
+      "lastAudiblePcm16Threshold16Seconds": 0.32875283446712017,
+      "decodedPcm16Sha256": "ed512a3c1b7ad687d823c373455bfab965e7ed527f62a089daae57dbff5b9516",
+      "pcmRoundtripIdentical": true,
+      "resampled": false,
+      "normalized": false,
+      "trimmed": false,
+      "decoded": true,
+      "audibleUnityPlaybackVerified": false
+    },
+    {
+      "id": "npc-airship_swordman_stabup",
+      "sourceNames": [
+        "AirShip_SwordMan_StabUp.ogg"
+      ],
+      "source": {
+        "path": "D:\\elsword_2016\\asset_work\\raw\\data\\data074.kom\\Airship_SwordMan_StabUp.ogg",
+        "sha256": "e109b57f64f0cc94d2d89bd99a5244e8913df81c3ab75f4428ea04d02d220c4f"
+      },
+      "original": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\original\\npc-airship_swordman_stabup.ogg",
+        "sha256": "e109b57f64f0cc94d2d89bd99a5244e8913df81c3ab75f4428ea04d02d220c4f"
+      },
+      "pcm": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\pcm\\npc-airship_swordman_stabup.wav",
+        "sha256": "eb80a6a6389ebf831aa56ab2a77c4bb630152939b29ee7c187b934f084650afa"
+      },
+      "sourcePcmFrames": 10336,
+      "channels": 1,
+      "sampleRate": 22050,
+      "durationSeconds": 0.4687528344671202,
+      "peakPcm16": 19355,
+      "firstAudiblePcm16Threshold16Seconds": 0.0,
+      "lastAudiblePcm16Threshold16Seconds": 0.46870748299319726,
+      "decodedPcm16Sha256": "dafd0e57078f464d4cdd331c9e7a176077dc90cac2874012b2a12641bed03d82",
+      "pcmRoundtripIdentical": true,
+      "resampled": false,
+      "normalized": false,
+      "trimmed": false,
+      "decoded": true,
+      "audibleUnityPlaybackVerified": false
+    },
+    {
+      "id": "npc-airship_gunner_gunshot",
+      "sourceNames": [
+        "Airship_Gunner_GunShot.ogg"
+      ],
+      "source": {
+        "path": "D:\\elsword_2016\\asset_work\\raw\\data\\data074.kom\\Airship_Gunner_GunShot.ogg",
+        "sha256": "97ad4a23e0ef838ade3ecdab5738ba3eff2bb90d9296a3dbef79536404474666"
+      },
+      "original": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\original\\npc-airship_gunner_gunshot.ogg",
+        "sha256": "97ad4a23e0ef838ade3ecdab5738ba3eff2bb90d9296a3dbef79536404474666"
+      },
+      "pcm": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\pcm\\npc-airship_gunner_gunshot.wav",
+        "sha256": "2228197f325934c149ce15e7ebdf58fe10a56f1924b566d6c36f72916ed20403"
+      },
+      "sourcePcmFrames": 23413,
+      "channels": 1,
+      "sampleRate": 22050,
+      "durationSeconds": 1.061814058956916,
+      "peakPcm16": 32653,
+      "firstAudiblePcm16Threshold16Seconds": 0.0,
+      "lastAudiblePcm16Threshold16Seconds": 1.02,
+      "decodedPcm16Sha256": "7c136608e8e45de4194fff663b891fff8402b0614f7b92ad5d198be8bfd7928c",
+      "pcmRoundtripIdentical": true,
+      "resampled": false,
+      "normalized": false,
+      "trimmed": false,
+      "decoded": true,
+      "audibleUnityPlaybackVerified": false
+    },
+    {
+      "id": "npc-airship_gunner_rollingstandup",
+      "sourceNames": [
+        "Airship_Gunner_RollingStandUp.ogg"
+      ],
+      "source": {
+        "path": "D:\\elsword_2016\\asset_work\\raw\\data\\data074.kom\\Airship_Gunner_RollingStandUp.ogg",
+        "sha256": "8f2545024d6a94f3be2eab987fbcc748814d0b2133eb6e99e5c732b21b0c2876"
+      },
+      "original": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\original\\npc-airship_gunner_rollingstandup.ogg",
+        "sha256": "8f2545024d6a94f3be2eab987fbcc748814d0b2133eb6e99e5c732b21b0c2876"
+      },
+      "pcm": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\pcm\\npc-airship_gunner_rollingstandup.wav",
+        "sha256": "c7ea200ae540f4cc8e8c2c680666dd9f3ea08e9937796386862bfa2809b68f54"
+      },
+      "sourcePcmFrames": 11883,
+      "channels": 1,
+      "sampleRate": 22050,
+      "durationSeconds": 0.5389115646258503,
+      "peakPcm16": 27887,
+      "firstAudiblePcm16Threshold16Seconds": 4.5351473922902495e-05,
+      "lastAudiblePcm16Threshold16Seconds": 0.5388662131519274,
+      "decodedPcm16Sha256": "9317694a047e6d5c936a6525a5776b825536717ca1b5bbbcf08797e687e633e8",
+      "pcmRoundtripIdentical": true,
+      "resampled": false,
+      "normalized": false,
+      "trimmed": false,
+      "decoded": true,
+      "audibleUnityPlaybackVerified": false
+    },
+    {
+      "id": "npc-airship_high_kick",
+      "sourceNames": [
+        "Airship_High_Kick.ogg"
+      ],
+      "source": {
+        "path": "D:\\elsword_2016\\asset_work\\raw\\data\\data074.kom\\Airship_High_Kick.ogg",
+        "sha256": "9c9a915caab9e7e3ed6026245cf7c5738bd2d95ccb36d2a477a47c5766f3a806"
+      },
+      "original": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\original\\npc-airship_high_kick.ogg",
+        "sha256": "9c9a915caab9e7e3ed6026245cf7c5738bd2d95ccb36d2a477a47c5766f3a806"
+      },
+      "pcm": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\pcm\\npc-airship_high_kick.wav",
+        "sha256": "b587ed64bbe21244aed2f256546f60a83c5bbed4fe653f9d9c315c0569c69e08"
+      },
+      "sourcePcmFrames": 7829,
+      "channels": 1,
+      "sampleRate": 22050,
+      "durationSeconds": 0.35505668934240364,
+      "peakPcm16": 32633,
+      "firstAudiblePcm16Threshold16Seconds": 0.0,
+      "lastAudiblePcm16Threshold16Seconds": 0.2993650793650794,
+      "decodedPcm16Sha256": "c56127bc5b4b2ae6e5683d6a72c390eee6d236ac0abeac60ddff7329b16ca3bb",
+      "pcmRoundtripIdentical": true,
+      "resampled": false,
+      "normalized": false,
+      "trimmed": false,
+      "decoded": true,
+      "audibleUnityPlaybackVerified": false
+    },
+    {
+      "id": "npc-airship_high_slash1",
+      "sourceNames": [
+        "Airship_High_Slash1.ogg"
+      ],
+      "source": {
+        "path": "D:\\elsword_2016\\asset_work\\raw\\data\\data074.kom\\Airship_High_Slash1.ogg",
+        "sha256": "2cb7e50d41f87e4718377a832ff5ffdb35032b2b407758d319c42b27821a7411"
+      },
+      "original": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\original\\npc-airship_high_slash1.ogg",
+        "sha256": "2cb7e50d41f87e4718377a832ff5ffdb35032b2b407758d319c42b27821a7411"
+      },
+      "pcm": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\pcm\\npc-airship_high_slash1.wav",
+        "sha256": "69a6554a590f7a6cffa58c0f554d2d3e53246e45694dc433f3d4c42827c39809"
+      },
+      "sourcePcmFrames": 10227,
+      "channels": 1,
+      "sampleRate": 22050,
+      "durationSeconds": 0.4638095238095238,
+      "peakPcm16": 32767,
+      "firstAudiblePcm16Threshold16Seconds": 0.0,
+      "lastAudiblePcm16Threshold16Seconds": 0.4637641723356009,
+      "decodedPcm16Sha256": "ea2b44e0b810704f50c07dd068ed98eb355fbe37d96c9caf41e8d82cec6589e0",
+      "pcmRoundtripIdentical": true,
+      "resampled": false,
+      "normalized": false,
+      "trimmed": false,
+      "decoded": true,
+      "audibleUnityPlaybackVerified": false
+    },
+    {
+      "id": "npc-airship_high_waitzero1",
+      "sourceNames": [
+        "Airship_High_WaitZero1.ogg"
+      ],
+      "source": {
+        "path": "D:\\elsword_2016\\asset_work\\raw\\data\\data074.kom\\Airship_High_WaitZero1.ogg",
+        "sha256": "37df23dd2a398582c63a0668800ad8d610016d4a86c8e2ba927296f2f32ac5cb"
+      },
+      "original": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\original\\npc-airship_high_waitzero1.ogg",
+        "sha256": "37df23dd2a398582c63a0668800ad8d610016d4a86c8e2ba927296f2f32ac5cb"
+      },
+      "pcm": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\pcm\\npc-airship_high_waitzero1.wav",
+        "sha256": "8a931d196e3e85497ce5ce70c5aa715dc8688e5c50b52512b25db973247bdbab"
+      },
+      "sourcePcmFrames": 6493,
+      "channels": 1,
+      "sampleRate": 22050,
+      "durationSeconds": 0.2944671201814059,
+      "peakPcm16": 31362,
+      "firstAudiblePcm16Threshold16Seconds": 0.0,
+      "lastAudiblePcm16Threshold16Seconds": 0.2779591836734694,
+      "decodedPcm16Sha256": "c1016bc035dc7ebd0905a6c9cb8fc3c9f237fa9ffd295a4309edb54dbac0b176",
+      "pcmRoundtripIdentical": true,
+      "resampled": false,
+      "normalized": false,
+      "trimmed": false,
+      "decoded": true,
+      "audibleUnityPlaybackVerified": false
+    },
+    {
+      "id": "npc-airship_high_waitzero2",
+      "sourceNames": [
+        "Airship_High_WaitZero2.ogg"
+      ],
+      "source": {
+        "path": "D:\\elsword_2016\\asset_work\\raw\\data\\data074.kom\\Airship_High_WaitZero2.ogg",
+        "sha256": "3006f578c5967df5bf512b7ddaa091143bf7db8445f4332853197594da57de07"
+      },
+      "original": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\original\\npc-airship_high_waitzero2.ogg",
+        "sha256": "3006f578c5967df5bf512b7ddaa091143bf7db8445f4332853197594da57de07"
+      },
+      "pcm": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\pcm\\npc-airship_high_waitzero2.wav",
+        "sha256": "034e310c13cf146ba2edef9198e1fb2a6ca114a2dfd41d67704651926301245c"
+      },
+      "sourcePcmFrames": 11605,
+      "channels": 1,
+      "sampleRate": 22050,
+      "durationSeconds": 0.5263038548752834,
+      "peakPcm16": 24031,
+      "firstAudiblePcm16Threshold16Seconds": 0.0,
+      "lastAudiblePcm16Threshold16Seconds": 0.5262585034013605,
+      "decodedPcm16Sha256": "e9325e6831fbf0be8fb24130d0f9b779acebeb04b79275866175d5d2b27a3236",
+      "pcmRoundtripIdentical": true,
+      "resampled": false,
+      "normalized": false,
+      "trimmed": false,
+      "decoded": true,
+      "audibleUnityPlaybackVerified": false
+    },
+    {
+      "id": "npc-airship_repairman_attack1",
+      "sourceNames": [
+        "Airship_RepairMan_Attack1.ogg"
+      ],
+      "source": {
+        "path": "D:\\elsword_2016\\asset_work\\raw\\data\\data074.kom\\Airship_RepairMan_Attack1.ogg",
+        "sha256": "90ce4cda7632796121cf991d7d0c4c040e889a64b0dbce975c8c61ed040b142f"
+      },
+      "original": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\original\\npc-airship_repairman_attack1.ogg",
+        "sha256": "90ce4cda7632796121cf991d7d0c4c040e889a64b0dbce975c8c61ed040b142f"
+      },
+      "pcm": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\pcm\\npc-airship_repairman_attack1.wav",
+        "sha256": "67386e361f2e6bba8517f77111dfdd294d4cdb3aece54b4126071e4dd71e97aa"
+      },
+      "sourcePcmFrames": 8037,
+      "channels": 1,
+      "sampleRate": 22050,
+      "durationSeconds": 0.36448979591836733,
+      "peakPcm16": 32743,
+      "firstAudiblePcm16Threshold16Seconds": 0.0,
+      "lastAudiblePcm16Threshold16Seconds": 0.36444444444444446,
+      "decodedPcm16Sha256": "4d3846c29d8c0d14064e988034f21b5c723131dc35ad65645730a0ce7249ee46",
+      "pcmRoundtripIdentical": true,
+      "resampled": false,
+      "normalized": false,
+      "trimmed": false,
+      "decoded": true,
+      "audibleUnityPlaybackVerified": false
+    },
+    {
+      "id": "npc-airship_repairman_attack2",
+      "sourceNames": [
+        "Airship_RepairMan_Attack2.ogg"
+      ],
+      "source": {
+        "path": "D:\\elsword_2016\\asset_work\\raw\\data\\data074.kom\\Airship_RepairMan_Attack2.ogg",
+        "sha256": "3a77021933a444e94095f740649ba5a2c38955db25923ceb66da41bc56e7d04c"
+      },
+      "original": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\original\\npc-airship_repairman_attack2.ogg",
+        "sha256": "3a77021933a444e94095f740649ba5a2c38955db25923ceb66da41bc56e7d04c"
+      },
+      "pcm": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\pcm\\npc-airship_repairman_attack2.wav",
+        "sha256": "402753b12f14616b62f2a9e51df9fc76246b9306d38a0fa78c672fca669c5490"
+      },
+      "sourcePcmFrames": 4509,
+      "channels": 1,
+      "sampleRate": 22050,
+      "durationSeconds": 0.20448979591836736,
+      "peakPcm16": 32737,
+      "firstAudiblePcm16Threshold16Seconds": 0.0,
+      "lastAudiblePcm16Threshold16Seconds": 0.20444444444444446,
+      "decodedPcm16Sha256": "ec526bceb76fd79b1773d51bd1bbf0b65bfa77c0c104ecb2766b60c5c5302c73",
+      "pcmRoundtripIdentical": true,
+      "resampled": false,
+      "normalized": false,
+      "trimmed": false,
+      "decoded": true,
+      "audibleUnityPlaybackVerified": false
+    },
+    {
+      "id": "npc-airship_repairman_repair",
+      "sourceNames": [
+        "Airship_RepairMan_Repair.ogg"
+      ],
+      "source": {
+        "path": "D:\\elsword_2016\\asset_work\\raw\\data\\data074.kom\\Airship_RepairMan_Repair.ogg",
+        "sha256": "1b1a512d99f589dc67c9c07809a2ed825b30b04b7e57ba1102c0c90b2246bc85"
+      },
+      "original": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\original\\npc-airship_repairman_repair.ogg",
+        "sha256": "1b1a512d99f589dc67c9c07809a2ed825b30b04b7e57ba1102c0c90b2246bc85"
+      },
+      "pcm": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\pcm\\npc-airship_repairman_repair.wav",
+        "sha256": "aafb9e8288efbdac05a0803ea527ff552b385f53b92a040dec57284f5255fdf2"
+      },
+      "sourcePcmFrames": 15906,
+      "channels": 1,
+      "sampleRate": 22050,
+      "durationSeconds": 0.721360544217687,
+      "peakPcm16": 31706,
+      "firstAudiblePcm16Threshold16Seconds": 0.0,
+      "lastAudiblePcm16Threshold16Seconds": 0.7213151927437642,
+      "decodedPcm16Sha256": "a941054eb747d5a5b92b53b0eff8873432dd3d45ed4071e38cc642952774af74",
+      "pcmRoundtripIdentical": true,
+      "resampled": false,
+      "normalized": false,
+      "trimmed": false,
+      "decoded": true,
+      "audibleUnityPlaybackVerified": false
+    },
+    {
+      "id": "npc-alteracutscene_armourrattle",
+      "sourceNames": [
+        "AlteraCutScene_ArmourRattle.ogg"
+      ],
+      "source": {
+        "path": "D:\\elsword_2016\\asset_work\\raw\\data\\data071.kom\\AlteraCutScene_ArmourRattle.ogg",
+        "sha256": "6a4b752242b1901240d568edd725c02f1a7c8988bcba631469bcb84d12f7ca63"
+      },
+      "original": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\original\\npc-alteracutscene_armourrattle.ogg",
+        "sha256": "6a4b752242b1901240d568edd725c02f1a7c8988bcba631469bcb84d12f7ca63"
+      },
+      "pcm": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\pcm\\npc-alteracutscene_armourrattle.wav",
+        "sha256": "1bfe68309aa85bfa658b23494b6e153da39a10872cbffdeb585bfb1a6c1340d2"
+      },
+      "sourcePcmFrames": 49152,
+      "channels": 2,
+      "sampleRate": 44100,
+      "durationSeconds": 1.1145578231292517,
+      "peakPcm16": 26165,
+      "firstAudiblePcm16Threshold16Seconds": 0.00022675736961451248,
+      "lastAudiblePcm16Threshold16Seconds": 1.1143083900226758,
+      "decodedPcm16Sha256": "7ace94a4a3417ccae25888cdead5d166a32a6f021b9484637ff59fd9c0366209",
+      "pcmRoundtripIdentical": true,
+      "resampled": false,
+      "normalized": false,
+      "trimmed": false,
+      "decoded": true,
+      "audibleUnityPlaybackVerified": false
+    },
+    {
+      "id": "npc-alteracutscene_bigjump",
+      "sourceNames": [
+        "AlteraCutScene_BigJump.ogg"
+      ],
+      "source": {
+        "path": "D:\\elsword_2016\\asset_work\\raw\\data\\data071.kom\\AlteraCutScene_BigJump.ogg",
+        "sha256": "571b574413995d9fc8a1c254e3e31bdf3f6fad478cc64d9e23486741a10b4b3a"
+      },
+      "original": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\original\\npc-alteracutscene_bigjump.ogg",
+        "sha256": "571b574413995d9fc8a1c254e3e31bdf3f6fad478cc64d9e23486741a10b4b3a"
+      },
+      "pcm": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\pcm\\npc-alteracutscene_bigjump.wav",
+        "sha256": "c8dabaed44390a46bb6483cd1ef1bf76bcd0f5b1af21360e21a811c6a4856089"
+      },
+      "sourcePcmFrames": 90202,
+      "channels": 2,
+      "sampleRate": 44100,
+      "durationSeconds": 2.0453968253968253,
+      "peakPcm16": 32766,
+      "firstAudiblePcm16Threshold16Seconds": 0.0007029478458049886,
+      "lastAudiblePcm16Threshold16Seconds": 2.031859410430839,
+      "decodedPcm16Sha256": "2e5cc5c12349a4a8765f1640de996ad3733e5a86b8e6a23ea182c18f7dc8ae2b",
+      "pcmRoundtripIdentical": true,
+      "resampled": false,
+      "normalized": false,
+      "trimmed": false,
+      "decoded": true,
+      "audibleUnityPlaybackVerified": false
+    },
+    {
+      "id": "npc-alteracutscene_grab",
+      "sourceNames": [
+        "AlteraCutScene_Grab.ogg"
+      ],
+      "source": {
+        "path": "D:\\elsword_2016\\asset_work\\raw\\data\\data071.kom\\AlteraCutScene_Grab.ogg",
+        "sha256": "c3c7fff246108be7e824192613679f6f9eecf910c55531e8d42806dda3e93b06"
+      },
+      "original": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\original\\npc-alteracutscene_grab.ogg",
+        "sha256": "c3c7fff246108be7e824192613679f6f9eecf910c55531e8d42806dda3e93b06"
+      },
+      "pcm": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\pcm\\npc-alteracutscene_grab.wav",
+        "sha256": "076202b0623bf6faae1aeb7d3dd5b912b8979636af85d96cb47e40600b90f595"
+      },
+      "sourcePcmFrames": 77651,
+      "channels": 2,
+      "sampleRate": 44100,
+      "durationSeconds": 1.7607936507936508,
+      "peakPcm16": 32693,
+      "firstAudiblePcm16Threshold16Seconds": 0.0,
+      "lastAudiblePcm16Threshold16Seconds": 1.7207482993197278,
+      "decodedPcm16Sha256": "f43d50525318a4e620a56afbdc34a05b5949424bb09035df9c2d10593090fa03",
+      "pcmRoundtripIdentical": true,
+      "resampled": false,
+      "normalized": false,
+      "trimmed": false,
+      "decoded": true,
+      "audibleUnityPlaybackVerified": false
+    },
+    {
+      "id": "npc-alteracutscene_jumpland",
+      "sourceNames": [
+        "AlteraCutScene_JumpLand.ogg"
+      ],
+      "source": {
+        "path": "D:\\elsword_2016\\asset_work\\raw\\data\\data071.kom\\AlteraCutScene_JumpLand.ogg",
+        "sha256": "4297ed9ad1b5e2aa2cc9df3792d5bc7fe9cdb66a582e57a343bacc1ccbb20fb4"
+      },
+      "original": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\original\\npc-alteracutscene_jumpland.ogg",
+        "sha256": "4297ed9ad1b5e2aa2cc9df3792d5bc7fe9cdb66a582e57a343bacc1ccbb20fb4"
+      },
+      "pcm": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\pcm\\npc-alteracutscene_jumpland.wav",
+        "sha256": "17e054f5ee974a0c1b7c43197692c6b75f74923c5e4c198d14796d7b1748f76a"
+      },
+      "sourcePcmFrames": 274733,
+      "channels": 2,
+      "sampleRate": 44100,
+      "durationSeconds": 6.229773242630386,
+      "peakPcm16": 32765,
+      "firstAudiblePcm16Threshold16Seconds": 0.0,
+      "lastAudiblePcm16Threshold16Seconds": 5.666530612244898,
+      "decodedPcm16Sha256": "55a794a3ce9890bfb60dd949a0a6e75e2efa2dde777a6d9613803c37560a3b23",
+      "pcmRoundtripIdentical": true,
+      "resampled": false,
+      "normalized": false,
+      "trimmed": false,
+      "decoded": true,
+      "audibleUnityPlaybackVerified": false
+    },
+    {
+      "id": "npc-alteracutscene_whoosh",
+      "sourceNames": [
+        "AlteraCutScene_Whoosh.ogg"
+      ],
+      "source": {
+        "path": "D:\\elsword_2016\\asset_work\\raw\\data\\data071.kom\\AlteraCutScene_Whoosh.ogg",
+        "sha256": "fae0de26eaaf23c581a6e0b965a0df4ea062e2826452f74c2dfe46e205302a0e"
+      },
+      "original": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\original\\npc-alteracutscene_whoosh.ogg",
+        "sha256": "fae0de26eaaf23c581a6e0b965a0df4ea062e2826452f74c2dfe46e205302a0e"
+      },
+      "pcm": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\pcm\\npc-alteracutscene_whoosh.wav",
+        "sha256": "14203c3cf3864688f96c4b7085fe7cbb52b0ff760138810680e6f6385791bdf7"
+      },
+      "sourcePcmFrames": 297546,
+      "channels": 2,
+      "sampleRate": 44100,
+      "durationSeconds": 6.7470748299319725,
+      "peakPcm16": 32766,
+      "firstAudiblePcm16Threshold16Seconds": 0.0014965986394557824,
+      "lastAudiblePcm16Threshold16Seconds": 6.636598639455782,
+      "decodedPcm16Sha256": "84efad2be5646dda541f15f78914e9a5813fdacfb56915f1efd5497a33cceea0",
+      "pcmRoundtripIdentical": true,
+      "resampled": false,
+      "normalized": false,
+      "trimmed": false,
+      "decoded": true,
+      "audibleUnityPlaybackVerified": false
+    },
+    {
+      "id": "npc-broken_metal",
+      "sourceNames": [
+        "Broken_Metal.ogg"
+      ],
+      "source": {
+        "path": "D:\\elsword_2016\\asset_work\\raw\\data\\data070.kom\\Broken_Metal.ogg",
+        "sha256": "c58a66adb47f53fe43b6f66b76e0d47d23f0398da9629cb5d60ac2529a0a20c1"
+      },
+      "original": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\original\\npc-broken_metal.ogg",
+        "sha256": "c58a66adb47f53fe43b6f66b76e0d47d23f0398da9629cb5d60ac2529a0a20c1"
+      },
+      "pcm": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\pcm\\npc-broken_metal.wav",
+        "sha256": "4fb88c5659bf78e75ad1d45f6d1d11784373eec2547fa423f35fb4c90c657815"
+      },
+      "sourcePcmFrames": 54884,
+      "channels": 1,
+      "sampleRate": 44100,
+      "durationSeconds": 1.2445351473922903,
+      "peakPcm16": 32705,
+      "firstAudiblePcm16Threshold16Seconds": 0.0,
+      "lastAudiblePcm16Threshold16Seconds": 1.1764172335600906,
+      "decodedPcm16Sha256": "f69b7e8ab5ecd9ec65e7aac355eb41e14b273702c0591abbff75463e03619bc5",
+      "pcmRoundtripIdentical": true,
+      "resampled": false,
+      "normalized": false,
+      "trimmed": false,
+      "decoded": true,
+      "audibleUnityPlaybackVerified": false
+    },
+    {
+      "id": "npc-bunkercannon_attack1",
+      "sourceNames": [
+        "BunkerCannon_Attack1.ogg"
+      ],
+      "source": {
+        "path": "D:\\elsword_2016\\asset_work\\raw\\data\\data071.kom\\BunkerCannon_Attack1.ogg",
+        "sha256": "729be02be0f149a5eeb51e8f1133780e87d0a69cabbc7eb7b989abaf76eb2f81"
+      },
+      "original": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\original\\npc-bunkercannon_attack1.ogg",
+        "sha256": "729be02be0f149a5eeb51e8f1133780e87d0a69cabbc7eb7b989abaf76eb2f81"
+      },
+      "pcm": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\pcm\\npc-bunkercannon_attack1.wav",
+        "sha256": "bb992bdd52d556b2319eab8e05389ad0ba2af3430ed54d0e3e74c0f5d5f4476a"
+      },
+      "sourcePcmFrames": 5517,
+      "channels": 1,
+      "sampleRate": 22050,
+      "durationSeconds": 0.25020408163265306,
+      "peakPcm16": 32760,
+      "firstAudiblePcm16Threshold16Seconds": 0.0,
+      "lastAudiblePcm16Threshold16Seconds": 0.25015873015873014,
+      "decodedPcm16Sha256": "72dd323e71aa26bab1305cd47021fd4c3fa9ec13f13913bc27ea03217c3849c5",
+      "pcmRoundtripIdentical": true,
+      "resampled": false,
+      "normalized": false,
+      "trimmed": false,
+      "decoded": true,
+      "audibleUnityPlaybackVerified": false
+    },
+    {
+      "id": "npc-bunkercannon_attack1_2",
+      "sourceNames": [
+        "BunkerCannon_Attack1_2.ogg"
+      ],
+      "source": {
+        "path": "D:\\elsword_2016\\asset_work\\raw\\data\\data071.kom\\BunkerCannon_Attack1_2.ogg",
+        "sha256": "91596dbdf9c58195bc1c8cd430b0ef9895e392501d8c036a8986915990fa00fc"
+      },
+      "original": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\original\\npc-bunkercannon_attack1_2.ogg",
+        "sha256": "91596dbdf9c58195bc1c8cd430b0ef9895e392501d8c036a8986915990fa00fc"
+      },
+      "pcm": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\pcm\\npc-bunkercannon_attack1_2.wav",
+        "sha256": "67349465d9c1d143f4187d9a7176c78ad570fb4aad6dc6420ca339527135bd03"
+      },
+      "sourcePcmFrames": 6565,
+      "channels": 1,
+      "sampleRate": 22050,
+      "durationSeconds": 0.2977324263038549,
+      "peakPcm16": 32696,
+      "firstAudiblePcm16Threshold16Seconds": 0.0,
+      "lastAudiblePcm16Threshold16Seconds": 0.29768707482993195,
+      "decodedPcm16Sha256": "a56ea0f676ec8679ab2d033ca14942d7d7a9b22b0dae3002403fea91c4aecfbf",
+      "pcmRoundtripIdentical": true,
+      "resampled": false,
+      "normalized": false,
+      "trimmed": false,
+      "decoded": true,
+      "audibleUnityPlaybackVerified": false
+    },
+    {
+      "id": "npc-bunkercannon_attack3_movedown",
+      "sourceNames": [
+        "BunkerCannon_Attack3_MoveDown.ogg"
+      ],
+      "source": {
+        "path": "D:\\elsword_2016\\asset_work\\raw\\data\\data071.kom\\BunkerCannon_Attack3_MoveDown.ogg",
+        "sha256": "ab393500ff05bc91c45fe9fda9ddbceedc2657c06da93550142be73251498eed"
+      },
+      "original": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\original\\npc-bunkercannon_attack3_movedown.ogg",
+        "sha256": "ab393500ff05bc91c45fe9fda9ddbceedc2657c06da93550142be73251498eed"
+      },
+      "pcm": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\pcm\\npc-bunkercannon_attack3_movedown.wav",
+        "sha256": "8d5cccef47e49827c80dc218299a00dfd161b6983dab86719236e0b5f0da6eb5"
+      },
+      "sourcePcmFrames": 12747,
+      "channels": 1,
+      "sampleRate": 22050,
+      "durationSeconds": 0.5780952380952381,
+      "peakPcm16": 29820,
+      "firstAudiblePcm16Threshold16Seconds": 0.0,
+      "lastAudiblePcm16Threshold16Seconds": 0.5780498866213152,
+      "decodedPcm16Sha256": "96ca7147df38b5c341e2786a720cbfbacd504853e62ae098a08febf21641c373",
+      "pcmRoundtripIdentical": true,
+      "resampled": false,
+      "normalized": false,
+      "trimmed": false,
+      "decoded": true,
+      "audibleUnityPlaybackVerified": false
+    },
+    {
+      "id": "npc-bunkercannon_attack3_moveup",
+      "sourceNames": [
+        "BunkerCannon_Attack3_MoveUp.ogg"
+      ],
+      "source": {
+        "path": "D:\\elsword_2016\\asset_work\\raw\\data\\data071.kom\\BunkerCannon_Attack3_MoveUp.ogg",
+        "sha256": "6285bfda0628081f77608e0515e578277dca1ecf1f97bc5040cf1189608db7e7"
+      },
+      "original": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\original\\npc-bunkercannon_attack3_moveup.ogg",
+        "sha256": "6285bfda0628081f77608e0515e578277dca1ecf1f97bc5040cf1189608db7e7"
+      },
+      "pcm": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\pcm\\npc-bunkercannon_attack3_moveup.wav",
+        "sha256": "9f157ea7e3a8c64c5e1136b2507df3deb248e5aee4ea53a797c16f9641a84eff"
+      },
+      "sourcePcmFrames": 12547,
+      "channels": 1,
+      "sampleRate": 22050,
+      "durationSeconds": 0.5690249433106576,
+      "peakPcm16": 32727,
+      "firstAudiblePcm16Threshold16Seconds": 0.0,
+      "lastAudiblePcm16Threshold16Seconds": 0.5689795918367347,
+      "decodedPcm16Sha256": "1170a7036753307a15faafb4217319e54b1b7f5fdedc7be27898a92248933059",
+      "pcmRoundtripIdentical": true,
+      "resampled": false,
+      "normalized": false,
+      "trimmed": false,
+      "decoded": true,
+      "audibleUnityPlaybackVerified": false
+    },
+    {
+      "id": "npc-bunkercannon_broken",
+      "sourceNames": [
+        "BunkerCannon_Broken.ogg"
+      ],
+      "source": {
+        "path": "D:\\elsword_2016\\asset_work\\raw\\data\\data071.kom\\BunkerCannon_Broken.ogg",
+        "sha256": "838084d27a6bbcacbcc06e7be5f4c32178c94400a5242317ec53a6590228aae4"
+      },
+      "original": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\original\\npc-bunkercannon_broken.ogg",
+        "sha256": "838084d27a6bbcacbcc06e7be5f4c32178c94400a5242317ec53a6590228aae4"
+      },
+      "pcm": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\pcm\\npc-bunkercannon_broken.wav",
+        "sha256": "e4064acfd888def3fd93ec5a6dd641f0a422f2200aa848d20d573dbc2642ba81"
+      },
+      "sourcePcmFrames": 76277,
+      "channels": 1,
+      "sampleRate": 22050,
+      "durationSeconds": 3.4592743764172336,
+      "peakPcm16": 32759,
+      "firstAudiblePcm16Threshold16Seconds": 0.00027210884353741496,
+      "lastAudiblePcm16Threshold16Seconds": 3.459047619047619,
+      "decodedPcm16Sha256": "c15924defd3c5520f77d18abae52b9fc911d1c338783fec02bd647546c10b9f8",
+      "pcmRoundtripIdentical": true,
+      "resampled": false,
+      "normalized": false,
+      "trimmed": false,
+      "decoded": true,
+      "audibleUnityPlaybackVerified": false
+    },
+    {
+      "id": "npc-cannonbig_attackcylinder1",
+      "sourceNames": [
+        "CannonBig_AttackCylinder1.ogg"
+      ],
+      "source": {
+        "path": "D:\\elsword_2016\\asset_work\\raw\\data\\data071.kom\\CannonBig_AttackCylinder1.ogg",
+        "sha256": "8a40789fb7735a39a2175a323e39b353fe76e01834b66e85a848ed016fbd08a9"
+      },
+      "original": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\original\\npc-cannonbig_attackcylinder1.ogg",
+        "sha256": "8a40789fb7735a39a2175a323e39b353fe76e01834b66e85a848ed016fbd08a9"
+      },
+      "pcm": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\pcm\\npc-cannonbig_attackcylinder1.wav",
+        "sha256": "66b72ae20b018d9f3cd2370a38e22a2b66ad5b82e64e0bc0d8b7dc20ca9d5ba1"
+      },
+      "sourcePcmFrames": 17077,
+      "channels": 1,
+      "sampleRate": 22050,
+      "durationSeconds": 0.7744671201814058,
+      "peakPcm16": 15837,
+      "firstAudiblePcm16Threshold16Seconds": 0.0,
+      "lastAudiblePcm16Threshold16Seconds": 0.774421768707483,
+      "decodedPcm16Sha256": "9adf873a3f29daa78b85a71d55720c3ca319128dfc9c530eb9b6f76f4b1e0011",
+      "pcmRoundtripIdentical": true,
+      "resampled": false,
+      "normalized": false,
+      "trimmed": false,
+      "decoded": true,
+      "audibleUnityPlaybackVerified": false
+    },
+    {
+      "id": "npc-cannonbig_attackcylinder2",
+      "sourceNames": [
+        "CannonBig_AttackCylinder2.ogg"
+      ],
+      "source": {
+        "path": "D:\\elsword_2016\\asset_work\\raw\\data\\data071.kom\\CannonBig_AttackCylinder2.ogg",
+        "sha256": "cc2f8f8587a6330b5a1576fce1d16780edd13682f56ffb290db56144f064faaa"
+      },
+      "original": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\original\\npc-cannonbig_attackcylinder2.ogg",
+        "sha256": "cc2f8f8587a6330b5a1576fce1d16780edd13682f56ffb290db56144f064faaa"
+      },
+      "pcm": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\pcm\\npc-cannonbig_attackcylinder2.wav",
+        "sha256": "cca5995cdaf83f20d9e5167618c2d4c902e7d1e1c3ea35c9861a1d34ff4b2953"
+      },
+      "sourcePcmFrames": 17525,
+      "channels": 1,
+      "sampleRate": 22050,
+      "durationSeconds": 0.7947845804988662,
+      "peakPcm16": 15222,
+      "firstAudiblePcm16Threshold16Seconds": 0.0,
+      "lastAudiblePcm16Threshold16Seconds": 0.7947392290249433,
+      "decodedPcm16Sha256": "6032c8d6990246b6d9a1ccfe9b27676505603cde6de9c7ca82fec3c8733599ed",
+      "pcmRoundtripIdentical": true,
+      "resampled": false,
+      "normalized": false,
+      "trimmed": false,
+      "decoded": true,
+      "audibleUnityPlaybackVerified": false
+    },
+    {
+      "id": "npc-cannonbig_attackcylinder3",
+      "sourceNames": [
+        "CannonBig_AttackCylinder3.ogg"
+      ],
+      "source": {
+        "path": "D:\\elsword_2016\\asset_work\\raw\\data\\data071.kom\\CannonBig_AttackCylinder3.ogg",
+        "sha256": "26a97c19829fe0f5ffd6b169e0bcd2b9a9778acbcbc3892c521f41ba467aa137"
+      },
+      "original": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\original\\npc-cannonbig_attackcylinder3.ogg",
+        "sha256": "26a97c19829fe0f5ffd6b169e0bcd2b9a9778acbcbc3892c521f41ba467aa137"
+      },
+      "pcm": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\pcm\\npc-cannonbig_attackcylinder3.wav",
+        "sha256": "2d8c089e20dd00441b2541e9ab8693474acde3ff6b31ab9ac3ab99e9678a0ed9"
+      },
+      "sourcePcmFrames": 16997,
+      "channels": 1,
+      "sampleRate": 22050,
+      "durationSeconds": 0.7708390022675737,
+      "peakPcm16": 19722,
+      "firstAudiblePcm16Threshold16Seconds": 0.0,
+      "lastAudiblePcm16Threshold16Seconds": 0.7707936507936508,
+      "decodedPcm16Sha256": "3c9c2b6cc9e682c58e2eebcabd8e18088188fd4411bb4d395d9b3edbfffe3a01",
+      "pcmRoundtripIdentical": true,
+      "resampled": false,
+      "normalized": false,
+      "trimmed": false,
+      "decoded": true,
+      "audibleUnityPlaybackVerified": false
+    },
+    {
+      "id": "npc-cannonbig_attackspin1",
+      "sourceNames": [
+        "CannonBig_AttackSpin1.ogg"
+      ],
+      "source": {
+        "path": "D:\\elsword_2016\\asset_work\\raw\\data\\data071.kom\\CannonBig_AttackSpin1.ogg",
+        "sha256": "3aba5565e35ad4bbfbbc1263e98e4766b35aeebff498da3cf6647f03449c9736"
+      },
+      "original": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\original\\npc-cannonbig_attackspin1.ogg",
+        "sha256": "3aba5565e35ad4bbfbbc1263e98e4766b35aeebff498da3cf6647f03449c9736"
+      },
+      "pcm": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\pcm\\npc-cannonbig_attackspin1.wav",
+        "sha256": "f19ddc2569a0d66d295fafc7a160dd63da44fbe636416464bfc9695a6b39eafa"
+      },
+      "sourcePcmFrames": 30389,
+      "channels": 1,
+      "sampleRate": 22050,
+      "durationSeconds": 1.378185941043084,
+      "peakPcm16": 13692,
+      "firstAudiblePcm16Threshold16Seconds": 0.0,
+      "lastAudiblePcm16Threshold16Seconds": 1.378140589569161,
+      "decodedPcm16Sha256": "e6c0fe8c5b53fcabd4b87b8c9d979f8e1d688e4e48eda20b862fb434a8252ff9",
+      "pcmRoundtripIdentical": true,
+      "resampled": false,
+      "normalized": false,
+      "trimmed": false,
+      "decoded": true,
+      "audibleUnityPlaybackVerified": false
+    },
+    {
+      "id": "npc-cannonbig_attackspin2",
+      "sourceNames": [
+        "CannonBig_AttackSpin2.ogg"
+      ],
+      "source": {
+        "path": "D:\\elsword_2016\\asset_work\\raw\\data\\data071.kom\\CannonBig_AttackSpin2.ogg",
+        "sha256": "55dad99c885f416b0a4a8c741480e6f06134f13fc309959784507acd1464a2d2"
+      },
+      "original": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\original\\npc-cannonbig_attackspin2.ogg",
+        "sha256": "55dad99c885f416b0a4a8c741480e6f06134f13fc309959784507acd1464a2d2"
+      },
+      "pcm": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\pcm\\npc-cannonbig_attackspin2.wav",
+        "sha256": "056c78935140792e02b2b0c4f2277e3b43f42e883d2d691636c716404aad3e5d"
+      },
+      "sourcePcmFrames": 47541,
+      "channels": 1,
+      "sampleRate": 22050,
+      "durationSeconds": 2.1560544217687077,
+      "peakPcm16": 22161,
+      "firstAudiblePcm16Threshold16Seconds": 0.0,
+      "lastAudiblePcm16Threshold16Seconds": 2.153786848072562,
+      "decodedPcm16Sha256": "eef327f670bfda4abb571c7f637d2d4ab4d1bf7ff364502a328df2a39db66205",
+      "pcmRoundtripIdentical": true,
+      "resampled": false,
+      "normalized": false,
+      "trimmed": false,
+      "decoded": true,
+      "audibleUnityPlaybackVerified": false
+    },
+    {
+      "id": "npc-cannonbig_attackspin3",
+      "sourceNames": [
+        "CannonBig_AttackSpin3.ogg"
+      ],
+      "source": {
+        "path": "D:\\elsword_2016\\asset_work\\raw\\data\\data071.kom\\CannonBig_AttackSpin3.ogg",
+        "sha256": "ba6cfe66b554c7fe11b7dc385fd9d6a226f550717b83573bb867039a7cbd80e1"
+      },
+      "original": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\original\\npc-cannonbig_attackspin3.ogg",
+        "sha256": "ba6cfe66b554c7fe11b7dc385fd9d6a226f550717b83573bb867039a7cbd80e1"
+      },
+      "pcm": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\pcm\\npc-cannonbig_attackspin3.wav",
+        "sha256": "45049a7d80439a477ff8dc746261592a6aac748e9ada2de7a879eb25eb35afbc"
+      },
+      "sourcePcmFrames": 7224,
+      "channels": 1,
+      "sampleRate": 22050,
+      "durationSeconds": 0.32761904761904764,
+      "peakPcm16": 12122,
+      "firstAudiblePcm16Threshold16Seconds": 9.070294784580499e-05,
+      "lastAudiblePcm16Threshold16Seconds": 0.3275736961451247,
+      "decodedPcm16Sha256": "1b8df1876f890518539758fe4153f98a999c5d5cf6690a9191d096c4e08ef345",
+      "pcmRoundtripIdentical": true,
+      "resampled": false,
+      "normalized": false,
+      "trimmed": false,
+      "decoded": true,
+      "audibleUnityPlaybackVerified": false
+    },
+    {
+      "id": "npc-cannonbig_bullet",
+      "sourceNames": [
+        "CannonBig_Bullet.ogg"
+      ],
+      "source": {
+        "path": "D:\\elsword_2016\\asset_work\\raw\\data\\data071.kom\\CannonBig_Bullet.ogg",
+        "sha256": "046fed2d4a950454a6586afa19f5d3b8a4aa660db72a4f7fb6c831b65b1d5886"
+      },
+      "original": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\original\\npc-cannonbig_bullet.ogg",
+        "sha256": "046fed2d4a950454a6586afa19f5d3b8a4aa660db72a4f7fb6c831b65b1d5886"
+      },
+      "pcm": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\pcm\\npc-cannonbig_bullet.wav",
+        "sha256": "dfebee55aef40d502782e1460921367fd475a7158e962ff4f07ce1dc8a3d127f"
+      },
+      "sourcePcmFrames": 31093,
+      "channels": 1,
+      "sampleRate": 22050,
+      "durationSeconds": 1.4101133786848072,
+      "peakPcm16": 32765,
+      "firstAudiblePcm16Threshold16Seconds": 0.0,
+      "lastAudiblePcm16Threshold16Seconds": 1.3757369614512471,
+      "decodedPcm16Sha256": "066aeea9953a5b03f8bb7b4d14c54c52f7cf50b6bb4bcc73498dd249b5e73d7f",
+      "pcmRoundtripIdentical": true,
+      "resampled": false,
+      "normalized": false,
+      "trimmed": false,
+      "decoded": true,
+      "audibleUnityPlaybackVerified": false
+    },
+    {
+      "id": "npc-cannonbig_cartridge",
+      "sourceNames": [
+        "CannonBig_Cartridge.ogg"
+      ],
+      "source": {
+        "path": "D:\\elsword_2016\\asset_work\\raw\\data\\data071.kom\\CannonBig_Cartridge.ogg",
+        "sha256": "9dbc77cf2f7c0ad0c8980b89d9cf53fdf45136c03b73e1f33fe64e9e9e87ae5e"
+      },
+      "original": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\original\\npc-cannonbig_cartridge.ogg",
+        "sha256": "9dbc77cf2f7c0ad0c8980b89d9cf53fdf45136c03b73e1f33fe64e9e9e87ae5e"
+      },
+      "pcm": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\pcm\\npc-cannonbig_cartridge.wav",
+        "sha256": "ada244a01c46c5930b43de5770ed80e84d7ed597f1ec99fc1449d95b2b00d2bc"
+      },
+      "sourcePcmFrames": 51704,
+      "channels": 1,
+      "sampleRate": 22050,
+      "durationSeconds": 2.3448526077097505,
+      "peakPcm16": 31316,
+      "firstAudiblePcm16Threshold16Seconds": 1.2897052154195012,
+      "lastAudiblePcm16Threshold16Seconds": 2.325034013605442,
+      "decodedPcm16Sha256": "ceb582681f8c50e6706a47964d16e117ce3517816f4b69c5b1ecefac13b323b0",
+      "pcmRoundtripIdentical": true,
+      "resampled": false,
+      "normalized": false,
+      "trimmed": false,
+      "decoded": true,
+      "audibleUnityPlaybackVerified": false
+    },
+    {
+      "id": "npc-cannonbig_flame",
+      "sourceNames": [
+        "CannonBig_Flame.ogg"
+      ],
+      "source": {
+        "path": "D:\\elsword_2016\\asset_work\\raw\\data\\data071.kom\\CannonBig_Flame.ogg",
+        "sha256": "b7f0423766e9e87ddf79b40488f8726d74074d746c660ff7650cd08ba3974d7d"
+      },
+      "original": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\original\\npc-cannonbig_flame.ogg",
+        "sha256": "b7f0423766e9e87ddf79b40488f8726d74074d746c660ff7650cd08ba3974d7d"
+      },
+      "pcm": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\pcm\\npc-cannonbig_flame.wav",
+        "sha256": "767ed59dc194d415c1400b1b8d26056ba201d14f8dba9a20c6b1beac98b36801"
+      },
+      "sourcePcmFrames": 61429,
+      "channels": 1,
+      "sampleRate": 22050,
+      "durationSeconds": 2.7858956916099773,
+      "peakPcm16": 32744,
+      "firstAudiblePcm16Threshold16Seconds": 0.0,
+      "lastAudiblePcm16Threshold16Seconds": 2.7852607709750568,
+      "decodedPcm16Sha256": "5d0fec34ed53eaaa0243bd8098a2f20e962fbf33b35fb5d22f993aa4118b42df",
+      "pcmRoundtripIdentical": true,
+      "resampled": false,
+      "normalized": false,
+      "trimmed": false,
+      "decoded": true,
+      "audibleUnityPlaybackVerified": false
+    },
+    {
+      "id": "npc-cannonbig_movedown",
+      "sourceNames": [
+        "CannonBig_MoveDown.ogg"
+      ],
+      "source": {
+        "path": "D:\\elsword_2016\\asset_work\\raw\\data\\data071.kom\\CannonBig_MoveDown.ogg",
+        "sha256": "0da73b1ffc8c150267be679f3d8a269fc3748d95a5b8beb00095f1c6b1c5feed"
+      },
+      "original": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\original\\npc-cannonbig_movedown.ogg",
+        "sha256": "0da73b1ffc8c150267be679f3d8a269fc3748d95a5b8beb00095f1c6b1c5feed"
+      },
+      "pcm": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\pcm\\npc-cannonbig_movedown.wav",
+        "sha256": "80d8619757851e7581a8ca52ad956025278c503f2eb78d8ee4b41a47935d955e"
+      },
+      "sourcePcmFrames": 17269,
+      "channels": 1,
+      "sampleRate": 22050,
+      "durationSeconds": 0.7831746031746032,
+      "peakPcm16": 20609,
+      "firstAudiblePcm16Threshold16Seconds": 0.0005895691609977325,
+      "lastAudiblePcm16Threshold16Seconds": 0.7831292517006803,
+      "decodedPcm16Sha256": "fceafab96441c5eaa92c352bb2f297da82f3e1da1e4b78409df9b138dcce6a2f",
+      "pcmRoundtripIdentical": true,
+      "resampled": false,
+      "normalized": false,
+      "trimmed": false,
+      "decoded": true,
+      "audibleUnityPlaybackVerified": false
+    },
+    {
+      "id": "npc-cannonbig_moveup",
+      "sourceNames": [
+        "CannonBig_MoveUp.ogg"
+      ],
+      "source": {
+        "path": "D:\\elsword_2016\\asset_work\\raw\\data\\data071.kom\\CannonBig_MoveUp.ogg",
+        "sha256": "f7da9d5bb3b8231470e51343415129187a1b131a6f82c25ab737d729daa037f9"
+      },
+      "original": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\original\\npc-cannonbig_moveup.ogg",
+        "sha256": "f7da9d5bb3b8231470e51343415129187a1b131a6f82c25ab737d729daa037f9"
+      },
+      "pcm": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\pcm\\npc-cannonbig_moveup.wav",
+        "sha256": "436b6309cb63d2386f25a9636f18cbbf1ccf618f7c11cb76bb8d95720a104647"
+      },
+      "sourcePcmFrames": 13309,
+      "channels": 1,
+      "sampleRate": 22050,
+      "durationSeconds": 0.6035827664399093,
+      "peakPcm16": 20494,
+      "firstAudiblePcm16Threshold16Seconds": 0.0006802721088435374,
+      "lastAudiblePcm16Threshold16Seconds": 0.6035374149659863,
+      "decodedPcm16Sha256": "e23ef0cecfde185559e45e9b4b8a2cb42002152b8b12060e5cc097b1031da626",
+      "pcmRoundtripIdentical": true,
+      "resampled": false,
+      "normalized": false,
+      "trimmed": false,
+      "decoded": true,
+      "audibleUnityPlaybackVerified": false
+    },
+    {
+      "id": "npc-cannonbig_smoke",
+      "sourceNames": [
+        "CannonBig_Smoke.ogg"
+      ],
+      "source": {
+        "path": "D:\\elsword_2016\\asset_work\\raw\\data\\data071.kom\\CannonBig_Smoke.ogg",
+        "sha256": "3db08fb569658ed6d941e60dc3c73fc5f33c1d7329087bb7bcfaf5a47501459e"
+      },
+      "original": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\original\\npc-cannonbig_smoke.ogg",
+        "sha256": "3db08fb569658ed6d941e60dc3c73fc5f33c1d7329087bb7bcfaf5a47501459e"
+      },
+      "pcm": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\pcm\\npc-cannonbig_smoke.wav",
+        "sha256": "85b70451670c553208d11857d3eaea2daf8e17c4ffbc94d200d1661fc9eedd13"
+      },
+      "sourcePcmFrames": 75186,
+      "channels": 1,
+      "sampleRate": 22050,
+      "durationSeconds": 3.409795918367347,
+      "peakPcm16": 32750,
+      "firstAudiblePcm16Threshold16Seconds": 4.5351473922902495e-05,
+      "lastAudiblePcm16Threshold16Seconds": 3.351746031746032,
+      "decodedPcm16Sha256": "fa03b5eadd5c35f6c563cde25ae65ce1c4539e6ee2f0008379930e660293a086",
+      "pcmRoundtripIdentical": true,
+      "resampled": false,
+      "normalized": false,
+      "trimmed": false,
+      "decoded": true,
+      "audibleUnityPlaybackVerified": false
+    },
+    {
+      "id": "npc-explosion",
+      "sourceNames": [
+        "Explosion.ogg"
+      ],
+      "source": {
+        "path": "D:\\elsword_2016\\asset_work\\raw\\data\\data070.kom\\Explosion.ogg",
+        "sha256": "26a63c0fc7d25484500f32a383b0fe167d4eb5d561345d07470c51361620a200"
+      },
+      "original": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\original\\npc-explosion.ogg",
+        "sha256": "26a63c0fc7d25484500f32a383b0fe167d4eb5d561345d07470c51361620a200"
+      },
+      "pcm": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\pcm\\npc-explosion.wav",
+        "sha256": "9f691504e9d55e0408bdb8287ec969ffb7110da69c06393d0fd3c6fbac2985bb"
+      },
+      "sourcePcmFrames": 80896,
+      "channels": 1,
+      "sampleRate": 44100,
+      "durationSeconds": 1.8343764172335602,
+      "peakPcm16": 32765,
+      "firstAudiblePcm16Threshold16Seconds": 0.0,
+      "lastAudiblePcm16Threshold16Seconds": 1.8343537414965987,
+      "decodedPcm16Sha256": "ca8a6091115cec85c3eba515766f1077f2be3c3e8a853ead989be7b6deafcc0e",
+      "pcmRoundtripIdentical": true,
+      "resampled": false,
+      "normalized": false,
+      "trimmed": false,
+      "decoded": true,
+      "audibleUnityPlaybackVerified": false
+    },
+    {
+      "id": "npc-jumpland",
+      "sourceNames": [
+        "JumpLand.ogg"
+      ],
+      "source": {
+        "path": "D:\\elsword_2016\\asset_work\\raw\\data\\data070.kom\\JumpLand.ogg",
+        "sha256": "cfefffe69cf11ed81efa6af418fdee51876a429ae1ea05165ee4e98e226741af"
+      },
+      "original": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\original\\npc-jumpland.ogg",
+        "sha256": "cfefffe69cf11ed81efa6af418fdee51876a429ae1ea05165ee4e98e226741af"
+      },
+      "pcm": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\pcm\\npc-jumpland.wav",
+        "sha256": "038ce01cb939c57dbce8fdae8ed7aa85406498f695274b7d7f3d890d7b7015a2"
+      },
+      "sourcePcmFrames": 10096,
+      "channels": 1,
+      "sampleRate": 44100,
+      "durationSeconds": 0.2289342403628118,
+      "peakPcm16": 11282,
+      "firstAudiblePcm16Threshold16Seconds": 0.0,
+      "lastAudiblePcm16Threshold16Seconds": 0.22891156462585033,
+      "decodedPcm16Sha256": "08590f3725806b6ef3bdb273bab3dc8e5f900bb95237fd6f2702771814c7ba62",
+      "pcmRoundtripIdentical": true,
+      "resampled": false,
+      "normalized": false,
+      "trimmed": false,
+      "decoded": true,
+      "audibleUnityPlaybackVerified": false
+    },
+    {
+      "id": "npc-machinegun_bullet",
+      "sourceNames": [
+        "MachineGun_Bullet.ogg"
+      ],
+      "source": {
+        "path": "D:\\elsword_2016\\asset_work\\raw\\data\\data071.kom\\MachineGun_Bullet.ogg",
+        "sha256": "c011dfad63395dc7d891151f36d8435dcfe226e79b86893d85e2ebafd568d820"
+      },
+      "original": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\original\\npc-machinegun_bullet.ogg",
+        "sha256": "c011dfad63395dc7d891151f36d8435dcfe226e79b86893d85e2ebafd568d820"
+      },
+      "pcm": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\pcm\\npc-machinegun_bullet.wav",
+        "sha256": "049192c689b7ff8baa69219c73ddcf809d79d4542ad575412ad00e7de7505e14"
+      },
+      "sourcePcmFrames": 16469,
+      "channels": 1,
+      "sampleRate": 22050,
+      "durationSeconds": 0.7468934240362812,
+      "peakPcm16": 19749,
+      "firstAudiblePcm16Threshold16Seconds": 0.0,
+      "lastAudiblePcm16Threshold16Seconds": 0.7468480725623583,
+      "decodedPcm16Sha256": "6dd0d2ab9563bbd17889596a87b1c10515f533055fa2a27e1ab0a5bbf36a8474",
+      "pcmRoundtripIdentical": true,
+      "resampled": false,
+      "normalized": false,
+      "trimmed": false,
+      "decoded": true,
+      "audibleUnityPlaybackVerified": false
+    },
+    {
+      "id": "npc-minicannonball_shot",
+      "sourceNames": [
+        "MiniCannonBall_Shot.ogg"
+      ],
+      "source": {
+        "path": "D:\\elsword_2016\\asset_work\\raw\\data\\data071.kom\\MiniCannonBall_Shot.ogg",
+        "sha256": "ec1949611e94026dcaeac71b90c1210c5c8fa7b870a9482af3043f1c8039daea"
+      },
+      "original": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\original\\npc-minicannonball_shot.ogg",
+        "sha256": "ec1949611e94026dcaeac71b90c1210c5c8fa7b870a9482af3043f1c8039daea"
+      },
+      "pcm": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\pcm\\npc-minicannonball_shot.wav",
+        "sha256": "05356cfadb91e8225d64cecd798edfcd28f67dac9a47108d20a32f5e2b2544ff"
+      },
+      "sourcePcmFrames": 34037,
+      "channels": 1,
+      "sampleRate": 22050,
+      "durationSeconds": 1.5436281179138323,
+      "peakPcm16": 27011,
+      "firstAudiblePcm16Threshold16Seconds": 0.0,
+      "lastAudiblePcm16Threshold16Seconds": 1.4574603174603176,
+      "decodedPcm16Sha256": "2fb448fe92fc93b90d23992e8fd4f92e4c9f8b0200d1633a1014e2cd1e2e2727",
+      "pcmRoundtripIdentical": true,
+      "resampled": false,
+      "normalized": false,
+      "trimmed": false,
+      "decoded": true,
+      "audibleUnityPlaybackVerified": false
+    },
+    {
+      "id": "npc-minicannon_attackfire",
+      "sourceNames": [
+        "MiniCannon_AttackFire.ogg"
+      ],
+      "source": {
+        "path": "D:\\elsword_2016\\asset_work\\raw\\data\\data071.kom\\MiniCannon_AttackFire.ogg",
+        "sha256": "4b3ec21f68a568b8bf9295346eb3a8138e46bd85a3a5e6c97e8bc8b80e8b4527"
+      },
+      "original": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\original\\npc-minicannon_attackfire.ogg",
+        "sha256": "4b3ec21f68a568b8bf9295346eb3a8138e46bd85a3a5e6c97e8bc8b80e8b4527"
+      },
+      "pcm": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\pcm\\npc-minicannon_attackfire.wav",
+        "sha256": "20eaf2a0d687e18b17f2dcf56a2a2891faf441523c9edd5d76250a87d269a65d"
+      },
+      "sourcePcmFrames": 62069,
+      "channels": 1,
+      "sampleRate": 22050,
+      "durationSeconds": 2.814920634920635,
+      "peakPcm16": 19575,
+      "firstAudiblePcm16Threshold16Seconds": 0.0015873015873015873,
+      "lastAudiblePcm16Threshold16Seconds": 2.814875283446712,
+      "decodedPcm16Sha256": "93726ea762bf8eb02f583207e33bb106c0f757888cebf6ad31bb297d1c3ba19c",
+      "pcmRoundtripIdentical": true,
+      "resampled": false,
+      "normalized": false,
+      "trimmed": false,
+      "decoded": true,
+      "audibleUnityPlaybackVerified": false
+    },
+    {
+      "id": "npc-minicannon_attackmoving",
+      "sourceNames": [
+        "MiniCannon_AttackMoving.ogg"
+      ],
+      "source": {
+        "path": "D:\\elsword_2016\\asset_work\\raw\\data\\data071.kom\\MiniCannon_AttackMoving.ogg",
+        "sha256": "087dd6360730c3415a57859d1e71002690f93a4b5b004dc1f494da7d00be8e1f"
+      },
+      "original": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\original\\npc-minicannon_attackmoving.ogg",
+        "sha256": "087dd6360730c3415a57859d1e71002690f93a4b5b004dc1f494da7d00be8e1f"
+      },
+      "pcm": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\pcm\\npc-minicannon_attackmoving.wav",
+        "sha256": "dde94d651b1125a4585cde0f9e6a98cedef7408e80b8f9b87186ac5939eb9f8a"
+      },
+      "sourcePcmFrames": 27031,
+      "channels": 1,
+      "sampleRate": 22050,
+      "durationSeconds": 1.2258956916099772,
+      "peakPcm16": 8282,
+      "firstAudiblePcm16Threshold16Seconds": 0.001179138321995465,
+      "lastAudiblePcm16Threshold16Seconds": 1.138639455782313,
+      "decodedPcm16Sha256": "c64a0fb7d7e066d3fe9a702a03c82dbd959700510dce88ff84a5ebdbb2636f93",
+      "pcmRoundtripIdentical": true,
+      "resampled": false,
+      "normalized": false,
+      "trimmed": false,
+      "decoded": true,
+      "audibleUnityPlaybackVerified": false
+    },
+    {
+      "id": "npc-minicannon_attacksmoke",
+      "sourceNames": [
+        "MiniCannon_AttackSmoke.ogg"
+      ],
+      "source": {
+        "path": "D:\\elsword_2016\\asset_work\\raw\\data\\data071.kom\\MiniCannon_AttackSmoke.ogg",
+        "sha256": "31d3b70cf3ab3bba988eb2db3b35fab0e71f95ac64737f396542a9e7269dc647"
+      },
+      "original": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\original\\npc-minicannon_attacksmoke.ogg",
+        "sha256": "31d3b70cf3ab3bba988eb2db3b35fab0e71f95ac64737f396542a9e7269dc647"
+      },
+      "pcm": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\pcm\\npc-minicannon_attacksmoke.wav",
+        "sha256": "37c5a3f2b2ec5f3fade9944571d69f89814d4ca4dcf979a4274ca188e6042db0"
+      },
+      "sourcePcmFrames": 27797,
+      "channels": 1,
+      "sampleRate": 22050,
+      "durationSeconds": 1.2606349206349206,
+      "peakPcm16": 3463,
+      "firstAudiblePcm16Threshold16Seconds": 0.0,
+      "lastAudiblePcm16Threshold16Seconds": 1.190249433106576,
+      "decodedPcm16Sha256": "afcf1c7925a94d4c9efb53711608a51426fcbdb71034ef9f18dcce5cce4371d8",
+      "pcmRoundtripIdentical": true,
+      "resampled": false,
+      "normalized": false,
+      "trimmed": false,
+      "decoded": true,
+      "audibleUnityPlaybackVerified": false
+    },
+    {
+      "id": "npc-minicannon_waitstart1",
+      "sourceNames": [
+        "MiniCannon_WaitStart1.ogg"
+      ],
+      "source": {
+        "path": "D:\\elsword_2016\\asset_work\\raw\\data\\data071.kom\\MiniCannon_WaitStart1.ogg",
+        "sha256": "1fefe7df520efcde38874098c06bc1981e8a1eb3f470851f9e04d012f49e54ee"
+      },
+      "original": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\original\\npc-minicannon_waitstart1.ogg",
+        "sha256": "1fefe7df520efcde38874098c06bc1981e8a1eb3f470851f9e04d012f49e54ee"
+      },
+      "pcm": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\pcm\\npc-minicannon_waitstart1.wav",
+        "sha256": "ec094553bafdc38da840a45b6001a9f1797f18156858763f7c722367d39e013a"
+      },
+      "sourcePcmFrames": 15285,
+      "channels": 1,
+      "sampleRate": 22050,
+      "durationSeconds": 0.6931972789115646,
+      "peakPcm16": 7730,
+      "firstAudiblePcm16Threshold16Seconds": 0.0009070294784580499,
+      "lastAudiblePcm16Threshold16Seconds": 0.6517913832199547,
+      "decodedPcm16Sha256": "39424ba2126e8ab06d939d64080adbf0addfc40888f1b82a316eaa1983f82576",
+      "pcmRoundtripIdentical": true,
+      "resampled": false,
+      "normalized": false,
+      "trimmed": false,
+      "decoded": true,
+      "audibleUnityPlaybackVerified": false
+    },
+    {
+      "id": "npc-minicannon_waitstart2",
+      "sourceNames": [
+        "MiniCannon_WaitStart2.ogg"
+      ],
+      "source": {
+        "path": "D:\\elsword_2016\\asset_work\\raw\\data\\data071.kom\\MiniCannon_WaitStart2.ogg",
+        "sha256": "662f88a4e5bcfaaa3ec1e741d6313ed75d844e044a812b29410c16d3116c7b5d"
+      },
+      "original": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\original\\npc-minicannon_waitstart2.ogg",
+        "sha256": "662f88a4e5bcfaaa3ec1e741d6313ed75d844e044a812b29410c16d3116c7b5d"
+      },
+      "pcm": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\pcm\\npc-minicannon_waitstart2.wav",
+        "sha256": "d4bae130f2936983c5991dcc1c6e505a459236a70cee695486d6fefb3686e529"
+      },
+      "sourcePcmFrames": 22837,
+      "channels": 1,
+      "sampleRate": 22050,
+      "durationSeconds": 1.0356916099773243,
+      "peakPcm16": 10012,
+      "firstAudiblePcm16Threshold16Seconds": 0.0018140589569160999,
+      "lastAudiblePcm16Threshold16Seconds": 0.9380498866213152,
+      "decodedPcm16Sha256": "78b39d59c9c901648eb17c0328fbe7cf4121fcd2324e1a6736874785a3ef4629",
+      "pcmRoundtripIdentical": true,
+      "resampled": false,
+      "normalized": false,
+      "trimmed": false,
+      "decoded": true,
+      "audibleUnityPlaybackVerified": false
+    },
+    {
+      "id": "npc-minicannon_waitstart3",
+      "sourceNames": [
+        "MiniCannon_WaitStart3.ogg"
+      ],
+      "source": {
+        "path": "D:\\elsword_2016\\asset_work\\raw\\data\\data071.kom\\MiniCannon_WaitStart3.ogg",
+        "sha256": "39255a5d7786a40c782f684ccb9802e19f236284e809818a95562f42a187b0f8"
+      },
+      "original": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\original\\npc-minicannon_waitstart3.ogg",
+        "sha256": "39255a5d7786a40c782f684ccb9802e19f236284e809818a95562f42a187b0f8"
+      },
+      "pcm": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\pcm\\npc-minicannon_waitstart3.wav",
+        "sha256": "1094e0068c328feb6f8924aafcbb2a39ff1d3ce69b395cc13ceb0941a145f2c6"
+      },
+      "sourcePcmFrames": 16629,
+      "channels": 1,
+      "sampleRate": 22050,
+      "durationSeconds": 0.7541496598639456,
+      "peakPcm16": 9842,
+      "firstAudiblePcm16Threshold16Seconds": 0.007845804988662131,
+      "lastAudiblePcm16Threshold16Seconds": 0.7327437641723356,
+      "decodedPcm16Sha256": "f143321004f845a2981c078fc20e042cb9d87df545351c9384e8a25ef6a70e47",
+      "pcmRoundtripIdentical": true,
+      "resampled": false,
+      "normalized": false,
+      "trimmed": false,
+      "decoded": true,
+      "audibleUnityPlaybackVerified": false
+    },
+    {
+      "id": "npc-npcraven_slash1",
+      "sourceNames": [
+        "NPCRaven_Slash1.ogg"
+      ],
+      "source": {
+        "path": "D:\\elsword_2016\\asset_work\\raw\\data\\data069.kom\\NPCRaven_Slash1.ogg",
+        "sha256": "69a6ba28872514f873b9da6fff43618270eac70b6ea1cb3074bd46c7ca64466c"
+      },
+      "original": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\original\\npc-npcraven_slash1.ogg",
+        "sha256": "69a6ba28872514f873b9da6fff43618270eac70b6ea1cb3074bd46c7ca64466c"
+      },
+      "pcm": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\pcm\\npc-npcraven_slash1.wav",
+        "sha256": "07d71bdb99f8b1e2f0c152d6faf31ae02d19b7a3fb7fa6cb940244d79a36f626"
+      },
+      "sourcePcmFrames": 29184,
+      "channels": 1,
+      "sampleRate": 44100,
+      "durationSeconds": 0.6617687074829932,
+      "peakPcm16": 32758,
+      "firstAudiblePcm16Threshold16Seconds": 0.0,
+      "lastAudiblePcm16Threshold16Seconds": 0.6617460317460317,
+      "decodedPcm16Sha256": "d136c69e1e1ef677f1f8182d64bd1ab4c69ad41ff8a83adeaa61d558b098a5ee",
+      "pcmRoundtripIdentical": true,
+      "resampled": false,
+      "normalized": false,
+      "trimmed": false,
+      "decoded": true,
+      "audibleUnityPlaybackVerified": false
+    },
+    {
+      "id": "npc-npcraven_slash2",
+      "sourceNames": [
+        "NPCRaven_Slash2.ogg"
+      ],
+      "source": {
+        "path": "D:\\elsword_2016\\asset_work\\raw\\data\\data069.kom\\NPCRaven_Slash2.ogg",
+        "sha256": "a0b7ca0d55810f66c4000ea96fcec4edca654aec400f0a571414a8f897faa1ca"
+      },
+      "original": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\original\\npc-npcraven_slash2.ogg",
+        "sha256": "a0b7ca0d55810f66c4000ea96fcec4edca654aec400f0a571414a8f897faa1ca"
+      },
+      "pcm": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\pcm\\npc-npcraven_slash2.wav",
+        "sha256": "e3b75678a3b593855c0dc754b3e753fa1a418f4d826580d2de9af455b54241a8"
+      },
+      "sourcePcmFrames": 26467,
+      "channels": 1,
+      "sampleRate": 44100,
+      "durationSeconds": 0.6001587301587301,
+      "peakPcm16": 32753,
+      "firstAudiblePcm16Threshold16Seconds": 0.0,
+      "lastAudiblePcm16Threshold16Seconds": 0.6001360544217688,
+      "decodedPcm16Sha256": "24c6fc4679071f0dedcade8ab540ae9bdcc3b386a3d67d181fa8fdfe0416bae8",
+      "pcmRoundtripIdentical": true,
+      "resampled": false,
+      "normalized": false,
+      "trimmed": false,
+      "decoded": true,
+      "audibleUnityPlaybackVerified": false
+    },
+    {
+      "id": "npc-ravenvoice_canonblade",
+      "sourceNames": [
+        "RavenVoice_CanonBlade.ogg"
+      ],
+      "source": {
+        "path": "D:\\elsword_2016\\asset_work\\raw\\data\\data097.kom\\RavenVoice_CanonBlade.ogg",
+        "sha256": "2c6d6c11473ec7bf21a7e6ba1a26349513fc76576756b15e6484e7e3f253e0d9"
+      },
+      "original": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\original\\npc-ravenvoice_canonblade.ogg",
+        "sha256": "2c6d6c11473ec7bf21a7e6ba1a26349513fc76576756b15e6484e7e3f253e0d9"
+      },
+      "pcm": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\pcm\\npc-ravenvoice_canonblade.wav",
+        "sha256": "53f7ace7d9a47d7ad3c0043840d95da65df50104c2c9f8dc90997e45dceb22da"
+      },
+      "sourcePcmFrames": 46398,
+      "channels": 1,
+      "sampleRate": 44100,
+      "durationSeconds": 1.052108843537415,
+      "peakPcm16": 32763,
+      "firstAudiblePcm16Threshold16Seconds": 0.0,
+      "lastAudiblePcm16Threshold16Seconds": 1.0431972789115647,
+      "decodedPcm16Sha256": "1d26340aaf4e4f0b559700d79932b7ca007149a3da69f832e0985474095e2477",
+      "pcmRoundtripIdentical": true,
+      "resampled": false,
+      "normalized": false,
+      "trimmed": false,
+      "decoded": true,
+      "audibleUnityPlaybackVerified": false
+    },
+    {
+      "id": "npc-ravenvoice_damagescream01",
+      "sourceNames": [
+        "RavenVoice_DamageScream01.ogg"
+      ],
+      "source": {
+        "path": "D:\\elsword_2016\\asset_work\\raw\\data\\data097.kom\\RavenVoice_DamageScream01.ogg",
+        "sha256": "a7a9896a287fc0d6854b61810b1636f560914be6fe2959baf4db6367768bf813"
+      },
+      "original": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\original\\npc-ravenvoice_damagescream01.ogg",
+        "sha256": "a7a9896a287fc0d6854b61810b1636f560914be6fe2959baf4db6367768bf813"
+      },
+      "pcm": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\pcm\\npc-ravenvoice_damagescream01.wav",
+        "sha256": "97fa88372206854e6cebb0d86e60d2601fa9d1fb6ee970bfe6eea1c4459b79f1"
+      },
+      "sourcePcmFrames": 23872,
+      "channels": 1,
+      "sampleRate": 44100,
+      "durationSeconds": 0.5413151927437642,
+      "peakPcm16": 31774,
+      "firstAudiblePcm16Threshold16Seconds": 0.0,
+      "lastAudiblePcm16Threshold16Seconds": 0.5181859410430839,
+      "decodedPcm16Sha256": "9c367eecf36e6f742d65161f7fa631210c8bb0142733c641f9798c091fefdb81",
+      "pcmRoundtripIdentical": true,
+      "resampled": false,
+      "normalized": false,
+      "trimmed": false,
+      "decoded": true,
+      "audibleUnityPlaybackVerified": false
+    },
+    {
+      "id": "npc-ravenvoice_damagescream02",
+      "sourceNames": [
+        "RavenVoice_DamageScream02.ogg"
+      ],
+      "source": {
+        "path": "D:\\elsword_2016\\asset_work\\raw\\data\\data097.kom\\RavenVoice_DamageScream02.ogg",
+        "sha256": "def93ed96ad13733760bd4bf925d553e82735ad9d43911d4653d69424ef2089b"
+      },
+      "original": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\original\\npc-ravenvoice_damagescream02.ogg",
+        "sha256": "def93ed96ad13733760bd4bf925d553e82735ad9d43911d4653d69424ef2089b"
+      },
+      "pcm": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\pcm\\npc-ravenvoice_damagescream02.wav",
+        "sha256": "2a39e0858020a80c037284bee88b0335aa24e5dbf204cf65966675843db966cb"
+      },
+      "sourcePcmFrames": 22402,
+      "channels": 1,
+      "sampleRate": 44100,
+      "durationSeconds": 0.5079818594104308,
+      "peakPcm16": 32581,
+      "firstAudiblePcm16Threshold16Seconds": 0.0,
+      "lastAudiblePcm16Threshold16Seconds": 0.48916099773242633,
+      "decodedPcm16Sha256": "da16006246ce814b883187bc20267db81ad7a0fb71fd5253ddac5f57771a0c2e",
+      "pcmRoundtripIdentical": true,
+      "resampled": false,
+      "normalized": false,
+      "trimmed": false,
+      "decoded": true,
+      "audibleUnityPlaybackVerified": false
+    },
+    {
+      "id": "npc-ravenvoice_damagescream03",
+      "sourceNames": [
+        "RavenVoice_DamageScream03.ogg"
+      ],
+      "source": {
+        "path": "D:\\elsword_2016\\asset_work\\raw\\data\\data097.kom\\RavenVoice_DamageScream03.ogg",
+        "sha256": "f7a2849b54bd0c22dc295b496df54a5d2e9cb6aba1fb778c0821828a9ac1fbda"
+      },
+      "original": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\original\\npc-ravenvoice_damagescream03.ogg",
+        "sha256": "f7a2849b54bd0c22dc295b496df54a5d2e9cb6aba1fb778c0821828a9ac1fbda"
+      },
+      "pcm": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\pcm\\npc-ravenvoice_damagescream03.wav",
+        "sha256": "aef83a24ae8b829a7c57e2017a950d8f6b8f469d8b2f7ba26f5966be11b744e0"
+      },
+      "sourcePcmFrames": 26214,
+      "channels": 1,
+      "sampleRate": 44100,
+      "durationSeconds": 0.594421768707483,
+      "peakPcm16": 32756,
+      "firstAudiblePcm16Threshold16Seconds": 0.0003854875283446712,
+      "lastAudiblePcm16Threshold16Seconds": 0.5763265306122449,
+      "decodedPcm16Sha256": "5cfa7b9e0e4ac2e855757648b90913f6be5695cd77c64b134d0628d8925fa54f",
+      "pcmRoundtripIdentical": true,
+      "resampled": false,
+      "normalized": false,
+      "trimmed": false,
+      "decoded": true,
+      "audibleUnityPlaybackVerified": false
+    },
+    {
+      "id": "npc-ravenvoice_damagescream04",
+      "sourceNames": [
+        "RavenVoice_DamageScream04.ogg"
+      ],
+      "source": {
+        "path": "D:\\elsword_2016\\asset_work\\raw\\data\\data097.kom\\RavenVoice_DamageScream04.ogg",
+        "sha256": "354e8b8c6294f38d254f7dc07ba31320fcc57ba5fbfb67feb40374387513b278"
+      },
+      "original": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\original\\npc-ravenvoice_damagescream04.ogg",
+        "sha256": "354e8b8c6294f38d254f7dc07ba31320fcc57ba5fbfb67feb40374387513b278"
+      },
+      "pcm": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\pcm\\npc-ravenvoice_damagescream04.wav",
+        "sha256": "c2743292a4682f2a3e975abc70d377ed504b0095df06148875cb262b8879c01a"
+      },
+      "sourcePcmFrames": 29184,
+      "channels": 1,
+      "sampleRate": 44100,
+      "durationSeconds": 0.6617687074829932,
+      "peakPcm16": 32760,
+      "firstAudiblePcm16Threshold16Seconds": 6.802721088435374e-05,
+      "lastAudiblePcm16Threshold16Seconds": 0.6431519274376417,
+      "decodedPcm16Sha256": "5a3b4ae01b05552cc9ae6cc03378293d7ca5c0f00fcd48e34dd66d2ca9ae01c5",
+      "pcmRoundtripIdentical": true,
+      "resampled": false,
+      "normalized": false,
+      "trimmed": false,
+      "decoded": true,
+      "audibleUnityPlaybackVerified": false
+    },
+    {
+      "id": "npc-ravenvoice_damagescream05",
+      "sourceNames": [
+        "RavenVoice_DamageScream05.ogg"
+      ],
+      "source": {
+        "path": "D:\\elsword_2016\\asset_work\\raw\\data\\data097.kom\\RavenVoice_DamageScream05.ogg",
+        "sha256": "33d2da00b836a42a5278b956abeec82326bed90cedb69d32d928135c013b60cb"
+      },
+      "original": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\original\\npc-ravenvoice_damagescream05.ogg",
+        "sha256": "33d2da00b836a42a5278b956abeec82326bed90cedb69d32d928135c013b60cb"
+      },
+      "pcm": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\pcm\\npc-ravenvoice_damagescream05.wav",
+        "sha256": "68f74008c87ed7eb3aa89a773e50c9c0fe1368deedbec387b80cbec9adc42a52"
+      },
+      "sourcePcmFrames": 27171,
+      "channels": 1,
+      "sampleRate": 44100,
+      "durationSeconds": 0.6161224489795918,
+      "peakPcm16": 32747,
+      "firstAudiblePcm16Threshold16Seconds": 0.0,
+      "lastAudiblePcm16Threshold16Seconds": 0.583718820861678,
+      "decodedPcm16Sha256": "ab743047b0f2c308cf46c67814f1e0dcaf8a753fe782df82913243022ecbaa62",
+      "pcmRoundtripIdentical": true,
+      "resampled": false,
+      "normalized": false,
+      "trimmed": false,
+      "decoded": true,
+      "audibleUnityPlaybackVerified": false
+    },
+    {
+      "id": "npc-ravenvoice_diescream1",
+      "sourceNames": [
+        "RavenVoice_DieScream1.ogg"
+      ],
+      "source": {
+        "path": "D:\\elsword_2016\\asset_work\\raw\\data\\data097.kom\\RavenVoice_DieScream1.ogg",
+        "sha256": "07af74e611b6657f69ee56a588c7754dc61d44ad3e8172a738b68d192dd638c6"
+      },
+      "original": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\original\\npc-ravenvoice_diescream1.ogg",
+        "sha256": "07af74e611b6657f69ee56a588c7754dc61d44ad3e8172a738b68d192dd638c6"
+      },
+      "pcm": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\pcm\\npc-ravenvoice_diescream1.wav",
+        "sha256": "66f2f3c8cdf3b0e7768641d4438ec9c623dec816fe6104e74b96855c96d8caaa"
+      },
+      "sourcePcmFrames": 100515,
+      "channels": 1,
+      "sampleRate": 44100,
+      "durationSeconds": 2.279251700680272,
+      "peakPcm16": 31591,
+      "firstAudiblePcm16Threshold16Seconds": 0.0,
+      "lastAudiblePcm16Threshold16Seconds": 2.2256689342403626,
+      "decodedPcm16Sha256": "61e8d0465024aae922f0cabcca1650f395934c88709d7ccb75547642048e5a7a",
+      "pcmRoundtripIdentical": true,
+      "resampled": false,
+      "normalized": false,
+      "trimmed": false,
+      "decoded": true,
+      "audibleUnityPlaybackVerified": false
+    },
+    {
+      "id": "npc-ravenvoice_maximumcanon",
+      "sourceNames": [
+        "RavenVoice_MaximumCanon.ogg"
+      ],
+      "source": {
+        "path": "D:\\elsword_2016\\asset_work\\raw\\data\\data097.kom\\RavenVoice_MaximumCanon.ogg",
+        "sha256": "026ea79be9b8113fb0687a4610c077364025d6db11fc70856b6a005c4529ac8f"
+      },
+      "original": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\original\\npc-ravenvoice_maximumcanon.ogg",
+        "sha256": "026ea79be9b8113fb0687a4610c077364025d6db11fc70856b6a005c4529ac8f"
+      },
+      "pcm": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\pcm\\npc-ravenvoice_maximumcanon.wav",
+        "sha256": "10596db38d7356dee3854b5829d3e5b75384d9acc939a3902eb42d9321628b26"
+      },
+      "sourcePcmFrames": 56059,
+      "channels": 1,
+      "sampleRate": 44100,
+      "durationSeconds": 1.2711791383219955,
+      "peakPcm16": 32763,
+      "firstAudiblePcm16Threshold16Seconds": 0.0,
+      "lastAudiblePcm16Threshold16Seconds": 1.2617913832199545,
+      "decodedPcm16Sha256": "9209bcfc635c81993b3ce51bdc1c5d5db16e7af40c9767ef0fbf6b51036df09c",
+      "pcmRoundtripIdentical": true,
+      "resampled": false,
+      "normalized": false,
+      "trimmed": false,
+      "decoded": true,
+      "audibleUnityPlaybackVerified": false
+    },
+    {
+      "id": "npc-ravenvoice_shout01",
+      "sourceNames": [
+        "RavenVoice_Shout01.ogg"
+      ],
+      "source": {
+        "path": "D:\\elsword_2016\\asset_work\\raw\\data\\data097.kom\\RavenVoice_Shout01.ogg",
+        "sha256": "487f6f33e763d64f51e92a278c69923e90017e5e24cf44e30d3e4219f0a742f5"
+      },
+      "original": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\original\\npc-ravenvoice_shout01.ogg",
+        "sha256": "487f6f33e763d64f51e92a278c69923e90017e5e24cf44e30d3e4219f0a742f5"
+      },
+      "pcm": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\pcm\\npc-ravenvoice_shout01.wav",
+        "sha256": "9fb06afa586540a0f7b67001bb8d7f006387a95b05d11c77e24af193a03ee758"
+      },
+      "sourcePcmFrames": 31427,
+      "channels": 1,
+      "sampleRate": 44100,
+      "durationSeconds": 0.7126303854875283,
+      "peakPcm16": 32751,
+      "firstAudiblePcm16Threshold16Seconds": 0.0,
+      "lastAudiblePcm16Threshold16Seconds": 0.6942630385487528,
+      "decodedPcm16Sha256": "16d56d3adfd9f64728126587a9051ca1fd46f19be555958e8e48b3c4838e1f63",
+      "pcmRoundtripIdentical": true,
+      "resampled": false,
+      "normalized": false,
+      "trimmed": false,
+      "decoded": true,
+      "audibleUnityPlaybackVerified": false
+    },
+    {
+      "id": "npc-raven_dashattack",
+      "sourceNames": [
+        "Raven_DashAttack.ogg"
+      ],
+      "source": {
+        "path": "D:\\elsword_2016\\asset_work\\raw\\data\\data069.kom\\Raven_DashAttack.ogg",
+        "sha256": "e9b090495bb4a9f85514f20c1b018db22cfec58404195c6366204f28276b2d5e"
+      },
+      "original": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\original\\npc-raven_dashattack.ogg",
+        "sha256": "e9b090495bb4a9f85514f20c1b018db22cfec58404195c6366204f28276b2d5e"
+      },
+      "pcm": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\pcm\\npc-raven_dashattack.wav",
+        "sha256": "aed7606fe7c9258a83c35f700974041a2e9524cd4172941ab781346d06965b0c"
+      },
+      "sourcePcmFrames": 16119,
+      "channels": 1,
+      "sampleRate": 44100,
+      "durationSeconds": 0.36551020408163265,
+      "peakPcm16": 32401,
+      "firstAudiblePcm16Threshold16Seconds": 0.0,
+      "lastAudiblePcm16Threshold16Seconds": 0.3649433106575964,
+      "decodedPcm16Sha256": "b3303162f27903a78b037af76f6e0197a442527d4aa9e222babbc9a993519bb9",
+      "pcmRoundtripIdentical": true,
+      "resampled": false,
+      "normalized": false,
+      "trimmed": false,
+      "decoded": true,
+      "audibleUnityPlaybackVerified": false
+    },
+    {
+      "id": "npc-raven_punchattack1",
+      "sourceNames": [
+        "Raven_PunchAttack1.ogg"
+      ],
+      "source": {
+        "path": "D:\\elsword_2016\\asset_work\\raw\\data\\data069.kom\\Raven_PunchAttack1.ogg",
+        "sha256": "5690bc271696fd8213d5ac0645c24358440dd5e7e0d734cab0538cdc0be3ac39"
+      },
+      "original": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\original\\npc-raven_punchattack1.ogg",
+        "sha256": "5690bc271696fd8213d5ac0645c24358440dd5e7e0d734cab0538cdc0be3ac39"
+      },
+      "pcm": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\pcm\\npc-raven_punchattack1.wav",
+        "sha256": "8701fb2fbf44b2115c2ec3a9e8a2396ed9bc9ce8dbe8f018d30d14a744476834"
+      },
+      "sourcePcmFrames": 13248,
+      "channels": 1,
+      "sampleRate": 44100,
+      "durationSeconds": 0.3004081632653061,
+      "peakPcm16": 24239,
+      "firstAudiblePcm16Threshold16Seconds": 0.0,
+      "lastAudiblePcm16Threshold16Seconds": 0.30038548752834465,
+      "decodedPcm16Sha256": "907b11b408880ff9e41ec7ce8a389680552d249a77c1017606d84d6626137bcc",
+      "pcmRoundtripIdentical": true,
+      "resampled": false,
+      "normalized": false,
+      "trimmed": false,
+      "decoded": true,
+      "audibleUnityPlaybackVerified": false
+    },
+    {
+      "id": "npc-raven_sp_canonblade",
+      "sourceNames": [
+        "Raven_SP_CanonBlade.ogg"
+      ],
+      "source": {
+        "path": "D:\\elsword_2016\\asset_work\\raw\\data\\data069.kom\\Raven_SP_CanonBlade.ogg",
+        "sha256": "8fdbd2e2236d907671efb5bf4d4b667203e7ef23ee8743c46e55c62c3dc7128f"
+      },
+      "original": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\original\\npc-raven_sp_canonblade.ogg",
+        "sha256": "8fdbd2e2236d907671efb5bf4d4b667203e7ef23ee8743c46e55c62c3dc7128f"
+      },
+      "pcm": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\pcm\\npc-raven_sp_canonblade.wav",
+        "sha256": "84ff62b5d339a17a2d74f5fbded9e35a8fb85d3dbfcaa2e77068b6d28b63781b"
+      },
+      "sourcePcmFrames": 116602,
+      "channels": 1,
+      "sampleRate": 44100,
+      "durationSeconds": 2.6440362811791385,
+      "peakPcm16": 32766,
+      "firstAudiblePcm16Threshold16Seconds": 0.0,
+      "lastAudiblePcm16Threshold16Seconds": 2.644013605442177,
+      "decodedPcm16Sha256": "068cb8795ac2781aafb6564ff0bf66f2ab268ae9711351fabef1622a96a8b7d0",
+      "pcmRoundtripIdentical": true,
+      "resampled": false,
+      "normalized": false,
+      "trimmed": false,
+      "decoded": true,
+      "audibleUnityPlaybackVerified": false
+    },
+    {
+      "id": "npc-raven_sp_maximum_cannon",
+      "sourceNames": [
+        "Raven_SP_Maximum_Cannon.ogg"
+      ],
+      "source": {
+        "path": "D:\\elsword_2016\\asset_work\\raw\\data\\data069.kom\\Raven_SP_Maximum_Cannon.ogg",
+        "sha256": "113d379d72a4c41d57a0a66073c5663abebe006dcc0a5f781e3e942a8d9c1f04"
+      },
+      "original": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\original\\npc-raven_sp_maximum_cannon.ogg",
+        "sha256": "113d379d72a4c41d57a0a66073c5663abebe006dcc0a5f781e3e942a8d9c1f04"
+      },
+      "pcm": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\pcm\\npc-raven_sp_maximum_cannon.wav",
+        "sha256": "bdc5a676a8b6d409eba3a129cc5a5730a8024edef1362635f629e7e51feddb3f"
+      },
+      "sourcePcmFrames": 87332,
+      "channels": 1,
+      "sampleRate": 44100,
+      "durationSeconds": 1.9803174603174603,
+      "peakPcm16": 32757,
+      "firstAudiblePcm16Threshold16Seconds": 0.0,
+      "lastAudiblePcm16Threshold16Seconds": 1.9401360544217687,
+      "decodedPcm16Sha256": "1b72e6e42b89c7d42240b1db7b0d1ecc645182b3f2b2ab0424736471541dc7c4",
+      "pcmRoundtripIdentical": true,
+      "resampled": false,
+      "normalized": false,
+      "trimmed": false,
+      "decoded": true,
+      "audibleUnityPlaybackVerified": false
+    },
+    {
+      "id": "npc-raven_sp_specialattack",
+      "sourceNames": [
+        "Raven_SP_SpecialAttack.ogg"
+      ],
+      "source": {
+        "path": "D:\\elsword_2016\\asset_work\\raw\\data\\data069.kom\\Raven_SP_SpecialAttack.ogg",
+        "sha256": "09e052e5d4b8fce6c04f7d3c62f334cde7b4848a545940e2309fef821c93f783"
+      },
+      "original": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\original\\npc-raven_sp_specialattack.ogg",
+        "sha256": "09e052e5d4b8fce6c04f7d3c62f334cde7b4848a545940e2309fef821c93f783"
+      },
+      "pcm": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\pcm\\npc-raven_sp_specialattack.wav",
+        "sha256": "daf61284269ac3d2c6db3a3be8943389383ec12a64e1784c53c7d0a8f1717e4b"
+      },
+      "sourcePcmFrames": 122920,
+      "channels": 1,
+      "sampleRate": 44100,
+      "durationSeconds": 2.787301587301587,
+      "peakPcm16": 20937,
+      "firstAudiblePcm16Threshold16Seconds": 1.326235827664399,
+      "lastAudiblePcm16Threshold16Seconds": 2.7853968253968255,
+      "decodedPcm16Sha256": "5d09f3b74e0aa75e359df41cdb6bb72b795c0233f3a8fc79a7ae449044537961",
+      "pcmRoundtripIdentical": true,
+      "resampled": false,
+      "normalized": false,
+      "trimmed": false,
+      "decoded": true,
+      "audibleUnityPlaybackVerified": false
+    },
+    {
+      "id": "npc-raven_steplanding",
+      "sourceNames": [
+        "Raven_StepLanding.ogg"
+      ],
+      "source": {
+        "path": "D:\\elsword_2016\\asset_work\\raw\\data\\data069.kom\\Raven_StepLanding.ogg",
+        "sha256": "e655a70b34b52905a1676869b75cc7902ce782aae6d86763cfd51bb0045df53e"
+      },
+      "original": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\original\\npc-raven_steplanding.ogg",
+        "sha256": "e655a70b34b52905a1676869b75cc7902ce782aae6d86763cfd51bb0045df53e"
+      },
+      "pcm": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\pcm\\npc-raven_steplanding.wav",
+        "sha256": "8e1c6f33f914d52449b091f9891fb360c6f9bc31438200c4fd5b503183dd4560"
+      },
+      "sourcePcmFrames": 23027,
+      "channels": 1,
+      "sampleRate": 44100,
+      "durationSeconds": 0.5221541950113379,
+      "peakPcm16": 32764,
+      "firstAudiblePcm16Threshold16Seconds": 0.0,
+      "lastAudiblePcm16Threshold16Seconds": 0.5145578231292517,
+      "decodedPcm16Sha256": "1d04bfdbf102264ecf1d1dd6b6d23fd64350ac01d2cfb251dcd8ff547efe7bae",
+      "pcmRoundtripIdentical": true,
+      "resampled": false,
+      "normalized": false,
+      "trimmed": false,
+      "decoded": true,
+      "audibleUnityPlaybackVerified": false
+    },
+    {
+      "id": "npc-step",
+      "sourceNames": [
+        "Step.ogg"
+      ],
+      "source": {
+        "path": "D:\\elsword_2016\\asset_work\\raw\\data\\data070.kom\\Step.ogg",
+        "sha256": "03c9e62b4df83458ccda786be00bac995c71013a540fbffae2f577e7377bd836"
+      },
+      "original": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\original\\npc-step.ogg",
+        "sha256": "03c9e62b4df83458ccda786be00bac995c71013a540fbffae2f577e7377bd836"
+      },
+      "pcm": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\pcm\\npc-step.wav",
+        "sha256": "864b17573f40a14c77db4d621d8968789bb6101cec5cb87ac4acba764768a3fd"
+      },
+      "sourcePcmFrames": 12784,
+      "channels": 1,
+      "sampleRate": 44100,
+      "durationSeconds": 0.2898866213151927,
+      "peakPcm16": 3583,
+      "firstAudiblePcm16Threshold16Seconds": 0.0,
+      "lastAudiblePcm16Threshold16Seconds": 0.2898639455782313,
+      "decodedPcm16Sha256": "729e3badc98638b04332a8f5545e1872637db0b89fc515172b0f3600117bf19b",
+      "pcmRoundtripIdentical": true,
+      "resampled": false,
+      "normalized": false,
+      "trimmed": false,
+      "decoded": true,
+      "audibleUnityPlaybackVerified": false
+    }
+  ],
+  "sourceTimelinesPreserved": true,
+  "sourceClockPolicy": "Original sounds-candidate source state cues and GameModel callbacks remain authoritative; decoding adds no new cue or timing.",
+  "offlineDecoded": true,
+  "actualUnityPlaybackVerified": false,
+  "sourceEvidence": [
+    {
+      "name": "Airship_SwordMan_Slash1.ogg",
+      "sha256": "19f4b8e90481456ce8365a0b8c7d3c9dc3562c22d264671f91b72f01f7c470e0",
+      "archive": "D:\\elsword-na-2016\\data\\data074.kom",
+      "ordinal": 21,
+      "rawPath": "raw/data/data074.kom/Airship_SwordMan_Slash1.ogg",
+      "bytes": 5999,
+      "equivalentSources": [
+        {
+          "archive": "data/data074.kom",
+          "ordinal": 21
+        }
+      ],
+      "offset": 174735,
+      "compressedSha256": "ca55727c6d00c9b40b3f24f79d8e3c3e93570fb1246d0a09746b1d56a9972e00",
+      "verifiedTargetSha256": "19f4b8e90481456ce8365a0b8c7d3c9dc3562c22d264671f91b72f01f7c470e0"
+    },
+    {
+      "name": "Airship_SwordMan_StabDown.ogg",
+      "sha256": "1ceafe05cd05247b25829c7464335a7b0c8025a0d8dc01f3a568b0ae70155019",
+      "archive": "D:\\elsword-na-2016\\data\\data074.kom",
+      "ordinal": 25,
+      "rawPath": "raw/data/data074.kom/Airship_SwordMan_StabDown.ogg",
+      "bytes": 5354,
+      "equivalentSources": [
+        {
+          "archive": "data/data074.kom",
+          "ordinal": 25
+        }
+      ],
+      "offset": 196468,
+      "compressedSha256": "e806f1e07e9b3c80f09e88fa320d8b26a856444a8dbdb3a221b2ceab8741bead",
+      "verifiedTargetSha256": "1ceafe05cd05247b25829c7464335a7b0c8025a0d8dc01f3a568b0ae70155019"
+    },
+    {
+      "name": "Airship_SwordMan_StabUp.ogg",
+      "sha256": "e109b57f64f0cc94d2d89bd99a5244e8913df81c3ab75f4428ea04d02d220c4f",
+      "archive": "D:\\elsword-na-2016\\data\\data074.kom",
+      "ordinal": 26,
+      "rawPath": "raw/data/data074.kom/Airship_SwordMan_StabUp.ogg",
+      "bytes": 6253,
+      "equivalentSources": [
+        {
+          "archive": "data/data074.kom",
+          "ordinal": 26
+        }
+      ],
+      "offset": 201154,
+      "compressedSha256": "9d90be46036b2ec405c5d4ba5b2005a219ebd31cb3dbfcfb01197ce0aabad447",
+      "verifiedTargetSha256": "e109b57f64f0cc94d2d89bd99a5244e8913df81c3ab75f4428ea04d02d220c4f"
+    },
+    {
+      "name": "Airship_Gunner_GunShot.ogg",
+      "sha256": "97ad4a23e0ef838ade3ecdab5738ba3eff2bb90d9296a3dbef79536404474666",
+      "archive": "D:\\elsword-na-2016\\data\\data074.kom",
+      "ordinal": 0,
+      "rawPath": "raw/data/data074.kom/Airship_Gunner_GunShot.ogg",
+      "bytes": 9390,
+      "equivalentSources": [
+        {
+          "archive": "data/data074.kom",
+          "ordinal": 0
+        }
+      ],
+      "offset": 24244,
+      "compressedSha256": "0805d7a71ed74783a79e5d83ec6863cfcfd350989f31d6ef88a452ca22212486",
+      "verifiedTargetSha256": "97ad4a23e0ef838ade3ecdab5738ba3eff2bb90d9296a3dbef79536404474666"
+    },
+    {
+      "name": "Airship_Gunner_RollingStandUp.ogg",
+      "sha256": "8f2545024d6a94f3be2eab987fbcc748814d0b2133eb6e99e5c732b21b0c2876",
+      "archive": "D:\\elsword-na-2016\\data\\data074.kom",
+      "ordinal": 2,
+      "rawPath": "raw/data/data074.kom/Airship_Gunner_RollingStandUp.ogg",
+      "bytes": 6747,
+      "equivalentSources": [
+        {
+          "archive": "data/data074.kom",
+          "ordinal": 2
+        }
+      ],
+      "offset": 38643,
+      "compressedSha256": "0d496a688fcf81c6b9b030b2ce4f8170c1a5c780391aed9b1df5ed223be2fb3e",
+      "verifiedTargetSha256": "8f2545024d6a94f3be2eab987fbcc748814d0b2133eb6e99e5c732b21b0c2876"
+    },
+    {
+      "name": "Airship_High_Kick.ogg",
+      "sha256": "9c9a915caab9e7e3ed6026245cf7c5738bd2d95ccb36d2a477a47c5766f3a806",
+      "archive": "D:\\elsword-na-2016\\data\\data074.kom",
+      "ordinal": 6,
+      "rawPath": "raw/data/data074.kom/Airship_High_Kick.ogg",
+      "bytes": 5458,
+      "equivalentSources": [
+        {
+          "archive": "data/data074.kom",
+          "ordinal": 6
+        }
+      ],
+      "offset": 81809,
+      "compressedSha256": "f5f8f4cc378660098d6e0cc92cc9258fcb4109c5db16023ac25eeb61bb90f066",
+      "verifiedTargetSha256": "9c9a915caab9e7e3ed6026245cf7c5738bd2d95ccb36d2a477a47c5766f3a806"
+    },
+    {
+      "name": "Airship_High_Slash1.ogg",
+      "sha256": "2cb7e50d41f87e4718377a832ff5ffdb35032b2b407758d319c42b27821a7411",
+      "archive": "D:\\elsword-na-2016\\data\\data074.kom",
+      "ordinal": 8,
+      "rawPath": "raw/data/data074.kom/Airship_High_Slash1.ogg",
+      "bytes": 6432,
+      "equivalentSources": [
+        {
+          "archive": "data/data074.kom",
+          "ordinal": 8
+        }
+      ],
+      "offset": 99409,
+      "compressedSha256": "43b6350eba2c060555e236ede2e50de3eca09bd631ad1192a5c619849bc74b25",
+      "verifiedTargetSha256": "2cb7e50d41f87e4718377a832ff5ffdb35032b2b407758d319c42b27821a7411"
+    },
+    {
+      "name": "Airship_High_WaitZero1.ogg",
+      "sha256": "37df23dd2a398582c63a0668800ad8d610016d4a86c8e2ba927296f2f32ac5cb",
+      "archive": "D:\\elsword-na-2016\\data\\data074.kom",
+      "ordinal": 11,
+      "rawPath": "raw/data/data074.kom/Airship_High_WaitZero1.ogg",
+      "bytes": 5236,
+      "equivalentSources": [
+        {
+          "archive": "data/data074.kom",
+          "ordinal": 11
+        }
+      ],
+      "offset": 117407,
+      "compressedSha256": "ba60c3724e5df0cb1b1c2a1e72050ad6a300cd57e93c1f4185810ce886635b1a",
+      "verifiedTargetSha256": "37df23dd2a398582c63a0668800ad8d610016d4a86c8e2ba927296f2f32ac5cb"
+    },
+    {
+      "name": "Airship_High_WaitZero2.ogg",
+      "sha256": "3006f578c5967df5bf512b7ddaa091143bf7db8445f4332853197594da57de07",
+      "archive": "D:\\elsword-na-2016\\data\\data074.kom",
+      "ordinal": 12,
+      "rawPath": "raw/data/data074.kom/Airship_High_WaitZero2.ogg",
+      "bytes": 6351,
+      "equivalentSources": [
+        {
+          "archive": "data/data074.kom",
+          "ordinal": 12
+        }
+      ],
+      "offset": 121980,
+      "compressedSha256": "4ea0edec666323f369ad6b57b44194680588d59321a4ff7e8ba829fa791b0363",
+      "verifiedTargetSha256": "3006f578c5967df5bf512b7ddaa091143bf7db8445f4332853197594da57de07"
+    },
+    {
+      "name": "Airship_RepairMan_Attack1.ogg",
+      "sha256": "90ce4cda7632796121cf991d7d0c4c040e889a64b0dbce975c8c61ed040b142f",
+      "archive": "D:\\elsword-na-2016\\data\\data074.kom",
+      "ordinal": 13,
+      "rawPath": "raw/data/data074.kom/Airship_RepairMan_Attack1.ogg",
+      "bytes": 5795,
+      "equivalentSources": [
+        {
+          "archive": "data/data074.kom",
+          "ordinal": 13
+        }
+      ],
+      "offset": 127643,
+      "compressedSha256": "d913145ed6a8058fcfffead68dfb04a72db9702dbd5ed2b16bda1fbd2a31d580",
+      "verifiedTargetSha256": "90ce4cda7632796121cf991d7d0c4c040e889a64b0dbce975c8c61ed040b142f"
+    },
+    {
+      "name": "Airship_RepairMan_Attack2.ogg",
+      "sha256": "3a77021933a444e94095f740649ba5a2c38955db25923ceb66da41bc56e7d04c",
+      "archive": "D:\\elsword-na-2016\\data\\data074.kom",
+      "ordinal": 14,
+      "rawPath": "raw/data/data074.kom/Airship_RepairMan_Attack2.ogg",
+      "bytes": 4900,
+      "equivalentSources": [
+        {
+          "archive": "data/data074.kom",
+          "ordinal": 14
+        }
+      ],
+      "offset": 132787,
+      "compressedSha256": "53d387354c65ec7ca00487703cf223423a2a066afd22124cc9b9292ea89c9db9",
+      "verifiedTargetSha256": "3a77021933a444e94095f740649ba5a2c38955db25923ceb66da41bc56e7d04c"
+    },
+    {
+      "name": "Airship_RepairMan_Repair.ogg",
+      "sha256": "1b1a512d99f589dc67c9c07809a2ed825b30b04b7e57ba1102c0c90b2246bc85",
+      "archive": "D:\\elsword-na-2016\\data\\data074.kom",
+      "ordinal": 18,
+      "rawPath": "raw/data/data074.kom/Airship_RepairMan_Repair.ogg",
+      "bytes": 6746,
+      "equivalentSources": [
+        {
+          "archive": "data/data074.kom",
+          "ordinal": 18
+        }
+      ],
+      "offset": 151798,
+      "compressedSha256": "e83c47dac6f4812a2bcd875b3cc8ac054d7149a5525dca2fc44affb00b5130f7",
+      "verifiedTargetSha256": "1b1a512d99f589dc67c9c07809a2ed825b30b04b7e57ba1102c0c90b2246bc85"
+    },
+    {
+      "name": "AlteraCutScene_ArmourRattle.ogg",
+      "sha256": "6a4b752242b1901240d568edd725c02f1a7c8988bcba631469bcb84d12f7ca63",
+      "archive": "D:\\elsword-na-2016\\data\\data071.kom",
+      "ordinal": 2,
+      "rawPath": "raw/data/data071.kom/AlteraCutScene_ArmourRattle.ogg",
+      "bytes": 19169,
+      "equivalentSources": [
+        {
+          "archive": "data/data071.kom",
+          "ordinal": 2
+        }
+      ],
+      "offset": 52723,
+      "compressedSha256": "e87904e6f9cdf13e388efeb2382a85ae87a6735390d494af2e2d700a80ed267e",
+      "verifiedTargetSha256": "6a4b752242b1901240d568edd725c02f1a7c8988bcba631469bcb84d12f7ca63"
+    },
+    {
+      "name": "AlteraCutScene_BigJump.ogg",
+      "sha256": "571b574413995d9fc8a1c254e3e31bdf3f6fad478cc64d9e23486741a10b4b3a",
+      "archive": "D:\\elsword-na-2016\\data\\data071.kom",
+      "ordinal": 3,
+      "rawPath": "raw/data/data071.kom/AlteraCutScene_BigJump.ogg",
+      "bytes": 30084,
+      "equivalentSources": [
+        {
+          "archive": "data/data071.kom",
+          "ordinal": 3
+        }
+      ],
+      "offset": 70268,
+      "compressedSha256": "989ce2eb1b51e944754faa8fbc99aa269c886149eb4417ffb1a0767d2bc52a0c",
+      "verifiedTargetSha256": "571b574413995d9fc8a1c254e3e31bdf3f6fad478cc64d9e23486741a10b4b3a"
+    },
+    {
+      "name": "AlteraCutScene_Grab.ogg",
+      "sha256": "c3c7fff246108be7e824192613679f6f9eecf910c55531e8d42806dda3e93b06",
+      "archive": "D:\\elsword-na-2016\\data\\data071.kom",
+      "ordinal": 4,
+      "rawPath": "raw/data/data071.kom/AlteraCutScene_Grab.ogg",
+      "bytes": 18738,
+      "equivalentSources": [
+        {
+          "archive": "data/data071.kom",
+          "ordinal": 4
+        }
+      ],
+      "offset": 98880,
+      "compressedSha256": "cc19c6238d8788974971698494e0685e86679507d6f3f74fa98b5816beba49d3",
+      "verifiedTargetSha256": "c3c7fff246108be7e824192613679f6f9eecf910c55531e8d42806dda3e93b06"
+    },
+    {
+      "name": "AlteraCutScene_JumpLand.ogg",
+      "sha256": "4297ed9ad1b5e2aa2cc9df3792d5bc7fe9cdb66a582e57a343bacc1ccbb20fb4",
+      "archive": "D:\\elsword-na-2016\\data\\data071.kom",
+      "ordinal": 5,
+      "rawPath": "raw/data/data071.kom/AlteraCutScene_JumpLand.ogg",
+      "bytes": 80502,
+      "equivalentSources": [
+        {
+          "archive": "data/data071.kom",
+          "ordinal": 5
+        }
+      ],
+      "offset": 115980,
+      "compressedSha256": "7095c6d4ae41951ebf817afca0074610c82c1b97ed043a4e83062062cea85f67",
+      "verifiedTargetSha256": "4297ed9ad1b5e2aa2cc9df3792d5bc7fe9cdb66a582e57a343bacc1ccbb20fb4"
+    },
+    {
+      "name": "AlteraCutScene_Whoosh.ogg",
+      "sha256": "fae0de26eaaf23c581a6e0b965a0df4ea062e2826452f74c2dfe46e205302a0e",
+      "archive": "D:\\elsword-na-2016\\data\\data071.kom",
+      "ordinal": 9,
+      "rawPath": "raw/data/data071.kom/AlteraCutScene_Whoosh.ogg",
+      "bytes": 89421,
+      "equivalentSources": [
+        {
+          "archive": "data/data071.kom",
+          "ordinal": 9
+        }
+      ],
+      "offset": 321568,
+      "compressedSha256": "b2f6e26beaae8be294baf6a86461b15b132913cd45ebc9c41e747fb1a3b75e6f",
+      "verifiedTargetSha256": "fae0de26eaaf23c581a6e0b965a0df4ea062e2826452f74c2dfe46e205302a0e"
+    },
+    {
+      "name": "Broken_Metal.ogg",
+      "sha256": "c58a66adb47f53fe43b6f66b76e0d47d23f0398da9629cb5d60ac2529a0a20c1",
+      "archive": "D:\\elsword-na-2016\\data\\data070.kom",
+      "ordinal": 14,
+      "rawPath": "raw/data/data070.kom/Broken_Metal.ogg",
+      "bytes": 13586,
+      "equivalentSources": [
+        {
+          "archive": "data/data070.kom",
+          "ordinal": 14
+        }
+      ],
+      "offset": 271015,
+      "compressedSha256": "19feee7276be763af0442039e36b76dc8c39fb0854785acb3e7c76e88ad913fe",
+      "verifiedTargetSha256": "c58a66adb47f53fe43b6f66b76e0d47d23f0398da9629cb5d60ac2529a0a20c1"
+    },
+    {
+      "name": "BunkerCannon_Attack1.ogg",
+      "sha256": "729be02be0f149a5eeb51e8f1133780e87d0a69cabbc7eb7b989abaf76eb2f81",
+      "archive": "D:\\elsword-na-2016\\data\\data071.kom",
+      "ordinal": 73,
+      "rawPath": "raw/data/data071.kom/BunkerCannon_Attack1.ogg",
+      "bytes": 5209,
+      "equivalentSources": [
+        {
+          "archive": "data/data071.kom",
+          "ordinal": 73
+        }
+      ],
+      "offset": 22047611,
+      "compressedSha256": "0c8686bbc5cde7666e9b45b7c3f9f6a89c8e2889f1f910ef21dad7a237aa2acd",
+      "verifiedTargetSha256": "729be02be0f149a5eeb51e8f1133780e87d0a69cabbc7eb7b989abaf76eb2f81"
+    },
+    {
+      "name": "BunkerCannon_Attack1_2.ogg",
+      "sha256": "91596dbdf9c58195bc1c8cd430b0ef9895e392501d8c036a8986915990fa00fc",
+      "archive": "D:\\elsword-na-2016\\data\\data071.kom",
+      "ordinal": 74,
+      "rawPath": "raw/data/data071.kom/BunkerCannon_Attack1_2.ogg",
+      "bytes": 5439,
+      "equivalentSources": [
+        {
+          "archive": "data/data071.kom",
+          "ordinal": 74
+        }
+      ],
+      "offset": 22052157,
+      "compressedSha256": "d539be0ca5d89c77f2bdcda66ce881bdf30512aaff4540ae73a0308dc889a9c1",
+      "verifiedTargetSha256": "91596dbdf9c58195bc1c8cd430b0ef9895e392501d8c036a8986915990fa00fc"
+    },
+    {
+      "name": "BunkerCannon_Attack3_MoveDown.ogg",
+      "sha256": "ab393500ff05bc91c45fe9fda9ddbceedc2657c06da93550142be73251498eed",
+      "archive": "D:\\elsword-na-2016\\data\\data071.kom",
+      "ordinal": 75,
+      "rawPath": "raw/data/data071.kom/BunkerCannon_Attack3_MoveDown.ogg",
+      "bytes": 7269,
+      "equivalentSources": [
+        {
+          "archive": "data/data071.kom",
+          "ordinal": 75
+        }
+      ],
+      "offset": 22056939,
+      "compressedSha256": "b16e14bd512e7dd487869bf8ad8c48dc2c639352eebdc03d1ed907aadeb28487",
+      "verifiedTargetSha256": "ab393500ff05bc91c45fe9fda9ddbceedc2657c06da93550142be73251498eed"
+    },
+    {
+      "name": "BunkerCannon_Attack3_MoveUp.ogg",
+      "sha256": "6285bfda0628081f77608e0515e578277dca1ecf1f97bc5040cf1189608db7e7",
+      "archive": "D:\\elsword-na-2016\\data\\data071.kom",
+      "ordinal": 76,
+      "rawPath": "raw/data/data071.kom/BunkerCannon_Attack3_MoveUp.ogg",
+      "bytes": 7240,
+      "equivalentSources": [
+        {
+          "archive": "data/data071.kom",
+          "ordinal": 76
+        }
+      ],
+      "offset": 22063588,
+      "compressedSha256": "56a0b83e8127ca043afa09db59820c86d5ace24fc59660bdd3157ad948e0e08f",
+      "verifiedTargetSha256": "6285bfda0628081f77608e0515e578277dca1ecf1f97bc5040cf1189608db7e7"
+    },
+    {
+      "name": "BunkerCannon_Broken.ogg",
+      "sha256": "838084d27a6bbcacbcc06e7be5f4c32178c94400a5242317ec53a6590228aae4",
+      "archive": "D:\\elsword-na-2016\\data\\data071.kom",
+      "ordinal": 77,
+      "rawPath": "raw/data/data071.kom/BunkerCannon_Broken.ogg",
+      "bytes": 24219,
+      "equivalentSources": [
+        {
+          "archive": "data/data071.kom",
+          "ordinal": 77
+        }
+      ],
+      "offset": 22070211,
+      "compressedSha256": "adfc0c0b2dc63e1252b40981aac6c518e47c6bf30b259aeff6b3d8a458e4f9f1",
+      "verifiedTargetSha256": "838084d27a6bbcacbcc06e7be5f4c32178c94400a5242317ec53a6590228aae4"
+    },
+    {
+      "name": "CannonBig_AttackCylinder1.ogg",
+      "sha256": "8a40789fb7735a39a2175a323e39b353fe76e01834b66e85a848ed016fbd08a9",
+      "archive": "D:\\elsword-na-2016\\data\\data071.kom",
+      "ordinal": 78,
+      "rawPath": "raw/data/data071.kom/CannonBig_AttackCylinder1.ogg",
+      "bytes": 8568,
+      "equivalentSources": [
+        {
+          "archive": "data/data071.kom",
+          "ordinal": 78
+        }
+      ],
+      "offset": 22093838,
+      "compressedSha256": "17b70dae5b584077885709fd7a9311daff2512979bfbf1771a4afb8a1bfd6123",
+      "verifiedTargetSha256": "8a40789fb7735a39a2175a323e39b353fe76e01834b66e85a848ed016fbd08a9"
+    },
+    {
+      "name": "CannonBig_AttackCylinder2.ogg",
+      "sha256": "cc2f8f8587a6330b5a1576fce1d16780edd13682f56ffb290db56144f064faaa",
+      "archive": "D:\\elsword-na-2016\\data\\data071.kom",
+      "ordinal": 79,
+      "rawPath": "raw/data/data071.kom/CannonBig_AttackCylinder2.ogg",
+      "bytes": 8612,
+      "equivalentSources": [
+        {
+          "archive": "data/data071.kom",
+          "ordinal": 79
+        }
+      ],
+      "offset": 22101795,
+      "compressedSha256": "e95be8f71f747e14c99d6f7faacc1964d733fa3b0dbe12893d9d79484042da05",
+      "verifiedTargetSha256": "cc2f8f8587a6330b5a1576fce1d16780edd13682f56ffb290db56144f064faaa"
+    },
+    {
+      "name": "CannonBig_AttackCylinder3.ogg",
+      "sha256": "26a97c19829fe0f5ffd6b169e0bcd2b9a9778acbcbc3892c521f41ba467aa137",
+      "archive": "D:\\elsword-na-2016\\data\\data071.kom",
+      "ordinal": 80,
+      "rawPath": "raw/data/data071.kom/CannonBig_AttackCylinder3.ogg",
+      "bytes": 8496,
+      "equivalentSources": [
+        {
+          "archive": "data/data071.kom",
+          "ordinal": 80
+        }
+      ],
+      "offset": 22109793,
+      "compressedSha256": "3d9661532ef163523c04aad0907c829524ef42cc6a3fa0e03fed26bee83243e0",
+      "verifiedTargetSha256": "26a97c19829fe0f5ffd6b169e0bcd2b9a9778acbcbc3892c521f41ba467aa137"
+    },
+    {
+      "name": "CannonBig_AttackSpin1.ogg",
+      "sha256": "3aba5565e35ad4bbfbbc1263e98e4766b35aeebff498da3cf6647f03449c9736",
+      "archive": "D:\\elsword-na-2016\\data\\data071.kom",
+      "ordinal": 81,
+      "rawPath": "raw/data/data071.kom/CannonBig_AttackSpin1.ogg",
+      "bytes": 11485,
+      "equivalentSources": [
+        {
+          "archive": "data/data071.kom",
+          "ordinal": 81
+        }
+      ],
+      "offset": 22117672,
+      "compressedSha256": "0906e7e435424f8bdd39df7a081c2750a1f6cbaec1f5b2896946647d4e4c8249",
+      "verifiedTargetSha256": "3aba5565e35ad4bbfbbc1263e98e4766b35aeebff498da3cf6647f03449c9736"
+    },
+    {
+      "name": "CannonBig_AttackSpin2.ogg",
+      "sha256": "55dad99c885f416b0a4a8c741480e6f06134f13fc309959784507acd1464a2d2",
+      "archive": "D:\\elsword-na-2016\\data\\data071.kom",
+      "ordinal": 82,
+      "rawPath": "raw/data/data071.kom/CannonBig_AttackSpin2.ogg",
+      "bytes": 16137,
+      "equivalentSources": [
+        {
+          "archive": "data/data071.kom",
+          "ordinal": 82
+        }
+      ],
+      "offset": 22128556,
+      "compressedSha256": "1ece9c0e9af93fb5e7da5c5fb95a5468be6e3ead383d38a6b94f5ac7cc41e3a1",
+      "verifiedTargetSha256": "55dad99c885f416b0a4a8c741480e6f06134f13fc309959784507acd1464a2d2"
+    },
+    {
+      "name": "CannonBig_AttackSpin3.ogg",
+      "sha256": "ba6cfe66b554c7fe11b7dc385fd9d6a226f550717b83573bb867039a7cbd80e1",
+      "archive": "D:\\elsword-na-2016\\data\\data071.kom",
+      "ordinal": 83,
+      "rawPath": "raw/data/data071.kom/CannonBig_AttackSpin3.ogg",
+      "bytes": 5659,
+      "equivalentSources": [
+        {
+          "archive": "data/data071.kom",
+          "ordinal": 83
+        }
+      ],
+      "offset": 22144056,
+      "compressedSha256": "13dc9c8f6e03e847ffb17d7909858752c3aebea66285f074ce5637fca6c9272f",
+      "verifiedTargetSha256": "ba6cfe66b554c7fe11b7dc385fd9d6a226f550717b83573bb867039a7cbd80e1"
+    },
+    {
+      "name": "CannonBig_Bullet.ogg",
+      "sha256": "046fed2d4a950454a6586afa19f5d3b8a4aa660db72a4f7fb6c831b65b1d5886",
+      "archive": "D:\\elsword-na-2016\\data\\data071.kom",
+      "ordinal": 84,
+      "rawPath": "raw/data/data071.kom/CannonBig_Bullet.ogg",
+      "bytes": 11539,
+      "equivalentSources": [
+        {
+          "archive": "data/data071.kom",
+          "ordinal": 84
+        }
+      ],
+      "offset": 22149064,
+      "compressedSha256": "75fdfffc5486f245f905075442e8358372e13dccb84751b80c63131527f6b6fd",
+      "verifiedTargetSha256": "046fed2d4a950454a6586afa19f5d3b8a4aa660db72a4f7fb6c831b65b1d5886"
+    },
+    {
+      "name": "CannonBig_Cartridge.ogg",
+      "sha256": "9dbc77cf2f7c0ad0c8980b89d9cf53fdf45136c03b73e1f33fe64e9e9e87ae5e",
+      "archive": "D:\\elsword-na-2016\\data\\data071.kom",
+      "ordinal": 85,
+      "rawPath": "raw/data/data071.kom/CannonBig_Cartridge.ogg",
+      "bytes": 10333,
+      "equivalentSources": [
+        {
+          "archive": "data/data071.kom",
+          "ordinal": 85
+        }
+      ],
+      "offset": 22160013,
+      "compressedSha256": "8291bc49b088a88c0af704038c9219e3b5d3b6093f0eeb73c245239204a89879",
+      "verifiedTargetSha256": "9dbc77cf2f7c0ad0c8980b89d9cf53fdf45136c03b73e1f33fe64e9e9e87ae5e"
+    },
+    {
+      "name": "CannonBig_Flame.ogg",
+      "sha256": "b7f0423766e9e87ddf79b40488f8726d74074d746c660ff7650cd08ba3974d7d",
+      "archive": "D:\\elsword-na-2016\\data\\data071.kom",
+      "ordinal": 86,
+      "rawPath": "raw/data/data071.kom/CannonBig_Flame.ogg",
+      "bytes": 18845,
+      "equivalentSources": [
+        {
+          "archive": "data/data071.kom",
+          "ordinal": 86
+        }
+      ],
+      "offset": 22169647,
+      "compressedSha256": "2c36dfec243b0b62a714a981a3bdaf83ae0f60d4d3ba1590cbc6f11fa377cd0e",
+      "verifiedTargetSha256": "b7f0423766e9e87ddf79b40488f8726d74074d746c660ff7650cd08ba3974d7d"
+    },
+    {
+      "name": "CannonBig_MoveDown.ogg",
+      "sha256": "0da73b1ffc8c150267be679f3d8a269fc3748d95a5b8beb00095f1c6b1c5feed",
+      "archive": "D:\\elsword-na-2016\\data\\data071.kom",
+      "ordinal": 87,
+      "rawPath": "raw/data/data071.kom/CannonBig_MoveDown.ogg",
+      "bytes": 8587,
+      "equivalentSources": [
+        {
+          "archive": "data/data071.kom",
+          "ordinal": 87
+        }
+      ],
+      "offset": 22187895,
+      "compressedSha256": "1c6b1a46320ff17be5bad43cc1bc940b2e884ec9d10171ce611bbd1d4b595fc7",
+      "verifiedTargetSha256": "0da73b1ffc8c150267be679f3d8a269fc3748d95a5b8beb00095f1c6b1c5feed"
+    },
+    {
+      "name": "CannonBig_MoveUp.ogg",
+      "sha256": "f7da9d5bb3b8231470e51343415129187a1b131a6f82c25ab737d729daa037f9",
+      "archive": "D:\\elsword-na-2016\\data\\data071.kom",
+      "ordinal": 88,
+      "rawPath": "raw/data/data071.kom/CannonBig_MoveUp.ogg",
+      "bytes": 7321,
+      "equivalentSources": [
+        {
+          "archive": "data/data071.kom",
+          "ordinal": 88
+        }
+      ],
+      "offset": 22195862,
+      "compressedSha256": "208b9e1afcd9238e622f83c6de6c75f92936dbc9a43d6541a0dbf2ccffdd9e65",
+      "verifiedTargetSha256": "f7da9d5bb3b8231470e51343415129187a1b131a6f82c25ab737d729daa037f9"
+    },
+    {
+      "name": "CannonBig_Smoke.ogg",
+      "sha256": "3db08fb569658ed6d941e60dc3c73fc5f33c1d7329087bb7bcfaf5a47501459e",
+      "archive": "D:\\elsword-na-2016\\data\\data071.kom",
+      "ordinal": 89,
+      "rawPath": "raw/data/data071.kom/CannonBig_Smoke.ogg",
+      "bytes": 21558,
+      "equivalentSources": [
+        {
+          "archive": "data/data071.kom",
+          "ordinal": 89
+        }
+      ],
+      "offset": 22202562,
+      "compressedSha256": "ca2da6f970dfdb8ca64e7bdf12cee752a9a0764b85feba3ecd518db3d8e6d2f0",
+      "verifiedTargetSha256": "3db08fb569658ed6d941e60dc3c73fc5f33c1d7329087bb7bcfaf5a47501459e"
+    },
+    {
+      "name": "Explosion.ogg",
+      "sha256": "26a63c0fc7d25484500f32a383b0fe167d4eb5d561345d07470c51361620a200",
+      "archive": "D:\\elsword-na-2016\\data\\data070.kom",
+      "ordinal": 98,
+      "rawPath": "raw/data/data070.kom/Explosion.ogg",
+      "bytes": 18653,
+      "equivalentSources": [
+        {
+          "archive": "data/data070.kom",
+          "ordinal": 98
+        }
+      ],
+      "offset": 4177617,
+      "compressedSha256": "46354636aba7fd6697c7fdf6ad32c8b7728743efdad56dac27fb78b0ee46964e",
+      "verifiedTargetSha256": "26a63c0fc7d25484500f32a383b0fe167d4eb5d561345d07470c51361620a200"
+    },
+    {
+      "name": "JumpLand.ogg",
+      "sha256": "cfefffe69cf11ed81efa6af418fdee51876a429ae1ea05165ee4e98e226741af",
+      "archive": "D:\\elsword-na-2016\\data\\data070.kom",
+      "ordinal": 247,
+      "rawPath": "raw/data/data070.kom/JumpLand.ogg",
+      "bytes": 5816,
+      "equivalentSources": [
+        {
+          "archive": "data/data070.kom",
+          "ordinal": 247
+        }
+      ],
+      "offset": 14830657,
+      "compressedSha256": "02541ee5195c6d9560314e241921508836943f5bc9eb59e3418bde91e17c4685",
+      "verifiedTargetSha256": "cfefffe69cf11ed81efa6af418fdee51876a429ae1ea05165ee4e98e226741af"
+    },
+    {
+      "name": "MachineGun_Bullet.ogg",
+      "sha256": "c011dfad63395dc7d891151f36d8435dcfe226e79b86893d85e2ebafd568d820",
+      "archive": "D:\\elsword-na-2016\\data\\data071.kom",
+      "ordinal": 115,
+      "rawPath": "raw/data/data071.kom/MachineGun_Bullet.ogg",
+      "bytes": 8084,
+      "equivalentSources": [
+        {
+          "archive": "data/data071.kom",
+          "ordinal": 115
+        }
+      ],
+      "offset": 22538234,
+      "compressedSha256": "e7b16c76cc7ddc0b5c933d72c972e2bab7d8253fef4d2022974b5a1e65f2d46e",
+      "verifiedTargetSha256": "c011dfad63395dc7d891151f36d8435dcfe226e79b86893d85e2ebafd568d820"
+    },
+    {
+      "name": "MiniCannonBall_Shot.ogg",
+      "sha256": "ec1949611e94026dcaeac71b90c1210c5c8fa7b870a9482af3043f1c8039daea",
+      "archive": "D:\\elsword-na-2016\\data\\data071.kom",
+      "ordinal": 117,
+      "rawPath": "raw/data/data071.kom/MiniCannonBall_Shot.ogg",
+      "bytes": 11290,
+      "equivalentSources": [
+        {
+          "archive": "data/data071.kom",
+          "ordinal": 117
+        }
+      ],
+      "offset": 22548747,
+      "compressedSha256": "3a9177b91ee89389f99f9849bb309e03225bff1de13857e96d83610fb228247b",
+      "verifiedTargetSha256": "ec1949611e94026dcaeac71b90c1210c5c8fa7b870a9482af3043f1c8039daea"
+    },
+    {
+      "name": "MiniCannon_AttackFire.ogg",
+      "sha256": "4b3ec21f68a568b8bf9295346eb3a8138e46bd85a3a5e6c97e8bc8b80e8b4527",
+      "archive": "D:\\elsword-na-2016\\data\\data071.kom",
+      "ordinal": 118,
+      "rawPath": "raw/data/data071.kom/MiniCannon_AttackFire.ogg",
+      "bytes": 19394,
+      "equivalentSources": [
+        {
+          "archive": "data/data071.kom",
+          "ordinal": 118
+        }
+      ],
+      "offset": 22559439,
+      "compressedSha256": "77523e8d3ac301548c33e8a8c850fe2366f19042bd9e4c2c7106f3ef413ebf5d",
+      "verifiedTargetSha256": "4b3ec21f68a568b8bf9295346eb3a8138e46bd85a3a5e6c97e8bc8b80e8b4527"
+    },
+    {
+      "name": "MiniCannon_AttackMoving.ogg",
+      "sha256": "087dd6360730c3415a57859d1e71002690f93a4b5b004dc1f494da7d00be8e1f",
+      "archive": "D:\\elsword-na-2016\\data\\data071.kom",
+      "ordinal": 119,
+      "rawPath": "raw/data/data071.kom/MiniCannon_AttackMoving.ogg",
+      "bytes": 10622,
+      "equivalentSources": [
+        {
+          "archive": "data/data071.kom",
+          "ordinal": 119
+        }
+      ],
+      "offset": 22578234,
+      "compressedSha256": "7acf54e7053162d0b5d5a98e0d79fb04c1f0bd6364d32333441353e89b69a52a",
+      "verifiedTargetSha256": "087dd6360730c3415a57859d1e71002690f93a4b5b004dc1f494da7d00be8e1f"
+    },
+    {
+      "name": "MiniCannon_AttackSmoke.ogg",
+      "sha256": "31d3b70cf3ab3bba988eb2db3b35fab0e71f95ac64737f396542a9e7269dc647",
+      "archive": "D:\\elsword-na-2016\\data\\data071.kom",
+      "ordinal": 120,
+      "rawPath": "raw/data/data071.kom/MiniCannon_AttackSmoke.ogg",
+      "bytes": 10527,
+      "equivalentSources": [
+        {
+          "archive": "data/data071.kom",
+          "ordinal": 120
+        }
+      ],
+      "offset": 22588252,
+      "compressedSha256": "afdcbd8e4bf4059a1ee8b7938241038569649942d705203d35f527df2d68f424",
+      "verifiedTargetSha256": "31d3b70cf3ab3bba988eb2db3b35fab0e71f95ac64737f396542a9e7269dc647"
+    },
+    {
+      "name": "MiniCannon_WaitStart1.ogg",
+      "sha256": "1fefe7df520efcde38874098c06bc1981e8a1eb3f470851f9e04d012f49e54ee",
+      "archive": "D:\\elsword-na-2016\\data\\data071.kom",
+      "ordinal": 121,
+      "rawPath": "raw/data/data071.kom/MiniCannon_WaitStart1.ogg",
+      "bytes": 7673,
+      "equivalentSources": [
+        {
+          "archive": "data/data071.kom",
+          "ordinal": 121
+        }
+      ],
+      "offset": 22598178,
+      "compressedSha256": "608afd4960da04f4a13e8b8b48da79adf01703f0ab04cd324473b06d61c59e50",
+      "verifiedTargetSha256": "1fefe7df520efcde38874098c06bc1981e8a1eb3f470851f9e04d012f49e54ee"
+    },
+    {
+      "name": "MiniCannon_WaitStart2.ogg",
+      "sha256": "662f88a4e5bcfaaa3ec1e741d6313ed75d844e044a812b29410c16d3116c7b5d",
+      "archive": "D:\\elsword-na-2016\\data\\data071.kom",
+      "ordinal": 122,
+      "rawPath": "raw/data/data071.kom/MiniCannon_WaitStart2.ogg",
+      "bytes": 9463,
+      "equivalentSources": [
+        {
+          "archive": "data/data071.kom",
+          "ordinal": 122
+        }
+      ],
+      "offset": 22605218,
+      "compressedSha256": "6658bfeaaf541f3cd710a311f1612cd17ad0652d8440f567439e262653f4db30",
+      "verifiedTargetSha256": "662f88a4e5bcfaaa3ec1e741d6313ed75d844e044a812b29410c16d3116c7b5d"
+    },
+    {
+      "name": "MiniCannon_WaitStart3.ogg",
+      "sha256": "39255a5d7786a40c782f684ccb9802e19f236284e809818a95562f42a187b0f8",
+      "archive": "D:\\elsword-na-2016\\data\\data071.kom",
+      "ordinal": 123,
+      "rawPath": "raw/data/data071.kom/MiniCannon_WaitStart3.ogg",
+      "bytes": 8052,
+      "equivalentSources": [
+        {
+          "archive": "data/data071.kom",
+          "ordinal": 123
+        }
+      ],
+      "offset": 22614072,
+      "compressedSha256": "6e5f6a6d4a9aa4a43148b941acce47569f0c923945b2a252a85cf93a985f87d8",
+      "verifiedTargetSha256": "39255a5d7786a40c782f684ccb9802e19f236284e809818a95562f42a187b0f8"
+    },
+    {
+      "name": "NPCRaven_Slash1.ogg",
+      "sha256": "69a6ba28872514f873b9da6fff43618270eac70b6ea1cb3074bd46c7ca64466c",
+      "archive": "D:\\elsword-na-2016\\data\\data069.kom",
+      "ordinal": 1119,
+      "rawPath": "raw/data/data069.kom/NPCRaven_Slash1.ogg",
+      "bytes": 8656,
+      "equivalentSources": [
+        {
+          "archive": "data/data069.kom",
+          "ordinal": 1119
+        }
+      ],
+      "offset": 37815935,
+      "compressedSha256": "a179ed21a2084dcf66d1f66fde084167b8c7f9436d3a3f9e7e1d54d714437ca2",
+      "verifiedTargetSha256": "69a6ba28872514f873b9da6fff43618270eac70b6ea1cb3074bd46c7ca64466c"
+    },
+    {
+      "name": "NPCRaven_Slash2.ogg",
+      "sha256": "a0b7ca0d55810f66c4000ea96fcec4edca654aec400f0a571414a8f897faa1ca",
+      "archive": "D:\\elsword-na-2016\\data\\data069.kom",
+      "ordinal": 1120,
+      "rawPath": "raw/data/data069.kom/NPCRaven_Slash2.ogg",
+      "bytes": 8323,
+      "equivalentSources": [
+        {
+          "archive": "data/data069.kom",
+          "ordinal": 1120
+        }
+      ],
+      "offset": 37824053,
+      "compressedSha256": "30a8f08b1a9eff89dbc1b47e98974af0f68c269725aa1a1a77f7d40e71b85f86",
+      "verifiedTargetSha256": "a0b7ca0d55810f66c4000ea96fcec4edca654aec400f0a571414a8f897faa1ca"
+    },
+    {
+      "name": "RavenVoice_CanonBlade.ogg",
+      "sha256": "2c6d6c11473ec7bf21a7e6ba1a26349513fc76576756b15e6484e7e3f253e0d9",
+      "archive": "D:\\elsword-na-2016\\data\\data097.kom",
+      "ordinal": 51,
+      "rawPath": "raw/data/data097.kom/RavenVoice_CanonBlade.ogg",
+      "bytes": 13556,
+      "equivalentSources": [
+        {
+          "archive": "data/data097.kom",
+          "ordinal": 51
+        }
+      ],
+      "offset": 664479,
+      "compressedSha256": "903c3d50cd37993c49c73dfb8a4d3d961f02c8d0efd09da4a98e9c23398e7e8f",
+      "verifiedTargetSha256": "2c6d6c11473ec7bf21a7e6ba1a26349513fc76576756b15e6484e7e3f253e0d9"
+    },
+    {
+      "name": "RavenVoice_DamageScream01.ogg",
+      "sha256": "a7a9896a287fc0d6854b61810b1636f560914be6fe2959baf4db6367768bf813",
+      "archive": "D:\\elsword-na-2016\\data\\data097.kom",
+      "ordinal": 73,
+      "rawPath": "raw/data/data097.kom/RavenVoice_DamageScream01.ogg",
+      "bytes": 8237,
+      "equivalentSources": [
+        {
+          "archive": "data/data097.kom",
+          "ordinal": 73
+        }
+      ],
+      "offset": 1171318,
+      "compressedSha256": "b9441581e2ecff891e417a616e65442013f71615f2282f8b6f23a04e11873e79",
+      "verifiedTargetSha256": "a7a9896a287fc0d6854b61810b1636f560914be6fe2959baf4db6367768bf813"
+    },
+    {
+      "name": "RavenVoice_DamageScream02.ogg",
+      "sha256": "def93ed96ad13733760bd4bf925d553e82735ad9d43911d4653d69424ef2089b",
+      "archive": "D:\\elsword-na-2016\\data\\data097.kom",
+      "ordinal": 75,
+      "rawPath": "raw/data/data097.kom/RavenVoice_DamageScream02.ogg",
+      "bytes": 7969,
+      "equivalentSources": [
+        {
+          "archive": "data/data097.kom",
+          "ordinal": 75
+        }
+      ],
+      "offset": 1184712,
+      "compressedSha256": "253e8b03341eaa3ceb4c2241d670255eb8a53a168ac8606f6fd755d409400476",
+      "verifiedTargetSha256": "def93ed96ad13733760bd4bf925d553e82735ad9d43911d4653d69424ef2089b"
+    },
+    {
+      "name": "RavenVoice_DamageScream03.ogg",
+      "sha256": "f7a2849b54bd0c22dc295b496df54a5d2e9cb6aba1fb778c0821828a9ac1fbda",
+      "archive": "D:\\elsword-na-2016\\data\\data097.kom",
+      "ordinal": 77,
+      "rawPath": "raw/data/data097.kom/RavenVoice_DamageScream03.ogg",
+      "bytes": 8757,
+      "equivalentSources": [
+        {
+          "archive": "data/data097.kom",
+          "ordinal": 77
+        }
+      ],
+      "offset": 1197286,
+      "compressedSha256": "56df611f6cdfc4b572a075f5e044300692f653f9c53d34af1b92ef110e683fe1",
+      "verifiedTargetSha256": "f7a2849b54bd0c22dc295b496df54a5d2e9cb6aba1fb778c0821828a9ac1fbda"
+    },
+    {
+      "name": "RavenVoice_DamageScream04.ogg",
+      "sha256": "354e8b8c6294f38d254f7dc07ba31320fcc57ba5fbfb67feb40374387513b278",
+      "archive": "D:\\elsword-na-2016\\data\\data097.kom",
+      "ordinal": 79,
+      "rawPath": "raw/data/data097.kom/RavenVoice_DamageScream04.ogg",
+      "bytes": 9949,
+      "equivalentSources": [
+        {
+          "archive": "data/data097.kom",
+          "ordinal": 79
+        }
+      ],
+      "offset": 1210664,
+      "compressedSha256": "dc7b41c4a9429fa668e9399cd784287842eaddd030f3bd863692dc3c5ea2fef7",
+      "verifiedTargetSha256": "354e8b8c6294f38d254f7dc07ba31320fcc57ba5fbfb67feb40374387513b278"
+    },
+    {
+      "name": "RavenVoice_DamageScream05.ogg",
+      "sha256": "33d2da00b836a42a5278b956abeec82326bed90cedb69d32d928135c013b60cb",
+      "archive": "D:\\elsword-na-2016\\data\\data097.kom",
+      "ordinal": 81,
+      "rawPath": "raw/data/data097.kom/RavenVoice_DamageScream05.ogg",
+      "bytes": 9136,
+      "equivalentSources": [
+        {
+          "archive": "data/data097.kom",
+          "ordinal": 81
+        }
+      ],
+      "offset": 1227182,
+      "compressedSha256": "5812dc75d14d2f5ffc75f2f2ac685c4f6518cf034cc183dbee5f27ecd4ebe81c",
+      "verifiedTargetSha256": "33d2da00b836a42a5278b956abeec82326bed90cedb69d32d928135c013b60cb"
+    },
+    {
+      "name": "RavenVoice_DieScream1.ogg",
+      "sha256": "07af74e611b6657f69ee56a588c7754dc61d44ad3e8172a738b68d192dd638c6",
+      "archive": "D:\\elsword-na-2016\\data\\data097.kom",
+      "ordinal": 84,
+      "rawPath": "raw/data/data097.kom/RavenVoice_DieScream1.ogg",
+      "bytes": 19153,
+      "equivalentSources": [
+        {
+          "archive": "data/data097.kom",
+          "ordinal": 84
+        }
+      ],
+      "offset": 1260918,
+      "compressedSha256": "434e788733f4f59487a86a1e6b758a2036c9194198ee7b44e5241764d8664663",
+      "verifiedTargetSha256": "07af74e611b6657f69ee56a588c7754dc61d44ad3e8172a738b68d192dd638c6"
+    },
+    {
+      "name": "RavenVoice_MaximumCanon.ogg",
+      "sha256": "026ea79be9b8113fb0687a4610c077364025d6db11fc70856b6a005c4529ac8f",
+      "archive": "D:\\elsword-na-2016\\data\\data097.kom",
+      "ordinal": 161,
+      "rawPath": "raw/data/data097.kom/RavenVoice_MaximumCanon.ogg",
+      "bytes": 15394,
+      "equivalentSources": [
+        {
+          "archive": "data/data097.kom",
+          "ordinal": 161
+        }
+      ],
+      "offset": 2709554,
+      "compressedSha256": "6000b9e5bce750f14aba481f4393e3d847472a5a2c12df17a1ea74c7654d4fe4",
+      "verifiedTargetSha256": "026ea79be9b8113fb0687a4610c077364025d6db11fc70856b6a005c4529ac8f"
+    },
+    {
+      "name": "RavenVoice_Shout01.ogg",
+      "sha256": "487f6f33e763d64f51e92a278c69923e90017e5e24cf44e30d3e4219f0a742f5",
+      "archive": "D:\\elsword-na-2016\\data\\data097.kom",
+      "ordinal": 187,
+      "rawPath": "raw/data/data097.kom/RavenVoice_Shout01.ogg",
+      "bytes": 9742,
+      "equivalentSources": [
+        {
+          "archive": "data/data097.kom",
+          "ordinal": 187
+        }
+      ],
+      "offset": 3150046,
+      "compressedSha256": "7afe9caa45979d50e9381e0938c5ad3133f6b118e2073775242e3a35a8a8fc99",
+      "verifiedTargetSha256": "487f6f33e763d64f51e92a278c69923e90017e5e24cf44e30d3e4219f0a742f5"
+    },
+    {
+      "name": "Raven_DashAttack.ogg",
+      "sha256": "e9b090495bb4a9f85514f20c1b018db22cfec58404195c6366204f28276b2d5e",
+      "archive": "D:\\elsword-na-2016\\data\\data069.kom",
+      "ordinal": 1157,
+      "rawPath": "raw/data/data069.kom/Raven_DashAttack.ogg",
+      "bytes": 7090,
+      "equivalentSources": [
+        {
+          "archive": "data/data069.kom",
+          "ordinal": 1157
+        }
+      ],
+      "offset": 38725150,
+      "compressedSha256": "59750cf0f2a0947c4140691e4a2c12e1c7599e74715157601c8d1ca8613a2c82",
+      "verifiedTargetSha256": "e9b090495bb4a9f85514f20c1b018db22cfec58404195c6366204f28276b2d5e"
+    },
+    {
+      "name": "Raven_PunchAttack1.ogg",
+      "sha256": "5690bc271696fd8213d5ac0645c24358440dd5e7e0d734cab0538cdc0be3ac39",
+      "archive": "D:\\elsword-na-2016\\data\\data069.kom",
+      "ordinal": 1221,
+      "rawPath": "raw/data/data069.kom/Raven_PunchAttack1.ogg",
+      "bytes": 6116,
+      "equivalentSources": [
+        {
+          "archive": "data/data069.kom",
+          "ordinal": 1221
+        }
+      ],
+      "offset": 40094712,
+      "compressedSha256": "ce1a0787df681823b3ffc5355cce5e0dc94bd5a930834cc9c9137963c9284b56",
+      "verifiedTargetSha256": "5690bc271696fd8213d5ac0645c24358440dd5e7e0d734cab0538cdc0be3ac39"
+    },
+    {
+      "name": "Raven_SP_CanonBlade.ogg",
+      "sha256": "8fdbd2e2236d907671efb5bf4d4b667203e7ef23ee8743c46e55c62c3dc7128f",
+      "archive": "D:\\elsword-na-2016\\data\\data069.kom",
+      "ordinal": 1242,
+      "rawPath": "raw/data/data069.kom/Raven_SP_CanonBlade.ogg",
+      "bytes": 25234,
+      "equivalentSources": [
+        {
+          "archive": "data/data069.kom",
+          "ordinal": 1242
+        }
+      ],
+      "offset": 40391537,
+      "compressedSha256": "38d1aa4f3dfb43fa188d3b7f2cb62fd9d59a1810d69faa49df820c0711210dab",
+      "verifiedTargetSha256": "8fdbd2e2236d907671efb5bf4d4b667203e7ef23ee8743c46e55c62c3dc7128f"
+    },
+    {
+      "name": "Raven_SP_Maximum_Cannon.ogg",
+      "sha256": "113d379d72a4c41d57a0a66073c5663abebe006dcc0a5f781e3e942a8d9c1f04",
+      "archive": "D:\\elsword-na-2016\\data\\data069.kom",
+      "ordinal": 1247,
+      "rawPath": "raw/data/data069.kom/Raven_SP_Maximum_Cannon.ogg",
+      "bytes": 20186,
+      "equivalentSources": [
+        {
+          "archive": "data/data069.kom",
+          "ordinal": 1247
+        }
+      ],
+      "offset": 40487770,
+      "compressedSha256": "5e525206a22302427e7bbe62ff98af5468e48890d28470692d93fb3dd849aea3",
+      "verifiedTargetSha256": "113d379d72a4c41d57a0a66073c5663abebe006dcc0a5f781e3e942a8d9c1f04"
+    },
+    {
+      "name": "Raven_SP_SpecialAttack.ogg",
+      "sha256": "09e052e5d4b8fce6c04f7d3c62f334cde7b4848a545940e2309fef821c93f783",
+      "archive": "D:\\elsword-na-2016\\data\\data069.kom",
+      "ordinal": 1251,
+      "rawPath": "raw/data/data069.kom/Raven_SP_SpecialAttack.ogg",
+      "bytes": 15500,
+      "equivalentSources": [
+        {
+          "archive": "data/data069.kom",
+          "ordinal": 1251
+        }
+      ],
+      "offset": 40586050,
+      "compressedSha256": "7e3bbb0df5a1741f88dc050b7e6628aeece370a89dc6bc4837703ce903f16cfd",
+      "verifiedTargetSha256": "09e052e5d4b8fce6c04f7d3c62f334cde7b4848a545940e2309fef821c93f783"
+    },
+    {
+      "name": "Raven_StepLanding.ogg",
+      "sha256": "e655a70b34b52905a1676869b75cc7902ce782aae6d86763cfd51bb0045df53e",
+      "archive": "D:\\elsword-na-2016\\data\\data069.kom",
+      "ordinal": 1274,
+      "rawPath": "raw/data/data069.kom/Raven_StepLanding.ogg",
+      "bytes": 8208,
+      "equivalentSources": [
+        {
+          "archive": "data/data069.kom",
+          "ordinal": 1274
+        }
+      ],
+      "offset": 40933101,
+      "compressedSha256": "f4375054a3278df05a26336550d51993b95d71e79bcd5d938021288bff5be561",
+      "verifiedTargetSha256": "e655a70b34b52905a1676869b75cc7902ce782aae6d86763cfd51bb0045df53e"
+    },
+    {
+      "name": "Step.ogg",
+      "sha256": "03c9e62b4df83458ccda786be00bac995c71013a540fbffae2f577e7377bd836",
+      "archive": "D:\\elsword-na-2016\\data\\data070.kom",
+      "ordinal": 343,
+      "rawPath": "raw/data/data070.kom/Step.ogg",
+      "bytes": 6425,
+      "equivalentSources": [
+        {
+          "archive": "data/data070.kom",
+          "ordinal": 343
+        }
+      ],
+      "offset": 16939053,
+      "compressedSha256": "c555e86612e4117e7253a01a5e33bd7ef3c674275841d3f829b03cb5e54c1cd9",
+      "verifiedTargetSha256": "03c9e62b4df83458ccda786be00bac995c71013a540fbffae2f577e7377bd836"
+    }
+  ],
+  "decoder": {
+    "soundfileVersion": "0.14.0",
+    "libsndfileVersion": "1.2.2",
+    "pythonModule": {
+      "path": "D:\\elsword_pixel\\tools\\runtime-drafts\\altera-airship-presentation-v19\\audio-decoder\\soundfile.py",
+      "sha256": "085feb318464c2a5e82747e0d6da43c214f3a6a4ed3a7a18f2c07fe7b3750df2"
+    },
+    "binaryDependencies": [
+      {
+        "path": "D:\\elsword_pixel\\tools\\runtime-drafts\\altera-airship-presentation-v19\\audio-decoder\\numpy.libs\\libscipy_openblas64_-ed4f167a5330424524f45258e7ca2c8d.dll",
+        "sha256": "ed4f167a5330424524f45258e7ca2c8d7f03c0cba1f30ee4985553ac1f88ecf8"
+      },
+      {
+        "path": "D:\\elsword_pixel\\tools\\runtime-drafts\\altera-airship-presentation-v19\\audio-decoder\\numpy.libs\\msvcp140-a4c2229bdc2a2a630acdc095b4d86008.dll",
+        "sha256": "a4c2229bdc2a2a630acdc095b4d86008e5c3e3bc7773174354f3da4f5beb9cde"
+      },
+      {
+        "path": "D:\\elsword_pixel\\tools\\runtime-drafts\\altera-airship-presentation-v19\\audio-decoder\\_soundfile_data\\libsndfile_x64.dll",
+        "sha256": "22518c16f9d13eda5ae5adf999c4740d7d16cc2d6b178b36dd4ac2f759a38559"
+      }
+    ]
+  },
+  "producer": {
+    "path": "D:\\elsword_pixel\\tools\\art\\prepare_airship_audio_v19.py",
+    "sha256": "9a467f7ed2915087c87fb4d9d5f15f5f0f286cc28d56fc50f132e14894795580"
+  }
+}

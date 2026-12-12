@@ -17,7 +17,7 @@ namespace ElswordPixel
     [Serializable] public class Fighter
     {
         public float x=60, y=54, vx, vy, hp=500, maxHp=500;
-        public int groundLine=-1;public float dropThrough;
+        public int groundLine=-1;public float dropThrough;[NonSerialized] internal float dropOriginY;
         public int facing=1;
         public string clip="idle";
         public float clock, stun, invincible, downTime, recoveryTime, superArmor,hitPause;
@@ -175,6 +175,9 @@ namespace ElswordPixel
         private const float NormalFallSpeedLimit=560f, FastFallSpeedLimit=840f;
         private float FallSpeedLimit(bool isPlayer)
         {
+            // The 668ZZZ source speed event supplies a plunge faster than free fall.
+            if(isPlayer&&IsBladeMaster&&actionCommand!=null&&actionCommand.clip=="bm-dash-air-z3"&&BladeMasterSourceClock>=.3f)
+                return Math.Max(NormalFallSpeedLimit,-player.vy);
             return isPlayer && fastFall==FastFallPhase.Descending ? FastFallSpeedLimit : NormalFallSpeedLimit;
         }
         private float previousRoot,jumpBuffered,chainGrace,commandDisplay,chargeTime,jumpTakeoff;
@@ -193,7 +196,7 @@ namespace ElswordPixel
         public string CurrentCommand { get { return actionTiming!=null||commandDisplay>0?lastCommand:""; } }
         public bool IsCharging { get { return charging; } }
         public float ChargeAmount { get { return Clamp(chargeTime/(actionCommand!=null&&actionCommand.chargeHoldDuration>0?actionCommand.chargeHoldDuration:1),0,1); } }
-        public string[] CommandGuide { get { return new[] {
+        public string[] CommandGuide { get { if(IsBladeMaster)return (string[])BmGuide.Clone(); return new[] {
             "ZZZZ  /  knockdown", "ZZZX  /  launcher", "ZZZ > Z  /  forward strike",
             "XXZ  /  launcher", "XXXXX  /  heavy finisher",
             ">> ZZZ  /  dash combo", ">> ZZX  /  dash launcher", ">> ZXX  /  heavy follow-up",
@@ -201,10 +204,12 @@ namespace ElswordPixel
             ">>^ ZZZ  /  aerial combo", ">>^ XXX  /  aerial finisher", ">>^ XXZ  /  land, then Z",
             ">> Z hold X / release X", ">> X hold X / release X" }; } }
 
-        public GameModel()
+        public GameModel() : this("lk") {}
+        public GameModel(string professionId)
         {
-            CreateSkills();CreateCommands();
-            var defaults=new[]{"mega-slash","flame-geyser","iron-body","armor-break","sonic-blade","rolling-smash","windmill","kick"};Array.Copy(defaults,equipped,SkillSlotCount);
+            ProfessionId=string.Equals(professionId,"bm",StringComparison.OrdinalIgnoreCase)?"bm":"lk";
+            if(IsBladeMaster){CreateBladeMasterSkills();CreateBladeMasterCommands();ConfigureBladeMasterCommandBranches();}else{CreateSkills();CreateCommands();}
+            var defaults=DefaultSkillIds;Array.Copy(defaults,equipped,SkillSlotCount);
             SetRoomRoster(new[]{new[]{"phoru","phoru","phoru"},new[]{"phoru","phoru","phoru"},new[]{"bender"}});
         }
         private static float Clamp(float n,float min,float max){return Math.Max(min,Math.Min(max,n));}
@@ -222,7 +227,7 @@ namespace ElswordPixel
                 if(s==null||!Finite(s.width)||s.width<480||!Finite(s.spawnX)||!Finite(s.exitX))throw new ArgumentException("Rooms need finite coordinates and width >= 480.");
                 bool sectioned=s.encounters!=null&&s.encounters.Length>0;
                 if(s.hasSpawnY&&!Finite(s.spawnY))throw new ArgumentException("Invalid authored player spawn height.");
-                var r=new RoomDefinition{id=s.id,title=s.title,width=s.width,spawnX=sectioned?s.spawnX:Clamp(s.spawnX,22,s.width-80),exitX=sectioned?s.exitX:s.exitX>0?Clamp(s.exitX,80,s.width-26):s.width-56,groundNodes=CopyGroundNodes(s),surfaces=s.surfaces==null?new GroundSurface[0]:Array.ConvertAll(s.surfaces,q=>new GroundSurface{id=q.id,x1=q.x1,y1=q.y1,x2=q.x2,y2=q.y2,platform=q.platform,water=q.water,hamelTrigger=q.hamelTrigger,initiallyDisabled=q.initiallyDisabled,bungeeTargetPlusOne=q.bungeeTargetPlusOne,npcOnly=q.npcOnly}),hasSpawnY=s.hasSpawnY,spawnY=s.spawnY,entryEncounter=s.entryEncounter,encounters=CopyEncounters(s)};
+                var r=new RoomDefinition{id=s.id,title=s.title,width=s.width,spawnX=sectioned?s.spawnX:Clamp(s.spawnX,22,s.width-80),exitX=sectioned?s.exitX:s.exitX>0?Clamp(s.exitX,80,s.width-26):s.width-56,groundNodes=CopyGroundNodes(s),surfaces=CopyGroundSurfaces(s),hasSpawnY=s.hasSpawnY,spawnY=s.spawnY,entryEncounter=s.entryEncounter,encounters=CopyEncounters(s)};
                 r.teleports=CopyGroundTeleports(s.teleports,r.surfaces);BindHamelSourceGroundSpeeds(r);
                 r.bungeeLineIds=s.bungeeLineIds==null?null:(int[])s.bungeeLineIds.Clone();
                 if(!sectioned&&r.exitX<=r.spawnX)throw new ArgumentException("Room exit must be after spawn.");
@@ -232,6 +237,7 @@ namespace ElswordPixel
                     float x=Clamp(e.x,22,r.width-26),ground=GroundAt(r,x);
                     r.enemies.Add(new EnemySpawn{kind=e.kind,x=x,y=r.surfaces.Length>0?e.y:e.y<=GroundY+.01f?ground:Math.Max(ground,e.y),aggroRange=Math.Max(0,e.aggroRange),hp=e.hp,passive=e.passive,dormant=e.dormant,groundLine=e.groundLine,facing=e.facing,nativeDepth=e.nativeDepth,visualScale=e.visualScale,aiEnabled=e.aiEnabled,spawnAfterDeath=e.spawnAfterDeath,spawnDelay=e.spawnDelay,sourceNPC=e.sourceNPC,sourceKeyCode=e.sourceKeyCode,encounterIndex=e.encounterIndex,countsForClear=e.countsForClear,isGate=e.isGate,siegeMode=e.siegeMode});
                 }
+                BindHamelFixtures(r);
                 validated.Add(r);
             }
             if(validated.Count==0)throw new ArgumentException("A dungeon needs at least one room.");
@@ -261,6 +267,7 @@ namespace ElswordPixel
         public void SetClipTiming(string clip,ClipTiming timing)
         {
             if(string.IsNullOrEmpty(clip)||timing==null||!Finite(timing.duration)||timing.duration<=0||!Finite(timing.fps)||timing.fps<=0)throw new ArgumentException("Invalid clip timing.");
+            if(IsBladeMaster&&clip.StartsWith("bm-",StringComparison.Ordinal)){ApplyBladeMasterTiming(clip,timing);return;}
             clipTimings[clip]=timing;
         }
         public bool UsePotion(){return UsePotion(2);}
@@ -292,7 +299,8 @@ namespace ElswordPixel
             skillCooldowns.Clear();Array.Clear(cooldowns,0,cooldowns.Length);effects.Clear();pendingEncounterEntry=-1;encounterRandom=0x9173a5u;EnterRoom(0);
         }
         private void CancelAction(bool clearInput)
-        {
+        {
+            CancelBladeMasterCommandBranch();
             ClearLaunchFollowup();
             CancelSkillAction();
             activeHitBoxes.Clear();
@@ -303,7 +311,7 @@ namespace ElswordPixel
         {
             arrivalTeleportLine=-1;
             ResetAlteraDeferredCannonState();
-            ClearPeitaSpells();ClearRegionSpells();regionInputUntil=0;ClearNpcEffectWorld();if(cargoSourceV21!=null)ClearCargoSourceRoomV21();BeginFactoryRavenIntroRoomV21();
+            ClearPeitaSpells();ClearRegionSpells();regionSummons.Clear();regionInputUntil=0;ClearNpcEffectWorld();if(cargoSourceV21!=null)ClearCargoSourceRoomV21();BeginFactoryRavenIntroRoomV21();
             nativeNavigationRoom=nativeNavigationDestination=-1;
             ClearRoomSkillEffects();
             room=next;gateOpen=false;stageKills=0;roomBanner=2.6f;player.x=CurrentRoom.spawnX;player.y=CurrentRoom.hasSpawnY?CurrentRoom.spawnY:GroundAt(CurrentRoom,player.x);player.vx=player.vy=0;
@@ -350,14 +358,15 @@ namespace ElswordPixel
             for(int i=0;i<ids.Length;i++)if(ids[i]==clip)return timings[i];return new ClipTiming();
         }
         private void BeginCommand(CommandDefinition command,Press press)
-        {
+        {
+            string previousBmClip=player.clip;
             ClearLaunchFollowup();
             actionCommand=command;actionSkill=null;actionTiming=Timing(command.clip);actionHit=false;previousRoot=chargeTime=0;nextHitWindow=0;nextRepeatTime=-1;charging=command.chargeable&&press.held;
             chain=command.sequence;chainContext=command.context;chainGrace=0;player.clip=charging?command.chargeClip:command.clip;player.clock=0;
             if(command.context==CommandContext.Air||command.context==CommandContext.DashAir)
-                airLandingClip=command.clip=="dash-air-z3"?"dash-air-z-land":command.clip=="dash-air-x2"?"dash-air-x-land":"land";
+                airLandingClip=command.clip=="bm-dash-air-z3"?"bm-dive-land":command.clip=="bm-dash-air-xz"?"bm-wave-land":command.clip=="dash-air-z3"?"dash-air-z-land":command.clip=="dash-air-x2"?"dash-air-x-land":"land";
             lastCommand=DisplayCommand(command.context,command.sequence);commandDisplay=1.3f;
-            BeginCalibratedCommand(press);
+            BeginBladeMasterCommandBranch(previousBmClip);BeginCalibratedCommand(press);
         }
         private bool StartBufferedCommand(Input input,bool chaining)
         {
@@ -389,7 +398,7 @@ namespace ElswordPixel
             damage=GuardPeitaShield(enemy,damage,attackerX,ref reaction,ref shieldContact);
             damage=GuardDurahan(enemy,damage,attackerX,ref reaction,ref shieldContact);
             damage=GuardRegionActor(enemy,damage,attackerX,ref reaction,ref shieldContact);            damage=GuardVelderSwitch(enemy,damage,ref reaction);            string coreHardHitPriorStateV39=enemy.npcState;CoreHardHitWitnessR642 coreHardHitWitnessR642=CaptureCoreHardHitDisplayWitnessR642(enemy,coreHardHitPriorStateV39);int dealt=ApplyHit(enemy,damage,reaction,attackerX,launchVelocity,false,rawReaction,critical);
-            if(dealt>0){RecordCannonWreckImpactV39(enemy);RecordCoreHardHitDisplayPendingV39(enemy,dealt,coreHardHitPriorStateV39);ContinueCoreHardHitDisplayPendingR642(enemy,dealt,coreHardHitWitnessR642);NoteCoreHardHitPacketR642(enemy);EnemyImpactSerial++;LastImpactHeavy=reaction==HitReaction.Launch||reaction==HitReaction.Knockdown;RecordEnemyImpact(enemy,reaction,shieldContact,rawReaction);hits++;combo++;runMaxCombo=Math.Max(runMaxCombo,combo);comboTimeout=2.2f;mana=Math.Min(MaxMana,mana+mpGain);AddAwakeningCharge(1);if(enemy.hp<=0&&!enemy.isGate&&!IsRecoveryContainer(enemy)){kills++;stageKills++;}}            if(dealt>0)ApplyVelderSquadImpact(enemy,reaction,rawReaction);
+            if(dealt>0){RecordCannonWreckImpactV39(enemy);RecordCoreHardHitDisplayPendingV39(enemy,dealt,coreHardHitPriorStateV39);ContinueCoreHardHitDisplayPendingR642(enemy,dealt,coreHardHitWitnessR642);NoteCoreHardHitPacketR642(enemy);EnemyImpactSerial++;LastImpactHeavy=reaction==HitReaction.Launch||reaction==HitReaction.Knockdown;RecordEnemyImpact(enemy,reaction,shieldContact,rawReaction);hits++;combo++;runMaxCombo=Math.Max(runMaxCombo,combo);comboTimeout=2.2f;mana=Math.Min(MaxMana,mana+mpGain);AddAwakeningCharge(1);if(enemy.hp<=0&&!enemy.isGate&&!IsRecoveryContainer(enemy)){kills++;stageKills++;}}            if(dealt>0){ApplyBladeMasterHitReward(enemy,dealt);ApplyVelderSquadImpact(enemy,reaction,rawReaction);}
             if(dealt>0&&enemy.hp<=0)TrySpawnRecoveryDrop(enemy);            if(dealt>0&&enemy.hp>0)ReactDurahanToDamage(enemy,reaction);
             return dealt;
         }
@@ -405,7 +414,7 @@ namespace ElswordPixel
             if(!isPlayer)OnDragonDamageFrameV20(f as Enemy);
             int direction=f.x>=fromX?1:-1;
             f.impactFlashDuration=reaction==HitReaction.Launch||reaction==HitReaction.Knockdown?.10f:.075f;f.impactFlash=f.impactFlashDuration;
-            SpawnResourceDamage(f,beforeHp-f.hp,critical);SpawnEffect(armored?"guard":"hit",f.x,f.y+25,direction);if(plainPairManagedPacketR1258)return actual;
+            SpawnResourceDamage(f,beforeHp-f.hp,critical);if(!bmApplyingDashCut)SpawnEffect(armored?"guard":"hit",f.x,f.y+25,direction);if(plainPairManagedPacketR1258)return actual;
             if(f is Enemy originalEnemy && (f.hp<=0 || (!down&&!armored&&reaction!=HitReaction.None))){
                 originalEnemy.hasOriginalHitV45=true;originalEnemy.originalHitBackV45=(fromX-f.x)*f.facing<0;
                 originalEnemy.originalHitAirV45=!Grounded(f);originalEnemy.originalHitCodeV45=rawReaction;
@@ -427,10 +436,14 @@ namespace ElswordPixel
             // Gauge-triggered down can arrive while a native NPC has no real floor.
             // Keep falling with the existing motion; physical landing owns down entry.
             if(!isPlayer&&NativeTerrain&&!NativeGrounded(f)){f.state=CombatState.Airborne;f.knockdownOnLanding=true;f.clip=f.vy>0?"launched":"fall";return;}
+            bool bmAirLanding=isPlayer&&IsBladeMaster&&f.knockdownOnLanding;
             string iceDown=PlainIceDownEntryV35(f,isPlayer);
             string sheriffDown=CoreSheriffDownEntryV35(f,isPlayer,attackerX);
-            f.state=CombatState.Knockdown;f.downTime=isPlayer?PlayerDownDuration:FairyReactionScopeV34(f)?FairyDownSecondsV34:CargoBeeDownDurationR1484(f,EnemyDownDuration);f.recoveryTime=f.stun=f.vx=f.vy=0;f.y=NativeTerrain?NativeFloor(f):GroundAt(f.x);
-            f.knockdownOnLanding=false;f.clip="knockdown";f.clock=0;
+            f.state=CombatState.Knockdown;f.downTime=isPlayer?PlayerDownDuration:PhysicalEnemyDownDuration(f);f.recoveryTime=f.stun=f.vx=f.vy=0;f.y=NativeTerrain?NativeFloor(f):GroundAt(f.x);
+            f.knockdownOnLanding=false;f.clip="knockdown";f.clock=0;
+            // A launched BM has already fallen. Enter the grounded tail pose
+            // without replaying the standing-to-down part; recovery timers stay intact.
+            if(bmAirLanding){ClipTiming downPose;float duration=clipTimings.TryGetValue("knockdown",out downPose)?downPose.duration:PlayerDownDuration;f.clock=Math.Max(0,duration-.12f);}
             if(isPlayer){f.invincible=Math.Max(f.invincible,f.downTime+GetUpDuration()+.7f);CancelAction(true);}
             else if(!slammedVictims.Contains(f as Enemy)&&!FairyReactionScopeV34(f))f.superArmor=Math.Max(f.superArmor,f.downTime+EnemyGetUpDuration+.55f);
             var e=f as Enemy;if(e!=null){e.telegraph=0;e.struck=false;if(iceDown!=null)BeginPlainIceDownV35(e,iceDown);else if(sheriffDown!=null)BeginCoreSheriffDownV35(e,sheriffDown);}
@@ -465,7 +478,7 @@ namespace ElswordPixel
             if(Grounded(f)&&f.knockdownOnLanding&&f.state==CombatState.Airborne){BeginKnockdown(f,isPlayer);return;}
             if(!Grounded(f)&&!(isPlayer&&SkillSuppressGravity))
             {
-                float gravity=isPlayer&&airborneDash&&actionTiming==null?1120*2.2f:RegionalAcceleration(f,1120,true);
+                float gravity=isPlayer&&CommandSuppressGravity?0:isPlayer&&airborneDash&&actionTiming==null?1120*2.2f:RegionalAcceleration(f,1120,true);
                 f.vy=Math.Max(-FallSpeedLimit(isPlayer),f.vy-gravity*dt);f.y+=f.vy*dt;
                 if(f.knockdownOnLanding&&f.hp>0)f.clip=f.vy>0?"launched":"fall";
                 if(f.y<=GroundAt(f.x))
@@ -482,7 +495,8 @@ namespace ElswordPixel
         }
         private float GetUpDuration(){ClipTiming t;return clipTimings.TryGetValue("getup",out t)?t.duration:PlayerGetUpDuration;}
         private void LandPlayer()
-        {
+        {
+            BladeMasterCommandLanding();if(BeginBladeMasterLandingBranch())return;
             airborneDash=false;
             fastFall=fastFall==FastFallPhase.Descending && actionTiming==null && !AwakeningCasting
                 ? FastFallPhase.Landing : FastFallPhase.None;
@@ -491,7 +505,7 @@ namespace ElswordPixel
             bool airChain=chain.Length>0&&(chainContext==CommandContext.Air||chainContext==CommandContext.DashAir);
             // The second dash-air X resolves its buffered finisher on contact:
             // X starts the grounded launcher, Z starts the regular grounded Z1.
-            if(airCommand&&actionCommand.clip=="dash-air-x2"&&StartBufferedCommand(EmptyInput,true))return;
+            if(airCommand&&(actionCommand.clip=="dash-air-x2"||IsBladeMaster&&actionCommand.clip=="bm-dash-air-z3")&&StartBufferedCommand(EmptyInput,true))return;
             if(airCommand||airChain){
                 keepSlamWindow=launchFollowup==LaunchFollowup.Strike&&slammedVictims.Count>0;
                 CancelAction(false);presses.Clear();chain="";chainGrace=0;
@@ -615,6 +629,7 @@ namespace ElswordPixel
                 if(fastFall==FastFallPhase.Landing){player.clip="land";player.clock=elapsed-springContactTime;}
             }
             bool accept=!AwakeningCasting&&player.hp>0&&!player.knockdownOnLanding&&player.state!=CombatState.Knockdown&&player.state!=CombatState.GettingUp;            if(dashDirection!=bufferedDashDirection){bufferedDashTime=0;bufferedDashDirection=0;}            if(accept&&input.dashPressed&&dashDirection!=0){                bufferedDashDirection=dashDirection;bufferedDashTime=RecoveryInputLead;            }
+            CaptureBladeMasterCommandInput(input);
             bool usedUp=false,usedDown=false,usedX=false,usedZ=false;
             if(accept)ReadLaunchFollowup(input,out usedUp,out usedDown,out usedX,out usedZ);
             if(accept && input.drop && !usedDown)
@@ -624,7 +639,7 @@ namespace ElswordPixel
                     var platform=NativeTerrain ? SurfaceBelow(player.x,player.y+.1f) : null;
                     if(platform!=null && platform.platform)
                     {
-                        player.dropThrough=.25f;player.y-=.1f;player.groundLine=-1;
+                        BeginPlatformDrop(player);
                         player.vy=-20;player.state=CombatState.Airborne;
                     }
                 }
@@ -634,7 +649,8 @@ namespace ElswordPixel
                     jumpBuffered=0;
                 }
             }
-            if(accept){if(input.jump&&!usedUp)jumpBuffered=JumpBufferDuration;if(input.attack&&!usedZ)QueuePress('Z',input);if(input.attackX&&!usedX)QueuePress('X',input);if(input.skill>=0&&input.skill<SkillSlotCount&&!TryInstantSkill(input.skill)){skillBuffered=input.skill;skillBufferTime=InputBufferDuration;}for(int slot=0;slot<PotionSlotCount;slot++)if((input.potionPressedMask&(1<<slot))!=0)UsePotion(slot);if(input.potion)UsePotion();}
+            if(skillBuffered>=0)RejectBladeMasterAirSkillInput(skillBuffered);
+            if(accept){if(input.jump&&!usedUp)jumpBuffered=JumpBufferDuration;if(input.attack&&!usedZ)QueuePress('Z',input);if(input.attackX&&!usedX)QueuePress('X',input);if(input.skill>=0&&input.skill<SkillSlotCount&&!RejectBladeMasterAirSkillInput(input.skill)&&!TryInstantSkill(input.skill)){skillBuffered=input.skill;skillBufferTime=InputBufferDuration;}for(int slot=0;slot<PotionSlotCount;slot++)if((input.potionPressedMask&(1<<slot))!=0)UsePotion(slot);if(input.potion)UsePotion();}
             // Input recovery follows action time. Repeated impact freezes must not
             // age out an early follow-up while the current animation is stopped.
             float simulationDt=dt;
@@ -653,7 +669,7 @@ namespace ElswordPixel
             }
             while(presses.Count>0&&presses.Peek().expires<elapsed)presses.Dequeue();
             float walkClock=player.clip=="walk"?player.clock:0;
-            TickHamelWater(simulationDt); player.clock+=PlainOriginalFxAnimationDeltaR1304(dt)*HamelWaterAnimation*RegionStatusAnimation;landing=Math.Max(0,landing-dt);jumpTakeoff=Math.Max(0,jumpTakeoff-dt);chainGrace=Math.Max(0,chainGrace-dt);if(chainGrace<=0&&actionTiming==null)chain="";TickManaRecovery(dt);
+            TickHamelWater(simulationDt); player.clock+=PlainOriginalFxAnimationDeltaR1304(dt)*HamelWaterAnimation*RegionStatusAnimation*PlayerMotionTempo;landing=Math.Max(0,landing-dt);jumpTakeoff=Math.Max(0,jumpTakeoff-dt);chainGrace=Math.Max(0,chainGrace-dt);if(chainGrace<=0&&actionTiming==null)chain="";TickManaRecovery(dt);
             AdvanceAwakeningCast();
             if(landing>0&&landingTiming!=null&&landingTiming.command!=null){                var recovery=landingTiming.command;                if(CanCancelCommandMove(recovery,input)||                    (presses.Count>0&&recovery.attackCancel>=0&&player.clock>recovery.attackCancel))landing=0;            }
             if(landing>0&&landingTiming!=null&&landingTiming.command!=null&&skillBufferTime>0&&landingTiming.command.skillCancel>=0&&player.clock>landingTiming.command.skillCancel&&StartSkill(skillBuffered))
@@ -707,7 +723,7 @@ namespace ElswordPixel
             TickVelderStage(dt);
             // Keep the support foot moving with the ground even at partial stick
             // deflection, during slow effects, or as a wall stops the actor.
-            if(player.clip=="walk")player.clock=walkClock+Math.Abs(player.x-beforeX)/GroundWalkSpeed;
+            if(player.clip=="walk")player.clock=walkClock+Math.Abs(player.x-beforeX)/GroundWalkSpeed*PlayerMotionTempo;
             foreach(var e in enemies)TickEnemy(e,simulationDt);TickNpcEffects();TickMine2VoidHazardV21();
             jumpBuffered=Math.Max(0,jumpBuffered-dt);skillBufferTime=Math.Max(0,skillBufferTime-dt);            bufferedDashTime=Math.Max(0,bufferedDashTime-dt);
             if(TickBossCompletionV57(dt))return;
@@ -828,7 +844,7 @@ namespace ElswordPixel
 
                 if(s.hasSpawnY&&!Finite(s.spawnY))throw new ArgumentException("Invalid authored player spawn height.");
 
-                var r=new RoomDefinition{id=s.id,title=s.title,width=s.width,spawnX=sectioned?s.spawnX:Clamp(s.spawnX,22,s.width-80),exitX=sectioned?s.exitX:s.exitX>0?Clamp(s.exitX,80,s.width-26):s.width-56,groundNodes=CopyGroundNodes(s),surfaces=s.surfaces==null?new GroundSurface[0]:Array.ConvertAll(s.surfaces,q=>new GroundSurface{id=q.id,x1=q.x1,y1=q.y1,x2=q.x2,y2=q.y2,platform=q.platform,water=q.water,hamelTrigger=q.hamelTrigger,initiallyDisabled=q.initiallyDisabled,bungeeTargetPlusOne=q.bungeeTargetPlusOne,npcOnly=q.npcOnly}),hasSpawnY=s.hasSpawnY,spawnY=s.spawnY,entryEncounter=s.entryEncounter,encounters=CopyEncounters(s)};
+                var r=new RoomDefinition{id=s.id,title=s.title,width=s.width,spawnX=sectioned?s.spawnX:Clamp(s.spawnX,22,s.width-80),exitX=sectioned?s.exitX:s.exitX>0?Clamp(s.exitX,80,s.width-26):s.width-56,groundNodes=CopyGroundNodes(s),surfaces=CopyGroundSurfaces(s),hasSpawnY=s.hasSpawnY,spawnY=s.spawnY,entryEncounter=s.entryEncounter,encounters=CopyEncounters(s)};
                 r.teleports=CopyGroundTeleports(s.teleports,r.surfaces);BindHamelSourceGroundSpeeds(r);
                 r.bungeeLineIds=s.bungeeLineIds==null?null:(int[])s.bungeeLineIds.Clone();
 

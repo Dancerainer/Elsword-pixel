@@ -1,0 +1,3470 @@
+{
+  "schema": "below-unbound-physical-reaction-display-policy-v21",
+  "producer": "size_review",
+  "sourceRulesSha256": "479a89b87a2e69732532ce978e3802d0047b434f2efd17785ebdc1c093233dcb",
+  "sourceNativeEquivalent": false,
+  "runtimeAdmitted": false,
+  "actualUnityVerified": false,
+  "scope": "Only exact observed post-Step source-state-empty model physical state+clip. Original nonempty state cache and six overrides take precedence; declared reactions map from exact sourceState first; existing aliases retained; unknown clip/identity rejects. Original reaction length and native clip length remain separate.",
+  "rows": [
+    {
+      "npc": "NUI_ARMADILLO_EARTH",
+      "kind": "armadillo-earth",
+      "physicalState": 1,
+      "physicalStateName": "Airborne",
+      "modelClip": "launched",
+      "sourceState": "ARMADILLO_EARTH_DAMAGE_AIR_UP",
+      "sourceAnimation": "DamageAirUp",
+      "displayClip": "air-up",
+      "libraryDurationSeconds": 1.0,
+      "libraryLoop": false,
+      "reason": "Generic Airborne/launched has no same-name library clip; use this identity approved complete DamageAirUp motion once, then hold. Armadillo missing FlyFront/FlyBack/Revenge are untouched HOLD.",
+      "nativeEquivalent": false,
+      "timePolicy": "play-approved-clip-once-then-hold-final-frame",
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-below-tunnel-art-v21\\armadillo-earth\\library-r1\\animations.json",
+        "sha256": "9c9b0f70d1417968582ea204af655f7dab7a3dc9fdbc8144c1a39873a40c5be7"
+      },
+      "atlas": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-below-tunnel-art-v21\\armadillo-earth\\library-r1\\atlas.png",
+        "sha256": "b9ef987dba26500abfb0fb881814e3a0fc8ad2d67f6baf58300da848e5680fb2"
+      },
+      "actualReproduction": {
+        "report": {
+          "path": "D:\\elsword_pixel\\tools\\runtime-drafts\\below-entry-v21\\reaction-gap-probe-r1\\report.json",
+          "sha256": "fbf76002f8bc41fdb1d04d3b3b56e6dbf545ae40972165dba682edc9139ec2b7"
+        },
+        "observations": [
+          {
+            "reaction": "Launch",
+            "observation": 1,
+            "time": 0.0166666675,
+            "physicalState": "Airborne",
+            "modelClip": "launched"
+          }
+        ]
+      },
+      "sourceApprovedLibrary": {
+        "path": "D:\\elsword_pixel\\tools\\runtime-drafts\\below-entry-v21\\candidate-r3\\art-approval-bindings\\NUI_ARMADILLO_EARTH.json",
+        "sha256": "962d1c90f3f0a03dcb32684307766e4f91e3df3d9de0664f8ab8edf2738143af"
+      },
+      "sourceNativeMotionSeconds": 1.0,
+      "sourceAnimSpeed": 1,
+      "sourceEffectivePlaybackSeconds": 1.0,
+      "genericPhysicalStateDurationIsNotSourceMotionDuration": true
+    },
+    {
+      "npc": "NUI_BAT_SONIC",
+      "kind": "bat-sonic",
+      "physicalState": 1,
+      "physicalStateName": "Airborne",
+      "modelClip": "launched",
+      "sourceState": "BAT_SONIC_DAMAGE_FLY_BACK",
+      "sourceAnimation": "DamageAirUp",
+      "displayClip": "air-up",
+      "libraryDurationSeconds": 1.0,
+      "libraryLoop": false,
+      "reason": "Generic Airborne/launched has no same-name library clip; use this identity approved complete DamageAirUp motion once, then hold. Armadillo missing FlyFront/FlyBack/Revenge are untouched HOLD.",
+      "nativeEquivalent": false,
+      "timePolicy": "play-approved-clip-once-then-hold-final-frame",
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-below-tunnel-art-v21\\bat-sonic\\library-r1\\animations.json",
+        "sha256": "9b064493919f99bc360a622da7bde51e5b854be4939a045a613c63d76d4a126b"
+      },
+      "atlas": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-below-tunnel-art-v21\\bat-sonic\\library-r1\\atlas.png",
+        "sha256": "c9df88b3f4a75d5ad42e226f7357456b3cc0a28ed3441eef5070640b8f6e9d43"
+      },
+      "actualReproduction": {
+        "report": {
+          "path": "D:\\elsword_pixel\\tools\\runtime-drafts\\below-entry-v21\\reaction-gap-probe-r1\\report.json",
+          "sha256": "fbf76002f8bc41fdb1d04d3b3b56e6dbf545ae40972165dba682edc9139ec2b7"
+        },
+        "observations": [
+          {
+            "reaction": "Launch",
+            "observation": 1,
+            "time": 0.0166666675,
+            "physicalState": "Airborne",
+            "modelClip": "launched"
+          }
+        ]
+      },
+      "sourceApprovedLibrary": {
+        "path": "D:\\elsword_pixel\\tools\\runtime-drafts\\below-entry-v21\\candidate-r3\\art-approval-bindings\\NUI_BAT_SONIC.json",
+        "sha256": "1cacb762850e0f044a520f6ac3802d879f6a6fe61b3cd89f7aa65adb87d3b790"
+      },
+      "sourceNativeMotionSeconds": 1.0,
+      "sourceAnimSpeed": 1,
+      "sourceEffectivePlaybackSeconds": 1.0,
+      "genericPhysicalStateDurationIsNotSourceMotionDuration": true
+    },
+    {
+      "npc": "NUI_BOX_ALTERA",
+      "kind": "box-altera",
+      "physicalState": 1,
+      "physicalStateName": "Airborne",
+      "modelClip": "fall",
+      "sourceState": "BOX_DAMAGE",
+      "sourceAnimation": "Damage",
+      "displayClip": "hurt",
+      "libraryDurationSeconds": 0.5666666666666667,
+      "libraryLoop": false,
+      "reason": "No original matching generic physical motion is declared for this exact identity. Reuse its approved Damage whole clip for this observed model state/clip only; keep physics/HP/source state expiry unchanged, play available clip once and hold final frame.",
+      "nativeEquivalent": false,
+      "timePolicy": "play-approved-clip-once-then-hold-final-frame",
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-art-v19\\source-point-props-r1\\box-altera\\animations.json",
+        "sha256": "87ae19fd692b269edb361adb30402045efde85941dcb2b460d1bb7dffca69016"
+      },
+      "atlas": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-art-v19\\source-point-props-r1\\box-altera\\atlas.png",
+        "sha256": "c1c7efc6065788596c0f399c8942d04b044c7c46470de4ec4aae10cbeceaaf9c"
+      },
+      "actualReproduction": {
+        "report": {
+          "path": "D:\\elsword_pixel\\tools\\runtime-drafts\\below-entry-v21\\reaction-gap-probe-r1\\report.json",
+          "sha256": "fbf76002f8bc41fdb1d04d3b3b56e6dbf545ae40972165dba682edc9139ec2b7"
+        },
+        "observations": [
+          {
+            "reaction": "Launch",
+            "observation": 2,
+            "time": 0.25,
+            "physicalState": "Airborne",
+            "modelClip": "fall"
+          }
+        ]
+      },
+      "sourceApprovedLibrary": {
+        "path": "D:\\elsword_pixel\\tools\\runtime-drafts\\below-entry-v21\\candidate-r3\\art-approval-bindings\\NUI_BOX_ALTERA.json",
+        "sha256": "b6c0902d2559b9de74fb90e1f36241e174150476a18473bad77e555aed4e8311"
+      },
+      "sourceNativeMotionSeconds": 0.5666666666666667,
+      "sourceAnimSpeed": 1,
+      "sourceEffectivePlaybackSeconds": 0.5666666666666667,
+      "genericPhysicalStateDurationIsNotSourceMotionDuration": true
+    },
+    {
+      "npc": "NUI_BOX_ALTERA",
+      "kind": "box-altera",
+      "physicalState": 1,
+      "physicalStateName": "Airborne",
+      "modelClip": "launched",
+      "sourceState": "BOX_DAMAGE",
+      "sourceAnimation": "Damage",
+      "displayClip": "hurt",
+      "libraryDurationSeconds": 0.5666666666666667,
+      "libraryLoop": false,
+      "reason": "No original matching generic physical motion is declared for this exact identity. Reuse its approved Damage whole clip for this observed model state/clip only; keep physics/HP/source state expiry unchanged, play available clip once and hold final frame.",
+      "nativeEquivalent": false,
+      "timePolicy": "play-approved-clip-once-then-hold-final-frame",
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-art-v19\\source-point-props-r1\\box-altera\\animations.json",
+        "sha256": "87ae19fd692b269edb361adb30402045efde85941dcb2b460d1bb7dffca69016"
+      },
+      "atlas": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-art-v19\\source-point-props-r1\\box-altera\\atlas.png",
+        "sha256": "c1c7efc6065788596c0f399c8942d04b044c7c46470de4ec4aae10cbeceaaf9c"
+      },
+      "actualReproduction": {
+        "report": {
+          "path": "D:\\elsword_pixel\\tools\\runtime-drafts\\below-entry-v21\\reaction-gap-probe-r1\\report.json",
+          "sha256": "fbf76002f8bc41fdb1d04d3b3b56e6dbf545ae40972165dba682edc9139ec2b7"
+        },
+        "observations": [
+          {
+            "reaction": "Launch",
+            "observation": 1,
+            "time": 0.0166666675,
+            "physicalState": "Airborne",
+            "modelClip": "launched"
+          }
+        ]
+      },
+      "sourceApprovedLibrary": {
+        "path": "D:\\elsword_pixel\\tools\\runtime-drafts\\below-entry-v21\\candidate-r3\\art-approval-bindings\\NUI_BOX_ALTERA.json",
+        "sha256": "b6c0902d2559b9de74fb90e1f36241e174150476a18473bad77e555aed4e8311"
+      },
+      "sourceNativeMotionSeconds": 0.5666666666666667,
+      "sourceAnimSpeed": 1,
+      "sourceEffectivePlaybackSeconds": 0.5666666666666667,
+      "genericPhysicalStateDurationIsNotSourceMotionDuration": true
+    },
+    {
+      "npc": "NUI_BOX_ALTERA",
+      "kind": "box-altera",
+      "physicalState": 5,
+      "physicalStateName": "Dead",
+      "modelClip": "death",
+      "sourceState": "BOX_DYING",
+      "sourceAnimation": "Broken",
+      "displayClip": "broken",
+      "libraryDurationSeconds": 1.8666666666666667,
+      "libraryLoop": false,
+      "reason": "No original matching generic physical motion is declared for this exact identity. Reuse its approved Broken whole clip for this observed model state/clip only; keep physics/HP/source state expiry unchanged, play available clip once and hold final frame.",
+      "nativeEquivalent": false,
+      "timePolicy": "play-approved-clip-once-then-hold-final-frame",
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-art-v19\\source-point-props-r1\\box-altera\\animations.json",
+        "sha256": "87ae19fd692b269edb361adb30402045efde85941dcb2b460d1bb7dffca69016"
+      },
+      "atlas": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-art-v19\\source-point-props-r1\\box-altera\\atlas.png",
+        "sha256": "c1c7efc6065788596c0f399c8942d04b044c7c46470de4ec4aae10cbeceaaf9c"
+      },
+      "actualReproduction": {
+        "report": {
+          "path": "D:\\elsword_pixel\\tools\\runtime-drafts\\below-entry-v21\\reaction-gap-probe-r1\\report.json",
+          "sha256": "fbf76002f8bc41fdb1d04d3b3b56e6dbf545ae40972165dba682edc9139ec2b7"
+        },
+        "observations": [
+          {
+            "reaction": "Lethal",
+            "observation": 1,
+            "time": 0.0166666675,
+            "physicalState": "Dead",
+            "modelClip": "death"
+          }
+        ]
+      },
+      "sourceApprovedLibrary": {
+        "path": "D:\\elsword_pixel\\tools\\runtime-drafts\\below-entry-v21\\candidate-r3\\art-approval-bindings\\NUI_BOX_ALTERA.json",
+        "sha256": "b6c0902d2559b9de74fb90e1f36241e174150476a18473bad77e555aed4e8311"
+      },
+      "sourceNativeMotionSeconds": 1.8666666666666667,
+      "sourceAnimSpeed": 1,
+      "sourceEffectivePlaybackSeconds": 1.8666666666666667,
+      "genericPhysicalStateDurationIsNotSourceMotionDuration": true
+    },
+    {
+      "npc": "NUI_BOX_ALTERA",
+      "kind": "box-altera",
+      "physicalState": 4,
+      "physicalStateName": "GettingUp",
+      "modelClip": "getup",
+      "sourceState": "BOX_DAMAGE",
+      "sourceAnimation": "Damage",
+      "displayClip": "hurt",
+      "libraryDurationSeconds": 0.5666666666666667,
+      "libraryLoop": false,
+      "reason": "No original matching generic physical motion is declared for this exact identity. Reuse its approved Damage whole clip for this observed model state/clip only; keep physics/HP/source state expiry unchanged, play available clip once and hold final frame.",
+      "nativeEquivalent": false,
+      "timePolicy": "play-approved-clip-once-then-hold-final-frame",
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-art-v19\\source-point-props-r1\\box-altera\\animations.json",
+        "sha256": "87ae19fd692b269edb361adb30402045efde85941dcb2b460d1bb7dffca69016"
+      },
+      "atlas": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-art-v19\\source-point-props-r1\\box-altera\\atlas.png",
+        "sha256": "c1c7efc6065788596c0f399c8942d04b044c7c46470de4ec4aae10cbeceaaf9c"
+      },
+      "actualReproduction": {
+        "report": {
+          "path": "D:\\elsword_pixel\\tools\\runtime-drafts\\below-entry-v21\\reaction-gap-probe-r1\\report.json",
+          "sha256": "fbf76002f8bc41fdb1d04d3b3b56e6dbf545ae40972165dba682edc9139ec2b7"
+        },
+        "observations": [
+          {
+            "reaction": "Launch",
+            "observation": 4,
+            "time": 1.29999948,
+            "physicalState": "GettingUp",
+            "modelClip": "getup"
+          },
+          {
+            "reaction": "Knockdown",
+            "observation": 2,
+            "time": 0.816666543,
+            "physicalState": "GettingUp",
+            "modelClip": "getup"
+          }
+        ]
+      },
+      "sourceApprovedLibrary": {
+        "path": "D:\\elsword_pixel\\tools\\runtime-drafts\\below-entry-v21\\candidate-r3\\art-approval-bindings\\NUI_BOX_ALTERA.json",
+        "sha256": "b6c0902d2559b9de74fb90e1f36241e174150476a18473bad77e555aed4e8311"
+      },
+      "sourceNativeMotionSeconds": 0.5666666666666667,
+      "sourceAnimSpeed": 1,
+      "sourceEffectivePlaybackSeconds": 0.5666666666666667,
+      "genericPhysicalStateDurationIsNotSourceMotionDuration": true
+    },
+    {
+      "npc": "NUI_BOX_ALTERA",
+      "kind": "box-altera",
+      "physicalState": 3,
+      "physicalStateName": "Knockdown",
+      "modelClip": "knockdown",
+      "sourceState": "BOX_DAMAGE",
+      "sourceAnimation": "Damage",
+      "displayClip": "hurt",
+      "libraryDurationSeconds": 0.5666666666666667,
+      "libraryLoop": false,
+      "reason": "No original matching generic physical motion is declared for this exact identity. Reuse its approved Damage whole clip for this observed model state/clip only; keep physics/HP/source state expiry unchanged, play available clip once and hold final frame.",
+      "nativeEquivalent": false,
+      "timePolicy": "play-approved-clip-once-then-hold-final-frame",
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-art-v19\\source-point-props-r1\\box-altera\\animations.json",
+        "sha256": "87ae19fd692b269edb361adb30402045efde85941dcb2b460d1bb7dffca69016"
+      },
+      "atlas": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-art-v19\\source-point-props-r1\\box-altera\\atlas.png",
+        "sha256": "c1c7efc6065788596c0f399c8942d04b044c7c46470de4ec4aae10cbeceaaf9c"
+      },
+      "actualReproduction": {
+        "report": {
+          "path": "D:\\elsword_pixel\\tools\\runtime-drafts\\below-entry-v21\\reaction-gap-probe-r1\\report.json",
+          "sha256": "fbf76002f8bc41fdb1d04d3b3b56e6dbf545ae40972165dba682edc9139ec2b7"
+        },
+        "observations": [
+          {
+            "reaction": "Launch",
+            "observation": 3,
+            "time": 0.483333528,
+            "physicalState": "Knockdown",
+            "modelClip": "knockdown"
+          },
+          {
+            "reaction": "Knockdown",
+            "observation": 1,
+            "time": 0.0166666675,
+            "physicalState": "Knockdown",
+            "modelClip": "knockdown"
+          }
+        ]
+      },
+      "sourceApprovedLibrary": {
+        "path": "D:\\elsword_pixel\\tools\\runtime-drafts\\below-entry-v21\\candidate-r3\\art-approval-bindings\\NUI_BOX_ALTERA.json",
+        "sha256": "b6c0902d2559b9de74fb90e1f36241e174150476a18473bad77e555aed4e8311"
+      },
+      "sourceNativeMotionSeconds": 0.5666666666666667,
+      "sourceAnimSpeed": 1,
+      "sourceEffectivePlaybackSeconds": 0.5666666666666667,
+      "genericPhysicalStateDurationIsNotSourceMotionDuration": true
+    },
+    {
+      "npc": "NUI_CANNON_FORT_PARASITE_BODY",
+      "kind": "cannon-fort-parasite-body",
+      "physicalState": 1,
+      "physicalStateName": "Airborne",
+      "modelClip": "launched",
+      "sourceState": "CANNONFORT_PARASITE_BODY_DAMAGE_SMALL",
+      "sourceAnimation": "Wait",
+      "displayClip": "idle",
+      "libraryDurationSeconds": 1.0,
+      "libraryLoop": true,
+      "reason": "No original matching generic physical motion is declared for this exact identity. Reuse its approved Wait whole clip for this observed model state/clip only; keep physics/HP/source state expiry unchanged, play available clip once and hold final frame.",
+      "nativeEquivalent": false,
+      "timePolicy": "play-approved-clip-once-then-hold-final-frame",
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-below-fort-body-art-v21\\initial-r1\\animations.json",
+        "sha256": "d4987241e8afe0558f995403f6d83047c50ff7a00306f0d9c52eb67e70737113"
+      },
+      "atlas": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-below-fort-body-art-v21\\initial-r1\\atlas.png",
+        "sha256": "fb2890aac02a4769d4dff391b2553fc626b558da47402d95124b2fd95707e133"
+      },
+      "actualReproduction": {
+        "report": {
+          "path": "D:\\elsword_pixel\\tools\\runtime-drafts\\below-entry-v21\\reaction-gap-probe-r1\\report.json",
+          "sha256": "fbf76002f8bc41fdb1d04d3b3b56e6dbf545ae40972165dba682edc9139ec2b7"
+        },
+        "observations": [
+          {
+            "reaction": "Launch",
+            "observation": 1,
+            "time": 0.0166666675,
+            "physicalState": "Airborne",
+            "modelClip": "launched"
+          }
+        ]
+      },
+      "sourceApprovedLibrary": {
+        "path": "D:\\elsword_pixel\\tools\\runtime-drafts\\below-entry-v21\\candidate-r3\\art-approval-bindings\\NUI_CANNON_FORT_PARASITE_BODY.json",
+        "sha256": "313d509417daf421fde5ab462d87f179ce5b93a5fa3a7d9df51b5b4a0a400f96"
+      },
+      "sourceNativeMotionSeconds": 1.0,
+      "sourceAnimSpeed": 1,
+      "sourceEffectivePlaybackSeconds": 1.0,
+      "genericPhysicalStateDurationIsNotSourceMotionDuration": true
+    },
+    {
+      "npc": "NUI_CANNON_FORT_PARASITE_BODY",
+      "kind": "cannon-fort-parasite-body",
+      "physicalState": 4,
+      "physicalStateName": "GettingUp",
+      "modelClip": "getup",
+      "sourceState": "CANNONFORT_PARASITE_BODY_DAMAGE_SMALL",
+      "sourceAnimation": "Wait",
+      "displayClip": "idle",
+      "libraryDurationSeconds": 1.0,
+      "libraryLoop": true,
+      "reason": "No original matching generic physical motion is declared for this exact identity. Reuse its approved Wait whole clip for this observed model state/clip only; keep physics/HP/source state expiry unchanged, play available clip once and hold final frame.",
+      "nativeEquivalent": false,
+      "timePolicy": "play-approved-clip-once-then-hold-final-frame",
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-below-fort-body-art-v21\\initial-r1\\animations.json",
+        "sha256": "d4987241e8afe0558f995403f6d83047c50ff7a00306f0d9c52eb67e70737113"
+      },
+      "atlas": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-below-fort-body-art-v21\\initial-r1\\atlas.png",
+        "sha256": "fb2890aac02a4769d4dff391b2553fc626b558da47402d95124b2fd95707e133"
+      },
+      "actualReproduction": {
+        "report": {
+          "path": "D:\\elsword_pixel\\tools\\runtime-drafts\\below-entry-v21\\reaction-gap-probe-r1\\report.json",
+          "sha256": "fbf76002f8bc41fdb1d04d3b3b56e6dbf545ae40972165dba682edc9139ec2b7"
+        },
+        "observations": [
+          {
+            "reaction": "Knockdown",
+            "observation": 2,
+            "time": 0.816666543,
+            "physicalState": "GettingUp",
+            "modelClip": "getup"
+          }
+        ]
+      },
+      "sourceApprovedLibrary": {
+        "path": "D:\\elsword_pixel\\tools\\runtime-drafts\\below-entry-v21\\candidate-r3\\art-approval-bindings\\NUI_CANNON_FORT_PARASITE_BODY.json",
+        "sha256": "313d509417daf421fde5ab462d87f179ce5b93a5fa3a7d9df51b5b4a0a400f96"
+      },
+      "sourceNativeMotionSeconds": 1.0,
+      "sourceAnimSpeed": 1,
+      "sourceEffectivePlaybackSeconds": 1.0,
+      "genericPhysicalStateDurationIsNotSourceMotionDuration": true
+    },
+    {
+      "npc": "NUI_CANNON_FORT_PARASITE_BODY",
+      "kind": "cannon-fort-parasite-body",
+      "physicalState": 3,
+      "physicalStateName": "Knockdown",
+      "modelClip": "knockdown",
+      "sourceState": "CANNONFORT_PARASITE_BODY_DAMAGE_SMALL",
+      "sourceAnimation": "Wait",
+      "displayClip": "idle",
+      "libraryDurationSeconds": 1.0,
+      "libraryLoop": true,
+      "reason": "No original matching generic physical motion is declared for this exact identity. Reuse its approved Wait whole clip for this observed model state/clip only; keep physics/HP/source state expiry unchanged, play available clip once and hold final frame.",
+      "nativeEquivalent": false,
+      "timePolicy": "play-approved-clip-once-then-hold-final-frame",
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-below-fort-body-art-v21\\initial-r1\\animations.json",
+        "sha256": "d4987241e8afe0558f995403f6d83047c50ff7a00306f0d9c52eb67e70737113"
+      },
+      "atlas": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-below-fort-body-art-v21\\initial-r1\\atlas.png",
+        "sha256": "fb2890aac02a4769d4dff391b2553fc626b558da47402d95124b2fd95707e133"
+      },
+      "actualReproduction": {
+        "report": {
+          "path": "D:\\elsword_pixel\\tools\\runtime-drafts\\below-entry-v21\\reaction-gap-probe-r1\\report.json",
+          "sha256": "fbf76002f8bc41fdb1d04d3b3b56e6dbf545ae40972165dba682edc9139ec2b7"
+        },
+        "observations": [
+          {
+            "reaction": "Knockdown",
+            "observation": 1,
+            "time": 0.0166666675,
+            "physicalState": "Knockdown",
+            "modelClip": "knockdown"
+          }
+        ]
+      },
+      "sourceApprovedLibrary": {
+        "path": "D:\\elsword_pixel\\tools\\runtime-drafts\\below-entry-v21\\candidate-r3\\art-approval-bindings\\NUI_CANNON_FORT_PARASITE_BODY.json",
+        "sha256": "313d509417daf421fde5ab462d87f179ce5b93a5fa3a7d9df51b5b4a0a400f96"
+      },
+      "sourceNativeMotionSeconds": 1.0,
+      "sourceAnimSpeed": 1,
+      "sourceEffectivePlaybackSeconds": 1.0,
+      "genericPhysicalStateDurationIsNotSourceMotionDuration": true
+    },
+    {
+      "npc": "NUI_CANNON_MINI",
+      "kind": "cannon-mini",
+      "physicalState": 1,
+      "physicalStateName": "Airborne",
+      "modelClip": "fall",
+      "sourceState": "CANNON_MINI_DAMAGE_SMALL",
+      "sourceAnimation": "Wait",
+      "displayClip": "idle",
+      "libraryDurationSeconds": 1.0,
+      "libraryLoop": true,
+      "reason": "No original matching generic physical motion is declared for this exact identity. Reuse its approved Wait whole clip for this observed model state/clip only; keep physics/HP/source state expiry unchanged, play available clip once and hold final frame.",
+      "nativeEquivalent": false,
+      "timePolicy": "play-approved-clip-once-then-hold-final-frame",
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-art-v19\\source-point-props-r1\\cannon-mini\\animations.json",
+        "sha256": "3c42cc57581c65284a10104e88bd30fba5652b102361886a4531bc57d2a5ab74"
+      },
+      "atlas": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-art-v19\\source-point-props-r1\\cannon-mini\\atlas.png",
+        "sha256": "24b6f67ae3f6ccbc4935122a36e9a66bee671994cfc52837e0ea9f6462146be7"
+      },
+      "actualReproduction": {
+        "report": {
+          "path": "D:\\elsword_pixel\\tools\\runtime-drafts\\below-entry-v21\\reaction-gap-probe-r1\\report.json",
+          "sha256": "fbf76002f8bc41fdb1d04d3b3b56e6dbf545ae40972165dba682edc9139ec2b7"
+        },
+        "observations": [
+          {
+            "reaction": "Launch",
+            "observation": 2,
+            "time": 0.25,
+            "physicalState": "Airborne",
+            "modelClip": "fall"
+          }
+        ]
+      },
+      "sourceApprovedLibrary": {
+        "path": "D:\\elsword_pixel\\tools\\runtime-drafts\\below-entry-v21\\candidate-r3\\art-approval-bindings\\NUI_CANNON_MINI.json",
+        "sha256": "e7347e2edc2fc01146abcfc120f181a6f761281f2d754354429c6e8445cde6c3"
+      },
+      "sourceNativeMotionSeconds": 1.0,
+      "sourceAnimSpeed": 1,
+      "sourceEffectivePlaybackSeconds": 1.0,
+      "genericPhysicalStateDurationIsNotSourceMotionDuration": true
+    },
+    {
+      "npc": "NUI_CANNON_MINI",
+      "kind": "cannon-mini",
+      "physicalState": 1,
+      "physicalStateName": "Airborne",
+      "modelClip": "launched",
+      "sourceState": "CANNON_MINI_DAMAGE_SMALL",
+      "sourceAnimation": "Wait",
+      "displayClip": "idle",
+      "libraryDurationSeconds": 1.0,
+      "libraryLoop": true,
+      "reason": "No original matching generic physical motion is declared for this exact identity. Reuse its approved Wait whole clip for this observed model state/clip only; keep physics/HP/source state expiry unchanged, play available clip once and hold final frame.",
+      "nativeEquivalent": false,
+      "timePolicy": "play-approved-clip-once-then-hold-final-frame",
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-art-v19\\source-point-props-r1\\cannon-mini\\animations.json",
+        "sha256": "3c42cc57581c65284a10104e88bd30fba5652b102361886a4531bc57d2a5ab74"
+      },
+      "atlas": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-art-v19\\source-point-props-r1\\cannon-mini\\atlas.png",
+        "sha256": "24b6f67ae3f6ccbc4935122a36e9a66bee671994cfc52837e0ea9f6462146be7"
+      },
+      "actualReproduction": {
+        "report": {
+          "path": "D:\\elsword_pixel\\tools\\runtime-drafts\\below-entry-v21\\reaction-gap-probe-r1\\report.json",
+          "sha256": "fbf76002f8bc41fdb1d04d3b3b56e6dbf545ae40972165dba682edc9139ec2b7"
+        },
+        "observations": [
+          {
+            "reaction": "Launch",
+            "observation": 1,
+            "time": 0.0166666675,
+            "physicalState": "Airborne",
+            "modelClip": "launched"
+          }
+        ]
+      },
+      "sourceApprovedLibrary": {
+        "path": "D:\\elsword_pixel\\tools\\runtime-drafts\\below-entry-v21\\candidate-r3\\art-approval-bindings\\NUI_CANNON_MINI.json",
+        "sha256": "e7347e2edc2fc01146abcfc120f181a6f761281f2d754354429c6e8445cde6c3"
+      },
+      "sourceNativeMotionSeconds": 1.0,
+      "sourceAnimSpeed": 1,
+      "sourceEffectivePlaybackSeconds": 1.0,
+      "genericPhysicalStateDurationIsNotSourceMotionDuration": true
+    },
+    {
+      "npc": "NUI_CANNON_MINI",
+      "kind": "cannon-mini",
+      "physicalState": 5,
+      "physicalStateName": "Dead",
+      "modelClip": "death",
+      "sourceState": "CANNON_MINI_DYING_LAND_FRONT",
+      "sourceAnimation": "Wait",
+      "displayClip": "idle",
+      "libraryDurationSeconds": 1.0,
+      "libraryLoop": true,
+      "reason": "No original matching generic physical motion is declared for this exact identity. Reuse its approved Wait whole clip for this observed model state/clip only; keep physics/HP/source state expiry unchanged, play available clip once and hold final frame.",
+      "nativeEquivalent": false,
+      "timePolicy": "play-approved-clip-once-then-hold-final-frame",
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-art-v19\\source-point-props-r1\\cannon-mini\\animations.json",
+        "sha256": "3c42cc57581c65284a10104e88bd30fba5652b102361886a4531bc57d2a5ab74"
+      },
+      "atlas": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-art-v19\\source-point-props-r1\\cannon-mini\\atlas.png",
+        "sha256": "24b6f67ae3f6ccbc4935122a36e9a66bee671994cfc52837e0ea9f6462146be7"
+      },
+      "actualReproduction": {
+        "report": {
+          "path": "D:\\elsword_pixel\\tools\\runtime-drafts\\below-entry-v21\\reaction-gap-probe-r1\\report.json",
+          "sha256": "fbf76002f8bc41fdb1d04d3b3b56e6dbf545ae40972165dba682edc9139ec2b7"
+        },
+        "observations": [
+          {
+            "reaction": "Lethal",
+            "observation": 1,
+            "time": 0.0166666675,
+            "physicalState": "Dead",
+            "modelClip": "death"
+          }
+        ]
+      },
+      "sourceApprovedLibrary": {
+        "path": "D:\\elsword_pixel\\tools\\runtime-drafts\\below-entry-v21\\candidate-r3\\art-approval-bindings\\NUI_CANNON_MINI.json",
+        "sha256": "e7347e2edc2fc01146abcfc120f181a6f761281f2d754354429c6e8445cde6c3"
+      },
+      "sourceNativeMotionSeconds": 1.0,
+      "sourceAnimSpeed": 1,
+      "sourceEffectivePlaybackSeconds": 1.0,
+      "genericPhysicalStateDurationIsNotSourceMotionDuration": true
+    },
+    {
+      "npc": "NUI_CANNON_MINI",
+      "kind": "cannon-mini",
+      "physicalState": 4,
+      "physicalStateName": "GettingUp",
+      "modelClip": "getup",
+      "sourceState": "CANNON_MINI_DAMAGE_SMALL",
+      "sourceAnimation": "Wait",
+      "displayClip": "idle",
+      "libraryDurationSeconds": 1.0,
+      "libraryLoop": true,
+      "reason": "No original matching generic physical motion is declared for this exact identity. Reuse its approved Wait whole clip for this observed model state/clip only; keep physics/HP/source state expiry unchanged, play available clip once and hold final frame.",
+      "nativeEquivalent": false,
+      "timePolicy": "play-approved-clip-once-then-hold-final-frame",
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-art-v19\\source-point-props-r1\\cannon-mini\\animations.json",
+        "sha256": "3c42cc57581c65284a10104e88bd30fba5652b102361886a4531bc57d2a5ab74"
+      },
+      "atlas": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-art-v19\\source-point-props-r1\\cannon-mini\\atlas.png",
+        "sha256": "24b6f67ae3f6ccbc4935122a36e9a66bee671994cfc52837e0ea9f6462146be7"
+      },
+      "actualReproduction": {
+        "report": {
+          "path": "D:\\elsword_pixel\\tools\\runtime-drafts\\below-entry-v21\\reaction-gap-probe-r1\\report.json",
+          "sha256": "fbf76002f8bc41fdb1d04d3b3b56e6dbf545ae40972165dba682edc9139ec2b7"
+        },
+        "observations": [
+          {
+            "reaction": "Launch",
+            "observation": 4,
+            "time": 1.29999948,
+            "physicalState": "GettingUp",
+            "modelClip": "getup"
+          },
+          {
+            "reaction": "Knockdown",
+            "observation": 2,
+            "time": 0.816666543,
+            "physicalState": "GettingUp",
+            "modelClip": "getup"
+          }
+        ]
+      },
+      "sourceApprovedLibrary": {
+        "path": "D:\\elsword_pixel\\tools\\runtime-drafts\\below-entry-v21\\candidate-r3\\art-approval-bindings\\NUI_CANNON_MINI.json",
+        "sha256": "e7347e2edc2fc01146abcfc120f181a6f761281f2d754354429c6e8445cde6c3"
+      },
+      "sourceNativeMotionSeconds": 1.0,
+      "sourceAnimSpeed": 1,
+      "sourceEffectivePlaybackSeconds": 1.0,
+      "genericPhysicalStateDurationIsNotSourceMotionDuration": true
+    },
+    {
+      "npc": "NUI_CANNON_MINI",
+      "kind": "cannon-mini",
+      "physicalState": 3,
+      "physicalStateName": "Knockdown",
+      "modelClip": "knockdown",
+      "sourceState": "CANNON_MINI_DAMAGE_SMALL",
+      "sourceAnimation": "Wait",
+      "displayClip": "idle",
+      "libraryDurationSeconds": 1.0,
+      "libraryLoop": true,
+      "reason": "No original matching generic physical motion is declared for this exact identity. Reuse its approved Wait whole clip for this observed model state/clip only; keep physics/HP/source state expiry unchanged, play available clip once and hold final frame.",
+      "nativeEquivalent": false,
+      "timePolicy": "play-approved-clip-once-then-hold-final-frame",
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-art-v19\\source-point-props-r1\\cannon-mini\\animations.json",
+        "sha256": "3c42cc57581c65284a10104e88bd30fba5652b102361886a4531bc57d2a5ab74"
+      },
+      "atlas": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-art-v19\\source-point-props-r1\\cannon-mini\\atlas.png",
+        "sha256": "24b6f67ae3f6ccbc4935122a36e9a66bee671994cfc52837e0ea9f6462146be7"
+      },
+      "actualReproduction": {
+        "report": {
+          "path": "D:\\elsword_pixel\\tools\\runtime-drafts\\below-entry-v21\\reaction-gap-probe-r1\\report.json",
+          "sha256": "fbf76002f8bc41fdb1d04d3b3b56e6dbf545ae40972165dba682edc9139ec2b7"
+        },
+        "observations": [
+          {
+            "reaction": "Launch",
+            "observation": 3,
+            "time": 0.483333528,
+            "physicalState": "Knockdown",
+            "modelClip": "knockdown"
+          },
+          {
+            "reaction": "Knockdown",
+            "observation": 1,
+            "time": 0.0166666675,
+            "physicalState": "Knockdown",
+            "modelClip": "knockdown"
+          }
+        ]
+      },
+      "sourceApprovedLibrary": {
+        "path": "D:\\elsword_pixel\\tools\\runtime-drafts\\below-entry-v21\\candidate-r3\\art-approval-bindings\\NUI_CANNON_MINI.json",
+        "sha256": "e7347e2edc2fc01146abcfc120f181a6f761281f2d754354429c6e8445cde6c3"
+      },
+      "sourceNativeMotionSeconds": 1.0,
+      "sourceAnimSpeed": 1,
+      "sourceEffectivePlaybackSeconds": 1.0,
+      "genericPhysicalStateDurationIsNotSourceMotionDuration": true
+    },
+    {
+      "npc": "NUI_CANNON_MINI_UP",
+      "kind": "cannon-mini-up",
+      "physicalState": 1,
+      "physicalStateName": "Airborne",
+      "modelClip": "fall",
+      "sourceState": "CANNON_MINI_UP_DAMAGE_SMALL",
+      "sourceAnimation": "Wait",
+      "displayClip": "idle",
+      "libraryDurationSeconds": 1.0,
+      "libraryLoop": true,
+      "reason": "No original matching generic physical motion is declared for this exact identity. Reuse its approved Wait whole clip for this observed model state/clip only; keep physics/HP/source state expiry unchanged, play available clip once and hold final frame.",
+      "nativeEquivalent": false,
+      "timePolicy": "play-approved-clip-once-then-hold-final-frame",
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-below-mini-up-art-v21\\initial-r1\\animations.json",
+        "sha256": "d9f22797fe455e2d54eabd016216b75fd80f4ea28dc8f960e178536145aef241"
+      },
+      "atlas": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-below-mini-up-art-v21\\initial-r1\\atlas.png",
+        "sha256": "24b6f67ae3f6ccbc4935122a36e9a66bee671994cfc52837e0ea9f6462146be7"
+      },
+      "actualReproduction": {
+        "report": {
+          "path": "D:\\elsword_pixel\\tools\\runtime-drafts\\below-entry-v21\\reaction-gap-probe-r1\\report.json",
+          "sha256": "fbf76002f8bc41fdb1d04d3b3b56e6dbf545ae40972165dba682edc9139ec2b7"
+        },
+        "observations": [
+          {
+            "reaction": "Launch",
+            "observation": 2,
+            "time": 0.25,
+            "physicalState": "Airborne",
+            "modelClip": "fall"
+          }
+        ]
+      },
+      "sourceApprovedLibrary": {
+        "path": "D:\\elsword_pixel\\tools\\runtime-drafts\\below-entry-v21\\candidate-r3\\art-approval-bindings\\NUI_CANNON_MINI_UP.json",
+        "sha256": "1a4f3075cda2f2ac585c57911cd644a3a31d09dcaf9d928b9c83685445968d7c"
+      },
+      "sourceNativeMotionSeconds": 1.0,
+      "sourceAnimSpeed": 1,
+      "sourceEffectivePlaybackSeconds": 1.0,
+      "genericPhysicalStateDurationIsNotSourceMotionDuration": true
+    },
+    {
+      "npc": "NUI_CANNON_MINI_UP",
+      "kind": "cannon-mini-up",
+      "physicalState": 1,
+      "physicalStateName": "Airborne",
+      "modelClip": "launched",
+      "sourceState": "CANNON_MINI_UP_DAMAGE_SMALL",
+      "sourceAnimation": "Wait",
+      "displayClip": "idle",
+      "libraryDurationSeconds": 1.0,
+      "libraryLoop": true,
+      "reason": "No original matching generic physical motion is declared for this exact identity. Reuse its approved Wait whole clip for this observed model state/clip only; keep physics/HP/source state expiry unchanged, play available clip once and hold final frame.",
+      "nativeEquivalent": false,
+      "timePolicy": "play-approved-clip-once-then-hold-final-frame",
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-below-mini-up-art-v21\\initial-r1\\animations.json",
+        "sha256": "d9f22797fe455e2d54eabd016216b75fd80f4ea28dc8f960e178536145aef241"
+      },
+      "atlas": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-below-mini-up-art-v21\\initial-r1\\atlas.png",
+        "sha256": "24b6f67ae3f6ccbc4935122a36e9a66bee671994cfc52837e0ea9f6462146be7"
+      },
+      "actualReproduction": {
+        "report": {
+          "path": "D:\\elsword_pixel\\tools\\runtime-drafts\\below-entry-v21\\reaction-gap-probe-r1\\report.json",
+          "sha256": "fbf76002f8bc41fdb1d04d3b3b56e6dbf545ae40972165dba682edc9139ec2b7"
+        },
+        "observations": [
+          {
+            "reaction": "Launch",
+            "observation": 1,
+            "time": 0.0166666675,
+            "physicalState": "Airborne",
+            "modelClip": "launched"
+          }
+        ]
+      },
+      "sourceApprovedLibrary": {
+        "path": "D:\\elsword_pixel\\tools\\runtime-drafts\\below-entry-v21\\candidate-r3\\art-approval-bindings\\NUI_CANNON_MINI_UP.json",
+        "sha256": "1a4f3075cda2f2ac585c57911cd644a3a31d09dcaf9d928b9c83685445968d7c"
+      },
+      "sourceNativeMotionSeconds": 1.0,
+      "sourceAnimSpeed": 1,
+      "sourceEffectivePlaybackSeconds": 1.0,
+      "genericPhysicalStateDurationIsNotSourceMotionDuration": true
+    },
+    {
+      "npc": "NUI_CANNON_MINI_UP",
+      "kind": "cannon-mini-up",
+      "physicalState": 5,
+      "physicalStateName": "Dead",
+      "modelClip": "death",
+      "sourceState": "CANNON_MINI_UP_DYING_LAND_FRONT",
+      "sourceAnimation": "Wait",
+      "displayClip": "idle",
+      "libraryDurationSeconds": 1.0,
+      "libraryLoop": true,
+      "reason": "No original matching generic physical motion is declared for this exact identity. Reuse its approved Wait whole clip for this observed model state/clip only; keep physics/HP/source state expiry unchanged, play available clip once and hold final frame.",
+      "nativeEquivalent": false,
+      "timePolicy": "play-approved-clip-once-then-hold-final-frame",
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-below-mini-up-art-v21\\initial-r1\\animations.json",
+        "sha256": "d9f22797fe455e2d54eabd016216b75fd80f4ea28dc8f960e178536145aef241"
+      },
+      "atlas": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-below-mini-up-art-v21\\initial-r1\\atlas.png",
+        "sha256": "24b6f67ae3f6ccbc4935122a36e9a66bee671994cfc52837e0ea9f6462146be7"
+      },
+      "actualReproduction": {
+        "report": {
+          "path": "D:\\elsword_pixel\\tools\\runtime-drafts\\below-entry-v21\\reaction-gap-probe-r1\\report.json",
+          "sha256": "fbf76002f8bc41fdb1d04d3b3b56e6dbf545ae40972165dba682edc9139ec2b7"
+        },
+        "observations": [
+          {
+            "reaction": "Lethal",
+            "observation": 1,
+            "time": 0.0166666675,
+            "physicalState": "Dead",
+            "modelClip": "death"
+          }
+        ]
+      },
+      "sourceApprovedLibrary": {
+        "path": "D:\\elsword_pixel\\tools\\runtime-drafts\\below-entry-v21\\candidate-r3\\art-approval-bindings\\NUI_CANNON_MINI_UP.json",
+        "sha256": "1a4f3075cda2f2ac585c57911cd644a3a31d09dcaf9d928b9c83685445968d7c"
+      },
+      "sourceNativeMotionSeconds": 1.0,
+      "sourceAnimSpeed": 1,
+      "sourceEffectivePlaybackSeconds": 1.0,
+      "genericPhysicalStateDurationIsNotSourceMotionDuration": true
+    },
+    {
+      "npc": "NUI_CANNON_MINI_UP",
+      "kind": "cannon-mini-up",
+      "physicalState": 4,
+      "physicalStateName": "GettingUp",
+      "modelClip": "getup",
+      "sourceState": "CANNON_MINI_UP_DAMAGE_SMALL",
+      "sourceAnimation": "Wait",
+      "displayClip": "idle",
+      "libraryDurationSeconds": 1.0,
+      "libraryLoop": true,
+      "reason": "No original matching generic physical motion is declared for this exact identity. Reuse its approved Wait whole clip for this observed model state/clip only; keep physics/HP/source state expiry unchanged, play available clip once and hold final frame.",
+      "nativeEquivalent": false,
+      "timePolicy": "play-approved-clip-once-then-hold-final-frame",
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-below-mini-up-art-v21\\initial-r1\\animations.json",
+        "sha256": "d9f22797fe455e2d54eabd016216b75fd80f4ea28dc8f960e178536145aef241"
+      },
+      "atlas": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-below-mini-up-art-v21\\initial-r1\\atlas.png",
+        "sha256": "24b6f67ae3f6ccbc4935122a36e9a66bee671994cfc52837e0ea9f6462146be7"
+      },
+      "actualReproduction": {
+        "report": {
+          "path": "D:\\elsword_pixel\\tools\\runtime-drafts\\below-entry-v21\\reaction-gap-probe-r1\\report.json",
+          "sha256": "fbf76002f8bc41fdb1d04d3b3b56e6dbf545ae40972165dba682edc9139ec2b7"
+        },
+        "observations": [
+          {
+            "reaction": "Launch",
+            "observation": 4,
+            "time": 1.29999948,
+            "physicalState": "GettingUp",
+            "modelClip": "getup"
+          },
+          {
+            "reaction": "Knockdown",
+            "observation": 2,
+            "time": 0.816666543,
+            "physicalState": "GettingUp",
+            "modelClip": "getup"
+          }
+        ]
+      },
+      "sourceApprovedLibrary": {
+        "path": "D:\\elsword_pixel\\tools\\runtime-drafts\\below-entry-v21\\candidate-r3\\art-approval-bindings\\NUI_CANNON_MINI_UP.json",
+        "sha256": "1a4f3075cda2f2ac585c57911cd644a3a31d09dcaf9d928b9c83685445968d7c"
+      },
+      "sourceNativeMotionSeconds": 1.0,
+      "sourceAnimSpeed": 1,
+      "sourceEffectivePlaybackSeconds": 1.0,
+      "genericPhysicalStateDurationIsNotSourceMotionDuration": true
+    },
+    {
+      "npc": "NUI_CANNON_MINI_UP",
+      "kind": "cannon-mini-up",
+      "physicalState": 3,
+      "physicalStateName": "Knockdown",
+      "modelClip": "knockdown",
+      "sourceState": "CANNON_MINI_UP_DAMAGE_SMALL",
+      "sourceAnimation": "Wait",
+      "displayClip": "idle",
+      "libraryDurationSeconds": 1.0,
+      "libraryLoop": true,
+      "reason": "No original matching generic physical motion is declared for this exact identity. Reuse its approved Wait whole clip for this observed model state/clip only; keep physics/HP/source state expiry unchanged, play available clip once and hold final frame.",
+      "nativeEquivalent": false,
+      "timePolicy": "play-approved-clip-once-then-hold-final-frame",
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-below-mini-up-art-v21\\initial-r1\\animations.json",
+        "sha256": "d9f22797fe455e2d54eabd016216b75fd80f4ea28dc8f960e178536145aef241"
+      },
+      "atlas": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-below-mini-up-art-v21\\initial-r1\\atlas.png",
+        "sha256": "24b6f67ae3f6ccbc4935122a36e9a66bee671994cfc52837e0ea9f6462146be7"
+      },
+      "actualReproduction": {
+        "report": {
+          "path": "D:\\elsword_pixel\\tools\\runtime-drafts\\below-entry-v21\\reaction-gap-probe-r1\\report.json",
+          "sha256": "fbf76002f8bc41fdb1d04d3b3b56e6dbf545ae40972165dba682edc9139ec2b7"
+        },
+        "observations": [
+          {
+            "reaction": "Launch",
+            "observation": 3,
+            "time": 0.483333528,
+            "physicalState": "Knockdown",
+            "modelClip": "knockdown"
+          },
+          {
+            "reaction": "Knockdown",
+            "observation": 1,
+            "time": 0.0166666675,
+            "physicalState": "Knockdown",
+            "modelClip": "knockdown"
+          }
+        ]
+      },
+      "sourceApprovedLibrary": {
+        "path": "D:\\elsword_pixel\\tools\\runtime-drafts\\below-entry-v21\\candidate-r3\\art-approval-bindings\\NUI_CANNON_MINI_UP.json",
+        "sha256": "1a4f3075cda2f2ac585c57911cd644a3a31d09dcaf9d928b9c83685445968d7c"
+      },
+      "sourceNativeMotionSeconds": 1.0,
+      "sourceAnimSpeed": 1,
+      "sourceEffectivePlaybackSeconds": 1.0,
+      "genericPhysicalStateDurationIsNotSourceMotionDuration": true
+    },
+    {
+      "npc": "NUI_NASOD_MINER_FAT_C_DEFECT",
+      "kind": "nasod-miner-fat-c-defect",
+      "physicalState": 1,
+      "physicalStateName": "Airborne",
+      "modelClip": "launched",
+      "sourceState": "NASOD_MINER_FAT_C_DEFECT_DAMAGE_AIR_UP",
+      "sourceAnimation": "DamageAirUp",
+      "displayClip": "air-up",
+      "libraryDurationSeconds": 0.9333333333333333,
+      "libraryLoop": false,
+      "reason": "Generic Airborne/launched has no same-name library clip; use this identity approved complete DamageAirUp motion once, then hold. Armadillo missing FlyFront/FlyBack/Revenge are untouched HOLD.",
+      "nativeEquivalent": false,
+      "timePolicy": "play-approved-clip-once-then-hold-final-frame",
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-below-tunnel-art-v21\\nasod-miner-fat-c-defect\\library-r2\\animations.json",
+        "sha256": "a89d0faae427a9d250b99ab89d0dfd18daadf52648c8eee9d0ffe78451f1164e"
+      },
+      "atlas": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-below-tunnel-art-v21\\nasod-miner-fat-c-defect\\library-r2\\atlas.png",
+        "sha256": "09fcf22ad8bc103b9f17caa1cad847a9fdefbeede309d30fbc586abe7a597923"
+      },
+      "actualReproduction": {
+        "report": {
+          "path": "D:\\elsword_pixel\\tools\\runtime-drafts\\below-entry-v21\\reaction-gap-probe-r1\\report.json",
+          "sha256": "fbf76002f8bc41fdb1d04d3b3b56e6dbf545ae40972165dba682edc9139ec2b7"
+        },
+        "observations": [
+          {
+            "reaction": "Launch",
+            "observation": 1,
+            "time": 0.0166666675,
+            "physicalState": "Airborne",
+            "modelClip": "launched"
+          }
+        ]
+      },
+      "sourceApprovedLibrary": {
+        "path": "D:\\elsword_pixel\\tools\\runtime-drafts\\below-entry-v21\\candidate-r3\\art-approval-bindings\\NUI_NASOD_MINER_FAT_C_DEFECT.json",
+        "sha256": "be092094614a5d39be46805b4a2d552939c3a2dd25904e2e175d4b3519504239"
+      },
+      "sourceNativeMotionSeconds": 0.9333333333333333,
+      "sourceAnimSpeed": 1,
+      "sourceEffectivePlaybackSeconds": 0.9333333333333333,
+      "genericPhysicalStateDurationIsNotSourceMotionDuration": true
+    },
+    {
+      "npc": "NUI_NASOD_MINER_FAT_C_DEFECT_DIE",
+      "kind": "nasod-miner-fat-c-defect-die",
+      "physicalState": 1,
+      "physicalStateName": "Airborne",
+      "modelClip": "launched",
+      "sourceState": "NASOD_MINER_FAT_C_DEFECT_DIE_DAMAGE_AIR_UP",
+      "sourceAnimation": "DamageAirUp",
+      "displayClip": "air-up",
+      "libraryDurationSeconds": 0.9333333333333333,
+      "libraryLoop": false,
+      "reason": "Generic Airborne/launched has no same-name library clip; use this identity approved complete DamageAirUp motion once, then hold. Armadillo missing FlyFront/FlyBack/Revenge are untouched HOLD.",
+      "nativeEquivalent": false,
+      "timePolicy": "play-approved-clip-once-then-hold-final-frame",
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-below-tunnel-art-v21\\nasod-miner-fat-c-defect-die\\library-r1\\animations.json",
+        "sha256": "9d54951fb34f34e13c14185b1db91fa470c2eb16e5c7801f20224dc26ceee361"
+      },
+      "atlas": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-below-tunnel-art-v21\\nasod-miner-fat-c-defect-die\\library-r1\\atlas.png",
+        "sha256": "4ead7fb80e443ddeaab14af0a3f72a9f644db682a6e73712bbbbb3d72e0b55b6"
+      },
+      "actualReproduction": {
+        "report": {
+          "path": "D:\\elsword_pixel\\tools\\runtime-drafts\\below-entry-v21\\reaction-gap-probe-r1\\report.json",
+          "sha256": "fbf76002f8bc41fdb1d04d3b3b56e6dbf545ae40972165dba682edc9139ec2b7"
+        },
+        "observations": [
+          {
+            "reaction": "Launch",
+            "observation": 1,
+            "time": 0.0166666675,
+            "physicalState": "Airborne",
+            "modelClip": "launched"
+          }
+        ]
+      },
+      "sourceApprovedLibrary": {
+        "path": "D:\\elsword_pixel\\tools\\runtime-drafts\\below-entry-v21\\candidate-r3\\art-approval-bindings\\NUI_NASOD_MINER_FAT_C_DEFECT_DIE.json",
+        "sha256": "e5314ba881c9e5a2043d1912b3d765a7cb2ecd1bc8cf00eecf7eec666a6bb318"
+      },
+      "sourceNativeMotionSeconds": 0.9333333333333333,
+      "sourceAnimSpeed": 1,
+      "sourceEffectivePlaybackSeconds": 0.9333333333333333,
+      "genericPhysicalStateDurationIsNotSourceMotionDuration": true
+    },
+    {
+      "npc": "NUI_NASOD_MINER_THIN_DEFECT",
+      "kind": "nasod-miner-thin-defect",
+      "physicalState": 1,
+      "physicalStateName": "Airborne",
+      "modelClip": "launched",
+      "sourceState": "NASOD_MINER_THIN_DEFECT_DAMAGE_AIR",
+      "sourceAnimation": "DamageAirUp",
+      "displayClip": "air-up",
+      "libraryDurationSeconds": 1.0,
+      "libraryLoop": false,
+      "reason": "Generic Airborne/launched has no same-name library clip; use this identity approved complete DamageAirUp motion once, then hold. Armadillo missing FlyFront/FlyBack/Revenge are untouched HOLD.",
+      "nativeEquivalent": false,
+      "timePolicy": "play-approved-clip-once-then-hold-final-frame",
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-below-tunnel-art-v21\\review-r2\\nasod-miner-thin-defect\\animations.json",
+        "sha256": "03784e067aec06489e0e1103c708fba1612cd669975c677344475a871839184b"
+      },
+      "atlas": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-below-tunnel-art-v21\\review-r2\\nasod-miner-thin-defect\\atlas.png",
+        "sha256": "7a581c65d890db143263b5e0a02ec84a11c225f39c7556eb080b98bd8d3412a5"
+      },
+      "actualReproduction": {
+        "report": {
+          "path": "D:\\elsword_pixel\\tools\\runtime-drafts\\below-entry-v21\\reaction-gap-probe-r1\\report.json",
+          "sha256": "fbf76002f8bc41fdb1d04d3b3b56e6dbf545ae40972165dba682edc9139ec2b7"
+        },
+        "observations": [
+          {
+            "reaction": "Launch",
+            "observation": 1,
+            "time": 0.0166666675,
+            "physicalState": "Airborne",
+            "modelClip": "launched"
+          }
+        ]
+      },
+      "sourceApprovedLibrary": {
+        "path": "D:\\elsword_pixel\\tools\\runtime-drafts\\below-entry-v21\\candidate-r3\\art-approval-bindings\\NUI_NASOD_MINER_THIN_DEFECT.json",
+        "sha256": "6538ec7485fae53952635081a41feb289d17f6c1f19dd7eabfb4b371cf64419d"
+      },
+      "sourceNativeMotionSeconds": 1.0,
+      "sourceAnimSpeed": 1,
+      "sourceEffectivePlaybackSeconds": 1.0,
+      "genericPhysicalStateDurationIsNotSourceMotionDuration": true
+    },
+    {
+      "npc": "NUI_NASOD_MINER_THIN_DEFECT_DIE",
+      "kind": "nasod-miner-thin-defect-die",
+      "physicalState": 1,
+      "physicalStateName": "Airborne",
+      "modelClip": "launched",
+      "sourceState": "NASOD_MINER_THIN_DEFECT_DIE_DAMAGE_AIR",
+      "sourceAnimation": "DamageAirUp",
+      "displayClip": "air-up",
+      "libraryDurationSeconds": 1.0,
+      "libraryLoop": false,
+      "reason": "Generic Airborne/launched has no same-name library clip; use this identity approved complete DamageAirUp motion once, then hold. Armadillo missing FlyFront/FlyBack/Revenge are untouched HOLD.",
+      "nativeEquivalent": false,
+      "timePolicy": "play-approved-clip-once-then-hold-final-frame",
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-below-tunnel-art-v21\\nasod-miner-thin-defect-die\\library-r1\\animations.json",
+        "sha256": "b8118c6ef58dba7dd2c7ab78f7fab54c10cfa0dd8e503854cd921d732a090cc3"
+      },
+      "atlas": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-below-tunnel-art-v21\\nasod-miner-thin-defect-die\\library-r1\\atlas.png",
+        "sha256": "07b4bd067d9aee6b407122818cdd071feb51eedc1819bed7ccfd00c5d7b5b80f"
+      },
+      "actualReproduction": {
+        "report": {
+          "path": "D:\\elsword_pixel\\tools\\runtime-drafts\\below-entry-v21\\reaction-gap-probe-r1\\report.json",
+          "sha256": "fbf76002f8bc41fdb1d04d3b3b56e6dbf545ae40972165dba682edc9139ec2b7"
+        },
+        "observations": [
+          {
+            "reaction": "Launch",
+            "observation": 1,
+            "time": 0.0166666675,
+            "physicalState": "Airborne",
+            "modelClip": "launched"
+          }
+        ]
+      },
+      "sourceApprovedLibrary": {
+        "path": "D:\\elsword_pixel\\tools\\runtime-drafts\\below-entry-v21\\candidate-r3\\art-approval-bindings\\NUI_NASOD_MINER_THIN_DEFECT_DIE.json",
+        "sha256": "770dddfaa99a0a620c011250c00abe4396fe2923e6ef35393f8774376c3c21e4"
+      },
+      "sourceNativeMotionSeconds": 1.0,
+      "sourceAnimSpeed": 1,
+      "sourceEffectivePlaybackSeconds": 1.0,
+      "genericPhysicalStateDurationIsNotSourceMotionDuration": true
+    },
+    {
+      "npc": "NUI_PARASITE",
+      "kind": "parasite",
+      "physicalState": 1,
+      "physicalStateName": "Airborne",
+      "modelClip": "launched",
+      "sourceState": "PARASITE_DAMAGE",
+      "sourceAnimation": "Damage",
+      "displayClip": "hurt",
+      "libraryDurationSeconds": 0.23333333333333334,
+      "libraryLoop": false,
+      "reason": "No original matching generic physical motion is declared for this exact identity. Reuse its approved Damage whole clip for this observed model state/clip only; keep physics/HP/source state expiry unchanged, play available clip once and hold final frame.",
+      "nativeEquivalent": false,
+      "timePolicy": "play-approved-clip-once-then-hold-final-frame",
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-below-parasite-art-v21\\initial-r1\\animations.json",
+        "sha256": "5d37b21b72f105ca3a6bc0e3a0c0fafc9700b7af78b13c98a261e6abe3ab5297"
+      },
+      "atlas": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-below-parasite-art-v21\\initial-r1\\atlas.png",
+        "sha256": "42f0849aebebfd52ec9f8f500ecd084a15a52f2170c6a2eddcfbb007cd7211da"
+      },
+      "actualReproduction": {
+        "report": {
+          "path": "D:\\elsword_pixel\\tools\\runtime-drafts\\below-entry-v21\\reaction-gap-probe-r1\\report.json",
+          "sha256": "fbf76002f8bc41fdb1d04d3b3b56e6dbf545ae40972165dba682edc9139ec2b7"
+        },
+        "observations": [
+          {
+            "reaction": "Launch",
+            "observation": 1,
+            "time": 0.0166666675,
+            "physicalState": "Airborne",
+            "modelClip": "launched"
+          }
+        ]
+      },
+      "sourceApprovedLibrary": {
+        "path": "D:\\elsword_pixel\\tools\\runtime-drafts\\below-entry-v21\\candidate-r3\\art-approval-bindings\\NUI_PARASITE.json",
+        "sha256": "5904b941e86e1a963ba44949d4bbbe21672be68bdde23b700f8d9d261129bded"
+      },
+      "sourceNativeMotionSeconds": 0.23333333333333334,
+      "sourceAnimSpeed": 1,
+      "sourceEffectivePlaybackSeconds": 0.23333333333333334,
+      "genericPhysicalStateDurationIsNotSourceMotionDuration": true
+    },
+    {
+      "npc": "NUI_PARASITE",
+      "kind": "parasite",
+      "physicalState": 4,
+      "physicalStateName": "GettingUp",
+      "modelClip": "getup",
+      "sourceState": "PARASITE_DAMAGE",
+      "sourceAnimation": "Damage",
+      "displayClip": "hurt",
+      "libraryDurationSeconds": 0.23333333333333334,
+      "libraryLoop": false,
+      "reason": "No original matching generic physical motion is declared for this exact identity. Reuse its approved Damage whole clip for this observed model state/clip only; keep physics/HP/source state expiry unchanged, play available clip once and hold final frame.",
+      "nativeEquivalent": false,
+      "timePolicy": "play-approved-clip-once-then-hold-final-frame",
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-below-parasite-art-v21\\initial-r1\\animations.json",
+        "sha256": "5d37b21b72f105ca3a6bc0e3a0c0fafc9700b7af78b13c98a261e6abe3ab5297"
+      },
+      "atlas": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-below-parasite-art-v21\\initial-r1\\atlas.png",
+        "sha256": "42f0849aebebfd52ec9f8f500ecd084a15a52f2170c6a2eddcfbb007cd7211da"
+      },
+      "actualReproduction": {
+        "report": {
+          "path": "D:\\elsword_pixel\\tools\\runtime-drafts\\below-entry-v21\\reaction-gap-probe-r1\\report.json",
+          "sha256": "fbf76002f8bc41fdb1d04d3b3b56e6dbf545ae40972165dba682edc9139ec2b7"
+        },
+        "observations": [
+          {
+            "reaction": "Knockdown",
+            "observation": 2,
+            "time": 0.816666543,
+            "physicalState": "GettingUp",
+            "modelClip": "getup"
+          }
+        ]
+      },
+      "sourceApprovedLibrary": {
+        "path": "D:\\elsword_pixel\\tools\\runtime-drafts\\below-entry-v21\\candidate-r3\\art-approval-bindings\\NUI_PARASITE.json",
+        "sha256": "5904b941e86e1a963ba44949d4bbbe21672be68bdde23b700f8d9d261129bded"
+      },
+      "sourceNativeMotionSeconds": 0.23333333333333334,
+      "sourceAnimSpeed": 1,
+      "sourceEffectivePlaybackSeconds": 0.23333333333333334,
+      "genericPhysicalStateDurationIsNotSourceMotionDuration": true
+    },
+    {
+      "npc": "NUI_PARASITE",
+      "kind": "parasite",
+      "physicalState": 3,
+      "physicalStateName": "Knockdown",
+      "modelClip": "knockdown",
+      "sourceState": "PARASITE_DAMAGE",
+      "sourceAnimation": "Damage",
+      "displayClip": "hurt",
+      "libraryDurationSeconds": 0.23333333333333334,
+      "libraryLoop": false,
+      "reason": "No original matching generic physical motion is declared for this exact identity. Reuse its approved Damage whole clip for this observed model state/clip only; keep physics/HP/source state expiry unchanged, play available clip once and hold final frame.",
+      "nativeEquivalent": false,
+      "timePolicy": "play-approved-clip-once-then-hold-final-frame",
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-below-parasite-art-v21\\initial-r1\\animations.json",
+        "sha256": "5d37b21b72f105ca3a6bc0e3a0c0fafc9700b7af78b13c98a261e6abe3ab5297"
+      },
+      "atlas": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-below-parasite-art-v21\\initial-r1\\atlas.png",
+        "sha256": "42f0849aebebfd52ec9f8f500ecd084a15a52f2170c6a2eddcfbb007cd7211da"
+      },
+      "actualReproduction": {
+        "report": {
+          "path": "D:\\elsword_pixel\\tools\\runtime-drafts\\below-entry-v21\\reaction-gap-probe-r1\\report.json",
+          "sha256": "fbf76002f8bc41fdb1d04d3b3b56e6dbf545ae40972165dba682edc9139ec2b7"
+        },
+        "observations": [
+          {
+            "reaction": "Knockdown",
+            "observation": 1,
+            "time": 0.0166666675,
+            "physicalState": "Knockdown",
+            "modelClip": "knockdown"
+          }
+        ]
+      },
+      "sourceApprovedLibrary": {
+        "path": "D:\\elsword_pixel\\tools\\runtime-drafts\\below-entry-v21\\candidate-r3\\art-approval-bindings\\NUI_PARASITE.json",
+        "sha256": "5904b941e86e1a963ba44949d4bbbe21672be68bdde23b700f8d9d261129bded"
+      },
+      "sourceNativeMotionSeconds": 0.23333333333333334,
+      "sourceAnimSpeed": 1,
+      "sourceEffectivePlaybackSeconds": 0.23333333333333334,
+      "genericPhysicalStateDurationIsNotSourceMotionDuration": true
+    },
+    {
+      "npc": "NUI_PARASITE_HOUSE",
+      "kind": "parasite-house",
+      "physicalState": 1,
+      "physicalStateName": "Airborne",
+      "modelClip": "launched",
+      "sourceState": "PARASITE_HOUSE_DAMAGE",
+      "sourceAnimation": "Damage",
+      "displayClip": "hurt",
+      "libraryDurationSeconds": 0.6,
+      "libraryLoop": false,
+      "reason": "No original matching generic physical motion is declared for this exact identity. Reuse its approved Damage whole clip for this observed model state/clip only; keep physics/HP/source state expiry unchanged, play available clip once and hold final frame.",
+      "nativeEquivalent": false,
+      "timePolicy": "play-approved-clip-once-then-hold-final-frame",
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-below-parasite-house-art-v21\\initial-r1\\animations.json",
+        "sha256": "8c7f0defb22380794799415e1b05156a920d2f7aafb4f24024b3b5dc17923610"
+      },
+      "atlas": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-below-parasite-house-art-v21\\initial-r1\\atlas.png",
+        "sha256": "255ae796a431f65028ec17bea53de0450e6ea1dfb3cb756ae1a53b8254dc9651"
+      },
+      "actualReproduction": {
+        "report": {
+          "path": "D:\\elsword_pixel\\tools\\runtime-drafts\\below-entry-v21\\reaction-gap-probe-r1\\report.json",
+          "sha256": "fbf76002f8bc41fdb1d04d3b3b56e6dbf545ae40972165dba682edc9139ec2b7"
+        },
+        "observations": [
+          {
+            "reaction": "Launch",
+            "observation": 1,
+            "time": 0.0166666675,
+            "physicalState": "Airborne",
+            "modelClip": "launched"
+          }
+        ]
+      },
+      "sourceApprovedLibrary": {
+        "path": "D:\\elsword_pixel\\tools\\runtime-drafts\\below-entry-v21\\candidate-r3\\art-approval-bindings\\NUI_PARASITE_HOUSE.json",
+        "sha256": "34d80db397d0ec745f119530d8791a49b8fa7d7ccc7c2c248af617595ca622e9"
+      },
+      "sourceNativeMotionSeconds": 0.6,
+      "sourceAnimSpeed": 1,
+      "sourceEffectivePlaybackSeconds": 0.6,
+      "genericPhysicalStateDurationIsNotSourceMotionDuration": true
+    },
+    {
+      "npc": "NUI_PARASITE_HOUSE",
+      "kind": "parasite-house",
+      "physicalState": 4,
+      "physicalStateName": "GettingUp",
+      "modelClip": "getup",
+      "sourceState": "PARASITE_HOUSE_DAMAGE",
+      "sourceAnimation": "Damage",
+      "displayClip": "hurt",
+      "libraryDurationSeconds": 0.6,
+      "libraryLoop": false,
+      "reason": "No original matching generic physical motion is declared for this exact identity. Reuse its approved Damage whole clip for this observed model state/clip only; keep physics/HP/source state expiry unchanged, play available clip once and hold final frame.",
+      "nativeEquivalent": false,
+      "timePolicy": "play-approved-clip-once-then-hold-final-frame",
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-below-parasite-house-art-v21\\initial-r1\\animations.json",
+        "sha256": "8c7f0defb22380794799415e1b05156a920d2f7aafb4f24024b3b5dc17923610"
+      },
+      "atlas": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-below-parasite-house-art-v21\\initial-r1\\atlas.png",
+        "sha256": "255ae796a431f65028ec17bea53de0450e6ea1dfb3cb756ae1a53b8254dc9651"
+      },
+      "actualReproduction": {
+        "report": {
+          "path": "D:\\elsword_pixel\\tools\\runtime-drafts\\below-entry-v21\\reaction-gap-probe-r1\\report.json",
+          "sha256": "fbf76002f8bc41fdb1d04d3b3b56e6dbf545ae40972165dba682edc9139ec2b7"
+        },
+        "observations": [
+          {
+            "reaction": "Knockdown",
+            "observation": 2,
+            "time": 0.816666543,
+            "physicalState": "GettingUp",
+            "modelClip": "getup"
+          }
+        ]
+      },
+      "sourceApprovedLibrary": {
+        "path": "D:\\elsword_pixel\\tools\\runtime-drafts\\below-entry-v21\\candidate-r3\\art-approval-bindings\\NUI_PARASITE_HOUSE.json",
+        "sha256": "34d80db397d0ec745f119530d8791a49b8fa7d7ccc7c2c248af617595ca622e9"
+      },
+      "sourceNativeMotionSeconds": 0.6,
+      "sourceAnimSpeed": 1,
+      "sourceEffectivePlaybackSeconds": 0.6,
+      "genericPhysicalStateDurationIsNotSourceMotionDuration": true
+    },
+    {
+      "npc": "NUI_PARASITE_HOUSE",
+      "kind": "parasite-house",
+      "physicalState": 3,
+      "physicalStateName": "Knockdown",
+      "modelClip": "knockdown",
+      "sourceState": "PARASITE_HOUSE_DAMAGE",
+      "sourceAnimation": "Damage",
+      "displayClip": "hurt",
+      "libraryDurationSeconds": 0.6,
+      "libraryLoop": false,
+      "reason": "No original matching generic physical motion is declared for this exact identity. Reuse its approved Damage whole clip for this observed model state/clip only; keep physics/HP/source state expiry unchanged, play available clip once and hold final frame.",
+      "nativeEquivalent": false,
+      "timePolicy": "play-approved-clip-once-then-hold-final-frame",
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-below-parasite-house-art-v21\\initial-r1\\animations.json",
+        "sha256": "8c7f0defb22380794799415e1b05156a920d2f7aafb4f24024b3b5dc17923610"
+      },
+      "atlas": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-below-parasite-house-art-v21\\initial-r1\\atlas.png",
+        "sha256": "255ae796a431f65028ec17bea53de0450e6ea1dfb3cb756ae1a53b8254dc9651"
+      },
+      "actualReproduction": {
+        "report": {
+          "path": "D:\\elsword_pixel\\tools\\runtime-drafts\\below-entry-v21\\reaction-gap-probe-r1\\report.json",
+          "sha256": "fbf76002f8bc41fdb1d04d3b3b56e6dbf545ae40972165dba682edc9139ec2b7"
+        },
+        "observations": [
+          {
+            "reaction": "Knockdown",
+            "observation": 1,
+            "time": 0.0166666675,
+            "physicalState": "Knockdown",
+            "modelClip": "knockdown"
+          }
+        ]
+      },
+      "sourceApprovedLibrary": {
+        "path": "D:\\elsword_pixel\\tools\\runtime-drafts\\below-entry-v21\\candidate-r3\\art-approval-bindings\\NUI_PARASITE_HOUSE.json",
+        "sha256": "34d80db397d0ec745f119530d8791a49b8fa7d7ccc7c2c248af617595ca622e9"
+      },
+      "sourceNativeMotionSeconds": 0.6,
+      "sourceAnimSpeed": 1,
+      "sourceEffectivePlaybackSeconds": 0.6,
+      "genericPhysicalStateDurationIsNotSourceMotionDuration": true
+    },
+    {
+      "npc": "NUI_STEAM_CONTROLER",
+      "kind": "steam-controler",
+      "physicalState": 1,
+      "physicalStateName": "Airborne",
+      "modelClip": "fall",
+      "sourceState": "STEAM_TRAP_DAMAGE",
+      "sourceAnimation": "Wait",
+      "displayClip": "idle",
+      "libraryDurationSeconds": 0.3333333333333333,
+      "libraryLoop": true,
+      "reason": "No original matching generic physical motion is declared for this exact identity. Reuse its approved Wait whole clip for this observed model state/clip only; keep physics/HP/source state expiry unchanged, play available clip once and hold final frame.",
+      "nativeEquivalent": false,
+      "timePolicy": "play-approved-clip-once-then-hold-final-frame",
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-below-steam-controller-art-v21\\initial-r1\\animations.json",
+        "sha256": "d094f2ecc0b46cff170274c79334ed1460322c76b8f7b3373f20571c90645c42"
+      },
+      "atlas": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-below-steam-controller-art-v21\\initial-r1\\atlas.png",
+        "sha256": "82c24e0f2164386f0d361db7e58d90e03e2c00fb00725b3256e02832c6d606de"
+      },
+      "actualReproduction": {
+        "report": {
+          "path": "D:\\elsword_pixel\\tools\\runtime-drafts\\below-entry-v21\\reaction-gap-probe-r1\\report.json",
+          "sha256": "fbf76002f8bc41fdb1d04d3b3b56e6dbf545ae40972165dba682edc9139ec2b7"
+        },
+        "observations": [
+          {
+            "reaction": "Launch",
+            "observation": 2,
+            "time": 0.25,
+            "physicalState": "Airborne",
+            "modelClip": "fall"
+          }
+        ]
+      },
+      "sourceApprovedLibrary": {
+        "path": "D:\\elsword_pixel\\tools\\runtime-drafts\\below-entry-v21\\candidate-r3\\art-approval-bindings\\NUI_STEAM_CONTROLER.json",
+        "sha256": "0710088809c09aa801dcb106d563f2abb2775d4a9d6e4eb751ab874dfdd92b1d"
+      },
+      "sourceNativeMotionSeconds": 0.3333333333333333,
+      "sourceAnimSpeed": 1,
+      "sourceEffectivePlaybackSeconds": 0.3333333333333333,
+      "genericPhysicalStateDurationIsNotSourceMotionDuration": true
+    },
+    {
+      "npc": "NUI_STEAM_CONTROLER",
+      "kind": "steam-controler",
+      "physicalState": 1,
+      "physicalStateName": "Airborne",
+      "modelClip": "launched",
+      "sourceState": "STEAM_TRAP_DAMAGE",
+      "sourceAnimation": "Wait",
+      "displayClip": "idle",
+      "libraryDurationSeconds": 0.3333333333333333,
+      "libraryLoop": true,
+      "reason": "No original matching generic physical motion is declared for this exact identity. Reuse its approved Wait whole clip for this observed model state/clip only; keep physics/HP/source state expiry unchanged, play available clip once and hold final frame.",
+      "nativeEquivalent": false,
+      "timePolicy": "play-approved-clip-once-then-hold-final-frame",
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-below-steam-controller-art-v21\\initial-r1\\animations.json",
+        "sha256": "d094f2ecc0b46cff170274c79334ed1460322c76b8f7b3373f20571c90645c42"
+      },
+      "atlas": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-below-steam-controller-art-v21\\initial-r1\\atlas.png",
+        "sha256": "82c24e0f2164386f0d361db7e58d90e03e2c00fb00725b3256e02832c6d606de"
+      },
+      "actualReproduction": {
+        "report": {
+          "path": "D:\\elsword_pixel\\tools\\runtime-drafts\\below-entry-v21\\reaction-gap-probe-r1\\report.json",
+          "sha256": "fbf76002f8bc41fdb1d04d3b3b56e6dbf545ae40972165dba682edc9139ec2b7"
+        },
+        "observations": [
+          {
+            "reaction": "Launch",
+            "observation": 1,
+            "time": 0.0166666675,
+            "physicalState": "Airborne",
+            "modelClip": "launched"
+          }
+        ]
+      },
+      "sourceApprovedLibrary": {
+        "path": "D:\\elsword_pixel\\tools\\runtime-drafts\\below-entry-v21\\candidate-r3\\art-approval-bindings\\NUI_STEAM_CONTROLER.json",
+        "sha256": "0710088809c09aa801dcb106d563f2abb2775d4a9d6e4eb751ab874dfdd92b1d"
+      },
+      "sourceNativeMotionSeconds": 0.3333333333333333,
+      "sourceAnimSpeed": 1,
+      "sourceEffectivePlaybackSeconds": 0.3333333333333333,
+      "genericPhysicalStateDurationIsNotSourceMotionDuration": true
+    },
+    {
+      "npc": "NUI_STEAM_CONTROLER",
+      "kind": "steam-controler",
+      "physicalState": 4,
+      "physicalStateName": "GettingUp",
+      "modelClip": "getup",
+      "sourceState": "STEAM_TRAP_DAMAGE",
+      "sourceAnimation": "Wait",
+      "displayClip": "idle",
+      "libraryDurationSeconds": 0.3333333333333333,
+      "libraryLoop": true,
+      "reason": "No original matching generic physical motion is declared for this exact identity. Reuse its approved Wait whole clip for this observed model state/clip only; keep physics/HP/source state expiry unchanged, play available clip once and hold final frame.",
+      "nativeEquivalent": false,
+      "timePolicy": "play-approved-clip-once-then-hold-final-frame",
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-below-steam-controller-art-v21\\initial-r1\\animations.json",
+        "sha256": "d094f2ecc0b46cff170274c79334ed1460322c76b8f7b3373f20571c90645c42"
+      },
+      "atlas": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-below-steam-controller-art-v21\\initial-r1\\atlas.png",
+        "sha256": "82c24e0f2164386f0d361db7e58d90e03e2c00fb00725b3256e02832c6d606de"
+      },
+      "actualReproduction": {
+        "report": {
+          "path": "D:\\elsword_pixel\\tools\\runtime-drafts\\below-entry-v21\\reaction-gap-probe-r1\\report.json",
+          "sha256": "fbf76002f8bc41fdb1d04d3b3b56e6dbf545ae40972165dba682edc9139ec2b7"
+        },
+        "observations": [
+          {
+            "reaction": "Launch",
+            "observation": 4,
+            "time": 1.29999948,
+            "physicalState": "GettingUp",
+            "modelClip": "getup"
+          },
+          {
+            "reaction": "Knockdown",
+            "observation": 2,
+            "time": 0.816666543,
+            "physicalState": "GettingUp",
+            "modelClip": "getup"
+          }
+        ]
+      },
+      "sourceApprovedLibrary": {
+        "path": "D:\\elsword_pixel\\tools\\runtime-drafts\\below-entry-v21\\candidate-r3\\art-approval-bindings\\NUI_STEAM_CONTROLER.json",
+        "sha256": "0710088809c09aa801dcb106d563f2abb2775d4a9d6e4eb751ab874dfdd92b1d"
+      },
+      "sourceNativeMotionSeconds": 0.3333333333333333,
+      "sourceAnimSpeed": 1,
+      "sourceEffectivePlaybackSeconds": 0.3333333333333333,
+      "genericPhysicalStateDurationIsNotSourceMotionDuration": true
+    },
+    {
+      "npc": "NUI_STEAM_CONTROLER",
+      "kind": "steam-controler",
+      "physicalState": 3,
+      "physicalStateName": "Knockdown",
+      "modelClip": "knockdown",
+      "sourceState": "STEAM_TRAP_DAMAGE",
+      "sourceAnimation": "Wait",
+      "displayClip": "idle",
+      "libraryDurationSeconds": 0.3333333333333333,
+      "libraryLoop": true,
+      "reason": "No original matching generic physical motion is declared for this exact identity. Reuse its approved Wait whole clip for this observed model state/clip only; keep physics/HP/source state expiry unchanged, play available clip once and hold final frame.",
+      "nativeEquivalent": false,
+      "timePolicy": "play-approved-clip-once-then-hold-final-frame",
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-below-steam-controller-art-v21\\initial-r1\\animations.json",
+        "sha256": "d094f2ecc0b46cff170274c79334ed1460322c76b8f7b3373f20571c90645c42"
+      },
+      "atlas": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-below-steam-controller-art-v21\\initial-r1\\atlas.png",
+        "sha256": "82c24e0f2164386f0d361db7e58d90e03e2c00fb00725b3256e02832c6d606de"
+      },
+      "actualReproduction": {
+        "report": {
+          "path": "D:\\elsword_pixel\\tools\\runtime-drafts\\below-entry-v21\\reaction-gap-probe-r1\\report.json",
+          "sha256": "fbf76002f8bc41fdb1d04d3b3b56e6dbf545ae40972165dba682edc9139ec2b7"
+        },
+        "observations": [
+          {
+            "reaction": "Launch",
+            "observation": 3,
+            "time": 0.483333528,
+            "physicalState": "Knockdown",
+            "modelClip": "knockdown"
+          },
+          {
+            "reaction": "Knockdown",
+            "observation": 1,
+            "time": 0.0166666675,
+            "physicalState": "Knockdown",
+            "modelClip": "knockdown"
+          }
+        ]
+      },
+      "sourceApprovedLibrary": {
+        "path": "D:\\elsword_pixel\\tools\\runtime-drafts\\below-entry-v21\\candidate-r3\\art-approval-bindings\\NUI_STEAM_CONTROLER.json",
+        "sha256": "0710088809c09aa801dcb106d563f2abb2775d4a9d6e4eb751ab874dfdd92b1d"
+      },
+      "sourceNativeMotionSeconds": 0.3333333333333333,
+      "sourceAnimSpeed": 1,
+      "sourceEffectivePlaybackSeconds": 0.3333333333333333,
+      "genericPhysicalStateDurationIsNotSourceMotionDuration": true
+    },
+    {
+      "npc": "NUI_PARASITE",
+      "kind": "parasite",
+      "physicalState": 1,
+      "physicalStateName": "Airborne",
+      "modelClip": "fall",
+      "sourceState": "PARASITE_DAMAGE",
+      "sourceAnimation": "Damage",
+      "displayClip": "hurt",
+      "libraryDurationSeconds": 0.23333333333333334,
+      "libraryLoop": false,
+      "reason": "Actual initialized source actor public Launch lifecycle reaches descending Airborne/fall with empty npcState. Reuse the same approved source Damage whole clip once, then hold its final frame; no native falling-motion equivalence or physics/HP/source duration change.",
+      "nativeEquivalent": false,
+      "timePolicy": "play-approved-clip-once-then-hold-final-frame",
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-below-parasite-art-v21\\initial-r1\\animations.json",
+        "sha256": "5d37b21b72f105ca3a6bc0e3a0c0fafc9700b7af78b13c98a261e6abe3ab5297"
+      },
+      "atlas": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-below-parasite-art-v21\\initial-r1\\atlas.png",
+        "sha256": "42f0849aebebfd52ec9f8f500ecd084a15a52f2170c6a2eddcfbb007cd7211da"
+      },
+      "actualReproduction": {
+        "report": {
+          "path": "D:\\elsword_pixel\\tools\\runtime-drafts\\below-entry-v21\\reaction-lifecycle-probe-r2\\report.json",
+          "sha256": "ceaa1a630598e301157513517e736270964012d8ab2eb9113eb8272c72bcacff"
+        },
+        "observations": [
+          {
+            "case": 69,
+            "reaction": "Launch",
+            "observation": 2,
+            "time": 0.4166668,
+            "y": 86.66669,
+            "vy": -4.57763672e-05,
+            "preHitSourceState": "PARASITE_START",
+            "actualLifecycleElapsed": 6.16669226,
+            "actualStepCalls": 360,
+            "completion": "six-actual-model-seconds"
+          }
+        ]
+      },
+      "sourceApprovedLibrary": {
+        "path": "D:\\elsword_pixel\\tools\\runtime-drafts\\below-entry-v21\\candidate-r3\\art-approval-bindings\\NUI_PARASITE.json",
+        "sha256": "5904b941e86e1a963ba44949d4bbbe21672be68bdde23b700f8d9d261129bded"
+      },
+      "sourceNativeMotionSeconds": 0.23333333333333334,
+      "sourceAnimSpeed": 1,
+      "sourceEffectivePlaybackSeconds": 0.23333333333333334,
+      "genericPhysicalStateDurationIsNotSourceMotionDuration": true
+    },
+    {
+      "npc": "NUI_PARASITE_HOUSE",
+      "kind": "parasite-house",
+      "physicalState": 1,
+      "physicalStateName": "Airborne",
+      "modelClip": "fall",
+      "sourceState": "PARASITE_HOUSE_DAMAGE",
+      "sourceAnimation": "Damage",
+      "displayClip": "hurt",
+      "libraryDurationSeconds": 0.6,
+      "libraryLoop": false,
+      "reason": "Actual initialized source actor public Launch lifecycle reaches descending Airborne/fall with empty npcState. Reuse the same approved source Damage whole clip once, then hold its final frame; no native falling-motion equivalence or physics/HP/source duration change.",
+      "nativeEquivalent": false,
+      "timePolicy": "play-approved-clip-once-then-hold-final-frame",
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-below-parasite-house-art-v21\\initial-r1\\animations.json",
+        "sha256": "8c7f0defb22380794799415e1b05156a920d2f7aafb4f24024b3b5dc17923610"
+      },
+      "atlas": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-below-parasite-house-art-v21\\initial-r1\\atlas.png",
+        "sha256": "255ae796a431f65028ec17bea53de0450e6ea1dfb3cb756ae1a53b8254dc9651"
+      },
+      "actualReproduction": {
+        "report": {
+          "path": "D:\\elsword_pixel\\tools\\runtime-drafts\\below-entry-v21\\reaction-lifecycle-probe-r2\\report.json",
+          "sha256": "ceaa1a630598e301157513517e736270964012d8ab2eb9113eb8272c72bcacff"
+        },
+        "observations": [
+          {
+            "case": 65,
+            "reaction": "Launch",
+            "observation": 2,
+            "time": 0.4166668,
+            "y": 86.66669,
+            "vy": -4.57763672e-05,
+            "preHitSourceState": "PARASITE_HOUSE_START",
+            "actualLifecycleElapsed": 6.16669226,
+            "actualStepCalls": 360,
+            "completion": "six-actual-model-seconds"
+          }
+        ]
+      },
+      "sourceApprovedLibrary": {
+        "path": "D:\\elsword_pixel\\tools\\runtime-drafts\\below-entry-v21\\candidate-r3\\art-approval-bindings\\NUI_PARASITE_HOUSE.json",
+        "sha256": "34d80db397d0ec745f119530d8791a49b8fa7d7ccc7c2c248af617595ca622e9"
+      },
+      "sourceNativeMotionSeconds": 0.6,
+      "sourceAnimSpeed": 1,
+      "sourceEffectivePlaybackSeconds": 0.6,
+      "genericPhysicalStateDurationIsNotSourceMotionDuration": true
+    }
+  ],
+  "declaredReactionSourceMappings": [
+    {
+      "npc": "NUI_ARMADILLO_EARTH",
+      "physicalState": 2,
+      "sourceState": "ARMADILLO_EARTH_DAMAGE_SMALL",
+      "displayClip": "hurt",
+      "sourceAnimation": "DamageSmall",
+      "durationSeconds": 0.7666666666666667,
+      "nativeEquivalentForGenericPhysicalTiming": false
+    },
+    {
+      "npc": "NUI_ARMADILLO_EARTH",
+      "physicalState": 3,
+      "sourceState": "ARMADILLO_EARTH_DAMAGE_DOWN_FRONT",
+      "displayClip": "down",
+      "sourceAnimation": "DamageDownFront",
+      "durationSeconds": 2.0,
+      "nativeEquivalentForGenericPhysicalTiming": false
+    },
+    {
+      "npc": "NUI_ARMADILLO_EARTH",
+      "physicalState": 4,
+      "sourceState": "ARMADILLO_EARTH_STAND_UP_FRONT",
+      "displayClip": "get-up",
+      "sourceAnimation": "DamageStandUpFront",
+      "durationSeconds": 1.3,
+      "nativeEquivalentForGenericPhysicalTiming": false
+    },
+    {
+      "npc": "NUI_BAT_SONIC",
+      "physicalState": 2,
+      "sourceState": "BAT_SONIC_DAMAGE_SMALL",
+      "displayClip": "hurt",
+      "sourceAnimation": "DamageSmall",
+      "durationSeconds": 0.9666666666666667,
+      "nativeEquivalentForGenericPhysicalTiming": false
+    },
+    {
+      "npc": "NUI_BAT_SONIC",
+      "physicalState": 3,
+      "sourceState": "BAT_SONIC_DAMAGE_DOWN_FRONT",
+      "displayClip": "down",
+      "sourceAnimation": "DamageDownFront",
+      "durationSeconds": 2.8333333333333335,
+      "nativeEquivalentForGenericPhysicalTiming": false
+    },
+    {
+      "npc": "NUI_BAT_SONIC",
+      "physicalState": 4,
+      "sourceState": "BAT_SONIC_DAMAGE_STAND_UP_FRONT",
+      "displayClip": "get-up",
+      "sourceAnimation": "DamageStandUpFront",
+      "durationSeconds": 2.433333333333333,
+      "nativeEquivalentForGenericPhysicalTiming": false
+    },
+    {
+      "npc": "NUI_CANNON_FORT_PARASITE_BODY",
+      "physicalState": 2,
+      "sourceState": "CANNONFORT_PARASITE_BODY_DAMAGE_SMALL",
+      "displayClip": "idle",
+      "sourceAnimation": "Wait",
+      "durationSeconds": 1.0,
+      "nativeEquivalentForGenericPhysicalTiming": false
+    },
+    {
+      "npc": "NUI_CANNON_FORT_PARASITE_BODY_ARMOR",
+      "physicalState": 2,
+      "sourceState": "CANNONFORT_PARASITE_BODY_ARMOR_DAMAGE_SMALL",
+      "displayClip": "idle",
+      "sourceAnimation": "Wait",
+      "durationSeconds": 1.0,
+      "nativeEquivalentForGenericPhysicalTiming": false
+    },
+    {
+      "npc": "NUI_CANNON_FORT_PARASITE_BOTTOM_CANNON",
+      "physicalState": 2,
+      "sourceState": "CANNONFORT_PARASITE_BOTTOM_CANNON_DAMAGE_SMALL",
+      "displayClip": "idle",
+      "sourceAnimation": "Wait",
+      "durationSeconds": 1.0,
+      "nativeEquivalentForGenericPhysicalTiming": false
+    },
+    {
+      "npc": "NUI_CANNON_FORT_PARASITE_BOTTOM_EYE",
+      "physicalState": 2,
+      "sourceState": "CANNONFORT_PARASITE_BOTTOM_EYE_DAMAGE_SMALL",
+      "displayClip": "idle",
+      "sourceAnimation": "Wait",
+      "durationSeconds": 1.0,
+      "nativeEquivalentForGenericPhysicalTiming": false
+    },
+    {
+      "npc": "NUI_CANNON_FORT_PARASITE_TOP_CANNON",
+      "physicalState": 2,
+      "sourceState": "CANNONFORT_PARASITE_TOP_CANNON_DAMAGE_SMALL",
+      "displayClip": "idle",
+      "sourceAnimation": "Wait",
+      "durationSeconds": 1.0,
+      "nativeEquivalentForGenericPhysicalTiming": false
+    },
+    {
+      "npc": "NUI_CANNON_FORT_PARASITE_TOP_EYE",
+      "physicalState": 2,
+      "sourceState": "CANNONFORT_PARASITE_TOP_EYE_DAMAGE_SMALL",
+      "displayClip": "idle",
+      "sourceAnimation": "Wait",
+      "durationSeconds": 1.0,
+      "nativeEquivalentForGenericPhysicalTiming": false
+    },
+    {
+      "npc": "NUI_CANNON_MINI",
+      "physicalState": 2,
+      "sourceState": "CANNON_MINI_DAMAGE_SMALL",
+      "displayClip": "idle",
+      "sourceAnimation": "Wait",
+      "durationSeconds": 1.0,
+      "nativeEquivalentForGenericPhysicalTiming": false
+    },
+    {
+      "npc": "NUI_CANNON_MINI_UP",
+      "physicalState": 2,
+      "sourceState": "CANNON_MINI_UP_DAMAGE_SMALL",
+      "displayClip": "idle",
+      "sourceAnimation": "Wait",
+      "durationSeconds": 1.0,
+      "nativeEquivalentForGenericPhysicalTiming": false
+    },
+    {
+      "npc": "NUI_NASOD_MINER_FAT_C_DEFECT",
+      "physicalState": 2,
+      "sourceState": "NASOD_MINER_FAT_C_DEFECT_DAMAGE_SMALL",
+      "displayClip": "hurt",
+      "sourceAnimation": "DamageSmall",
+      "durationSeconds": 0.6666666666666666,
+      "nativeEquivalentForGenericPhysicalTiming": false
+    },
+    {
+      "npc": "NUI_NASOD_MINER_FAT_C_DEFECT",
+      "physicalState": 3,
+      "sourceState": "NASOD_MINER_FAT_C_DEFECT_DAMAGE_DOWN_FRONT",
+      "displayClip": "down",
+      "sourceAnimation": "DamageDownFront",
+      "durationSeconds": 1.7666666666666666,
+      "nativeEquivalentForGenericPhysicalTiming": false
+    },
+    {
+      "npc": "NUI_NASOD_MINER_FAT_C_DEFECT",
+      "physicalState": 4,
+      "sourceState": "NASOD_MINER_FAT_C_DEFECT_STAND_UP_FRONT",
+      "displayClip": "get-up",
+      "sourceAnimation": "DamageStandUpFront",
+      "durationSeconds": 1.8,
+      "nativeEquivalentForGenericPhysicalTiming": false
+    },
+    {
+      "npc": "NUI_NASOD_MINER_FAT_C_DEFECT_DIE",
+      "physicalState": 2,
+      "sourceState": "NASOD_MINER_FAT_C_DEFECT_DIE_DAMAGE_SMALL",
+      "displayClip": "hurt",
+      "sourceAnimation": "DamageSmall",
+      "durationSeconds": 0.6666666666666666,
+      "nativeEquivalentForGenericPhysicalTiming": false
+    },
+    {
+      "npc": "NUI_NASOD_MINER_FAT_C_DEFECT_DIE",
+      "physicalState": 3,
+      "sourceState": "NASOD_MINER_FAT_C_DEFECT_DIE_DAMAGE_DOWN_FRONT",
+      "displayClip": "down",
+      "sourceAnimation": "DamageDownFront",
+      "durationSeconds": 1.7666666666666666,
+      "nativeEquivalentForGenericPhysicalTiming": false
+    },
+    {
+      "npc": "NUI_NASOD_MINER_FAT_C_DEFECT_DIE",
+      "physicalState": 4,
+      "sourceState": "NASOD_MINER_FAT_C_DEFECT_DIE_STAND_UP_FRONT",
+      "displayClip": "get-up",
+      "sourceAnimation": "DamageStandUpFront",
+      "durationSeconds": 1.8,
+      "nativeEquivalentForGenericPhysicalTiming": false
+    },
+    {
+      "npc": "NUI_NASOD_MINER_THIN_DEFECT",
+      "physicalState": 2,
+      "sourceState": "NASOD_MINER_THIN_DEFECT_DAMAGE_SMALL",
+      "displayClip": "hurt",
+      "sourceAnimation": "DamageSmall",
+      "durationSeconds": 0.8,
+      "nativeEquivalentForGenericPhysicalTiming": false
+    },
+    {
+      "npc": "NUI_NASOD_MINER_THIN_DEFECT",
+      "physicalState": 3,
+      "sourceState": "NASOD_MINER_THIN_DEFECT_DAMAGE_DOWN_FRONT",
+      "displayClip": "down",
+      "sourceAnimation": "DamageDownFront",
+      "durationSeconds": 2.0,
+      "nativeEquivalentForGenericPhysicalTiming": false
+    },
+    {
+      "npc": "NUI_NASOD_MINER_THIN_DEFECT",
+      "physicalState": 4,
+      "sourceState": "NASOD_MINER_THIN_DEFECT_STAND_UP_FRONT",
+      "displayClip": "get-up",
+      "sourceAnimation": "DamageStandUpFront",
+      "durationSeconds": 2.0,
+      "nativeEquivalentForGenericPhysicalTiming": false
+    },
+    {
+      "npc": "NUI_NASOD_MINER_THIN_DEFECT_DIE",
+      "physicalState": 2,
+      "sourceState": "NASOD_MINER_THIN_DEFECT_DIE_DAMAGE_SMALL",
+      "displayClip": "hurt",
+      "sourceAnimation": "DamageSmall",
+      "durationSeconds": 0.8,
+      "nativeEquivalentForGenericPhysicalTiming": false
+    },
+    {
+      "npc": "NUI_NASOD_MINER_THIN_DEFECT_DIE",
+      "physicalState": 3,
+      "sourceState": "NASOD_MINER_THIN_DEFECT_DIE_DAMAGE_DOWN_FRONT",
+      "displayClip": "down",
+      "sourceAnimation": "DamageDownFront",
+      "durationSeconds": 2.0,
+      "nativeEquivalentForGenericPhysicalTiming": false
+    },
+    {
+      "npc": "NUI_NASOD_MINER_THIN_DEFECT_DIE",
+      "physicalState": 4,
+      "sourceState": "NASOD_MINER_THIN_DEFECT_DIE_STAND_UP_FRONT",
+      "displayClip": "get-up",
+      "sourceAnimation": "DamageStandUpFront",
+      "durationSeconds": 2.0,
+      "nativeEquivalentForGenericPhysicalTiming": false
+    },
+    {
+      "npc": "NUI_PARASITE_HOUSE",
+      "physicalState": 2,
+      "sourceState": "PARASITE_HOUSE_DAMAGE",
+      "displayClip": "hurt",
+      "sourceAnimation": "Damage",
+      "durationSeconds": 0.6,
+      "nativeEquivalentForGenericPhysicalTiming": false
+    },
+    {
+      "npc": "NUI_PARASITE",
+      "physicalState": 2,
+      "sourceState": "PARASITE_DAMAGE",
+      "displayClip": "hurt",
+      "sourceAnimation": "Damage",
+      "durationSeconds": 0.23333333333333334,
+      "nativeEquivalentForGenericPhysicalTiming": false
+    },
+    {
+      "npc": "NUI_STEAM_CONTROLER",
+      "physicalState": 2,
+      "sourceState": "STEAM_TRAP_DAMAGE",
+      "displayClip": "idle",
+      "sourceAnimation": "Wait",
+      "durationSeconds": 0.3333333333333333,
+      "nativeEquivalentForGenericPhysicalTiming": false
+    }
+  ],
+  "existingAliasesPreserved": [
+    {
+      "npc": "NUI_ARMADILLO_EARTH",
+      "existingClips": [
+        "start",
+        "idle",
+        "walk",
+        "attack-a-ready",
+        "attack-a",
+        "jump",
+        "jump-down",
+        "jump-landing",
+        "defence",
+        "hurt",
+        "hurt-big",
+        "down",
+        "down-back",
+        "hurt-air",
+        "air-down",
+        "air-up",
+        "fall",
+        "air-landing",
+        "get-up",
+        "get-up-back",
+        "death"
+      ]
+    },
+    {
+      "npc": "NUI_BAT_SONIC",
+      "existingClips": [
+        "win",
+        "idle",
+        "walk",
+        "attack-a-ready",
+        "attack-a",
+        "jump",
+        "jump-down",
+        "idle-land",
+        "hurt",
+        "hurt-big",
+        "fall",
+        "air-up",
+        "air-landing",
+        "air-down",
+        "down",
+        "down-back",
+        "get-up-back",
+        "get-up",
+        "death"
+      ]
+    },
+    {
+      "npc": "NUI_BOX_ALTERA",
+      "existingClips": [
+        "idle",
+        "hurt",
+        "broken"
+      ]
+    },
+    {
+      "npc": "NUI_CANNON_FORT_PARASITE_BODY",
+      "existingClips": [
+        "start",
+        "idle-habit",
+        "idle",
+        "attack",
+        "death"
+      ]
+    },
+    {
+      "npc": "NUI_CANNON_FORT_PARASITE_BODY_ARMOR",
+      "existingClips": [
+        "start",
+        "idle",
+        "death"
+      ]
+    },
+    {
+      "npc": "NUI_CANNON_FORT_PARASITE_BODY_SHELL",
+      "existingClips": [
+        "source-body",
+        "idle",
+        "death"
+      ]
+    },
+    {
+      "npc": "NUI_CANNON_FORT_PARASITE_BOTTOM_CANNON",
+      "existingClips": [
+        "idle",
+        "source-open",
+        "attack",
+        "source-close",
+        "death"
+      ]
+    },
+    {
+      "npc": "NUI_CANNON_FORT_PARASITE_BOTTOM_EYE",
+      "existingClips": [
+        "idle",
+        "source-open",
+        "attack",
+        "source-close",
+        "death"
+      ]
+    },
+    {
+      "npc": "NUI_CANNON_FORT_PARASITE_TOP_CANNON",
+      "existingClips": [
+        "idle",
+        "source-open",
+        "attack",
+        "source-close",
+        "death"
+      ]
+    },
+    {
+      "npc": "NUI_CANNON_FORT_PARASITE_TOP_EYE",
+      "existingClips": [
+        "idle",
+        "source-open",
+        "attack",
+        "source-close",
+        "death"
+      ]
+    },
+    {
+      "npc": "NUI_CANNON_MINI",
+      "existingClips": [
+        "start",
+        "idle",
+        "attack-a-ready",
+        "attack-a"
+      ]
+    },
+    {
+      "npc": "NUI_CANNON_MINI_UP",
+      "existingClips": [
+        "attack",
+        "idle",
+        "start"
+      ]
+    },
+    {
+      "npc": "NUI_NASOD_MINER_FAT_C_DEFECT",
+      "existingClips": [
+        "start",
+        "idle",
+        "walk",
+        "attack-a-ready",
+        "attack-a",
+        "attack-b-ready",
+        "attack-b",
+        "jump",
+        "jump-down",
+        "jump-landing",
+        "hurt",
+        "hurt-big",
+        "down",
+        "down-back",
+        "launch-front",
+        "launch-back",
+        "hurt-air",
+        "air-down",
+        "air-up",
+        "fall",
+        "air-landing",
+        "get-up",
+        "get-up-back",
+        "death"
+      ]
+    },
+    {
+      "npc": "NUI_NASOD_MINER_FAT_C_DEFECT_DIE",
+      "existingClips": [
+        "start-idle",
+        "down",
+        "get-up",
+        "idle",
+        "walk",
+        "attack-a-ready",
+        "attack-a",
+        "attack-b-ready",
+        "attack-b",
+        "jump",
+        "jump-down",
+        "jump-landing",
+        "hurt",
+        "hurt-big",
+        "down-back",
+        "launch-front",
+        "launch-back",
+        "hurt-air",
+        "air-down",
+        "air-up",
+        "fall",
+        "air-landing",
+        "get-up-back",
+        "death"
+      ]
+    },
+    {
+      "npc": "NUI_NASOD_MINER_THIN_DEFECT",
+      "existingClips": [
+        "start",
+        "idle",
+        "walk",
+        "jump",
+        "jump-down",
+        "jump-landing",
+        "attack-a-ready",
+        "attack-a",
+        "hurt",
+        "hurt-big",
+        "down",
+        "down-back",
+        "launch-front",
+        "launch-back",
+        "air-up",
+        "air-down",
+        "fall",
+        "air-landing",
+        "get-up",
+        "get-up-back",
+        "death"
+      ]
+    },
+    {
+      "npc": "NUI_NASOD_MINER_THIN_DEFECT_DIE",
+      "existingClips": [
+        "start-idle",
+        "down-back",
+        "get-up-back",
+        "idle",
+        "walk",
+        "attack-a-ready",
+        "attack-a",
+        "jump",
+        "jump-down",
+        "jump-landing",
+        "hurt",
+        "hurt-big",
+        "down",
+        "launch-front",
+        "launch-back",
+        "air-up",
+        "air-down",
+        "fall",
+        "air-landing",
+        "get-up",
+        "death"
+      ]
+    },
+    {
+      "npc": "NUI_PARASITE_HOUSE",
+      "existingClips": [
+        "start",
+        "idle",
+        "source-summon",
+        "hurt",
+        "source-death",
+        "death"
+      ]
+    },
+    {
+      "npc": "NUI_PARASITE",
+      "existingClips": [
+        "idle",
+        "hurt",
+        "death",
+        "idle-once"
+      ]
+    },
+    {
+      "npc": "NUI_SMALLGATE_BESMA_MINE_A",
+      "existingClips": [
+        "idle",
+        "hurt",
+        "broken",
+        "death"
+      ]
+    },
+    {
+      "npc": "NUI_SMALLGATE_POST_BESMA_MINE_A",
+      "existingClips": [
+        "idle",
+        "hurt",
+        "broken",
+        "death"
+      ]
+    },
+    {
+      "npc": "NUI_STEAM_CONTROLER",
+      "existingClips": [
+        "idle",
+        "death"
+      ]
+    }
+  ],
+  "actualReproductionExecution": {
+    "path": "D:\\elsword_pixel\\tools\\runtime-drafts\\below-entry-v21\\reaction-lifecycle-probe-r2\\execution-binding.json",
+    "sha256": "a5da13f904d3db3201be387d59ab53e2c9826a648a383819e0ed1f4d6de94b86"
+  },
+  "previousFailedNatural": {
+    "path": "D:\\elsword_pixel\\unity\\Reports\\below-tunnel-v21\\natural-r4\\execution-binding.json",
+    "sha256": "e39affbfb7ecb402c5319a5b3b5c0d4bd010dfbd7102d1544a63f959a8f98e11"
+  },
+  "observedMissingAliases": {
+    "NUI_ARMADILLO_EARTH": [
+      "Airborne/launched",
+      "Knockdown/knockdown"
+    ],
+    "NUI_BAT_SONIC": [
+      "Airborne/launched",
+      "Knockdown/knockdown"
+    ],
+    "NUI_BOX_ALTERA": [
+      "Airborne/fall",
+      "Airborne/launched",
+      "Dead/death",
+      "GettingUp/getup",
+      "Knockdown/knockdown"
+    ],
+    "NUI_CANNON_FORT_PARASITE_BODY": [
+      "Airborne/launched",
+      "GettingUp/getup",
+      "Knockdown/knockdown"
+    ],
+    "NUI_CANNON_MINI": [
+      "Airborne/fall",
+      "Airborne/launched",
+      "Dead/death",
+      "GettingUp/getup",
+      "Hurt/hurt",
+      "Knockdown/knockdown"
+    ],
+    "NUI_CANNON_MINI_UP": [
+      "Airborne/fall",
+      "Airborne/launched",
+      "Dead/death",
+      "GettingUp/getup",
+      "Hurt/hurt",
+      "Knockdown/knockdown"
+    ],
+    "NUI_NASOD_MINER_FAT_C_DEFECT": [
+      "Airborne/launched",
+      "Knockdown/knockdown"
+    ],
+    "NUI_NASOD_MINER_FAT_C_DEFECT_DIE": [
+      "Airborne/launched",
+      "Knockdown/knockdown"
+    ],
+    "NUI_NASOD_MINER_THIN_DEFECT": [
+      "Airborne/launched",
+      "Knockdown/knockdown"
+    ],
+    "NUI_NASOD_MINER_THIN_DEFECT_DIE": [
+      "Airborne/launched",
+      "Knockdown/knockdown"
+    ],
+    "NUI_PARASITE_HOUSE": [
+      "Airborne/launched",
+      "GettingUp/getup",
+      "Knockdown/knockdown"
+    ],
+    "NUI_PARASITE": [
+      "Airborne/launched",
+      "GettingUp/getup",
+      "Knockdown/knockdown"
+    ],
+    "NUI_STEAM_CONTROLER": [
+      "Airborne/fall",
+      "Airborne/launched",
+      "GettingUp/getup",
+      "Hurt/hurt",
+      "Knockdown/knockdown"
+    ]
+  },
+  "sourceApprovedArtManifest": {
+    "path": "D:\\elsword_pixel\\tools\\runtime-drafts\\below-entry-v21\\candidate-r3\\art-bindings.json",
+    "sha256": "77561f0ff0f2b2df2942d2a0dd46e57bfc8c0e21e708fcc32a7b6d3d73dfea50"
+  },
+  "nativeSourceClockManifest": {
+    "path": "D:\\elsword_pixel\\tools\\runtime-drafts\\remaining-art-v21\\source-state-clock-manifest.json",
+    "sha256": "912e7cbd2d14a961b2cbecc1fe4d70e0698502caa704ae07dd66324a534ad7bc"
+  },
+  "sourceMotionMissingHoldsUnchanged": [
+    {
+      "npc": "NUI_ARMADILLO_EARTH",
+      "sourceState": "ARMADILLO_EARTH_DAMAGE_FLY_FRONT",
+      "sourceAnimation": "DamageAirFlyFront",
+      "status": "HOLD-original-shipped-motion-missing",
+      "substituteClip": null
+    },
+    {
+      "npc": "NUI_ARMADILLO_EARTH",
+      "sourceState": "ARMADILLO_EARTH_DAMAGE_FLY_BACK",
+      "sourceAnimation": "DamageAirFlyBack",
+      "status": "HOLD-original-shipped-motion-missing",
+      "substituteClip": null
+    },
+    {
+      "npc": "NUI_ARMADILLO_EARTH",
+      "sourceState": "ARMADILLO_EARTH_DAMAGE_REVENGE",
+      "sourceAnimation": "DamageRevenge",
+      "status": "HOLD-original-shipped-motion-missing",
+      "substituteClip": null
+    }
+  ],
+  "all21IdentitiesReproduced": true,
+  "fixtureScope": "Each exact approved identity in an isolated flat support fixture, original source isGate flag/HP where originally born, dynamic identity HP1000 only in fixture, initial aiEnabled=false; public ApplyHitToEnemy may activate AI, source mechanics/data kept. Player far away. No changes to damage/reaction/physics source. Immediate hit observations are separately labeled from render-boundary post-Step observations.",
+  "reviewRequiredBeforeInstallation": true,
+  "noExplicitAdapterFor": [
+    {
+      "npc": "NUI_CANNON_FORT_PARASITE_BODY_ARMOR",
+      "reason": "No missing alias at an empty-source-state post-Step render boundary in the actual public-Hit/Step probe; declared source-state resolution and existing exact aliases retained. No immunity inferred."
+    },
+    {
+      "npc": "NUI_CANNON_FORT_PARASITE_BODY_SHELL",
+      "reason": "No missing alias at an empty-source-state post-Step render boundary in the actual public-Hit/Step probe; declared source-state resolution and existing exact aliases retained. No immunity inferred."
+    },
+    {
+      "npc": "NUI_CANNON_FORT_PARASITE_BOTTOM_CANNON",
+      "reason": "No missing alias at an empty-source-state post-Step render boundary in the actual public-Hit/Step probe; declared source-state resolution and existing exact aliases retained. No immunity inferred."
+    },
+    {
+      "npc": "NUI_CANNON_FORT_PARASITE_BOTTOM_EYE",
+      "reason": "No missing alias at an empty-source-state post-Step render boundary in the actual public-Hit/Step probe; declared source-state resolution and existing exact aliases retained. No immunity inferred."
+    },
+    {
+      "npc": "NUI_CANNON_FORT_PARASITE_TOP_CANNON",
+      "reason": "No missing alias at an empty-source-state post-Step render boundary in the actual public-Hit/Step probe; declared source-state resolution and existing exact aliases retained. No immunity inferred."
+    },
+    {
+      "npc": "NUI_CANNON_FORT_PARASITE_TOP_EYE",
+      "reason": "No missing alias at an empty-source-state post-Step render boundary in the actual public-Hit/Step probe; declared source-state resolution and existing exact aliases retained. No immunity inferred."
+    },
+    {
+      "npc": "NUI_SMALLGATE_BESMA_MINE_A",
+      "reason": "No missing alias at an empty-source-state post-Step render boundary in the actual public-Hit/Step probe; declared source-state resolution and existing exact aliases retained. No immunity inferred."
+    },
+    {
+      "npc": "NUI_SMALLGATE_POST_BESMA_MINE_A",
+      "reason": "No missing alias at an empty-source-state post-Step render boundary in the actual public-Hit/Step probe; declared source-state resolution and existing exact aliases retained. No immunity inferred."
+    }
+  ],
+  "predecessorPolicy": {
+    "path": "D:\\elsword_pixel\\tools\\runtime-drafts\\below-entry-v21\\reaction-display-r7\\policy-r1.json",
+    "sha256": "eac393cd4ecdd7ef4137ae64c89130ed13b8d20c968f3d8064fef62a281ae694"
+  },
+  "predecessorIndependentReview": {
+    "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-below-reaction-display-independent-root-v21\\policy-review-root-v21.json",
+    "sha256": "268a15e59e5f5f7f6738570248b25f850adebbc0593841fad189c2d97f0a5abb"
+  },
+  "appendOnlyDifference": {
+    "retainedExistingRows": 34,
+    "newRows": 2,
+    "newTuples": [
+      "NUI_PARASITE/Airborne/fall",
+      "NUI_PARASITE_HOUSE/Airborne/fall"
+    ],
+    "sourceLibrariesChanged": false,
+    "sourceModelChanged": false
+  },
+  "lifecycleFixtureMethod": "Ten real Step startup packets precede public hit, completing original source actor initialization. Each reaction then advances360actual60Hz packets (6s), or real dead/hidden/faded exit; explicit far non-AI guard prevents early clear, fixture player invincibility prevents player death. All84 cases assert elapsed progresses and no victory/pause. These are controlled source/model fixtures, never a natural route.",
+  "sourceLifecycleCoverage": [
+    {
+      "npc": "NUI_ARMADILLO_EARTH",
+      "reaction": "Hurt",
+      "damageApplied": 1,
+      "sourceStateBeforeHit": "",
+      "actualStepCalls": 360,
+      "elapsedEnd": 6.16669226,
+      "fullLifecycleAdvanced": true,
+      "completion": "six-actual-model-seconds",
+      "victory": false,
+      "paused": false
+    },
+    {
+      "npc": "NUI_ARMADILLO_EARTH",
+      "reaction": "Launch",
+      "damageApplied": 1,
+      "sourceStateBeforeHit": "",
+      "actualStepCalls": 360,
+      "elapsedEnd": 6.16669226,
+      "fullLifecycleAdvanced": true,
+      "completion": "six-actual-model-seconds",
+      "victory": false,
+      "paused": false
+    },
+    {
+      "npc": "NUI_ARMADILLO_EARTH",
+      "reaction": "Knockdown",
+      "damageApplied": 1,
+      "sourceStateBeforeHit": "",
+      "actualStepCalls": 360,
+      "elapsedEnd": 6.16669226,
+      "fullLifecycleAdvanced": true,
+      "completion": "six-actual-model-seconds",
+      "victory": false,
+      "paused": false
+    },
+    {
+      "npc": "NUI_ARMADILLO_EARTH",
+      "reaction": "Lethal",
+      "damageApplied": 1000,
+      "sourceStateBeforeHit": "",
+      "actualStepCalls": 79,
+      "elapsedEnd": 1.48333263,
+      "fullLifecycleAdvanced": true,
+      "completion": "actual-dead-hidden-or-faded",
+      "victory": false,
+      "paused": false
+    },
+    {
+      "npc": "NUI_BAT_SONIC",
+      "reaction": "Hurt",
+      "damageApplied": 1,
+      "sourceStateBeforeHit": "",
+      "actualStepCalls": 360,
+      "elapsedEnd": 6.16669226,
+      "fullLifecycleAdvanced": true,
+      "completion": "six-actual-model-seconds",
+      "victory": false,
+      "paused": false
+    },
+    {
+      "npc": "NUI_BAT_SONIC",
+      "reaction": "Launch",
+      "damageApplied": 1,
+      "sourceStateBeforeHit": "",
+      "actualStepCalls": 360,
+      "elapsedEnd": 6.16669226,
+      "fullLifecycleAdvanced": true,
+      "completion": "six-actual-model-seconds",
+      "victory": false,
+      "paused": false
+    },
+    {
+      "npc": "NUI_BAT_SONIC",
+      "reaction": "Knockdown",
+      "damageApplied": 1,
+      "sourceStateBeforeHit": "",
+      "actualStepCalls": 360,
+      "elapsedEnd": 6.16669226,
+      "fullLifecycleAdvanced": true,
+      "completion": "six-actual-model-seconds",
+      "victory": false,
+      "paused": false
+    },
+    {
+      "npc": "NUI_BAT_SONIC",
+      "reaction": "Lethal",
+      "damageApplied": 1000,
+      "sourceStateBeforeHit": "",
+      "actualStepCalls": 79,
+      "elapsedEnd": 1.48333263,
+      "fullLifecycleAdvanced": true,
+      "completion": "actual-dead-hidden-or-faded",
+      "victory": false,
+      "paused": false
+    },
+    {
+      "npc": "NUI_BOX_ALTERA",
+      "reaction": "Hurt",
+      "damageApplied": 1,
+      "sourceStateBeforeHit": "",
+      "actualStepCalls": 360,
+      "elapsedEnd": 6.16669226,
+      "fullLifecycleAdvanced": true,
+      "completion": "six-actual-model-seconds",
+      "victory": false,
+      "paused": false
+    },
+    {
+      "npc": "NUI_BOX_ALTERA",
+      "reaction": "Launch",
+      "damageApplied": 1,
+      "sourceStateBeforeHit": "",
+      "actualStepCalls": 360,
+      "elapsedEnd": 6.16669226,
+      "fullLifecycleAdvanced": true,
+      "completion": "six-actual-model-seconds",
+      "victory": false,
+      "paused": false
+    },
+    {
+      "npc": "NUI_BOX_ALTERA",
+      "reaction": "Knockdown",
+      "damageApplied": 1,
+      "sourceStateBeforeHit": "",
+      "actualStepCalls": 360,
+      "elapsedEnd": 6.16669226,
+      "fullLifecycleAdvanced": true,
+      "completion": "six-actual-model-seconds",
+      "victory": false,
+      "paused": false
+    },
+    {
+      "npc": "NUI_BOX_ALTERA",
+      "reaction": "Lethal",
+      "damageApplied": 1000,
+      "sourceStateBeforeHit": "",
+      "actualStepCalls": 79,
+      "elapsedEnd": 1.48333263,
+      "fullLifecycleAdvanced": true,
+      "completion": "actual-dead-hidden-or-faded",
+      "victory": false,
+      "paused": false
+    },
+    {
+      "npc": "NUI_CANNON_FORT_PARASITE_BODY",
+      "reaction": "Hurt",
+      "damageApplied": 1,
+      "sourceStateBeforeHit": "",
+      "actualStepCalls": 360,
+      "elapsedEnd": 6.16669226,
+      "fullLifecycleAdvanced": true,
+      "completion": "six-actual-model-seconds",
+      "victory": false,
+      "paused": false
+    },
+    {
+      "npc": "NUI_CANNON_FORT_PARASITE_BODY",
+      "reaction": "Launch",
+      "damageApplied": 1,
+      "sourceStateBeforeHit": "",
+      "actualStepCalls": 360,
+      "elapsedEnd": 6.16669226,
+      "fullLifecycleAdvanced": true,
+      "completion": "six-actual-model-seconds",
+      "victory": false,
+      "paused": false
+    },
+    {
+      "npc": "NUI_CANNON_FORT_PARASITE_BODY",
+      "reaction": "Knockdown",
+      "damageApplied": 1,
+      "sourceStateBeforeHit": "",
+      "actualStepCalls": 360,
+      "elapsedEnd": 6.16669226,
+      "fullLifecycleAdvanced": true,
+      "completion": "six-actual-model-seconds",
+      "victory": false,
+      "paused": false
+    },
+    {
+      "npc": "NUI_CANNON_FORT_PARASITE_BODY",
+      "reaction": "Lethal",
+      "damageApplied": 1000,
+      "sourceStateBeforeHit": "",
+      "actualStepCalls": 79,
+      "elapsedEnd": 1.48333263,
+      "fullLifecycleAdvanced": true,
+      "completion": "actual-dead-hidden-or-faded",
+      "victory": false,
+      "paused": false
+    },
+    {
+      "npc": "NUI_CANNON_FORT_PARASITE_BODY_ARMOR",
+      "reaction": "Hurt",
+      "damageApplied": 1,
+      "sourceStateBeforeHit": "CANNONFORT_PARASITE_BODY_ARMOR_START",
+      "actualStepCalls": 360,
+      "elapsedEnd": 6.16669226,
+      "fullLifecycleAdvanced": true,
+      "completion": "six-actual-model-seconds",
+      "victory": false,
+      "paused": false
+    },
+    {
+      "npc": "NUI_CANNON_FORT_PARASITE_BODY_ARMOR",
+      "reaction": "Launch",
+      "damageApplied": 1,
+      "sourceStateBeforeHit": "CANNONFORT_PARASITE_BODY_ARMOR_START",
+      "actualStepCalls": 360,
+      "elapsedEnd": 6.16669226,
+      "fullLifecycleAdvanced": true,
+      "completion": "six-actual-model-seconds",
+      "victory": false,
+      "paused": false
+    },
+    {
+      "npc": "NUI_CANNON_FORT_PARASITE_BODY_ARMOR",
+      "reaction": "Knockdown",
+      "damageApplied": 1,
+      "sourceStateBeforeHit": "CANNONFORT_PARASITE_BODY_ARMOR_START",
+      "actualStepCalls": 360,
+      "elapsedEnd": 6.16669226,
+      "fullLifecycleAdvanced": true,
+      "completion": "six-actual-model-seconds",
+      "victory": false,
+      "paused": false
+    },
+    {
+      "npc": "NUI_CANNON_FORT_PARASITE_BODY_ARMOR",
+      "reaction": "Lethal",
+      "damageApplied": 1000,
+      "sourceStateBeforeHit": "CANNONFORT_PARASITE_BODY_ARMOR_START",
+      "actualStepCalls": 79,
+      "elapsedEnd": 1.48333263,
+      "fullLifecycleAdvanced": true,
+      "completion": "actual-dead-hidden-or-faded",
+      "victory": false,
+      "paused": false
+    },
+    {
+      "npc": "NUI_CANNON_FORT_PARASITE_BODY_SHELL",
+      "reaction": "Hurt",
+      "damageApplied": 0,
+      "sourceStateBeforeHit": "CANNON_FORT_PARASITE_BODY_SHELL_WAIT",
+      "actualStepCalls": 360,
+      "elapsedEnd": 6.16669226,
+      "fullLifecycleAdvanced": true,
+      "completion": "six-actual-model-seconds",
+      "victory": false,
+      "paused": false
+    },
+    {
+      "npc": "NUI_CANNON_FORT_PARASITE_BODY_SHELL",
+      "reaction": "Launch",
+      "damageApplied": 0,
+      "sourceStateBeforeHit": "CANNON_FORT_PARASITE_BODY_SHELL_WAIT",
+      "actualStepCalls": 360,
+      "elapsedEnd": 6.16669226,
+      "fullLifecycleAdvanced": true,
+      "completion": "six-actual-model-seconds",
+      "victory": false,
+      "paused": false
+    },
+    {
+      "npc": "NUI_CANNON_FORT_PARASITE_BODY_SHELL",
+      "reaction": "Knockdown",
+      "damageApplied": 0,
+      "sourceStateBeforeHit": "CANNON_FORT_PARASITE_BODY_SHELL_WAIT",
+      "actualStepCalls": 360,
+      "elapsedEnd": 6.16669226,
+      "fullLifecycleAdvanced": true,
+      "completion": "six-actual-model-seconds",
+      "victory": false,
+      "paused": false
+    },
+    {
+      "npc": "NUI_CANNON_FORT_PARASITE_BODY_SHELL",
+      "reaction": "Lethal",
+      "damageApplied": 0,
+      "sourceStateBeforeHit": "CANNON_FORT_PARASITE_BODY_SHELL_WAIT",
+      "actualStepCalls": 360,
+      "elapsedEnd": 6.16669226,
+      "fullLifecycleAdvanced": true,
+      "completion": "six-actual-model-seconds",
+      "victory": false,
+      "paused": false
+    },
+    {
+      "npc": "NUI_CANNON_FORT_PARASITE_BOTTOM_CANNON",
+      "reaction": "Hurt",
+      "damageApplied": 1,
+      "sourceStateBeforeHit": "CANNONFORT_PARASITE_BOTTOM_CANNON_START",
+      "actualStepCalls": 360,
+      "elapsedEnd": 6.16669226,
+      "fullLifecycleAdvanced": true,
+      "completion": "six-actual-model-seconds",
+      "victory": false,
+      "paused": false
+    },
+    {
+      "npc": "NUI_CANNON_FORT_PARASITE_BOTTOM_CANNON",
+      "reaction": "Launch",
+      "damageApplied": 1,
+      "sourceStateBeforeHit": "CANNONFORT_PARASITE_BOTTOM_CANNON_START",
+      "actualStepCalls": 360,
+      "elapsedEnd": 6.16669226,
+      "fullLifecycleAdvanced": true,
+      "completion": "six-actual-model-seconds",
+      "victory": false,
+      "paused": false
+    },
+    {
+      "npc": "NUI_CANNON_FORT_PARASITE_BOTTOM_CANNON",
+      "reaction": "Knockdown",
+      "damageApplied": 1,
+      "sourceStateBeforeHit": "CANNONFORT_PARASITE_BOTTOM_CANNON_START",
+      "actualStepCalls": 360,
+      "elapsedEnd": 6.16669226,
+      "fullLifecycleAdvanced": true,
+      "completion": "six-actual-model-seconds",
+      "victory": false,
+      "paused": false
+    },
+    {
+      "npc": "NUI_CANNON_FORT_PARASITE_BOTTOM_CANNON",
+      "reaction": "Lethal",
+      "damageApplied": 1000,
+      "sourceStateBeforeHit": "CANNONFORT_PARASITE_BOTTOM_CANNON_START",
+      "actualStepCalls": 79,
+      "elapsedEnd": 1.48333263,
+      "fullLifecycleAdvanced": true,
+      "completion": "actual-dead-hidden-or-faded",
+      "victory": false,
+      "paused": false
+    },
+    {
+      "npc": "NUI_CANNON_FORT_PARASITE_BOTTOM_EYE",
+      "reaction": "Hurt",
+      "damageApplied": 0,
+      "sourceStateBeforeHit": "CANNONFORT_PARASITE_BOTTOM_EYE_START",
+      "actualStepCalls": 360,
+      "elapsedEnd": 6.16669226,
+      "fullLifecycleAdvanced": true,
+      "completion": "six-actual-model-seconds",
+      "victory": false,
+      "paused": false
+    },
+    {
+      "npc": "NUI_CANNON_FORT_PARASITE_BOTTOM_EYE",
+      "reaction": "Launch",
+      "damageApplied": 0,
+      "sourceStateBeforeHit": "CANNONFORT_PARASITE_BOTTOM_EYE_START",
+      "actualStepCalls": 360,
+      "elapsedEnd": 6.16669226,
+      "fullLifecycleAdvanced": true,
+      "completion": "six-actual-model-seconds",
+      "victory": false,
+      "paused": false
+    },
+    {
+      "npc": "NUI_CANNON_FORT_PARASITE_BOTTOM_EYE",
+      "reaction": "Knockdown",
+      "damageApplied": 0,
+      "sourceStateBeforeHit": "CANNONFORT_PARASITE_BOTTOM_EYE_START",
+      "actualStepCalls": 360,
+      "elapsedEnd": 6.16669226,
+      "fullLifecycleAdvanced": true,
+      "completion": "six-actual-model-seconds",
+      "victory": false,
+      "paused": false
+    },
+    {
+      "npc": "NUI_CANNON_FORT_PARASITE_BOTTOM_EYE",
+      "reaction": "Lethal",
+      "damageApplied": 0,
+      "sourceStateBeforeHit": "CANNONFORT_PARASITE_BOTTOM_EYE_START",
+      "actualStepCalls": 360,
+      "elapsedEnd": 6.16669226,
+      "fullLifecycleAdvanced": true,
+      "completion": "six-actual-model-seconds",
+      "victory": false,
+      "paused": false
+    },
+    {
+      "npc": "NUI_CANNON_FORT_PARASITE_TOP_CANNON",
+      "reaction": "Hurt",
+      "damageApplied": 1,
+      "sourceStateBeforeHit": "CANNONFORT_PARASITE_TOP_CANNON_START",
+      "actualStepCalls": 360,
+      "elapsedEnd": 6.16669226,
+      "fullLifecycleAdvanced": true,
+      "completion": "six-actual-model-seconds",
+      "victory": false,
+      "paused": false
+    },
+    {
+      "npc": "NUI_CANNON_FORT_PARASITE_TOP_CANNON",
+      "reaction": "Launch",
+      "damageApplied": 1,
+      "sourceStateBeforeHit": "CANNONFORT_PARASITE_TOP_CANNON_START",
+      "actualStepCalls": 360,
+      "elapsedEnd": 6.16669226,
+      "fullLifecycleAdvanced": true,
+      "completion": "six-actual-model-seconds",
+      "victory": false,
+      "paused": false
+    },
+    {
+      "npc": "NUI_CANNON_FORT_PARASITE_TOP_CANNON",
+      "reaction": "Knockdown",
+      "damageApplied": 1,
+      "sourceStateBeforeHit": "CANNONFORT_PARASITE_TOP_CANNON_START",
+      "actualStepCalls": 360,
+      "elapsedEnd": 6.16669226,
+      "fullLifecycleAdvanced": true,
+      "completion": "six-actual-model-seconds",
+      "victory": false,
+      "paused": false
+    },
+    {
+      "npc": "NUI_CANNON_FORT_PARASITE_TOP_CANNON",
+      "reaction": "Lethal",
+      "damageApplied": 1000,
+      "sourceStateBeforeHit": "CANNONFORT_PARASITE_TOP_CANNON_START",
+      "actualStepCalls": 79,
+      "elapsedEnd": 1.48333263,
+      "fullLifecycleAdvanced": true,
+      "completion": "actual-dead-hidden-or-faded",
+      "victory": false,
+      "paused": false
+    },
+    {
+      "npc": "NUI_CANNON_FORT_PARASITE_TOP_EYE",
+      "reaction": "Hurt",
+      "damageApplied": 0,
+      "sourceStateBeforeHit": "CANNONFORT_PARASITE_TOP_EYE_START",
+      "actualStepCalls": 360,
+      "elapsedEnd": 6.16669226,
+      "fullLifecycleAdvanced": true,
+      "completion": "six-actual-model-seconds",
+      "victory": false,
+      "paused": false
+    },
+    {
+      "npc": "NUI_CANNON_FORT_PARASITE_TOP_EYE",
+      "reaction": "Launch",
+      "damageApplied": 0,
+      "sourceStateBeforeHit": "CANNONFORT_PARASITE_TOP_EYE_START",
+      "actualStepCalls": 360,
+      "elapsedEnd": 6.16669226,
+      "fullLifecycleAdvanced": true,
+      "completion": "six-actual-model-seconds",
+      "victory": false,
+      "paused": false
+    },
+    {
+      "npc": "NUI_CANNON_FORT_PARASITE_TOP_EYE",
+      "reaction": "Knockdown",
+      "damageApplied": 0,
+      "sourceStateBeforeHit": "CANNONFORT_PARASITE_TOP_EYE_START",
+      "actualStepCalls": 360,
+      "elapsedEnd": 6.16669226,
+      "fullLifecycleAdvanced": true,
+      "completion": "six-actual-model-seconds",
+      "victory": false,
+      "paused": false
+    },
+    {
+      "npc": "NUI_CANNON_FORT_PARASITE_TOP_EYE",
+      "reaction": "Lethal",
+      "damageApplied": 0,
+      "sourceStateBeforeHit": "CANNONFORT_PARASITE_TOP_EYE_START",
+      "actualStepCalls": 360,
+      "elapsedEnd": 6.16669226,
+      "fullLifecycleAdvanced": true,
+      "completion": "six-actual-model-seconds",
+      "victory": false,
+      "paused": false
+    },
+    {
+      "npc": "NUI_CANNON_MINI",
+      "reaction": "Hurt",
+      "damageApplied": 1,
+      "sourceStateBeforeHit": "",
+      "actualStepCalls": 360,
+      "elapsedEnd": 6.16669226,
+      "fullLifecycleAdvanced": true,
+      "completion": "six-actual-model-seconds",
+      "victory": false,
+      "paused": false
+    },
+    {
+      "npc": "NUI_CANNON_MINI",
+      "reaction": "Launch",
+      "damageApplied": 1,
+      "sourceStateBeforeHit": "",
+      "actualStepCalls": 360,
+      "elapsedEnd": 6.16669226,
+      "fullLifecycleAdvanced": true,
+      "completion": "six-actual-model-seconds",
+      "victory": false,
+      "paused": false
+    },
+    {
+      "npc": "NUI_CANNON_MINI",
+      "reaction": "Knockdown",
+      "damageApplied": 1,
+      "sourceStateBeforeHit": "",
+      "actualStepCalls": 360,
+      "elapsedEnd": 6.16669226,
+      "fullLifecycleAdvanced": true,
+      "completion": "six-actual-model-seconds",
+      "victory": false,
+      "paused": false
+    },
+    {
+      "npc": "NUI_CANNON_MINI",
+      "reaction": "Lethal",
+      "damageApplied": 1000,
+      "sourceStateBeforeHit": "",
+      "actualStepCalls": 79,
+      "elapsedEnd": 1.48333263,
+      "fullLifecycleAdvanced": true,
+      "completion": "actual-dead-hidden-or-faded",
+      "victory": false,
+      "paused": false
+    },
+    {
+      "npc": "NUI_CANNON_MINI_UP",
+      "reaction": "Hurt",
+      "damageApplied": 1,
+      "sourceStateBeforeHit": "",
+      "actualStepCalls": 360,
+      "elapsedEnd": 6.16669226,
+      "fullLifecycleAdvanced": true,
+      "completion": "six-actual-model-seconds",
+      "victory": false,
+      "paused": false
+    },
+    {
+      "npc": "NUI_CANNON_MINI_UP",
+      "reaction": "Launch",
+      "damageApplied": 1,
+      "sourceStateBeforeHit": "",
+      "actualStepCalls": 360,
+      "elapsedEnd": 6.16669226,
+      "fullLifecycleAdvanced": true,
+      "completion": "six-actual-model-seconds",
+      "victory": false,
+      "paused": false
+    },
+    {
+      "npc": "NUI_CANNON_MINI_UP",
+      "reaction": "Knockdown",
+      "damageApplied": 1,
+      "sourceStateBeforeHit": "",
+      "actualStepCalls": 360,
+      "elapsedEnd": 6.16669226,
+      "fullLifecycleAdvanced": true,
+      "completion": "six-actual-model-seconds",
+      "victory": false,
+      "paused": false
+    },
+    {
+      "npc": "NUI_CANNON_MINI_UP",
+      "reaction": "Lethal",
+      "damageApplied": 1000,
+      "sourceStateBeforeHit": "",
+      "actualStepCalls": 79,
+      "elapsedEnd": 1.48333263,
+      "fullLifecycleAdvanced": true,
+      "completion": "actual-dead-hidden-or-faded",
+      "victory": false,
+      "paused": false
+    },
+    {
+      "npc": "NUI_NASOD_MINER_FAT_C_DEFECT",
+      "reaction": "Hurt",
+      "damageApplied": 1,
+      "sourceStateBeforeHit": "",
+      "actualStepCalls": 360,
+      "elapsedEnd": 6.16669226,
+      "fullLifecycleAdvanced": true,
+      "completion": "six-actual-model-seconds",
+      "victory": false,
+      "paused": false
+    },
+    {
+      "npc": "NUI_NASOD_MINER_FAT_C_DEFECT",
+      "reaction": "Launch",
+      "damageApplied": 1,
+      "sourceStateBeforeHit": "",
+      "actualStepCalls": 360,
+      "elapsedEnd": 6.16669226,
+      "fullLifecycleAdvanced": true,
+      "completion": "six-actual-model-seconds",
+      "victory": false,
+      "paused": false
+    },
+    {
+      "npc": "NUI_NASOD_MINER_FAT_C_DEFECT",
+      "reaction": "Knockdown",
+      "damageApplied": 1,
+      "sourceStateBeforeHit": "",
+      "actualStepCalls": 360,
+      "elapsedEnd": 6.16669226,
+      "fullLifecycleAdvanced": true,
+      "completion": "six-actual-model-seconds",
+      "victory": false,
+      "paused": false
+    },
+    {
+      "npc": "NUI_NASOD_MINER_FAT_C_DEFECT",
+      "reaction": "Lethal",
+      "damageApplied": 1000,
+      "sourceStateBeforeHit": "",
+      "actualStepCalls": 79,
+      "elapsedEnd": 1.48333263,
+      "fullLifecycleAdvanced": true,
+      "completion": "actual-dead-hidden-or-faded",
+      "victory": false,
+      "paused": false
+    },
+    {
+      "npc": "NUI_NASOD_MINER_FAT_C_DEFECT_DIE",
+      "reaction": "Hurt",
+      "damageApplied": 1,
+      "sourceStateBeforeHit": "NASOD_MINER_FAT_C_DEFECT_DIE_START",
+      "actualStepCalls": 360,
+      "elapsedEnd": 6.16669226,
+      "fullLifecycleAdvanced": true,
+      "completion": "six-actual-model-seconds",
+      "victory": false,
+      "paused": false
+    },
+    {
+      "npc": "NUI_NASOD_MINER_FAT_C_DEFECT_DIE",
+      "reaction": "Launch",
+      "damageApplied": 1,
+      "sourceStateBeforeHit": "NASOD_MINER_FAT_C_DEFECT_DIE_START",
+      "actualStepCalls": 360,
+      "elapsedEnd": 6.16669226,
+      "fullLifecycleAdvanced": true,
+      "completion": "six-actual-model-seconds",
+      "victory": false,
+      "paused": false
+    },
+    {
+      "npc": "NUI_NASOD_MINER_FAT_C_DEFECT_DIE",
+      "reaction": "Knockdown",
+      "damageApplied": 1,
+      "sourceStateBeforeHit": "NASOD_MINER_FAT_C_DEFECT_DIE_START",
+      "actualStepCalls": 360,
+      "elapsedEnd": 6.16669226,
+      "fullLifecycleAdvanced": true,
+      "completion": "six-actual-model-seconds",
+      "victory": false,
+      "paused": false
+    },
+    {
+      "npc": "NUI_NASOD_MINER_FAT_C_DEFECT_DIE",
+      "reaction": "Lethal",
+      "damageApplied": 1000,
+      "sourceStateBeforeHit": "NASOD_MINER_FAT_C_DEFECT_DIE_START",
+      "actualStepCalls": 79,
+      "elapsedEnd": 1.48333263,
+      "fullLifecycleAdvanced": true,
+      "completion": "actual-dead-hidden-or-faded",
+      "victory": false,
+      "paused": false
+    },
+    {
+      "npc": "NUI_NASOD_MINER_THIN_DEFECT",
+      "reaction": "Hurt",
+      "damageApplied": 1,
+      "sourceStateBeforeHit": "",
+      "actualStepCalls": 360,
+      "elapsedEnd": 6.16669226,
+      "fullLifecycleAdvanced": true,
+      "completion": "six-actual-model-seconds",
+      "victory": false,
+      "paused": false
+    },
+    {
+      "npc": "NUI_NASOD_MINER_THIN_DEFECT",
+      "reaction": "Launch",
+      "damageApplied": 1,
+      "sourceStateBeforeHit": "",
+      "actualStepCalls": 360,
+      "elapsedEnd": 6.16669226,
+      "fullLifecycleAdvanced": true,
+      "completion": "six-actual-model-seconds",
+      "victory": false,
+      "paused": false
+    },
+    {
+      "npc": "NUI_NASOD_MINER_THIN_DEFECT",
+      "reaction": "Knockdown",
+      "damageApplied": 1,
+      "sourceStateBeforeHit": "",
+      "actualStepCalls": 360,
+      "elapsedEnd": 6.16669226,
+      "fullLifecycleAdvanced": true,
+      "completion": "six-actual-model-seconds",
+      "victory": false,
+      "paused": false
+    },
+    {
+      "npc": "NUI_NASOD_MINER_THIN_DEFECT",
+      "reaction": "Lethal",
+      "damageApplied": 1000,
+      "sourceStateBeforeHit": "",
+      "actualStepCalls": 79,
+      "elapsedEnd": 1.48333263,
+      "fullLifecycleAdvanced": true,
+      "completion": "actual-dead-hidden-or-faded",
+      "victory": false,
+      "paused": false
+    },
+    {
+      "npc": "NUI_NASOD_MINER_THIN_DEFECT_DIE",
+      "reaction": "Hurt",
+      "damageApplied": 1,
+      "sourceStateBeforeHit": "NASOD_MINER_THIN_DEFECT_DIE_START",
+      "actualStepCalls": 360,
+      "elapsedEnd": 6.16669226,
+      "fullLifecycleAdvanced": true,
+      "completion": "six-actual-model-seconds",
+      "victory": false,
+      "paused": false
+    },
+    {
+      "npc": "NUI_NASOD_MINER_THIN_DEFECT_DIE",
+      "reaction": "Launch",
+      "damageApplied": 1,
+      "sourceStateBeforeHit": "NASOD_MINER_THIN_DEFECT_DIE_START",
+      "actualStepCalls": 360,
+      "elapsedEnd": 6.16669226,
+      "fullLifecycleAdvanced": true,
+      "completion": "six-actual-model-seconds",
+      "victory": false,
+      "paused": false
+    },
+    {
+      "npc": "NUI_NASOD_MINER_THIN_DEFECT_DIE",
+      "reaction": "Knockdown",
+      "damageApplied": 1,
+      "sourceStateBeforeHit": "NASOD_MINER_THIN_DEFECT_DIE_START",
+      "actualStepCalls": 360,
+      "elapsedEnd": 6.16669226,
+      "fullLifecycleAdvanced": true,
+      "completion": "six-actual-model-seconds",
+      "victory": false,
+      "paused": false
+    },
+    {
+      "npc": "NUI_NASOD_MINER_THIN_DEFECT_DIE",
+      "reaction": "Lethal",
+      "damageApplied": 1000,
+      "sourceStateBeforeHit": "NASOD_MINER_THIN_DEFECT_DIE_START",
+      "actualStepCalls": 79,
+      "elapsedEnd": 1.48333263,
+      "fullLifecycleAdvanced": true,
+      "completion": "actual-dead-hidden-or-faded",
+      "victory": false,
+      "paused": false
+    },
+    {
+      "npc": "NUI_PARASITE_HOUSE",
+      "reaction": "Hurt",
+      "damageApplied": 1,
+      "sourceStateBeforeHit": "PARASITE_HOUSE_START",
+      "actualStepCalls": 360,
+      "elapsedEnd": 6.16669226,
+      "fullLifecycleAdvanced": true,
+      "completion": "six-actual-model-seconds",
+      "victory": false,
+      "paused": false
+    },
+    {
+      "npc": "NUI_PARASITE_HOUSE",
+      "reaction": "Launch",
+      "damageApplied": 1,
+      "sourceStateBeforeHit": "PARASITE_HOUSE_START",
+      "actualStepCalls": 360,
+      "elapsedEnd": 6.16669226,
+      "fullLifecycleAdvanced": true,
+      "completion": "six-actual-model-seconds",
+      "victory": false,
+      "paused": false
+    },
+    {
+      "npc": "NUI_PARASITE_HOUSE",
+      "reaction": "Knockdown",
+      "damageApplied": 1,
+      "sourceStateBeforeHit": "PARASITE_HOUSE_START",
+      "actualStepCalls": 360,
+      "elapsedEnd": 6.16669226,
+      "fullLifecycleAdvanced": true,
+      "completion": "six-actual-model-seconds",
+      "victory": false,
+      "paused": false
+    },
+    {
+      "npc": "NUI_PARASITE_HOUSE",
+      "reaction": "Lethal",
+      "damageApplied": 1250,
+      "sourceStateBeforeHit": "PARASITE_HOUSE_START",
+      "actualStepCalls": 79,
+      "elapsedEnd": 1.48333263,
+      "fullLifecycleAdvanced": true,
+      "completion": "actual-dead-hidden-or-faded",
+      "victory": false,
+      "paused": false
+    },
+    {
+      "npc": "NUI_PARASITE",
+      "reaction": "Hurt",
+      "damageApplied": 1,
+      "sourceStateBeforeHit": "PARASITE_START",
+      "actualStepCalls": 360,
+      "elapsedEnd": 6.16669226,
+      "fullLifecycleAdvanced": true,
+      "completion": "six-actual-model-seconds",
+      "victory": false,
+      "paused": false
+    },
+    {
+      "npc": "NUI_PARASITE",
+      "reaction": "Launch",
+      "damageApplied": 1,
+      "sourceStateBeforeHit": "PARASITE_START",
+      "actualStepCalls": 360,
+      "elapsedEnd": 6.16669226,
+      "fullLifecycleAdvanced": true,
+      "completion": "six-actual-model-seconds",
+      "victory": false,
+      "paused": false
+    },
+    {
+      "npc": "NUI_PARASITE",
+      "reaction": "Knockdown",
+      "damageApplied": 1,
+      "sourceStateBeforeHit": "PARASITE_START",
+      "actualStepCalls": 360,
+      "elapsedEnd": 6.16669226,
+      "fullLifecycleAdvanced": true,
+      "completion": "six-actual-model-seconds",
+      "victory": false,
+      "paused": false
+    },
+    {
+      "npc": "NUI_PARASITE",
+      "reaction": "Lethal",
+      "damageApplied": 1000,
+      "sourceStateBeforeHit": "PARASITE_START",
+      "actualStepCalls": 79,
+      "elapsedEnd": 1.48333263,
+      "fullLifecycleAdvanced": true,
+      "completion": "actual-dead-hidden-or-faded",
+      "victory": false,
+      "paused": false
+    },
+    {
+      "npc": "NUI_SMALLGATE_BESMA_MINE_A",
+      "reaction": "Hurt",
+      "damageApplied": 0,
+      "sourceStateBeforeHit": "SMALL_GATE_RED_WAIT_INVINCIBLE",
+      "actualStepCalls": 360,
+      "elapsedEnd": 6.16669226,
+      "fullLifecycleAdvanced": true,
+      "completion": "six-actual-model-seconds",
+      "victory": false,
+      "paused": false
+    },
+    {
+      "npc": "NUI_SMALLGATE_BESMA_MINE_A",
+      "reaction": "Launch",
+      "damageApplied": 0,
+      "sourceStateBeforeHit": "SMALL_GATE_RED_WAIT_INVINCIBLE",
+      "actualStepCalls": 360,
+      "elapsedEnd": 6.16669226,
+      "fullLifecycleAdvanced": true,
+      "completion": "six-actual-model-seconds",
+      "victory": false,
+      "paused": false
+    },
+    {
+      "npc": "NUI_SMALLGATE_BESMA_MINE_A",
+      "reaction": "Knockdown",
+      "damageApplied": 0,
+      "sourceStateBeforeHit": "SMALL_GATE_RED_WAIT_INVINCIBLE",
+      "actualStepCalls": 360,
+      "elapsedEnd": 6.16669226,
+      "fullLifecycleAdvanced": true,
+      "completion": "six-actual-model-seconds",
+      "victory": false,
+      "paused": false
+    },
+    {
+      "npc": "NUI_SMALLGATE_BESMA_MINE_A",
+      "reaction": "Lethal",
+      "damageApplied": 0,
+      "sourceStateBeforeHit": "SMALL_GATE_RED_WAIT_INVINCIBLE",
+      "actualStepCalls": 360,
+      "elapsedEnd": 6.16669226,
+      "fullLifecycleAdvanced": true,
+      "completion": "six-actual-model-seconds",
+      "victory": false,
+      "paused": false
+    },
+    {
+      "npc": "NUI_SMALLGATE_POST_BESMA_MINE_A",
+      "reaction": "Hurt",
+      "damageApplied": 0,
+      "sourceStateBeforeHit": "SMALL_GATE_POST_WAIT_INVINCIBLE",
+      "actualStepCalls": 360,
+      "elapsedEnd": 6.16669226,
+      "fullLifecycleAdvanced": true,
+      "completion": "six-actual-model-seconds",
+      "victory": false,
+      "paused": false
+    },
+    {
+      "npc": "NUI_SMALLGATE_POST_BESMA_MINE_A",
+      "reaction": "Launch",
+      "damageApplied": 0,
+      "sourceStateBeforeHit": "SMALL_GATE_POST_WAIT_INVINCIBLE",
+      "actualStepCalls": 360,
+      "elapsedEnd": 6.16669226,
+      "fullLifecycleAdvanced": true,
+      "completion": "six-actual-model-seconds",
+      "victory": false,
+      "paused": false
+    },
+    {
+      "npc": "NUI_SMALLGATE_POST_BESMA_MINE_A",
+      "reaction": "Knockdown",
+      "damageApplied": 0,
+      "sourceStateBeforeHit": "SMALL_GATE_POST_WAIT_INVINCIBLE",
+      "actualStepCalls": 360,
+      "elapsedEnd": 6.16669226,
+      "fullLifecycleAdvanced": true,
+      "completion": "six-actual-model-seconds",
+      "victory": false,
+      "paused": false
+    },
+    {
+      "npc": "NUI_SMALLGATE_POST_BESMA_MINE_A",
+      "reaction": "Lethal",
+      "damageApplied": 0,
+      "sourceStateBeforeHit": "SMALL_GATE_POST_WAIT_INVINCIBLE",
+      "actualStepCalls": 360,
+      "elapsedEnd": 6.16669226,
+      "fullLifecycleAdvanced": true,
+      "completion": "six-actual-model-seconds",
+      "victory": false,
+      "paused": false
+    },
+    {
+      "npc": "NUI_STEAM_CONTROLER",
+      "reaction": "Hurt",
+      "damageApplied": 1,
+      "sourceStateBeforeHit": "",
+      "actualStepCalls": 360,
+      "elapsedEnd": 6.16669226,
+      "fullLifecycleAdvanced": true,
+      "completion": "six-actual-model-seconds",
+      "victory": false,
+      "paused": false
+    },
+    {
+      "npc": "NUI_STEAM_CONTROLER",
+      "reaction": "Launch",
+      "damageApplied": 1,
+      "sourceStateBeforeHit": "",
+      "actualStepCalls": 360,
+      "elapsedEnd": 6.16669226,
+      "fullLifecycleAdvanced": true,
+      "completion": "six-actual-model-seconds",
+      "victory": false,
+      "paused": false
+    },
+    {
+      "npc": "NUI_STEAM_CONTROLER",
+      "reaction": "Knockdown",
+      "damageApplied": 1,
+      "sourceStateBeforeHit": "",
+      "actualStepCalls": 360,
+      "elapsedEnd": 6.16669226,
+      "fullLifecycleAdvanced": true,
+      "completion": "six-actual-model-seconds",
+      "victory": false,
+      "paused": false
+    },
+    {
+      "npc": "NUI_STEAM_CONTROLER",
+      "reaction": "Lethal",
+      "damageApplied": 1000,
+      "sourceStateBeforeHit": "",
+      "actualStepCalls": 79,
+      "elapsedEnd": 1.48333263,
+      "fullLifecycleAdvanced": true,
+      "completion": "actual-dead-hidden-or-faded",
+      "victory": false,
+      "paused": false
+    }
+  ]
+}

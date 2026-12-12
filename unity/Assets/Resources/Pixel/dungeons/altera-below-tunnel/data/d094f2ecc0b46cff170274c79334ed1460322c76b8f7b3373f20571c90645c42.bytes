@@ -1,0 +1,603 @@
+{
+  "id": "steam-controler",
+  "sourceNPC": "NUI_STEAM_CONTROLER",
+  "artVersion": "below-steam-controller-v21-r1",
+  "artMethod": "builtin-imagegen-complete-whole-prop",
+  "logicalScale": 1,
+  "standingHeight": 72,
+  "sourceGeometryIncludesNpcScale": true,
+  "sourceNpcScaleAlreadyBaked": 1,
+  "expectedModelVisualScale": 1,
+  "atlas": {
+    "image": "atlas.png",
+    "frameWidth": 512,
+    "frameHeight": 512,
+    "groundAnchor": [
+      256,
+      400
+    ]
+  },
+  "requiredTextureFilter": "Point",
+  "paintedPoseCount": 1,
+  "semanticDistinctWholePoseCount": null,
+  "sourcePoseSamplesCountedAsPainted": 0,
+  "sourceRulesSha256": "479a89b87a2e69732532ce978e3802d0047b434f2efd17785ebdc1c093233dcb",
+  "clips": [
+    {
+      "id": "idle",
+      "fps": 60,
+      "durationSeconds": 0.3333333333333333,
+      "loop": true,
+      "sourceAnimation": "Wait",
+      "sourceAnimSpeed": 1,
+      "sourceStateAliases": [
+        "STEAM_TRAP_WAIT",
+        "STEAM_TRAP_DAMAGE",
+        "STEAM_TRAP_DYING"
+      ],
+      "sourceStateExpiries": [
+        {
+          "id": "STEAM_TRAP_WAIT",
+          "seconds": 0.3333333333333333,
+          "loop": true
+        },
+        {
+          "id": "STEAM_TRAP_DAMAGE",
+          "seconds": 0.3333333333333333,
+          "loop": false
+        },
+        {
+          "id": "STEAM_TRAP_DYING",
+          "seconds": 1.6666666666666665,
+          "loop": false
+        }
+      ],
+      "frames": [
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            400
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            400
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            400
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            400
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            400
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            400
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            400
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            400
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            400
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            400
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            400
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            400
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            400
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            400
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            400
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            400
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            400
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            400
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            400
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            400
+          ],
+          "paintedPoseKey": "p0"
+        }
+      ]
+    },
+    {
+      "id": "death",
+      "fps": 60,
+      "durationSeconds": 0.3333333333333333,
+      "loop": true,
+      "sourceAnimation": "Wait",
+      "sourceAnimSpeed": 1,
+      "sourceStateAliases": [],
+      "sourceStateExpiries": [],
+      "frames": [
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            400
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            400
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            400
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            400
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            400
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            400
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            400
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            400
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            400
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            400
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            400
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            400
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            400
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            400
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            400
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            400
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            400
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            400
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            400
+          ],
+          "paintedPoseKey": "p0"
+        },
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "anchor": [
+            256,
+            400
+          ],
+          "paintedPoseKey": "p0"
+        }
+      ],
+      "renderOnlyAlias": true
+    }
+  ],
+  "animationLibraryApproved": false,
+  "animationLibraryComplete": false,
+  "independentImageReview": "PENDING-independent-reviewer",
+  "runtimeAdmitted": false,
+  "boundaries": [
+    "One common isotropic nearest scale for whole bank; no per-pose normalization, warp, alpha edits or limb assembly.",
+    "Full raw partition RGBA retained, including faint alpha fringe. Body bounds usealpha64 only for measurement.",
+    "Fort original WAIT floor and geometry-root fraction retained; never independently bottom-align parts.",
+    "Motion duration/speed and independent state expiry/loop preserved; render-only death alias is explicitly recorded.",
+    "One static whole pedestal drawing; repeated source Wait exposures are not new drawings."
+  ]
+}

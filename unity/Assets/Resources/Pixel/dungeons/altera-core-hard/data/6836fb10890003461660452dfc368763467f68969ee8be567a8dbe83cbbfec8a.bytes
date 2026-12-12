@@ -1,0 +1,1005 @@
+{
+  "schema": "core-hard-local-add-source-visual-v21",
+  "runtimeAdmitted": false,
+  "actualUnityVerified": false,
+  "nativeEquivalent": false,
+  "unit": 0.28,
+  "rows": [
+    {
+      "template": "TimeStop1",
+      "key": "Minor/TimeStop1",
+      "particleJson": "{\"id\":\"Minor/TimeStop1\",\"sourceFamily\":\"Minor\",\"texture\":\"textures/Arme_SpecialAttack1-2a9898bd60.png\",\"particleType\":\"PT_3D_PLANE\",\"billboardType\":\"BT_ALL\",\"lifetime\":[0.4,0.4],\"rate\":[20.0,40.0],\"capacity\":5,\"triggerTime\":0,\"triggerCount\":5,\"drawCount\":1,\"layer\":14,\"radius\":[0.0,0.0,0.0,0.0,0.0,0.0],\"gravity\":[0.0,0.0,0.0],\"gravityRanges\":[0.0,0.0,0.0,0.0,0.0,0.0],\"sourceBlend\":\"D3DBLEND_SRCALPHA\",\"destinationBlend\":\"D3DBLEND_DESTALPHA\",\"useLand\":false,\"curves\":[{\"property\":\"Color\",\"start\":0.0,\"end\":0.0,\"fade\":false,\"ranges\":[1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0]},{\"property\":\"Color\",\"start\":0.0,\"end\":0.2,\"fade\":true,\"ranges\":[1.0,1.0,1.0,1.0,1.0,1.0,0.3,0.3]},{\"property\":\"Color\",\"start\":0.2,\"end\":0.4,\"fade\":true,\"ranges\":[1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0]},{\"property\":\"Size\",\"start\":0.0,\"end\":0.0,\"fade\":false,\"ranges\":[0.0,0.0,0.0,0.0,1.0,1.0]},{\"property\":\"Size\",\"start\":0.0,\"end\":0.2,\"fade\":true,\"ranges\":[1000.0,1000.0,1000.0,1000.0,1.0,1.0]}],\"explicitDisplayDefaults\":{\"BillBoardType\":\"BT_ALL\",\"TriggerTime\":0,\"DrawCount\":1,\"UseLand\":false},\"defaultsNativeMeasured\":false}",
+      "particleJsonSha256": "d348428c70fe873241bf0ff6f0de69b9685854f5af70b2d9c1098f18a3c23b40",
+      "textureKey": "textures/Arme_SpecialAttack1-2a9898bd60.png",
+      "rgbaSha256": "d900a1c229b7647463e624cdc135cd314f2a283de9677001b30e4c2b3930e50d",
+      "sourceVectorA": [
+        100,
+        100
+      ],
+      "sourceVectorB": [
+        1,
+        -1
+      ]
+    },
+    {
+      "template": "Heal_Effect01",
+      "key": "Major/Heal_Effect01",
+      "particleJson": "{\"id\":\"Major/Heal_Effect01\",\"sourceFamily\":\"Major\",\"texture\":\"textures/Heal01-3b5728b455.png\",\"particleType\":\"PT_3D_PLANE\",\"billboardType\":\"BT_ALL\",\"lifetime\":[0.8,0.8],\"rate\":[60.0,60.0],\"capacity\":100,\"triggerTime\":0.6,\"triggerCount\":1,\"drawCount\":1,\"layer\":14,\"radius\":[-60.0,60.0,80.0,60.0,-60.0,60.0],\"gravity\":[0.0,0.0,0.0],\"gravityRanges\":[0,0,0,0,0,0],\"sourceBlend\":\"D3DBLEND_SRCALPHA\",\"destinationBlend\":\"D3DBLEND_DESTALPHA\",\"useLand\":true,\"curves\":[{\"property\":\"Color\",\"start\":0.0,\"end\":0.0,\"fade\":false,\"ranges\":[1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0]},{\"property\":\"Color\",\"start\":0.01,\"end\":0.15,\"fade\":true,\"ranges\":[0.4,0.4,0.7,0.7,1.0,1.0,0.3,0.3]},{\"property\":\"Color\",\"start\":0.4,\"end\":0.6,\"fade\":true,\"ranges\":[1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0]},{\"property\":\"Size\",\"start\":0.0,\"end\":0.0,\"fade\":false,\"ranges\":[64.0,64.0,64.0,64.0,1.0,1.0]},{\"property\":\"Size\",\"start\":0.01,\"end\":0.4,\"fade\":true,\"ranges\":[64.0,64.0,350.0,350.0,1.0,1.0]},{\"property\":\"Rotate\",\"start\":0.0,\"end\":0.0,\"fade\":false,\"ranges\":[0.0,0.0,0.0,0.0,0.0,0.0]},{\"property\":\"Rotate\",\"start\":0.0,\"end\":0.8,\"fade\":true,\"ranges\":[0.0,0.0,0.0,0.0,0.0,0.0]},{\"property\":\"Velocity\",\"start\":0.0,\"end\":0.0,\"fade\":false,\"ranges\":[0.0,0.0,0.0,0.0,0.0,0.0]}],\"explicitDisplayDefaults\":{\"TriggerCount\":1,\"DrawCount\":1,\"Gravity\":[0,0,0]},\"defaultsNativeMeasured\":false,\"sourceTraceParticleList\":\"\",\"sourceFinalParticleList\":\"\",\"sourceTemplateParsed\":true,\"runtimeAdmitted\":false}",
+      "particleJsonSha256": "665dab255fb2021034db6fe1899afaa4a983256fe3c4d1fc0cc2cf32a983b7ce",
+      "textureKey": "textures/Heal01-3b5728b455.png",
+      "rgbaSha256": "f83c64b5c8a2a87193cf31e11cee01212f9b425a8df3bbcc0580a44136316009",
+      "sourceVectorA": [
+        -1,
+        -1
+      ],
+      "sourceVectorB": [
+        -1,
+        -1
+      ]
+    },
+    {
+      "template": "LobbyLevelUp01",
+      "key": "Major/LobbyLevelUp01",
+      "particleJson": "{\"id\":\"Major/LobbyLevelUp01\",\"sourceFamily\":\"Major\",\"texture\":\"textures/Explosion_Sphere-a7b20861c3.png\",\"particleType\":\"PT_3D_PLANE\",\"billboardType\":\"BT_ALL\",\"lifetime\":[0.8,0.8],\"rate\":[30.0,30.0],\"capacity\":100,\"triggerTime\":0.8,\"triggerCount\":1,\"drawCount\":1,\"layer\":14,\"radius\":[-80.0,80.0,-10.0,10.0,-80.0,80.0],\"gravity\":[0.0,-50.0,0.0],\"gravityRanges\":[0.0,0.0,-50.0,-50.0,0.0,0.0],\"sourceBlend\":\"D3DBLEND_SRCALPHA\",\"destinationBlend\":\"D3DBLEND_DESTALPHA\",\"useLand\":true,\"curves\":[{\"property\":\"Color\",\"start\":0.0,\"end\":0.0,\"fade\":false,\"ranges\":[1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0]},{\"property\":\"Color\",\"start\":0.01,\"end\":0.15,\"fade\":true,\"ranges\":[1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0]},{\"property\":\"Color\",\"start\":0.65,\"end\":0.8,\"fade\":true,\"ranges\":[1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0]},{\"property\":\"Size\",\"start\":0.0,\"end\":0.0,\"fade\":false,\"ranges\":[170.0,170.0,170.0,170.0,1.0,1.0]},{\"property\":\"Size\",\"start\":0.25,\"end\":0.5,\"fade\":true,\"ranges\":[134.0,134.0,134.0,134.0,1.0,1.0]},{\"property\":\"Velocity\",\"start\":0.0,\"end\":0.0,\"fade\":false,\"ranges\":[0.0,0.0,200.0,300.0,0.0,0.0]}],\"explicitDisplayDefaults\":{\"TriggerCount\":1,\"DrawCount\":1},\"defaultsNativeMeasured\":false,\"sourceTraceParticleList\":\"\",\"sourceFinalParticleList\":\"\",\"sourceTemplateParsed\":true,\"runtimeAdmitted\":false}",
+      "particleJsonSha256": "2db8b7201cb83677c4ec8ad4c250bc9c5a9a270d499d9071a045a62127b7f8d1",
+      "textureKey": "textures/Explosion_Sphere-a7b20861c3.png",
+      "rgbaSha256": "93ceb07062d4b138592919bcbeb06ed485ebaf16ae0e298153cb2981e1e5f6a5",
+      "sourceVectorA": [
+        -1,
+        -1
+      ],
+      "sourceVectorB": [
+        -1,
+        -1
+      ]
+    }
+  ],
+  "sourceContract": {
+    "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-core-hard-closure-v21\\local-adds-r1\\callbacks.json",
+    "sha256": "1f2c28113d82f7c330066f1e686aee219b3af0528457f72d9b750971913a379e"
+  },
+  "templates": [
+    {
+      "fields": {
+        "particleType": "PT_3D_PLANE",
+        "Layer": 14.0,
+        "SourceBlendMode": "D3DBLEND_SRCALPHA",
+        "DestBlendMode": "D3DBLEND_DESTALPHA",
+        "NumParticles": 5.0,
+        "Gravity": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Emitradius": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Lifetime": 0.4,
+        "Emitrate": {
+          "random": [
+            20.0,
+            40.0
+          ]
+        },
+        "TriggerCount": 5.0
+      },
+      "events": [
+        {
+          "property": "Texture",
+          "start": 0.0,
+          "end": 0.0,
+          "fade": false,
+          "value": "Arme_SpecialAttack1.dds"
+        },
+        {
+          "property": "Color",
+          "start": 0.0,
+          "end": 0.0,
+          "fade": false,
+          "value": [
+            1.0,
+            1.0,
+            1.0,
+            0.0
+          ]
+        },
+        {
+          "property": "Color",
+          "start": 0.0,
+          "end": 0.2,
+          "fade": true,
+          "value": [
+            1.0,
+            1.0,
+            1.0,
+            0.3
+          ]
+        },
+        {
+          "property": "Color",
+          "start": 0.2,
+          "end": 0.4,
+          "fade": true,
+          "value": [
+            1.0,
+            1.0,
+            1.0,
+            0.0
+          ]
+        },
+        {
+          "property": "Size",
+          "start": 0.0,
+          "end": 0.0,
+          "fade": false,
+          "value": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "property": "Size",
+          "start": 0.0,
+          "end": 0.2,
+          "fade": true,
+          "value": [
+            1000.0,
+            1000.0,
+            1.0
+          ]
+        }
+      ],
+      "repeated": {},
+      "unsupported": [],
+      "name": "TimeStop1",
+      "source": {
+        "name": "GameMinorParticle.txt",
+        "sha256": "c94f61653d3aeb22f72252e2e5b596c55064f4963ff1a599197c5efcb7e83370",
+        "archive": "D:\\elsword-na-2016\\data\\data036.kom",
+        "ordinal": 145,
+        "rawPath": "raw/data/data036.kom/GameMinorParticle.txt",
+        "bytes": 288639,
+        "equivalentSources": [
+          {
+            "archive": "data/data036.kom",
+            "ordinal": 145
+          }
+        ],
+        "offset": 4381196,
+        "compressedSha256": "3d8fbfc6563bd2baf0cf570079ec5439c5d7685eab055e0cfda314e9372dea4d",
+        "verifiedTargetSha256": "c94f61653d3aeb22f72252e2e5b596c55064f4963ff1a599197c5efcb7e83370"
+      },
+      "sourceText": "eventsequence \"TimeStop1\" \n\t{\n\t\tparticleType\t\t= PT_3D_PLANE\n\t\tLayer\t\t\t\t= 14\n\t\tsourceblendmode\t\t= D3DBLEND_SRCALPHA\n\t\tdestblendmode\t\t= D3DBLEND_DESTALPHA\n\t\tnumparticles\t\t= 5\n\t\tgravity\t\t\t\t= XYZ(0,0,0)\n\t\temitradius\t\t\t= XYZ(0,0,0)\n\t\tlifetime\t\t\t= 0.4\n\t\temitrate\t\t\t= random(20,40)\n\t\tTriggerCount\t\t= 5\n\t\t\n\t\tinitial\t\t\t\t\t\ttexture\t\t= \"Arme_SpecialAttack1.dds\"\n\t\tinitial\t\t\t\t\t\tcolor\t\t= rgba(1,1,1,0)\n\t\tfade so from 0 to 0.2\t\tcolor\t\t= rgba(1,1,1,0.3)\n\t\tfade so from 0.2 to 0.4\t\tcolor\t\t= rgba(1,1,1,0)\n\t\tinitial\t\t\t\t\t\tsize\t\t= XYZ(0,0,1)\n\t\tfade so from 0 to 0.2\t\tsize\t\t= XYZ(1000,1000,1)\n\t}",
+      "declarationSha256": "cd846f2911cd57df8c627cdae25650951befe856b2ddc9b26385f6ea67c76e04",
+      "normalizedParticle": {
+        "id": "TimeStop1",
+        "sourceFamily": "Minor",
+        "texture": "textures/Arme_SpecialAttack1-2a9898bd60.png",
+        "particleType": "PT_3D_PLANE",
+        "billboardType": "BT_ALL",
+        "lifetime": [
+          0.4,
+          0.4
+        ],
+        "rate": [
+          20.0,
+          40.0
+        ],
+        "capacity": 5,
+        "triggerTime": 0,
+        "triggerCount": 5,
+        "drawCount": 1,
+        "layer": 14,
+        "radius": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "gravity": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "gravityRanges": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "sourceBlend": "D3DBLEND_SRCALPHA",
+        "destinationBlend": "D3DBLEND_DESTALPHA",
+        "useLand": false,
+        "curves": [
+          {
+            "property": "Color",
+            "start": 0.0,
+            "end": 0.0,
+            "fade": false,
+            "ranges": [
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "property": "Color",
+            "start": 0.0,
+            "end": 0.2,
+            "fade": true,
+            "ranges": [
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              0.3,
+              0.3
+            ]
+          },
+          {
+            "property": "Color",
+            "start": 0.2,
+            "end": 0.4,
+            "fade": true,
+            "ranges": [
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "property": "Size",
+            "start": 0.0,
+            "end": 0.0,
+            "fade": false,
+            "ranges": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ]
+          },
+          {
+            "property": "Size",
+            "start": 0.0,
+            "end": 0.2,
+            "fade": true,
+            "ranges": [
+              1000.0,
+              1000.0,
+              1000.0,
+              1000.0,
+              1.0,
+              1.0
+            ]
+          }
+        ],
+        "explicitDisplayDefaults": {
+          "BillBoardType": "BT_ALL",
+          "TriggerTime": 0,
+          "DrawCount": 1,
+          "UseLand": false
+        },
+        "defaultsNativeMeasured": false
+      }
+    },
+    {
+      "fields": {
+        "particleType": "PT_3D_PLANE",
+        "Emitrate": 60.0,
+        "Lifetime": 0.8,
+        "NumParticles": 100.0,
+        "TriggerTime": 0.6,
+        "Layer": 14.0,
+        "Emitradius": [
+          {
+            "random": [
+              -60.0,
+              60.0
+            ]
+          },
+          {
+            "random": [
+              80.0,
+              60.0
+            ]
+          },
+          {
+            "random": [
+              -60.0,
+              60.0
+            ]
+          }
+        ],
+        "BillBoardType": "BT_ALL",
+        "SourceBlendMode": "D3DBLEND_SRCALPHA",
+        "DestBlendMode": "D3DBLEND_DESTALPHA",
+        "UseLand": true
+      },
+      "events": [
+        {
+          "property": "Texture",
+          "start": 0.0,
+          "end": 0.0,
+          "fade": false,
+          "value": "Heal01.dds"
+        },
+        {
+          "property": "Color",
+          "start": 0.0,
+          "end": 0.0,
+          "fade": false,
+          "value": [
+            1.0,
+            1.0,
+            1.0,
+            0.0
+          ]
+        },
+        {
+          "property": "Color",
+          "start": 0.01,
+          "end": 0.15,
+          "fade": true,
+          "value": [
+            0.4,
+            0.7,
+            1.0,
+            0.3
+          ]
+        },
+        {
+          "property": "Color",
+          "start": 0.4,
+          "end": 0.6,
+          "fade": true,
+          "value": [
+            1.0,
+            1.0,
+            1.0,
+            0.0
+          ]
+        },
+        {
+          "property": "Size",
+          "start": 0.0,
+          "end": 0.0,
+          "fade": false,
+          "value": [
+            64.0,
+            64.0,
+            1.0
+          ]
+        },
+        {
+          "property": "Size",
+          "start": 0.01,
+          "end": 0.4,
+          "fade": true,
+          "value": [
+            64.0,
+            350.0,
+            1.0
+          ]
+        },
+        {
+          "property": "Rotate",
+          "start": 0.0,
+          "end": 0.0,
+          "fade": false,
+          "value": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "property": "Rotate",
+          "start": 0.0,
+          "end": 0.8,
+          "fade": true,
+          "value": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "property": "Velocity",
+          "start": 0.0,
+          "end": 0.0,
+          "fade": false,
+          "value": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "repeated": {},
+      "unsupported": [],
+      "name": "Heal_Effect01",
+      "source": {
+        "name": "GameMajorParticle.txt",
+        "sha256": "b816a3314febc612c484f6f7585f19b8764b2b3a855039598a88281414fd3bbb",
+        "archive": "D:\\elsword-na-2016\\data\\data036.kom",
+        "ordinal": 91,
+        "rawPath": "raw/data/data036.kom/GameMajorParticle.txt",
+        "bytes": 316223,
+        "equivalentSources": [
+          {
+            "archive": "data/data036.kom",
+            "ordinal": 91
+          }
+        ],
+        "offset": 3032381,
+        "compressedSha256": "99da8326791d72effc6c429c8871825f7b14000a11445dd16dd882eb218f073c",
+        "verifiedTargetSha256": "b816a3314febc612c484f6f7585f19b8764b2b3a855039598a88281414fd3bbb"
+      },
+      "sourceFamily": "Major",
+      "sourceText": "eventsequence \"Heal_Effect01\"\n\t{\n\t\tparticleType\t\t= PT_3D_PLANE\n\t\tEmitrate\t\t\t= 60\n\t\tLifetime\t\t\t= 0.800\n\t\tNumParticles\t\t= 100\n\t\tTriggerTime\t\t\t= 0.600\n\t\tLayer\t\t\t\t= 14\n\t\tEmitradius\t\t\t= XYZ(random(-60, 60), random(80, 60), random(-60, 60))\n\t\tBillBoardType\t\t= BT_ALL\n\t\tSourceBlendMode\t= D3DBLEND_SRCALPHA\n\t\tDestBlendMode\t= D3DBLEND_DESTALPHA\n\t\tUseLand\t\t\t\t= TRUE\n\n\t\tInitial\t\t\t\t\t\tTexture = \"Heal01.dds\"\n\t\tInitial\t\t\t\t\t\tColor = RGBA(1, 1, 1, 0)\n\t\tFade so From 0.010 to 0.150\tColor = RGBA(0.400, 0.700, 1, 0.300)\n\t\tFade so From 0.400 to 0.600\tColor = RGBA(1, 1, 1, 0)\n\t\tInitial\t\t\t\t\t\tSize = XYZ(64, 64, 1)\n\t\tFade so From 0.010 to 0.400\tSize = XYZ(64, 350, 1)\n\t\tInitial\t\t\t\t\t\tRotate = XYZ(0, 0, 0)\n\t\tFade so From 0.000 to 0.800\tRotate = XYZ(0, 0, 0)\n\t\tInitial\t\t\t\t\t\tVelocity = XYZ(0, 0, 0)\n\t}",
+      "declarationSha256": "b0f61251549d69f0ff73787d5e13593a5b8c0b1cdc6903b18be861de51b65242",
+      "textures": {
+        "Heal01.dds": {
+          "file": "textures/Heal01-3b5728b455.png",
+          "source": {
+            "name": "Heal01.dds",
+            "sha256": "3b5728b455c51674a2e0d96859f255ffee48cc13a121c33151f2380b2a24b6cd",
+            "archive": "D:\\elsword-na-2016\\data\\data048.kom",
+            "ordinal": 272,
+            "rawPath": "raw/data/data048.kom/Heal01.dds",
+            "bytes": 4224,
+            "equivalentSources": [
+              {
+                "archive": "data/data048.kom",
+                "ordinal": 272
+              }
+            ],
+            "offset": 4685575,
+            "compressedSha256": "d3907537fe4e32c9e5b12c610bc7baac25aa80f224524627385f0da1c8cc076b",
+            "verifiedTargetSha256": "3b5728b455c51674a2e0d96859f255ffee48cc13a121c33151f2380b2a24b6cd"
+          },
+          "sha256": "6c60cd88d73a7c2b4e3ae5ce335b53f47781b080cd790fac64e1eecb09b05ab4",
+          "dimensions": [
+            64,
+            64
+          ],
+          "decodedRgbaSha256": "f83c64b5c8a2a87193cf31e11cee01212f9b425a8df3bbcc0580a44136316009",
+          "decodedPixelsPreserved": true
+        }
+      },
+      "normalizedParticle": {
+        "id": "Heal_Effect01",
+        "sourceFamily": "Major",
+        "texture": "textures/Heal01-3b5728b455.png",
+        "particleType": "PT_3D_PLANE",
+        "billboardType": "BT_ALL",
+        "lifetime": [
+          0.8,
+          0.8
+        ],
+        "rate": [
+          60.0,
+          60.0
+        ],
+        "capacity": 100,
+        "triggerTime": 0.6,
+        "triggerCount": 1,
+        "drawCount": 1,
+        "layer": 14,
+        "radius": [
+          -60.0,
+          60.0,
+          80.0,
+          60.0,
+          -60.0,
+          60.0
+        ],
+        "gravity": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "gravityRanges": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "sourceBlend": "D3DBLEND_SRCALPHA",
+        "destinationBlend": "D3DBLEND_DESTALPHA",
+        "useLand": true,
+        "curves": [
+          {
+            "property": "Color",
+            "start": 0.0,
+            "end": 0.0,
+            "fade": false,
+            "ranges": [
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "property": "Color",
+            "start": 0.01,
+            "end": 0.15,
+            "fade": true,
+            "ranges": [
+              0.4,
+              0.4,
+              0.7,
+              0.7,
+              1.0,
+              1.0,
+              0.3,
+              0.3
+            ]
+          },
+          {
+            "property": "Color",
+            "start": 0.4,
+            "end": 0.6,
+            "fade": true,
+            "ranges": [
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "property": "Size",
+            "start": 0.0,
+            "end": 0.0,
+            "fade": false,
+            "ranges": [
+              64.0,
+              64.0,
+              64.0,
+              64.0,
+              1.0,
+              1.0
+            ]
+          },
+          {
+            "property": "Size",
+            "start": 0.01,
+            "end": 0.4,
+            "fade": true,
+            "ranges": [
+              64.0,
+              64.0,
+              350.0,
+              350.0,
+              1.0,
+              1.0
+            ]
+          },
+          {
+            "property": "Rotate",
+            "start": 0.0,
+            "end": 0.0,
+            "fade": false,
+            "ranges": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "property": "Rotate",
+            "start": 0.0,
+            "end": 0.8,
+            "fade": true,
+            "ranges": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "property": "Velocity",
+            "start": 0.0,
+            "end": 0.0,
+            "fade": false,
+            "ranges": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        ],
+        "explicitDisplayDefaults": {
+          "TriggerCount": 1,
+          "DrawCount": 1,
+          "Gravity": [
+            0,
+            0,
+            0
+          ]
+        },
+        "defaultsNativeMeasured": false,
+        "sourceTraceParticleList": "",
+        "sourceFinalParticleList": "",
+        "sourceTemplateParsed": true,
+        "runtimeAdmitted": false
+      },
+      "reusedExactAirshipTemplateDocument": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-state-visual-v19\\templates.json",
+        "sha256": "6c18bd0f8cbfcbe9ad82d88354315f46831495a396ca718302324158994fa828"
+      }
+    },
+    {
+      "fields": {
+        "particleType": "PT_3D_PLANE",
+        "Emitrate": 30.0,
+        "Lifetime": 0.8,
+        "NumParticles": 100.0,
+        "TriggerTime": 0.8,
+        "Layer": 14.0,
+        "Emitradius": [
+          {
+            "random": [
+              -80.0,
+              80.0
+            ]
+          },
+          {
+            "random": [
+              -10.0,
+              10.0
+            ]
+          },
+          {
+            "random": [
+              -80.0,
+              80.0
+            ]
+          }
+        ],
+        "Gravity": [
+          0.0,
+          -50.0,
+          0.0
+        ],
+        "BillBoardType": "BT_ALL",
+        "SourceBlendMode": "D3DBLEND_SRCALPHA",
+        "DestBlendMode": "D3DBLEND_DESTALPHA",
+        "UseLand": true
+      },
+      "events": [
+        {
+          "property": "Texture",
+          "start": 0.0,
+          "end": 0.0,
+          "fade": false,
+          "value": "Explosion_Sphere.dds"
+        },
+        {
+          "property": "Color",
+          "start": 0.0,
+          "end": 0.0,
+          "fade": false,
+          "value": [
+            1.0,
+            1.0,
+            1.0,
+            0.0
+          ]
+        },
+        {
+          "property": "Color",
+          "start": 0.01,
+          "end": 0.15,
+          "fade": true,
+          "value": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "property": "Color",
+          "start": 0.65,
+          "end": 0.8,
+          "fade": true,
+          "value": [
+            1.0,
+            1.0,
+            1.0,
+            0.0
+          ]
+        },
+        {
+          "property": "Size",
+          "start": 0.0,
+          "end": 0.0,
+          "fade": false,
+          "value": [
+            170.0,
+            170.0,
+            1.0
+          ]
+        },
+        {
+          "property": "Size",
+          "start": 0.25,
+          "end": 0.5,
+          "fade": true,
+          "value": [
+            134.0,
+            134.0,
+            1.0
+          ]
+        },
+        {
+          "property": "Velocity",
+          "start": 0.0,
+          "end": 0.0,
+          "fade": false,
+          "value": [
+            0.0,
+            {
+              "random": [
+                200.0,
+                300.0
+              ]
+            },
+            0.0
+          ]
+        }
+      ],
+      "repeated": {},
+      "unsupported": [],
+      "name": "LobbyLevelUp01",
+      "source": {
+        "name": "GameMajorParticle.txt",
+        "sha256": "b816a3314febc612c484f6f7585f19b8764b2b3a855039598a88281414fd3bbb",
+        "archive": "D:\\elsword-na-2016\\data\\data036.kom",
+        "ordinal": 91,
+        "rawPath": "raw/data/data036.kom/GameMajorParticle.txt",
+        "bytes": 316223,
+        "equivalentSources": [
+          {
+            "archive": "data/data036.kom",
+            "ordinal": 91
+          }
+        ],
+        "offset": 3032381,
+        "compressedSha256": "99da8326791d72effc6c429c8871825f7b14000a11445dd16dd882eb218f073c",
+        "verifiedTargetSha256": "b816a3314febc612c484f6f7585f19b8764b2b3a855039598a88281414fd3bbb"
+      },
+      "sourceFamily": "Major",
+      "sourceText": "eventsequence \"LobbyLevelUp01\"\n\t{\n\t\tparticleType\t\t= PT_3D_PLANE\n\t\tEmitrate\t\t\t= 30\n\t\tLifetime\t\t\t= 0.800\n\t\tNumParticles\t\t= 100\n\t\tTriggerTime\t\t\t= 0.800\n\t\tLayer\t\t\t\t= 14\n\t\tEmitradius\t\t\t= XYZ(random(-80, 80), random(-10, 10), random(-80, 80))\n\t\tGravity\t\t\t\t= XYZ(0, -50, 0)\n\t\tBillBoardType\t\t= BT_ALL\n\t\tSourceBlendMode\t= D3DBLEND_SRCALPHA\n\t\tDestBlendMode\t= D3DBLEND_DESTALPHA\n\t\tUseLand\t\t\t\t= TRUE\n\n\t\tInitial\t\t\t\t\t\tTexture = \"Explosion_Sphere.dds\"\n\t\tInitial\t\t\t\t\t\tColor = RGBA(1, 1, 1, 0)\n\t\tFade so From 0.010 to 0.150\tColor = RGBA(1, 1, 1, 1)\n\t\tFade so From 0.650 to 0.800\tColor = RGBA(1, 1, 1, 0)\n\t\tInitial\t\t\t\t\t\tSize = XYZ(170, 170, 1)\n\t\tFade so From 0.250 to 0.500\tSize = XYZ(134, 134, 1)\n\t\tInitial\t\t\t\t\t\tVelocity = XYZ(0, random(200, 300), 0)\n\t}",
+      "declarationSha256": "b1d6dba51565a813221d24528eb4b11ff5a20fc36e415ca5a38387c23444d84c",
+      "textures": {
+        "Explosion_Sphere.dds": {
+          "file": "textures/Explosion_Sphere-a7b20861c3.png",
+          "source": {
+            "name": "Explosion_Sphere.dds",
+            "sha256": "a7b20861c31c6abdafbcf4c9f392ba2d9bd84ad8660efe29596e9bc6dba17366",
+            "archive": "D:\\elsword-na-2016\\data\\data048.kom",
+            "ordinal": 154,
+            "rawPath": "raw/data/data048.kom/Explosion_Sphere.dds",
+            "bytes": 65664,
+            "equivalentSources": [
+              {
+                "archive": "data/data048.kom",
+                "ordinal": 154
+              }
+            ],
+            "offset": 2172289,
+            "compressedSha256": "81d4ad53fd90812984b7107df33568720842cfd46a51c445eeb91d2cad06a518",
+            "verifiedTargetSha256": "a7b20861c31c6abdafbcf4c9f392ba2d9bd84ad8660efe29596e9bc6dba17366"
+          },
+          "sha256": "d153cf217fa6d77a3370bc80547d86051f208b0c889ea66f2c1ffa5515b08cd6",
+          "dimensions": [
+            256,
+            256
+          ],
+          "decodedRgbaSha256": "93ceb07062d4b138592919bcbeb06ed485ebaf16ae0e298153cb2981e1e5f6a5",
+          "decodedPixelsPreserved": true
+        }
+      },
+      "normalizedParticle": {
+        "id": "LobbyLevelUp01",
+        "sourceFamily": "Major",
+        "texture": "textures/Explosion_Sphere-a7b20861c3.png",
+        "particleType": "PT_3D_PLANE",
+        "billboardType": "BT_ALL",
+        "lifetime": [
+          0.8,
+          0.8
+        ],
+        "rate": [
+          30.0,
+          30.0
+        ],
+        "capacity": 100,
+        "triggerTime": 0.8,
+        "triggerCount": 1,
+        "drawCount": 1,
+        "layer": 14,
+        "radius": [
+          -80.0,
+          80.0,
+          -10.0,
+          10.0,
+          -80.0,
+          80.0
+        ],
+        "gravity": [
+          0.0,
+          -50.0,
+          0.0
+        ],
+        "gravityRanges": [
+          0.0,
+          0.0,
+          -50.0,
+          -50.0,
+          0.0,
+          0.0
+        ],
+        "sourceBlend": "D3DBLEND_SRCALPHA",
+        "destinationBlend": "D3DBLEND_DESTALPHA",
+        "useLand": true,
+        "curves": [
+          {
+            "property": "Color",
+            "start": 0.0,
+            "end": 0.0,
+            "fade": false,
+            "ranges": [
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "property": "Color",
+            "start": 0.01,
+            "end": 0.15,
+            "fade": true,
+            "ranges": [
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          {
+            "property": "Color",
+            "start": 0.65,
+            "end": 0.8,
+            "fade": true,
+            "ranges": [
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "property": "Size",
+            "start": 0.0,
+            "end": 0.0,
+            "fade": false,
+            "ranges": [
+              170.0,
+              170.0,
+              170.0,
+              170.0,
+              1.0,
+              1.0
+            ]
+          },
+          {
+            "property": "Size",
+            "start": 0.25,
+            "end": 0.5,
+            "fade": true,
+            "ranges": [
+              134.0,
+              134.0,
+              134.0,
+              134.0,
+              1.0,
+              1.0
+            ]
+          },
+          {
+            "property": "Velocity",
+            "start": 0.0,
+            "end": 0.0,
+            "fade": false,
+            "ranges": [
+              0.0,
+              0.0,
+              200.0,
+              300.0,
+              0.0,
+              0.0
+            ]
+          }
+        ],
+        "explicitDisplayDefaults": {
+          "TriggerCount": 1,
+          "DrawCount": 1
+        },
+        "defaultsNativeMeasured": false,
+        "sourceTraceParticleList": "",
+        "sourceFinalParticleList": "",
+        "sourceTemplateParsed": true,
+        "runtimeAdmitted": false
+      },
+      "reusedExactAirshipTemplateDocument": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-state-visual-v19\\templates.json",
+        "sha256": "6c18bd0f8cbfcbe9ad82d88354315f46831495a396ca718302324158994fa828"
+      }
+    }
+  ],
+  "vectorAdapter": "retain-original-call-vector-pairs-source-template-curves-only-unmeasured-native-v21",
+  "sourceVectorBoundary": "Positive(100,100)/(1,-1)anddefault(-1,-1)callvectorsremainexactmetadata. No native meaning claimed; this authored2Dconsumer displays originaltemplate curves atunit.28 with no additionalcallvectorresize,flip orlife change. Root independent review required.",
+  "particleBirthAdapter": "ExistingAirship/Lake untriggered count atsource rate; TriggerTime>0 per-count groups. Original rate/life/count/capacity/curves retained.",
+  "landAdapter": "UseLand sourceMajor templates clamp to actual surface below capturedtarget position; MinorTimeStop1 has noUseLand and doesnot acquirecollision.",
+  "newPaintedPixels": 0,
+  "independentReview": false
+}

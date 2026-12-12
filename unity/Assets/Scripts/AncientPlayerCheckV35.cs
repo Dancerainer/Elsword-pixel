@@ -40,10 +40,7 @@ namespace ElswordPixel {
         readonly Report report=new Report();
         DemoScene scene;GameModel game;Enemy boss;string output;
         double started;bool done,originalBackground,traceSet,originalTrace;
-#if UNITY_EDITOR
         [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)]
-#endif
-        
         static void Attach() {
             var a=Environment.GetCommandLineArgs();int f=Array.IndexOf(a,Flag);if(f<0)return;
             try {

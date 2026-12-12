@@ -75,7 +75,7 @@ namespace ElswordPixel {
                 return;
             }
             if (!hamelAirTrack) {
-                hamelAirTrack = Panel("Oxygen Track", new Rect(88, 377, 138, 13), C(0x163745,.94f));
+                hamelAirTrack = Panel("Oxygen Track", new Rect(411, 115, 138, 13), C(0x163745,.94f));
                 hamelAirFill = Panel("Oxygen Fill", new Rect(0, 0, 138, 13), C(0x3389ac), hamelAirTrack.transform);
                 hamelAirLabel = Label("Oxygen", "OXYGEN", new Rect(4, 0, 128, 13), 10, Color.white,
                     TextAnchor.MiddleLeft, hamelAirTrack.transform);

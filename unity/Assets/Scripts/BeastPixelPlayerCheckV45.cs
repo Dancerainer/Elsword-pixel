@@ -10,10 +10,7 @@ namespace ElswordPixel {
   [Serializable] class Row {public string kind,source,room,alias,motion,page;public int pose,spawn;public float hp,height;public PixelProof pixels;}
   [Serializable] class Report {public bool passed;public string error,last;public List<Row> shots=new List<Row>();}
   Report report=new Report();string output,mode;DemoScene scene;GameModel game;Enemy actor;SpriteRenderer view;Camera camera;
-#if UNITY_EDITOR
-  [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)]
-#endif
-  static void Init(){
+  [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)] static void Init(){
    var a=Environment.GetCommandLineArgs();int i=Array.IndexOf(a,"--beast-pixel-v45");if(i<0)return;
    try{int j=Array.IndexOf(a,"--beast-output-v45");Need(i+1<a.Length&&j>=0&&j+1<a.Length,"Beast arguments");
     string dir=Path.GetFullPath(a[j+1]);Need(dir.StartsWith(Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.UserProfile),".codex","runtime-drafts")+Path.DirectorySeparatorChar,StringComparison.OrdinalIgnoreCase)&&!Directory.Exists(dir),"Fresh evidence directory");

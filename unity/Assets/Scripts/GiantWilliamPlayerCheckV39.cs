@@ -28,10 +28,7 @@ namespace ElswordPixel {
             new Target("c","pporu-william-c","elder","wally-castle-outskirts","outskirts-3",2,0)};
         Result report=new Result();string output,mode;double started;bool done,oldBackground;Target target;
         DemoScene scene;GameModel game;Enemy actor;SpriteRenderer rendererView;Ref proof;
-#if UNITY_EDITOR
         [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)]
-#endif
-        
         static void Attach(){
             var args=Environment.GetCommandLineArgs();int f=Array.IndexOf(args,Flag);if(f<0)return;
             try{int o=Array.IndexOf(args,Output);Need(f+1<args.Length&&o>=0&&o+1<args.Length&&SystemInfo.graphicsDeviceType==GraphicsDeviceType.Direct3D11,"Explicit D3D11 mode/output");

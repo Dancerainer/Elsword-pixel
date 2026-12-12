@@ -26,10 +26,13 @@ namespace ElswordPixel {
         Effect SpawnNumberAt(float x,float y,int facing,int amount,CombatNumberKind kind,float depth=0) {
             // Separate simultaneous hits on the same target without jittering their values every frame.
             int lane=0;
+            bool damage=kind==CombatNumberKind.Damage||kind==CombatNumberKind.Critical;
             for(int i=effects.Count-1;i>=0;i--){
                 var other=effects[i];
-                if(other.type=="number"&&other.age<.28f&&Math.Abs(other.x-x)<18&&Math.Abs(other.y-y)<24){
-                    lane=(other.numberLane+1)%4;break;
+                if(other.type!="number"||other.facing!=facing)continue;
+                bool otherDamage=other.numberKind==CombatNumberKind.Damage||other.numberKind==CombatNumberKind.Critical;
+                if(damage==otherDamage&&other.age<(damage?.73f:.28f)&&Math.Abs(other.x-x)<18&&Math.Abs(other.y-y)<24){
+                    lane=(other.numberLane+1)%(damage?6:4);break;
                 }
             }
             var fx=new Effect{type="number",x=x,y=y,facing=facing,amount=amount,numberKind=kind,
@@ -60,6 +63,22 @@ namespace ElswordPixel {
 
         void SpawnResourceDamage(Fighter target,float amount,bool critical=false) {
             if(!(amount>0))return;
+            if(bmApplyingDashCut&&target is Enemy victim){
+                var kind=critical?CombatNumberKind.Critical:CombatNumberKind.Damage;
+                float x=victim.x,y=victim.y+55;
+                Effect number=null;
+                foreach(var current in bmDashNumbers){
+                    if(current.numberKind==kind&&Math.Abs(current.x-x)<=18&&Math.Abs(current.y-y)<=16){number=current;break;}
+                }
+                if(number==null){
+                    number=SpawnNumberAt(x,y,1,0,kind,victim.nativeDepth);
+                    bmDashNumbers.Add(number);
+                }
+                number.fractionalAmountR901+=amount;
+                number.amount=(int)number.fractionalAmountR901;
+                number.hasFractionalAmountR901=number.amount!=number.fractionalAmountR901;
+                return;
+            }
             if(amount==Math.Floor(amount)){SpawnDamageNumber(target,(int)amount,critical);return;}
             var foe=target as Enemy;
             var fx=SpawnNumberAt(target.x,target.y+55,foe==null?-1:1,0,critical?CombatNumberKind.Critical:CombatNumberKind.Damage,foe!=null?foe.nativeDepth:0);

@@ -1,1 +1,1043 @@
-{"schema":"monster-pixel-v53-explicit-empty-state-idle","bindings":[{"npc":"NUI_THIEF_THIN_TOTO","kind":"toto","route":"swamp","alias":"idle","motion":"Wait","displayDuration":1.4,"sourceDuration":1.3333333333333333,"loop":true,"hold":false},{"npc":"NUI_THIEF_THIN","kind":"thief-thin","route":"banthus-cave","alias":"idle","motion":"Wait","displayDuration":1,"sourceDuration":1.0,"loop":true,"hold":false},{"npc":"NUI_BENDERS_NASOD","kind":"benders-nasod","route":"underground-waterway","alias":"idle","motion":"Wait","displayDuration":1.6666666666666667,"sourceDuration":1.6666666666666667,"loop":true,"hold":false},{"npc":"NUI_SOLDIER_THIN","kind":"soldier-thin","route":"wally-castle-center","alias":"idle","motion":"Wait","displayDuration":1,"sourceDuration":1.0,"loop":true,"hold":false}]}
+{
+  "schema": "monster-pixel-v53-explicit-empty-state-idle",
+  "bindings": [
+    {
+      "npc": "NUI_THIEF_THIN_TOTO",
+      "kind": "toto",
+      "route": "swamp",
+      "alias": "idle",
+      "motion": "Wait",
+      "displayDuration": 1.4,
+      "sourceDuration": 1.3333333333333333,
+      "loop": true,
+      "hold": false
+    },
+    {
+      "npc": "NUI_THIEF_THIN",
+      "kind": "thief-thin",
+      "route": "banthus-cave",
+      "alias": "idle",
+      "motion": "Wait",
+      "displayDuration": 1,
+      "sourceDuration": 1.0,
+      "loop": true,
+      "hold": false
+    },
+    {
+      "npc": "NUI_BENDERS_NASOD",
+      "kind": "benders-nasod",
+      "route": "underground-waterway",
+      "alias": "idle",
+      "motion": "Wait",
+      "displayDuration": 1.6666666666666667,
+      "sourceDuration": 1.6666666666666667,
+      "loop": true,
+      "hold": false
+    },
+    {
+      "npc": "NUI_SOLDIER_THIN",
+      "kind": "soldier-thin",
+      "route": "wally-castle-center",
+      "alias": "idle",
+      "motion": "Wait",
+      "displayDuration": 1,
+      "sourceDuration": 1.0,
+      "loop": true,
+      "hold": false
+    }
+  ],
+  "classification": "Explicit visual migration adapter; not a claim that the old owner already sampled original Wait or used this clock.",
+  "requiredRuntimeGates": [
+    "Exact sourceNPC and kind",
+    "Exact observed route",
+    "npcState empty",
+    "combat state Normal",
+    "Selected alias idle",
+    "Actor clip idle",
+    "Selected duration and loop match binding",
+    "Finite nonnegative final display clock"
+  ],
+  "clockPolicy": {
+    "input": "Final selected display clock already received by the display owner; never substitute npcTime.",
+    "formula": "sourceClock = finalDisplayClock * sourceDuration / displayDuration; apply the actual selected clip loop policy when sampling Wait.",
+    "equivalentLoopedFormula": "repeat(finalDisplayClock, displayDuration) * sourceDuration / displayDuration",
+    "hold": false,
+    "sourceStatePriority": "Nonempty source states bypass this adapter and retain their exact original animation, including idle aliases that mean JumpLanding.",
+    "prohibited": "Do not add ordinary idle->Wait entries to shared observed aliases; that could preempt source-state selection."
+  },
+  "inputs": {
+    "catalog": {
+      "path": "ProjectInputs/unity\\Assets\\Resources\\Pixel\\runtime-catalog.json",
+      "sha256": "05a8b62aaa462f4e57de18c6bbeee89a62190dab7caf79e6d2f62203877b97b3"
+    },
+    "delta": {
+      "path": "ProjectInputs/unity\\Assets\\Resources\\Pixel\\feedback-v29\\completed-started7\\catalog-delta.json",
+      "sha256": "5a29824d85b8dff23d629af511596f1d89ca41da3f747ac84e11806e9f0eef0c"
+    },
+    "observations": {
+      "path": "ProjectInputs/unity\\Reports\\monster-pixel-v53\\routes-r1-93\\observed-selectors.json",
+      "sha256": "f0e6d8226f656647fedbb03e1d07b4c9ea826fcc5cdd18039e949069e926efce"
+    },
+    "deltaBaseCatalogShaMatches": true,
+    "deltaBaseCatalogBytesMatches": true
+  },
+  "oldOwnerCode": [
+    {
+      "file": {
+        "path": "ProjectInputs/unity\\Assets\\Scripts\\BendersFamilyRigV36.cs",
+        "sha256": "c513622b9de6567c13226ca005acc88ddd2a7a6b142a60c5a32adccbb7186da1"
+      },
+      "firstLine": 120,
+      "lastLine": 142,
+      "exactText": "        internal bool Frame(Enemy e,string alias,float selectedClock,float duration,bool loop,out FairyAuthoredPartsV33.Frame frame){\n            frame=default;\n            if(e.sourceNPC!=npc||e.kind!=kind||e.visualScale!=1||(e.facing!=1&&e.facing!=-1)||\n                string.IsNullOrEmpty(alias)||float.IsNaN(selectedClock)||float.IsInfinity(selectedClock)||selectedClock<0)return false;\n            string motion;float clock;\n            if(OriginalReactionV45.TryPhysicalOrCommittedV45(e,out var originalHurt,out float seconds) && lib.Find(originalHurt.rendered) is FairyPoseTrackV33 hitTrack){\n                motion=hitTrack.alias;\n                clock=Mathf.Min(seconds,hitTrack.duration);\n            }else if(displays.TryGetValue(alias,out var binding)){\n                motion=binding.motion;var t=lib.Find(motion);\n                float span=binding.span>0?binding.span:t.duration;\n                if(Math.Abs(duration-span)>.00002f)return false;\n                // This is the final selected source-motion clock. Nasod A's\n                // 1.4 speed is already incorporated by the product selector.\n                clock=binding.hold?0:(loop?Mathf.Repeat(selectedClock,span):Mathf.Min(selectedClock,span))*t.duration/span;\n            }else if(!string.IsNullOrEmpty(e.npcState)&&source.TryGetValue(e.npcState,out var exact)){\n                motion=exact.motion;\n                if(e.npcTime<0||float.IsNaN(e.npcTime)||float.IsInfinity(e.npcTime))return false;\n                clock=Mathf.Min(e.npcTime*exact.speed,lib.Find(motion).duration);\n            }else return false;\n            frame=new FairyAuthoredPartsV33.Frame{alias=motion,sourceClock=clock,facing=e.facing,visible=e.active&&!e.dormant};\n            return true;\n        }"
+    },
+    {
+      "file": {
+        "path": "ProjectInputs/unity\\Assets\\Scripts\\DemoSceneBendersFamilyV36.cs",
+        "sha256": "92d763a05441f03500f2c84b2f182c10d0168c37bf1434dd54c24d8d3b61aca1"
+      },
+      "firstLine": 54,
+      "lastLine": 75,
+      "exactText": "            if(!BendersFamilyPinsV36.Eligible(e.sourceNPC,e.kind,game.CurrentRoom.id,index,selectedDungeon)||\n                catalog==null||catalog.stages==null||catalog.dungeons==null||selectedDungeon<0||selectedDungeon>=catalog.dungeons.Length)return false;\n            int si=catalog.dungeons[selectedDungeon].start+game.room;\n            if(si<0||si>=catalog.stages.Length)return false;\n            var stage=catalog.stages[si];\n            if(stage.id!=game.CurrentRoom.id||stage.spawns==null||index>=stage.spawns.Length)return false;\n            var birth=stage.spawns[index];\n            return birth.sourceNPC==e.sourceNPC&&birth.kind==e.kind&&birth.x==e.spawnX&&birth.encounterIndex==e.encounterIndex&&\n                birth.sourceSpawnIndex==BendersFamilyPinsV36.NativeSpawn(e.sourceNPC,index,game.CurrentRoom.id)&&!birth.passive&&!birth.dormant;\n        }\n        void RecordBendersSelectionV36(Enemy e,SpriteRenderer r,string alias,float clock){\n            if(!BendersFamilyPinsV36.Known(e.sourceNPC)||!r||!r.sprite)return;\n            if(!bendersSelectionsV36.TryGetValue(e,out var w)){w=new BendersWitnessV36();bendersSelectionsV36.Add(e,w);}\n            w.carrier=r;w.sprite=r.sprite;w.alias=alias;w.clock=clock;w.frame=Time.frameCount;\n        }\n        bool BendersOwnsRendererV36(Renderer r){return bendersMemberSetV36.Contains(r);}\n        void DropBendersV36(Enemy e){\n            if(bendersOwnersV36.TryGetValue(e,out var view)){\n                if(view.members!=null)foreach(var member in view.members)bendersMemberSetV36.Remove(member);\n                view.parts?.Dispose();view.frames?.Dispose();bendersOwnersV36.Remove(e);\n            }\n        }"
+    },
+    {
+      "file": {
+        "path": "ProjectInputs/unity\\Assets\\Scripts\\DemoSceneBendersFamilyV36.cs",
+        "sha256": "92d763a05441f03500f2c84b2f182c10d0168c37bf1434dd54c24d8d3b61aca1"
+      },
+      "firstLine": 94,
+      "lastLine": 102,
+      "exactText": "        bool BendersFrameV36(Enemy e,SpriteRenderer carrier,BendersFamilyRigV36 art,out FairyAuthoredPartsV33.Frame f){\n            f=default;\n            if(!bendersSelectionsV36.TryGetValue(e,out var w)||w.frame!=Time.frameCount||w.carrier!=carrier||w.sprite!=carrier.sprite||\n                string.IsNullOrEmpty(w.alias)||!libraries.TryGetValue(e.kind,out var lib)||!lib.frames.TryFrameCount(w.alias,out var count)||\n                !lib.clips.TryGetValue(w.alias,out var clip)||count==0)return false;\n            float t=clip.loop&&clip.duration>0?Mathf.Repeat(w.clock,clip.duration):w.clock;\n            int idx=Mathf.Clamp(Mathf.FloorToInt(t*clip.fps),0,count-1);\n            return lib.frames.At(w.alias,idx,out _)==carrier.sprite&&art.Frame(e,w.alias,w.clock,clip.duration,clip.loop,out f);\n        }"
+    },
+    {
+      "file": {
+        "path": "ProjectInputs/unity\\Assets\\Scripts\\DemoSceneBendersFamilyV36.cs",
+        "sha256": "92d763a05441f03500f2c84b2f182c10d0168c37bf1434dd54c24d8d3b61aca1"
+      },
+      "firstLine": 118,
+      "lastLine": 135,
+      "exactText": "        void UpdateBendersViewsV36(){\n            if(game==null||!worldRoot||!actorsRoot||game.paused&&openMenu==\"dungeons\"||!BendersFamilyPinsV36.HasRoom(game.CurrentRoom.id)){\n                if(bendersRoomV36!=null||bendersSelectionsV36.Count>0)DisposeBendersViewsV36();return;\n            }\n            if(bendersRoomV36!=null&&bendersRoomV36!=game.CurrentRoom.id)DisposeBendersViewsV36();\n            bendersRoomV36=game.CurrentRoom.id;\n            bool mobileCull=StreamMobileArt&&worldCamera&&worldCamera.orthographic;\n            if(mobileCull)GeometryUtility.CalculateFrustumPlanes(worldCamera,bendersViewPlanesV36);\n            for(int i=0;i<game.enemies.Count&&i<enemyViews.Count;i++){\n                var e=game.enemies[i];var r=enemyViews[i];\n                if(MonsterPixelOwnsActorV53(e)){DropBendersV36(e);continue;}\n                if(!BendersBirthV36(e,i)||bendersFailedV36.Contains(e))continue;\n                try{\n                    if(!bendersBanksV36.TryGetValue(e.sourceNPC,out var bank)){\n                        bank=BendersFamilyRigV36.Load(e.sourceNPC,DestroyNativeWorldObject);bendersBanksV36.Add(e.sourceNPC,bank);\n                    }\n                    if(!r||!r.sprite||!BendersFrameV36(e,r,bank,out var frame)){DropBendersV36(e);continue;}\n                    if(bendersOwnersV36.TryGetValue(e,out var view)&&view.carrier!=r){DropBendersV36(e);view=null;}"
+    },
+    {
+      "file": {
+        "path": "ProjectInputs/unity\\Assets\\Scripts\\DemoSceneCompletedRedrawCatalogV31.cs",
+        "sha256": "1488026c6bc6f1b07587323b7a7d08d362da81ef868262c2b1e2c00957bb629c"
+      },
+      "firstLine": 70,
+      "lastLine": 86,
+      "exactText": "   CompletedRedrawNeedV31(delta.monsterClips!=null&&delta.monsterClips.Length==25,\"exact completed monster families\");\n   var patchedKinds=new HashSet<string>(StringComparer.Ordinal);int appended=0,replaced=0;\n   foreach(var patch in delta.monsterClips){\n    SpriteLibraryData lib=null;CompletedRedrawNeedV31(patch!=null&&patchedKinds.Add(patch.kind)&&librariesById.TryGetValue(patch.kind,out lib)&&patch.clips!=null&&patch.replaceExistingIds!=null,\"known one-time monster delta\");\n    var list=new List<AnimationData>(lib.clips);var indices=new Dictionary<string,int>(StringComparer.Ordinal);\n    for(int i=0;i<list.Count;i++){CompletedRedrawNeedV31(list[i]!=null&&!string.IsNullOrEmpty(list[i].id)&&!indices.ContainsKey(list[i].id),\"unique original clip ID\");indices.Add(list[i].id,i);}\n    var replacementIds=new HashSet<string>(patch.replaceExistingIds,StringComparer.Ordinal);var appliedIds=new HashSet<string>(StringComparer.Ordinal);var replacedIds=new HashSet<string>(StringComparer.Ordinal);\n    foreach(var clip in patch.clips){\n     CompletedRedrawNeedV31(clip!=null&&!string.IsNullOrEmpty(clip.id)&&clip.id.StartsWith(\"source-\",StringComparison.Ordinal)&&appliedIds.Add(clip.id)&&clip.frames!=null&&clip.frames.Length>0,\"completed source clip delta\");int index;\n     if(indices.TryGetValue(clip.id,out index)){\n      CompletedRedrawNeedV31((patch.kind==\"tree-knight\"||patch.kind==\"bat-a\"||patch.kind==\"bat-b\")&&replacementIds.Contains(clip.id),\"only three approved 24Hz source banks replace existing aliases\");\n      list[index]=clip;replacedIds.Add(clip.id);replaced++;\n     }else{CompletedRedrawNeedV31(!replacementIds.Contains(clip.id),\"replacement alias must already exist\");indices.Add(clip.id,list.Count);list.Add(clip);appended++;}\n    }\n    CompletedRedrawNeedV31(replacementIds.SetEquals(replacedIds),\"all declared replacements consumed\");lib.clips=list.ToArray();\n   }\n   CompletedRedrawNeedV31(appended==239&&replaced==37,\"exact clip append/replacement scope\");"
+    },
+    {
+      "file": {
+        "path": "ProjectInputs/unity\\Assets\\Scripts\\ArmedHumanoidPinsV37.cs",
+        "sha256": "94337a71b72391c80d95d722fc7f5a4ee71ec80ad813bb748ac4b8927e366193"
+      }
+    },
+    {
+      "file": {
+        "path": "ProjectInputs/unity\\Assets\\Scripts\\BendersFamilyPinsV36.cs",
+        "sha256": "42bc00f85168112f34eeaea0b541057ceb98c6ed69fe9cb7a4d06ddc2d50c519"
+      }
+    }
+  ],
+  "actorEvidence": [
+    {
+      "kind": "toto",
+      "sourceNPC": "NUI_THIEF_THIN_TOTO",
+      "observedRoute": "swamp",
+      "observedRooms": [
+        "swamp-1"
+      ],
+      "observations": [
+        {
+          "observationIndex": 1595,
+          "observation": {
+            "route": "swamp",
+            "room": "swamp-1",
+            "npc": "NUI_THIEF_THIN_TOTO",
+            "kind": "toto",
+            "state": "",
+            "provider": "Pose",
+            "alias": "idle",
+            "motion": "",
+            "status": "pending",
+            "reason": "exact-alias-binding-missing",
+            "samples": 2165,
+            "frame": -1,
+            "page": -1,
+            "lastRenderFrame": 7809,
+            "sourceClock": 0.9500077962875366
+          }
+        },
+        {
+          "observationIndex": 1596,
+          "observation": {
+            "route": "swamp",
+            "room": "swamp-1",
+            "npc": "NUI_THIEF_THIN_TOTO",
+            "kind": "toto",
+            "state": "",
+            "provider": "final-owner",
+            "alias": "idle",
+            "motion": "",
+            "status": "pending",
+            "reason": "no-exact-source-selection-this-frame",
+            "samples": 2165,
+            "frame": -1,
+            "page": -1,
+            "lastRenderFrame": 7809,
+            "sourceClock": 10.750007629394531
+          }
+        }
+      ],
+      "catalogJsonPath": "$.monsters[11].clips[0]",
+      "selectedIdle": {
+        "id": "idle",
+        "duration": 1.4,
+        "fps": 60,
+        "loop": true,
+        "frameCount": 84,
+        "uniqueSourceRects": [
+          [
+            2,
+            2,
+            79,
+            61
+          ],
+          [
+            83,
+            2,
+            76,
+            63
+          ],
+          [
+            161,
+            2,
+            75,
+            60
+          ],
+          [
+            238,
+            2,
+            68,
+            61
+          ]
+        ],
+        "uniqueSourceRectCount": 4,
+        "textureResource": "Pixel/monster-motion-v13/toto-drawn-r1/motion-atlas",
+        "texture": {
+          "path": "ProjectInputs/unity\\Assets\\Resources\\Pixel\\monster-motion-v13\\toto-drawn-r1\\motion-atlas.png",
+          "sha256": "491ab68ce064d1639e46fe7b620385746400c728bb2caf3f07005ecd8297a2cb"
+        }
+      },
+      "deltaEffect": {
+        "hasMonsterPatch": true,
+        "appendedSourceAliases": [
+          "source-idle",
+          "source-walk",
+          "source-hurt",
+          "source-attack-ready",
+          "source-attack-a",
+          "source-down",
+          "source-death",
+          "source-get-up",
+          "source-air-hit"
+        ],
+        "replaceExistingIds": [],
+        "idleOverridden": false,
+        "conclusion": "Selected idle is the unchanged current base-catalog entry; source-idle is a separate alias."
+      },
+      "source": {
+        "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\monster-pixel-v53\\source\\toto\\monster.json",
+        "sha256": "17000b4073697eb94aa7aea8a9e7721138956e16b315002108b8fd9136a52aa4"
+      },
+      "sourceMotionSha256": "de8b53c488865b16db7ffbf9990463c5a09158b8ac7b1ac2d678a2bdbe98d1c8",
+      "sourceWait": {
+        "id": "Wait",
+        "duration": 1.3333333333333333,
+        "fps": 60,
+        "loop": true,
+        "frameCount": 81
+      },
+      "previousRigBinding": {
+        "path": "ProjectInputs/unity\\Assets\\Resources\\Pixel\\feedback-v37\\armed\\toto\\binding.json",
+        "sha256": "e772167eaf451795f1c56762ac9f650a87e1dec0d0f329e29bf77ef03d7bcec5"
+      },
+      "previousAliasKeys": [
+        "source-idle",
+        "source-walk",
+        "source-hurt",
+        "source-attack-ready",
+        "source-attack-a",
+        "source-down",
+        "source-death",
+        "source-get-up",
+        "source-air-hit"
+      ],
+      "previousIdleAliasPresent": false,
+      "previousSourceIdleBinding": {
+        "key": "source-idle",
+        "motion": "Wait",
+        "span": 1.3333333333333333,
+        "speed": 1,
+        "hold": false
+      },
+      "oldOwnerBehavior": "The observed room is covered by the old family birth table, but actor-slot eligibility is not present in the aggregated selector rows. If eligible, Frame rejects alias idle with empty npcState when no physical/committed reaction is active: aliases contain source-idle, not idle. The unchanged selected v13 idle carrier remains the applicable display; this is not a Wait-at-zero equivalence.",
+      "observationClockCaveat": "The existing observation field named sourceClock is retained verbatim as a provider diagnostic. Pose/final-owner values can differ; it is not evidence of a source FSM clock, npcTime, or old rig Wait sampling."
+    },
+    {
+      "kind": "thief-thin",
+      "sourceNPC": "NUI_THIEF_THIN",
+      "observedRoute": "banthus-cave",
+      "observedRooms": [
+        "cave-2"
+      ],
+      "observations": [
+        {
+          "observationIndex": 1052,
+          "observation": {
+            "route": "banthus-cave",
+            "room": "cave-2",
+            "npc": "NUI_THIEF_THIN",
+            "kind": "thief-thin",
+            "state": "",
+            "provider": "Pose",
+            "alias": "idle",
+            "motion": "",
+            "status": "pending",
+            "reason": "exact-alias-binding-missing",
+            "samples": 2662,
+            "frame": -1,
+            "page": -1,
+            "lastRenderFrame": 16694,
+            "sourceClock": 0.0
+          }
+        }
+      ],
+      "catalogJsonPath": "$.monsters[27].clips[0]",
+      "selectedIdle": {
+        "id": "idle",
+        "duration": 1,
+        "fps": 60,
+        "loop": true,
+        "frameCount": 60,
+        "uniqueSourceRects": [
+          [
+            2,
+            2,
+            79,
+            61
+          ],
+          [
+            83,
+            2,
+            73,
+            53
+          ],
+          [
+            158,
+            2,
+            75,
+            66
+          ],
+          [
+            235,
+            2,
+            68,
+            59
+          ]
+        ],
+        "uniqueSourceRectCount": 4,
+        "textureResource": "Pixel/monster-motion-v13/thin-drawn-r1/actions-atlas",
+        "texture": {
+          "path": "ProjectInputs/unity\\Assets\\Resources\\Pixel\\monster-motion-v13\\thin-drawn-r1\\actions-atlas.png",
+          "sha256": "2303e176a0b37939f3e0feff3a9672e17440efcab0f26e26ea46975897c375a4"
+        }
+      },
+      "deltaEffect": {
+        "hasMonsterPatch": true,
+        "appendedSourceAliases": [
+          "source-idle",
+          "source-walk",
+          "source-hurt",
+          "source-down",
+          "source-get-up",
+          "source-death",
+          "source-attack-ready",
+          "source-attack-a",
+          "source-air-up",
+          "source-air-fall"
+        ],
+        "replaceExistingIds": [],
+        "idleOverridden": false,
+        "conclusion": "Selected idle is the unchanged current base-catalog entry; source-idle is a separate alias."
+      },
+      "source": {
+        "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\monster-pixel-v53\\source\\thief-thin\\monster.json",
+        "sha256": "556d0968943d144dc0802055828cf85c3e52af4355009eb0533ced638756b42a"
+      },
+      "sourceMotionSha256": "a72590d963b0ef1dae8eac41f93f418a8be8a49fd027a79a7fffc417860e7d45",
+      "sourceWait": {
+        "id": "Wait",
+        "duration": 1.0,
+        "fps": 60,
+        "loop": true,
+        "frameCount": 61
+      },
+      "previousRigBinding": {
+        "path": "ProjectInputs/unity\\Assets\\Resources\\Pixel\\feedback-v37\\armed\\thief-thin\\binding.json",
+        "sha256": "bcc2c51b450c563805e8867da5216f400879b453245234d9cdadd2c9416efbd0"
+      },
+      "previousAliasKeys": [
+        "source-idle",
+        "source-walk",
+        "source-hurt",
+        "source-down",
+        "source-get-up",
+        "source-death",
+        "source-attack-ready",
+        "source-attack-a",
+        "source-air-up",
+        "source-air-fall"
+      ],
+      "previousIdleAliasPresent": false,
+      "previousSourceIdleBinding": {
+        "key": "source-idle",
+        "motion": "Wait",
+        "span": 1.0,
+        "speed": 1,
+        "hold": false
+      },
+      "oldOwnerBehavior": "The observed room is covered by the old family birth table, but actor-slot eligibility is not present in the aggregated selector rows. If eligible, Frame rejects alias idle with empty npcState when no physical/committed reaction is active: aliases contain source-idle, not idle. The unchanged selected v13 idle carrier remains the applicable display; this is not a Wait-at-zero equivalence.",
+      "observationClockCaveat": "The existing observation field named sourceClock is retained verbatim as a provider diagnostic. Pose/final-owner values can differ; it is not evidence of a source FSM clock, npcTime, or old rig Wait sampling."
+    },
+    {
+      "kind": "benders-nasod",
+      "sourceNPC": "NUI_BENDERS_NASOD",
+      "observedRoute": "underground-waterway",
+      "observedRooms": [
+        "waterway-3"
+      ],
+      "observations": [
+        {
+          "observationIndex": 1855,
+          "observation": {
+            "route": "underground-waterway",
+            "room": "waterway-3",
+            "npc": "NUI_BENDERS_NASOD",
+            "kind": "benders-nasod",
+            "state": "",
+            "provider": "Pose",
+            "alias": "idle",
+            "motion": "",
+            "status": "pending",
+            "reason": "exact-alias-binding-missing",
+            "samples": 99,
+            "frame": -1,
+            "page": -1,
+            "lastRenderFrame": 30635,
+            "sourceClock": 0.0
+          }
+        },
+        {
+          "observationIndex": 1856,
+          "observation": {
+            "route": "underground-waterway",
+            "room": "waterway-3",
+            "npc": "NUI_BENDERS_NASOD",
+            "kind": "benders-nasod",
+            "state": "",
+            "provider": "final-owner",
+            "alias": "idle",
+            "motion": "",
+            "status": "pending",
+            "reason": "no-exact-source-selection-this-frame",
+            "samples": 99,
+            "frame": -1,
+            "page": -1,
+            "lastRenderFrame": 30635,
+            "sourceClock": 0.0
+          }
+        }
+      ],
+      "catalogJsonPath": "$.monsters[37].clips[0]",
+      "selectedIdle": {
+        "id": "idle",
+        "duration": 1.6666666666666667,
+        "fps": 60,
+        "loop": true,
+        "frameCount": 100,
+        "uniqueSourceRects": [
+          [
+            2,
+            2,
+            165,
+            93
+          ],
+          [
+            200,
+            2,
+            123,
+            92
+          ],
+          [
+            398,
+            2,
+            146,
+            92
+          ],
+          [
+            596,
+            2,
+            133,
+            96
+          ]
+        ],
+        "uniqueSourceRectCount": 4,
+        "textureResource": "Pixel/monster-motion-v13/benders-nasod-humanoid-r1/motion-atlas",
+        "texture": {
+          "path": "ProjectInputs/unity\\Assets\\Resources\\Pixel\\monster-motion-v13\\benders-nasod-humanoid-r1\\motion-atlas.png",
+          "sha256": "626a6040c445ef348e014afe062018dac671db2c53b710162ad2a356eb6b77b8"
+        }
+      },
+      "deltaEffect": {
+        "hasMonsterPatch": true,
+        "appendedSourceAliases": [
+          "source-hurt",
+          "source-launch",
+          "source-fall",
+          "source-down",
+          "source-get-up",
+          "source-death",
+          "source-idle",
+          "source-walk",
+          "source-attack-a-ready",
+          "source-attack-a",
+          "source-attack-b-ready",
+          "source-attack-b",
+          "source-attack-special-ready",
+          "source-attack-special"
+        ],
+        "replaceExistingIds": [],
+        "idleOverridden": false,
+        "conclusion": "Selected idle is the unchanged current base-catalog entry; source-idle is a separate alias."
+      },
+      "source": {
+        "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\monster-pixel-v53\\source\\benders-nasod\\monster.json",
+        "sha256": "2fbccd502d087de1b6e18eb1b7a8c7257ac9812104fd39a64f7de7aefb9215fe"
+      },
+      "sourceMotionSha256": "963a0ef39abfe571efd0b36ae071511271e34bf55bb77ff2e8197665043157df",
+      "sourceWait": {
+        "id": "Wait",
+        "duration": 1.6666666666666667,
+        "fps": 60,
+        "loop": true,
+        "frameCount": 101
+      },
+      "previousRigBinding": {
+        "path": "ProjectInputs/unity\\Assets\\Resources\\Pixel\\feedback-v36\\waterway-benders\\binding.json",
+        "sha256": "593578a09f01542b8f153850987ed2e6c0e7126fead98c169ed7b2056838df16"
+      },
+      "previousAliasKeys": [
+        "source-hurt",
+        "source-launch",
+        "source-fall",
+        "source-down",
+        "source-get-up",
+        "source-death",
+        "source-idle",
+        "source-walk",
+        "source-attack-a-ready",
+        "source-attack-a",
+        "source-attack-b-ready",
+        "source-attack-b",
+        "source-attack-special-ready",
+        "source-attack-special"
+      ],
+      "previousIdleAliasPresent": false,
+      "previousSourceIdleBinding": {
+        "key": "source-idle",
+        "motion": "Wait",
+        "speed": 1
+      },
+      "oldOwnerBehavior": "The observed room is covered by the old family birth table, but actor-slot eligibility is not present in the aggregated selector rows. If eligible, Frame rejects alias idle with empty npcState when no physical/committed reaction is active: aliases contain source-idle, not idle. The unchanged selected v13 idle carrier remains the applicable display; this is not a Wait-at-zero equivalence.",
+      "observationClockCaveat": "The existing observation field named sourceClock is retained verbatim as a provider diagnostic. Pose/final-owner values can differ; it is not evidence of a source FSM clock, npcTime, or old rig Wait sampling."
+    },
+    {
+      "kind": "soldier-thin",
+      "sourceNPC": "NUI_SOLDIER_THIN",
+      "observedRoute": "wally-castle-center",
+      "observedRooms": [
+        "castle-center-1"
+      ],
+      "observations": [
+        {
+          "observationIndex": 850,
+          "observation": {
+            "route": "wally-castle-center",
+            "room": "castle-center-1",
+            "npc": "NUI_SOLDIER_THIN",
+            "kind": "soldier-thin",
+            "state": "",
+            "provider": "Pose",
+            "alias": "idle",
+            "motion": "",
+            "status": "pending",
+            "reason": "exact-alias-binding-missing",
+            "samples": 19994,
+            "frame": -1,
+            "page": -1,
+            "lastRenderFrame": 41981,
+            "sourceClock": 0.5998725891113281
+          }
+        },
+        {
+          "observationIndex": 851,
+          "observation": {
+            "route": "wally-castle-center",
+            "room": "castle-center-1",
+            "npc": "NUI_SOLDIER_THIN",
+            "kind": "soldier-thin",
+            "state": "",
+            "provider": "final-owner",
+            "alias": "idle",
+            "motion": "",
+            "status": "pending",
+            "reason": "no-exact-source-selection-this-frame",
+            "samples": 10960,
+            "frame": -1,
+            "page": -1,
+            "lastRenderFrame": 41981,
+            "sourceClock": 19.599872589111328
+          }
+        }
+      ],
+      "catalogJsonPath": "$.monsters[45].clips[0]",
+      "selectedIdle": {
+        "id": "idle",
+        "duration": 1,
+        "fps": 60,
+        "loop": true,
+        "frameCount": 60,
+        "uniqueSourceRects": [
+          [
+            2,
+            2,
+            104,
+            70
+          ],
+          [
+            139,
+            2,
+            121,
+            81
+          ],
+          [
+            276,
+            2,
+            123,
+            58
+          ],
+          [
+            413,
+            2,
+            112,
+            61
+          ]
+        ],
+        "uniqueSourceRectCount": 4,
+        "textureResource": "Pixel/monster-motion-v13/soldier-thin-humanoid-r1/motion-atlas",
+        "texture": {
+          "path": "ProjectInputs/unity\\Assets\\Resources\\Pixel\\monster-motion-v13\\soldier-thin-humanoid-r1\\motion-atlas.png",
+          "sha256": "a8e48f6a399dc236b9f39b0f6f715459be4df176fa09b203d254ded724655f6c"
+        }
+      },
+      "deltaEffect": {
+        "hasMonsterPatch": false,
+        "appendedSourceAliases": [],
+        "replaceExistingIds": [],
+        "idleOverridden": false,
+        "conclusion": "Selected idle is the unchanged current base-catalog entry; source-idle is a separate alias."
+      },
+      "source": {
+        "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\monster-pixel-v53\\source\\soldier-thin\\monster.json",
+        "sha256": "e096ad99fc538de182ac789003f867686efa0fc1f67eca70a6f7fe25c88c4d9d"
+      },
+      "sourceMotionSha256": "58efa71ef7e665fdb3a3732d00adda546bb77e26fa56b63f2d4ba584b41df7fa",
+      "sourceWait": {
+        "id": "Wait",
+        "duration": 1.0,
+        "fps": 60,
+        "loop": true,
+        "frameCount": 61
+      },
+      "previousRigBinding": {
+        "path": "ProjectInputs/unity\\Assets\\Resources\\Pixel\\feedback-v37\\armed\\soldier-thin\\binding.json",
+        "sha256": "dc626f06eb6b994d4f3c6c82450e7fcd937c2c83ba72ba89a241c50a7a4d755b"
+      },
+      "previousAliasKeys": [
+        "source-native-Walk",
+        "source-native-WaitZero",
+        "source-native-WaitHabit",
+        "source-native-StandUpAttackFront",
+        "source-native-StandUpAttackBack",
+        "source-native-JumpUp",
+        "source-native-JumpLanding",
+        "source-native-JumpDown",
+        "source-native-JumpAttack",
+        "source-native-DashEnd",
+        "source-native-DashAttack",
+        "source-native-Dash",
+        "source-native-DamageStandUpFront",
+        "source-native-DamageStandUpBack",
+        "source-native-DamageSmall",
+        "source-native-DamageRevenge",
+        "source-native-DamageDownFront",
+        "source-native-DamageDownBack",
+        "source-native-DamageBig",
+        "source-native-DamageAirUp",
+        "source-native-DamageAirSmall",
+        "source-native-DamageAirFlyFront",
+        "source-native-DamageAirFlyBack",
+        "source-native-DamageAirFall",
+        "source-native-DamageAirDownLanding",
+        "source-native-DamageAirDown",
+        "source-native-AttackA_Ready",
+        "source-native-AttackA_Fire",
+        "source-native-Wait",
+        "source-idle",
+        "source-walk",
+        "source-attack-ready",
+        "source-attack-a",
+        "source-get-up",
+        "source-hurt",
+        "source-down",
+        "source-launch",
+        "source-jump",
+        "source-fall",
+        "source-death"
+      ],
+      "previousIdleAliasPresent": false,
+      "previousSourceIdleBinding": {
+        "key": "source-idle",
+        "motion": "Wait",
+        "span": 1,
+        "speed": 1,
+        "hold": false
+      },
+      "oldOwnerBehavior": "The observed castle-center room is absent from ArmedHumanoidPinsV37 births (soldier-thin births only waterway-1/2), so the old family rig does not acquire this actor there. Its binding also lacks idle; a normal, uncommitted empty-state idle passed to Frame would be rejected. No claim is made that Frame actually ran on this castle-center observation.",
+      "observationClockCaveat": "The existing observation field named sourceClock is retained verbatim as a provider diagnostic. Pose/final-owner values can differ; it is not evidence of a source FSM clock, npcTime, or old rig Wait sampling."
+    }
+  ],
+  "fixtureSpecification": [
+    {
+      "kind": "toto",
+      "npc": "NUI_THIEF_THIN_TOTO",
+      "route": "swamp",
+      "alias": "idle",
+      "actorClip": "idle",
+      "npcState": "",
+      "combatState": "Normal",
+      "selectedDuration": 1.4,
+      "selectedLoop": true,
+      "positiveClockCases": [
+        {
+          "finalDisplayClock": 0.0,
+          "expectedWaitClock": 0.0
+        },
+        {
+          "finalDisplayClock": 0.35,
+          "expectedWaitClock": 0.3333333333333333
+        },
+        {
+          "finalDisplayClock": 0.7,
+          "expectedWaitClock": 0.6666666666666666
+        },
+        {
+          "finalDisplayClock": 1.0499999999999998,
+          "expectedWaitClock": 1.0
+        },
+        {
+          "finalDisplayClock": 1.4,
+          "expectedWaitClock": 0.0
+        },
+        {
+          "finalDisplayClock": 1.75,
+          "expectedWaitClock": 0.3333333333333333
+        }
+      ],
+      "rejectMutations": [
+        {
+          "field": "npcState",
+          "value": "NONEMPTY_SOURCE_STATE"
+        },
+        {
+          "field": "alias",
+          "value": "source-idle"
+        },
+        {
+          "field": "actorClip",
+          "value": "walk"
+        },
+        {
+          "field": "combatState",
+          "value": "Hurt"
+        },
+        {
+          "field": "route",
+          "value": "unobserved-route"
+        },
+        {
+          "field": "npc",
+          "value": "OTHER_NPC"
+        },
+        {
+          "field": "kind",
+          "value": "other-kind"
+        },
+        {
+          "field": "selectedLoop",
+          "value": false
+        },
+        {
+          "field": "selectedDuration",
+          "value": 1.5
+        }
+      ],
+      "fixtureStatus": "Expected specification derived from the explicit new migration; not an executed runtime test."
+    },
+    {
+      "kind": "thief-thin",
+      "npc": "NUI_THIEF_THIN",
+      "route": "banthus-cave",
+      "alias": "idle",
+      "actorClip": "idle",
+      "npcState": "",
+      "combatState": "Normal",
+      "selectedDuration": 1,
+      "selectedLoop": true,
+      "positiveClockCases": [
+        {
+          "finalDisplayClock": 0,
+          "expectedWaitClock": 0.0
+        },
+        {
+          "finalDisplayClock": 0.25,
+          "expectedWaitClock": 0.25
+        },
+        {
+          "finalDisplayClock": 0.5,
+          "expectedWaitClock": 0.5
+        },
+        {
+          "finalDisplayClock": 0.75,
+          "expectedWaitClock": 0.75
+        },
+        {
+          "finalDisplayClock": 1,
+          "expectedWaitClock": 0.0
+        },
+        {
+          "finalDisplayClock": 1.25,
+          "expectedWaitClock": 0.25
+        }
+      ],
+      "rejectMutations": [
+        {
+          "field": "npcState",
+          "value": "NONEMPTY_SOURCE_STATE"
+        },
+        {
+          "field": "alias",
+          "value": "source-idle"
+        },
+        {
+          "field": "actorClip",
+          "value": "walk"
+        },
+        {
+          "field": "combatState",
+          "value": "Hurt"
+        },
+        {
+          "field": "route",
+          "value": "unobserved-route"
+        },
+        {
+          "field": "npc",
+          "value": "OTHER_NPC"
+        },
+        {
+          "field": "kind",
+          "value": "other-kind"
+        },
+        {
+          "field": "selectedLoop",
+          "value": false
+        },
+        {
+          "field": "selectedDuration",
+          "value": 1.1
+        }
+      ],
+      "fixtureStatus": "Expected specification derived from the explicit new migration; not an executed runtime test."
+    },
+    {
+      "kind": "benders-nasod",
+      "npc": "NUI_BENDERS_NASOD",
+      "route": "underground-waterway",
+      "alias": "idle",
+      "actorClip": "idle",
+      "npcState": "",
+      "combatState": "Normal",
+      "selectedDuration": 1.6666666666666667,
+      "selectedLoop": true,
+      "positiveClockCases": [
+        {
+          "finalDisplayClock": 0.0,
+          "expectedWaitClock": 0.0
+        },
+        {
+          "finalDisplayClock": 0.4166666666666667,
+          "expectedWaitClock": 0.4166666666666667
+        },
+        {
+          "finalDisplayClock": 0.8333333333333334,
+          "expectedWaitClock": 0.8333333333333334
+        },
+        {
+          "finalDisplayClock": 1.25,
+          "expectedWaitClock": 1.25
+        },
+        {
+          "finalDisplayClock": 1.6666666666666667,
+          "expectedWaitClock": 0.0
+        },
+        {
+          "finalDisplayClock": 2.0833333333333335,
+          "expectedWaitClock": 0.4166666666666667
+        }
+      ],
+      "rejectMutations": [
+        {
+          "field": "npcState",
+          "value": "NONEMPTY_SOURCE_STATE"
+        },
+        {
+          "field": "alias",
+          "value": "source-idle"
+        },
+        {
+          "field": "actorClip",
+          "value": "walk"
+        },
+        {
+          "field": "combatState",
+          "value": "Hurt"
+        },
+        {
+          "field": "route",
+          "value": "unobserved-route"
+        },
+        {
+          "field": "npc",
+          "value": "OTHER_NPC"
+        },
+        {
+          "field": "kind",
+          "value": "other-kind"
+        },
+        {
+          "field": "selectedLoop",
+          "value": false
+        },
+        {
+          "field": "selectedDuration",
+          "value": 1.7666666666666668
+        }
+      ],
+      "fixtureStatus": "Expected specification derived from the explicit new migration; not an executed runtime test."
+    },
+    {
+      "kind": "soldier-thin",
+      "npc": "NUI_SOLDIER_THIN",
+      "route": "wally-castle-center",
+      "alias": "idle",
+      "actorClip": "idle",
+      "npcState": "",
+      "combatState": "Normal",
+      "selectedDuration": 1,
+      "selectedLoop": true,
+      "positiveClockCases": [
+        {
+          "finalDisplayClock": 0,
+          "expectedWaitClock": 0.0
+        },
+        {
+          "finalDisplayClock": 0.25,
+          "expectedWaitClock": 0.25
+        },
+        {
+          "finalDisplayClock": 0.5,
+          "expectedWaitClock": 0.5
+        },
+        {
+          "finalDisplayClock": 0.75,
+          "expectedWaitClock": 0.75
+        },
+        {
+          "finalDisplayClock": 1,
+          "expectedWaitClock": 0.0
+        },
+        {
+          "finalDisplayClock": 1.25,
+          "expectedWaitClock": 0.25
+        }
+      ],
+      "rejectMutations": [
+        {
+          "field": "npcState",
+          "value": "NONEMPTY_SOURCE_STATE"
+        },
+        {
+          "field": "alias",
+          "value": "source-idle"
+        },
+        {
+          "field": "actorClip",
+          "value": "walk"
+        },
+        {
+          "field": "combatState",
+          "value": "Hurt"
+        },
+        {
+          "field": "route",
+          "value": "unobserved-route"
+        },
+        {
+          "field": "npc",
+          "value": "OTHER_NPC"
+        },
+        {
+          "field": "kind",
+          "value": "other-kind"
+        },
+        {
+          "field": "selectedLoop",
+          "value": false
+        },
+        {
+          "field": "selectedDuration",
+          "value": 1.1
+        }
+      ],
+      "fixtureStatus": "Expected specification derived from the explicit new migration; not an executed runtime test."
+    }
+  ],
+  "limits": [
+    "Aggregated selector observations do not prove actor-slot eligibility or combatState; the new runtime adapter must enforce its additional gates.",
+    "The four current carriers contain four unique v13 source rectangles each. They are not original Wait frame zero.",
+    "No runtime code, shared ordinary alias map, source animation, NPC state or Resources file is changed by this audit."
+  ]
+}

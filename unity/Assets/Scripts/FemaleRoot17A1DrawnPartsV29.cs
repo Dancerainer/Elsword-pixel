@@ -188,7 +188,7 @@ namespace ElswordPixel {
  // Tiny reader of the new artist display asset, not a Motion/rig binary reader.
  // Parsing has no clock and returns only the externally selected frame origin.
  public sealed class FemaleRoot17A1TrajectoryV29 {
-  const string ApprovedJsonSha256="213466b9008fe8259a35723d4d168b65d6825bb1ac06347cb9f9765b4ad1c7d1";
+  const string ApprovedJsonSha256="beb64ff6364ddc0a6c72f75751857cad0d66c0da117ad430fdee0a36e7261fae";
   [Serializable] sealed class XYZ {public double x=0,y=0,z=0;}
   [Serializable] sealed class XY {public double x=0,y=0;}
   [Serializable] sealed class Frame {public int frame=0;public double time=0,x=0,y=0,z=0;}

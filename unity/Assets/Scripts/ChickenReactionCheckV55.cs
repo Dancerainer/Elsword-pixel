@@ -18,10 +18,7 @@ namespace ElswordPixel {
         }
         internal DemoScene scene;internal string output;internal Report report=new Report();internal Row current;
         RenderTexture target;Texture2D readback;
-#if UNITY_EDITOR
-        [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)]
-#endif
-        static void Attach(){
+        [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)]static void Attach(){
             var args=Environment.GetCommandLineArgs();int i=Array.IndexOf(args,"--chicken-reaction-review-v55");if(i<0)return;
             var run=new GameObject("Tree room2 chicken reaction check").AddComponent<ChickenReactionCheckV55>();run.output=Path.GetFullPath(args[i+1]);Directory.CreateDirectory(run.output);run.report.requireWhole=Array.IndexOf(args,"--chicken-reaction-require-whole-v55")>=0;Application.runInBackground=true;
         }

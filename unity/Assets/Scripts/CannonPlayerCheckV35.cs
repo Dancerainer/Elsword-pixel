@@ -23,10 +23,7 @@ namespace ElswordPixel {
         const string Flag="--root-cannon-check-v35",Output="--root-cannon-output-v35";
         Report report=new Report();string output;DemoScene scene;GameModel game;Enemy target;
         bool done,wasBackground;double started;
-#if UNITY_EDITOR
         [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)]
-#endif
-        
         static void Attach() {
             string[] args=Environment.GetCommandLineArgs();int f=Array.IndexOf(args,Flag);
             if(f<0)return;

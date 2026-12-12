@@ -1,0 +1,218 @@
+{
+  "id": "alarm-system-b",
+  "sourceNPC": "NUI_ALARM_SYSTEM_B",
+  "artVersion": "core-alarm-shared-whole-v21-r1",
+  "artMethod": "builtin-imagegen-one-approved-complete-whole-reused-by-source-identity",
+  "logicalScale": 1,
+  "standingHeight": 23,
+  "sourceStandingHeight": 25,
+  "sourceGeometryIncludesNpcScale": true,
+  "sourceNpcScaleAlreadyBaked": 1,
+  "expectedModelVisualScale": 1,
+  "requiredTextureFilter": "Point",
+  "atlas": {
+    "image": "../../shared/atlas.png",
+    "frameWidth": 24,
+    "frameHeight": 25,
+    "groundAnchor": [
+      12,
+      25
+    ]
+  },
+  "paintedPoseCount": 1,
+  "sharedPaintedPoseAssetId": "alarm-neutral-whole-v21-r2",
+  "newDrawingContribution": 0,
+  "globalUniqueNewWholeDrawings": 1,
+  "paintedPoseCountIsPerLibraryReferenceNotNewDrawingCount": true,
+  "semanticDistinctWholePoseCount": 1,
+  "sourcePoseSamplesCountedAsPainted": 0,
+  "sourceRulesSha256": "863c195c11bd11aef5c7a57bddbf0e05a27590369b7fbcf5e7b9d72675f5ae72",
+  "fixedSourceFacing": "+X",
+  "automaticSpawnFacingMirror": false,
+  "clips": [
+    {
+      "id": "source-wait-once",
+      "fps": 60,
+      "durationSeconds": 1.0,
+      "loop": false,
+      "sourceAnimation": "Wait",
+      "sourceAnimSpeed": 1,
+      "sourceMotionDuration": 1.0,
+      "sourceStateAliases": [
+        "ALARM_SYSTEMB_START",
+        "ALARM_SYSTEMB_ATTACK_READY",
+        "ALARM_SYSTEMB_DYING"
+      ],
+      "sourceStateExpiries": [
+        {
+          "id": "ALARM_SYSTEMB_START",
+          "seconds": 1.0,
+          "loop": false
+        },
+        {
+          "id": "ALARM_SYSTEMB_ATTACK_READY",
+          "seconds": 1.0,
+          "loop": false
+        },
+        {
+          "id": "ALARM_SYSTEMB_DYING",
+          "seconds": 1.0,
+          "loop": false
+        }
+      ],
+      "wholeBodyOffset": [
+        0,
+        0
+      ],
+      "offsetAlreadyInFrameAnchor": true,
+      "frames": [
+        {
+          "rect": [
+            0,
+            0,
+            24,
+            25
+          ],
+          "anchor": [
+            12,
+            25
+          ],
+          "paintedPoseKey": "alarm-neutral-whole-v21-r2"
+        }
+      ]
+    },
+    {
+      "id": "idle",
+      "fps": 60,
+      "durationSeconds": 1.0,
+      "loop": true,
+      "sourceAnimation": "Wait",
+      "sourceAnimSpeed": 1,
+      "sourceMotionDuration": 1.0,
+      "sourceStateAliases": [
+        "ALARM_SYSTEMB_WAIT",
+        "ALARM_SYSTEMB_SUMMON"
+      ],
+      "sourceStateExpiries": [
+        {
+          "id": "ALARM_SYSTEMB_WAIT",
+          "seconds": 1.0,
+          "loop": true
+        },
+        {
+          "id": "ALARM_SYSTEMB_SUMMON",
+          "seconds": 1.0,
+          "loop": true
+        }
+      ],
+      "wholeBodyOffset": [
+        0,
+        0
+      ],
+      "offsetAlreadyInFrameAnchor": true,
+      "frames": [
+        {
+          "rect": [
+            0,
+            0,
+            24,
+            25
+          ],
+          "anchor": [
+            12,
+            25
+          ],
+          "paintedPoseKey": "alarm-neutral-whole-v21-r2"
+        }
+      ]
+    },
+    {
+      "id": "walk",
+      "fps": 60,
+      "durationSeconds": 0.5,
+      "loop": false,
+      "sourceAnimation": "Walk",
+      "sourceAnimSpeed": 1,
+      "sourceMotionDuration": 0.5,
+      "sourceStateAliases": [
+        "ALARM_SYSTEMB_TURN1",
+        "ALARM_SYSTEMB_TURN2",
+        "ALARM_SYSTEMB_ATTACK1",
+        "ALARM_SYSTEMB_ATTACK2"
+      ],
+      "sourceStateExpiries": [
+        {
+          "id": "ALARM_SYSTEMB_TURN1",
+          "seconds": 0.5,
+          "loop": false
+        },
+        {
+          "id": "ALARM_SYSTEMB_TURN2",
+          "seconds": 0.5,
+          "loop": false
+        },
+        {
+          "id": "ALARM_SYSTEMB_ATTACK1",
+          "seconds": 0.5,
+          "loop": false
+        },
+        {
+          "id": "ALARM_SYSTEMB_ATTACK2",
+          "seconds": 0.5,
+          "loop": false
+        }
+      ],
+      "wholeBodyOffset": [
+        0,
+        -0.4839927802483241
+      ],
+      "offsetAlreadyInFrameAnchor": true,
+      "frames": [
+        {
+          "rect": [
+            0,
+            0,
+            24,
+            25
+          ],
+          "anchor": [
+            12,
+            24.516007219751675
+          ],
+          "paintedPoseKey": "alarm-neutral-whole-v21-r2"
+        }
+      ]
+    }
+  ],
+  "sourceOriginEvidence": {
+    "npc": "NUI_ALARM_SYSTEM_B",
+    "sourceIdentity": {
+      "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\remaining-art-v21\\geometry\\NUI_ALARM_SYSTEM_B\\identity.json",
+      "sha256": "6267f8e4199a8932b82b7f6d000a737fe43e881ac023afc584d1b6b1366c4dcc"
+    },
+    "sourceReferenceManifest": {
+      "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\remaining-art-v21\\reference-boards\\NUI_ALARM_SYSTEM_B\\reference-manifest.json",
+      "sha256": "62a2b32ae692d4d9a32facebc3ae2afe8a3e427737b5350466babbcfe2ee3c4d"
+    },
+    "sourceNativeUnitScale": 1,
+    "sourceRootOnCanvas": [
+      256.0,
+      448
+    ],
+    "sourceWaitFloorLogical": 71.90535307221116
+  },
+  "sourceWaitFloorLogical": 71.90535307221116,
+  "sourceOriginAdapterChanged": false,
+  "staticArtApproval": {
+    "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-core-alarm-independent-root-v21\\review-r2.json",
+    "sha256": "98f9f8ace0ec9afcb5e5e3c109374a3fa7a6fff3d05163e007d51b23c61d710d"
+  },
+  "wholeRGBAsha256": "84a28021884128128946b3f5602c0300b956201d65177f92590afef736e242f1",
+  "compactExposurePolicy": "One immutable whole frame per distinct source animation/speed/duration/loop/whole-offset group. Existing Pose clamps to frame0 while retaining the original clip duration/loop. No pose or model clock is synthesized.",
+  "artApproved": true,
+  "animationLibraryComplete": true,
+  "animationLibraryApproved": false,
+  "runtimeAdmitted": false,
+  "mechanismsOwnedByModelAndFx": true,
+  "mechanismConsumptionValidatedHere": false
+}

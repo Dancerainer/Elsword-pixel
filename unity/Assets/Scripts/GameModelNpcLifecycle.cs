@@ -2,6 +2,37 @@ using System;
 
 namespace ElswordPixel {
     public sealed partial class GameModel {
+        float PhysicalEnemyDownDuration(Fighter actor){
+            return FairyReactionScopeV34(actor)?FairyDownSecondsV34:CargoBeeDownDurationR1484(actor,EnemyDownDuration);
+        }
+        internal bool TryKnockdownDisplayProgress(Enemy actor,out float progress){
+            progress=0;
+            if(actor==null)return false;
+            float duration,remaining;
+            bool fixedRise=false;
+            if(actor.state==CombatState.Knockdown){
+                // These reactions own their full source timeline, including conditional exits.
+                if(PlainIceRecoveryDownActiveV35(actor)||CoreSheriffPhysicalDownV35(actor))return false;
+                duration=PhysicalEnemyDownDuration(actor);
+                remaining=actor.downTime;
+            }else if(actor.state==CombatState.GettingUp){
+                duration=FairyGetUpSecondsV34(actor);
+                var profile=NpcProfile(actor);
+                if(profile!=null&&!string.IsNullOrEmpty(profile.getUpState)&&!string.IsNullOrEmpty(actor.npcState)&&
+                    npcStates.TryGetValue(profile.id+"/"+actor.npcState,out var source)&&
+                    (source.id==profile.getUpState||PlainIceBackGetUpV35(actor)||CoreSheriffSelectedGetUpV35(actor)||
+                     TryOriginalRecoveryV45(actor,profile,out var rise)&&rise.id==source.id))
+                    duration=source.duration;
+                else fixedRise=true;
+                remaining=actor.recoveryTime;
+            }else return false;
+            if(duration<=0)return false;
+            // The fixed simulation dismisses the reaction on the next tick. Show the
+            // standing endpoint on its final visible tick even for a long source clip.
+            float displayWindow=fixedRise?Math.Max(1f/60f,duration-1f/60f):duration;
+            progress=Math.Max(0,Math.Min(1,(duration-remaining)/displayWindow));
+            return true;
+        }
         public float EnemyRecoveryDuration(Enemy enemy){
             var profile=NpcProfile(enemy);NpcStateDefinition state;
             if(enemy!=null&&enemy.state==CombatState.GettingUp&&!string.IsNullOrEmpty(enemy.npcState)&&npcStates.TryGetValue(enemy.sourceNPC+"/"+enemy.npcState,out state))return state.duration;

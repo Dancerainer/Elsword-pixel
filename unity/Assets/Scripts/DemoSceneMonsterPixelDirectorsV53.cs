@@ -14,9 +14,33 @@ namespace ElswordPixel {
         Vector2 MonsterPixelLogicalRootV53(MonsterSelectionV53 selected){
             var definition=selected.definition;
             float rootY=definition.rootOffsetY;
+            selected.groundCrop=0;
+            var position=RenderEnemyPosition(selected.actor);
             if(definition.contactRootCurves!=null)foreach(var curve in definition.contactRootCurves){
                 if(curve.motion!=selected.motion)continue;
                 rootY+=curve.y[selected.frame];break;
+            }
+            var contact=selected.library.groundContact;
+            if(contact!=null&&selected.rotationZ==0&&contact.byMotion.TryGetValue(selected.motion,out var motion)&&
+                (IsGroundedReaction(selected.actor)||IsGroundedDeathWithFallPose(selected, motion))&&
+                selected.library.TryClip(definition.standingMotion,out var standing)){
+                // Each cropped whole frame has a two-texel gutter. Compare the bottom of the
+                // body mesh, excluding weapons, to the standing sole on the current support.
+                float units=definition.scale/selected.sprite.pixelsPerUnit;
+                float gap=motion.bodyGap!=null&&selected.frame<motion.bodyGap.Length?motion.bodyGap[selected.frame]:0;
+                int inset=motion.supportInset!=null&&selected.frame<motion.supportInset.Length?motion.supportInset[selected.frame]:0;
+                if(inset>0){
+                    gap+=inset;
+                    // Only the below-ground tip of a prone crest, tail or weapon is
+                    // occluded. Full atlas frames remain available to airborne actors.
+                    selected.groundCrop=Mathf.Max(0,Mathf.RoundToInt(2+gap)-2);
+                }
+                float standingContact=definition.rootOffsetY+(2+contact.standingGap-standing.frames[0].py)*units;
+                // A hovering standing pose has no ground clearance once knocked down.
+                rootY=Mathf.Clamp(standingContact,-3*units,0)+(selected.sprite.pivot.y-2-gap)*units;
+                var support=game.Surface(selected.actor.groundLine);
+                if(support!=null)position.y=support.Y(Mathf.Clamp(position.x,support.x1,support.x2));
+                else position.y=selected.actor.y;
             }
             if(selected.actor.sourceNPC=="NUI_MONKEY_BOMB" && game.Grounded(selected.actor) &&
                 (selected.motion=="Wait" || selected.motion=="Walk" || selected.motion=="AttackA_Ready" || selected.motion=="AttackA_Fire")){
@@ -25,8 +49,57 @@ namespace ElswordPixel {
                 // boot outline below the support as the standing frame.
                 rootY+=Mathf.Max(0,selected.sprite.pivot.y-4)*definition.scale/selected.sprite.pixelsPerUnit;
             }
-            return RenderEnemyPosition(selected.actor)+new Vector2(definition.rootOffsetX*MonsterPixelFacingV53(selected),rootY)*selected.actor.visualScale + Vector2.up * MonsterBurialOffsetV57(selected);
+            return position+new Vector2(definition.rootOffsetX*MonsterPixelFacingV53(selected),rootY)*selected.actor.visualScale + Vector2.up * MonsterBurialOffsetV57(selected);
         }
+
+        float AlignProneToSlope(MonsterSelectionV53 pose, ref Vector3 projected){
+            var actor=pose.actor;
+            var floor=game.Surface(actor.groundLine);
+            var catalog=pose.library.groundContact;
+            if(floor==null||Mathf.Abs(floor.y2-floor.y1)<.01f||pose.rotationZ!=0||catalog==null||
+                !catalog.byMotion.TryGetValue(pose.motion,out var groundMotion)||
+                !(IsGroundedReaction(actor)||IsGroundedDeathWithFallPose(pose,groundMotion))||
+                !pose.library.TryClip(pose.motion,out var clip)||clip.duration<=0)return 0;
+            float phase=Mathf.Clamp01(pose.clock/clip.duration);
+            // Both halves of the mouse reaction share a single atlas clip.
+            bool falling=groundMotion.down;
+            if(groundMotion.riseStart>0){
+                falling=phase<groundMotion.riseStart;
+                phase=falling?phase/groundMotion.riseStart:(phase-groundMotion.riseStart)/(1-groundMotion.riseStart);
+            }
+            return AlignBodyToSupport(actor,floor,falling,phase,ref projected);
+        }
+
+        float AlignBodyToSupport(Enemy actor,GroundSurface floor,bool falling,float phase,ref Vector3 projected){
+            float weight=falling?Mathf.SmoothStep(0,1,phase/.42f):
+                1-Mathf.SmoothStep(0,1,Mathf.InverseLerp(.14f,.56f,phase));
+            if(weight<=0)return 0;
+
+            // Rotate the sprite about its physical support, not its exported
+            // pivot. On curved native paths project the local tangent at the
+            // same depth as the body before measuring its angle.
+            float x=Mathf.Clamp(RenderEnemyPosition(actor).x,floor.x1,floor.x2);
+            var contact=actorsRoot.TransformPoint(new Vector3(x,floor.Y(x),0));
+            float otherX=x+2<=floor.x2?x+2:Mathf.Max(floor.x1,x-2);
+            if(Mathf.Abs(otherX-x)<.001f)otherX=floor.x2;
+            var other=actorsRoot.TransformPoint(new Vector3(otherX,floor.Y(otherX),0));
+            if(NativeWorldActive){contact=ProjectNativePoint(contact,actor.nativeDepth);other=ProjectNativePoint(other,actor.nativeDepth);}
+            float dx=other.x-contact.x;
+            if(Mathf.Abs(dx)<.01f)return 0;
+            float angle=Mathf.Clamp(Mathf.Atan((other.y-contact.y)/dx)*Mathf.Rad2Deg,-45,45)*weight;
+            projected=contact+Quaternion.AngleAxis(angle,Vector3.forward)*(projected-contact);
+            return angle;
+        }
+
+        bool IsGroundedDeathWithFallPose(MonsterSelectionV53 selected, MonsterGroundMotion motion){
+            var actor=selected.actor;
+            // Some deaths reuse the knockdown or landing motion. Their existing
+            // fade and animation clock still apply after the body reaches a floor.
+            return actor.state==CombatState.Dead && actor.active && !actor.dormant && !actor.isGate &&
+                actor.vy<=0 && game.Grounded(actor) &&
+                (motion.down || selected.motion=="DamageAirDownLanding" || selected.motion=="DamageAirFallLanding");
+        }
+
         MonsterPixelViewV53 RequireMonsterPixelViewV53(MonsterSelectionV53 selected){
             if(!monsterPixelViewsV53.TryGetValue(selected.actor,out var view)){
                 view=new MonsterPixelViewV53(selected.carrier,DestroyNativeWorldObject);monsterPixelViewsV53.Add(selected.actor,view);monsterPixelRenderersV53.Add(view.renderer);

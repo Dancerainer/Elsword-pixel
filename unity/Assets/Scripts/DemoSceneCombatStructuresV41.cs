@@ -9,6 +9,44 @@ namespace ElswordPixel {
         [Serializable] sealed class PressMapV41 { public PressPageV41[] frames; }
         Dictionary<string,PressPageV41> pressRectsV41;
         Texture2D pressPageV41;
+        readonly Dictionary<Transform,SpriteRenderer> pressHeads=new Dictionary<Transform,SpriteRenderer>();
+        Sprite[] pressSlices;
+        void DisposePressSlices(){
+            if(pressSlices!=null)foreach(var sprite in pressSlices)if(sprite)Destroy(sprite);
+            pressSlices=null;
+            pressHeads.Clear();
+        }
+        void DrawFactoryPress(Enemy actor,SpriteRenderer housing){
+            // Both press variants share the same painted housing and piston.
+            // Slide the head under the housing without stretching the stripes
+            // or projecting the moving part separately on camera bends.
+            if(pressSlices==null){
+                var rest=pressRectsV41["NUI_FACTORY_PRESS/ref-000"];
+                var full=pressRectsV41["NUI_FACTORY_PRESS/ref-003"];
+                pressSlices=new Sprite[full.h-rest.h+1];
+                var idle=new Rect(rest.x,pressPageV41.height-rest.y-rest.h,rest.w,rest.h);
+                pressSlices[0]=Sprite.Create(pressPageV41,idle,new Vector2(.5f,1f/rest.h),1,0,SpriteMeshType.FullRect);
+                pressSlices[0].name="Press housing";
+            }
+            int length=Mathf.Clamp(Mathf.RoundToInt(game.PressExtension(actor)),0,pressSlices.Length-1);
+            housing.sprite=pressSlices[0];
+            var p=RenderEnemyPosition(actor);
+            housing.transform.localPosition=new Vector3(p.x,p.y+GameModel.PressClearance,0);
+            const int overlap=10; // lip above the bottom corners of the housing
+            if(!pressHeads.TryGetValue(housing.transform,out var head)){
+                head=WorldSprite("Press piston",housing.transform,null,housing.sortingOrder-1,Vector3.up*overlap);
+                pressHeads.Add(housing.transform,head);
+            }
+            head.enabled=length>0;
+            if(length==0)return;
+            if(!pressSlices[length]){
+                var full=pressRectsV41["NUI_FACTORY_PRESS/ref-003"];
+                var rect=new Rect(full.x,pressPageV41.height-full.y-full.h+1,full.w,length+overlap);
+                pressSlices[length]=Sprite.Create(pressPageV41,rect,new Vector2(.5f,1),1,0,SpriteMeshType.FullRect);
+                pressSlices[length].name="Press extension "+length;
+            }
+            head.sprite=pressSlices[length];
+        }
         static Texture2D LoadCastleBunkerV41(string path){
             if(path!="Pixel/monsters/castle-center/bunker/atlas")return null;
             var texture=Resources.Load<Texture2D>(StructureRootV41+"castle-bunker");

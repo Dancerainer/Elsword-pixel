@@ -13,9 +13,6 @@ namespace ElswordPixel {
         float lastLeftTap=-10,lastRightTap=-10;
         int tappedDashDirection;
         void ConfigureRooms(){
-            if(selectedDungeon<0||selectedDungeon>=catalog.dungeons.Length||
-                !IsReleaseDungeon(selectedDungeon,catalog.dungeons[selectedDungeon].id))
-                throw new InvalidOperationException("Dungeon is not available in this edition.");
             smokeNextAttack=0;
             var content=CurrentNpcContentSet;
             ConfigureLakeNightAdmissionNoticeV19(content);
@@ -54,9 +51,9 @@ namespace ElswordPixel {
             game.SetRooms(rooms);
             game.ConfigureAlteraDeferredCannonGates(content==null?null:content.alteraDeferredCannonGates);
         }
-        Sprite SkillIcon(string id){return Picture("Pixel/ui/skills/"+id);}
+        Sprite SkillIcon(string id){return id.StartsWith("bm-",StringComparison.Ordinal)?BladeMasterSkillIcon(id):Picture("Pixel/ui/skills/"+id);}
         Color SkillColor(SkillDefinition s){return C(s.category=="Hyper Active"?0xdc8dffu:s.category=="Special Active"?0xffba65u:0x77d5d9u);}
-        SkillDefinition SelectedSkill(){foreach(var s in game.Skills)if(s.id==selectedSkillId)return s;return game.Skills[0];}
+        SkillDefinition SelectedSkill(){foreach(var s in MenuGame.Skills)if(s.id==selectedSkillId)return s;return MenuGame.Skills[0];}
         Text WrappedLabel(string id,string text,Rect rect,int size,Color color,Transform parent,TextAnchor anchor=TextAnchor.UpperLeft){
             var label=Label(id,text,rect,size,color,anchor,parent);label.horizontalOverflow=HorizontalWrapMode.Wrap;label.verticalOverflow=VerticalWrapMode.Truncate;return label;
         }
@@ -133,17 +130,18 @@ namespace ElswordPixel {
             ClearInput();if(string.IsNullOrEmpty(openMenu)&&!string.IsNullOrEmpty(menu))pausedBeforeMenu=game.paused;
             openMenu=menu;game.paused=string.IsNullOrEmpty(menu)?pausedBeforeMenu:true;RenderMenus();
         }
-        void EquipSelectedSkill(){game.EquipSkill(selectedSlot,SelectedSkill().id);SaveLoadout();RenderMenus();}
+        void EquipSelectedSkill(){MenuGame.EquipSkill(selectedSlot,SelectedSkill().id);SaveLoadout();RenderMenus();}
         bool MenuAction(string action){
+            if(ProfessionAction(action))return true;
             if(DungeonMapAction(action))return true;
             if(action=="dungeons"){SelectRuntimeDungeonOnMap(selectedDungeon);SetMenu("dungeons");return true;}
-            if(action.StartsWith("dungeon-preview:")){int index;if(int.TryParse(action.Substring(16),out index)&&index>=0&&index<ReleaseDungeonIds.Length)SelectRuntimeDungeonOnMap(index);RenderMenus();return true;}
+            if(action.StartsWith("dungeon-preview:")){int index;if(int.TryParse(action.Substring(16),out index))SelectRuntimeDungeonOnMap(index);RenderMenus();return true;}
             if(action=="dungeon-enter"){EnterSelectedDungeon();return true;}
             if(action=="loadout"||action=="guide"){SetMenu(openMenu==action?(menuOrigin=="dungeons"||!adventureStarted?"dungeons":""):action);return true;}
             if(action=="menu-close"){SetMenu(menuOrigin=="dungeons"||!adventureStarted?"dungeons":"");return true;}
             if(action=="menu-switch"){SetMenu(openMenu=="loadout"?"guide":"loadout");return true;}
             if(action.StartsWith("slot:")){selectedSlot=Mathf.Clamp(int.Parse(action.Substring(5)),0,GameModel.SkillSlotCount-1);RenderMenus();return true;}
-            if(action.StartsWith("filter:")){skillFilter=action.Substring(7);skillPage=0;foreach(var s in game.Skills)if(skillFilter=="All"||s.job==skillFilter){selectedSkillId=s.id;break;}RenderMenus();return true;}
+            if(action.StartsWith("filter:")){skillFilter=action.Substring(7);skillPage=0;foreach(var s in MenuGame.Skills)if(skillFilter=="All"||s.job==skillFilter){selectedSkillId=s.id;break;}RenderMenus();return true;}
             if(action.StartsWith("select-id:")){selectedSkillId=action.Substring(10);RenderMenus();return true;}
             if(action=="equip-selected"){EquipSelectedSkill();return true;}
             if(action=="skill-prev"||action=="skill-next"){
@@ -159,10 +157,11 @@ namespace ElswordPixel {
 #if UNITY_EDITOR
             if(forestPreviewActive||forestPreviewLoading)return;
 #endif
-            if(runAutomatedPlaythrough||calibrationRun)return;for(int i=0;i<GameModel.SkillSlotCount;i++)PlayerPrefs.SetString("lk.skill."+i,game.GetEquippedSkill(i).id);PlayerPrefs.Save();}
-        void LoadLoadout(){for(int i=0;i<GameModel.SkillSlotCount;i++){string id=PlayerPrefs.GetString("lk.skill."+i,"");if(!string.IsNullOrEmpty(id))game.EquipSkill(i,id);}}
+            if(runAutomatedPlaythrough||calibrationRun)return;SaveProfessionLoadout(MenuGame);}
+        void LoadLoadout(){LoadProfessionLoadout(game);}
         void RenderMenus(){
             if(!string.IsNullOrEmpty(openMenu))RenderResultSheet(false);
+            RenderProfessionMenu();
             RenderDungeonMenu();if(!images.TryGetValue("Menu Root",out var root))return;
             if(openMenu=="dungeons"){root.gameObject.SetActive(false);return;}
             root.gameObject.SetActive(!string.IsNullOrEmpty(openMenu));if(string.IsNullOrEmpty(openMenu))return;
@@ -174,20 +173,20 @@ namespace ElswordPixel {
             TextValue("Menu Switch Text",loadout?(KeyboardMode?"COMMANDS [F1]":"COMMANDS"):(KeyboardMode?"SKILLS [K]":"SKILLS"));
             TextValue("Menu Close Text",menuOrigin=="dungeons"||!adventureStarted?"BACK TO MAP":"CONTINUE");
             Visible("Menu Map",menuOrigin!="dungeons"&&adventureStarted);
-            TextValue("Guide Note",KeyboardMode?"Follow the green LINK cue. >>^ZZZ spins until landing. Release direction to stop after landing.\n>>XXX: briefly hold the second X. ^X: strike on descent. CTRL: awaken. F3: collision bounds.":"Drag the joystick to its outer ring to sprint. Z is light attack, X is heavy attack and UP is jump.\nFollow the green LINK cue. For >>XXX, briefly hold the second heavy attack.");
-            visibleSkills.Clear();foreach(var s in game.Skills)if(skillFilter=="All"||s.job==skillFilter)visibleSkills.Add(s);
+            var menuGame=MenuGame;
+            visibleSkills.Clear();foreach(var s in menuGame.Skills)if(skillFilter=="All"||s.job==skillFilter)visibleSkills.Add(s);
             int pages=Math.Max(1,(visibleSkills.Count+SkillPageSize-1)/SkillPageSize);skillPage=Math.Min(skillPage,pages-1);
             Visible("Skill Prev",loadout&&pages>1);Visible("Skill Next",loadout&&pages>1);TextValue("Skill Page",visibleSkills.Count+" SKILLS"+(pages>1?"  /  "+(skillPage+1)+" OF "+pages:""));
             string[] keys=KeyboardMode?SkillKeyLabels:TouchSlotLabels,filters={"All","Base","Sword Knight","Lord Knight"};
             for(int i=0;i<GameModel.SkillSlotCount;i++){
                 TextValue("Equip Slot Key "+i,keys[i]);
                 if(i<filters.Length)images["Skill Filter "+i].color=C(skillFilter==filters[i]?0x35646cu:0x152d3cu);
-                var s=game.GetEquippedSkill(i);TextValue("Equip Slot Name "+i,s.name.ToUpperInvariant());images["Equip Slot Icon "+i].sprite=SkillIcon(s.id);
+                var s=menuGame.GetEquippedSkill(i);TextValue("Equip Slot Name "+i,s.name.ToUpperInvariant());images["Equip Slot Icon "+i].sprite=SkillIcon(s.id);
                 images["Equip Slot "+i].color=C(i==selectedSlot?0x34505au:0x142b3au);images["Equip Slot Accent "+i].color=i==selectedSlot?C(0xffd07d):C(0x34596b);
             }
             for(int i=0;i<SkillPageSize;i++){
                 int index=skillPage*SkillPageSize+i;Visible("Skill Choice "+i,index<visibleSkills.Count);if(index>=visibleSkills.Count)continue;
-                var s=visibleSkills[index];string equipped="";for(int slot=0;slot<GameModel.SkillSlotCount;slot++)if(game.GetEquippedSkill(slot).id==s.id)equipped=keys[slot];
+                var s=visibleSkills[index];string equipped="";for(int slot=0;slot<GameModel.SkillSlotCount;slot++)if(menuGame.GetEquippedSkill(slot).id==s.id)equipped=keys[slot];
                 bool chosen=s.id==selectedSkillId;images["Skill Choice "+i].color=C(chosen?0x47616au:equipped.Length>0?0x233e4bu:0x122735u);
                 images["Skill Card Accent "+i].color=chosen?C(0xffe1a2):SkillColor(s);images["Skill Card Icon "+i].sprite=SkillIcon(s.id);
                 TextValue("Skill Card Name "+i,s.name.ToUpperInvariant());TextValue("Skill Card Equipped "+i,equipped);
@@ -198,6 +197,7 @@ namespace ElswordPixel {
             TextValue("Skill Detail Cost",selected.mpCost+" MP  /  "+selected.cooldown+"s CD");TextValue("Skill Detail Description",selected.description);
             TextValue("Skill Detail Note",selected.category=="Hyper Active"?"Consumes 1 El Essence. Training stock: "+game.HyperEssence:selected.id=="mega-slash"?"Hold the skill to charge, then release to strike.":selected.id=="windmill"?"Move / jump during the spin. Hold for extra duration.":selected.id=="unlimited-blade"?"Awakening changes its final attack sequence.":"Select a slot below to assign this skill.");
             TextValue("Equip Selected Text","EQUIP TO "+keys[selectedSlot]+"   >");TextValue("Loadout Info","EQUIPPED SKILLS  /  SELECT SLOT "+keys[selectedSlot]);
+            RenderProfessionLoadout();
         }
         sealed class HudSlot {
             public Image icon,shade;

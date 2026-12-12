@@ -29,10 +29,7 @@ namespace ElswordPixel {
             public FeedbackSceneSampleV25[] samples;
         }
 
-#if UNITY_EDITOR
         [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)]
-#endif
-        
         static void StartFeedbackSceneReviewV25() {
             if (Array.IndexOf(Environment.GetCommandLineArgs(), "--feedback-v25-review") < 0) return;
             var scene = FindObjectOfType<DemoScene>();

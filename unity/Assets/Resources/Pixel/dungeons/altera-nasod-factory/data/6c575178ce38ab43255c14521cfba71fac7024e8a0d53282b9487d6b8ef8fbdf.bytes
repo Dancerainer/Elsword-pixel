@@ -1,0 +1,342 @@
+{
+  "schema": "source-phase-whole-library-candidate-v21-r1",
+  "id": "nasod-maker-pixel-finite-r1222",
+  "sourceNPC": "NUI_NASOD_MAKER",
+  "sourceRulesSha256": "087c43182d0eb4afc82eff88fcd41162e42c58aede057bbf6b635f54d80ea159",
+  "fixedSourceFacing": "reference-model-yaw0-fixed-no-spawn-mirror",
+  "logicalScale": 1,
+  "expectedModelVisualScale": 1,
+  "sourceVisualSampleEpsilon": 1e-06,
+  "paintedWholeKeys": 5,
+  "sourceMotionCount": 2,
+  "sourceStateCount": 6,
+  "sourcePoseSamples": 8,
+  "automaticSpawnFacingMirror": false,
+  "sourceOriginAlreadyRegistered": true,
+  "sourceClockChanged": false,
+  "artApproved": true,
+  "sampledPhaseSequenceApproved": true,
+  "animationLibraryComplete": true,
+  "animationLibraryApproved": false,
+  "nativeEquivalent": false,
+  "runtimeAdmitted": false,
+  "artAndSampledPhaseReview": {
+    "path": "C:/Users/shiry/.codex/art-drafts/factory-maker-finite-phase-static-review-root-r1222/maker-five-key-static-art-and-sampled-registration-review-r1222.json",
+    "sha256": "8b3308fbe9b160b56b3eca5e463cbc58456cfda4ab26433ca34a54f4f3a1ae09"
+  },
+  "originalSourceReferenceDiagnostic": false,
+  "sourceReferenceEvidence": {
+    "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\factory-nine-original-reference-library-r718\\banks\\NUI_NASOD_MAKER\\source-reference-evidence-r718.json",
+    "sha256": "f5db201e3f8c75910f71a42bb4a2a86147413235feabde90432cd6d4ab058bd8",
+    "bytes": 21000
+  },
+  "keys": [
+    {
+      "key": "ref-000",
+      "file": "whole/ref-000.png",
+      "png": {
+        "path": "C:/Users/shiry/.codex/art-drafts/factory-maker-five-pose-candidate-r1210/normalized/ref-000.png",
+        "sha256": "dd3a449544c6c55f325f492279fd30a1a734d56b90d6e045db6f04ae1e911cac"
+      },
+      "rgbaSha256": "4ef45f6122332c22b6a543b36a6846ee5a5ffe70bafb8e4796772aa05e3193b4",
+      "width": 96,
+      "height": 126,
+      "anchor": [
+        48.0,
+        125
+      ]
+    },
+    {
+      "key": "ref-001",
+      "file": "whole/ref-001.png",
+      "png": {
+        "path": "C:/Users/shiry/.codex/art-drafts/factory-maker-five-pose-candidate-r1210/normalized/ref-001.png",
+        "sha256": "deb026272e2a61537294e4cad259f0789e5c5525dfc3329ad3ad6bb0de616f68"
+      },
+      "rgbaSha256": "08c77c8ea319f63e9f17908cbdfe06c0a149642b49e51f5a0a9201383173f68c",
+      "width": 100,
+      "height": 135,
+      "anchor": [
+        50.0,
+        134
+      ]
+    },
+    {
+      "key": "ref-002",
+      "file": "whole/ref-002.png",
+      "png": {
+        "path": "C:/Users/shiry/.codex/art-drafts/factory-maker-five-pose-candidate-r1210/normalized/ref-002.png",
+        "sha256": "0d88ce01fb2eadb2fc9b8093da2854a7e6363f8393048f49897141042559d702"
+      },
+      "rgbaSha256": "01353810e2c022413031e5ef97608497f0c2dd493d3e156d2b010fd58069a80f",
+      "width": 100,
+      "height": 121,
+      "anchor": [
+        50.0,
+        217
+      ]
+    },
+    {
+      "key": "ref-003",
+      "file": "whole/ref-003.png",
+      "png": {
+        "path": "C:/Users/shiry/.codex/art-drafts/factory-maker-five-pose-candidate-r1210/normalized/ref-003.png",
+        "sha256": "438db0fb64765887373703dbfa382087a88b4e9abdf4e1e56f0f1ce2fa6319f8"
+      },
+      "rgbaSha256": "b5f9f3d05ade7f0ea3217ae73ece267cbdcbc0a8eddd8ff54f3e13e04defa5d2",
+      "width": 100,
+      "height": 117,
+      "anchor": [
+        50.0,
+        213
+      ]
+    },
+    {
+      "key": "ref-004",
+      "file": "whole/ref-004.png",
+      "png": {
+        "path": "C:/Users/shiry/.codex/art-drafts/factory-maker-five-pose-candidate-r1210/normalized/ref-004.png",
+        "sha256": "8d34d6909212901c17964ab44e48576677c4eb6aeed00a119d779b3f2d1cf22d"
+      },
+      "rgbaSha256": "f2f668e3d1f52cb6546b65960ba7780ac6a61f1622d23ea31e9979c1bb30a5e2",
+      "width": 100,
+      "height": 133,
+      "anchor": [
+        50.0,
+        132
+      ]
+    }
+  ],
+  "motions": [
+    {
+      "id": "Wait",
+      "sourceMotionDuration": 1.0,
+      "sourceMotionDurationOriginal": 1.0,
+      "phases": [
+        {
+          "sourcePose": "NUI_NASOD_MAKER/pose-000",
+          "paintedWholeKey": "ref-000",
+          "reuseBasis": "保留原 pose/time、signed anchor 与独立 phase 身份；相同有限像素 key 复用，不声明源 RGBA 等同。",
+          "sourceTimeOriginal": 0.0,
+          "sourcePhaseClock": 0.0,
+          "anchor": [
+            48.0,
+            125
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        }
+      ]
+    },
+    {
+      "id": "Making",
+      "sourceMotionDuration": 3.3333332538604736,
+      "sourceMotionDurationOriginal": 3.3333333333333335,
+      "phases": [
+        {
+          "sourcePose": "NUI_NASOD_MAKER/pose-001",
+          "paintedWholeKey": "ref-000",
+          "reuseBasis": "保留原 pose/time、signed anchor 与独立 phase 身份；相同有限像素 key 复用，不声明源 RGBA 等同。",
+          "sourceTimeOriginal": 0.0,
+          "sourcePhaseClock": 0.0,
+          "anchor": [
+            48.0,
+            125
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_NASOD_MAKER/pose-002",
+          "paintedWholeKey": "ref-001",
+          "reuseBasis": "保留原 pose/time、signed anchor 与独立 phase 身份；相同有限像素 key 复用，不声明源 RGBA 等同。",
+          "sourceTimeOriginal": 0.5555555555555556,
+          "sourcePhaseClock": 0.5555555820465088,
+          "anchor": [
+            50.0,
+            134
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_NASOD_MAKER/pose-003",
+          "paintedWholeKey": "ref-002",
+          "reuseBasis": "保留原 pose/time、signed anchor 与独立 phase 身份；相同有限像素 key 复用，不声明源 RGBA 等同。",
+          "sourceTimeOriginal": 1.1111111111111112,
+          "sourcePhaseClock": 1.1111111640930176,
+          "anchor": [
+            50.0,
+            217
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_NASOD_MAKER/pose-004",
+          "paintedWholeKey": "ref-002",
+          "reuseBasis": "保留原 pose/time、signed anchor 与独立 phase 身份；相同有限像素 key 复用，不声明源 RGBA 等同。",
+          "sourceTimeOriginal": 1.6666666666666667,
+          "sourcePhaseClock": 1.6666666269302368,
+          "anchor": [
+            50.0,
+            217
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_NASOD_MAKER/pose-005",
+          "paintedWholeKey": "ref-003",
+          "reuseBasis": "保留原 pose/time、signed anchor 与独立 phase 身份；相同有限像素 key 复用，不声明源 RGBA 等同。",
+          "sourceTimeOriginal": 2.2222222222222223,
+          "sourcePhaseClock": 2.222222328186035,
+          "anchor": [
+            50.0,
+            213
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_NASOD_MAKER/pose-006",
+          "paintedWholeKey": "ref-004",
+          "reuseBasis": "保留原 pose/time、signed anchor 与独立 phase 身份；相同有限像素 key 复用，不声明源 RGBA 等同。",
+          "sourceTimeOriginal": 2.777777777777778,
+          "sourcePhaseClock": 2.777777671813965,
+          "anchor": [
+            50.0,
+            132
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_NASOD_MAKER/pose-007",
+          "paintedWholeKey": "ref-000",
+          "reuseBasis": "保留原 pose/time、signed anchor 与独立 phase 身份；相同有限像素 key 复用，不声明源 RGBA 等同。",
+          "sourceTimeOriginal": 3.3333333333333335,
+          "sourcePhaseClock": 3.3333332538604736,
+          "anchor": [
+            48.0,
+            125
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        }
+      ]
+    }
+  ],
+  "states": [
+    {
+      "state": "NASOD_MAKER_START",
+      "modelClip": "idle",
+      "sourceAnimation": "Wait",
+      "nextState": "",
+      "sourceStateDuration": 1.0,
+      "sourceStateDurationOriginal": 1.0,
+      "sourceMotionDuration": 1.0,
+      "sourceAnimSpeed": 1.0,
+      "sourceLoop": false,
+      "hasSourceShow": false,
+      "sourceShow": false
+    },
+    {
+      "state": "NASOD_MAKER_WAIT",
+      "modelClip": "idle",
+      "sourceAnimation": "Wait",
+      "nextState": "",
+      "sourceStateDuration": 3.0,
+      "sourceStateDurationOriginal": 3,
+      "sourceMotionDuration": 1.0,
+      "sourceAnimSpeed": 1.0,
+      "sourceLoop": false,
+      "hasSourceShow": false,
+      "sourceShow": false
+    },
+    {
+      "state": "NASOD_MAKER_WAIT_RESPAWN_READY",
+      "modelClip": "idle",
+      "sourceAnimation": "Wait",
+      "nextState": "",
+      "sourceStateDuration": 1.0,
+      "sourceStateDurationOriginal": 1.0,
+      "sourceMotionDuration": 1.0,
+      "sourceAnimSpeed": 1.0,
+      "sourceLoop": false,
+      "hasSourceShow": false,
+      "sourceShow": false
+    },
+    {
+      "state": "NASOD_MAKER_RESPAWN",
+      "modelClip": "source-making",
+      "sourceAnimation": "Making",
+      "nextState": "",
+      "sourceStateDuration": 3.3333332538604736,
+      "sourceStateDurationOriginal": 3.3333333333333335,
+      "sourceMotionDuration": 3.3333332538604736,
+      "sourceAnimSpeed": 1.0,
+      "sourceLoop": false,
+      "hasSourceShow": false,
+      "sourceShow": false
+    },
+    {
+      "state": "NASOD_MAKER_DAMAGE",
+      "modelClip": "idle",
+      "sourceAnimation": "Wait",
+      "nextState": "",
+      "sourceStateDuration": 1.0,
+      "sourceStateDurationOriginal": 1.0,
+      "sourceMotionDuration": 1.0,
+      "sourceAnimSpeed": 1.0,
+      "sourceLoop": false,
+      "hasSourceShow": false,
+      "sourceShow": false
+    },
+    {
+      "state": "NASOD_MAKER_DYING",
+      "modelClip": "idle",
+      "sourceAnimation": "Wait",
+      "nextState": "",
+      "sourceStateDuration": 1.0,
+      "sourceStateDurationOriginal": 1.0,
+      "sourceMotionDuration": 1.0,
+      "sourceAnimSpeed": 1.0,
+      "sourceLoop": false,
+      "hasSourceShow": false,
+      "sourceShow": false
+    }
+  ]
+}

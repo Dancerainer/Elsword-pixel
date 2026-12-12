@@ -57,6 +57,6 @@ namespace ElswordPixel {
         public FrameData[] frames;public HitData[] hits;
     }
     [Serializable] public class FrameData { public int x,y,w,h;public string texture;public bool hasAnchor;public float anchorX,anchorY,rootX;public AttackGeometryData attackGeometry; }
-    [Serializable] public class AttackGeometryData { public float[] weaponBase,weaponTip,weaponAttackStart,weaponAttackEnd,rightFoot,leftFoot,rightFootStart,rightFootEnd,leftFootStart,leftFootEnd; }
+    [Serializable] public class AttackGeometryData { public float[] weaponBase,weaponTip,weaponAttackStart,weaponAttackEnd,rightFoot,leftFoot,rightFootStart,rightFootEnd,leftFootStart,leftFootEnd,leftHandStart,leftHandEnd,rightHandStart,rightHandEnd; }
     [Serializable] public class HitData { public float start,end,repeatInterval,damageScale=1;public int rawReaction;public bool damageDefined=true;public string[] enabledAttackBoxes; }
 }

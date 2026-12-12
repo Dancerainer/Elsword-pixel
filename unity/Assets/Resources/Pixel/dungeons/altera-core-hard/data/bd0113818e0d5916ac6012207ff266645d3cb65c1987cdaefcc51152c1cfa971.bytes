@@ -1,0 +1,1768 @@
+{
+  "schema": "core-Extractor-library-mechanism-boundary-v21-r1",
+  "sourcePacket": {
+    "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-core-extractors-art-v21\\source-packet-r1\\handoff.json",
+    "sha256": "e61603722bf160af9cbfa228ba1c963ca0207108aef7264152042e325d5c50bf"
+  },
+  "holds": [
+    {
+      "sourceNPC": "NUI_EL_EXTRACTOR_EARTH",
+      "kind": "el-extractor-earth",
+      "sourceContract": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-mechanics-v16\\npcs\\NUI_EL_EXTRACTOR_EARTH.json",
+        "sha256": "f3316919c04b5ce7b10fa5fdf4ceb92b9cc168b1a49213a29dbac2b5b042048a"
+      },
+      "sourceDynamicStateVisuals": [
+        {
+          "state": "EL_EXTRACTOR_EARTH_START",
+          "sourceVisualFields": {},
+          "sourceParticleSequence": {
+            "1": {
+              "2": 0.01,
+              "3": "RespawnLanding_P01",
+              "5": "",
+              "8": 0,
+              "9": 0,
+              "10": 0,
+              "12": 0,
+              "13": 0,
+              "14": 0,
+              "1": {
+                "$symbol": "FALSE",
+                "$unsupported": "native/global value not resolved"
+              },
+              "4": {
+                "$symbol": "FALSE",
+                "$unsupported": "native/global value not resolved"
+              },
+              "6": {
+                "$symbol": "FALSE",
+                "$unsupported": "native/global value not resolved"
+              },
+              "7": {
+                "$symbol": "FALSE",
+                "$unsupported": "native/global value not resolved"
+              },
+              "11": {
+                "$symbol": "FALSE",
+                "$unsupported": "native/global value not resolved"
+              }
+            },
+            "2": {
+              "2": 0.01,
+              "3": "RespawnLanding_P02",
+              "5": "",
+              "8": 0,
+              "9": 0,
+              "10": 0,
+              "12": 0,
+              "13": 0,
+              "14": 0,
+              "1": {
+                "$symbol": "FALSE",
+                "$unsupported": "native/global value not resolved"
+              },
+              "4": {
+                "$symbol": "FALSE",
+                "$unsupported": "native/global value not resolved"
+              },
+              "6": {
+                "$symbol": "FALSE",
+                "$unsupported": "native/global value not resolved"
+              },
+              "7": {
+                "$symbol": "FALSE",
+                "$unsupported": "native/global value not resolved"
+              },
+              "11": {
+                "$symbol": "FALSE",
+                "$unsupported": "native/global value not resolved"
+              }
+            },
+            "3": {
+              "2": 0.01,
+              "3": "RespawnLanding_P03",
+              "5": "",
+              "8": 0,
+              "9": 0,
+              "10": 0,
+              "12": 0,
+              "13": 0,
+              "14": 0,
+              "1": {
+                "$symbol": "FALSE",
+                "$unsupported": "native/global value not resolved"
+              },
+              "4": {
+                "$symbol": "FALSE",
+                "$unsupported": "native/global value not resolved"
+              },
+              "6": {
+                "$symbol": "FALSE",
+                "$unsupported": "native/global value not resolved"
+              },
+              "7": {
+                "$symbol": "FALSE",
+                "$unsupported": "native/global value not resolved"
+              },
+              "11": {
+                "$symbol": "FALSE",
+                "$unsupported": "native/global value not resolved"
+              }
+            },
+            "4": {
+              "2": 0.01,
+              "3": "RespawnLanding_P04",
+              "5": "",
+              "8": 0,
+              "9": 50,
+              "10": 0,
+              "12": 0,
+              "13": 0,
+              "14": 0,
+              "1": {
+                "$symbol": "FALSE",
+                "$unsupported": "native/global value not resolved"
+              },
+              "4": {
+                "$symbol": "FALSE",
+                "$unsupported": "native/global value not resolved"
+              },
+              "6": {
+                "$symbol": "FALSE",
+                "$unsupported": "native/global value not resolved"
+              },
+              "7": {
+                "$symbol": "FALSE",
+                "$unsupported": "native/global value not resolved"
+              },
+              "11": {
+                "$symbol": "FALSE",
+                "$unsupported": "native/global value not resolved"
+              }
+            },
+            "5": {
+              "2": 0.14,
+              "3": "RespawnLanding_P04",
+              "5": "",
+              "8": 0,
+              "9": 100,
+              "10": 0,
+              "12": 0,
+              "13": 0,
+              "14": 0,
+              "1": {
+                "$symbol": "FALSE",
+                "$unsupported": "native/global value not resolved"
+              },
+              "4": {
+                "$symbol": "FALSE",
+                "$unsupported": "native/global value not resolved"
+              },
+              "6": {
+                "$symbol": "FALSE",
+                "$unsupported": "native/global value not resolved"
+              },
+              "7": {
+                "$symbol": "FALSE",
+                "$unsupported": "native/global value not resolved"
+              },
+              "11": {
+                "$symbol": "FALSE",
+                "$unsupported": "native/global value not resolved"
+              }
+            },
+            "6": {
+              "2": 0.27,
+              "3": "RespawnLanding_P04",
+              "5": "",
+              "8": 0,
+              "9": 200,
+              "10": 0,
+              "12": 0,
+              "13": 0,
+              "14": 0,
+              "1": {
+                "$symbol": "FALSE",
+                "$unsupported": "native/global value not resolved"
+              },
+              "4": {
+                "$symbol": "FALSE",
+                "$unsupported": "native/global value not resolved"
+              },
+              "6": {
+                "$symbol": "FALSE",
+                "$unsupported": "native/global value not resolved"
+              },
+              "7": {
+                "$symbol": "FALSE",
+                "$unsupported": "native/global value not resolved"
+              },
+              "11": {
+                "$symbol": "FALSE",
+                "$unsupported": "native/global value not resolved"
+              }
+            },
+            "7": {
+              "2": 0.4,
+              "3": "RespawnLanding_P04",
+              "5": "",
+              "8": 0,
+              "9": 300,
+              "10": 0,
+              "12": 0,
+              "13": 0,
+              "14": 0,
+              "1": {
+                "$symbol": "FALSE",
+                "$unsupported": "native/global value not resolved"
+              },
+              "4": {
+                "$symbol": "FALSE",
+                "$unsupported": "native/global value not resolved"
+              },
+              "6": {
+                "$symbol": "FALSE",
+                "$unsupported": "native/global value not resolved"
+              },
+              "7": {
+                "$symbol": "FALSE",
+                "$unsupported": "native/global value not resolved"
+              },
+              "11": {
+                "$symbol": "FALSE",
+                "$unsupported": "native/global value not resolved"
+              }
+            },
+            "8": {
+              "2": 0.53,
+              "3": "RespawnLanding_P04",
+              "5": "",
+              "8": 0,
+              "9": 450,
+              "10": 0,
+              "12": 0,
+              "13": 0,
+              "14": 0,
+              "1": {
+                "$symbol": "FALSE",
+                "$unsupported": "native/global value not resolved"
+              },
+              "4": {
+                "$symbol": "FALSE",
+                "$unsupported": "native/global value not resolved"
+              },
+              "6": {
+                "$symbol": "FALSE",
+                "$unsupported": "native/global value not resolved"
+              },
+              "7": {
+                "$symbol": "FALSE",
+                "$unsupported": "native/global value not resolved"
+              },
+              "11": {
+                "$symbol": "FALSE",
+                "$unsupported": "native/global value not resolved"
+              }
+            }
+          }
+        },
+        {
+          "state": "EL_EXTRACTOR_EARTH_WAIT",
+          "sourceVisualFields": {},
+          "sourceParticleSequence": {
+            "1": {
+              "2": 0.01,
+              "3": "Light_El_Extractor_Earth02",
+              "5": "",
+              "8": 0,
+              "9": 160,
+              "10": 0,
+              "1": {
+                "$symbol": "TRUE",
+                "$unsupported": "native/global value not resolved"
+              },
+              "4": {
+                "$symbol": "FALSE",
+                "$unsupported": "native/global value not resolved"
+              },
+              "6": {
+                "$symbol": "TRUE",
+                "$unsupported": "native/global value not resolved"
+              },
+              "7": {
+                "$symbol": "FALSE",
+                "$unsupported": "native/global value not resolved"
+              }
+            },
+            "2": {
+              "2": 0.01,
+              "3": "LightParticle_El_Extractor_Earth01",
+              "5": "",
+              "8": 0,
+              "9": 0,
+              "10": 0,
+              "1": {
+                "$symbol": "FALSE",
+                "$unsupported": "native/global value not resolved"
+              },
+              "4": {
+                "$symbol": "FALSE",
+                "$unsupported": "native/global value not resolved"
+              },
+              "6": {
+                "$symbol": "TRUE",
+                "$unsupported": "native/global value not resolved"
+              },
+              "7": {
+                "$symbol": "FALSE",
+                "$unsupported": "native/global value not resolved"
+              }
+            }
+          }
+        },
+        {
+          "state": "EL_EXTRACTOR_EARTH_DYING",
+          "sourceVisualFields": {},
+          "sourceParticleSequence": {}
+        },
+        {
+          "state": "EL_EXTRACTOR_EARTH_DAMAGE",
+          "sourceVisualFields": {
+            "SHOW": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            }
+          },
+          "sourceParticleSequence": {
+            "1": {
+              "2": 0.01,
+              "3": "Light_El_Extractor_Earth02",
+              "5": "",
+              "8": 0,
+              "9": 160,
+              "10": 0,
+              "1": {
+                "$symbol": "TRUE",
+                "$unsupported": "native/global value not resolved"
+              },
+              "4": {
+                "$symbol": "FALSE",
+                "$unsupported": "native/global value not resolved"
+              },
+              "6": {
+                "$symbol": "TRUE",
+                "$unsupported": "native/global value not resolved"
+              },
+              "7": {
+                "$symbol": "FALSE",
+                "$unsupported": "native/global value not resolved"
+              }
+            },
+            "2": {
+              "2": 0.01,
+              "3": "LightParticle_El_Extractor_Earth01",
+              "5": "",
+              "8": 0,
+              "9": 0,
+              "10": 0,
+              "1": {
+                "$symbol": "FALSE",
+                "$unsupported": "native/global value not resolved"
+              },
+              "4": {
+                "$symbol": "FALSE",
+                "$unsupported": "native/global value not resolved"
+              },
+              "6": {
+                "$symbol": "TRUE",
+                "$unsupported": "native/global value not resolved"
+              },
+              "7": {
+                "$symbol": "FALSE",
+                "$unsupported": "native/global value not resolved"
+              }
+            }
+          }
+        }
+      ],
+      "sourceCallbacks": [
+        {
+          "name": "EL_EXTRACTOR_EARTH_START_FRAME_MOVE",
+          "prototype": 0,
+          "params": 3,
+          "instructionCount": 1,
+          "instructionsSha256": "a3b2aa1d37bc9c519e4376a389da8562b375eb19f4a9dd14caa88caf81ef6aa3",
+          "stringConstants": [],
+          "numbers": [],
+          "executed": false,
+          "implementationPending": true
+        },
+        {
+          "name": "EL_EXTRACTOR_EARTH_START_STATE_END",
+          "prototype": 1,
+          "params": 3,
+          "instructionCount": 1,
+          "instructionsSha256": "a3b2aa1d37bc9c519e4376a389da8562b375eb19f4a9dd14caa88caf81ef6aa3",
+          "stringConstants": [],
+          "numbers": [],
+          "executed": false,
+          "implementationPending": true
+        },
+        {
+          "name": "EL_EXTRACTOR_EARTH_DYING_LAND_STATE_START",
+          "prototype": 2,
+          "params": 3,
+          "instructionCount": 83,
+          "instructionsSha256": "83087e9bc29a2efc121b9b7e383c7bd10a75966df49374347250888e562be0ac",
+          "stringConstants": [
+            "ExplodeImpactSlashRed",
+            "ExplodeImpactRingRed",
+            "Nasod_ExplodeTail",
+            "D3DXVECTOR2",
+            "Nasod_ExplodeSmoke",
+            "GameUnitCreateSequence_LUA",
+            "z",
+            "y",
+            "vPos",
+            "GetPos",
+            "pMajorParticle",
+            "GetMajorParticle",
+            "Explosion.ogg",
+            "PlaySound_LUA"
+          ],
+          "numbers": [
+            30,
+            5
+          ],
+          "executed": false,
+          "implementationPending": true
+        },
+        {
+          "name": "EL_EXTRACTOR_EARTH_WAIT_FRAME_MOVE",
+          "prototype": 3,
+          "params": 3,
+          "instructionCount": 11,
+          "instructionsSha256": "c314387e418fbe878d63e5e33677500a438d3d8ba1bea34645ceb7cc2f76a629",
+          "stringConstants": [
+            "El_Extractor_Wait.ogg",
+            "PlaySound_LUA",
+            "AnimEventTimer_LUA"
+          ],
+          "numbers": [
+            0.01
+          ],
+          "executed": false,
+          "implementationPending": true
+        }
+      ],
+      "sourceBehaviorStatus": "OWNER_CONSUMPTION_NOT_VALIDATED_BY_THIS_LIBRARY",
+      "requiredOwnerScopes": [
+        "source SHOW/visibility/activation",
+        "worldColor/glow/tint",
+        "particles/sounds/explosion",
+        "per-ID buff semantics (NORMAL_A attack, NORMAL_B defence)",
+        "Cylinder05 camera-facing callback for NORMAL IDs",
+        "source root/origin/facing policy"
+      ],
+      "runtimeConsumerProvidedHere": false,
+      "sourceMechanismsChanged": false,
+      "sourceOwnersConsumed": false
+    },
+    {
+      "sourceNPC": "NUI_EL_EXTRACTOR_FIRE",
+      "kind": "el-extractor-fire",
+      "sourceContract": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-mechanics-v16\\npcs\\NUI_EL_EXTRACTOR_FIRE.json",
+        "sha256": "e02123bdbd8ffded359c7c47dc2c5fce61ac777441a554a34e0ecc45d3a8279b"
+      },
+      "sourceDynamicStateVisuals": [
+        {
+          "state": "EL_EXTRACTOR_FIRE_START",
+          "sourceVisualFields": {},
+          "sourceParticleSequence": {}
+        },
+        {
+          "state": "EL_EXTRACTOR_FIRE_WAIT",
+          "sourceVisualFields": {},
+          "sourceParticleSequence": {
+            "1": {
+              "2": 0.01,
+              "3": "Light_El_Extractor_Fire02",
+              "5": "",
+              "8": 0,
+              "9": 160,
+              "10": 0,
+              "1": {
+                "$symbol": "TRUE",
+                "$unsupported": "native/global value not resolved"
+              },
+              "4": {
+                "$symbol": "FALSE",
+                "$unsupported": "native/global value not resolved"
+              },
+              "6": {
+                "$symbol": "TRUE",
+                "$unsupported": "native/global value not resolved"
+              },
+              "7": {
+                "$symbol": "FALSE",
+                "$unsupported": "native/global value not resolved"
+              }
+            },
+            "2": {
+              "2": 0.01,
+              "3": "LightParticle_El_Extractor_Fire01",
+              "5": "",
+              "8": 0,
+              "9": 0,
+              "10": 0,
+              "1": {
+                "$symbol": "FALSE",
+                "$unsupported": "native/global value not resolved"
+              },
+              "4": {
+                "$symbol": "FALSE",
+                "$unsupported": "native/global value not resolved"
+              },
+              "6": {
+                "$symbol": "TRUE",
+                "$unsupported": "native/global value not resolved"
+              },
+              "7": {
+                "$symbol": "FALSE",
+                "$unsupported": "native/global value not resolved"
+              }
+            }
+          }
+        },
+        {
+          "state": "EL_EXTRACTOR_FIRE_DYING",
+          "sourceVisualFields": {},
+          "sourceParticleSequence": {}
+        },
+        {
+          "state": "EL_EXTRACTOR_FIRE_DAMAGE",
+          "sourceVisualFields": {
+            "SHOW": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            }
+          },
+          "sourceParticleSequence": {
+            "1": {
+              "2": 0.01,
+              "3": "Light_El_Extractor_Fire02",
+              "5": "",
+              "8": 0,
+              "9": 160,
+              "10": 0,
+              "1": {
+                "$symbol": "TRUE",
+                "$unsupported": "native/global value not resolved"
+              },
+              "4": {
+                "$symbol": "FALSE",
+                "$unsupported": "native/global value not resolved"
+              },
+              "6": {
+                "$symbol": "TRUE",
+                "$unsupported": "native/global value not resolved"
+              },
+              "7": {
+                "$symbol": "FALSE",
+                "$unsupported": "native/global value not resolved"
+              }
+            },
+            "2": {
+              "2": 0.01,
+              "3": "LightParticle_El_Extractor_Fire01",
+              "5": "",
+              "8": 0,
+              "9": 0,
+              "10": 0,
+              "1": {
+                "$symbol": "FALSE",
+                "$unsupported": "native/global value not resolved"
+              },
+              "4": {
+                "$symbol": "FALSE",
+                "$unsupported": "native/global value not resolved"
+              },
+              "6": {
+                "$symbol": "TRUE",
+                "$unsupported": "native/global value not resolved"
+              },
+              "7": {
+                "$symbol": "FALSE",
+                "$unsupported": "native/global value not resolved"
+              }
+            }
+          }
+        }
+      ],
+      "sourceCallbacks": [
+        {
+          "name": "EL_EXTRACTOR_FIRE_START_FRAME_MOVE",
+          "prototype": 0,
+          "params": 3,
+          "instructionCount": 1,
+          "instructionsSha256": "a3b2aa1d37bc9c519e4376a389da8562b375eb19f4a9dd14caa88caf81ef6aa3",
+          "stringConstants": [],
+          "numbers": [],
+          "executed": false,
+          "implementationPending": true
+        },
+        {
+          "name": "EL_EXTRACTOR_FIRE_START_STATE_END",
+          "prototype": 1,
+          "params": 3,
+          "instructionCount": 1,
+          "instructionsSha256": "a3b2aa1d37bc9c519e4376a389da8562b375eb19f4a9dd14caa88caf81ef6aa3",
+          "stringConstants": [],
+          "numbers": [],
+          "executed": false,
+          "implementationPending": true
+        },
+        {
+          "name": "EL_EXTRACTOR_FIRE_REBOOT_STATE_START",
+          "prototype": 2,
+          "params": 3,
+          "instructionCount": 1,
+          "instructionsSha256": "a3b2aa1d37bc9c519e4376a389da8562b375eb19f4a9dd14caa88caf81ef6aa3",
+          "stringConstants": [],
+          "numbers": [],
+          "executed": false,
+          "implementationPending": true
+        },
+        {
+          "name": "EL_EXTRACTOR_FIRE_DYING_LAND_STATE_START",
+          "prototype": 3,
+          "params": 3,
+          "instructionCount": 83,
+          "instructionsSha256": "83087e9bc29a2efc121b9b7e383c7bd10a75966df49374347250888e562be0ac",
+          "stringConstants": [
+            "ExplodeImpactSlashRed",
+            "ExplodeImpactRingRed",
+            "Nasod_ExplodeTail",
+            "D3DXVECTOR2",
+            "Nasod_ExplodeSmoke",
+            "GameUnitCreateSequence_LUA",
+            "z",
+            "y",
+            "vPos",
+            "GetPos",
+            "pMajorParticle",
+            "GetMajorParticle",
+            "Explosion.ogg",
+            "PlaySound_LUA"
+          ],
+          "numbers": [
+            30,
+            5
+          ],
+          "executed": false,
+          "implementationPending": true
+        },
+        {
+          "name": "EL_EXTRACTOR_FIRE_WAIT_FRAME_MOVE",
+          "prototype": 4,
+          "params": 3,
+          "instructionCount": 11,
+          "instructionsSha256": "c314387e418fbe878d63e5e33677500a438d3d8ba1bea34645ceb7cc2f76a629",
+          "stringConstants": [
+            "El_Extractor_Wait.ogg",
+            "PlaySound_LUA",
+            "AnimEventTimer_LUA"
+          ],
+          "numbers": [
+            0.01
+          ],
+          "executed": false,
+          "implementationPending": true
+        }
+      ],
+      "sourceBehaviorStatus": "OWNER_CONSUMPTION_NOT_VALIDATED_BY_THIS_LIBRARY",
+      "requiredOwnerScopes": [
+        "source SHOW/visibility/activation",
+        "worldColor/glow/tint",
+        "particles/sounds/explosion",
+        "per-ID buff semantics (NORMAL_A attack, NORMAL_B defence)",
+        "Cylinder05 camera-facing callback for NORMAL IDs",
+        "source root/origin/facing policy"
+      ],
+      "runtimeConsumerProvidedHere": false,
+      "sourceMechanismsChanged": false,
+      "sourceOwnersConsumed": false
+    },
+    {
+      "sourceNPC": "NUI_EL_EXTRACTOR_ICE",
+      "kind": "el-extractor-ice",
+      "sourceContract": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-mechanics-v16\\npcs\\NUI_EL_EXTRACTOR_ICE.json",
+        "sha256": "437124156305f4fca1b8bdd4c3d4416554bd2b419d76c64e9f1e6245bc7489cf"
+      },
+      "sourceDynamicStateVisuals": [
+        {
+          "state": "EL_EXTRACTOR_ICE_START",
+          "sourceVisualFields": {},
+          "sourceParticleSequence": {}
+        },
+        {
+          "state": "EL_EXTRACTOR_ICE_WAIT",
+          "sourceVisualFields": {},
+          "sourceParticleSequence": {
+            "1": {
+              "2": 0.01,
+              "3": "Light_El_Extractor_Ice02",
+              "5": "",
+              "8": 0,
+              "9": 160,
+              "10": 0,
+              "1": {
+                "$symbol": "TRUE",
+                "$unsupported": "native/global value not resolved"
+              },
+              "4": {
+                "$symbol": "FALSE",
+                "$unsupported": "native/global value not resolved"
+              },
+              "6": {
+                "$symbol": "TRUE",
+                "$unsupported": "native/global value not resolved"
+              },
+              "7": {
+                "$symbol": "FALSE",
+                "$unsupported": "native/global value not resolved"
+              }
+            },
+            "2": {
+              "2": 0.01,
+              "3": "LightParticle_El_Extractor_Ice01",
+              "5": "",
+              "8": 0,
+              "9": 0,
+              "10": 0,
+              "1": {
+                "$symbol": "FALSE",
+                "$unsupported": "native/global value not resolved"
+              },
+              "4": {
+                "$symbol": "FALSE",
+                "$unsupported": "native/global value not resolved"
+              },
+              "6": {
+                "$symbol": "TRUE",
+                "$unsupported": "native/global value not resolved"
+              },
+              "7": {
+                "$symbol": "FALSE",
+                "$unsupported": "native/global value not resolved"
+              }
+            }
+          }
+        },
+        {
+          "state": "EL_EXTRACTOR_ICE_DYING",
+          "sourceVisualFields": {},
+          "sourceParticleSequence": {}
+        },
+        {
+          "state": "EL_EXTRACTOR_ICE_DAMAGE",
+          "sourceVisualFields": {
+            "SHOW": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            }
+          },
+          "sourceParticleSequence": {
+            "1": {
+              "2": 0.01,
+              "3": "Light_El_Extractor_Ice02",
+              "5": "",
+              "8": 0,
+              "9": 160,
+              "10": 0,
+              "1": {
+                "$symbol": "TRUE",
+                "$unsupported": "native/global value not resolved"
+              },
+              "4": {
+                "$symbol": "FALSE",
+                "$unsupported": "native/global value not resolved"
+              },
+              "6": {
+                "$symbol": "TRUE",
+                "$unsupported": "native/global value not resolved"
+              },
+              "7": {
+                "$symbol": "FALSE",
+                "$unsupported": "native/global value not resolved"
+              }
+            },
+            "2": {
+              "2": 0.01,
+              "3": "LightParticle_El_Extractor_Ice01",
+              "5": "",
+              "8": 0,
+              "9": 0,
+              "10": 0,
+              "1": {
+                "$symbol": "FALSE",
+                "$unsupported": "native/global value not resolved"
+              },
+              "4": {
+                "$symbol": "FALSE",
+                "$unsupported": "native/global value not resolved"
+              },
+              "6": {
+                "$symbol": "TRUE",
+                "$unsupported": "native/global value not resolved"
+              },
+              "7": {
+                "$symbol": "FALSE",
+                "$unsupported": "native/global value not resolved"
+              }
+            }
+          }
+        }
+      ],
+      "sourceCallbacks": [
+        {
+          "name": "EL_EXTRACTOR_ICE_START_FRAME_MOVE",
+          "prototype": 0,
+          "params": 3,
+          "instructionCount": 1,
+          "instructionsSha256": "a3b2aa1d37bc9c519e4376a389da8562b375eb19f4a9dd14caa88caf81ef6aa3",
+          "stringConstants": [],
+          "numbers": [],
+          "executed": false,
+          "implementationPending": true
+        },
+        {
+          "name": "EL_EXTRACTOR_ICE_START_STATE_END",
+          "prototype": 1,
+          "params": 3,
+          "instructionCount": 11,
+          "instructionsSha256": "01ca29aca9f0af0af62b2e823192043d7a05aa83fa1981ba95aa5982e1295301",
+          "stringConstants": [
+            "SetInt_LUA",
+            "SetFlag_LUA"
+          ],
+          "numbers": [],
+          "executed": false,
+          "implementationPending": true
+        },
+        {
+          "name": "EL_EXTRACTOR_ICE_DYING_LAND_STATE_START",
+          "prototype": 2,
+          "params": 3,
+          "instructionCount": 83,
+          "instructionsSha256": "83087e9bc29a2efc121b9b7e383c7bd10a75966df49374347250888e562be0ac",
+          "stringConstants": [
+            "ExplodeImpactSlashRed",
+            "ExplodeImpactRingRed",
+            "Nasod_ExplodeTail",
+            "D3DXVECTOR2",
+            "Nasod_ExplodeSmoke",
+            "GameUnitCreateSequence_LUA",
+            "z",
+            "y",
+            "vPos",
+            "GetPos",
+            "pMajorParticle",
+            "GetMajorParticle",
+            "Explosion.ogg",
+            "PlaySound_LUA"
+          ],
+          "numbers": [
+            30,
+            5
+          ],
+          "executed": false,
+          "implementationPending": true
+        },
+        {
+          "name": "EL_EXTRACTOR_ICE_WAIT_FRAME_MOVE",
+          "prototype": 3,
+          "params": 3,
+          "instructionCount": 11,
+          "instructionsSha256": "c314387e418fbe878d63e5e33677500a438d3d8ba1bea34645ceb7cc2f76a629",
+          "stringConstants": [
+            "El_Extractor_Wait.ogg",
+            "PlaySound_LUA",
+            "AnimEventTimer_LUA"
+          ],
+          "numbers": [
+            0.01
+          ],
+          "executed": false,
+          "implementationPending": true
+        }
+      ],
+      "sourceBehaviorStatus": "OWNER_CONSUMPTION_NOT_VALIDATED_BY_THIS_LIBRARY",
+      "requiredOwnerScopes": [
+        "source SHOW/visibility/activation",
+        "worldColor/glow/tint",
+        "particles/sounds/explosion",
+        "per-ID buff semantics (NORMAL_A attack, NORMAL_B defence)",
+        "Cylinder05 camera-facing callback for NORMAL IDs",
+        "source root/origin/facing policy"
+      ],
+      "runtimeConsumerProvidedHere": false,
+      "sourceMechanismsChanged": false,
+      "sourceOwnersConsumed": false
+    },
+    {
+      "sourceNPC": "NUI_EL_EXTRACTOR_NOVA",
+      "kind": "el-extractor-nova",
+      "sourceContract": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-mechanics-v16\\npcs\\NUI_EL_EXTRACTOR_NOVA.json",
+        "sha256": "19ee7fc9dcca3d1f87b55d113dab4d0e1595fc29d7a72058b1cb7c793cd555af"
+      },
+      "sourceDynamicStateVisuals": [
+        {
+          "state": "EL_EXTRACTOR_NOVA_START",
+          "sourceVisualFields": {},
+          "sourceParticleSequence": {}
+        },
+        {
+          "state": "EL_EXTRACTOR_NOVA_WAIT",
+          "sourceVisualFields": {},
+          "sourceParticleSequence": {
+            "1": {
+              "2": 0.01,
+              "3": "Light_El_Extractor_Noval02",
+              "5": "",
+              "8": 0,
+              "9": 160,
+              "10": 0,
+              "1": {
+                "$symbol": "TRUE",
+                "$unsupported": "native/global value not resolved"
+              },
+              "4": {
+                "$symbol": "FALSE",
+                "$unsupported": "native/global value not resolved"
+              },
+              "6": {
+                "$symbol": "TRUE",
+                "$unsupported": "native/global value not resolved"
+              },
+              "7": {
+                "$symbol": "FALSE",
+                "$unsupported": "native/global value not resolved"
+              }
+            },
+            "2": {
+              "2": 0.01,
+              "3": "LightParticle_El_Extractor_Noval01",
+              "5": "",
+              "8": 0,
+              "9": 0,
+              "10": 0,
+              "1": {
+                "$symbol": "FALSE",
+                "$unsupported": "native/global value not resolved"
+              },
+              "4": {
+                "$symbol": "FALSE",
+                "$unsupported": "native/global value not resolved"
+              },
+              "6": {
+                "$symbol": "TRUE",
+                "$unsupported": "native/global value not resolved"
+              },
+              "7": {
+                "$symbol": "FALSE",
+                "$unsupported": "native/global value not resolved"
+              }
+            }
+          }
+        },
+        {
+          "state": "EL_EXTRACTOR_NOVA_DYING",
+          "sourceVisualFields": {},
+          "sourceParticleSequence": {}
+        },
+        {
+          "state": "EL_EXTRACTOR_NOVA_DAMAGE",
+          "sourceVisualFields": {
+            "SHOW": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            }
+          },
+          "sourceParticleSequence": {
+            "1": {
+              "2": 0.01,
+              "3": "Light_El_Extractor_Noval02",
+              "5": "",
+              "8": 0,
+              "9": 160,
+              "10": 0,
+              "1": {
+                "$symbol": "TRUE",
+                "$unsupported": "native/global value not resolved"
+              },
+              "4": {
+                "$symbol": "FALSE",
+                "$unsupported": "native/global value not resolved"
+              },
+              "6": {
+                "$symbol": "TRUE",
+                "$unsupported": "native/global value not resolved"
+              },
+              "7": {
+                "$symbol": "FALSE",
+                "$unsupported": "native/global value not resolved"
+              }
+            },
+            "2": {
+              "2": 0.01,
+              "3": "LightParticle_El_Extractor_Noval01",
+              "5": "",
+              "8": 0,
+              "9": 0,
+              "10": 0,
+              "1": {
+                "$symbol": "FALSE",
+                "$unsupported": "native/global value not resolved"
+              },
+              "4": {
+                "$symbol": "FALSE",
+                "$unsupported": "native/global value not resolved"
+              },
+              "6": {
+                "$symbol": "TRUE",
+                "$unsupported": "native/global value not resolved"
+              },
+              "7": {
+                "$symbol": "FALSE",
+                "$unsupported": "native/global value not resolved"
+              }
+            }
+          }
+        }
+      ],
+      "sourceCallbacks": [
+        {
+          "name": "EL_EXTRACTOR_NOVA_START_FRAME_MOVE",
+          "prototype": 0,
+          "params": 3,
+          "instructionCount": 1,
+          "instructionsSha256": "a3b2aa1d37bc9c519e4376a389da8562b375eb19f4a9dd14caa88caf81ef6aa3",
+          "stringConstants": [],
+          "numbers": [],
+          "executed": false,
+          "implementationPending": true
+        },
+        {
+          "name": "EL_EXTRACTOR_NOVA_START_STATE_END",
+          "prototype": 1,
+          "params": 3,
+          "instructionCount": 11,
+          "instructionsSha256": "01ca29aca9f0af0af62b2e823192043d7a05aa83fa1981ba95aa5982e1295301",
+          "stringConstants": [
+            "SetInt_LUA",
+            "SetFlag_LUA"
+          ],
+          "numbers": [],
+          "executed": false,
+          "implementationPending": true
+        },
+        {
+          "name": "EL_EXTRACTOR_NOVA_DYING_LAND_STATE_START",
+          "prototype": 2,
+          "params": 3,
+          "instructionCount": 83,
+          "instructionsSha256": "83087e9bc29a2efc121b9b7e383c7bd10a75966df49374347250888e562be0ac",
+          "stringConstants": [
+            "ExplodeImpactSlashRed",
+            "ExplodeImpactRingRed",
+            "Nasod_ExplodeTail",
+            "D3DXVECTOR2",
+            "Nasod_ExplodeSmoke",
+            "GameUnitCreateSequence_LUA",
+            "z",
+            "y",
+            "vPos",
+            "GetPos",
+            "pMajorParticle",
+            "GetMajorParticle",
+            "Explosion.ogg",
+            "PlaySound_LUA"
+          ],
+          "numbers": [
+            30,
+            5
+          ],
+          "executed": false,
+          "implementationPending": true
+        },
+        {
+          "name": "EL_EXTRACTOR_NOVA_WAIT_FRAME_MOVE",
+          "prototype": 3,
+          "params": 3,
+          "instructionCount": 11,
+          "instructionsSha256": "c314387e418fbe878d63e5e33677500a438d3d8ba1bea34645ceb7cc2f76a629",
+          "stringConstants": [
+            "El_Extractor_Wait.ogg",
+            "PlaySound_LUA",
+            "AnimEventTimer_LUA"
+          ],
+          "numbers": [
+            0.01
+          ],
+          "executed": false,
+          "implementationPending": true
+        }
+      ],
+      "sourceBehaviorStatus": "OWNER_CONSUMPTION_NOT_VALIDATED_BY_THIS_LIBRARY",
+      "requiredOwnerScopes": [
+        "source SHOW/visibility/activation",
+        "worldColor/glow/tint",
+        "particles/sounds/explosion",
+        "per-ID buff semantics (NORMAL_A attack, NORMAL_B defence)",
+        "Cylinder05 camera-facing callback for NORMAL IDs",
+        "source root/origin/facing policy"
+      ],
+      "runtimeConsumerProvidedHere": false,
+      "sourceMechanismsChanged": false,
+      "sourceOwnersConsumed": false
+    },
+    {
+      "sourceNPC": "NUI_EL_EXTRACTOR_NORMAL_A",
+      "kind": "el-extractor-normal-a",
+      "sourceContract": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-mechanics-v16\\npcs\\NUI_EL_EXTRACTOR_NORMAL_A.json",
+        "sha256": "2a8a120811eacb35d656f0fdc687af81dc92847edab1f0c3daa8ab672e0eafaa"
+      },
+      "sourceDynamicStateVisuals": [
+        {
+          "state": "EL_EXTRACTOR_NORMAL_A_START",
+          "sourceVisualFields": {},
+          "sourceParticleSequence": {
+            "1": {
+              "2": 0.1,
+              "3": "El_Extractor_WaitStart02_R",
+              "5": "",
+              "8": 0,
+              "9": 50,
+              "10": 0,
+              "1": {
+                "$symbol": "TRUE",
+                "$unsupported": "native/global value not resolved"
+              },
+              "4": {
+                "$symbol": "FALSE",
+                "$unsupported": "native/global value not resolved"
+              },
+              "6": {
+                "$symbol": "TRUE",
+                "$unsupported": "native/global value not resolved"
+              },
+              "7": {
+                "$symbol": "FALSE",
+                "$unsupported": "native/global value not resolved"
+              }
+            },
+            "2": {
+              "2": 0.26,
+              "3": "El_Extractor_WaitStart02_R",
+              "5": "",
+              "8": 0,
+              "9": 100,
+              "10": 0,
+              "1": {
+                "$symbol": "TRUE",
+                "$unsupported": "native/global value not resolved"
+              },
+              "4": {
+                "$symbol": "FALSE",
+                "$unsupported": "native/global value not resolved"
+              },
+              "6": {
+                "$symbol": "TRUE",
+                "$unsupported": "native/global value not resolved"
+              },
+              "7": {
+                "$symbol": "FALSE",
+                "$unsupported": "native/global value not resolved"
+              }
+            },
+            "3": {
+              "2": 0.39,
+              "3": "El_Extractor_WaitStart02_R",
+              "5": "",
+              "8": 0,
+              "9": 150,
+              "10": 0,
+              "1": {
+                "$symbol": "TRUE",
+                "$unsupported": "native/global value not resolved"
+              },
+              "4": {
+                "$symbol": "FALSE",
+                "$unsupported": "native/global value not resolved"
+              },
+              "6": {
+                "$symbol": "TRUE",
+                "$unsupported": "native/global value not resolved"
+              },
+              "7": {
+                "$symbol": "FALSE",
+                "$unsupported": "native/global value not resolved"
+              }
+            },
+            "4": {
+              "2": 0.52,
+              "3": "El_Extractor_WaitStart02_R",
+              "5": "",
+              "8": 0,
+              "9": 200,
+              "10": 0,
+              "1": {
+                "$symbol": "TRUE",
+                "$unsupported": "native/global value not resolved"
+              },
+              "4": {
+                "$symbol": "FALSE",
+                "$unsupported": "native/global value not resolved"
+              },
+              "6": {
+                "$symbol": "TRUE",
+                "$unsupported": "native/global value not resolved"
+              },
+              "7": {
+                "$symbol": "FALSE",
+                "$unsupported": "native/global value not resolved"
+              }
+            },
+            "5": {
+              "2": 0.65,
+              "3": "El_Extractor_WaitStart02_R",
+              "5": "",
+              "8": 0,
+              "9": 250,
+              "10": 0,
+              "1": {
+                "$symbol": "TRUE",
+                "$unsupported": "native/global value not resolved"
+              },
+              "4": {
+                "$symbol": "FALSE",
+                "$unsupported": "native/global value not resolved"
+              },
+              "6": {
+                "$symbol": "TRUE",
+                "$unsupported": "native/global value not resolved"
+              },
+              "7": {
+                "$symbol": "FALSE",
+                "$unsupported": "native/global value not resolved"
+              }
+            },
+            "6": {
+              "2": 0.01,
+              "3": "Ground_ShockWave01",
+              "5": "",
+              "8": 0,
+              "9": 0,
+              "10": 0,
+              "1": {
+                "$symbol": "TRUE",
+                "$unsupported": "native/global value not resolved"
+              },
+              "4": {
+                "$symbol": "FALSE",
+                "$unsupported": "native/global value not resolved"
+              },
+              "6": {
+                "$symbol": "TRUE",
+                "$unsupported": "native/global value not resolved"
+              },
+              "7": {
+                "$symbol": "FALSE",
+                "$unsupported": "native/global value not resolved"
+              }
+            },
+            "7": {
+              "2": 0.65,
+              "3": "El_Extractor_WaitStart03_Light_R",
+              "5": "",
+              "8": 0,
+              "9": 200,
+              "10": 0,
+              "1": {
+                "$symbol": "TRUE",
+                "$unsupported": "native/global value not resolved"
+              },
+              "4": {
+                "$symbol": "FALSE",
+                "$unsupported": "native/global value not resolved"
+              },
+              "6": {
+                "$symbol": "FALSE",
+                "$unsupported": "native/global value not resolved"
+              },
+              "7": {
+                "$symbol": "FALSE",
+                "$unsupported": "native/global value not resolved"
+              }
+            },
+            "8": {
+              "2": 0.65,
+              "3": "El_Extractor_WaitStart01_R",
+              "5": "",
+              "8": 0,
+              "9": 200,
+              "10": 0,
+              "1": {
+                "$symbol": "TRUE",
+                "$unsupported": "native/global value not resolved"
+              },
+              "4": {
+                "$symbol": "FALSE",
+                "$unsupported": "native/global value not resolved"
+              },
+              "6": {
+                "$symbol": "FALSE",
+                "$unsupported": "native/global value not resolved"
+              },
+              "7": {
+                "$symbol": "FALSE",
+                "$unsupported": "native/global value not resolved"
+              }
+            }
+          }
+        },
+        {
+          "state": "EL_EXTRACTOR_NORMAL_A_WAIT",
+          "sourceVisualFields": {},
+          "sourceParticleSequence": {}
+        },
+        {
+          "state": "EL_EXTRACTOR_NORMAL_A_BUFF",
+          "sourceVisualFields": {},
+          "sourceParticleSequence": {}
+        },
+        {
+          "state": "EL_EXTRACTOR_NORMAL_A_DAMAGE",
+          "sourceVisualFields": {},
+          "sourceParticleSequence": {}
+        },
+        {
+          "state": "EL_EXTRACTOR_NORMAL_A_DYING",
+          "sourceVisualFields": {},
+          "sourceParticleSequence": {}
+        }
+      ],
+      "sourceCallbacks": [
+        {
+          "name": "EL_EXTRACTOR_NORMAL_A_START_CAMERA_MOVE",
+          "prototype": 0,
+          "params": 3,
+          "instructionCount": 25,
+          "instructionsSha256": "954732b8b8bc8672671107b3e52f6ecfc42cff268fb4d78fb60f40444799dc0c",
+          "stringConstants": [
+            "D3DXVECTOR2",
+            "D3DXVECTOR3",
+            "PartsLookDirectCamera_LUA",
+            "camera",
+            "GetX2Camera",
+            "pos",
+            "Cylinder05",
+            "GetBonePos_LUA"
+          ],
+          "numbers": [],
+          "executed": false,
+          "implementationPending": true
+        },
+        {
+          "name": "EL_EXTRACTOR_NORMAL_A_BUFF_STATE_START",
+          "prototype": 1,
+          "params": 3,
+          "instructionCount": 40,
+          "instructionsSha256": "1a58c452065f04aad70bd7720a9bdf901f9815b0014c061cc8dd79d41024d4a6",
+          "stringConstants": [
+            "BFI_NPC_MAGIC_ATTACK_ACCEL",
+            "BFI_NPC_PHYSIC_ATTACK_ACCEL",
+            "BUFF_FACTOR_ID",
+            "SetBuffFactorToGameUnitByBuffFactorID_LUA",
+            "GetNowHP_LUA",
+            "GetPos",
+            "GetDistanceFrom",
+            "GetNPCUnit",
+            "GetNPCUnitListSize"
+          ],
+          "numbers": [
+            1
+          ],
+          "executed": false,
+          "implementationPending": true
+        },
+        {
+          "name": "EL_EXTRACTOR_NORMAL_A_DYING_STATE_START",
+          "prototype": 2,
+          "params": 3,
+          "instructionCount": 83,
+          "instructionsSha256": "83087e9bc29a2efc121b9b7e383c7bd10a75966df49374347250888e562be0ac",
+          "stringConstants": [
+            "ExplodeImpactSlashRed",
+            "ExplodeImpactRingRed",
+            "Nasod_ExplodeTail",
+            "D3DXVECTOR2",
+            "Nasod_ExplodeSmoke",
+            "GameUnitCreateSequence_LUA",
+            "z",
+            "y",
+            "vPos",
+            "GetPos",
+            "pMajorParticle",
+            "GetMajorParticle",
+            "Explosion.ogg",
+            "PlaySound_LUA"
+          ],
+          "numbers": [
+            30,
+            5
+          ],
+          "executed": false,
+          "implementationPending": true
+        }
+      ],
+      "sourceBehaviorStatus": "OWNER_CONSUMPTION_NOT_VALIDATED_BY_THIS_LIBRARY",
+      "requiredOwnerScopes": [
+        "source SHOW/visibility/activation",
+        "worldColor/glow/tint",
+        "particles/sounds/explosion",
+        "per-ID buff semantics (NORMAL_A attack, NORMAL_B defence)",
+        "Cylinder05 camera-facing callback for NORMAL IDs",
+        "source root/origin/facing policy"
+      ],
+      "runtimeConsumerProvidedHere": false,
+      "sourceMechanismsChanged": false,
+      "sourceOwnersConsumed": false
+    },
+    {
+      "sourceNPC": "NUI_EL_EXTRACTOR_NORMAL_B",
+      "kind": "el-extractor-normal-b",
+      "sourceContract": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-mechanics-v16\\npcs\\NUI_EL_EXTRACTOR_NORMAL_B.json",
+        "sha256": "e11ca4e5793e685936e8e75cacf9d5579673c14bbe0d6da0e0e076a3d2972813"
+      },
+      "sourceDynamicStateVisuals": [
+        {
+          "state": "EL_EXTRACTOR_NORMAL_B_START",
+          "sourceVisualFields": {},
+          "sourceParticleSequence": {
+            "1": {
+              "2": 0.1,
+              "3": "El_Extractor_WaitStart02_G",
+              "5": "",
+              "8": 0,
+              "9": 50,
+              "10": 0,
+              "1": {
+                "$symbol": "TRUE",
+                "$unsupported": "native/global value not resolved"
+              },
+              "4": {
+                "$symbol": "FALSE",
+                "$unsupported": "native/global value not resolved"
+              },
+              "6": {
+                "$symbol": "TRUE",
+                "$unsupported": "native/global value not resolved"
+              },
+              "7": {
+                "$symbol": "FALSE",
+                "$unsupported": "native/global value not resolved"
+              }
+            },
+            "2": {
+              "2": 0.26,
+              "3": "El_Extractor_WaitStart02_G",
+              "5": "",
+              "8": 0,
+              "9": 100,
+              "10": 0,
+              "1": {
+                "$symbol": "TRUE",
+                "$unsupported": "native/global value not resolved"
+              },
+              "4": {
+                "$symbol": "FALSE",
+                "$unsupported": "native/global value not resolved"
+              },
+              "6": {
+                "$symbol": "TRUE",
+                "$unsupported": "native/global value not resolved"
+              },
+              "7": {
+                "$symbol": "FALSE",
+                "$unsupported": "native/global value not resolved"
+              }
+            },
+            "3": {
+              "2": 0.39,
+              "3": "El_Extractor_WaitStart02_G",
+              "5": "",
+              "8": 0,
+              "9": 150,
+              "10": 0,
+              "1": {
+                "$symbol": "TRUE",
+                "$unsupported": "native/global value not resolved"
+              },
+              "4": {
+                "$symbol": "FALSE",
+                "$unsupported": "native/global value not resolved"
+              },
+              "6": {
+                "$symbol": "TRUE",
+                "$unsupported": "native/global value not resolved"
+              },
+              "7": {
+                "$symbol": "FALSE",
+                "$unsupported": "native/global value not resolved"
+              }
+            },
+            "4": {
+              "2": 0.52,
+              "3": "El_Extractor_WaitStart02_G",
+              "5": "",
+              "8": 0,
+              "9": 200,
+              "10": 0,
+              "1": {
+                "$symbol": "TRUE",
+                "$unsupported": "native/global value not resolved"
+              },
+              "4": {
+                "$symbol": "FALSE",
+                "$unsupported": "native/global value not resolved"
+              },
+              "6": {
+                "$symbol": "TRUE",
+                "$unsupported": "native/global value not resolved"
+              },
+              "7": {
+                "$symbol": "FALSE",
+                "$unsupported": "native/global value not resolved"
+              }
+            },
+            "5": {
+              "2": 0.65,
+              "3": "El_Extractor_WaitStart02_G",
+              "5": "",
+              "8": 0,
+              "9": 250,
+              "10": 0,
+              "1": {
+                "$symbol": "TRUE",
+                "$unsupported": "native/global value not resolved"
+              },
+              "4": {
+                "$symbol": "FALSE",
+                "$unsupported": "native/global value not resolved"
+              },
+              "6": {
+                "$symbol": "TRUE",
+                "$unsupported": "native/global value not resolved"
+              },
+              "7": {
+                "$symbol": "FALSE",
+                "$unsupported": "native/global value not resolved"
+              }
+            },
+            "6": {
+              "2": 0.01,
+              "3": "Ground_ShockWave01",
+              "5": "",
+              "8": 0,
+              "9": 0,
+              "10": 0,
+              "1": {
+                "$symbol": "TRUE",
+                "$unsupported": "native/global value not resolved"
+              },
+              "4": {
+                "$symbol": "FALSE",
+                "$unsupported": "native/global value not resolved"
+              },
+              "6": {
+                "$symbol": "TRUE",
+                "$unsupported": "native/global value not resolved"
+              },
+              "7": {
+                "$symbol": "FALSE",
+                "$unsupported": "native/global value not resolved"
+              }
+            },
+            "7": {
+              "2": 0.65,
+              "3": "El_Extractor_WaitStart03_Light_G",
+              "5": "",
+              "8": 0,
+              "9": 200,
+              "10": 0,
+              "1": {
+                "$symbol": "TRUE",
+                "$unsupported": "native/global value not resolved"
+              },
+              "4": {
+                "$symbol": "FALSE",
+                "$unsupported": "native/global value not resolved"
+              },
+              "6": {
+                "$symbol": "FALSE",
+                "$unsupported": "native/global value not resolved"
+              },
+              "7": {
+                "$symbol": "FALSE",
+                "$unsupported": "native/global value not resolved"
+              }
+            },
+            "8": {
+              "2": 0.65,
+              "3": "El_Extractor_WaitStart01_G",
+              "5": "",
+              "8": 0,
+              "9": 200,
+              "10": 0,
+              "1": {
+                "$symbol": "TRUE",
+                "$unsupported": "native/global value not resolved"
+              },
+              "4": {
+                "$symbol": "FALSE",
+                "$unsupported": "native/global value not resolved"
+              },
+              "6": {
+                "$symbol": "FALSE",
+                "$unsupported": "native/global value not resolved"
+              },
+              "7": {
+                "$symbol": "FALSE",
+                "$unsupported": "native/global value not resolved"
+              }
+            }
+          }
+        },
+        {
+          "state": "EL_EXTRACTOR_NORMAL_B_WAIT",
+          "sourceVisualFields": {},
+          "sourceParticleSequence": {}
+        },
+        {
+          "state": "EL_EXTRACTOR_NORMAL_B_BUFF",
+          "sourceVisualFields": {},
+          "sourceParticleSequence": {}
+        },
+        {
+          "state": "EL_EXTRACTOR_NORMAL_B_DAMAGE",
+          "sourceVisualFields": {},
+          "sourceParticleSequence": {}
+        },
+        {
+          "state": "EL_EXTRACTOR_NORMAL_B_DYING",
+          "sourceVisualFields": {},
+          "sourceParticleSequence": {}
+        }
+      ],
+      "sourceCallbacks": [
+        {
+          "name": "EL_EXTRACTOR_NORMAL_B_START_CAMERA_MOVE",
+          "prototype": 0,
+          "params": 3,
+          "instructionCount": 25,
+          "instructionsSha256": "954732b8b8bc8672671107b3e52f6ecfc42cff268fb4d78fb60f40444799dc0c",
+          "stringConstants": [
+            "D3DXVECTOR2",
+            "D3DXVECTOR3",
+            "PartsLookDirectCamera_LUA",
+            "camera",
+            "GetX2Camera",
+            "pos",
+            "Cylinder05",
+            "GetBonePos_LUA"
+          ],
+          "numbers": [],
+          "executed": false,
+          "implementationPending": true
+        },
+        {
+          "name": "EL_EXTRACTOR_NORMAL_B_BUFF_STATE_START",
+          "prototype": 1,
+          "params": 3,
+          "instructionCount": 40,
+          "instructionsSha256": "1a58c452065f04aad70bd7720a9bdf901f9815b0014c061cc8dd79d41024d4a6",
+          "stringConstants": [
+            "BFI_NPC_MAGIC_DEFENCE_ACCEL",
+            "BFI_NPC_PHYSIC_DEFENCE_ACCEL",
+            "BUFF_FACTOR_ID",
+            "SetBuffFactorToGameUnitByBuffFactorID_LUA",
+            "GetNowHP_LUA",
+            "GetPos",
+            "GetDistanceFrom",
+            "GetNPCUnit",
+            "GetNPCUnitListSize"
+          ],
+          "numbers": [
+            1
+          ],
+          "executed": false,
+          "implementationPending": true
+        },
+        {
+          "name": "EL_EXTRACTOR_NORMAL_B_DYING_STATE_START",
+          "prototype": 2,
+          "params": 3,
+          "instructionCount": 83,
+          "instructionsSha256": "83087e9bc29a2efc121b9b7e383c7bd10a75966df49374347250888e562be0ac",
+          "stringConstants": [
+            "ExplodeImpactSlashRed",
+            "ExplodeImpactRingRed",
+            "Nasod_ExplodeTail",
+            "D3DXVECTOR2",
+            "Nasod_ExplodeSmoke",
+            "GameUnitCreateSequence_LUA",
+            "z",
+            "y",
+            "vPos",
+            "GetPos",
+            "pMajorParticle",
+            "GetMajorParticle",
+            "Explosion.ogg",
+            "PlaySound_LUA"
+          ],
+          "numbers": [
+            30,
+            5
+          ],
+          "executed": false,
+          "implementationPending": true
+        }
+      ],
+      "sourceBehaviorStatus": "OWNER_CONSUMPTION_NOT_VALIDATED_BY_THIS_LIBRARY",
+      "requiredOwnerScopes": [
+        "source SHOW/visibility/activation",
+        "worldColor/glow/tint",
+        "particles/sounds/explosion",
+        "per-ID buff semantics (NORMAL_A attack, NORMAL_B defence)",
+        "Cylinder05 camera-facing callback for NORMAL IDs",
+        "source root/origin/facing policy"
+      ],
+      "runtimeConsumerProvidedHere": false,
+      "sourceMechanismsChanged": false,
+      "sourceOwnersConsumed": false
+    }
+  ],
+  "sourceBehaviorsNotCountedAsConsumed": true,
+  "pixelCoreHighlightOnly": true,
+  "boundary": "Approved static material color/highlights are body pixels. They do not consume original particle light, glow, worldColor, source SHOW/activation, sound, buff, camera-facing or explosion callbacks. Shared NORMAL body does not merge attack/defence semantics or R/G start FX.",
+  "actualUnityExecuted": false,
+  "runtimeAdmitted": false
+}

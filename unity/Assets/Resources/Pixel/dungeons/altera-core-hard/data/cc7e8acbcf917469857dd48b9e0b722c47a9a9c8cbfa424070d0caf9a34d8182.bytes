@@ -1,0 +1,181 @@
+{
+  "id": "el-extractor-ice",
+  "sourceNPC": "NUI_EL_EXTRACTOR_ICE",
+  "artVersion": "core-extractors-approved-whole-v21-r1",
+  "artMethod": "builtin-imagegen-five-approved-complete-wholes-six-source-identities",
+  "logicalScale": 1,
+  "standingHeight": 76.36839840794966,
+  "sourceStandingHeight": 76.36839840794966,
+  "sourceNativeRasterSize": [
+    46,
+    76
+  ],
+  "sourceGeometryIncludesNpcScale": true,
+  "sourceNpcScaleAlreadyBaked": 1,
+  "expectedModelVisualScale": 1,
+  "requiredTextureFilter": "Point",
+  "atlas": {
+    "image": "../../shared/ice.png",
+    "frameWidth": 46,
+    "frameHeight": 76,
+    "groundAnchor": [
+      23.0,
+      76
+    ]
+  },
+  "paintedPoseCount": 1,
+  "sharedPaintedPoseAssetId": "extractor-ice-whole-v21-r1",
+  "newDrawingContribution": 1,
+  "globalUniqueNewWholeDrawings": 5,
+  "paintedPoseCountIsPerLibraryReferenceNotNewDrawingCount": true,
+  "semanticDistinctWholePoseCount": 1,
+  "sourcePoseSamplesCountedAsPainted": 0,
+  "sourceRulesSha256": "863c195c11bd11aef5c7a57bddbf0e05a27590369b7fbcf5e7b9d72675f5ae72",
+  "fixedSourceFacing": "+X",
+  "automaticSpawnFacingMirror": false,
+  "clips": [
+    {
+      "id": "source-wait-once",
+      "fps": 60,
+      "durationSeconds": 1.0,
+      "loop": false,
+      "sourceAnimation": "Wait",
+      "sourceAnimSpeed": 1,
+      "sourceMotionDuration": 1.0,
+      "sourceStateDuration": 1,
+      "sourceStateAliases": [
+        "EL_EXTRACTOR_ICE_START",
+        "EL_EXTRACTOR_ICE_DYING",
+        "EL_EXTRACTOR_ICE_DAMAGE"
+      ],
+      "sourceStateExpiries": [
+        {
+          "id": "EL_EXTRACTOR_ICE_START",
+          "seconds": 1,
+          "loop": false
+        },
+        {
+          "id": "EL_EXTRACTOR_ICE_DYING",
+          "seconds": 1.0,
+          "loop": false
+        },
+        {
+          "id": "EL_EXTRACTOR_ICE_DAMAGE",
+          "seconds": 1.0,
+          "loop": false
+        }
+      ],
+      "wholeBodyOffset": [
+        0,
+        0
+      ],
+      "offsetAlreadyInFrameAnchor": true,
+      "sourceStateExpirySeparateFromMotionPlayback": true,
+      "frames": [
+        {
+          "rect": [
+            0,
+            0,
+            46,
+            76
+          ],
+          "anchor": [
+            23.0,
+            76
+          ],
+          "paintedPoseKey": "extractor-ice-whole-v21-r1"
+        }
+      ]
+    },
+    {
+      "id": "idle",
+      "fps": 60,
+      "durationSeconds": 1.0,
+      "loop": true,
+      "sourceAnimation": "Wait",
+      "sourceAnimSpeed": 1,
+      "sourceMotionDuration": 1.0,
+      "sourceStateDuration": 1.0,
+      "sourceStateAliases": [
+        "EL_EXTRACTOR_ICE_WAIT"
+      ],
+      "sourceStateExpiries": [
+        {
+          "id": "EL_EXTRACTOR_ICE_WAIT",
+          "seconds": 1.0,
+          "loop": true
+        }
+      ],
+      "wholeBodyOffset": [
+        0,
+        0
+      ],
+      "offsetAlreadyInFrameAnchor": true,
+      "sourceStateExpirySeparateFromMotionPlayback": true,
+      "frames": [
+        {
+          "rect": [
+            0,
+            0,
+            46,
+            76
+          ],
+          "anchor": [
+            23.0,
+            76
+          ],
+          "paintedPoseKey": "extractor-ice-whole-v21-r1"
+        }
+      ]
+    }
+  ],
+  "sourceOriginEvidence": {
+    "sourceIdentity": {
+      "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\remaining-art-v21\\geometry\\NUI_EL_EXTRACTOR_ICE\\identity.json",
+      "sha256": "6f99961649dceb178c97a841a9d40904a19900cc2ba9ac6605910e6d4b813fbb"
+    },
+    "sourceContract": {
+      "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-mechanics-v16\\npcs\\NUI_EL_EXTRACTOR_ICE.json",
+      "sha256": "437124156305f4fca1b8bdd4c3d4416554bd2b419d76c64e9f1e6245bc7489cf"
+    },
+    "sourceCommonReferenceOffset": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "sourceWaitFloorNative": -0.2291621507392847,
+    "sourceWaitFloorLogical": -0.06416540220699972,
+    "sourceDisplayRotationY": 0.0,
+    "sourceCanvas": [
+      512,
+      512
+    ],
+    "sourceCanvasRoot": [
+      256,
+      448
+    ],
+    "nativeFrameAnchor": [
+      23.0,
+      76
+    ],
+    "sourceOriginAdapterChanged": false,
+    "additionalWholeOffsetApplied": [
+      0,
+      0
+    ]
+  },
+  "sourceWaitFloorLogical": -0.06416540220699972,
+  "sourceOriginAdapterChanged": false,
+  "staticArtApproval": {
+    "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-core-extractors-independent-root-v21\\review-r1.json",
+    "sha256": "22c0a2f31a87a62f133f6636813519d6c723101c64bda6b9b70368fe1d186a0f"
+  },
+  "wholeRGBAsha256": "e1851a99af2ff4b315ebdb3fc15109b2b8912bfd58fd4b41f3add59b45579783",
+  "compactExposurePolicy": "One immutable approved whole per source animation/speed/loop/state-expiry group; no copied exposures. Existing Pose clamps frame0. Motion playback duration remains motion/speed; source model state expiry is a separate value.",
+  "artApproved": true,
+  "animationLibraryComplete": true,
+  "animationLibraryApproved": false,
+  "runtimeAdmitted": false,
+  "mechanismsOwnedByModelAndFx": true,
+  "mechanismConsumptionValidatedHere": false
+}

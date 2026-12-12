@@ -412,6 +412,14 @@ namespace ElswordPixel
                         facing=facing,hp=spec.boss?480:110,maxHp=spec.boss?480:110,active=true,aiEnabled=true,countsForClear=false,
                         nativeDepth=e.nativeDepth,encounterIndex=e.encounterIndex,sourceKeyCode=Math.Max(0,keyCode)};
                     if(call.name=="CreateNPCReqAlly"){child.regionalAlly=true;child.passive=true;}
+                    // Magmanta queues ice in staggered bursts. Its push signature
+                    // ends in delay, active, key code. The key triggers the drop
+                    // even when nobody is standing on the landing platform.
+                    if(call.name=="PushCreateNPCReq_Lua"&&npc=="NUI_ICE_ROCK"&&e.kind=="magmanta"){
+                        child.sourceKeyCode=Math.Max(0,RegionId(RegionArg(raw,offset+7)));
+                        float delay=RegionNumber(spawnOptions);
+                        if(Finite(delay)&&delay>0)child.spawnDelay=elapsed+delay;
+                    }
                     child.spawnX=child.x;regionSummons.Add(child);return child;
                 }
                 case "IsSprigganBigHideState":
@@ -459,8 +467,13 @@ namespace ElswordPixel
         void FlushRegionSummons()
         {
             if(regionSummons.Count==0)return;
-            enemies.AddRange(regionSummons);
-            regionSummons.Clear();
+            int pending=0;
+            for(int i=0;i<regionSummons.Count;i++){
+                var child=regionSummons[i];
+                if(child.spawnDelay>elapsed+.00001f)regionSummons[pending++]=child;
+                else {child.spawnDelay=0;enemies.Add(child);}
+            }
+            regionSummons.RemoveRange(pending,regionSummons.Count-pending);
         }
     }
 }

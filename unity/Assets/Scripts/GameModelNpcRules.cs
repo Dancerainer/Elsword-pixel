@@ -257,7 +257,15 @@ namespace ElswordPixel {
             }
         }
         void InterruptNpcAction(Enemy enemy){if(enemy==null)return;if(PlainPairInterruptR1258(enemy))return;OnCargoSourceStateExitedV21(enemy);OnAlteraAirshipStateExitedV20(enemy);OnDragonStateExitV20(enemy,NpcState(enemy));OnBelowMiniUpWaitExitV20(enemy,NpcState(enemy));OnBelowTunnelStateExitV20(enemy,NpcState(enemy));OnBelowFortExitV20(enemy,NpcState(enemy));OnBelowFxStateExitV20(enemy);OnBelowBombExitV20(enemy,NpcState(enemy));OnBelowVisibilityStateExitedV21(enemy,NpcState(enemy));OnMine2PresentationStateExitedV21(enemy);OnMine2SourceStateExitV20(enemy,NpcState(enemy));CancelNpcMechanismRequest(enemy);CancelNpcStateSounds(enemy);OnBelowVisibilityInterruptedV21(enemy);enemy.npcState="";enemy.npcTime=enemy.npcDecisionElapsed=enemy.npcVelocityX=0;enemy.npcVelocityIndex=enemy.npcVelocityMode=0;enemy.npcNextHits=new float[0];}
+        bool InjuryBlocksNpcDash(Enemy enemy,NpcStateDefinition state){
+            var profile=NpcProfile(enemy);
+            // Only an explicitly authored dash locomotion state is blocked.
+            // Walking, airborne reactions and boss charge attacks still run.
+            return !EnemyDashAllowed(enemy)&&profile!=null&&state!=null&&state.id==profile.walkState&&state.hits.Length==0&&
+                (state.clip=="run"||state.id=="DASH"||state.id.EndsWith("_DASH",StringComparison.Ordinal));
+        }
         void EnterNpcState(Enemy enemy,NpcStateDefinition state){
+            if(InjuryBlocksNpcDash(enemy,state)){var p=NpcProfile(enemy);state=npcStates[p.id+"/"+p.waitState];}
             state=SimpleDangerEntryState(enemy,state);
             if(CloneComboV45(state.id))cloneComboContactsV45.Remove(enemy);
             ResetGuardianEntryV36(enemy);PlainPairOnStateExitedR1258(enemy,NpcState(enemy));
@@ -335,7 +343,7 @@ namespace ElswordPixel {
                     }
                     if(TryNasodSprayFarAttackV35(enemy,state,distance)||TryPlainDrillerFarAttackV35(enemy,state,distance)||TryFarCannonV45(enemy,state,distance))return true;
                 }
-                bool moving=(!repairSupport||enemy.alerted)&&Math.Abs(dx)>profile.approachDistance;string desired=moving?profile.walkState:profile.waitState;
+                bool moving=(!repairSupport||enemy.alerted)&&Math.Abs(dx)>profile.approachDistance&&!InjuryBlocksNpcDash(enemy,npcStates[profile.id+"/"+profile.walkState]);string desired=moving?profile.walkState:profile.waitState;
                 if(state.id!=desired){if(!TryEnterNpcState(enemy,npcStates[profile.id+"/"+desired]))return true;state=NpcState(enemy);}
                 if(moving)MoveAlongGround(enemy,enemy.x+enemy.facing*state.walkSpeed*dt);
                 if(TryGuardianWait3V36(enemy,state,dt))return true;
@@ -373,6 +381,11 @@ namespace ElswordPixel {
                 if(hit.nextDamageCallbackPending){if(float.IsNegativeInfinity(enemy.npcNextHits[i]))TraceNpc(enemy,"pending-native-damage-callback",i);enemy.npcNextHits[i]=float.PositiveInfinity;continue;}
                 bool contact=false;
                 for(float at=lo;at<=hi+.00001f;at=Math.Min(hi,at+1f/120)){
+                    if((state.id=="SPIKEBOARD_HERB_ATTACK"||state.id=="WOOD_POST_TRAP_ATTACK")&&
+                        !BoardOverlapsPlayer(enemy,state,at)){
+                        if(at>=hi)break;
+                        continue;
+                    }
                     // Fast vines can cross a small target between adjacent
                     // exported 60Hz samples. Interpolate the original helper
                     // candidates at each contact substep instead of rounding

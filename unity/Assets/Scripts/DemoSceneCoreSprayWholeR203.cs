@@ -61,7 +61,7 @@ namespace ElswordPixel { public sealed partial class DemoScene {
   if(!TryCoreReactionDisplayV32(e,out displayState,out displayTime)){renderer.enabled=false;renderer.sprite=null;CoreSprayWholeMissingStateHoldsR203++;CoreSprayWholeLastSelectionR203=null;return true;}
   PreviewRequire(e.kind=="nasod-spray-ice"&&e.visualScale==1,"Spray1.2 source scale is already baked; extra scale must stay1");
   var selected=coreSprayWholeLookupR203.Select(displayState,displayTime);var key=selected.Whole;
-  RecordMonsterPixelSourceV53(e,renderer,"Core/Spray",displayState,selected.State.Motion,(float)selected.SourceMotionClock,1,(float)selected.State.OriginalAddRotateZ);
+  RecordMonsterPixelSourceV53(e,renderer,"Core/Spray",displayState,selected.State.Motion,(float)selected.SourceMotionClock,0,(float)selected.State.OriginalAddRotateZ*(e.facing<0?-1:1));
   DrawCoreSprayRegisteredWholeR203(key,selected.State.OriginalAddRotateZ,renderer,RenderEnemyPosition(e));
   RecordCoreSpraySelectionV35(e,renderer,selected);
   CoreSprayWholeLastSelectionR203=selected;CoreSprayWholeDrawsR203++;if(selected.OutsideFiniteRange)CoreSprayWholeOutsideFiniteHoldsR203++;return true;

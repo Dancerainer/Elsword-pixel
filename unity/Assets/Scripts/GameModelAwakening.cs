@@ -84,14 +84,17 @@ namespace ElswordPixel
         {
             if(!AwakeningCasting)return;
             player.vx=player.vy=0;
+            float castDuration=AwakeningCastDuration();
+            // Raven's pixel clip plays the 41/30-second BoostPower motion in a shorter interval.
+            float applyTime=IsBladeMaster?AwakeningApplyTime*castDuration/(41f/30f):AwakeningApplyTime;
             if(!awakeningStopApplied&&player.clock>=.03f)
             {awakeningStopApplied=true;RequestWorldStop(1.3f);}
-            if(!awakeningApplied&&player.clock>=AwakeningApplyTime)
+            if(!awakeningApplied&&player.clock>=applyTime)
             {
                 awakeningApplied=true;AwakeningDuration=awakeningPendingOrbs*AwakeningSecondsPerOrb;AwakeningRemaining=AwakeningDuration;AwakeningActivationSerial++;
                 AwakeningEvent("activated",awakeningPendingOrbs,AwakeningDuration);SpawnEffect("awakening",player.x,player.y+32,player.facing);awakeningPendingOrbs=0;
             }
-            if(player.clock>=AwakeningCastDuration())
+            if(player.clock>=castDuration)
             {AwakeningCasting=false;player.clip="idle";player.clock=0;AwakeningEvent("cast-ended",0,AwakeningRemaining);}
         }
         private int ApplyAwakeningDamage(int damage)

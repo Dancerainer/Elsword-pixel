@@ -49,10 +49,7 @@ namespace ElswordPixel {
         static object Field(object o,string name) {
             var f=o.GetType().GetField(name,Fields); Need(f!=null,"Missing field "+name); return f.GetValue(o);
         }
-#if UNITY_EDITOR
         [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)]
-#endif
-        
         static void Attach() {
             var args=Environment.GetCommandLineArgs(); int flag=Array.IndexOf(args,Flag);
             if (flag<0) return;

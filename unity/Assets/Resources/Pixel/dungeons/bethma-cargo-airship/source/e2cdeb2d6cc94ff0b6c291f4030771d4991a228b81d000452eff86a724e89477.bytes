@@ -1,0 +1,6343 @@
+{
+  "schema": 1,
+  "originalClientMeasured": false,
+  "scope": "Original mesh/UV/decoded-key single-emitter component sprites, evaluated at 60fps. Geometry and source event colors/sizes/rotations retained.",
+  "limitations": [
+    "Orthographic XY projection; per-component documented view rotation for attached sword.",
+    "Source random values use midpoint; no randomized multi-particle emission, Crash acceleration, template parenting, depth-buffer or exact D3D blend equivalence.",
+    "Ordinary alpha rasterization; source blend declarations remain templates.json for runtime composition.",
+    "The same skill may require several components, emitter transforms, and externally timed spawning. These sheets are not complete original skill recordings."
+  ],
+  "components": [
+    {
+      "id": "effect-damageeffect-bee-nasod-attack-a",
+      "sourceTemplate": "Nasod_Bee_Attack01_Bullet",
+      "templateSource": {
+        "name": "GameMajorXMeshPlayer.txt",
+        "sha256": "b3927c83e113e3b931f29ca5058063a63440a85d2c211bf335cb1fd4054757d5",
+        "archive": "D:\\elsword-na-2016\\data\\data036.kom",
+        "ordinal": 144,
+        "rawPath": "raw/data/data036.kom/GameMajorXMeshPlayer.txt",
+        "bytes": 3452494,
+        "equivalentSources": [
+          {
+            "archive": "data/data036.kom",
+            "ordinal": 144
+          }
+        ],
+        "offset": 4177247,
+        "compressedSha256": "4dade95be5fe5bf9b413805c18a946fb695fb82217c5cd4e941bcf2f7cae4fe3",
+        "verifiedTargetSha256": "b3927c83e113e3b931f29ca5058063a63440a85d2c211bf335cb1fd4054757d5"
+      },
+      "declarationSha256": "5f78fbc040145fad28d182636da6a3dc78f604abdae40aaf58bb5e8e41b52dd7",
+      "mesh": "meshes/Nasod_Bee_Bullet.glb",
+      "meshSha256": "d59d76c89559f2b210e7f7c97e17de65be66bddc8df06abe22b7af2e5d8e0554",
+      "sourceBlend": "D3DBLEND_SRCALPHA",
+      "destinationBlend": "D3DBLEND_INVSRCALPHA",
+      "fps": 60,
+      "durationSeconds": 0.2,
+      "frameCount": 12,
+      "loop": false,
+      "pixelsPerNativeUnit": 0.4,
+      "logicalScaleAtPoint28": 0.7000000000000001,
+      "projection": {
+        "plane": "native XY",
+        "viewYawDegrees": 0,
+        "parentRollDegrees": 0,
+        "originAnchor": "original mesh/template local origin; top-left pixel anchor"
+      },
+      "uniformScalePolicy": "Source Scale multiplied into Size; random scalar/vector values use their midpoint. Double streak/ray azimuths are dispersed deterministically by the runtime emitter.",
+      "nativeXYBounds": [
+        -13.301808144801496,
+        -10.109743389263345,
+        14.372626088352186,
+        11.876635401200218
+      ],
+      "atlas": "effect-damageeffect-bee-nasod-attack-a/atlas-0.png",
+      "pages": [
+        {
+          "file": "effect-damageeffect-bee-nasod-attack-a/atlas-0.png",
+          "width": 432,
+          "height": 33
+        }
+      ],
+      "frames": [
+        {
+          "frame": 0,
+          "timeSeconds": 0,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-bee-nasod-attack-a/atlas-0.png",
+          "rect": [
+            0,
+            0,
+            36,
+            33
+          ],
+          "anchor": [
+            17.320723257920598,
+            16.75065416048009
+          ]
+        },
+        {
+          "frame": 1,
+          "timeSeconds": 0.016666666666666666,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-bee-nasod-attack-a/atlas-0.png",
+          "rect": [
+            36,
+            0,
+            36,
+            33
+          ],
+          "anchor": [
+            17.320723257920598,
+            16.75065416048009
+          ]
+        },
+        {
+          "frame": 2,
+          "timeSeconds": 0.03333333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-bee-nasod-attack-a/atlas-0.png",
+          "rect": [
+            72,
+            0,
+            36,
+            33
+          ],
+          "anchor": [
+            17.320723257920598,
+            16.75065416048009
+          ]
+        },
+        {
+          "frame": 3,
+          "timeSeconds": 0.05,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-bee-nasod-attack-a/atlas-0.png",
+          "rect": [
+            108,
+            0,
+            36,
+            33
+          ],
+          "anchor": [
+            17.320723257920598,
+            16.75065416048009
+          ]
+        },
+        {
+          "frame": 4,
+          "timeSeconds": 0.06666666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-bee-nasod-attack-a/atlas-0.png",
+          "rect": [
+            144,
+            0,
+            36,
+            33
+          ],
+          "anchor": [
+            17.320723257920598,
+            16.75065416048009
+          ]
+        },
+        {
+          "frame": 5,
+          "timeSeconds": 0.08333333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-bee-nasod-attack-a/atlas-0.png",
+          "rect": [
+            180,
+            0,
+            36,
+            33
+          ],
+          "anchor": [
+            17.320723257920598,
+            16.75065416048009
+          ]
+        },
+        {
+          "frame": 6,
+          "timeSeconds": 0.1,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-bee-nasod-attack-a/atlas-0.png",
+          "rect": [
+            216,
+            0,
+            36,
+            33
+          ],
+          "anchor": [
+            17.320723257920598,
+            16.75065416048009
+          ]
+        },
+        {
+          "frame": 7,
+          "timeSeconds": 0.11666666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-bee-nasod-attack-a/atlas-0.png",
+          "rect": [
+            252,
+            0,
+            36,
+            33
+          ],
+          "anchor": [
+            17.320723257920598,
+            16.75065416048009
+          ]
+        },
+        {
+          "frame": 8,
+          "timeSeconds": 0.13333333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-bee-nasod-attack-a/atlas-0.png",
+          "rect": [
+            288,
+            0,
+            36,
+            33
+          ],
+          "anchor": [
+            17.320723257920598,
+            16.75065416048009
+          ]
+        },
+        {
+          "frame": 9,
+          "timeSeconds": 0.15,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-bee-nasod-attack-a/atlas-0.png",
+          "rect": [
+            324,
+            0,
+            36,
+            33
+          ],
+          "anchor": [
+            17.320723257920598,
+            16.75065416048009
+          ]
+        },
+        {
+          "frame": 10,
+          "timeSeconds": 0.16666666666666666,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-bee-nasod-attack-a/atlas-0.png",
+          "rect": [
+            360,
+            0,
+            36,
+            33
+          ],
+          "anchor": [
+            17.320723257920598,
+            16.75065416048009
+          ]
+        },
+        {
+          "frame": 11,
+          "timeSeconds": 0.18333333333333332,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-bee-nasod-attack-a/atlas-0.png",
+          "rect": [
+            396,
+            0,
+            36,
+            33
+          ],
+          "anchor": [
+            17.320723257920598,
+            16.75065416048009
+          ]
+        }
+      ]
+    },
+    {
+      "id": "effect-damageeffect-wally-9th-armor-attack-c",
+      "sourceTemplate": "Wally9thMissile",
+      "templateSource": {
+        "name": "GameMajorXMeshPlayer.txt",
+        "sha256": "b3927c83e113e3b931f29ca5058063a63440a85d2c211bf335cb1fd4054757d5",
+        "archive": "D:\\elsword-na-2016\\data\\data036.kom",
+        "ordinal": 144,
+        "rawPath": "raw/data/data036.kom/GameMajorXMeshPlayer.txt",
+        "bytes": 3452494,
+        "equivalentSources": [
+          {
+            "archive": "data/data036.kom",
+            "ordinal": 144
+          }
+        ],
+        "offset": 4177247,
+        "compressedSha256": "4dade95be5fe5bf9b413805c18a946fb695fb82217c5cd4e941bcf2f7cae4fe3",
+        "verifiedTargetSha256": "b3927c83e113e3b931f29ca5058063a63440a85d2c211bf335cb1fd4054757d5"
+      },
+      "declarationSha256": "c289a632a78a0005d953bc19a13ca73a83c17f18babdd2b17c98af5663b6b850",
+      "mesh": "meshes/Wally9th_Armor_Missile.glb",
+      "meshSha256": "3e8bad9ed5a093e2321c15988635ab17480d6a85b807d374b45f0db8b018ed72",
+      "sourceBlend": "D3DBLEND_SRCALPHA",
+      "destinationBlend": "D3DBLEND_INVSRCALPHA",
+      "fps": 60,
+      "durationSeconds": 4,
+      "frameCount": 240,
+      "loop": true,
+      "pixelsPerNativeUnit": 0.4,
+      "logicalScaleAtPoint28": 0.7000000000000001,
+      "projection": {
+        "plane": "native XY",
+        "viewYawDegrees": 0,
+        "parentRollDegrees": 0,
+        "originAnchor": "original mesh/template local origin; top-left pixel anchor"
+      },
+      "uniformScalePolicy": "Source Scale multiplied into Size; random scalar/vector values use their midpoint. Double streak/ray azimuths are dispersed deterministically by the runtime emitter.",
+      "nativeXYBounds": [
+        -40.6531867980957,
+        -36.55827509243693,
+        40.6531867980957,
+        36.558271538422446
+      ],
+      "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+      "pages": [
+        {
+          "file": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "width": 1995,
+          "height": 378
+        }
+      ],
+      "frames": [
+        {
+          "frame": 0,
+          "timeSeconds": 0,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            0,
+            0,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 1,
+          "timeSeconds": 0.016666666666666666,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            57,
+            0,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 2,
+          "timeSeconds": 0.03333333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            114,
+            0,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 3,
+          "timeSeconds": 0.05,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            171,
+            0,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 4,
+          "timeSeconds": 0.06666666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            228,
+            0,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 5,
+          "timeSeconds": 0.08333333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            285,
+            0,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 6,
+          "timeSeconds": 0.1,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            342,
+            0,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 7,
+          "timeSeconds": 0.11666666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            399,
+            0,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 8,
+          "timeSeconds": 0.13333333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            456,
+            0,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 9,
+          "timeSeconds": 0.15,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            513,
+            0,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 10,
+          "timeSeconds": 0.16666666666666666,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            570,
+            0,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 11,
+          "timeSeconds": 0.18333333333333332,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            627,
+            0,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 12,
+          "timeSeconds": 0.2,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            684,
+            0,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 13,
+          "timeSeconds": 0.21666666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            741,
+            0,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 14,
+          "timeSeconds": 0.23333333333333334,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            798,
+            0,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 15,
+          "timeSeconds": 0.25,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            855,
+            0,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 16,
+          "timeSeconds": 0.26666666666666666,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            912,
+            0,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 17,
+          "timeSeconds": 0.2833333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            969,
+            0,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 18,
+          "timeSeconds": 0.3,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            1026,
+            0,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 19,
+          "timeSeconds": 0.31666666666666665,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            1083,
+            0,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 20,
+          "timeSeconds": 0.3333333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            1140,
+            0,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 21,
+          "timeSeconds": 0.35,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            1197,
+            0,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 22,
+          "timeSeconds": 0.36666666666666664,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            1254,
+            0,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 23,
+          "timeSeconds": 0.38333333333333336,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            1311,
+            0,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 24,
+          "timeSeconds": 0.4,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            1368,
+            0,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 25,
+          "timeSeconds": 0.4166666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            1425,
+            0,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 26,
+          "timeSeconds": 0.43333333333333335,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            1482,
+            0,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 27,
+          "timeSeconds": 0.45,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            1539,
+            0,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 28,
+          "timeSeconds": 0.4666666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            1596,
+            0,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 29,
+          "timeSeconds": 0.48333333333333334,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            1653,
+            0,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 30,
+          "timeSeconds": 0.5,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            1710,
+            0,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 31,
+          "timeSeconds": 0.5166666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            1767,
+            0,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 32,
+          "timeSeconds": 0.5333333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            1824,
+            0,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 33,
+          "timeSeconds": 0.55,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            1881,
+            0,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 34,
+          "timeSeconds": 0.5666666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            1938,
+            0,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 35,
+          "timeSeconds": 0.5833333333333334,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            0,
+            54,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 36,
+          "timeSeconds": 0.6,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            57,
+            54,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 37,
+          "timeSeconds": 0.6166666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            114,
+            54,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 38,
+          "timeSeconds": 0.6333333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            171,
+            54,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 39,
+          "timeSeconds": 0.65,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            228,
+            54,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 40,
+          "timeSeconds": 0.6666666666666666,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            285,
+            54,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 41,
+          "timeSeconds": 0.6833333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            342,
+            54,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 42,
+          "timeSeconds": 0.7,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            399,
+            54,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 43,
+          "timeSeconds": 0.7166666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            456,
+            54,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 44,
+          "timeSeconds": 0.7333333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            513,
+            54,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 45,
+          "timeSeconds": 0.75,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            570,
+            54,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 46,
+          "timeSeconds": 0.7666666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            627,
+            54,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 47,
+          "timeSeconds": 0.7833333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            684,
+            54,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 48,
+          "timeSeconds": 0.8,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            741,
+            54,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 49,
+          "timeSeconds": 0.8166666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            798,
+            54,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 50,
+          "timeSeconds": 0.8333333333333334,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            855,
+            54,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 51,
+          "timeSeconds": 0.85,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            912,
+            54,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 52,
+          "timeSeconds": 0.8666666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            969,
+            54,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 53,
+          "timeSeconds": 0.8833333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            1026,
+            54,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 54,
+          "timeSeconds": 0.9,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            1083,
+            54,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 55,
+          "timeSeconds": 0.9166666666666666,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            1140,
+            54,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 56,
+          "timeSeconds": 0.9333333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            1197,
+            54,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 57,
+          "timeSeconds": 0.95,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            1254,
+            54,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 58,
+          "timeSeconds": 0.9666666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            1311,
+            54,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 59,
+          "timeSeconds": 0.9833333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            1368,
+            54,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 60,
+          "timeSeconds": 1,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            1425,
+            54,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 61,
+          "timeSeconds": 1.0166666666666666,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            1482,
+            54,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 62,
+          "timeSeconds": 1.0333333333333334,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            1539,
+            54,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 63,
+          "timeSeconds": 1.05,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            1596,
+            54,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 64,
+          "timeSeconds": 1.0666666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            1653,
+            54,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 65,
+          "timeSeconds": 1.0833333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            1710,
+            54,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 66,
+          "timeSeconds": 1.1,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            1767,
+            54,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 67,
+          "timeSeconds": 1.1166666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            1824,
+            54,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 68,
+          "timeSeconds": 1.1333333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            1881,
+            54,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 69,
+          "timeSeconds": 1.15,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            1938,
+            54,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 70,
+          "timeSeconds": 1.1666666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            0,
+            108,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 71,
+          "timeSeconds": 1.1833333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            57,
+            108,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 72,
+          "timeSeconds": 1.2,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            114,
+            108,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 73,
+          "timeSeconds": 1.2166666666666666,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            171,
+            108,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 74,
+          "timeSeconds": 1.2333333333333334,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            228,
+            108,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 75,
+          "timeSeconds": 1.25,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            285,
+            108,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 76,
+          "timeSeconds": 1.2666666666666666,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            342,
+            108,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 77,
+          "timeSeconds": 1.2833333333333334,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            399,
+            108,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 78,
+          "timeSeconds": 1.3,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            456,
+            108,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 79,
+          "timeSeconds": 1.3166666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            513,
+            108,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 80,
+          "timeSeconds": 1.3333333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            570,
+            108,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 81,
+          "timeSeconds": 1.35,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            627,
+            108,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 82,
+          "timeSeconds": 1.3666666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            684,
+            108,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 83,
+          "timeSeconds": 1.3833333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            741,
+            108,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 84,
+          "timeSeconds": 1.4,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            798,
+            108,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 85,
+          "timeSeconds": 1.4166666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            855,
+            108,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 86,
+          "timeSeconds": 1.4333333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            912,
+            108,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 87,
+          "timeSeconds": 1.45,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            969,
+            108,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 88,
+          "timeSeconds": 1.4666666666666666,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            1026,
+            108,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 89,
+          "timeSeconds": 1.4833333333333334,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            1083,
+            108,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 90,
+          "timeSeconds": 1.5,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            1140,
+            108,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 91,
+          "timeSeconds": 1.5166666666666666,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            1197,
+            108,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 92,
+          "timeSeconds": 1.5333333333333334,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            1254,
+            108,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 93,
+          "timeSeconds": 1.55,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            1311,
+            108,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 94,
+          "timeSeconds": 1.5666666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            1368,
+            108,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 95,
+          "timeSeconds": 1.5833333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            1425,
+            108,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 96,
+          "timeSeconds": 1.6,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            1482,
+            108,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 97,
+          "timeSeconds": 1.6166666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            1539,
+            108,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 98,
+          "timeSeconds": 1.6333333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            1596,
+            108,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 99,
+          "timeSeconds": 1.65,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            1653,
+            108,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 100,
+          "timeSeconds": 1.6666666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            1710,
+            108,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 101,
+          "timeSeconds": 1.6833333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            1767,
+            108,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 102,
+          "timeSeconds": 1.7,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            1824,
+            108,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 103,
+          "timeSeconds": 1.7166666666666666,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            1881,
+            108,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 104,
+          "timeSeconds": 1.7333333333333334,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            1938,
+            108,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 105,
+          "timeSeconds": 1.75,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            0,
+            162,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 106,
+          "timeSeconds": 1.7666666666666666,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            57,
+            162,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 107,
+          "timeSeconds": 1.7833333333333334,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            114,
+            162,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 108,
+          "timeSeconds": 1.8,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            171,
+            162,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 109,
+          "timeSeconds": 1.8166666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            228,
+            162,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 110,
+          "timeSeconds": 1.8333333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            285,
+            162,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 111,
+          "timeSeconds": 1.85,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            342,
+            162,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 112,
+          "timeSeconds": 1.8666666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            399,
+            162,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 113,
+          "timeSeconds": 1.8833333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            456,
+            162,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 114,
+          "timeSeconds": 1.9,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            513,
+            162,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 115,
+          "timeSeconds": 1.9166666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            570,
+            162,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 116,
+          "timeSeconds": 1.9333333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            627,
+            162,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 117,
+          "timeSeconds": 1.95,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            684,
+            162,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 118,
+          "timeSeconds": 1.9666666666666666,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            741,
+            162,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 119,
+          "timeSeconds": 1.9833333333333334,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            798,
+            162,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 120,
+          "timeSeconds": 2,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            855,
+            162,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 121,
+          "timeSeconds": 2.0166666666666666,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            912,
+            162,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 122,
+          "timeSeconds": 2.033333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            969,
+            162,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 123,
+          "timeSeconds": 2.05,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            1026,
+            162,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 124,
+          "timeSeconds": 2.066666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            1083,
+            162,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 125,
+          "timeSeconds": 2.0833333333333335,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            1140,
+            162,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 126,
+          "timeSeconds": 2.1,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            1197,
+            162,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 127,
+          "timeSeconds": 2.1166666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            1254,
+            162,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 128,
+          "timeSeconds": 2.1333333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            1311,
+            162,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 129,
+          "timeSeconds": 2.15,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            1368,
+            162,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 130,
+          "timeSeconds": 2.1666666666666665,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            1425,
+            162,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 131,
+          "timeSeconds": 2.183333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            1482,
+            162,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 132,
+          "timeSeconds": 2.2,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            1539,
+            162,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 133,
+          "timeSeconds": 2.216666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            1596,
+            162,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 134,
+          "timeSeconds": 2.2333333333333334,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            1653,
+            162,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 135,
+          "timeSeconds": 2.25,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            1710,
+            162,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 136,
+          "timeSeconds": 2.2666666666666666,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            1767,
+            162,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 137,
+          "timeSeconds": 2.283333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            1824,
+            162,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 138,
+          "timeSeconds": 2.3,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            1881,
+            162,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 139,
+          "timeSeconds": 2.316666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            1938,
+            162,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 140,
+          "timeSeconds": 2.3333333333333335,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            0,
+            216,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 141,
+          "timeSeconds": 2.35,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            57,
+            216,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 142,
+          "timeSeconds": 2.3666666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            114,
+            216,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 143,
+          "timeSeconds": 2.3833333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            171,
+            216,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 144,
+          "timeSeconds": 2.4,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            228,
+            216,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 145,
+          "timeSeconds": 2.4166666666666665,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            285,
+            216,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 146,
+          "timeSeconds": 2.433333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            342,
+            216,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 147,
+          "timeSeconds": 2.45,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            399,
+            216,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 148,
+          "timeSeconds": 2.466666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            456,
+            216,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 149,
+          "timeSeconds": 2.4833333333333334,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            513,
+            216,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 150,
+          "timeSeconds": 2.5,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            570,
+            216,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 151,
+          "timeSeconds": 2.5166666666666666,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            627,
+            216,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 152,
+          "timeSeconds": 2.533333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            684,
+            216,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 153,
+          "timeSeconds": 2.55,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            741,
+            216,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 154,
+          "timeSeconds": 2.566666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            798,
+            216,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 155,
+          "timeSeconds": 2.5833333333333335,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            855,
+            216,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 156,
+          "timeSeconds": 2.6,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            912,
+            216,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 157,
+          "timeSeconds": 2.6166666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            969,
+            216,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 158,
+          "timeSeconds": 2.6333333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            1026,
+            216,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 159,
+          "timeSeconds": 2.65,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            1083,
+            216,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 160,
+          "timeSeconds": 2.6666666666666665,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            1140,
+            216,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 161,
+          "timeSeconds": 2.683333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            1197,
+            216,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 162,
+          "timeSeconds": 2.7,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            1254,
+            216,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 163,
+          "timeSeconds": 2.716666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            1311,
+            216,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 164,
+          "timeSeconds": 2.7333333333333334,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            1368,
+            216,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 165,
+          "timeSeconds": 2.75,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            1425,
+            216,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 166,
+          "timeSeconds": 2.7666666666666666,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            1482,
+            216,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 167,
+          "timeSeconds": 2.783333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            1539,
+            216,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 168,
+          "timeSeconds": 2.8,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            1596,
+            216,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 169,
+          "timeSeconds": 2.816666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            1653,
+            216,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 170,
+          "timeSeconds": 2.8333333333333335,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            1710,
+            216,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 171,
+          "timeSeconds": 2.85,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            1767,
+            216,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 172,
+          "timeSeconds": 2.8666666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            1824,
+            216,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 173,
+          "timeSeconds": 2.8833333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            1881,
+            216,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 174,
+          "timeSeconds": 2.9,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            1938,
+            216,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 175,
+          "timeSeconds": 2.9166666666666665,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            0,
+            270,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 176,
+          "timeSeconds": 2.933333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            57,
+            270,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 177,
+          "timeSeconds": 2.95,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            114,
+            270,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 178,
+          "timeSeconds": 2.966666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            171,
+            270,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 179,
+          "timeSeconds": 2.9833333333333334,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            228,
+            270,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 180,
+          "timeSeconds": 3,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            285,
+            270,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 181,
+          "timeSeconds": 3.0166666666666666,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            342,
+            270,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 182,
+          "timeSeconds": 3.033333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            399,
+            270,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 183,
+          "timeSeconds": 3.05,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            456,
+            270,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 184,
+          "timeSeconds": 3.066666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            513,
+            270,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 185,
+          "timeSeconds": 3.0833333333333335,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            570,
+            270,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 186,
+          "timeSeconds": 3.1,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            627,
+            270,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 187,
+          "timeSeconds": 3.1166666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            684,
+            270,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 188,
+          "timeSeconds": 3.1333333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            741,
+            270,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 189,
+          "timeSeconds": 3.15,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            798,
+            270,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 190,
+          "timeSeconds": 3.1666666666666665,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            855,
+            270,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 191,
+          "timeSeconds": 3.183333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            912,
+            270,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 192,
+          "timeSeconds": 3.2,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            969,
+            270,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 193,
+          "timeSeconds": 3.216666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            1026,
+            270,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 194,
+          "timeSeconds": 3.2333333333333334,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            1083,
+            270,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 195,
+          "timeSeconds": 3.25,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            1140,
+            270,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 196,
+          "timeSeconds": 3.2666666666666666,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            1197,
+            270,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 197,
+          "timeSeconds": 3.283333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            1254,
+            270,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 198,
+          "timeSeconds": 3.3,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            1311,
+            270,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 199,
+          "timeSeconds": 3.316666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            1368,
+            270,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 200,
+          "timeSeconds": 3.3333333333333335,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            1425,
+            270,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 201,
+          "timeSeconds": 3.35,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            1482,
+            270,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 202,
+          "timeSeconds": 3.3666666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            1539,
+            270,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 203,
+          "timeSeconds": 3.3833333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            1596,
+            270,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 204,
+          "timeSeconds": 3.4,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            1653,
+            270,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 205,
+          "timeSeconds": 3.4166666666666665,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            1710,
+            270,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 206,
+          "timeSeconds": 3.433333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            1767,
+            270,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 207,
+          "timeSeconds": 3.45,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            1824,
+            270,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 208,
+          "timeSeconds": 3.466666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            1881,
+            270,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 209,
+          "timeSeconds": 3.4833333333333334,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            1938,
+            270,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 210,
+          "timeSeconds": 3.5,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            0,
+            324,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 211,
+          "timeSeconds": 3.5166666666666666,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            57,
+            324,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 212,
+          "timeSeconds": 3.533333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            114,
+            324,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 213,
+          "timeSeconds": 3.55,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            171,
+            324,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 214,
+          "timeSeconds": 3.566666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            228,
+            324,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 215,
+          "timeSeconds": 3.5833333333333335,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            285,
+            324,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 216,
+          "timeSeconds": 3.6,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            342,
+            324,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 217,
+          "timeSeconds": 3.6166666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            399,
+            324,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 218,
+          "timeSeconds": 3.6333333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            456,
+            324,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 219,
+          "timeSeconds": 3.65,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            513,
+            324,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 220,
+          "timeSeconds": 3.6666666666666665,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            570,
+            324,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 221,
+          "timeSeconds": 3.683333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            627,
+            324,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 222,
+          "timeSeconds": 3.7,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            684,
+            324,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 223,
+          "timeSeconds": 3.716666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            741,
+            324,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 224,
+          "timeSeconds": 3.7333333333333334,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            798,
+            324,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 225,
+          "timeSeconds": 3.75,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            855,
+            324,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 226,
+          "timeSeconds": 3.7666666666666666,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            912,
+            324,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 227,
+          "timeSeconds": 3.783333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            969,
+            324,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 228,
+          "timeSeconds": 3.8,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            1026,
+            324,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 229,
+          "timeSeconds": 3.816666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            1083,
+            324,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 230,
+          "timeSeconds": 3.8333333333333335,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            1140,
+            324,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 231,
+          "timeSeconds": 3.85,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            1197,
+            324,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 232,
+          "timeSeconds": 3.8666666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            1254,
+            324,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 233,
+          "timeSeconds": 3.8833333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            1311,
+            324,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 234,
+          "timeSeconds": 3.9,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            1368,
+            324,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 235,
+          "timeSeconds": 3.9166666666666665,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            1425,
+            324,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 236,
+          "timeSeconds": 3.933333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            1482,
+            324,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 237,
+          "timeSeconds": 3.95,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            1539,
+            324,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 238,
+          "timeSeconds": 3.966666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            1596,
+            324,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        },
+        {
+          "frame": 239,
+          "timeSeconds": 3.9833333333333334,
+          "durationSeconds": 0.016666666666666607,
+          "atlas": "effect-damageeffect-wally-9th-armor-attack-c/atlas-0.png",
+          "rect": [
+            1653,
+            324,
+            57,
+            54
+          ],
+          "anchor": [
+            28.261274719238283,
+            26.623308615368977
+          ]
+        }
+      ]
+    },
+    {
+      "id": "particle-major-arrowringgreen",
+      "sourceTemplate": "__Major_ArrowRingGreen",
+      "templateSource": {
+        "name": "GameMajorParticle.txt",
+        "sha256": "b816a3314febc612c484f6f7585f19b8764b2b3a855039598a88281414fd3bbb",
+        "archive": "D:\\elsword-na-2016\\data\\data036.kom",
+        "ordinal": 91,
+        "rawPath": "raw/data/data036.kom/GameMajorParticle.txt",
+        "bytes": 316223,
+        "equivalentSources": [
+          {
+            "archive": "data/data036.kom",
+            "ordinal": 91
+          }
+        ],
+        "offset": 3032381,
+        "compressedSha256": "99da8326791d72effc6c429c8871825f7b14000a11445dd16dd882eb218f073c",
+        "verifiedTargetSha256": "b816a3314febc612c484f6f7585f19b8764b2b3a855039598a88281414fd3bbb"
+      },
+      "declarationSha256": "073f6c9990cd7c95b0def90d9f02198bf79e3f5beba32e9fea41b6a4292f0d99",
+      "mesh": "meshes/Ring_Plane.glb",
+      "meshSha256": "b3c5cef4d8ea20151690a628451eae12f0356be53cd04cb86bce3a9b7f759384",
+      "sourceBlend": "D3DBLEND_SRCALPHA",
+      "destinationBlend": "D3DBLEND_DESTALPHA",
+      "fps": 60,
+      "durationSeconds": 0.3,
+      "frameCount": 18,
+      "loop": false,
+      "pixelsPerNativeUnit": 0.3070588235294118,
+      "logicalScaleAtPoint28": 0.9118773946360154,
+      "projection": {
+        "plane": "native XY",
+        "viewYawDegrees": 0,
+        "parentRollDegrees": 0,
+        "originAnchor": "original mesh/template local origin; top-left pixel anchor"
+      },
+      "uniformScalePolicy": "Source Scale multiplied into Size; random scalar/vector values use their midpoint. Double streak/ray azimuths are dispersed deterministically by the runtime emitter.",
+      "nativeXYBounds": [
+        -131.10773712549684,
+        -377.77777777777777,
+        131.10773712549684,
+        377.77777777777777
+      ],
+      "atlas": "particle-major-arrowringgreen/atlas-0.png",
+      "pages": [
+        {
+          "file": "particle-major-arrowringgreen/atlas-0.png",
+          "width": 1890,
+          "height": 256
+        }
+      ],
+      "frames": [
+        {
+          "frame": 0,
+          "timeSeconds": 0,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-major-arrowringgreen/atlas-0.png",
+          "rect": [
+            0,
+            0,
+            105,
+            256
+          ],
+          "anchor": [
+            52.257787517358445,
+            128
+          ]
+        },
+        {
+          "frame": 1,
+          "timeSeconds": 0.016666666666666666,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-major-arrowringgreen/atlas-0.png",
+          "rect": [
+            105,
+            0,
+            105,
+            256
+          ],
+          "anchor": [
+            52.257787517358445,
+            128
+          ]
+        },
+        {
+          "frame": 2,
+          "timeSeconds": 0.03333333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-major-arrowringgreen/atlas-0.png",
+          "rect": [
+            210,
+            0,
+            105,
+            256
+          ],
+          "anchor": [
+            52.257787517358445,
+            128
+          ]
+        },
+        {
+          "frame": 3,
+          "timeSeconds": 0.05,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-major-arrowringgreen/atlas-0.png",
+          "rect": [
+            315,
+            0,
+            105,
+            256
+          ],
+          "anchor": [
+            52.257787517358445,
+            128
+          ]
+        },
+        {
+          "frame": 4,
+          "timeSeconds": 0.06666666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-major-arrowringgreen/atlas-0.png",
+          "rect": [
+            420,
+            0,
+            105,
+            256
+          ],
+          "anchor": [
+            52.257787517358445,
+            128
+          ]
+        },
+        {
+          "frame": 5,
+          "timeSeconds": 0.08333333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-major-arrowringgreen/atlas-0.png",
+          "rect": [
+            525,
+            0,
+            105,
+            256
+          ],
+          "anchor": [
+            52.257787517358445,
+            128
+          ]
+        },
+        {
+          "frame": 6,
+          "timeSeconds": 0.1,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-major-arrowringgreen/atlas-0.png",
+          "rect": [
+            630,
+            0,
+            105,
+            256
+          ],
+          "anchor": [
+            52.257787517358445,
+            128
+          ]
+        },
+        {
+          "frame": 7,
+          "timeSeconds": 0.11666666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-major-arrowringgreen/atlas-0.png",
+          "rect": [
+            735,
+            0,
+            105,
+            256
+          ],
+          "anchor": [
+            52.257787517358445,
+            128
+          ]
+        },
+        {
+          "frame": 8,
+          "timeSeconds": 0.13333333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-major-arrowringgreen/atlas-0.png",
+          "rect": [
+            840,
+            0,
+            105,
+            256
+          ],
+          "anchor": [
+            52.257787517358445,
+            128
+          ]
+        },
+        {
+          "frame": 9,
+          "timeSeconds": 0.15,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-major-arrowringgreen/atlas-0.png",
+          "rect": [
+            945,
+            0,
+            105,
+            256
+          ],
+          "anchor": [
+            52.257787517358445,
+            128
+          ]
+        },
+        {
+          "frame": 10,
+          "timeSeconds": 0.16666666666666666,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-major-arrowringgreen/atlas-0.png",
+          "rect": [
+            1050,
+            0,
+            105,
+            256
+          ],
+          "anchor": [
+            52.257787517358445,
+            128
+          ]
+        },
+        {
+          "frame": 11,
+          "timeSeconds": 0.18333333333333332,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-major-arrowringgreen/atlas-0.png",
+          "rect": [
+            1155,
+            0,
+            105,
+            256
+          ],
+          "anchor": [
+            52.257787517358445,
+            128
+          ]
+        },
+        {
+          "frame": 12,
+          "timeSeconds": 0.2,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-major-arrowringgreen/atlas-0.png",
+          "rect": [
+            1260,
+            0,
+            105,
+            256
+          ],
+          "anchor": [
+            52.257787517358445,
+            128
+          ]
+        },
+        {
+          "frame": 13,
+          "timeSeconds": 0.21666666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-major-arrowringgreen/atlas-0.png",
+          "rect": [
+            1365,
+            0,
+            105,
+            256
+          ],
+          "anchor": [
+            52.257787517358445,
+            128
+          ]
+        },
+        {
+          "frame": 14,
+          "timeSeconds": 0.23333333333333334,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-major-arrowringgreen/atlas-0.png",
+          "rect": [
+            1470,
+            0,
+            105,
+            256
+          ],
+          "anchor": [
+            52.257787517358445,
+            128
+          ]
+        },
+        {
+          "frame": 15,
+          "timeSeconds": 0.25,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-major-arrowringgreen/atlas-0.png",
+          "rect": [
+            1575,
+            0,
+            105,
+            256
+          ],
+          "anchor": [
+            52.257787517358445,
+            128
+          ]
+        },
+        {
+          "frame": 16,
+          "timeSeconds": 0.26666666666666666,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-major-arrowringgreen/atlas-0.png",
+          "rect": [
+            1680,
+            0,
+            105,
+            256
+          ],
+          "anchor": [
+            52.257787517358445,
+            128
+          ]
+        },
+        {
+          "frame": 17,
+          "timeSeconds": 0.2833333333333333,
+          "durationSeconds": 0.016666666666666663,
+          "atlas": "particle-major-arrowringgreen/atlas-0.png",
+          "rect": [
+            1785,
+            0,
+            105,
+            256
+          ],
+          "anchor": [
+            52.257787517358445,
+            128
+          ]
+        }
+      ]
+    },
+    {
+      "id": "projected-major-explodeimpactringred",
+      "sourceTemplate": "__Major_ExplodeImpactRingRed",
+      "templateSource": {
+        "name": "GameMajorParticle.txt",
+        "sha256": "b816a3314febc612c484f6f7585f19b8764b2b3a855039598a88281414fd3bbb",
+        "archive": "D:\\elsword-na-2016\\data\\data036.kom",
+        "ordinal": 91,
+        "rawPath": "raw/data/data036.kom/GameMajorParticle.txt",
+        "bytes": 316223,
+        "equivalentSources": [
+          {
+            "archive": "data/data036.kom",
+            "ordinal": 91
+          }
+        ],
+        "offset": 3032381,
+        "compressedSha256": "99da8326791d72effc6c429c8871825f7b14000a11445dd16dd882eb218f073c",
+        "verifiedTargetSha256": "b816a3314febc612c484f6f7585f19b8764b2b3a855039598a88281414fd3bbb"
+      },
+      "declarationSha256": "5edca278f9d260df20128a9a2449db11f2b400e9f57609b6a81e5d462197444b",
+      "mesh": "source PT_3D_PLANE unit quad",
+      "meshSha256": "9fe33ebed29efe780e7b146dfa5ab546f9fad4698ad68958e28f06c8746098c8",
+      "sourceBlend": "D3DBLEND_SRCALPHA",
+      "destinationBlend": "D3DBLEND_DESTALPHA",
+      "fps": 60,
+      "durationSeconds": 0.5,
+      "frameCount": 30,
+      "loop": false,
+      "pixelsPerNativeUnit": 0.24,
+      "logicalScaleAtPoint28": 1.1666666666666667,
+      "projection": {
+        "plane": "native XY",
+        "viewYawDegrees": 0,
+        "parentRollDegrees": 0,
+        "originAnchor": "original mesh/template local origin; top-left pixel anchor"
+      },
+      "uniformScalePolicy": "Source Scale multiplied into Size; random scalar/vector values use their midpoint. Double streak/ray azimuths are dispersed deterministically by the runtime emitter.",
+      "nativeXYBounds": [
+        -483.33333333333337,
+        -483.33333333333337,
+        483.33333333333337,
+        483.33333333333337
+      ],
+      "atlas": "projected-major-explodeimpactringred/atlas-0.png",
+      "pages": [
+        {
+          "file": "projected-major-explodeimpactringred/atlas-0.png",
+          "width": 2048,
+          "height": 1024
+        }
+      ],
+      "frames": [
+        {
+          "frame": 0,
+          "timeSeconds": 0,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "projected-major-explodeimpactringred/atlas-0.png",
+          "rect": [
+            0,
+            0,
+            256,
+            256
+          ],
+          "anchor": [
+            128,
+            128
+          ]
+        },
+        {
+          "frame": 1,
+          "timeSeconds": 0.016666666666666666,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "projected-major-explodeimpactringred/atlas-0.png",
+          "rect": [
+            256,
+            0,
+            256,
+            256
+          ],
+          "anchor": [
+            128,
+            128
+          ]
+        },
+        {
+          "frame": 2,
+          "timeSeconds": 0.03333333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "projected-major-explodeimpactringred/atlas-0.png",
+          "rect": [
+            512,
+            0,
+            256,
+            256
+          ],
+          "anchor": [
+            128,
+            128
+          ]
+        },
+        {
+          "frame": 3,
+          "timeSeconds": 0.05,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "projected-major-explodeimpactringred/atlas-0.png",
+          "rect": [
+            768,
+            0,
+            256,
+            256
+          ],
+          "anchor": [
+            128,
+            128
+          ]
+        },
+        {
+          "frame": 4,
+          "timeSeconds": 0.06666666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "projected-major-explodeimpactringred/atlas-0.png",
+          "rect": [
+            1024,
+            0,
+            256,
+            256
+          ],
+          "anchor": [
+            128,
+            128
+          ]
+        },
+        {
+          "frame": 5,
+          "timeSeconds": 0.08333333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "projected-major-explodeimpactringred/atlas-0.png",
+          "rect": [
+            1280,
+            0,
+            256,
+            256
+          ],
+          "anchor": [
+            128,
+            128
+          ]
+        },
+        {
+          "frame": 6,
+          "timeSeconds": 0.1,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "projected-major-explodeimpactringred/atlas-0.png",
+          "rect": [
+            1536,
+            0,
+            256,
+            256
+          ],
+          "anchor": [
+            128,
+            128
+          ]
+        },
+        {
+          "frame": 7,
+          "timeSeconds": 0.11666666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "projected-major-explodeimpactringred/atlas-0.png",
+          "rect": [
+            1792,
+            0,
+            256,
+            256
+          ],
+          "anchor": [
+            128,
+            128
+          ]
+        },
+        {
+          "frame": 8,
+          "timeSeconds": 0.13333333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "projected-major-explodeimpactringred/atlas-0.png",
+          "rect": [
+            0,
+            256,
+            256,
+            256
+          ],
+          "anchor": [
+            128,
+            128
+          ]
+        },
+        {
+          "frame": 9,
+          "timeSeconds": 0.15,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "projected-major-explodeimpactringred/atlas-0.png",
+          "rect": [
+            256,
+            256,
+            256,
+            256
+          ],
+          "anchor": [
+            128,
+            128
+          ]
+        },
+        {
+          "frame": 10,
+          "timeSeconds": 0.16666666666666666,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "projected-major-explodeimpactringred/atlas-0.png",
+          "rect": [
+            512,
+            256,
+            256,
+            256
+          ],
+          "anchor": [
+            128,
+            128
+          ]
+        },
+        {
+          "frame": 11,
+          "timeSeconds": 0.18333333333333332,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "projected-major-explodeimpactringred/atlas-0.png",
+          "rect": [
+            768,
+            256,
+            256,
+            256
+          ],
+          "anchor": [
+            128,
+            128
+          ]
+        },
+        {
+          "frame": 12,
+          "timeSeconds": 0.2,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "projected-major-explodeimpactringred/atlas-0.png",
+          "rect": [
+            1024,
+            256,
+            256,
+            256
+          ],
+          "anchor": [
+            128,
+            128
+          ]
+        },
+        {
+          "frame": 13,
+          "timeSeconds": 0.21666666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "projected-major-explodeimpactringred/atlas-0.png",
+          "rect": [
+            1280,
+            256,
+            256,
+            256
+          ],
+          "anchor": [
+            128,
+            128
+          ]
+        },
+        {
+          "frame": 14,
+          "timeSeconds": 0.23333333333333334,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "projected-major-explodeimpactringred/atlas-0.png",
+          "rect": [
+            1536,
+            256,
+            256,
+            256
+          ],
+          "anchor": [
+            128,
+            128
+          ]
+        },
+        {
+          "frame": 15,
+          "timeSeconds": 0.25,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "projected-major-explodeimpactringred/atlas-0.png",
+          "rect": [
+            1792,
+            256,
+            256,
+            256
+          ],
+          "anchor": [
+            128,
+            128
+          ]
+        },
+        {
+          "frame": 16,
+          "timeSeconds": 0.26666666666666666,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "projected-major-explodeimpactringred/atlas-0.png",
+          "rect": [
+            0,
+            512,
+            256,
+            256
+          ],
+          "anchor": [
+            128,
+            128
+          ]
+        },
+        {
+          "frame": 17,
+          "timeSeconds": 0.2833333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "projected-major-explodeimpactringred/atlas-0.png",
+          "rect": [
+            256,
+            512,
+            256,
+            256
+          ],
+          "anchor": [
+            128,
+            128
+          ]
+        },
+        {
+          "frame": 18,
+          "timeSeconds": 0.3,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "projected-major-explodeimpactringred/atlas-0.png",
+          "rect": [
+            512,
+            512,
+            256,
+            256
+          ],
+          "anchor": [
+            128,
+            128
+          ]
+        },
+        {
+          "frame": 19,
+          "timeSeconds": 0.31666666666666665,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "projected-major-explodeimpactringred/atlas-0.png",
+          "rect": [
+            768,
+            512,
+            256,
+            256
+          ],
+          "anchor": [
+            128,
+            128
+          ]
+        },
+        {
+          "frame": 20,
+          "timeSeconds": 0.3333333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "projected-major-explodeimpactringred/atlas-0.png",
+          "rect": [
+            1024,
+            512,
+            256,
+            256
+          ],
+          "anchor": [
+            128,
+            128
+          ]
+        },
+        {
+          "frame": 21,
+          "timeSeconds": 0.35,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "projected-major-explodeimpactringred/atlas-0.png",
+          "rect": [
+            1280,
+            512,
+            256,
+            256
+          ],
+          "anchor": [
+            128,
+            128
+          ]
+        },
+        {
+          "frame": 22,
+          "timeSeconds": 0.36666666666666664,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "projected-major-explodeimpactringred/atlas-0.png",
+          "rect": [
+            1536,
+            512,
+            256,
+            256
+          ],
+          "anchor": [
+            128,
+            128
+          ]
+        },
+        {
+          "frame": 23,
+          "timeSeconds": 0.38333333333333336,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "projected-major-explodeimpactringred/atlas-0.png",
+          "rect": [
+            1792,
+            512,
+            256,
+            256
+          ],
+          "anchor": [
+            128,
+            128
+          ]
+        },
+        {
+          "frame": 24,
+          "timeSeconds": 0.4,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "projected-major-explodeimpactringred/atlas-0.png",
+          "rect": [
+            0,
+            768,
+            256,
+            256
+          ],
+          "anchor": [
+            128,
+            128
+          ]
+        },
+        {
+          "frame": 25,
+          "timeSeconds": 0.4166666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "projected-major-explodeimpactringred/atlas-0.png",
+          "rect": [
+            256,
+            768,
+            256,
+            256
+          ],
+          "anchor": [
+            128,
+            128
+          ]
+        },
+        {
+          "frame": 26,
+          "timeSeconds": 0.43333333333333335,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "projected-major-explodeimpactringred/atlas-0.png",
+          "rect": [
+            512,
+            768,
+            256,
+            256
+          ],
+          "anchor": [
+            128,
+            128
+          ]
+        },
+        {
+          "frame": 27,
+          "timeSeconds": 0.45,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "projected-major-explodeimpactringred/atlas-0.png",
+          "rect": [
+            768,
+            768,
+            256,
+            256
+          ],
+          "anchor": [
+            128,
+            128
+          ]
+        },
+        {
+          "frame": 28,
+          "timeSeconds": 0.4666666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "projected-major-explodeimpactringred/atlas-0.png",
+          "rect": [
+            1024,
+            768,
+            256,
+            256
+          ],
+          "anchor": [
+            128,
+            128
+          ]
+        },
+        {
+          "frame": 29,
+          "timeSeconds": 0.48333333333333334,
+          "durationSeconds": 0.016666666666666663,
+          "atlas": "projected-major-explodeimpactringred/atlas-0.png",
+          "rect": [
+            1280,
+            768,
+            256,
+            256
+          ],
+          "anchor": [
+            128,
+            128
+          ]
+        }
+      ]
+    },
+    {
+      "id": "particle-major-wally8thmissileboost",
+      "sourceTemplate": "__Major_Wally8thMissileBoost",
+      "templateSource": {
+        "name": "GameMajorParticle.txt",
+        "sha256": "b816a3314febc612c484f6f7585f19b8764b2b3a855039598a88281414fd3bbb",
+        "archive": "D:\\elsword-na-2016\\data\\data036.kom",
+        "ordinal": 91,
+        "rawPath": "raw/data/data036.kom/GameMajorParticle.txt",
+        "bytes": 316223,
+        "equivalentSources": [
+          {
+            "archive": "data/data036.kom",
+            "ordinal": 91
+          }
+        ],
+        "offset": 3032381,
+        "compressedSha256": "99da8326791d72effc6c429c8871825f7b14000a11445dd16dd882eb218f073c",
+        "verifiedTargetSha256": "b816a3314febc612c484f6f7585f19b8764b2b3a855039598a88281414fd3bbb"
+      },
+      "declarationSha256": "c5f2176343827741b7599c9fbeb02f99d8dabe95bdcf1d31ca4ba8a423ffb513",
+      "mesh": "meshes/Booster01_WR8.glb",
+      "meshSha256": "e02fb6cc73a96343b0dc332f6103569f3f157b3851871f300843dd2bbf9f47c9",
+      "sourceBlend": "D3DBLEND_SRCALPHA",
+      "destinationBlend": "D3DBLEND_DESTALPHA",
+      "fps": 60,
+      "durationSeconds": 0.05,
+      "frameCount": 3,
+      "loop": false,
+      "pixelsPerNativeUnit": 0.4,
+      "logicalScaleAtPoint28": 0.7000000000000001,
+      "projection": {
+        "plane": "native XY",
+        "viewYawDegrees": 0,
+        "parentRollDegrees": 0,
+        "originAnchor": "original mesh/template local origin; top-left pixel anchor"
+      },
+      "uniformScalePolicy": "Source Scale multiplied into Size; random scalar/vector values use their midpoint. Double streak/ray azimuths are dispersed deterministically by the runtime emitter.",
+      "nativeXYBounds": [
+        -221.81790364583333,
+        -130.5,
+        39.182096354166674,
+        130.5
+      ],
+      "atlas": "particle-major-wally8thmissileboost/atlas-0.png",
+      "pages": [
+        {
+          "file": "particle-major-wally8thmissileboost/atlas-0.png",
+          "width": 387,
+          "height": 129
+        }
+      ],
+      "frames": [
+        {
+          "frame": 0,
+          "timeSeconds": 0,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-major-wally8thmissileboost/atlas-0.png",
+          "rect": [
+            0,
+            0,
+            129,
+            129
+          ],
+          "anchor": [
+            100.72716145833334,
+            64.2
+          ]
+        },
+        {
+          "frame": 1,
+          "timeSeconds": 0.016666666666666666,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-major-wally8thmissileboost/atlas-0.png",
+          "rect": [
+            129,
+            0,
+            129,
+            129
+          ],
+          "anchor": [
+            100.72716145833334,
+            64.2
+          ]
+        },
+        {
+          "frame": 2,
+          "timeSeconds": 0.03333333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-major-wally8thmissileboost/atlas-0.png",
+          "rect": [
+            258,
+            0,
+            129,
+            129
+          ],
+          "anchor": [
+            100.72716145833334,
+            64.2
+          ]
+        }
+      ]
+    },
+    {
+      "id": "particle-minor-nasod-minerfat-attack-meshparticle01",
+      "sourceTemplate": "__Minor_Nasod_MinerFat_Attack_MeshParticle01",
+      "templateSource": {
+        "name": "GameMinorParticle.txt",
+        "sha256": "c94f61653d3aeb22f72252e2e5b596c55064f4963ff1a599197c5efcb7e83370",
+        "archive": "D:\\elsword-na-2016\\data\\data036.kom",
+        "ordinal": 145,
+        "rawPath": "raw/data/data036.kom/GameMinorParticle.txt",
+        "bytes": 288639,
+        "equivalentSources": [
+          {
+            "archive": "data/data036.kom",
+            "ordinal": 145
+          }
+        ],
+        "offset": 4381196,
+        "compressedSha256": "3d8fbfc6563bd2baf0cf570079ec5439c5d7685eab055e0cfda314e9372dea4d",
+        "verifiedTargetSha256": "c94f61653d3aeb22f72252e2e5b596c55064f4963ff1a599197c5efcb7e83370"
+      },
+      "declarationSha256": "6c59f5b8c82fc8ab461b12682aa675b53176534958420f2cac0eac89bd3eb811",
+      "mesh": "meshes/Thief_Fat_JumpAttackA_Stone01.glb",
+      "meshSha256": "7e962e688227c1cbff9aa90305d240b4506f63db95b9baf70f346a37d5500500",
+      "sourceBlend": "D3DBLEND_SRCALPHA",
+      "destinationBlend": "D3DBLEND_INVSRCALPHA",
+      "fps": 60,
+      "durationSeconds": 1.2,
+      "frameCount": 72,
+      "loop": false,
+      "pixelsPerNativeUnit": 0.4,
+      "logicalScaleAtPoint28": 0.7000000000000001,
+      "projection": {
+        "plane": "native XY",
+        "viewYawDegrees": 0,
+        "parentRollDegrees": 0,
+        "originAnchor": "original mesh/template local origin; top-left pixel anchor"
+      },
+      "uniformScalePolicy": "Source Scale multiplied into Size; random scalar/vector values use their midpoint. Double streak/ray azimuths are dispersed deterministically by the runtime emitter.",
+      "nativeXYBounds": [
+        -23.479481717396787,
+        -13.600601469608227,
+        25.329097065801637,
+        13.600601469608227
+      ],
+      "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+      "pages": [
+        {
+          "file": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "width": 2024,
+          "height": 70
+        }
+      ],
+      "frames": [
+        {
+          "frame": 0,
+          "timeSeconds": 0,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            0,
+            0,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 1,
+          "timeSeconds": 0.016666666666666666,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            44,
+            0,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 2,
+          "timeSeconds": 0.03333333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            88,
+            0,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 3,
+          "timeSeconds": 0.05,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            132,
+            0,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 4,
+          "timeSeconds": 0.06666666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            176,
+            0,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 5,
+          "timeSeconds": 0.08333333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            220,
+            0,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 6,
+          "timeSeconds": 0.1,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            264,
+            0,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 7,
+          "timeSeconds": 0.11666666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            308,
+            0,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 8,
+          "timeSeconds": 0.13333333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            352,
+            0,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 9,
+          "timeSeconds": 0.15,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            396,
+            0,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 10,
+          "timeSeconds": 0.16666666666666666,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            440,
+            0,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 11,
+          "timeSeconds": 0.18333333333333332,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            484,
+            0,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 12,
+          "timeSeconds": 0.2,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            528,
+            0,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 13,
+          "timeSeconds": 0.21666666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            572,
+            0,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 14,
+          "timeSeconds": 0.23333333333333334,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            616,
+            0,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 15,
+          "timeSeconds": 0.25,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            660,
+            0,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 16,
+          "timeSeconds": 0.26666666666666666,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            704,
+            0,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 17,
+          "timeSeconds": 0.2833333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            748,
+            0,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 18,
+          "timeSeconds": 0.3,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            792,
+            0,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 19,
+          "timeSeconds": 0.31666666666666665,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            836,
+            0,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 20,
+          "timeSeconds": 0.3333333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            880,
+            0,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 21,
+          "timeSeconds": 0.35,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            924,
+            0,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 22,
+          "timeSeconds": 0.36666666666666664,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            968,
+            0,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 23,
+          "timeSeconds": 0.38333333333333336,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            1012,
+            0,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 24,
+          "timeSeconds": 0.4,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            1056,
+            0,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 25,
+          "timeSeconds": 0.4166666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            1100,
+            0,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 26,
+          "timeSeconds": 0.43333333333333335,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            1144,
+            0,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 27,
+          "timeSeconds": 0.45,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            1188,
+            0,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 28,
+          "timeSeconds": 0.4666666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            1232,
+            0,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 29,
+          "timeSeconds": 0.48333333333333334,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            1276,
+            0,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 30,
+          "timeSeconds": 0.5,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            1320,
+            0,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 31,
+          "timeSeconds": 0.5166666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            1364,
+            0,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 32,
+          "timeSeconds": 0.5333333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            1408,
+            0,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 33,
+          "timeSeconds": 0.55,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            1452,
+            0,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 34,
+          "timeSeconds": 0.5666666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            1496,
+            0,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 35,
+          "timeSeconds": 0.5833333333333334,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            1540,
+            0,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 36,
+          "timeSeconds": 0.6,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            1584,
+            0,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 37,
+          "timeSeconds": 0.6166666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            1628,
+            0,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 38,
+          "timeSeconds": 0.6333333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            1672,
+            0,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 39,
+          "timeSeconds": 0.65,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            1716,
+            0,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 40,
+          "timeSeconds": 0.6666666666666666,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            1760,
+            0,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 41,
+          "timeSeconds": 0.6833333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            1804,
+            0,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 42,
+          "timeSeconds": 0.7,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            1848,
+            0,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 43,
+          "timeSeconds": 0.7166666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            1892,
+            0,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 44,
+          "timeSeconds": 0.7333333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            1936,
+            0,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 45,
+          "timeSeconds": 0.75,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            1980,
+            0,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 46,
+          "timeSeconds": 0.7666666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            0,
+            35,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 47,
+          "timeSeconds": 0.7833333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            44,
+            35,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 48,
+          "timeSeconds": 0.8,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            88,
+            35,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 49,
+          "timeSeconds": 0.8166666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            132,
+            35,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 50,
+          "timeSeconds": 0.8333333333333334,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            176,
+            35,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 51,
+          "timeSeconds": 0.85,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            220,
+            35,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 52,
+          "timeSeconds": 0.8666666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            264,
+            35,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 53,
+          "timeSeconds": 0.8833333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            308,
+            35,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 54,
+          "timeSeconds": 0.9,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            352,
+            35,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 55,
+          "timeSeconds": 0.9166666666666666,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            396,
+            35,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 56,
+          "timeSeconds": 0.9333333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            440,
+            35,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 57,
+          "timeSeconds": 0.95,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            484,
+            35,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 58,
+          "timeSeconds": 0.9666666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            528,
+            35,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 59,
+          "timeSeconds": 0.9833333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            572,
+            35,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 60,
+          "timeSeconds": 1,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            616,
+            35,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 61,
+          "timeSeconds": 1.0166666666666666,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            660,
+            35,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 62,
+          "timeSeconds": 1.0333333333333334,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            704,
+            35,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 63,
+          "timeSeconds": 1.05,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            748,
+            35,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 64,
+          "timeSeconds": 1.0666666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            792,
+            35,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 65,
+          "timeSeconds": 1.0833333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            836,
+            35,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 66,
+          "timeSeconds": 1.1,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            880,
+            35,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 67,
+          "timeSeconds": 1.1166666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            924,
+            35,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 68,
+          "timeSeconds": 1.1333333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            968,
+            35,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 69,
+          "timeSeconds": 1.15,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            1012,
+            35,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 70,
+          "timeSeconds": 1.1666666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            1056,
+            35,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 71,
+          "timeSeconds": 1.1833333333333333,
+          "durationSeconds": 0.016666666666666607,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            1100,
+            35,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        }
+      ]
+    }
+  ]
+}

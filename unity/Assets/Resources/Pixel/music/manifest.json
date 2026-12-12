@@ -1,1 +1,1163 @@
-{"schema":"original-scene-bgm-v08","assets":[{"id":"music006_boss","resource":"Pixel/music/music006_boss","gain":0.22},{"id":"music009_boss","resource":"Pixel/music/music009_boss","gain":0.22},{"id":"music010_stage","resource":"Pixel/music/music010_stage","gain":0.22},{"id":"music011_boss","resource":"Pixel/music/music011_boss","gain":0.22},{"id":"music013_boss","resource":"Pixel/music/music013_boss","gain":0.22},{"id":"music014_stage","resource":"Pixel/music/music014_stage","gain":0.22},{"id":"music015_boss","resource":"Pixel/music/music015_boss","gain":0.22},{"id":"music016_stage","resource":"Pixel/music/music016_stage","gain":0.22},{"id":"music017_boss","resource":"Pixel/music/music017_boss","gain":0.22},{"id":"music034_stage","resource":"Pixel/music/music034_stage","gain":0.22},{"id":"music035_stage","resource":"Pixel/music/music035_stage","gain":0.22},{"id":"music036_stage","resource":"Pixel/music/music036_stage","gain":0.22},{"id":"music063_stage","resource":"Pixel/music/music063_stage","gain":0.22}]}
+{
+  "schema": "original-scene-bgm-v08",
+  "scope": "Original local SetBGM music, not replacement SFX or invented region-theme assignments. Missing declarations remain explicit; no substitute track is assigned.",
+  "missingOriginalTracks": [
+    {
+      "sourceName": "Besma_Besma_Mine2_Stage2A.ogg",
+      "status": "MISSING_IN_SELECTED_NA2016_MUSIC_DIRECTORY",
+      "replacementAssigned": false
+    }
+  ],
+  "assets": [
+    {
+      "id": "music006_boss",
+      "file": "music006_boss.ogg",
+      "resource": "Pixel/music/music006_boss",
+      "sourceName": "Music006_Boss.ogg",
+      "sourcePath": "D:\\elsword-na-2016\\data\\music\\music006_boss.ogg",
+      "sha256": "96d6ebd81c4ae10bb11e371c73513380e2277359713918261cdada69fb318fad",
+      "bytes": 2833821,
+      "loop": true,
+      "gain": 0.22,
+      "byteIdenticalToTarget": true,
+      "channels": 2,
+      "sampleRate": 44100,
+      "durationSeconds": 175.98395
+    },
+    {
+      "id": "music009_boss",
+      "file": "music009_boss.ogg",
+      "resource": "Pixel/music/music009_boss",
+      "sourceName": "Music009_Boss.ogg",
+      "sourcePath": "D:\\elsword-na-2016\\data\\music\\music009_boss.ogg",
+      "sha256": "ca3a8e7d9cfb744b584b2166acb86efb77f6cbb941258a9a3edd690d241913b5",
+      "bytes": 2469210,
+      "loop": true,
+      "gain": 0.22,
+      "byteIdenticalToTarget": true,
+      "channels": 2,
+      "sampleRate": 44100,
+      "durationSeconds": 153.41714
+    },
+    {
+      "id": "music010_stage",
+      "file": "music010_stage.ogg",
+      "resource": "Pixel/music/music010_stage",
+      "sourceName": "Music010_Stage.ogg",
+      "sourcePath": "D:\\elsword-na-2016\\data\\music\\music010_stage.ogg",
+      "sha256": "272b5cc4ba10d3d30fe13d17943552a52d137c9379316b1bb5b45c0e0ec2d2a7",
+      "bytes": 2701946,
+      "loop": true,
+      "gain": 0.22,
+      "byteIdenticalToTarget": true,
+      "channels": 2,
+      "sampleRate": 44100,
+      "durationSeconds": 168.18213
+    },
+    {
+      "id": "music011_boss",
+      "file": "music011_boss.ogg",
+      "resource": "Pixel/music/music011_boss",
+      "sourceName": "Music011_Boss.ogg",
+      "sourcePath": "D:\\elsword-na-2016\\data\\music\\music011_boss.ogg",
+      "sha256": "85123135e880f97f1a5f1a7c42433eb91241fcc776bd41b4395a4e320083f068",
+      "bytes": 2787935,
+      "loop": true,
+      "gain": 0.22,
+      "byteIdenticalToTarget": true,
+      "channels": 2,
+      "sampleRate": 44100,
+      "durationSeconds": 172.32689
+    },
+    {
+      "id": "music012_stage",
+      "file": "music012_stage.ogg",
+      "resource": "Pixel/music/music012_stage",
+      "sourceName": "Music012_Stage.ogg",
+      "sourcePath": "D:\\elsword-na-2016\\data\\music\\music012_stage.ogg",
+      "sha256": "b4c010b4e7feb3b3b04834d6872778867010d6473af79407d79983fac691d58e",
+      "bytes": 3216587,
+      "loop": true,
+      "gain": 0.22,
+      "byteIdenticalToTarget": true,
+      "channels": 2,
+      "sampleRate": 44100,
+      "durationSeconds": 200.49018
+    },
+    {
+      "id": "music013_boss",
+      "file": "music013_boss.ogg",
+      "resource": "Pixel/music/music013_boss",
+      "sourceName": "Music013_Boss.ogg",
+      "sourcePath": "D:\\elsword-na-2016\\data\\music\\music013_boss.ogg",
+      "sha256": "fdb31803ce22a81ea4c5440f1d7753a2e547c9ee1f5fedb9e7f1e69db1ddbaf5",
+      "bytes": 4041357,
+      "loop": true,
+      "gain": 0.22,
+      "byteIdenticalToTarget": true,
+      "channels": 2,
+      "sampleRate": 44100,
+      "durationSeconds": 252.20098
+    },
+    {
+      "id": "music014_stage",
+      "file": "music014_stage.ogg",
+      "resource": "Pixel/music/music014_stage",
+      "sourceName": "Music014_Stage.ogg",
+      "sourcePath": "D:\\elsword-na-2016\\data\\music\\music014_stage.ogg",
+      "sha256": "059fd4f6a773a8edf3a02dd9024234eaf502b97233a095af4a61b01e9cc4cb4e",
+      "bytes": 4514390,
+      "loop": true,
+      "gain": 0.22,
+      "byteIdenticalToTarget": true,
+      "channels": 2,
+      "sampleRate": 44100,
+      "durationSeconds": 279.27279
+    },
+    {
+      "id": "music015_boss",
+      "file": "music015_boss.ogg",
+      "resource": "Pixel/music/music015_boss",
+      "sourceName": "Music015_Boss.ogg",
+      "sourcePath": "D:\\elsword-na-2016\\data\\music\\music015_boss.ogg",
+      "sha256": "58d6d50c18046a850b5405726cc83cb5357da66dfbd05a851ab99878330e8e1c",
+      "bytes": 1929692,
+      "loop": true,
+      "gain": 0.22,
+      "byteIdenticalToTarget": true,
+      "channels": 2,
+      "sampleRate": 44100,
+      "durationSeconds": 118.78789
+    },
+    {
+      "id": "music016_stage",
+      "file": "music016_stage.ogg",
+      "resource": "Pixel/music/music016_stage",
+      "sourceName": "Music016_Stage.ogg",
+      "sourcePath": "D:\\elsword-na-2016\\data\\music\\music016_stage.ogg",
+      "sha256": "3e352c68774633f4138487d675207df78605015cb39c42a26e7db34b06704c83",
+      "bytes": 3120246,
+      "loop": true,
+      "gain": 0.22,
+      "byteIdenticalToTarget": true,
+      "channels": 2,
+      "sampleRate": 44100,
+      "durationSeconds": 193.46941
+    },
+    {
+      "id": "music017_boss",
+      "file": "music017_boss.ogg",
+      "resource": "Pixel/music/music017_boss",
+      "sourceName": "Music017_Boss.ogg",
+      "sourcePath": "D:\\elsword-na-2016\\data\\music\\music017_boss.ogg",
+      "sha256": "d88030ca7b033b630dc324499a1bf8ac7850f0bc5a85a486b0f31789e177a669",
+      "bytes": 3317533,
+      "loop": true,
+      "gain": 0.22,
+      "byteIdenticalToTarget": true,
+      "channels": 2,
+      "sampleRate": 44100,
+      "durationSeconds": 204.46331
+    },
+    {
+      "id": "music018_stage",
+      "file": "music018_stage.ogg",
+      "resource": "Pixel/music/music018_stage",
+      "sourceName": "Music018_Stage.ogg",
+      "sourcePath": "D:\\elsword-na-2016\\data\\music\\music018_stage.ogg",
+      "sha256": "259dad57affaaebb3d2a01329a1b583d52b17dbd2b50a791ba1f5bbe63ea48f9",
+      "bytes": 2306605,
+      "loop": true,
+      "gain": 0.22,
+      "byteIdenticalToTarget": true,
+      "channels": 2,
+      "sampleRate": 44100,
+      "durationSeconds": 141.80426
+    },
+    {
+      "id": "music019_stage",
+      "file": "music019_stage.ogg",
+      "resource": "Pixel/music/music019_stage",
+      "sourceName": "Music019_Stage.ogg",
+      "sourcePath": "D:\\elsword-na-2016\\data\\music\\music019_stage.ogg",
+      "sha256": "7307cc7bd785508774282cb196d19123c47a6eef57baf0376a9df3128cad1a62",
+      "bytes": 2661783,
+      "loop": true,
+      "gain": 0.22,
+      "byteIdenticalToTarget": true,
+      "channels": 2,
+      "sampleRate": 44100,
+      "durationSeconds": 164.49934
+    },
+    {
+      "id": "music020_stage",
+      "file": "music020_stage.ogg",
+      "resource": "Pixel/music/music020_stage",
+      "sourceName": "Music020_Stage.ogg",
+      "sourcePath": "D:\\elsword-na-2016\\data\\music\\music020_stage.ogg",
+      "sha256": "2aaee411a3f051bb88375b3996dca5228c8c3e33abbcb1c779459b9aaec47d31",
+      "bytes": 1677759,
+      "loop": true,
+      "gain": 0.22,
+      "byteIdenticalToTarget": true,
+      "channels": 2,
+      "sampleRate": 44100,
+      "durationSeconds": 104.09639
+    },
+    {
+      "id": "music021_stage",
+      "file": "music021_stage.ogg",
+      "resource": "Pixel/music/music021_stage",
+      "sourceName": "Music021_Stage.ogg",
+      "sourcePath": "D:\\elsword-na-2016\\data\\music\\music021_stage.ogg",
+      "sha256": "e387da85656e0e22ef17da8b7f20b58111ef04d4bbf09c62b2f1d407cd8efb20",
+      "bytes": 2329536,
+      "loop": true,
+      "gain": 0.22,
+      "byteIdenticalToTarget": true,
+      "channels": 2,
+      "sampleRate": 44100,
+      "durationSeconds": 144.83875
+    },
+    {
+      "id": "music022_stage",
+      "file": "music022_stage.ogg",
+      "resource": "Pixel/music/music022_stage",
+      "sourceName": "Music022_Stage.ogg",
+      "sourcePath": "D:\\elsword-na-2016\\data\\music\\music022_stage.ogg",
+      "sha256": "31f2c7618153dfcf2331ffceddc63da4152dbc0c9ced3744f0fdf81ad76f6918",
+      "bytes": 2803350,
+      "loop": true,
+      "gain": 0.22,
+      "byteIdenticalToTarget": true,
+      "channels": 2,
+      "sampleRate": 44100,
+      "durationSeconds": 173.46313
+    },
+    {
+      "id": "music025_boss",
+      "file": "music025_boss.ogg",
+      "resource": "Pixel/music/music025_boss",
+      "sourceName": "Music025_Boss.ogg",
+      "sourcePath": "D:\\elsword-na-2016\\data\\music\\music025_boss.ogg",
+      "sha256": "36f0f0d7eff4cabdae0c64e37a036c5952e8d24e129d67784147d339a54f75ef",
+      "bytes": 2422269,
+      "loop": true,
+      "gain": 0.22,
+      "byteIdenticalToTarget": true,
+      "channels": 2,
+      "sampleRate": 44100,
+      "durationSeconds": 150.27955
+    },
+    {
+      "id": "music033_stage",
+      "file": "music033_stage.ogg",
+      "resource": "Pixel/music/music033_stage",
+      "sourceName": "Music033_Stage.ogg",
+      "sourcePath": "D:\\elsword-na-2016\\data\\music\\music033_stage.ogg",
+      "sha256": "bddae68e951aa0e546f7b4974e459e42978d0cc89845d04279912f42de4f480e",
+      "bytes": 4568062,
+      "loop": true,
+      "gain": 0.22,
+      "byteIdenticalToTarget": true,
+      "channels": 2,
+      "sampleRate": 44100,
+      "durationSeconds": 282.63265
+    },
+    {
+      "id": "music034_stage",
+      "file": "music034_stage.ogg",
+      "resource": "Pixel/music/music034_stage",
+      "sourceName": "Music034_Stage.ogg",
+      "sourcePath": "D:\\elsword-na-2016\\data\\music\\music034_stage.ogg",
+      "sha256": "9a4553b6648b19b2a2dfbe0b207c9b86998be859d5a860ffc0d3d81082ff4451",
+      "bytes": 4177157,
+      "loop": true,
+      "gain": 0.22,
+      "byteIdenticalToTarget": true,
+      "channels": 2,
+      "sampleRate": 44100,
+      "durationSeconds": 260.57145
+    },
+    {
+      "id": "music035_stage",
+      "file": "music035_stage.ogg",
+      "resource": "Pixel/music/music035_stage",
+      "sourceName": "Music035_Stage.ogg",
+      "sourcePath": "D:\\elsword-na-2016\\data\\music\\music035_stage.ogg",
+      "sha256": "82717f0c37677ffb0134824d68194b8c056d451b53aa699c0606fdb713329720",
+      "bytes": 2929947,
+      "loop": true,
+      "gain": 0.22,
+      "byteIdenticalToTarget": true,
+      "channels": 2,
+      "sampleRate": 44100,
+      "durationSeconds": 182.40002
+    },
+    {
+      "id": "music036_stage",
+      "file": "music036_stage.ogg",
+      "resource": "Pixel/music/music036_stage",
+      "sourceName": "Music036_Stage.ogg",
+      "sourcePath": "D:\\elsword-na-2016\\data\\music\\music036_stage.ogg",
+      "sha256": "10e7f9aa8ed8f219980bfea6d241d30fb45e2920185e2fa2cf0b7b3f85638cd3",
+      "bytes": 3489417,
+      "loop": true,
+      "gain": 0.22,
+      "byteIdenticalToTarget": true,
+      "channels": 2,
+      "sampleRate": 44100,
+      "durationSeconds": 215.25327
+    },
+    {
+      "id": "music039_stage",
+      "file": "music039_stage.ogg",
+      "resource": "Pixel/music/music039_stage",
+      "sourceName": "Music039_Stage.ogg",
+      "sourcePath": "D:\\elsword-na-2016\\data\\music\\music039_stage.ogg",
+      "sha256": "b85665aabb8df5b1224565bbc1179302b80d05ec8ece5b8176ef71cb89d7f65f",
+      "bytes": 3904788,
+      "loop": true,
+      "gain": 0.22,
+      "byteIdenticalToTarget": true,
+      "channels": 2,
+      "sampleRate": 44100,
+      "durationSeconds": 242.41633
+    },
+    {
+      "id": "music063_stage",
+      "file": "music063_stage.ogg",
+      "resource": "Pixel/music/music063_stage",
+      "sourceName": "Music063_Stage.ogg",
+      "sourcePath": "D:\\elsword-na-2016\\data\\music\\music063_stage.ogg",
+      "sha256": "79d17ab2f4ecaace9782431a24e17948314885232055619ad8ecb45ab44f43f5",
+      "bytes": 2669716,
+      "loop": true,
+      "gain": 0.22,
+      "byteIdenticalToTarget": true,
+      "channels": 2,
+      "sampleRate": 44100,
+      "durationSeconds": 131.83098
+    }
+  ],
+  "worlds": [
+    {
+      "id": "WI_2009_NEW_YEAR_EVENT_BOSS",
+      "scene": "Elder_Wally_Castle_Event_Boss.lua",
+      "track": "music017_boss",
+      "available": true,
+      "sourceName": "Music017_Boss.ogg",
+      "sourceDeclaration": "g_pWorld:SetBGM(\"Music017_Boss.ogg\")",
+      "sourceSceneSha256": "8c92bd87da0022442aba863278c137a473c4e74e6db1cdd562bcfa6324ba8980",
+      "sourceWorldEvidence": "worlds/WI_2009_NEW_YEAR_EVENT_BOSS.json",
+      "ambientDeclarations": []
+    },
+    {
+      "id": "WI_2009_NEW_YEAR_EVENT_STAGE1",
+      "scene": "Elder_Wally_Castle_Event_Stage1.lua",
+      "track": "music016_stage",
+      "available": true,
+      "sourceName": "Music016_Stage.ogg",
+      "sourceDeclaration": "g_pWorld:SetBGM(\"Music016_Stage.ogg\")",
+      "sourceSceneSha256": "e7d0970f8b890fbcfc87dee00c5c4adad445e06410eb1bb2d28cc51da900615c",
+      "sourceWorldEvidence": "worlds/WI_2009_NEW_YEAR_EVENT_STAGE1.json",
+      "ambientDeclarations": [
+        "Amb_WallyCastle_Wind.ogg"
+      ]
+    },
+    {
+      "id": "WI_BESMA_AIRSHIP_STAGE1",
+      "scene": "Besma_Air_Ship_Stage1.lua",
+      "track": "music021_stage",
+      "available": true,
+      "sourceName": "Music021_Stage.ogg",
+      "sourceDeclaration": "g_pWorld:SetBGM(\"Music021_Stage.ogg\")",
+      "sourceSceneSha256": "dfcf83afed9743ffb05bc93aff798905bda363c2b0237acbc6f02817272fb7e3",
+      "sourceWorldEvidence": "worlds/WI_BESMA_AIRSHIP_STAGE1.json",
+      "ambientDeclarations": [
+        "Amb_BesmaAirShip_Outside.ogg",
+        "Amb_AirShip_Wind.ogg"
+      ]
+    },
+    {
+      "id": "WI_BESMA_AIRSHIP_STAGE2A",
+      "scene": "Besma_Air_Ship_Stage2A.lua",
+      "track": "music020_stage",
+      "available": true,
+      "sourceName": "Music020_Stage.ogg",
+      "sourceDeclaration": "g_pWorld:SetBGM(\"Music020_Stage.ogg\")",
+      "sourceSceneSha256": "5f491d11da60f3b59e42317e164a07c8da9f3486229719c9dceb6d68675476d7",
+      "sourceWorldEvidence": "worlds/WI_BESMA_AIRSHIP_STAGE2A.json",
+      "ambientDeclarations": [
+        "Amb_BesmaAirShip_Inside.ogg",
+        "Amb_AirShip_Conveyor.ogg"
+      ]
+    },
+    {
+      "id": "WI_BESMA_AIRSHIP_STAGE5",
+      "scene": "Besma_Air_Ship_Stage5.lua",
+      "track": "music011_boss",
+      "available": true,
+      "sourceName": "Music011_Boss.ogg",
+      "sourceDeclaration": "g_pWorld:SetBGM(\"Music011_Boss.ogg\")",
+      "sourceSceneSha256": "b177adebff7401c60b575691dbf5128eca04985a70bc6857aff03089910b8073",
+      "sourceWorldEvidence": "worlds/WI_BESMA_AIRSHIP_STAGE5.json",
+      "ambientDeclarations": [
+        "Amb_BesmaAirShip_Outside.ogg",
+        "Amb_AirShip_Wind_Strong.ogg"
+      ]
+    },
+    {
+      "id": "WI_BESMA_DRAGON_NEST_STAGE1",
+      "scene": "Besma_Dragon_Nest_Stage1.lua",
+      "track": "music022_stage",
+      "available": true,
+      "sourceName": "Music022_Stage.ogg",
+      "sourceDeclaration": "g_pWorld:SetBGM(\"Music022_Stage.ogg\")",
+      "sourceSceneSha256": "03dd4e5bb56187d2cb4b33b0c800650ddcabadebf5d015aaa87bf7dfd2c15802",
+      "sourceWorldEvidence": "worlds/WI_BESMA_DRAGON_NEST_STAGE1.json",
+      "ambientDeclarations": [
+        "Amb_Besma_DragonNest.ogg"
+      ]
+    },
+    {
+      "id": "WI_BESMA_DRAGON_NEST_STAGE2",
+      "scene": "Besma_Dragon_Nest_Stage2.lua",
+      "track": "music022_stage",
+      "available": true,
+      "sourceName": "Music022_Stage.ogg",
+      "sourceDeclaration": "g_pWorld:SetBGM(\"Music022_Stage.ogg\")",
+      "sourceSceneSha256": "d031ec39139df8b3e8468074d8774a175d0198811a0481f5a930948ba74f0573",
+      "sourceWorldEvidence": "worlds/WI_BESMA_DRAGON_NEST_STAGE2.json",
+      "ambientDeclarations": [
+        "Amb_Besma_DragonNest.ogg"
+      ]
+    },
+    {
+      "id": "WI_BESMA_DRAGON_NEST_STAGE4",
+      "scene": "Besma_Dragon_Nest_Stage4.lua",
+      "track": "music015_boss",
+      "available": true,
+      "sourceName": "Music015_Boss.ogg",
+      "sourceDeclaration": "g_pWorld:SetBGM(\"Music015_Boss.ogg\")",
+      "sourceSceneSha256": "3aad6d59c8451511a075a073bb54f6bf725f1985f501d3dc2bcceb4103f44cbb",
+      "sourceWorldEvidence": "worlds/WI_BESMA_DRAGON_NEST_STAGE4.json",
+      "ambientDeclarations": [
+        "Amb_Besma_DragonNest.ogg"
+      ]
+    },
+    {
+      "id": "WI_BESMA_HELL_BOSS",
+      "scene": "Besma_Hell_Boss.lua",
+      "track": "music011_boss",
+      "available": true,
+      "sourceName": "Music011_Boss.ogg",
+      "sourceDeclaration": "g_pWorld:SetBGM(\"Music011_Boss.ogg\")",
+      "sourceSceneSha256": "b1a88ab9c3b23b75880e0d8066eb90f19f0473d5b5f7f9a1f0e1f633341df9b8",
+      "sourceWorldEvidence": "worlds/WI_BESMA_HELL_BOSS.json",
+      "ambientDeclarations": [
+        "Amb_Besma_DragonNest.ogg"
+      ]
+    },
+    {
+      "id": "WI_BESMA_HELL_EXTRA_BOSS",
+      "scene": "Besma_Hell_Boss_Extra.lua",
+      "track": "music011_boss",
+      "available": true,
+      "sourceName": "Music011_Boss.ogg",
+      "sourceDeclaration": "g_pWorld:SetBGM(\"Music011_Boss.ogg\")",
+      "sourceSceneSha256": "7c4d8501873ef4e7ae7544640439f06c6d2d3ae38c117640b007dc62b297a517",
+      "sourceWorldEvidence": "worlds/WI_BESMA_HELL_EXTRA_BOSS.json",
+      "ambientDeclarations": [
+        "Amb_Besma_Hell_Extra_Stage_Drone2.ogg"
+      ]
+    },
+    {
+      "id": "WI_BESMA_HELL_EXTRA_STAGE2",
+      "scene": "Besma_Hell_Extra_Stage2.lua",
+      "track": "music033_stage",
+      "available": true,
+      "sourceName": "Music033_Stage.ogg",
+      "sourceDeclaration": "g_pWorld:SetBGM(\"Music033_Stage.ogg\")",
+      "sourceSceneSha256": "a8ad1f9a0d3125fbcba4b9769fa18e96f0855d390fba617e0e843995b1b9faf2",
+      "sourceWorldEvidence": "worlds/WI_BESMA_HELL_EXTRA_STAGE2.json",
+      "ambientDeclarations": [
+        "Amb_Besma_Hell_Extra_Stage_Drone1.ogg"
+      ]
+    },
+    {
+      "id": "WI_BESMA_HELL_EXTRA_STAGE3",
+      "scene": "Besma_Secret_Hell_Extral_S3.lua",
+      "track": "music033_stage",
+      "available": true,
+      "sourceName": "Music033_Stage.ogg",
+      "sourceDeclaration": "g_pWorld:SetBGM(\"Music033_Stage.ogg\")",
+      "sourceSceneSha256": "85eda3ca9467e18bcd90a905fcce3828f79bb623df4cd4336c19fbca620c363f",
+      "sourceWorldEvidence": "worlds/WI_BESMA_HELL_EXTRA_STAGE3.json",
+      "ambientDeclarations": [
+        "Amb_Besma_Hell_Extra_Stage_Drone1.ogg"
+      ]
+    },
+    {
+      "id": "WI_BESMA_HELL_EXTRA_STAGE4",
+      "scene": "Besma_Hell_Extra_Stage4.lua",
+      "track": "music033_stage",
+      "available": true,
+      "sourceName": "Music033_Stage.ogg",
+      "sourceDeclaration": "g_pWorld:SetBGM(\"Music033_Stage.ogg\")",
+      "sourceSceneSha256": "de2c2cc577ab53fa47feeaaa0263e12856c5318f700324e94b47ff78d3e05b90",
+      "sourceWorldEvidence": "worlds/WI_BESMA_HELL_EXTRA_STAGE4.json",
+      "ambientDeclarations": [
+        "Amb_Besma_DragonNest.ogg"
+      ]
+    },
+    {
+      "id": "WI_BESMA_HELL_STAGE1",
+      "scene": "Besma_Hell_Stage1.lua",
+      "track": "music018_stage",
+      "available": true,
+      "sourceName": "Music018_Stage.ogg",
+      "sourceDeclaration": "g_pWorld:SetBGM(\"Music018_Stage.ogg\")",
+      "sourceSceneSha256": "b86cc3b3456c4c45f1d7b21188a1a35b7ccd5ff00b4e8172808a06c8a140420c",
+      "sourceWorldEvidence": "worlds/WI_BESMA_HELL_STAGE1.json",
+      "ambientDeclarations": [
+        "Amb_BesmaCanyon.ogg"
+      ]
+    },
+    {
+      "id": "WI_BESMA_HELL_STAGE2",
+      "scene": "Besma_Hell_Stage2.lua",
+      "track": "music019_stage",
+      "available": true,
+      "sourceName": "Music019_Stage.ogg",
+      "sourceDeclaration": "g_pWorld:SetBGM(\"Music019_Stage.ogg\")",
+      "sourceSceneSha256": "1235548a62c0704a7f6fd8c08d90f2e38d1a28b2e2366658adbdb11fcdc9cb11",
+      "sourceWorldEvidence": "worlds/WI_BESMA_HELL_STAGE2.json",
+      "ambientDeclarations": [
+        "Amb_BesmaCanyon.ogg"
+      ]
+    },
+    {
+      "id": "WI_BESMA_HELL_STAGE3_1",
+      "scene": "Besma_Hell_Stage3-1.lua",
+      "track": "music019_stage",
+      "available": true,
+      "sourceName": "Music019_Stage.ogg",
+      "sourceDeclaration": "g_pWorld:SetBGM(\"Music019_Stage.ogg\")",
+      "sourceSceneSha256": "bd5c916294b4eba000df992d465fa476d6ba468a8c6eec993e4d50c3eda06deb",
+      "sourceWorldEvidence": "worlds/WI_BESMA_HELL_STAGE3_1.json",
+      "ambientDeclarations": [
+        "Amb_BesmaCanyon.ogg",
+        "Amb_BesmaLake_Water.ogg"
+      ]
+    },
+    {
+      "id": "WI_BESMA_LAKE_NIGHT_STAGE4",
+      "scene": "Besma_Besma_LAKE_NIGHT_Stage4.lua",
+      "track": "music015_boss",
+      "available": true,
+      "sourceName": "Music015_Boss.ogg",
+      "sourceDeclaration": "g_pWorld:SetBGM(\"Music015_Boss.ogg\")",
+      "sourceSceneSha256": "33192489166d0e0ee80bb4db9977845fd6e806501a6541531338dcb0526465c3",
+      "sourceWorldEvidence": "worlds/WI_BESMA_LAKE_NIGHT_STAGE4.json",
+      "ambientDeclarations": [
+        "Amb_BesmaLake_NightBug.ogg"
+      ]
+    },
+    {
+      "id": "WI_BESMA_LAKE_STAGE4",
+      "scene": "Besma_Besma_Lake_Stage4.lua",
+      "track": "music009_boss",
+      "available": true,
+      "sourceName": "Music009_Boss.ogg",
+      "sourceDeclaration": "g_pWorld:SetBGM(\"Music009_Boss.ogg\")",
+      "sourceSceneSha256": "063e4b8cb96e509fd462284beb3fda497c4f1bfc7d65ee73034b257e0f5f1e15",
+      "sourceWorldEvidence": "worlds/WI_BESMA_LAKE_STAGE4.json",
+      "ambientDeclarations": [
+        "Amb_BesmaCanyon.ogg"
+      ]
+    },
+    {
+      "id": "WI_BESMA_MINE2_STAGE1",
+      "scene": "Besma_Besma_Mine2_Stage1.lua",
+      "track": "music020_stage",
+      "available": true,
+      "sourceName": "Music020_Stage.ogg",
+      "sourceDeclaration": "g_pWorld:SetBGM(\"Music020_Stage.ogg\")",
+      "sourceSceneSha256": "646aea39ea810ab6766b39c6b9239903d5c7736a7cf0a7647de8f7a577ce64c5",
+      "sourceWorldEvidence": "worlds/WI_BESMA_MINE2_STAGE1.json",
+      "ambientDeclarations": [
+        "Mine.ogg"
+      ]
+    },
+    {
+      "id": "WI_BESMA_MINE2_STAGE2A",
+      "scene": "Besma_Besma_Mine2_Stage2A.lua",
+      "track": "",
+      "available": false,
+      "sourceName": "Besma_Besma_Mine2_Stage2A.ogg",
+      "sourceDeclaration": "g_pWorld:SetBGM(\"Besma_Besma_Mine2_Stage2A.ogg\")",
+      "sourceSceneSha256": "73dfde0ddba20bfeb173fb2eb12af3c07c14f125fa5d9d7c5128dd6de180b4e9",
+      "sourceWorldEvidence": "worlds/WI_BESMA_MINE2_STAGE2A.json",
+      "ambientDeclarations": []
+    },
+    {
+      "id": "WI_BESMA_MINE2_STAGE4",
+      "scene": "Besma_Besma_Mine2_Stage4.lua",
+      "track": "music011_boss",
+      "available": true,
+      "sourceName": "Music011_Boss.ogg",
+      "sourceDeclaration": "g_pWorld:SetBGM(\"Music011_Boss.ogg\")",
+      "sourceSceneSha256": "3af7d607bffad3e8cfba1d9e8de09a4ab40d0bb96d03b72fbf2f50cd9ef844f7",
+      "sourceWorldEvidence": "worlds/WI_BESMA_MINE2_STAGE4.json",
+      "ambientDeclarations": [
+        "Amb_BesmaMine_Boss.ogg"
+      ]
+    },
+    {
+      "id": "WI_BESMA_SECRET_STAGE7",
+      "scene": "Besma_Secret_S7.lua",
+      "track": "music022_stage",
+      "available": true,
+      "sourceName": "Music022_Stage.ogg",
+      "sourceDeclaration": "g_pWorld:SetBGM(\"Music022_Stage.ogg\")",
+      "sourceSceneSha256": "9ab09823a9ed2bca71c3355ae9f9b5fffd712f93e6d43099fbe9857df9a0d8b1",
+      "sourceWorldEvidence": "worlds/WI_BESMA_SECRET_STAGE7.json",
+      "ambientDeclarations": [
+        "Amb_Besma_DragonNest.ogg"
+      ]
+    },
+    {
+      "id": "WI_ELDER_BELOW_PASSAGE_STAGE2_1A",
+      "scene": "Elder_Below_Passage_stage2_1A.lua",
+      "track": "music014_stage",
+      "available": true,
+      "sourceName": "Music014_Stage.ogg",
+      "sourceDeclaration": "g_pWorld:SetBGM(\"Music014_Stage.ogg\")",
+      "sourceSceneSha256": "98d90431961046c79ffad8b4c32352fb65e576070ec738121d5ef347266f5cc7",
+      "sourceWorldEvidence": "worlds/WI_ELDER_BELOW_PASSAGE_STAGE2_1A.json",
+      "ambientDeclarations": [
+        "Torch.ogg",
+        "Amb_Elder_BelowPassage_WaterStream.ogg"
+      ]
+    },
+    {
+      "id": "WI_ELDER_BELOW_PASSAGE_STAGE3_1A",
+      "scene": "Elder_Below_Passage_stage3_1A.lua",
+      "track": "music014_stage",
+      "available": true,
+      "sourceName": "Music014_Stage.ogg",
+      "sourceDeclaration": "g_pWorld:SetBGM(\"Music014_Stage.ogg\")",
+      "sourceSceneSha256": "ff9599effde60d0c1b2e3a9f861cff7e1659f24ee82409fb7512541c521199e2",
+      "sourceWorldEvidence": "worlds/WI_ELDER_BELOW_PASSAGE_STAGE3_1A.json",
+      "ambientDeclarations": [
+        "Torch.ogg",
+        "Amb_Elder_BelowPassage_WaterStream.ogg"
+      ]
+    },
+    {
+      "id": "WI_ELDER_BELOW_PASSAGE_STAGE4",
+      "scene": "Elder_Below_Passage_stage4.lua",
+      "track": "music015_boss",
+      "available": true,
+      "sourceName": "Music015_Boss.ogg",
+      "sourceDeclaration": "g_pWorld:SetBGM(\"Music015_Boss.ogg\")",
+      "sourceSceneSha256": "60e4de147cdffb8eedfd25006a36183789c83d792ba7ef397dead16bb11509ee",
+      "sourceWorldEvidence": "worlds/WI_ELDER_BELOW_PASSAGE_STAGE4.json",
+      "ambientDeclarations": [
+        "Torch.ogg",
+        "Amb_Elder_BelowPassage_WaterStream.ogg"
+      ]
+    },
+    {
+      "id": "WI_ELDER_BENDERS_CAVE_STAGE1",
+      "scene": "Elder_Benders_Cave_Stage1.lua",
+      "track": "music010_stage",
+      "available": true,
+      "sourceName": "Music010_Stage.ogg",
+      "sourceDeclaration": "g_pWorld:SetBGM(\"Music010_Stage.ogg\")",
+      "sourceSceneSha256": "043d138f8709f14c8fdddb3154b216ae88580590b5121df973dd39c81d806a29",
+      "sourceWorldEvidence": "worlds/WI_ELDER_BENDERS_CAVE_STAGE1.json",
+      "ambientDeclarations": [
+        "Amb_Elder_Cave.ogg",
+        "Amb_Elder_Cave_Bat.ogg",
+        "Amb_Elder_Cave_WaterDrop.ogg"
+      ]
+    },
+    {
+      "id": "WI_ELDER_BENDERS_CAVE_STAGE1_1",
+      "scene": "Elder_Benders_Cave_Stage1-1.lua",
+      "track": "music010_stage",
+      "available": true,
+      "sourceName": "Music010_Stage.ogg",
+      "sourceDeclaration": "g_pWorld:SetBGM(\"Music010_Stage.ogg\")",
+      "sourceSceneSha256": "d183e3e3c12e7516a9c05778e4ae120eabef0dc2252e3c5a1fe4c9b647f438d7",
+      "sourceWorldEvidence": "worlds/WI_ELDER_BENDERS_CAVE_STAGE1_1.json",
+      "ambientDeclarations": [
+        "Amb_Elder_Cave.ogg",
+        "Amb_Elder_Cave_Bat.ogg"
+      ]
+    },
+    {
+      "id": "WI_ELDER_BENDERS_STAGE_BOSS",
+      "scene": "Elder_Benders_Cave_Boss_Stage.lua",
+      "track": "music011_boss",
+      "available": true,
+      "sourceName": "Music011_Boss.ogg",
+      "sourceDeclaration": "g_pWorld:SetBGM(\"Music011_Boss.ogg\")",
+      "sourceSceneSha256": "64c09be20ea85de6890a76defe6f004fcee2c157ab9f26d42b205490fc9e720a",
+      "sourceWorldEvidence": "worlds/WI_ELDER_BENDERS_STAGE_BOSS.json",
+      "ambientDeclarations": [
+        "Amb_Elder_Cave.ogg",
+        "Amb_Elder_Cave_Bat.ogg",
+        "Amb_Elder_Cave_WaterDrop.ogg"
+      ]
+    },
+    {
+      "id": "WI_ELDER_DARK_FOREST_BOSS_STAGE",
+      "scene": "Elder_Darkforest_Stage_Boss.lua",
+      "track": "music013_boss",
+      "available": true,
+      "sourceName": "Music013_Boss.ogg",
+      "sourceDeclaration": "g_pWorld:SetBGM(\"Music013_Boss.ogg\")",
+      "sourceSceneSha256": "c51a391f7b079fa0f40b55d8f1aca4bf78880854306bb0e342a396fae842deb9",
+      "sourceWorldEvidence": "worlds/WI_ELDER_DARK_FOREST_BOSS_STAGE.json",
+      "ambientDeclarations": [
+        "Amb_Elder_DarkForest.ogg",
+        "Amb_Elder_DarkForest_Owl.ogg"
+      ]
+    },
+    {
+      "id": "WI_ELDER_DARK_FOREST_STAGE_0",
+      "scene": "Elder_Darkforest_Stage0.lua",
+      "track": "music063_stage",
+      "available": true,
+      "sourceName": "Music063_Stage.ogg",
+      "sourceDeclaration": "g_pWorld:SetBGM(\"Music063_Stage.ogg\")",
+      "sourceSceneSha256": "b6fba82c063968f3cecd3cfbd1b29484b14e3f226e50e4836673d60135521f8e",
+      "sourceWorldEvidence": "worlds/WI_ELDER_DARK_FOREST_STAGE_0.json",
+      "ambientDeclarations": [
+        "Amb_Elder_DarkForest.ogg",
+        "Amb_Elder_DarkForest_Owl.ogg"
+      ]
+    },
+    {
+      "id": "WI_ELDER_DARK_FOREST_STAGE_1",
+      "scene": "Elder_Darkforest_Stage1.lua",
+      "track": "music063_stage",
+      "available": true,
+      "sourceName": "Music063_Stage.ogg",
+      "sourceDeclaration": "g_pWorld:SetBGM(\"Music063_Stage.ogg\")",
+      "sourceSceneSha256": "310e2dfa443c2bab28385fc22cc6fd8c8ee0f7769553ee52d9c043c6eefc9b71",
+      "sourceWorldEvidence": "worlds/WI_ELDER_DARK_FOREST_STAGE_1.json",
+      "ambientDeclarations": [
+        "Amb_Elder_DarkForest.ogg",
+        "Amb_Elder_DarkForest_Owl.ogg"
+      ]
+    },
+    {
+      "id": "WI_ELDER_HELL_EXTRA_STAGE2",
+      "scene": "Elder_Hell_Extra_Stage2.lua",
+      "track": "music014_stage",
+      "available": true,
+      "sourceName": "Music014_Stage.ogg",
+      "sourceDeclaration": "g_pWorld:SetBGM(\"Music014_Stage.ogg\")",
+      "sourceSceneSha256": "7f122c0028319a72ab428d2f218b72c2b9e2daebd5860767f1b033e32c133fb9",
+      "sourceWorldEvidence": "worlds/WI_ELDER_HELL_EXTRA_STAGE2.json",
+      "ambientDeclarations": [
+        "Torch2.ogg"
+      ]
+    },
+    {
+      "id": "WI_ELDER_HELL_EXTRA_STAGE3",
+      "scene": "Elder_Hell_Extra_Stage3.lua",
+      "track": "music014_stage",
+      "available": true,
+      "sourceName": "Music014_Stage.ogg",
+      "sourceDeclaration": "g_pWorld:SetBGM(\"Music014_Stage.ogg\")",
+      "sourceSceneSha256": "d222cba7a380bcea86ba3f220cf4efcb8ea01b6523fab93408e19960c0b6f5a8",
+      "sourceWorldEvidence": "worlds/WI_ELDER_HELL_EXTRA_STAGE3.json",
+      "ambientDeclarations": [
+        "Torch.ogg",
+        "Amb_Elder_BelowPassage_WaterStream.ogg"
+      ]
+    },
+    {
+      "id": "WI_ELDER_HELL_EXTRA_STAGE4",
+      "scene": "Elder_Hell_Extra_Stage4.lua",
+      "track": "music014_stage",
+      "available": true,
+      "sourceName": "Music014_Stage.ogg",
+      "sourceDeclaration": "g_pWorld:SetBGM(\"Music014_Stage.ogg\")",
+      "sourceSceneSha256": "f7bb200dae21736f23c28e737e52be43f2807e8080c18c63a1d3efba5b81c7ac",
+      "sourceWorldEvidence": "worlds/WI_ELDER_HELL_EXTRA_STAGE4.json",
+      "ambientDeclarations": [
+        "Amb_AirShip_CylinderL2.ogg",
+        "Amb_AirShip_GearL.ogg"
+      ]
+    },
+    {
+      "id": "WI_ELDER_HELL_EXTRA_STAGE5",
+      "scene": "Elder_hell_Extra_Boss.lua",
+      "track": "music025_boss",
+      "available": true,
+      "sourceName": "Music025_Boss.ogg",
+      "sourceDeclaration": "g_pWorld:SetBGM(\"Music025_Boss.ogg\")",
+      "sourceSceneSha256": "124bf5212221f9c8a279e708d788dbbcde3ffd17cef7c7ae84e1b8498b984b64",
+      "sourceWorldEvidence": "worlds/WI_ELDER_HELL_EXTRA_STAGE5.json",
+      "ambientDeclarations": [
+        "Amb_AirShip_CylinderL.ogg",
+        "Amb_AirShip_GearL.ogg"
+      ]
+    },
+    {
+      "id": "WI_ELDER_SECRET_BOSS",
+      "scene": "Elder_Secret_Boss.lua",
+      "track": "music025_boss",
+      "available": true,
+      "sourceName": "Music025_Boss.ogg",
+      "sourceDeclaration": "g_pWorld:SetBGM(\"Music025_Boss.ogg\")",
+      "sourceSceneSha256": "78d9ac448edb2e2cc51f179dc1389a39a0a9ac4e2b061358a657691da8f574b2",
+      "sourceWorldEvidence": "worlds/WI_ELDER_SECRET_BOSS.json",
+      "ambientDeclarations": [
+        "Amb_AirShip_CylinderL.ogg",
+        "Amb_AirShip_GearL.ogg"
+      ]
+    },
+    {
+      "id": "WI_ELDER_SECRET_STAGE4",
+      "scene": "Elder_Secret_Stage4.lua",
+      "track": "music015_boss",
+      "available": true,
+      "sourceName": "Music015_Boss.ogg",
+      "sourceDeclaration": "g_pWorld:SetBGM(\"Music015_Boss.ogg\")",
+      "sourceSceneSha256": "30befba74d02f8cd48f3eb5a780a15dfa971f8366114ad33cd3ad520b3549671",
+      "sourceWorldEvidence": "worlds/WI_ELDER_SECRET_STAGE4.json",
+      "ambientDeclarations": [
+        "Amb_AirShip_CylinderL2.ogg",
+        "Amb_AirShip_GearL.ogg"
+      ]
+    },
+    {
+      "id": "WI_ELDER_WALLY_CASTLE_CENTER_STAGE3",
+      "scene": "Elder_Wally_Castle_Center_Stage3.lua",
+      "track": "music016_stage",
+      "available": true,
+      "sourceName": "Music016_Stage.ogg",
+      "sourceDeclaration": "g_pWorld:SetBGM(\"Music016_Stage.ogg\")",
+      "sourceSceneSha256": "505aab0b8c36cf7af628546c1e64ac69f564ca22ce60c78f4955212d1fa60d42",
+      "sourceWorldEvidence": "worlds/WI_ELDER_WALLY_CASTLE_CENTER_STAGE3.json",
+      "ambientDeclarations": [
+        "Amb_WallyCastle_Wind.ogg"
+      ]
+    },
+    {
+      "id": "WI_ELDER_WALLY_CASTLE_CENTER_STAGE4",
+      "scene": "Elder_Wally_Castle_Center_Stage4.lua",
+      "track": "music017_boss",
+      "available": true,
+      "sourceName": "Music017_Boss.ogg",
+      "sourceDeclaration": "g_pWorld:SetBGM(\"Music017_Boss.ogg\")",
+      "sourceSceneSha256": "5477787053992bf42344df62e8eb7a29dc34d7cc93c4031c5deecef775bc4638",
+      "sourceWorldEvidence": "worlds/WI_ELDER_WALLY_CASTLE_CENTER_STAGE4.json",
+      "ambientDeclarations": []
+    },
+    {
+      "id": "WI_ELDER_WALLY_CASTLE_LAB_STAGE1",
+      "scene": "Elder_Wally_Castle_Lab_Stage1.lua",
+      "track": "music016_stage",
+      "available": true,
+      "sourceName": "Music016_Stage.ogg",
+      "sourceDeclaration": "g_pWorld:SetBGM(\"Music016_Stage.ogg\")",
+      "sourceSceneSha256": "e2fbba920cb2800ee1d45d207379d0ef2f40089f9f4325106a9ecb829f47a9b6",
+      "sourceWorldEvidence": "worlds/WI_ELDER_WALLY_CASTLE_LAB_STAGE1.json",
+      "ambientDeclarations": []
+    },
+    {
+      "id": "WI_ELDER_WALLY_CASTLE_LAB_STAGE3",
+      "scene": "Elder_Wally_Castle_Lab_Stage3.lua",
+      "track": "music014_stage",
+      "available": true,
+      "sourceName": "Music014_Stage.ogg",
+      "sourceDeclaration": "g_pWorld:SetBGM(\"Music014_Stage.ogg\")",
+      "sourceSceneSha256": "bbc00cfc61ce957835d6e8b6564e807742254181ac32c3f7e0509c7bf7627c31",
+      "sourceWorldEvidence": "worlds/WI_ELDER_WALLY_CASTLE_LAB_STAGE3.json",
+      "ambientDeclarations": [
+        "Torch2.ogg"
+      ]
+    },
+    {
+      "id": "WI_ELDER_WALLY_CASTLE_LAB_STAGE4",
+      "scene": "Elder_Wally_Castle_Lab_Stage4.lua",
+      "track": "music014_stage",
+      "available": true,
+      "sourceName": "Music014_Stage.ogg",
+      "sourceDeclaration": "g_pWorld:SetBGM(\"Music014_Stage.ogg\")",
+      "sourceSceneSha256": "5ff4c081062890ad86cfbd0cad25f00a28da44e053ff057a8595b2dbf9696a83",
+      "sourceWorldEvidence": "worlds/WI_ELDER_WALLY_CASTLE_LAB_STAGE4.json",
+      "ambientDeclarations": [
+        "Torch.ogg",
+        "Amb_Elder_BelowPassage_WaterStream.ogg"
+      ]
+    },
+    {
+      "id": "WI_ELDER_WALLY_CASTLE_ROOF_STAGE1",
+      "scene": "Elder_Wally_Castle_Roof_Stage1.lua",
+      "track": "music016_stage",
+      "available": true,
+      "sourceName": "Music016_Stage.ogg",
+      "sourceDeclaration": "g_pWorld:SetBGM(\"Music016_Stage.ogg\")",
+      "sourceSceneSha256": "f1a5b798c7c2d3b0470c5eaac807d1b79467c60d3e46fdbd0d1f8c2c3265b96c",
+      "sourceWorldEvidence": "worlds/WI_ELDER_WALLY_CASTLE_ROOF_STAGE1.json",
+      "ambientDeclarations": []
+    },
+    {
+      "id": "WI_ELDER_WALLY_CASTLE_ROOF_STAGE2",
+      "scene": "Elder_Wally_Castle_Roof_Stage2.lua",
+      "track": "music016_stage",
+      "available": true,
+      "sourceName": "Music016_Stage.ogg",
+      "sourceDeclaration": "g_pWorld:SetBGM(\"Music016_Stage.ogg\")",
+      "sourceSceneSha256": "3eeebf9ce30650231ec8a215f06dcc420ef6d49fa0eadd4873e5a4ac49a111d6",
+      "sourceWorldEvidence": "worlds/WI_ELDER_WALLY_CASTLE_ROOF_STAGE2.json",
+      "ambientDeclarations": [
+        "Amb_WallyCastle_Wind.ogg"
+      ]
+    },
+    {
+      "id": "WI_ELDER_WALLY_CASTLE_ROOF_STAGE4",
+      "scene": "Elder_Wally_Castle_Roof_Stage4.lua",
+      "track": "music009_boss",
+      "available": true,
+      "sourceName": "Music009_Boss.ogg",
+      "sourceDeclaration": "g_pWorld:SetBGM(\"Music009_Boss.ogg\")",
+      "sourceSceneSha256": "ecf2f1fa92fec45f46e9258bae5a49fc799f92cf7d85622367c5326fa9cf3b48",
+      "sourceWorldEvidence": "worlds/WI_ELDER_WALLY_CASTLE_ROOF_STAGE4.json",
+      "ambientDeclarations": [
+        "Amb_WallyCastle_Wind.ogg"
+      ]
+    },
+    {
+      "id": "WI_NEW_BESMA_DRAGON_ROAD_STAGE1",
+      "scene": "New_Besma_Dragon_Road_Stage1.lua",
+      "track": "music039_stage",
+      "available": true,
+      "sourceName": "Music039_Stage.ogg",
+      "sourceDeclaration": "g_pWorld:SetBGM(\"Music039_Stage.ogg\")",
+      "sourceSceneSha256": "950ae6d6557cb44fe7437c434435875e489c8a3538cc5fb8878848c8283d7df9",
+      "sourceWorldEvidence": "worlds/WI_NEW_BESMA_DRAGON_ROAD_STAGE1.json",
+      "ambientDeclarations": [
+        "Amb_BesmaDragonRoad.ogg"
+      ]
+    },
+    {
+      "id": "WI_NEW_BESMA_DRAGON_ROAD_STAGE2A",
+      "scene": "New_Besma_Dragon_Road_Stage2A.lua",
+      "track": "music039_stage",
+      "available": true,
+      "sourceName": "Music039_Stage.ogg",
+      "sourceDeclaration": "g_pWorld:SetBGM(\"Music039_Stage.ogg\")",
+      "sourceSceneSha256": "5068b0b59ebccf3e8f9db5ce1b4322a6ce835ff3515b7c2706b826e7dbd5a0b5",
+      "sourceWorldEvidence": "worlds/WI_NEW_BESMA_DRAGON_ROAD_STAGE2A.json",
+      "ambientDeclarations": [
+        "Amb_BesmaDragonRoad.ogg"
+      ]
+    },
+    {
+      "id": "WI_NEW_BESMA_DRAGON_ROAD_STAGE2_1B",
+      "scene": "New_Besma_Dragon_Road_Stage2_1B.lua",
+      "track": "music039_stage",
+      "available": true,
+      "sourceName": "Music039_Stage.ogg",
+      "sourceDeclaration": "g_pWorld:SetBGM(\"Music039_Stage.ogg\")",
+      "sourceSceneSha256": "8a9348216bf4ff5ad324317976a170cea6ae60ba648428ab87eeac93378a5566",
+      "sourceWorldEvidence": "worlds/WI_NEW_BESMA_DRAGON_ROAD_STAGE2_1B.json",
+      "ambientDeclarations": [
+        "Amb_BesmaDragonRoad.ogg"
+      ]
+    },
+    {
+      "id": "WI_NEW_BESMA_DRAGON_ROAD_STAGE4",
+      "scene": "New_Besma_Dragon_Road_Stage4.lua",
+      "track": "music009_boss",
+      "available": true,
+      "sourceName": "Music009_Boss.ogg",
+      "sourceDeclaration": "g_pWorld:SetBGM(\"Music009_Boss.ogg\")",
+      "sourceSceneSha256": "6ab4d59ee379651daea164798ab5363cfe92cd79617c3460a3ec0a5021dae591",
+      "sourceWorldEvidence": "worlds/WI_NEW_BESMA_DRAGON_ROAD_STAGE4.json",
+      "ambientDeclarations": [
+        "Amb_BesmaDragonRoad.ogg"
+      ]
+    },
+    {
+      "id": "WI_NEW_BESMA_LAKE_NIGHT_STAGE1",
+      "scene": "New_Besma_Besma_Lake_Night_Stage1.lua",
+      "track": "music012_stage",
+      "available": true,
+      "sourceName": "Music012_Stage.ogg",
+      "sourceDeclaration": "g_pWorld:SetBGM(\"Music012_Stage.ogg\")",
+      "sourceSceneSha256": "889620cd5d458a481fd89e3870c2df8b718a67ae92464434a63f13007fe65468",
+      "sourceWorldEvidence": "worlds/WI_NEW_BESMA_LAKE_NIGHT_STAGE1.json",
+      "ambientDeclarations": [
+        "Amb_BesmaLake_Night.ogg"
+      ]
+    },
+    {
+      "id": "WI_NEW_BESMA_LAKE_NIGHT_STAGE2A",
+      "scene": "New_Besma_Besma_Lake_Night_Stage2A.lua",
+      "track": "music012_stage",
+      "available": true,
+      "sourceName": "Music012_Stage.ogg",
+      "sourceDeclaration": "g_pWorld:SetBGM(\"Music012_Stage.ogg\")",
+      "sourceSceneSha256": "6cfeb532c54510006307fdc2fbd1c3d4dc10707e80c4d26f1e1dc7b76e6c01b3",
+      "sourceWorldEvidence": "worlds/WI_NEW_BESMA_LAKE_NIGHT_STAGE2A.json",
+      "ambientDeclarations": [
+        "Amb_BesmaLake_Night.ogg"
+      ]
+    },
+    {
+      "id": "WI_NEW_BESMA_LAKE_STAGE1",
+      "scene": "New_Besma_Besma_Lake_Stage1.lua",
+      "track": "music019_stage",
+      "available": true,
+      "sourceName": "Music019_Stage.ogg",
+      "sourceDeclaration": "g_pWorld:SetBGM(\"Music019_Stage.ogg\")",
+      "sourceSceneSha256": "32f4eb2e5590f80abe28c65a5cd48465f980d9d809e2247964be58fc69132324",
+      "sourceWorldEvidence": "worlds/WI_NEW_BESMA_LAKE_STAGE1.json",
+      "ambientDeclarations": [
+        "Amb_BesmaLake_Day.ogg"
+      ]
+    },
+    {
+      "id": "WI_NEW_BESMA_LAKE_STAGE2A",
+      "scene": "New_Besma_Besma_Lake_Stage2A.lua",
+      "track": "music019_stage",
+      "available": true,
+      "sourceName": "Music019_Stage.ogg",
+      "sourceDeclaration": "g_pWorld:SetBGM(\"Music019_Stage.ogg\")",
+      "sourceSceneSha256": "fd4a2255f91f1c6e49bc0b92936eb9eccc6100beb19c5e38e340a2edfb78964d",
+      "sourceWorldEvidence": "worlds/WI_NEW_BESMA_LAKE_STAGE2A.json",
+      "ambientDeclarations": [
+        "Amb_BesmaLake_Day.ogg"
+      ]
+    },
+    {
+      "id": "WI_RUBEN_EL_TREE_BOSS_STAGE",
+      "scene": "Ruben_El_Tree_Stage_Boss.lua",
+      "track": "music006_boss",
+      "available": true,
+      "sourceName": "Music006_Boss.ogg",
+      "sourceDeclaration": "g_pWorld:SetBGM(\"Music006_Boss.ogg\")",
+      "sourceSceneSha256": "642d136b99254e7dc1da4bada03ffc8b7eb3521baa76120612c63608417717da",
+      "sourceWorldEvidence": "worlds/WI_RUBEN_EL_TREE_BOSS_STAGE.json",
+      "ambientDeclarations": [
+        "Amb_Ruben_Tree_BirdsSing.ogg"
+      ]
+    },
+    {
+      "id": "WI_RUBEN_EL_TREE_STAGE1",
+      "scene": "Ruben_El_Tree_Stage1.lua",
+      "track": "music034_stage",
+      "available": true,
+      "sourceName": "Music034_Stage.ogg",
+      "sourceDeclaration": "g_pWorld:SetBGM(\"Music034_Stage.ogg\")",
+      "sourceSceneSha256": "eb5abd47a9f48827605ac496cf2c842db4f07c21d132b1e0657bfa3a2b279aeb",
+      "sourceWorldEvidence": "worlds/WI_RUBEN_EL_TREE_STAGE1.json",
+      "ambientDeclarations": [
+        "Amb_Ruben_Tree_BirdsSing.ogg"
+      ]
+    },
+    {
+      "id": "WI_RUBEN_EL_TREE_STAGE2",
+      "scene": "Ruben_El_Tree_Stage2.lua",
+      "track": "music034_stage",
+      "available": true,
+      "sourceName": "Music034_Stage.ogg",
+      "sourceDeclaration": "g_pWorld:SetBGM(\"Music034_Stage.ogg\")",
+      "sourceSceneSha256": "2b0faaa2cd7ce2852835ff9e252dae4744dd02906368bef2863530be01d1c1ad",
+      "sourceWorldEvidence": "worlds/WI_RUBEN_EL_TREE_STAGE2.json",
+      "ambientDeclarations": [
+        "Amb_Ruben_Tree_BirdsSing.ogg"
+      ]
+    },
+    {
+      "id": "WI_RUBEN_RUIN_OF_ELF_BOSS_STAGE",
+      "scene": "Ruben_Ruin_Of_Elf_StageBoss.lua",
+      "track": "music013_boss",
+      "available": true,
+      "sourceName": "Music013_Boss.ogg",
+      "sourceDeclaration": "g_pWorld:SetBGM(\"Music013_Boss.ogg\")",
+      "sourceSceneSha256": "eafa1060feaf8d266ead01bd76e2a5da44fe2eef1dd8003443f721229b451996",
+      "sourceWorldEvidence": "worlds/WI_RUBEN_RUIN_OF_ELF_BOSS_STAGE.json",
+      "ambientDeclarations": [
+        "Amb_Ruben_Tree_BirdsSing.ogg"
+      ]
+    },
+    {
+      "id": "WI_RUBEN_RUIN_OF_ELF_STAGE1",
+      "scene": "Ruben_Ruin_Of_Elf_Stage1.lua",
+      "track": "music035_stage",
+      "available": true,
+      "sourceName": "Music035_Stage.ogg",
+      "sourceDeclaration": "g_pWorld:SetBGM(\"Music035_Stage.ogg\")",
+      "sourceSceneSha256": "3ce42eaf55dde9a2342399e6a69c7c0f5738e6ccc9543f81d722d784a2bb86a7",
+      "sourceWorldEvidence": "worlds/WI_RUBEN_RUIN_OF_ELF_STAGE1.json",
+      "ambientDeclarations": [
+        "Amb_Ruben_Tree_BirdsSing.ogg"
+      ]
+    },
+    {
+      "id": "WI_RUBEN_RUIN_OF_ELF_STAGE2",
+      "scene": "Ruben_Ruin_Of_Elf_Stage2.lua",
+      "track": "music035_stage",
+      "available": true,
+      "sourceName": "Music035_Stage.ogg",
+      "sourceDeclaration": "g_pWorld:SetBGM(\"Music035_Stage.ogg\")",
+      "sourceSceneSha256": "b314e7ccb5b73ccd5f87cba03d71e4b64ce815b5925479e11a4632471021e6e6",
+      "sourceWorldEvidence": "worlds/WI_RUBEN_RUIN_OF_ELF_STAGE2.json",
+      "ambientDeclarations": [
+        "Amb_Ruben_Tree_BirdsSing.ogg"
+      ]
+    },
+    {
+      "id": "WI_RUBEN_SWAMP_BOSS_STAGE",
+      "scene": "RUBEN_SWAMP_StageBoss.lua",
+      "track": "music009_boss",
+      "available": true,
+      "sourceName": "Music009_Boss.ogg",
+      "sourceDeclaration": "g_pWorld:SetBGM(\"Music009_Boss.ogg\")",
+      "sourceSceneSha256": "a5a4f27386073439a2ff2bacbae4017e74546ca73c573b60fed5af82e17047a5",
+      "sourceWorldEvidence": "worlds/WI_RUBEN_SWAMP_BOSS_STAGE.json",
+      "ambientDeclarations": [
+        "Amb_Ruben_Swamp.ogg"
+      ]
+    },
+    {
+      "id": "WI_RUBEN_SWAMP_STAGE1",
+      "scene": "RUBEN_SWAMP_Stage1.lua",
+      "track": "music036_stage",
+      "available": true,
+      "sourceName": "Music036_Stage.ogg",
+      "sourceDeclaration": "g_pWorld:SetBGM(\"Music036_Stage.ogg\")",
+      "sourceSceneSha256": "f0b2ac41e5c76ba97c4cf49c8807b63f2b19805b80fcfa5d056d12d25cbcdfb4",
+      "sourceWorldEvidence": "worlds/WI_RUBEN_SWAMP_STAGE1.json",
+      "ambientDeclarations": [
+        "Amb_Ruben_Swamp.ogg"
+      ]
+    },
+    {
+      "id": "WI_RUBEN_SWAMP_STAGE2",
+      "scene": "RUBEN_SWAMP_Stage2.lua",
+      "track": "music036_stage",
+      "available": true,
+      "sourceName": "Music036_Stage.ogg",
+      "sourceDeclaration": "g_pWorld:SetBGM(\"Music036_Stage.ogg\")",
+      "sourceSceneSha256": "b50f68d0d79da5dc221d00ec09ff28cf32f81fea21f0a236d4a830bf84363e83",
+      "sourceWorldEvidence": "worlds/WI_RUBEN_SWAMP_STAGE2.json",
+      "ambientDeclarations": [
+        "Amb_Ruben_Swamp.ogg"
+      ]
+    }
+  ],
+  "policy": "Same track across adjacent scenes continues; a changed declaration crossfades. Separate streaming music voices, master mute and pause follow game state. Ambient declarations retained as evidence, not claimed mixed."
+}

@@ -1,0 +1,3885 @@
+{
+  "runtimeAdmitted": false,
+  "sourceMechanismsComplete": false,
+  "sourceRulesSha256": "04415c253e02fd9916e3b1656f4908cdf4c81709a9590b728108f548ce798f07",
+  "states": [
+    {
+      "npc": "NUI_AIRSHIP_SOLDIER_GUNNER",
+      "state": "AIRSHIP_SOLDIER_GUNNER_START",
+      "sourceAnimation": "WaitStart",
+      "sourceIndex": 0,
+      "duration": 2.7333333333333334,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_AIRSHIP_SOLDIER_GUNNER",
+      "state": "AIRSHIP_SOLDIER_GUNNER_WAIT",
+      "sourceAnimation": "Wait",
+      "sourceIndex": 1,
+      "duration": 1.0,
+      "loop": true,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_AIRSHIP_SOLDIER_GUNNER",
+      "state": "AIRSHIP_SOLDIER_GUNNER_WALK",
+      "sourceAnimation": "Walk",
+      "sourceIndex": 2,
+      "duration": 1.0,
+      "loop": true,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_AIRSHIP_SOLDIER_GUNNER",
+      "state": "AIRSHIP_SOLDIER_GUNNER_ATTACK_A_READY",
+      "sourceAnimation": "AttackA_Ready",
+      "sourceIndex": 3,
+      "duration": 1.8,
+      "loop": false,
+      "cooldown": 7,
+      "cooldownExplicit": true,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_AIRSHIP_SOLDIER_GUNNER",
+      "state": "AIRSHIP_SOLDIER_GUNNER_ATTACK_A",
+      "sourceAnimation": "AttackA_Fire",
+      "sourceIndex": 4,
+      "duration": 2.8333333333333335,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_AIRSHIP_SOLDIER_GUNNER",
+      "state": "AIRSHIP_SOLDIER_GUNNER_JUMP_UP",
+      "sourceAnimation": "JumpUp",
+      "sourceIndex": 5,
+      "duration": 1.0,
+      "loop": true,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_AIRSHIP_SOLDIER_GUNNER",
+      "state": "AIRSHIP_SOLDIER_GUNNER_JUMP_DOWN",
+      "sourceAnimation": "JumpDown",
+      "sourceIndex": 6,
+      "duration": 1.0,
+      "loop": true,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_AIRSHIP_SOLDIER_GUNNER",
+      "state": "AIRSHIP_SOLDIER_GUNNER_JUMP_UP_DIR",
+      "sourceAnimation": "JumpUp",
+      "sourceIndex": 7,
+      "duration": 1.0,
+      "loop": true,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_AIRSHIP_SOLDIER_GUNNER",
+      "state": "AIRSHIP_SOLDIER_GUNNER_JUMP_DOWN_DIR",
+      "sourceAnimation": "JumpDown",
+      "sourceIndex": 8,
+      "duration": 1.0,
+      "loop": true,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_AIRSHIP_SOLDIER_GUNNER",
+      "state": "AIRSHIP_SOLDIER_GUNNER_JUMP_LANDING",
+      "sourceAnimation": "JumpDownLanding",
+      "sourceIndex": 9,
+      "duration": 0.9666666666666667,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_AIRSHIP_SOLDIER_GUNNER",
+      "state": "AIRSHIP_SOLDIER_GUNNER_DAMAGE_SMALL",
+      "sourceAnimation": "DamageSmall",
+      "sourceIndex": 10,
+      "duration": 0.8666666666666667,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_AIRSHIP_SOLDIER_GUNNER",
+      "state": "AIRSHIP_SOLDIER_GUNNER_DAMAGE_BIG",
+      "sourceAnimation": "DamageBig",
+      "sourceIndex": 11,
+      "duration": 1.4333333333333333,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_AIRSHIP_SOLDIER_GUNNER",
+      "state": "AIRSHIP_SOLDIER_GUNNER_DAMAGE_DOWN_FRONT",
+      "sourceAnimation": "DamageDownFront",
+      "sourceIndex": 12,
+      "duration": 1.7,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_AIRSHIP_SOLDIER_GUNNER",
+      "state": "AIRSHIP_SOLDIER_GUNNER_DAMAGE_DOWN_BACK",
+      "sourceAnimation": "DamageDownBack",
+      "sourceIndex": 13,
+      "duration": 1.7,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_AIRSHIP_SOLDIER_GUNNER",
+      "state": "AIRSHIP_SOLDIER_GUNNER_DAMAGE_FLY_FRONT",
+      "sourceAnimation": "DamageAirFlyFront",
+      "sourceIndex": 14,
+      "duration": 1.0,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_AIRSHIP_SOLDIER_GUNNER",
+      "state": "AIRSHIP_SOLDIER_GUNNER_DAMAGE_FLY_BACK",
+      "sourceAnimation": "DamageAirFlyBack",
+      "sourceIndex": 15,
+      "duration": 1.0,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_AIRSHIP_SOLDIER_GUNNER",
+      "state": "AIRSHIP_SOLDIER_GUNNER_DAMAGE_AIR",
+      "sourceAnimation": "DamageAirSmall",
+      "sourceIndex": 16,
+      "duration": 0.7,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_AIRSHIP_SOLDIER_GUNNER",
+      "state": "AIRSHIP_SOLDIER_GUNNER_DAMAGE_AIR_DOWN",
+      "sourceAnimation": "DamageAirDown",
+      "sourceIndex": 17,
+      "duration": 0.5666666666666667,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_AIRSHIP_SOLDIER_GUNNER",
+      "state": "AIRSHIP_SOLDIER_GUNNER_DAMAGE_AIR_UP",
+      "sourceAnimation": "DamageAirUp",
+      "sourceIndex": 18,
+      "duration": 1.0,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_AIRSHIP_SOLDIER_GUNNER",
+      "state": "AIRSHIP_SOLDIER_GUNNER_DAMAGE_AIR_FALL",
+      "sourceAnimation": "DamageAirFall",
+      "sourceIndex": 19,
+      "duration": 1.0,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_AIRSHIP_SOLDIER_GUNNER",
+      "state": "AIRSHIP_SOLDIER_GUNNER_DAMAGE_AIR_DOWN_LANDING",
+      "sourceAnimation": "DamageAirDownLanding",
+      "sourceIndex": 20,
+      "duration": 1.5,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_AIRSHIP_SOLDIER_GUNNER",
+      "state": "AIRSHIP_SOLDIER_GUNNER_STAND_UP_FRONT",
+      "sourceAnimation": "DamageStandUpFront",
+      "sourceIndex": 21,
+      "duration": 1.5,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_AIRSHIP_SOLDIER_GUNNER",
+      "state": "AIRSHIP_SOLDIER_GUNNER_STAND_UP_BACK",
+      "sourceAnimation": "DamageStandUpBack",
+      "sourceIndex": 22,
+      "duration": 1.7333333333333334,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_AIRSHIP_SOLDIER_GUNNER",
+      "state": "AIRSHIP_SOLDIER_GUNNER_ROLLING_STAND_UP_FRONT",
+      "sourceAnimation": "RollingStandUpFront",
+      "sourceIndex": 23,
+      "duration": 2.4,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_AIRSHIP_SOLDIER_GUNNER",
+      "state": "AIRSHIP_SOLDIER_GUNNER_ROLLING_STAND_UP_BACK",
+      "sourceAnimation": "RollingStandUpBack",
+      "sourceIndex": 24,
+      "duration": 2.4,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_AIRSHIP_SOLDIER_GUNNER",
+      "state": "AIRSHIP_SOLDIER_GUNNER_DYING_LAND_FRONT",
+      "sourceAnimation": "DamageDownFront",
+      "sourceIndex": 25,
+      "duration": 1.7,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_AIRSHIP_SOLDIER_GUNNER",
+      "state": "AIRSHIP_SOLDIER_GUNNER_DYING_LAND_BACK",
+      "sourceAnimation": "DamageDownBack",
+      "sourceIndex": 26,
+      "duration": 1.7,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_AIRSHIP_SOLDIER_GUNNER",
+      "state": "AIRSHIP_SOLDIER_GUNNER_DYING_SKY",
+      "sourceAnimation": "DamageAirDownLanding",
+      "sourceIndex": 27,
+      "duration": 1.5,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_AIRSHIP_SOLDIER_HIGH",
+      "state": "AIRSHIP_SOLDIER_HIGH_START",
+      "sourceAnimation": "WaitZero",
+      "sourceIndex": 0,
+      "duration": 3.7,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_AIRSHIP_SOLDIER_HIGH",
+      "state": "AIRSHIP_SOLDIER_HIGH_WIN",
+      "sourceAnimation": "Win",
+      "sourceIndex": 1,
+      "duration": 6.666666666666667,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_AIRSHIP_SOLDIER_HIGH",
+      "state": "AIRSHIP_SOLDIER_HIGH_WAIT",
+      "sourceAnimation": "AIRSHIP_SOLDIER_HIGH_Wait",
+      "sourceIndex": 2,
+      "duration": 1.3333333333333333,
+      "loop": true,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_AIRSHIP_SOLDIER_HIGH",
+      "state": "AIRSHIP_SOLDIER_HIGH_WALK",
+      "sourceAnimation": "Walk",
+      "sourceIndex": 3,
+      "duration": 1.3333333333333333,
+      "loop": true,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_AIRSHIP_SOLDIER_HIGH",
+      "state": "AIRSHIP_SOLDIER_HIGH_ATTACK_A_READY",
+      "sourceAnimation": "AttackA_Ready",
+      "sourceIndex": 4,
+      "duration": 1.8,
+      "loop": false,
+      "cooldown": 8,
+      "cooldownExplicit": true,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_AIRSHIP_SOLDIER_HIGH",
+      "state": "AIRSHIP_SOLDIER_HIGH_ATTACK_A",
+      "sourceAnimation": "AttackA_Fire",
+      "sourceIndex": 5,
+      "duration": 2.566666666666667,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_AIRSHIP_SOLDIER_HIGH",
+      "state": "AIRSHIP_SOLDIER_HIGH_JUMP_UP",
+      "sourceAnimation": "JumpUp",
+      "sourceIndex": 6,
+      "duration": 1.0,
+      "loop": true,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_AIRSHIP_SOLDIER_HIGH",
+      "state": "AIRSHIP_SOLDIER_HIGH_JUMP_DOWN",
+      "sourceAnimation": "JumpDown",
+      "sourceIndex": 7,
+      "duration": 1.0,
+      "loop": true,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_AIRSHIP_SOLDIER_HIGH",
+      "state": "AIRSHIP_SOLDIER_HIGH_JUMP_UP_DIR",
+      "sourceAnimation": "JumpUp",
+      "sourceIndex": 8,
+      "duration": 1.0,
+      "loop": true,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_AIRSHIP_SOLDIER_HIGH",
+      "state": "AIRSHIP_SOLDIER_HIGH_JUMP_DOWN_DIR",
+      "sourceAnimation": "JumpDown",
+      "sourceIndex": 9,
+      "duration": 1.0,
+      "loop": true,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_AIRSHIP_SOLDIER_HIGH",
+      "state": "AIRSHIP_SOLDIER_HIGH_JUMP_LANDING",
+      "sourceAnimation": "JumpLanding",
+      "sourceIndex": 10,
+      "duration": 0.5666666666666667,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_AIRSHIP_SOLDIER_HIGH",
+      "state": "AIRSHIP_SOLDIER_HIGH_DAMAGE_SMALL",
+      "sourceAnimation": "DamageSmall",
+      "sourceIndex": 11,
+      "duration": 0.8333333333333334,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_AIRSHIP_SOLDIER_HIGH",
+      "state": "AIRSHIP_SOLDIER_HIGH_DAMAGE_BIG",
+      "sourceAnimation": "DamageBig",
+      "sourceIndex": 12,
+      "duration": 1.6,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_AIRSHIP_SOLDIER_HIGH",
+      "state": "AIRSHIP_SOLDIER_HIGH_DAMAGE_DOWN_FRONT",
+      "sourceAnimation": "DamageDownFront",
+      "sourceIndex": 13,
+      "duration": 1.6,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_AIRSHIP_SOLDIER_HIGH",
+      "state": "AIRSHIP_SOLDIER_HIGH_DAMAGE_DOWN_BACK",
+      "sourceAnimation": "DamageDownBack",
+      "sourceIndex": 14,
+      "duration": 1.6,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_AIRSHIP_SOLDIER_HIGH",
+      "state": "AIRSHIP_SOLDIER_HIGH_DAMAGE_FLY_FRONT",
+      "sourceAnimation": "DamageAirFlyFront",
+      "sourceIndex": 15,
+      "duration": 1.0,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_AIRSHIP_SOLDIER_HIGH",
+      "state": "AIRSHIP_SOLDIER_HIGH_DAMAGE_FLY_BACK",
+      "sourceAnimation": "DamageAirFlyBack",
+      "sourceIndex": 16,
+      "duration": 1.0,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_AIRSHIP_SOLDIER_HIGH",
+      "state": "AIRSHIP_SOLDIER_HIGH_DAMAGE_AIR",
+      "sourceAnimation": "DamageAirSmall",
+      "sourceIndex": 17,
+      "duration": 0.6333333333333333,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_AIRSHIP_SOLDIER_HIGH",
+      "state": "AIRSHIP_SOLDIER_HIGH_DAMAGE_AIR_DOWN",
+      "sourceAnimation": "DamageAirDown",
+      "sourceIndex": 18,
+      "duration": 0.3333333333333333,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_AIRSHIP_SOLDIER_HIGH",
+      "state": "AIRSHIP_SOLDIER_HIGH_DAMAGE_AIR_UP",
+      "sourceAnimation": "DamageAirUp",
+      "sourceIndex": 19,
+      "duration": 1.0,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_AIRSHIP_SOLDIER_HIGH",
+      "state": "AIRSHIP_SOLDIER_HIGH_DAMAGE_AIR_FALL",
+      "sourceAnimation": "DamageAirFall",
+      "sourceIndex": 20,
+      "duration": 1.0,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_AIRSHIP_SOLDIER_HIGH",
+      "state": "AIRSHIP_SOLDIER_HIGH_DAMAGE_AIR_DOWN_LANDING",
+      "sourceAnimation": "DamageAirDownLanding",
+      "sourceIndex": 21,
+      "duration": 1.5333333333333334,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_AIRSHIP_SOLDIER_HIGH",
+      "state": "AIRSHIP_SOLDIER_HIGH_STAND_UP_FRONT",
+      "sourceAnimation": "DamageStandUpFront",
+      "sourceIndex": 22,
+      "duration": 1.4666666666666666,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_AIRSHIP_SOLDIER_HIGH",
+      "state": "AIRSHIP_SOLDIER_HIGH_STAND_UP_BACK",
+      "sourceAnimation": "DamageStandUpBack",
+      "sourceIndex": 23,
+      "duration": 1.4333333333333333,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_AIRSHIP_SOLDIER_HIGH",
+      "state": "AIRSHIP_SOLDIER_HIGH_DAMAGE_REVENGE",
+      "sourceAnimation": "DamageBig",
+      "sourceIndex": 24,
+      "duration": 1.6,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_AIRSHIP_SOLDIER_HIGH",
+      "state": "AIRSHIP_SOLDIER_HIGH_DYING_LAND_FRONT",
+      "sourceAnimation": "DamageDownFront",
+      "sourceIndex": 25,
+      "duration": 1.6,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_AIRSHIP_SOLDIER_HIGH",
+      "state": "AIRSHIP_SOLDIER_HIGH_DYING_LAND_BACK",
+      "sourceAnimation": "DamageDownBack",
+      "sourceIndex": 26,
+      "duration": 1.6,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_AIRSHIP_SOLDIER_HIGH",
+      "state": "AIRSHIP_SOLDIER_HIGH_DYING_SKY",
+      "sourceAnimation": "DamageAirDownLanding",
+      "sourceIndex": 27,
+      "duration": 1.5333333333333334,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_AIRSHIP_SOLDIER_REPAIRMAN",
+      "state": "AIRSHIP_SOLDIER_REPAIRMAN_START",
+      "sourceAnimation": "WaitZero",
+      "sourceIndex": 0,
+      "duration": 2.8333333333333335,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_AIRSHIP_SOLDIER_REPAIRMAN",
+      "state": "AIRSHIP_SOLDIER_REPAIRMAN_WAIT",
+      "sourceAnimation": "Wait",
+      "sourceIndex": 1,
+      "duration": 1.0,
+      "loop": true,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_AIRSHIP_SOLDIER_REPAIRMAN",
+      "state": "AIRSHIP_SOLDIER_REPAIRMAN_WALK",
+      "sourceAnimation": "Walk",
+      "sourceIndex": 2,
+      "duration": 1.0,
+      "loop": true,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_AIRSHIP_SOLDIER_REPAIRMAN",
+      "state": "AIRSHIP_SOLDIER_REPAIRMAN_JUMP_UP",
+      "sourceAnimation": "JumpUp",
+      "sourceIndex": 3,
+      "duration": 1.0,
+      "loop": true,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_AIRSHIP_SOLDIER_REPAIRMAN",
+      "state": "AIRSHIP_SOLDIER_REPAIRMAN_JUMP_DOWN",
+      "sourceAnimation": "JumpDown",
+      "sourceIndex": 4,
+      "duration": 1.0,
+      "loop": true,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_AIRSHIP_SOLDIER_REPAIRMAN",
+      "state": "AIRSHIP_SOLDIER_REPAIRMAN_JUMP_UP_DIR",
+      "sourceAnimation": "JumpUp",
+      "sourceIndex": 5,
+      "duration": 1.0,
+      "loop": true,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_AIRSHIP_SOLDIER_REPAIRMAN",
+      "state": "AIRSHIP_SOLDIER_REPAIRMAN_JUMP_DOWN_DIR",
+      "sourceAnimation": "JumpDown",
+      "sourceIndex": 6,
+      "duration": 1.0,
+      "loop": true,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_AIRSHIP_SOLDIER_REPAIRMAN",
+      "state": "AIRSHIP_SOLDIER_REPAIRMAN_JUMP_LANDING",
+      "sourceAnimation": "JumpLanding",
+      "sourceIndex": 7,
+      "duration": 1.0333333333333334,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_AIRSHIP_SOLDIER_REPAIRMAN",
+      "state": "AIRSHIP_SOLDIER_REPAIRMAN_HEAL",
+      "sourceAnimation": "Repair",
+      "sourceIndex": 8,
+      "duration": 1.0333333333333334,
+      "loop": true,
+      "cooldown": 5,
+      "cooldownExplicit": true,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_AIRSHIP_SOLDIER_REPAIRMAN",
+      "state": "AIRSHIP_SOLDIER_REPAIRMAN_ATTACK_A_READY",
+      "sourceAnimation": "AttackA_Ready",
+      "sourceIndex": 9,
+      "duration": 1.8,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_AIRSHIP_SOLDIER_REPAIRMAN",
+      "state": "AIRSHIP_SOLDIER_REPAIRMAN_ATTACK_A",
+      "sourceAnimation": "AttackA_Fire",
+      "sourceIndex": 10,
+      "duration": 1.5666666666666667,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_AIRSHIP_SOLDIER_REPAIRMAN",
+      "state": "AIRSHIP_SOLDIER_REPAIRMAN_DAMAGE_SMALL",
+      "sourceAnimation": "DamageSmall",
+      "sourceIndex": 11,
+      "duration": 0.8333333333333334,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_AIRSHIP_SOLDIER_REPAIRMAN",
+      "state": "AIRSHIP_SOLDIER_REPAIRMAN_DAMAGE_BIG",
+      "sourceAnimation": "DamageBig",
+      "sourceIndex": 12,
+      "duration": 1.1666666666666667,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_AIRSHIP_SOLDIER_REPAIRMAN",
+      "state": "AIRSHIP_SOLDIER_REPAIRMAN_DAMAGE_DOWN_FRONT",
+      "sourceAnimation": "DamageDownFront",
+      "sourceIndex": 13,
+      "duration": 1.4,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_AIRSHIP_SOLDIER_REPAIRMAN",
+      "state": "AIRSHIP_SOLDIER_REPAIRMAN_DAMAGE_DOWN_BACK",
+      "sourceAnimation": "DamageDownBack",
+      "sourceIndex": 14,
+      "duration": 1.4,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_AIRSHIP_SOLDIER_REPAIRMAN",
+      "state": "AIRSHIP_SOLDIER_REPAIRMAN_DAMAGE_FLY_FRONT",
+      "sourceAnimation": "DamageAirFlyFront",
+      "sourceIndex": 15,
+      "duration": 1.0,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_AIRSHIP_SOLDIER_REPAIRMAN",
+      "state": "AIRSHIP_SOLDIER_REPAIRMAN_DAMAGE_FLY_BACK",
+      "sourceAnimation": "DamageAirFlyBack",
+      "sourceIndex": 16,
+      "duration": 1.0,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_AIRSHIP_SOLDIER_REPAIRMAN",
+      "state": "AIRSHIP_SOLDIER_REPAIRMAN_DAMAGE_AIR",
+      "sourceAnimation": "DamageAirSmall",
+      "sourceIndex": 17,
+      "duration": 0.5333333333333333,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_AIRSHIP_SOLDIER_REPAIRMAN",
+      "state": "AIRSHIP_SOLDIER_REPAIRMAN_DAMAGE_AIR_DOWN",
+      "sourceAnimation": "DamageAirDown",
+      "sourceIndex": 18,
+      "duration": 0.4,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_AIRSHIP_SOLDIER_REPAIRMAN",
+      "state": "AIRSHIP_SOLDIER_REPAIRMAN_DAMAGE_AIR_UP",
+      "sourceAnimation": "DamageAirUp",
+      "sourceIndex": 19,
+      "duration": 1.0,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_AIRSHIP_SOLDIER_REPAIRMAN",
+      "state": "AIRSHIP_SOLDIER_REPAIRMAN_DAMAGE_AIR_FALL",
+      "sourceAnimation": "DamageAirFall",
+      "sourceIndex": 20,
+      "duration": 1.0,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_AIRSHIP_SOLDIER_REPAIRMAN",
+      "state": "AIRSHIP_SOLDIER_REPAIRMAN_DAMAGE_AIR_DOWN_LANDING",
+      "sourceAnimation": "DamageAirDownLanding",
+      "sourceIndex": 21,
+      "duration": 1.5333333333333334,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_AIRSHIP_SOLDIER_REPAIRMAN",
+      "state": "AIRSHIP_SOLDIER_REPAIRMAN_STAND_UP_FRONT",
+      "sourceAnimation": "DamageStandUpFront",
+      "sourceIndex": 22,
+      "duration": 1.3333333333333333,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_AIRSHIP_SOLDIER_REPAIRMAN",
+      "state": "AIRSHIP_SOLDIER_REPAIRMAN_STAND_UP_BACK",
+      "sourceAnimation": "DamageStandUpBack",
+      "sourceIndex": 23,
+      "duration": 1.6,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_AIRSHIP_SOLDIER_REPAIRMAN",
+      "state": "AIRSHIP_SOLDIER_REPAIRMAN_DAMAGE_REVENGE",
+      "sourceAnimation": "DamageRevenge",
+      "sourceIndex": 24,
+      "duration": 1.1666666666666667,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_AIRSHIP_SOLDIER_REPAIRMAN",
+      "state": "AIRSHIP_SOLDIER_REPAIRMAN_DYING_LAND_FRONT",
+      "sourceAnimation": "DamageDownFront",
+      "sourceIndex": 25,
+      "duration": 1.4,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_AIRSHIP_SOLDIER_REPAIRMAN",
+      "state": "AIRSHIP_SOLDIER_REPAIRMAN_DYING_LAND_BACK",
+      "sourceAnimation": "DamageDownBack",
+      "sourceIndex": 26,
+      "duration": 1.4,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_AIRSHIP_SOLDIER_REPAIRMAN",
+      "state": "AIRSHIP_SOLDIER_REPAIRMAN_DYING_SKY",
+      "sourceAnimation": "DamageAirDownLanding",
+      "sourceIndex": 27,
+      "duration": 1.5333333333333334,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_AIRSHIP_SOLDIER_SWORDMAN",
+      "state": "AIRSHIP_SOLDIER_SWORDMAN_WIN",
+      "sourceAnimation": "Win",
+      "sourceIndex": 0,
+      "duration": 0.8666666666666667,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_AIRSHIP_SOLDIER_SWORDMAN",
+      "state": "AIRSHIP_SOLDIER_SWORDMAN_START",
+      "sourceAnimation": "WaitStart",
+      "sourceIndex": 1,
+      "duration": 3.1666666666666665,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_AIRSHIP_SOLDIER_SWORDMAN",
+      "state": "AIRSHIP_SOLDIER_SWORDMAN_WAIT",
+      "sourceAnimation": "Wait",
+      "sourceIndex": 2,
+      "duration": 1.0,
+      "loop": true,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_AIRSHIP_SOLDIER_SWORDMAN",
+      "state": "AIRSHIP_SOLDIER_SWORDMAN_WALK",
+      "sourceAnimation": "Walk",
+      "sourceIndex": 3,
+      "duration": 0.6,
+      "loop": true,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_AIRSHIP_SOLDIER_SWORDMAN",
+      "state": "AIRSHIP_SOLDIER_SWORDMAN_JUMP_UP",
+      "sourceAnimation": "JumpUp",
+      "sourceIndex": 4,
+      "duration": 1.0,
+      "loop": true,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_AIRSHIP_SOLDIER_SWORDMAN",
+      "state": "AIRSHIP_SOLDIER_SWORDMAN_JUMP_DOWN",
+      "sourceAnimation": "JumpDown",
+      "sourceIndex": 5,
+      "duration": 1.0,
+      "loop": true,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_AIRSHIP_SOLDIER_SWORDMAN",
+      "state": "AIRSHIP_SOLDIER_SWORDMAN_JUMP_UP_DIR",
+      "sourceAnimation": "JumpUp",
+      "sourceIndex": 6,
+      "duration": 1.0,
+      "loop": true,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_AIRSHIP_SOLDIER_SWORDMAN",
+      "state": "AIRSHIP_SOLDIER_SWORDMAN_JUMP_DOWN_DIR",
+      "sourceAnimation": "JumpDown",
+      "sourceIndex": 7,
+      "duration": 1.0,
+      "loop": true,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_AIRSHIP_SOLDIER_SWORDMAN",
+      "state": "AIRSHIP_SOLDIER_SWORDMAN_JUMP_LANDING",
+      "sourceAnimation": "JumpLanding",
+      "sourceIndex": 8,
+      "duration": 1.1666666666666667,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_AIRSHIP_SOLDIER_SWORDMAN",
+      "state": "AIRSHIP_SOLDIER_SWORDMAN_ATTACK_A_READY",
+      "sourceAnimation": "AttackA_Ready",
+      "sourceIndex": 9,
+      "duration": 1.8,
+      "loop": false,
+      "cooldown": 5,
+      "cooldownExplicit": true,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_AIRSHIP_SOLDIER_SWORDMAN",
+      "state": "AIRSHIP_SOLDIER_SWORDMAN_ATTACK_A",
+      "sourceAnimation": "AttackA_Fire",
+      "sourceIndex": 10,
+      "duration": 1.1333333333333333,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_AIRSHIP_SOLDIER_SWORDMAN",
+      "state": "AIRSHIP_SOLDIER_SWORDMAN_DAMAGE_SMALL",
+      "sourceAnimation": "DamageSmall",
+      "sourceIndex": 11,
+      "duration": 0.8333333333333334,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_AIRSHIP_SOLDIER_SWORDMAN",
+      "state": "AIRSHIP_SOLDIER_SWORDMAN_DAMAGE_BIG",
+      "sourceAnimation": "DamageBig",
+      "sourceIndex": 12,
+      "duration": 1.1666666666666667,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_AIRSHIP_SOLDIER_SWORDMAN",
+      "state": "AIRSHIP_SOLDIER_SWORDMAN_DAMAGE_DOWN_FRONT",
+      "sourceAnimation": "DamageDownFront",
+      "sourceIndex": 13,
+      "duration": 2.0,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_AIRSHIP_SOLDIER_SWORDMAN",
+      "state": "AIRSHIP_SOLDIER_SWORDMAN_DAMAGE_DOWN_BACK",
+      "sourceAnimation": "DamageDownBack",
+      "sourceIndex": 14,
+      "duration": 2.0,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_AIRSHIP_SOLDIER_SWORDMAN",
+      "state": "AIRSHIP_SOLDIER_SWORDMAN_DAMAGE_FLY_FRONT",
+      "sourceAnimation": "DamageAirFlyFront",
+      "sourceIndex": 15,
+      "duration": 1.0,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_AIRSHIP_SOLDIER_SWORDMAN",
+      "state": "AIRSHIP_SOLDIER_SWORDMAN_DAMAGE_FLY_BACK",
+      "sourceAnimation": "DamageAirFlyBack",
+      "sourceIndex": 16,
+      "duration": 1.0,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_AIRSHIP_SOLDIER_SWORDMAN",
+      "state": "AIRSHIP_SOLDIER_SWORDMAN_DAMAGE_AIR",
+      "sourceAnimation": "DamageAirSmall",
+      "sourceIndex": 17,
+      "duration": 0.5666666666666667,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_AIRSHIP_SOLDIER_SWORDMAN",
+      "state": "AIRSHIP_SOLDIER_SWORDMAN_DAMAGE_AIR_DOWN",
+      "sourceAnimation": "DamageAirDown",
+      "sourceIndex": 18,
+      "duration": 0.36666666666666664,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_AIRSHIP_SOLDIER_SWORDMAN",
+      "state": "AIRSHIP_SOLDIER_SWORDMAN_DAMAGE_AIR_UP",
+      "sourceAnimation": "DamageAirUp",
+      "sourceIndex": 19,
+      "duration": 1.0,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_AIRSHIP_SOLDIER_SWORDMAN",
+      "state": "AIRSHIP_SOLDIER_SWORDMAN_DAMAGE_AIR_FALL",
+      "sourceAnimation": "DamageAirFall",
+      "sourceIndex": 20,
+      "duration": 1.0,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_AIRSHIP_SOLDIER_SWORDMAN",
+      "state": "AIRSHIP_SOLDIER_SWORDMAN_DAMAGE_AIR_DOWN_LANDING",
+      "sourceAnimation": "DamageAirDownLanding",
+      "sourceIndex": 21,
+      "duration": 1.6666666666666667,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_AIRSHIP_SOLDIER_SWORDMAN",
+      "state": "AIRSHIP_SOLDIER_SWORDMAN_STAND_UP_FRONT",
+      "sourceAnimation": "DamageStandUpFront",
+      "sourceIndex": 22,
+      "duration": 2.3333333333333335,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_AIRSHIP_SOLDIER_SWORDMAN",
+      "state": "AIRSHIP_SOLDIER_SWORDMAN_STAND_UP_BACK",
+      "sourceAnimation": "DamageStandUpBack",
+      "sourceIndex": 23,
+      "duration": 1.7333333333333334,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_AIRSHIP_SOLDIER_SWORDMAN",
+      "state": "AIRSHIP_SOLDIER_SWORDMAN_DYING_LAND_FRONT",
+      "sourceAnimation": "DamageDownFront",
+      "sourceIndex": 24,
+      "duration": 2.0,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_AIRSHIP_SOLDIER_SWORDMAN",
+      "state": "AIRSHIP_SOLDIER_SWORDMAN_DYING_LAND_BACK",
+      "sourceAnimation": "DamageDownBack",
+      "sourceIndex": 25,
+      "duration": 2.0,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_AIRSHIP_SOLDIER_SWORDMAN",
+      "state": "AIRSHIP_SOLDIER_SWORDMAN_DYING_SKY",
+      "sourceAnimation": "DamageAirDownLanding",
+      "sourceIndex": 26,
+      "duration": 1.6666666666666667,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_BOX_ALTERA",
+      "state": "BOX_GRAPPLED",
+      "sourceAnimation": "Wait",
+      "sourceIndex": 0,
+      "duration": 1.0,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_BOX_ALTERA",
+      "state": "BOX_THROWN",
+      "sourceAnimation": "Wait",
+      "sourceIndex": 1,
+      "duration": 1.0,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_BOX_ALTERA",
+      "state": "BOX_WAIT",
+      "sourceAnimation": "Wait",
+      "sourceIndex": 2,
+      "duration": 1.0,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_BOX_ALTERA",
+      "state": "BOX_DAMAGE",
+      "sourceAnimation": "Damage",
+      "sourceIndex": 3,
+      "duration": 0.5666666666666667,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_BOX_ALTERA",
+      "state": "BOX_DYING",
+      "sourceAnimation": "Broken",
+      "sourceIndex": 4,
+      "duration": 1.8666666666666667,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_CANNON_BIG",
+      "state": "CANNON_BIG_START",
+      "sourceAnimation": "Wait",
+      "sourceIndex": 0,
+      "duration": 1.4666666666666666,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_CANNON_BIG",
+      "state": "CANNON_BIG_WAIT",
+      "sourceAnimation": "Wait",
+      "sourceIndex": 1,
+      "duration": 1.4666666666666666,
+      "loop": true,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_CANNON_BIG",
+      "state": "CANNON_BIG_ATTACK_1",
+      "sourceAnimation": "Attack1",
+      "sourceIndex": 2,
+      "duration": 4.6,
+      "loop": false,
+      "cooldown": 10,
+      "cooldownExplicit": true,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_CANNON_BIG",
+      "state": "CANNON_BIG_ATTACK_2",
+      "sourceAnimation": "Attack3",
+      "sourceIndex": 3,
+      "duration": 4.6,
+      "loop": false,
+      "cooldown": 10,
+      "cooldownExplicit": true,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_CANNON_BIG",
+      "state": "CANNON_BIG_DAMAGE_SMALL",
+      "sourceAnimation": "Wait",
+      "sourceIndex": 4,
+      "duration": 1.4666666666666666,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_CANNON_BIG",
+      "state": "CANNON_BIG_DYING_LAND_FRONT",
+      "sourceAnimation": "Down",
+      "sourceIndex": 5,
+      "duration": 1.2,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_CANNON_BIG_DOWN",
+      "state": "CANNON_BIG_GATE_WAIT_INVINCIBLE",
+      "sourceAnimation": "Wait",
+      "sourceIndex": 0,
+      "duration": 1.2,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_CANNON_BIG_DOWN",
+      "state": "CANNON_BIG_GATE_WAIT",
+      "sourceAnimation": "Wait",
+      "sourceIndex": 1,
+      "duration": 1.2,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_CANNON_BIG_DOWN",
+      "state": "CANNON_BIG_GATE_DAMAGE",
+      "sourceAnimation": "Damage",
+      "sourceIndex": 2,
+      "duration": 0.7,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_CANNON_BIG_DOWN",
+      "state": "CANNON_BIG_GATE_DYING",
+      "sourceAnimation": "Broken",
+      "sourceIndex": 3,
+      "duration": 0.9333333333333333,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_CANNON_BIG_DOWN",
+      "state": "CANNON_BIG_GATE_DISABLED",
+      "sourceAnimation": "Wait",
+      "sourceIndex": 4,
+      "duration": 1.2,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_CANNON_HEAVY_MACHINE_GUN",
+      "state": "CANNON_HEAVY_MACHINE_GUN_START",
+      "sourceAnimation": "Wait",
+      "sourceIndex": 0,
+      "duration": 1.0,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_CANNON_HEAVY_MACHINE_GUN",
+      "state": "CANNON_HEAVY_MACHINE_GUN_WAIT",
+      "sourceAnimation": "Wait",
+      "sourceIndex": 1,
+      "duration": 1.0,
+      "loop": true,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_CANNON_HEAVY_MACHINE_GUN",
+      "state": "CANNON_HEAVY_MACHINE_GUN_ATTACK_A1_READY",
+      "sourceAnimation": "Attack_Ready",
+      "sourceIndex": 2,
+      "duration": 1.8,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_CANNON_HEAVY_MACHINE_GUN",
+      "state": "CANNON_HEAVY_MACHINE_GUN_ATTACK_A2_READY",
+      "sourceAnimation": "Attack_Ready",
+      "sourceIndex": 3,
+      "duration": 1.8,
+      "loop": false,
+      "cooldown": 5,
+      "cooldownExplicit": true,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_CANNON_HEAVY_MACHINE_GUN",
+      "state": "CANNON_HEAVY_MACHINE_GUN_ATTACK_A3_READY",
+      "sourceAnimation": "Attack_Ready",
+      "sourceIndex": 4,
+      "duration": 1.8,
+      "loop": false,
+      "cooldown": 5,
+      "cooldownExplicit": true,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_CANNON_HEAVY_MACHINE_GUN",
+      "state": "CANNON_HEAVY_MACHINE_GUN_ATTACK_1",
+      "sourceAnimation": "Attack1",
+      "sourceIndex": 5,
+      "duration": 2.0,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_CANNON_HEAVY_MACHINE_GUN",
+      "state": "CANNON_HEAVY_MACHINE_GUN_ATTACK_2",
+      "sourceAnimation": "Attack2",
+      "sourceIndex": 6,
+      "duration": 2.3,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_CANNON_HEAVY_MACHINE_GUN",
+      "state": "CANNON_HEAVY_MACHINE_GUN_ATTACK_3",
+      "sourceAnimation": "Attack3",
+      "sourceIndex": 7,
+      "duration": 3.6666666666666665,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_CANNON_HEAVY_MACHINE_GUN",
+      "state": "CANNON_HEAVY_MACHINE_GUN_DAMAGE_SMALL",
+      "sourceAnimation": "Wait",
+      "sourceIndex": 8,
+      "duration": 1.0,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_CANNON_HEAVY_MACHINE_GUN",
+      "state": "CANNON_HEAVY_MACHINE_GUN_DYING_LAND_FRONT",
+      "sourceAnimation": "Broken",
+      "sourceIndex": 9,
+      "duration": 1.6666666666666667,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_CANNON_MINI",
+      "state": "CANNON_MINI_START",
+      "sourceAnimation": "WaitStart",
+      "sourceIndex": 0,
+      "duration": 3.3333333333333335,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_CANNON_MINI",
+      "state": "CANNON_MINI_WAIT",
+      "sourceAnimation": "Wait",
+      "sourceIndex": 1,
+      "duration": 1.0,
+      "loop": true,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_CANNON_MINI",
+      "state": "CANNON_MINI_ATTACK_A1_READY",
+      "sourceAnimation": "AttackA_Ready",
+      "sourceIndex": 2,
+      "duration": 1.8,
+      "loop": true,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_CANNON_MINI",
+      "state": "CANNON_MINI_ATTACK_1",
+      "sourceAnimation": "AttackA_Fire",
+      "sourceIndex": 3,
+      "duration": 1.3666666666666667,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_CANNON_MINI",
+      "state": "CANNON_MINI_ATTACK_A2_READY",
+      "sourceAnimation": "AttackA_Ready",
+      "sourceIndex": 4,
+      "duration": 1.8,
+      "loop": true,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_CANNON_MINI",
+      "state": "CANNON_MINI_ATTACK_2",
+      "sourceAnimation": "AttackA_Fire",
+      "sourceIndex": 5,
+      "duration": 1.3666666666666667,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_CANNON_MINI",
+      "state": "CANNON_MINI_ATTACK_A3_READY",
+      "sourceAnimation": "AttackA_Ready",
+      "sourceIndex": 6,
+      "duration": 1.8,
+      "loop": true,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_CANNON_MINI",
+      "state": "CANNON_MINI_ATTACK_3",
+      "sourceAnimation": "AttackA_Fire",
+      "sourceIndex": 7,
+      "duration": 1.3666666666666667,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_CANNON_MINI",
+      "state": "CANNON_MINI_DAMAGE_SMALL",
+      "sourceAnimation": "Wait",
+      "sourceIndex": 8,
+      "duration": 1.0,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_CANNON_MINI",
+      "state": "CANNON_MINI_DYING_LAND_FRONT",
+      "sourceAnimation": "Wait",
+      "sourceIndex": 9,
+      "duration": 1.0,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_RAVEN",
+      "state": "RAVEN_START_READY",
+      "sourceAnimation": "Altera_Raven_Boss_Wait",
+      "sourceIndex": 0,
+      "duration": 0.9333333333333333,
+      "loop": true,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_RAVEN",
+      "state": "RAVEN_START_HENIR",
+      "sourceAnimation": "Boss_WaitStart",
+      "sourceIndex": 1,
+      "duration": 3.8,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_RAVEN",
+      "state": "RAVEN_START",
+      "sourceAnimation": "Boss_WaitStart",
+      "sourceIndex": 2,
+      "duration": 3.8,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_RAVEN",
+      "state": "RAVEN_WIN",
+      "sourceAnimation": "Boss_WaitStart",
+      "sourceIndex": 3,
+      "duration": 3.8,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_RAVEN",
+      "state": "RAVEN_WAIT",
+      "sourceAnimation": "Altera_Raven_Boss_Wait",
+      "sourceIndex": 4,
+      "duration": 0.9333333333333333,
+      "loop": true,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_RAVEN",
+      "state": "RAVEN_WALK",
+      "sourceAnimation": "Dash",
+      "sourceIndex": 5,
+      "duration": 0.5333333333333333,
+      "loop": true,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_RAVEN",
+      "state": "RAVEN_COMBO_Z1_READY",
+      "sourceAnimation": "AttackA_Ready",
+      "sourceIndex": 6,
+      "duration": 1.8,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_RAVEN",
+      "state": "RAVEN_COMBO_Z1",
+      "sourceAnimation": "AttackA_Fire1",
+      "sourceIndex": 7,
+      "duration": 0.7333333333333333,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_RAVEN",
+      "state": "RAVEN_COMBO_Z2",
+      "sourceAnimation": "AttackA_Fire2",
+      "sourceIndex": 8,
+      "duration": 0.9,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_RAVEN",
+      "state": "RAVEN_SP_MAXIMUM_CANNON_READY",
+      "sourceAnimation": "SpecialAttackA_Ready",
+      "sourceIndex": 9,
+      "duration": 2.033333333333333,
+      "loop": false,
+      "cooldown": 8,
+      "cooldownExplicit": true,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_RAVEN",
+      "state": "RAVEN_SP_MAXIMUM_CANNON",
+      "sourceAnimation": "SpecialAttackA_Fire",
+      "sourceIndex": 10,
+      "duration": 1.8333333333333333,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_RAVEN",
+      "state": "RAVEN_SP_CANNON_BLADE_READY",
+      "sourceAnimation": "SpecialAttackB_Ready",
+      "sourceIndex": 11,
+      "duration": 2.033333333333333,
+      "loop": false,
+      "cooldown": 10,
+      "cooldownExplicit": true,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_RAVEN",
+      "state": "RAVEN_SP_CANNON_BLADE",
+      "sourceAnimation": "SpecialAttackB_Fire",
+      "sourceIndex": 12,
+      "duration": 2.3,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_RAVEN",
+      "state": "RAVEN_SP_SPECIAL_ATTACK_READY",
+      "sourceAnimation": "SpecialAttackC_Ready",
+      "sourceIndex": 13,
+      "duration": 2.033333333333333,
+      "loop": false,
+      "cooldown": 20,
+      "cooldownExplicit": true,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_RAVEN",
+      "state": "RAVEN_SP_SPECIAL_ATTACK",
+      "sourceAnimation": "SpecialAttackC_Fire",
+      "sourceIndex": 14,
+      "duration": 1.2666666666666666,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_RAVEN",
+      "state": "RAVEN_JUMP_UP_READY",
+      "sourceAnimation": "JumpReady",
+      "sourceIndex": 15,
+      "duration": 0.26666666666666666,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_RAVEN",
+      "state": "RAVEN_JUMP_UP_READY_DIR",
+      "sourceAnimation": "JumpReady",
+      "sourceIndex": 16,
+      "duration": 0.26666666666666666,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_RAVEN",
+      "state": "RAVEN_JUMP_UP",
+      "sourceAnimation": "JumpUp",
+      "sourceIndex": 17,
+      "duration": 1.0,
+      "loop": true,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_RAVEN",
+      "state": "RAVEN_JUMP_UP_DIR",
+      "sourceAnimation": "JumpUp",
+      "sourceIndex": 18,
+      "duration": 1.0,
+      "loop": true,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_RAVEN",
+      "state": "RAVEN_JUMP_DOWN",
+      "sourceAnimation": "JumpDown",
+      "sourceIndex": 19,
+      "duration": 1.0,
+      "loop": true,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_RAVEN",
+      "state": "RAVEN_JUMP_DOWN_DIR",
+      "sourceAnimation": "JumpDown",
+      "sourceIndex": 20,
+      "duration": 1.0,
+      "loop": true,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_RAVEN",
+      "state": "RAVEN_JUMP_LANDING",
+      "sourceAnimation": "JumpLanding",
+      "sourceIndex": 21,
+      "duration": 0.5,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_RAVEN",
+      "state": "RAVEN_DAMAGE_SMALL_FRONT",
+      "sourceAnimation": "DamageSmallFront",
+      "sourceIndex": 22,
+      "duration": 0.7666666666666667,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_RAVEN",
+      "state": "RAVEN_DAMAGE_SMALL_BACK",
+      "sourceAnimation": "DamageSmallBack",
+      "sourceIndex": 23,
+      "duration": 0.7,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_RAVEN",
+      "state": "RAVEN_DAMAGE_BIG_FRONT",
+      "sourceAnimation": "DamageBigFront",
+      "sourceIndex": 24,
+      "duration": 1.2333333333333334,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_RAVEN",
+      "state": "RAVEN_DAMAGE_BIG_BACK",
+      "sourceAnimation": "DamageBigBack",
+      "sourceIndex": 25,
+      "duration": 1.0333333333333334,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_RAVEN",
+      "state": "RAVEN_DAMAGE_DOWN_FRONT",
+      "sourceAnimation": "DamageDownFront",
+      "sourceIndex": 26,
+      "duration": 1.2666666666666666,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_RAVEN",
+      "state": "RAVEN_DAMAGE_DOWN_BACK",
+      "sourceAnimation": "DamageDownBack",
+      "sourceIndex": 27,
+      "duration": 1.2666666666666666,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_RAVEN",
+      "state": "RAVEN_DAMAGE_FLY_FRONT",
+      "sourceAnimation": "DamageAirFlyFront",
+      "sourceIndex": 28,
+      "duration": 0.3333333333333333,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_RAVEN",
+      "state": "RAVEN_DAMAGE_FLY_BACK",
+      "sourceAnimation": "DamageAirFlyBack",
+      "sourceIndex": 29,
+      "duration": 0.3333333333333333,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_RAVEN",
+      "state": "RAVEN_DAMAGE_AIR",
+      "sourceAnimation": "DamageAirSmall",
+      "sourceIndex": 30,
+      "duration": 0.6,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_RAVEN",
+      "state": "RAVEN_DAMAGE_AIR_UP",
+      "sourceAnimation": "DamageAirUp",
+      "sourceIndex": 31,
+      "duration": 0.6666666666666666,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_RAVEN",
+      "state": "RAVEN_DAMAGE_AIR_DOWN",
+      "sourceAnimation": "DamageAirDown",
+      "sourceIndex": 32,
+      "duration": 0.26666666666666666,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_RAVEN",
+      "state": "RAVEN_DAMAGE_AIR_FALL",
+      "sourceAnimation": "DamageAirFall",
+      "sourceIndex": 33,
+      "duration": 0.6666666666666666,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_RAVEN",
+      "state": "RAVEN_DAMAGE_AIR_DOWN_LANDING",
+      "sourceAnimation": "DamageAirDownLanding",
+      "sourceIndex": 34,
+      "duration": 1.5,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_RAVEN",
+      "state": "RAVEN_STAND_UP_FRONT",
+      "sourceAnimation": "StandUpRollingFrontFront",
+      "sourceIndex": 35,
+      "duration": 1.0666666666666667,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_RAVEN",
+      "state": "RAVEN_STAND_UP_BACK",
+      "sourceAnimation": "StandUpRollingBackBack",
+      "sourceIndex": 36,
+      "duration": 1.0666666666666667,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_RAVEN",
+      "state": "RAVEN_DYING_LAND_FRONT",
+      "sourceAnimation": "DamageDownFront",
+      "sourceIndex": 37,
+      "duration": 1.2666666666666666,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_RAVEN",
+      "state": "RAVEN_DYING_LAND_BACK",
+      "sourceAnimation": "DamageDownBack",
+      "sourceIndex": 38,
+      "duration": 1.2666666666666666,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_RAVEN",
+      "state": "RAVEN_DYING_SKY",
+      "sourceAnimation": "DamageAirDownLanding",
+      "sourceIndex": 39,
+      "duration": 1.5,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_SMALLGATE_BESMA_AIR_SHIP",
+      "state": "SMALL_GATE_RED_WAIT_INVINCIBLE",
+      "sourceAnimation": "Wait",
+      "sourceIndex": 0,
+      "duration": 1.4333333333333333,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_SMALLGATE_BESMA_AIR_SHIP",
+      "state": "SMALL_GATE_RED_WAIT",
+      "sourceAnimation": "Wait",
+      "sourceIndex": 1,
+      "duration": 1.4333333333333333,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_SMALLGATE_BESMA_AIR_SHIP",
+      "state": "SMALL_GATE_RED_DAMAGE",
+      "sourceAnimation": "Damage",
+      "sourceIndex": 2,
+      "duration": 0.5666666666666667,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_SMALLGATE_BESMA_AIR_SHIP",
+      "state": "SMALL_GATE_RED_DYING",
+      "sourceAnimation": "Broken",
+      "sourceIndex": 3,
+      "duration": 1.4333333333333333,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_SMALLGATE_POST_BESMA_AIR_SHIP",
+      "state": "SMALL_GATE_POST_WAIT_INVINCIBLE",
+      "sourceAnimation": "Wait",
+      "sourceIndex": 0,
+      "duration": 1.4333333333333333,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_SMALLGATE_POST_BESMA_AIR_SHIP",
+      "state": "SMALL_GATE_POST_WAIT",
+      "sourceAnimation": "Wait",
+      "sourceIndex": 1,
+      "duration": 1.4333333333333333,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_SMALLGATE_POST_BESMA_AIR_SHIP",
+      "state": "SMALL_GATE_POST_DAMAGE",
+      "sourceAnimation": "Damage",
+      "sourceIndex": 2,
+      "duration": 0.5666666666666667,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_SMALLGATE_POST_BESMA_AIR_SHIP",
+      "state": "SMALL_GATE_POST_BROKEN",
+      "sourceAnimation": "Broken",
+      "sourceIndex": 3,
+      "duration": 1.4333333333333333,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    },
+    {
+      "npc": "NUI_SMALLGATE_POST_BESMA_AIR_SHIP",
+      "state": "SMALL_GATE_POST_DYING",
+      "sourceAnimation": "Broken",
+      "sourceIndex": 4,
+      "duration": 1.4333333333333333,
+      "loop": false,
+      "cooldown": 0,
+      "cooldownExplicit": false,
+      "initialElapsed": 0,
+      "initialElapsedExplicit": false
+    }
+  ],
+  "exclusiveCallbackRequirements": [
+    {
+      "npc": "NUI_AIRSHIP_SOLDIER_GUNNER",
+      "callback": "AIRSHIP_SOLDIER_GUNNER_ATTACK_A_FRAME_MOVE",
+      "sourceInstructionsSha256": "3ec0444692e94d85f7f0697fc19090edb5ca62ec583935d9a6c7f7404f4dfd0d",
+      "literalEffects": [
+        "DamageEffect_AIRSHIP_SOLDIER_GUNNER_ATTACK_A"
+      ],
+      "operationNames": [
+        "AnimEventTimer_LUA",
+        "CreateInstance_LUA"
+      ],
+      "sourceNumbers": [
+        0.23,
+        0.83,
+        1.55
+      ],
+      "status": "SOURCE_EXCLUSIVE_CALLBACK_CONSUMER_REQUIRED",
+      "runtimeConsumerImplemented": false,
+      "boundary": "Known deferred callbacks have a specific original-position/0.9s consumer. Other operations are not silently treated as executed or replaced by an ordinary swing."
+    },
+    {
+      "npc": "NUI_AIRSHIP_SOLDIER_HIGH",
+      "callback": "AIRSHIP_SOLDIER_HIGH_ATTACK_A_FRAME_MOVE",
+      "sourceInstructionsSha256": "a4250bf9ae6501a6c8366e3dc55ef7bc7ae470a793f801b90fa0d86e00b7423b",
+      "literalEffects": [],
+      "operationNames": [
+        "AnimEventTimer_LUA",
+        "SetDamageData_LUA"
+      ],
+      "sourceNumbers": [
+        0.6
+      ],
+      "status": "SOURCE_EXCLUSIVE_CALLBACK_CONSUMER_REQUIRED",
+      "runtimeConsumerImplemented": false,
+      "boundary": "Known deferred callbacks have a specific original-position/0.9s consumer. Other operations are not silently treated as executed or replaced by an ordinary swing."
+    },
+    {
+      "npc": "NUI_AIRSHIP_SOLDIER_HIGH",
+      "callback": "CF_AIRSHIP_SOLDIER_HIGH_WIN",
+      "sourceInstructionsSha256": "b38c81bbf348417df1b50e0913dbd8d1af4f15496d370d644a0f6cdf11e8021b",
+      "literalEffects": [],
+      "operationNames": [],
+      "sourceNumbers": [
+        0
+      ],
+      "status": "SOURCE_EXCLUSIVE_CALLBACK_CONSUMER_REQUIRED",
+      "runtimeConsumerImplemented": false,
+      "boundary": "Known deferred callbacks have a specific original-position/0.9s consumer. Other operations are not silently treated as executed or replaced by an ordinary swing."
+    },
+    {
+      "npc": "NUI_AIRSHIP_SOLDIER_REPAIRMAN",
+      "callback": "AIRSHIP_SOLDIER_REPAIRMAN_WAIT_STATE_START",
+      "sourceInstructionsSha256": "6e174b9cc3fe828f765ac79e7b8569d662de875f1a970a646fd6e5e897616e4b",
+      "literalEffects": [],
+      "operationNames": [],
+      "sourceNumbers": [],
+      "status": "SOURCE_EXCLUSIVE_CALLBACK_CONSUMER_REQUIRED",
+      "runtimeConsumerImplemented": false,
+      "boundary": "Known deferred callbacks have a specific original-position/0.9s consumer. Other operations are not silently treated as executed or replaced by an ordinary swing."
+    },
+    {
+      "npc": "NUI_AIRSHIP_SOLDIER_REPAIRMAN",
+      "callback": "CF_AIRSHIP_SOLDIER_REPAIRMAN_REPAIR",
+      "sourceInstructionsSha256": "20e191d6e608543de7f35d457befe7dfda5b13ff09bdb3a4126815d2e354bb8a",
+      "literalEffects": [],
+      "operationNames": [
+        "AnimTimer_LUA",
+        "GameUnitCreateSequence_LUA",
+        "GetMaxHP",
+        "GetNPCUnit",
+        "GetNPCUnitListSize",
+        "GetNearNPCUnitUID_LUA",
+        "GetNowHP",
+        "Heal_Effect01",
+        "SetNowHP_LUA"
+      ],
+      "sourceNumbers": [
+        0.9,
+        0,
+        1,
+        0.2
+      ],
+      "status": "SOURCE_EXCLUSIVE_CALLBACK_CONSUMER_REQUIRED",
+      "runtimeConsumerImplemented": false,
+      "boundary": "Known deferred callbacks have a specific original-position/0.9s consumer. Other operations are not silently treated as executed or replaced by an ordinary swing."
+    },
+    {
+      "npc": "NUI_AIRSHIP_SOLDIER_REPAIRMAN",
+      "callback": "CF_AIRSHIP_SOLDIER_REPAIRMAN_HEAL",
+      "sourceInstructionsSha256": "6e84593a4deef5f4dd4380549cf5cd740db2f6df95ebc4abcdccdc9dc5b84caf",
+      "literalEffects": [],
+      "operationNames": [
+        "GetMaxHP",
+        "GetNPCUnit",
+        "GetNPCUnitListSize",
+        "GetNearNPCUnitUID_LUA",
+        "GetNowHP"
+      ],
+      "sourceNumbers": [
+        0,
+        1,
+        0.5
+      ],
+      "status": "SOURCE_EXCLUSIVE_CALLBACK_CONSUMER_REQUIRED",
+      "runtimeConsumerImplemented": false,
+      "boundary": "Known deferred callbacks have a specific original-position/0.9s consumer. Other operations are not silently treated as executed or replaced by an ordinary swing."
+    },
+    {
+      "npc": "NUI_AIRSHIP_SOLDIER_REPAIRMAN",
+      "callback": "AIRSHIP_SOLDIER_REPAIRMAN_HEAL_STATE_START",
+      "sourceInstructionsSha256": "c6a90d5143c3542ad7f329a8734294f72d2609f718efbdd062f9239fdfb43bdb",
+      "literalEffects": [],
+      "operationNames": [
+        "GetNPCUnit"
+      ],
+      "sourceNumbers": [
+        0
+      ],
+      "status": "SOURCE_EXCLUSIVE_CALLBACK_CONSUMER_REQUIRED",
+      "runtimeConsumerImplemented": false,
+      "boundary": "Known deferred callbacks have a specific original-position/0.9s consumer. Other operations are not silently treated as executed or replaced by an ordinary swing."
+    },
+    {
+      "npc": "NUI_AIRSHIP_SOLDIER_REPAIRMAN",
+      "callback": "AIRSHIP_SOLDIER_REPAIRMAN_HEAL_FRAME_MOVE",
+      "sourceInstructionsSha256": "a3b2aa1d37bc9c519e4376a389da8562b375eb19f4a9dd14caa88caf81ef6aa3",
+      "literalEffects": [],
+      "operationNames": [],
+      "sourceNumbers": [],
+      "status": "EXPLICIT_SOURCE_NO_OP",
+      "runtimeConsumerImplemented": true,
+      "boundary": "Known deferred callbacks have a specific original-position/0.9s consumer. Other operations are not silently treated as executed or replaced by an ordinary swing."
+    },
+    {
+      "npc": "NUI_AIRSHIP_SOLDIER_REPAIRMAN",
+      "callback": "AIRSHIP_SOLDIER_REPAIRMAN_ATTACK_A_FRAME_MOVE",
+      "sourceInstructionsSha256": "a4250bf9ae6501a6c8366e3dc55ef7bc7ae470a793f801b90fa0d86e00b7423b",
+      "literalEffects": [],
+      "operationNames": [
+        "AnimEventTimer_LUA",
+        "SetDamageData_LUA"
+      ],
+      "sourceNumbers": [
+        0.2
+      ],
+      "status": "SOURCE_EXCLUSIVE_CALLBACK_CONSUMER_REQUIRED",
+      "runtimeConsumerImplemented": false,
+      "boundary": "Known deferred callbacks have a specific original-position/0.9s consumer. Other operations are not silently treated as executed or replaced by an ordinary swing."
+    },
+    {
+      "npc": "NUI_AIRSHIP_SOLDIER_SWORDMAN",
+      "callback": "CF_AIRSHIP_SOLDIER_SWORDMAN_WIN",
+      "sourceInstructionsSha256": "b38c81bbf348417df1b50e0913dbd8d1af4f15496d370d644a0f6cdf11e8021b",
+      "literalEffects": [],
+      "operationNames": [],
+      "sourceNumbers": [
+        0
+      ],
+      "status": "SOURCE_EXCLUSIVE_CALLBACK_CONSUMER_REQUIRED",
+      "runtimeConsumerImplemented": false,
+      "boundary": "Known deferred callbacks have a specific original-position/0.9s consumer. Other operations are not silently treated as executed or replaced by an ordinary swing."
+    },
+    {
+      "npc": "NUI_CANNON_BIG",
+      "callback": "CANNON_BIG_ATTACK_1_FRAME_MOVE",
+      "sourceInstructionsSha256": "c6db5f83cc11278622a783f4d48d9938960e9f77103e154fbca82a8b2d126e30",
+      "literalEffects": [
+        "DamageEffect_CANNON_BIG_ATTACK1"
+      ],
+      "operationNames": [
+        "AnimEventTimer_LUA",
+        "CreateInstance_LUA2",
+        "GameUnitCreateSequence_LUA",
+        "GetBonePos_LUA",
+        "GetMaxHP",
+        "GetNowHP",
+        "SetMinorParticle_LUA"
+      ],
+      "sourceNumbers": [
+        0.3,
+        100,
+        1.97,
+        70,
+        1.91,
+        25
+      ],
+      "status": "SOURCE_EXCLUSIVE_CALLBACK_CONSUMER_REQUIRED",
+      "runtimeConsumerImplemented": false,
+      "boundary": "Known deferred callbacks have a specific original-position/0.9s consumer. Other operations are not silently treated as executed or replaced by an ordinary swing."
+    },
+    {
+      "npc": "NUI_CANNON_BIG",
+      "callback": "CANNON_BIG_ATTACK_1_STATE_END",
+      "sourceInstructionsSha256": "a3b2aa1d37bc9c519e4376a389da8562b375eb19f4a9dd14caa88caf81ef6aa3",
+      "literalEffects": [],
+      "operationNames": [],
+      "sourceNumbers": [],
+      "status": "EXPLICIT_SOURCE_NO_OP",
+      "runtimeConsumerImplemented": true,
+      "boundary": "Known deferred callbacks have a specific original-position/0.9s consumer. Other operations are not silently treated as executed or replaced by an ordinary swing."
+    },
+    {
+      "npc": "NUI_CANNON_BIG",
+      "callback": "CANNON_BIG_ATTACK_2_FRAME_MOVE",
+      "sourceInstructionsSha256": "b7531536a1af35bfaa4f470f7c1d888d1f0f84ee2195020787a8ea65425a9790",
+      "literalEffects": [
+        "DamageEffect_CANNON_BIG_ATTACK2"
+      ],
+      "operationNames": [
+        "AnimEventTimer_LUA",
+        "CreateInstance_LUA2",
+        "GameUnitCreateSequence_LUA",
+        "GetBonePos_LUA",
+        "GetMaxHP",
+        "GetNowHP",
+        "SetMinorParticle_LUA"
+      ],
+      "sourceNumbers": [
+        0.3,
+        100,
+        1.97,
+        70,
+        1.91,
+        25
+      ],
+      "status": "SOURCE_EXCLUSIVE_CALLBACK_CONSUMER_REQUIRED",
+      "runtimeConsumerImplemented": false,
+      "boundary": "Known deferred callbacks have a specific original-position/0.9s consumer. Other operations are not silently treated as executed or replaced by an ordinary swing."
+    },
+    {
+      "npc": "NUI_CANNON_BIG",
+      "callback": "CANNON_BIG_ATTACK_2_STATE_END",
+      "sourceInstructionsSha256": "a3b2aa1d37bc9c519e4376a389da8562b375eb19f4a9dd14caa88caf81ef6aa3",
+      "literalEffects": [],
+      "operationNames": [],
+      "sourceNumbers": [],
+      "status": "EXPLICIT_SOURCE_NO_OP",
+      "runtimeConsumerImplemented": true,
+      "boundary": "Known deferred callbacks have a specific original-position/0.9s consumer. Other operations are not silently treated as executed or replaced by an ordinary swing."
+    },
+    {
+      "npc": "NUI_CANNON_BIG",
+      "callback": "CANNON_BIG_START_FRAME_MOVE",
+      "sourceInstructionsSha256": "a3b2aa1d37bc9c519e4376a389da8562b375eb19f4a9dd14caa88caf81ef6aa3",
+      "literalEffects": [],
+      "operationNames": [],
+      "sourceNumbers": [],
+      "status": "EXPLICIT_SOURCE_NO_OP",
+      "runtimeConsumerImplemented": true,
+      "boundary": "Known deferred callbacks have a specific original-position/0.9s consumer. Other operations are not silently treated as executed or replaced by an ordinary swing."
+    },
+    {
+      "npc": "NUI_CANNON_BIG",
+      "callback": "CANNON_BIG_START_STATE_END",
+      "sourceInstructionsSha256": "a3b2aa1d37bc9c519e4376a389da8562b375eb19f4a9dd14caa88caf81ef6aa3",
+      "literalEffects": [],
+      "operationNames": [],
+      "sourceNumbers": [],
+      "status": "EXPLICIT_SOURCE_NO_OP",
+      "runtimeConsumerImplemented": true,
+      "boundary": "Known deferred callbacks have a specific original-position/0.9s consumer. Other operations are not silently treated as executed or replaced by an ordinary swing."
+    },
+    {
+      "npc": "NUI_CANNON_BIG",
+      "callback": "CANNON_BIG_DAMAGE_SMALL_FRAME_MOVE",
+      "sourceInstructionsSha256": "64c27f8d5887fae084c56f16ba6760b939dfd93df4adee09f86dc8e4fb99463a",
+      "literalEffects": [],
+      "operationNames": [
+        "GameUnitCreateSequence_LUA",
+        "GetBonePos_LUA",
+        "GetMaxHP",
+        "GetNowHP",
+        "SetMinorParticle_LUA"
+      ],
+      "sourceNumbers": [
+        0.3,
+        100
+      ],
+      "status": "SOURCE_EXCLUSIVE_CALLBACK_CONSUMER_REQUIRED",
+      "runtimeConsumerImplemented": false,
+      "boundary": "Known deferred callbacks have a specific original-position/0.9s consumer. Other operations are not silently treated as executed or replaced by an ordinary swing."
+    },
+    {
+      "npc": "NUI_CANNON_BIG",
+      "callback": "CANNON_BIG_DYING_LAND_STATE_START",
+      "sourceInstructionsSha256": "9a9ed945810bd50a5adb84e3a4acf3559f1d7b84bcb4e8bb9f84ab0c21b0ff68",
+      "literalEffects": [],
+      "operationNames": [
+        "GetNPCUnitByKeyCode",
+        "SetPosition"
+      ],
+      "sourceNumbers": [],
+      "status": "CANNON_DEFERRED_V17_CONSUMER_AVAILABLE",
+      "runtimeConsumerImplemented": true,
+      "boundary": "Known deferred callbacks have a specific original-position/0.9s consumer. Other operations are not silently treated as executed or replaced by an ordinary swing."
+    },
+    {
+      "npc": "NUI_CANNON_BIG",
+      "callback": "CANNON_BIG_DYING_LAND_FRAME_MOVE",
+      "sourceInstructionsSha256": "d161fd1957bac5dba99fd13ca24c54d280c20e40c8720525d93522c3327d3d20",
+      "literalEffects": [],
+      "operationNames": [
+        "AnimEventTimer_LUA",
+        "GetNPCUnitByKeyCode"
+      ],
+      "sourceNumbers": [
+        0.9
+      ],
+      "status": "CANNON_DEFERRED_V17_CONSUMER_AVAILABLE",
+      "runtimeConsumerImplemented": true,
+      "boundary": "Known deferred callbacks have a specific original-position/0.9s consumer. Other operations are not silently treated as executed or replaced by an ordinary swing."
+    },
+    {
+      "npc": "NUI_CANNON_BIG",
+      "callback": "CANNON_BIG_WAIT_FRAME_MOVE",
+      "sourceInstructionsSha256": "64c27f8d5887fae084c56f16ba6760b939dfd93df4adee09f86dc8e4fb99463a",
+      "literalEffects": [],
+      "operationNames": [
+        "GameUnitCreateSequence_LUA",
+        "GetBonePos_LUA",
+        "GetMaxHP",
+        "GetNowHP",
+        "SetMinorParticle_LUA"
+      ],
+      "sourceNumbers": [
+        0.3,
+        100
+      ],
+      "status": "SOURCE_EXCLUSIVE_CALLBACK_CONSUMER_REQUIRED",
+      "runtimeConsumerImplemented": false,
+      "boundary": "Known deferred callbacks have a specific original-position/0.9s consumer. Other operations are not silently treated as executed or replaced by an ordinary swing."
+    },
+    {
+      "npc": "NUI_CANNON_BIG",
+      "callback": "MovePos",
+      "sourceInstructionsSha256": "f8ffdf32762a2cfd9ca8d5591a418025b4ec8b9bd406f0ab03cd259e81d82e4c",
+      "literalEffects": [],
+      "operationNames": [],
+      "sourceNumbers": [],
+      "status": "SOURCE_EXCLUSIVE_CALLBACK_CONSUMER_REQUIRED",
+      "runtimeConsumerImplemented": false,
+      "boundary": "Known deferred callbacks have a specific original-position/0.9s consumer. Other operations are not silently treated as executed or replaced by an ordinary swing."
+    },
+    {
+      "npc": "NUI_CANNON_BIG_DOWN",
+      "callback": "CF_CANNON_BIG_GATE_WAIT",
+      "sourceInstructionsSha256": "b38c81bbf348417df1b50e0913dbd8d1af4f15496d370d644a0f6cdf11e8021b",
+      "literalEffects": [],
+      "operationNames": [],
+      "sourceNumbers": [
+        0
+      ],
+      "status": "CANNON_DEFERRED_V17_CONSUMER_AVAILABLE",
+      "runtimeConsumerImplemented": true,
+      "boundary": "Known deferred callbacks have a specific original-position/0.9s consumer. Other operations are not silently treated as executed or replaced by an ordinary swing."
+    },
+    {
+      "npc": "NUI_CANNON_BIG_DOWN",
+      "callback": "CANNON_BIG_GATE_WAIT_START_STATE",
+      "sourceInstructionsSha256": "508eec4e818b8faea6f67136bb73e405608c5e6217dbf38036ceee6a695d66bc",
+      "literalEffects": [],
+      "operationNames": [],
+      "sourceNumbers": [],
+      "status": "SOURCE_EXCLUSIVE_CALLBACK_CONSUMER_REQUIRED",
+      "runtimeConsumerImplemented": false,
+      "boundary": "Known deferred callbacks have a specific original-position/0.9s consumer. Other operations are not silently treated as executed or replaced by an ordinary swing."
+    },
+    {
+      "npc": "NUI_CANNON_BIG_DOWN",
+      "callback": "CANNON_BIG_GATE_WAIT_INVINCIBLE_START_STATE",
+      "sourceInstructionsSha256": "ae0ebb1f337139dff17207c38af2727b52137054a3a91c1f06e8344fbe2a0545",
+      "literalEffects": [],
+      "operationNames": [],
+      "sourceNumbers": [],
+      "status": "SOURCE_EXCLUSIVE_CALLBACK_CONSUMER_REQUIRED",
+      "runtimeConsumerImplemented": false,
+      "boundary": "Known deferred callbacks have a specific original-position/0.9s consumer. Other operations are not silently treated as executed or replaced by an ordinary swing."
+    },
+    {
+      "npc": "NUI_CANNON_HEAVY_MACHINE_GUN",
+      "callback": "CANNON_HEAVY_MACHINE_GUN_START_FRAME_MOVE",
+      "sourceInstructionsSha256": "a3b2aa1d37bc9c519e4376a389da8562b375eb19f4a9dd14caa88caf81ef6aa3",
+      "literalEffects": [],
+      "operationNames": [],
+      "sourceNumbers": [],
+      "status": "EXPLICIT_SOURCE_NO_OP",
+      "runtimeConsumerImplemented": true,
+      "boundary": "Known deferred callbacks have a specific original-position/0.9s consumer. Other operations are not silently treated as executed or replaced by an ordinary swing."
+    },
+    {
+      "npc": "NUI_CANNON_HEAVY_MACHINE_GUN",
+      "callback": "CANNON_HEAVY_MACHINE_GUN_START_STATE_END",
+      "sourceInstructionsSha256": "a3b2aa1d37bc9c519e4376a389da8562b375eb19f4a9dd14caa88caf81ef6aa3",
+      "literalEffects": [],
+      "operationNames": [],
+      "sourceNumbers": [],
+      "status": "EXPLICIT_SOURCE_NO_OP",
+      "runtimeConsumerImplemented": true,
+      "boundary": "Known deferred callbacks have a specific original-position/0.9s consumer. Other operations are not silently treated as executed or replaced by an ordinary swing."
+    },
+    {
+      "npc": "NUI_CANNON_HEAVY_MACHINE_GUN",
+      "callback": "CANNON_HEAVY_MACHINE_GUN_ATTACK_1_FRAME_MOVE",
+      "sourceInstructionsSha256": "d5e53c52aaa882349c94aa0a621b566cf27f2a0c1f826c00e0560617a3d09446",
+      "literalEffects": [
+        "DamageEffect_CANNON_HEAVY_MACHINE_GUN"
+      ],
+      "operationNames": [
+        "AnimEventTimer_LUA",
+        "CreateInstance_LUA",
+        "GameUnitCreateSequence_LUA",
+        "GetBonePos_LUA",
+        "GetMaxHP",
+        "GetNowHP",
+        "SetMinorParticle_LUA"
+      ],
+      "sourceNumbers": [
+        0.3,
+        120,
+        20,
+        1.5,
+        1.166
+      ],
+      "status": "SOURCE_EXCLUSIVE_CALLBACK_CONSUMER_REQUIRED",
+      "runtimeConsumerImplemented": false,
+      "boundary": "Known deferred callbacks have a specific original-position/0.9s consumer. Other operations are not silently treated as executed or replaced by an ordinary swing."
+    },
+    {
+      "npc": "NUI_CANNON_HEAVY_MACHINE_GUN",
+      "callback": "CANNON_HEAVY_MACHINE_GUN_ATTACK_2_FRAME_MOVE",
+      "sourceInstructionsSha256": "dcec313cb4652bec39190f1653fe9d566c6a0ec44f7e682bc22d9f2ee0e24708",
+      "literalEffects": [
+        "DamageEffect_CANNON_HEAVY_MACHINE_GUN"
+      ],
+      "operationNames": [
+        "AnimEventTimer_LUA",
+        "CreateInstance_LUA2",
+        "GameUnitCreateSequence_LUA",
+        "GetBonePos_LUA",
+        "GetMaxHP",
+        "GetNowHP",
+        "SetMinorParticle_LUA"
+      ],
+      "sourceNumbers": [
+        0.3,
+        120,
+        20,
+        1.12,
+        1.266,
+        30
+      ],
+      "status": "SOURCE_EXCLUSIVE_CALLBACK_CONSUMER_REQUIRED",
+      "runtimeConsumerImplemented": false,
+      "boundary": "Known deferred callbacks have a specific original-position/0.9s consumer. Other operations are not silently treated as executed or replaced by an ordinary swing."
+    },
+    {
+      "npc": "NUI_CANNON_HEAVY_MACHINE_GUN",
+      "callback": "CANNON_HEAVY_MACHINE_GUN_ATTACK_3_FRAME_MOVE",
+      "sourceInstructionsSha256": "8286866a5e2563ab24e98fa22322acc25390c0bce318f5a9fa8f998cd2e408ec",
+      "literalEffects": [
+        "DamageEffect_CANNON_HEAVY_MACHINE_GUN"
+      ],
+      "operationNames": [
+        "AnimEventTimer_LUA",
+        "CreateInstance_LUA2",
+        "GameUnitCreateSequence_LUA",
+        "GetBonePos_LUA",
+        "GetMaxHP",
+        "GetNowHP",
+        "SetMinorParticle_LUA"
+      ],
+      "sourceNumbers": [
+        0.3,
+        120,
+        20,
+        1.12,
+        1.22,
+        1.9,
+        2.12,
+        2.25,
+        30,
+        2.866,
+        3.12
+      ],
+      "status": "SOURCE_EXCLUSIVE_CALLBACK_CONSUMER_REQUIRED",
+      "runtimeConsumerImplemented": false,
+      "boundary": "Known deferred callbacks have a specific original-position/0.9s consumer. Other operations are not silently treated as executed or replaced by an ordinary swing."
+    },
+    {
+      "npc": "NUI_CANNON_HEAVY_MACHINE_GUN",
+      "callback": "CANNON_HEAVY_MACHINE_GUN_DAMAGE_SMALL_FRAME_MOVE",
+      "sourceInstructionsSha256": "9ea4286ef0063097a8f92a0671e13314e4ac46de6545244b61cce18f71416dc6",
+      "literalEffects": [],
+      "operationNames": [
+        "GameUnitCreateSequence_LUA",
+        "GetBonePos_LUA",
+        "GetMaxHP",
+        "GetNowHP",
+        "SetMinorParticle_LUA"
+      ],
+      "sourceNumbers": [
+        0.3,
+        120,
+        20
+      ],
+      "status": "SOURCE_EXCLUSIVE_CALLBACK_CONSUMER_REQUIRED",
+      "runtimeConsumerImplemented": false,
+      "boundary": "Known deferred callbacks have a specific original-position/0.9s consumer. Other operations are not silently treated as executed or replaced by an ordinary swing."
+    },
+    {
+      "npc": "NUI_CANNON_HEAVY_MACHINE_GUN",
+      "callback": "CANNON_HEAVY_MACHINE_GUN_ATTACK_STATE_START",
+      "sourceInstructionsSha256": "f642c77de104f0419946f5a53a2eb45093cb396008115f89d3a44ea3e5fd5d46",
+      "literalEffects": [],
+      "operationNames": [
+        "GameUnitCreateSequence_LUA"
+      ],
+      "sourceNumbers": [
+        500
+      ],
+      "status": "SOURCE_EXCLUSIVE_CALLBACK_CONSUMER_REQUIRED",
+      "runtimeConsumerImplemented": false,
+      "boundary": "Known deferred callbacks have a specific original-position/0.9s consumer. Other operations are not silently treated as executed or replaced by an ordinary swing."
+    },
+    {
+      "npc": "NUI_CANNON_HEAVY_MACHINE_GUN",
+      "callback": "CANNON_HEAVY_MACHINE_GUN_DYING_LAND_STATE_START",
+      "sourceInstructionsSha256": "a45f193cb001a9bffb8487215863c9f1d28764b94174935dfdbda745407ec088",
+      "literalEffects": [],
+      "operationNames": [
+        "GameUnitCreateSequence_LUA"
+      ],
+      "sourceNumbers": [
+        100
+      ],
+      "status": "SOURCE_EXCLUSIVE_CALLBACK_CONSUMER_REQUIRED",
+      "runtimeConsumerImplemented": false,
+      "boundary": "Known deferred callbacks have a specific original-position/0.9s consumer. Other operations are not silently treated as executed or replaced by an ordinary swing."
+    },
+    {
+      "npc": "NUI_CANNON_HEAVY_MACHINE_GUN",
+      "callback": "CANNON_HEAVY_MACHINE_GUN_WAIT_FRAME_MOVE",
+      "sourceInstructionsSha256": "c50f95cd449c0bea7be21fd27917419f2fbbc3f8880eff7afebc052f9fddcb40",
+      "literalEffects": [],
+      "operationNames": [
+        "GameUnitCreateSequence_LUA",
+        "GetBonePos_LUA",
+        "GetMaxHP",
+        "GetNowHP",
+        "SetMinorParticle_LUA"
+      ],
+      "sourceNumbers": [
+        0.3,
+        120,
+        20
+      ],
+      "status": "SOURCE_EXCLUSIVE_CALLBACK_CONSUMER_REQUIRED",
+      "runtimeConsumerImplemented": false,
+      "boundary": "Known deferred callbacks have a specific original-position/0.9s consumer. Other operations are not silently treated as executed or replaced by an ordinary swing."
+    },
+    {
+      "npc": "NUI_CANNON_HEAVY_MACHINE_GUN",
+      "callback": "MovePos",
+      "sourceInstructionsSha256": "f8ffdf32762a2cfd9ca8d5591a418025b4ec8b9bd406f0ab03cd259e81d82e4c",
+      "literalEffects": [],
+      "operationNames": [],
+      "sourceNumbers": [],
+      "status": "SOURCE_EXCLUSIVE_CALLBACK_CONSUMER_REQUIRED",
+      "runtimeConsumerImplemented": false,
+      "boundary": "Known deferred callbacks have a specific original-position/0.9s consumer. Other operations are not silently treated as executed or replaced by an ordinary swing."
+    },
+    {
+      "npc": "NUI_CANNON_MINI",
+      "callback": "CANNON_MINI_START_FRAME_MOVE",
+      "sourceInstructionsSha256": "a3b2aa1d37bc9c519e4376a389da8562b375eb19f4a9dd14caa88caf81ef6aa3",
+      "literalEffects": [],
+      "operationNames": [],
+      "sourceNumbers": [],
+      "status": "EXPLICIT_SOURCE_NO_OP",
+      "runtimeConsumerImplemented": true,
+      "boundary": "Known deferred callbacks have a specific original-position/0.9s consumer. Other operations are not silently treated as executed or replaced by an ordinary swing."
+    },
+    {
+      "npc": "NUI_CANNON_MINI",
+      "callback": "CANNON_MINI_START_STATE_END",
+      "sourceInstructionsSha256": "a3b2aa1d37bc9c519e4376a389da8562b375eb19f4a9dd14caa88caf81ef6aa3",
+      "literalEffects": [],
+      "operationNames": [],
+      "sourceNumbers": [],
+      "status": "EXPLICIT_SOURCE_NO_OP",
+      "runtimeConsumerImplemented": true,
+      "boundary": "Known deferred callbacks have a specific original-position/0.9s consumer. Other operations are not silently treated as executed or replaced by an ordinary swing."
+    },
+    {
+      "npc": "NUI_CANNON_MINI",
+      "callback": "CANNON_MINI_ATTACK_1_FRAME_MOVE",
+      "sourceInstructionsSha256": "507a17922bf250acf9f33d791d7dba6106c2fd1abea6b2cb3ce46b63b8755466",
+      "literalEffects": [
+        "DamageEffect_CANNON_MINI_ATTACK"
+      ],
+      "operationNames": [
+        "AnimEventTimer_LUA",
+        "CreateInstance_LUA2",
+        "GetBonePos_LUA"
+      ],
+      "sourceNumbers": [
+        0.1,
+        30
+      ],
+      "status": "SOURCE_EXCLUSIVE_CALLBACK_CONSUMER_REQUIRED",
+      "runtimeConsumerImplemented": false,
+      "boundary": "Known deferred callbacks have a specific original-position/0.9s consumer. Other operations are not silently treated as executed or replaced by an ordinary swing."
+    },
+    {
+      "npc": "NUI_CANNON_MINI",
+      "callback": "CANNON_MINI_ATTACK_1_STATE_END",
+      "sourceInstructionsSha256": "a3b2aa1d37bc9c519e4376a389da8562b375eb19f4a9dd14caa88caf81ef6aa3",
+      "literalEffects": [],
+      "operationNames": [],
+      "sourceNumbers": [],
+      "status": "EXPLICIT_SOURCE_NO_OP",
+      "runtimeConsumerImplemented": true,
+      "boundary": "Known deferred callbacks have a specific original-position/0.9s consumer. Other operations are not silently treated as executed or replaced by an ordinary swing."
+    },
+    {
+      "npc": "NUI_CANNON_MINI",
+      "callback": "CANNON_MINI_ATTACK_2_FRAME_MOVE",
+      "sourceInstructionsSha256": "507a17922bf250acf9f33d791d7dba6106c2fd1abea6b2cb3ce46b63b8755466",
+      "literalEffects": [
+        "DamageEffect_CANNON_MINI_ATTACK"
+      ],
+      "operationNames": [
+        "AnimEventTimer_LUA",
+        "CreateInstance_LUA2",
+        "GetBonePos_LUA"
+      ],
+      "sourceNumbers": [
+        0.1,
+        90
+      ],
+      "status": "SOURCE_EXCLUSIVE_CALLBACK_CONSUMER_REQUIRED",
+      "runtimeConsumerImplemented": false,
+      "boundary": "Known deferred callbacks have a specific original-position/0.9s consumer. Other operations are not silently treated as executed or replaced by an ordinary swing."
+    },
+    {
+      "npc": "NUI_CANNON_MINI",
+      "callback": "CANNON_MINI_ATTACK_2_STATE_END",
+      "sourceInstructionsSha256": "a3b2aa1d37bc9c519e4376a389da8562b375eb19f4a9dd14caa88caf81ef6aa3",
+      "literalEffects": [],
+      "operationNames": [],
+      "sourceNumbers": [],
+      "status": "EXPLICIT_SOURCE_NO_OP",
+      "runtimeConsumerImplemented": true,
+      "boundary": "Known deferred callbacks have a specific original-position/0.9s consumer. Other operations are not silently treated as executed or replaced by an ordinary swing."
+    },
+    {
+      "npc": "NUI_CANNON_MINI",
+      "callback": "CANNON_MINI_ATTACK_3_FRAME_MOVE",
+      "sourceInstructionsSha256": "3a6ff7a2fc3af5a28ff37695e28b75b6a1f72ccbc84d4bf9b03c3556722f8b84",
+      "literalEffects": [
+        "DamageEffect_CANNON_MINI_ATTACK"
+      ],
+      "operationNames": [
+        "AnimEventTimer_LUA",
+        "CreateInstance_LUA2",
+        "GetBonePos_LUA"
+      ],
+      "sourceNumbers": [
+        0.1,
+        180,
+        30
+      ],
+      "status": "SOURCE_EXCLUSIVE_CALLBACK_CONSUMER_REQUIRED",
+      "runtimeConsumerImplemented": false,
+      "boundary": "Known deferred callbacks have a specific original-position/0.9s consumer. Other operations are not silently treated as executed or replaced by an ordinary swing."
+    },
+    {
+      "npc": "NUI_CANNON_MINI",
+      "callback": "CANNON_MINI_ATTACK_3_STATE_END",
+      "sourceInstructionsSha256": "a3b2aa1d37bc9c519e4376a389da8562b375eb19f4a9dd14caa88caf81ef6aa3",
+      "literalEffects": [],
+      "operationNames": [],
+      "sourceNumbers": [],
+      "status": "EXPLICIT_SOURCE_NO_OP",
+      "runtimeConsumerImplemented": true,
+      "boundary": "Known deferred callbacks have a specific original-position/0.9s consumer. Other operations are not silently treated as executed or replaced by an ordinary swing."
+    },
+    {
+      "npc": "NUI_CANNON_MINI",
+      "callback": "CANNON_MINI_DAMAGE_SMALL_FRAME_MOVE",
+      "sourceInstructionsSha256": "a3b2aa1d37bc9c519e4376a389da8562b375eb19f4a9dd14caa88caf81ef6aa3",
+      "literalEffects": [],
+      "operationNames": [],
+      "sourceNumbers": [],
+      "status": "EXPLICIT_SOURCE_NO_OP",
+      "runtimeConsumerImplemented": true,
+      "boundary": "Known deferred callbacks have a specific original-position/0.9s consumer. Other operations are not silently treated as executed or replaced by an ordinary swing."
+    },
+    {
+      "npc": "NUI_CANNON_MINI",
+      "callback": "CANNON_MINI_DYING_LAND_STATE_START",
+      "sourceInstructionsSha256": "b4a94572c8ef23d9013bb6e16a3505473178f8e9f001a3e7e3904385e745b118",
+      "literalEffects": [],
+      "operationNames": [
+        "GameUnitCreateSequence_LUA"
+      ],
+      "sourceNumbers": [
+        100,
+        50,
+        5
+      ],
+      "status": "SOURCE_EXCLUSIVE_CALLBACK_CONSUMER_REQUIRED",
+      "runtimeConsumerImplemented": false,
+      "boundary": "Known deferred callbacks have a specific original-position/0.9s consumer. Other operations are not silently treated as executed or replaced by an ordinary swing."
+    },
+    {
+      "npc": "NUI_CANNON_MINI",
+      "callback": "CANNON_MINI_DYING_LAND_STATE_END",
+      "sourceInstructionsSha256": "a3b2aa1d37bc9c519e4376a389da8562b375eb19f4a9dd14caa88caf81ef6aa3",
+      "literalEffects": [],
+      "operationNames": [],
+      "sourceNumbers": [],
+      "status": "EXPLICIT_SOURCE_NO_OP",
+      "runtimeConsumerImplemented": true,
+      "boundary": "Known deferred callbacks have a specific original-position/0.9s consumer. Other operations are not silently treated as executed or replaced by an ordinary swing."
+    },
+    {
+      "npc": "NUI_CANNON_MINI",
+      "callback": "MovePos",
+      "sourceInstructionsSha256": "f8ffdf32762a2cfd9ca8d5591a418025b4ec8b9bd406f0ab03cd259e81d82e4c",
+      "literalEffects": [],
+      "operationNames": [],
+      "sourceNumbers": [],
+      "status": "SOURCE_EXCLUSIVE_CALLBACK_CONSUMER_REQUIRED",
+      "runtimeConsumerImplemented": false,
+      "boundary": "Known deferred callbacks have a specific original-position/0.9s consumer. Other operations are not silently treated as executed or replaced by an ordinary swing."
+    },
+    {
+      "npc": "NUI_EVENT_NPC_BATTLE_AIR_SHIP",
+      "callback": "EVENT_NPC_BATTLE_AIR_SHIP_START_START",
+      "sourceInstructionsSha256": "53abb2ab1ba6872c762983f2902fe77375241208bdc35da4556f4567bd303d19",
+      "literalEffects": [],
+      "operationNames": [
+        "SetPositionForce"
+      ],
+      "sourceNumbers": [],
+      "status": "SOURCE_EXCLUSIVE_CALLBACK_CONSUMER_REQUIRED",
+      "runtimeConsumerImplemented": false,
+      "boundary": "Known deferred callbacks have a specific original-position/0.9s consumer. Other operations are not silently treated as executed or replaced by an ordinary swing."
+    },
+    {
+      "npc": "NUI_EVENT_NPC_BATTLE_AIR_SHIP",
+      "callback": "EVENT_NPC_BATTLE_AIR_SHIP_FRAME_MOVE",
+      "sourceInstructionsSha256": "5e2d4003c89703ffa88cf1cc89aa63d715ed92e3add85f2b457a782a0877c17a",
+      "literalEffects": [],
+      "operationNames": [
+        "AnimEventTimer_LUA"
+      ],
+      "sourceNumbers": [
+        4.5,
+        8.75,
+        3.5
+      ],
+      "status": "SOURCE_EXCLUSIVE_CALLBACK_CONSUMER_REQUIRED",
+      "runtimeConsumerImplemented": false,
+      "boundary": "Known deferred callbacks have a specific original-position/0.9s consumer. Other operations are not silently treated as executed or replaced by an ordinary swing."
+    },
+    {
+      "npc": "NUI_EVENT_NPC_BATTLE_AIR_SHIP",
+      "callback": "EVENT_NPC_BATTLE_AIR_SHIP_DYING_START_START",
+      "sourceInstructionsSha256": "823e540d6874bb209ef6aecbed7d631870b13788ef54f3c7f529c5cb159e9801",
+      "literalEffects": [],
+      "operationNames": [
+        "GetNPCUnitByType",
+        "SetPositionForce"
+      ],
+      "sourceNumbers": [],
+      "status": "SOURCE_EXCLUSIVE_CALLBACK_CONSUMER_REQUIRED",
+      "runtimeConsumerImplemented": false,
+      "boundary": "Known deferred callbacks have a specific original-position/0.9s consumer. Other operations are not silently treated as executed or replaced by an ordinary swing."
+    },
+    {
+      "npc": "NUI_RAVEN",
+      "callback": "RAVEN_SP_MAXIMUM_CANNON_FRAME_MOVE",
+      "sourceInstructionsSha256": "f0dc62043301903978d4d51890c44ec3783967bb248c4779cce4c733deddc0bd",
+      "literalEffects": [],
+      "operationNames": [
+        "AnimEventTimer_LUA",
+        "CreateInstance_LUA",
+        "GetBonePos_LUA"
+      ],
+      "sourceNumbers": [
+        0.01,
+        0.1,
+        1.3,
+        15
+      ],
+      "status": "SOURCE_EXCLUSIVE_CALLBACK_CONSUMER_REQUIRED",
+      "runtimeConsumerImplemented": false,
+      "boundary": "Known deferred callbacks have a specific original-position/0.9s consumer. Other operations are not silently treated as executed or replaced by an ordinary swing."
+    },
+    {
+      "npc": "NUI_RAVEN",
+      "callback": "RAVEN_SP_SPECIAL_ATTACK_FRAME_MOVE",
+      "sourceInstructionsSha256": "19d79aa88a64f06f841e2398b789307c83ce215583648b1c6d572bd9f814310b",
+      "literalEffects": [],
+      "operationNames": [
+        "AnimEventTimer_LUA",
+        "CreateInstance_LUA"
+      ],
+      "sourceNumbers": [
+        0.3,
+        -800,
+        200,
+        800,
+        1600,
+        0,
+        1.5
+      ],
+      "status": "SOURCE_EXCLUSIVE_CALLBACK_CONSUMER_REQUIRED",
+      "runtimeConsumerImplemented": false,
+      "boundary": "Known deferred callbacks have a specific original-position/0.9s consumer. Other operations are not silently treated as executed or replaced by an ordinary swing."
+    },
+    {
+      "npc": "NUI_RAVEN",
+      "callback": "RAVEN_DAMAGE_STATE_START_FUNC",
+      "sourceInstructionsSha256": "7c275a47faff46ea4525a6a50fff6ba7994fa19cca066000ec8ec5b2e78a4188",
+      "literalEffects": [],
+      "operationNames": [
+        "GetMaxHP",
+        "GetNowHP",
+        "GetTimerElapsedTime",
+        "SetTimerRestart"
+      ],
+      "sourceNumbers": [
+        5,
+        0.7,
+        0.4
+      ],
+      "status": "SOURCE_EXCLUSIVE_CALLBACK_CONSUMER_REQUIRED",
+      "runtimeConsumerImplemented": false,
+      "boundary": "Known deferred callbacks have a specific original-position/0.9s consumer. Other operations are not silently treated as executed or replaced by an ordinary swing."
+    },
+    {
+      "npc": "NUI_RAVEN",
+      "callback": "RAVEN_STAND_UP_FRONT_FRAME_MOVE",
+      "sourceInstructionsSha256": "1f51733817dddfea47da7577b512362ad9bdda6e5d43a7b02d8f8ae8eef8c07e",
+      "literalEffects": [],
+      "operationNames": [],
+      "sourceNumbers": [
+        1.5
+      ],
+      "status": "SOURCE_EXCLUSIVE_CALLBACK_CONSUMER_REQUIRED",
+      "runtimeConsumerImplemented": false,
+      "boundary": "Known deferred callbacks have a specific original-position/0.9s consumer. Other operations are not silently treated as executed or replaced by an ordinary swing."
+    },
+    {
+      "npc": "NUI_RAVEN",
+      "callback": "RAVEN_STAND_UP_BACK_FRAME_MOVE",
+      "sourceInstructionsSha256": "1f51733817dddfea47da7577b512362ad9bdda6e5d43a7b02d8f8ae8eef8c07e",
+      "literalEffects": [],
+      "operationNames": [],
+      "sourceNumbers": [
+        1.5
+      ],
+      "status": "SOURCE_EXCLUSIVE_CALLBACK_CONSUMER_REQUIRED",
+      "runtimeConsumerImplemented": false,
+      "boundary": "Known deferred callbacks have a specific original-position/0.9s consumer. Other operations are not silently treated as executed or replaced by an ordinary swing."
+    },
+    {
+      "npc": "NUI_RAVEN",
+      "callback": "RAVEN_START_READY_STATE_START",
+      "sourceInstructionsSha256": "01ffe5d746f1a2279736ce824b87ee4a427555d4bbba074d85270c10e287967d",
+      "literalEffects": [],
+      "operationNames": [],
+      "sourceNumbers": [],
+      "status": "SOURCE_EXCLUSIVE_CALLBACK_CONSUMER_REQUIRED",
+      "runtimeConsumerImplemented": false,
+      "boundary": "Known deferred callbacks have a specific original-position/0.9s consumer. Other operations are not silently treated as executed or replaced by an ordinary swing."
+    },
+    {
+      "npc": "NUI_RAVEN",
+      "callback": "RAVEN_START_READY_FRAME_MOVE",
+      "sourceInstructionsSha256": "af77c9a74f1bb4d05222630cd292e56f1d8db6c0c76fa3bfb580d79232a92b38",
+      "literalEffects": [],
+      "operationNames": [
+        "AnimEventTimer_LUA",
+        "GetNPCUnitByType"
+      ],
+      "sourceNumbers": [
+        0.5
+      ],
+      "status": "SOURCE_EXCLUSIVE_CALLBACK_CONSUMER_REQUIRED",
+      "runtimeConsumerImplemented": false,
+      "boundary": "Known deferred callbacks have a specific original-position/0.9s consumer. Other operations are not silently treated as executed or replaced by an ordinary swing."
+    },
+    {
+      "npc": "NUI_RAVEN",
+      "callback": "RAVEN_START_STATE_START",
+      "sourceInstructionsSha256": "3bbed9437dc4d1534f27ceea7ba80d2a80362c04ebfb28085a45512f4aac330e",
+      "literalEffects": [],
+      "operationNames": [],
+      "sourceNumbers": [],
+      "status": "SOURCE_EXCLUSIVE_CALLBACK_CONSUMER_REQUIRED",
+      "runtimeConsumerImplemented": false,
+      "boundary": "Known deferred callbacks have a specific original-position/0.9s consumer. Other operations are not silently treated as executed or replaced by an ordinary swing."
+    },
+    {
+      "npc": "NUI_RAVEN",
+      "callback": "RAVEN_START_CAMERA_MOVE",
+      "sourceInstructionsSha256": "4cab105789f8fa8c08d1cab34ac049e1971c2acecdc9e4ffaa5a904b7d345dec",
+      "literalEffects": [],
+      "operationNames": [
+        "GetBonePos_LUA"
+      ],
+      "sourceNumbers": [],
+      "status": "SOURCE_EXCLUSIVE_CALLBACK_CONSUMER_REQUIRED",
+      "runtimeConsumerImplemented": false,
+      "boundary": "Known deferred callbacks have a specific original-position/0.9s consumer. Other operations are not silently treated as executed or replaced by an ordinary swing."
+    },
+    {
+      "npc": "NUI_RAVEN",
+      "callback": "CF_RAVEN_WIN",
+      "sourceInstructionsSha256": "b38c81bbf348417df1b50e0913dbd8d1af4f15496d370d644a0f6cdf11e8021b",
+      "literalEffects": [],
+      "operationNames": [],
+      "sourceNumbers": [
+        0
+      ],
+      "status": "SOURCE_EXCLUSIVE_CALLBACK_CONSUMER_REQUIRED",
+      "runtimeConsumerImplemented": false,
+      "boundary": "Known deferred callbacks have a specific original-position/0.9s consumer. Other operations are not silently treated as executed or replaced by an ordinary swing."
+    },
+    {
+      "npc": "NUI_RAVEN",
+      "callback": "RAVEN_WALK_STATE_END",
+      "sourceInstructionsSha256": "6e68dfe3c4319ec1d4830edc99a47c5b7aad1d67c2701c5605397a4a69dae80d",
+      "literalEffects": [],
+      "operationNames": [
+        "GameUnitCreateSequence_LUA"
+      ],
+      "sourceNumbers": [],
+      "status": "SOURCE_EXCLUSIVE_CALLBACK_CONSUMER_REQUIRED",
+      "runtimeConsumerImplemented": false,
+      "boundary": "Known deferred callbacks have a specific original-position/0.9s consumer. Other operations are not silently treated as executed or replaced by an ordinary swing."
+    },
+    {
+      "npc": "NUI_RAVEN",
+      "callback": "RAVEN_JUMP_DOWN_STATE_END",
+      "sourceInstructionsSha256": "6e68dfe3c4319ec1d4830edc99a47c5b7aad1d67c2701c5605397a4a69dae80d",
+      "literalEffects": [],
+      "operationNames": [
+        "GameUnitCreateSequence_LUA"
+      ],
+      "sourceNumbers": [],
+      "status": "SOURCE_EXCLUSIVE_CALLBACK_CONSUMER_REQUIRED",
+      "runtimeConsumerImplemented": false,
+      "boundary": "Known deferred callbacks have a specific original-position/0.9s consumer. Other operations are not silently treated as executed or replaced by an ordinary swing."
+    },
+    {
+      "npc": "NUI_RAVEN",
+      "callback": "RAVEN_JUMP_DOWN_DIR_STATE_END",
+      "sourceInstructionsSha256": "6e68dfe3c4319ec1d4830edc99a47c5b7aad1d67c2701c5605397a4a69dae80d",
+      "literalEffects": [],
+      "operationNames": [
+        "GameUnitCreateSequence_LUA"
+      ],
+      "sourceNumbers": [],
+      "status": "SOURCE_EXCLUSIVE_CALLBACK_CONSUMER_REQUIRED",
+      "runtimeConsumerImplemented": false,
+      "boundary": "Known deferred callbacks have a specific original-position/0.9s consumer. Other operations are not silently treated as executed or replaced by an ordinary swing."
+    },
+    {
+      "npc": "NUI_RAVEN",
+      "callback": "RAVEN_JUMP_LANDING_STATE_START",
+      "sourceInstructionsSha256": "6e68dfe3c4319ec1d4830edc99a47c5b7aad1d67c2701c5605397a4a69dae80d",
+      "literalEffects": [],
+      "operationNames": [
+        "GameUnitCreateSequence_LUA"
+      ],
+      "sourceNumbers": [],
+      "status": "SOURCE_EXCLUSIVE_CALLBACK_CONSUMER_REQUIRED",
+      "runtimeConsumerImplemented": false,
+      "boundary": "Known deferred callbacks have a specific original-position/0.9s consumer. Other operations are not silently treated as executed or replaced by an ordinary swing."
+    },
+    {
+      "npc": "NUI_RAVEN",
+      "callback": "RAVEN_DASH_STATE_START",
+      "sourceInstructionsSha256": "9f0d5084b26a7d2327bde910f3403f99237820101e6be935fdda03d0011cbb62",
+      "literalEffects": [],
+      "operationNames": [],
+      "sourceNumbers": [],
+      "status": "SOURCE_EXCLUSIVE_CALLBACK_CONSUMER_REQUIRED",
+      "runtimeConsumerImplemented": false,
+      "boundary": "Known deferred callbacks have a specific original-position/0.9s consumer. Other operations are not silently treated as executed or replaced by an ordinary swing."
+    },
+    {
+      "npc": "NUI_RAVEN",
+      "callback": "RAVEN_DASH_FRAME_MOVE",
+      "sourceInstructionsSha256": "38e8fec06aa014e0c061f3e916f49cf734cf93b6af4760427c920bc995e66fa6",
+      "literalEffects": [],
+      "operationNames": [],
+      "sourceNumbers": [
+        0.2,
+        0.4,
+        0.6,
+        0.8
+      ],
+      "status": "SOURCE_EXCLUSIVE_CALLBACK_CONSUMER_REQUIRED",
+      "runtimeConsumerImplemented": false,
+      "boundary": "Known deferred callbacks have a specific original-position/0.9s consumer. Other operations are not silently treated as executed or replaced by an ordinary swing."
+    },
+    {
+      "npc": "NUI_RAVEN",
+      "callback": "RAVEN_DASH_STATE_END",
+      "sourceInstructionsSha256": "9f0d5084b26a7d2327bde910f3403f99237820101e6be935fdda03d0011cbb62",
+      "literalEffects": [],
+      "operationNames": [],
+      "sourceNumbers": [],
+      "status": "SOURCE_EXCLUSIVE_CALLBACK_CONSUMER_REQUIRED",
+      "runtimeConsumerImplemented": false,
+      "boundary": "Known deferred callbacks have a specific original-position/0.9s consumer. Other operations are not silently treated as executed or replaced by an ordinary swing."
+    },
+    {
+      "npc": "NUI_RAVEN",
+      "callback": "RAVEN_DASH_END_STATE_START",
+      "sourceInstructionsSha256": "9f0d5084b26a7d2327bde910f3403f99237820101e6be935fdda03d0011cbb62",
+      "literalEffects": [],
+      "operationNames": [],
+      "sourceNumbers": [],
+      "status": "SOURCE_EXCLUSIVE_CALLBACK_CONSUMER_REQUIRED",
+      "runtimeConsumerImplemented": false,
+      "boundary": "Known deferred callbacks have a specific original-position/0.9s consumer. Other operations are not silently treated as executed or replaced by an ordinary swing."
+    },
+    {
+      "npc": "NUI_RAVEN",
+      "callback": "RAVEN_DAMAGE_DOWN_FRONT_FRAME_MOVE",
+      "sourceInstructionsSha256": "3bc8be0e2dac06c5cb8be6a7bca1737fd35c3e22a5a1dd5df22551c1ae294104",
+      "literalEffects": [],
+      "operationNames": [
+        "AnimEventTimer_LUA",
+        "GameUnitCreateSequence_LUA"
+      ],
+      "sourceNumbers": [
+        0.34,
+        0.2
+      ],
+      "status": "SOURCE_EXCLUSIVE_CALLBACK_CONSUMER_REQUIRED",
+      "runtimeConsumerImplemented": false,
+      "boundary": "Known deferred callbacks have a specific original-position/0.9s consumer. Other operations are not silently treated as executed or replaced by an ordinary swing."
+    },
+    {
+      "npc": "NUI_RAVEN",
+      "callback": "RAVEN_DAMAGE_DOWN_BACK_FRAME_MOVE",
+      "sourceInstructionsSha256": "3bc8be0e2dac06c5cb8be6a7bca1737fd35c3e22a5a1dd5df22551c1ae294104",
+      "literalEffects": [],
+      "operationNames": [
+        "AnimEventTimer_LUA",
+        "GameUnitCreateSequence_LUA"
+      ],
+      "sourceNumbers": [
+        0.24,
+        0.2
+      ],
+      "status": "SOURCE_EXCLUSIVE_CALLBACK_CONSUMER_REQUIRED",
+      "runtimeConsumerImplemented": false,
+      "boundary": "Known deferred callbacks have a specific original-position/0.9s consumer. Other operations are not silently treated as executed or replaced by an ordinary swing."
+    },
+    {
+      "npc": "NUI_RAVEN",
+      "callback": "RAVEN_DAMAGE_AIR_DOWN_LANDING_FRAME_MOVE",
+      "sourceInstructionsSha256": "3a8b02ab596757f06aa8b9fb0676e4d7e9f3f7349e5c87dee0d6e420360c5d52",
+      "literalEffects": [],
+      "operationNames": [
+        "AnimEventTimer_LUA",
+        "GameUnitCreateSequence_LUA"
+      ],
+      "sourceNumbers": [
+        0.01,
+        5,
+        0.2
+      ],
+      "status": "SOURCE_EXCLUSIVE_CALLBACK_CONSUMER_REQUIRED",
+      "runtimeConsumerImplemented": false,
+      "boundary": "Known deferred callbacks have a specific original-position/0.9s consumer. Other operations are not silently treated as executed or replaced by an ordinary swing."
+    },
+    {
+      "npc": "NUI_RAVEN",
+      "callback": "RAVEN_DYING_LAND_STATE_START",
+      "sourceInstructionsSha256": "5c5aebf6da654aec01d2e75d5dc85a61c18b6b0344ab9aed5496a0fba584763a",
+      "literalEffects": [],
+      "operationNames": [
+        "GameUnitCreateSequence_LUA"
+      ],
+      "sourceNumbers": [
+        100
+      ],
+      "status": "SOURCE_EXCLUSIVE_CALLBACK_CONSUMER_REQUIRED",
+      "runtimeConsumerImplemented": false,
+      "boundary": "Known deferred callbacks have a specific original-position/0.9s consumer. Other operations are not silently treated as executed or replaced by an ordinary swing."
+    },
+    {
+      "npc": "NUI_RAVEN",
+      "callback": "RAVEN_STEP_SMOKE",
+      "sourceInstructionsSha256": "b155ee8f77f16a740e204b039a0ae9995514e0cf3b1d6e2254bd6ece38ba300c",
+      "literalEffects": [],
+      "operationNames": [
+        "AnimEventTimer_LUA",
+        "GameUnitCreateSequence_LUA"
+      ],
+      "sourceNumbers": [],
+      "status": "SOURCE_EXCLUSIVE_CALLBACK_CONSUMER_REQUIRED",
+      "runtimeConsumerImplemented": false,
+      "boundary": "Known deferred callbacks have a specific original-position/0.9s consumer. Other operations are not silently treated as executed or replaced by an ordinary swing."
+    },
+    {
+      "npc": "NUI_RAVEN",
+      "callback": "MovePos",
+      "sourceInstructionsSha256": "f8ffdf32762a2cfd9ca8d5591a418025b4ec8b9bd406f0ab03cd259e81d82e4c",
+      "literalEffects": [],
+      "operationNames": [],
+      "sourceNumbers": [],
+      "status": "SOURCE_EXCLUSIVE_CALLBACK_CONSUMER_REQUIRED",
+      "runtimeConsumerImplemented": false,
+      "boundary": "Known deferred callbacks have a specific original-position/0.9s consumer. Other operations are not silently treated as executed or replaced by an ordinary swing."
+    },
+    {
+      "npc": "NUI_SMALLGATE_BESMA_AIR_SHIP",
+      "callback": "CF_SMALL_GATE_RED_WAIT",
+      "sourceInstructionsSha256": "67a5e4ceada40e2c7b9623f6ca3452f7dda185c98c6c78146290e42559e39a36",
+      "literalEffects": [],
+      "operationNames": [],
+      "sourceNumbers": [
+        0
+      ],
+      "status": "SOURCE_EXCLUSIVE_CALLBACK_CONSUMER_REQUIRED",
+      "runtimeConsumerImplemented": false,
+      "boundary": "Known deferred callbacks have a specific original-position/0.9s consumer. Other operations are not silently treated as executed or replaced by an ordinary swing."
+    },
+    {
+      "npc": "NUI_SMALLGATE_BESMA_AIR_SHIP",
+      "callback": "SMALL_GATE_RED_WAIT_START_STATE",
+      "sourceInstructionsSha256": "13db3909ba1d6000e51ed5888b6779772e523ace385ad48d23ba26881f5f0ab6",
+      "literalEffects": [],
+      "operationNames": [],
+      "sourceNumbers": [],
+      "status": "SOURCE_EXCLUSIVE_CALLBACK_CONSUMER_REQUIRED",
+      "runtimeConsumerImplemented": false,
+      "boundary": "Known deferred callbacks have a specific original-position/0.9s consumer. Other operations are not silently treated as executed or replaced by an ordinary swing."
+    },
+    {
+      "npc": "NUI_SMALLGATE_POST_BESMA_AIR_SHIP",
+      "callback": "CF_SMALL_GATE_POST_WAIT",
+      "sourceInstructionsSha256": "67a5e4ceada40e2c7b9623f6ca3452f7dda185c98c6c78146290e42559e39a36",
+      "literalEffects": [],
+      "operationNames": [],
+      "sourceNumbers": [
+        0
+      ],
+      "status": "SOURCE_EXCLUSIVE_CALLBACK_CONSUMER_REQUIRED",
+      "runtimeConsumerImplemented": false,
+      "boundary": "Known deferred callbacks have a specific original-position/0.9s consumer. Other operations are not silently treated as executed or replaced by an ordinary swing."
+    },
+    {
+      "npc": "NUI_SMALLGATE_POST_BESMA_AIR_SHIP",
+      "callback": "CF_SMALL_GATE_POST_BROKEN",
+      "sourceInstructionsSha256": "0b026376dc8276b63b9d523e1ea1a014a5cb89a017c0c122df833dab2e794b4f",
+      "literalEffects": [],
+      "operationNames": [
+        "GetNowHP"
+      ],
+      "sourceNumbers": [],
+      "status": "SOURCE_EXCLUSIVE_CALLBACK_CONSUMER_REQUIRED",
+      "runtimeConsumerImplemented": false,
+      "boundary": "Known deferred callbacks have a specific original-position/0.9s consumer. Other operations are not silently treated as executed or replaced by an ordinary swing."
+    },
+    {
+      "npc": "NUI_SMALLGATE_POST_BESMA_AIR_SHIP",
+      "callback": "SMALL_GATE_POST_BROKEN_START_STATE",
+      "sourceInstructionsSha256": "de0fd5cb3ad80b011dd6164eebceff6c360fa6c7ca80388922f9a48761bc0139",
+      "literalEffects": [],
+      "operationNames": [
+        "GameUnitCreateSequence_LUA",
+        "GetBonePos_LUA",
+        "SetMinorParticle_LUA"
+      ],
+      "sourceNumbers": [
+        90
+      ],
+      "status": "SOURCE_EXCLUSIVE_CALLBACK_CONSUMER_REQUIRED",
+      "runtimeConsumerImplemented": false,
+      "boundary": "Known deferred callbacks have a specific original-position/0.9s consumer. Other operations are not silently treated as executed or replaced by an ordinary swing."
+    }
+  ],
+  "cannonDeferredAdapter": {
+    "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\cannon-deferred-adapter.json",
+    "sha256": "745c5d66210ba35eb0cff5b68ce130e27f43a33204ecad4b11bfcbceec9a3b36"
+  },
+  "alteraRepairmen": [
+    {
+      "npc": "NUI_AIRSHIP_SOLDIER_REPAIRMAN",
+      "initialState": "AIRSHIP_SOLDIER_REPAIRMAN_START",
+      "decisionStates": [
+        "AIRSHIP_SOLDIER_REPAIRMAN_WAIT",
+        "AIRSHIP_SOLDIER_REPAIRMAN_WALK"
+      ],
+      "healState": "AIRSHIP_SOLDIER_REPAIRMAN_HEAL",
+      "restState": "AIRSHIP_SOLDIER_REPAIRMAN_WAIT",
+      "sourceStartCondition": "CF_AIRSHIP_SOLDIER_REPAIRMAN_HEAL",
+      "sourceRepairCondition": "CF_AIRSHIP_SOLDIER_REPAIRMAN_REPAIR",
+      "sourceTimerMethod": "AnimTimer_LUA",
+      "sourceRange": 350,
+      "range": 98.00000000000001,
+      "enterMaximumHpFraction": 0.5,
+      "healMaximumHpFractionPerCall": 0.2,
+      "sourceAnimationThreshold": 0.9,
+      "sourceAnimationSpeed": 1,
+      "animationThreshold": 0.9,
+      "conditionEvaluationInterval": 0.8,
+      "sourceDecisionIntervalBoundary": "WAIT/WALK declare EVENT_INTERVAL_TIME0=.8. Attack CT explicitly uses EVENT_INTERVAL_ID0. CF_HEAL row does not declare an interval ID; current host conservatively runs it in the same .8 decision round before ordinary choices, rather than adding a per-Step extra evaluation. Native default scheduling is not measured.",
+      "priorityTypes": [
+        "NUI_CANNON_BIG",
+        "NUI_CANNON_HEAVY_MACHINE_GUN"
+      ],
+      "sourceTeamEqualityRequired": true,
+      "sourceExcludeOwner": true,
+      "queryMode": "Nearest UID per exact type first, then original roster UID match, live HP, other owner and same team. Do not instead choose nearest eligible wounded target from every cannon.",
+      "repairEligibility": "HP >0 and HP <MaxHP; start condition additionally HP <=0.5MaxHP. Original source computes currentHP +0.2MaxHP.",
+      "completion": "Return TRUE and leave HEAL only when computed healedHP >MaxHP, then clamp. If healedHP ==MaxHP the source FALSE branch is retained; no >= correction is silently introduced.",
+      "sourceVisualSequences": [
+        "Heal_Effect01",
+        "LobbyLevelUp01"
+      ],
+      "sourceSound": "Airship_RepairMan_Repair.ogg",
+      "sourceSoundOrder": "On true AnimTimer_LUA, PlaySound is called before target lookup, even if there is no eligible target.",
+      "sourceFacing": "HEAL_STATE_START re-evaluates the same selection, reads saved original roster index0 and turns using GetDirPos_LUA(target.GetPos).",
+      "runtimeConsumerImplemented": false,
+      "clockBoundary": "The original calls AnimTimer_LUA(.9), not AnimEventTimer_LUA. Native level/crossing ownership has not been measured. Do not insert a new .9s world cooldown or silently reuse the other timer method.",
+      "queryProjectionBoundary": "Demo enemy collection is the source enemy team; native query list lifetime, 3D nearest-distance semantics and curve projection still need explicit host mapping. No player or generic ally is selected.",
+      "sound": "npc-airship_repairman_repair",
+      "sourceSoundName": "Airship_RepairMan_Repair.ogg"
+    }
+  ],
+  "sourceRepairmanContract": {
+    "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v18\\battle-air-ship\\repairman-support.json",
+    "sha256": "944c1f423f0900b795e92c3254027a3e9a516bd8da53e8da275768da6350f382"
+  },
+  "alteraAirshipIntros": [
+    {
+      "roomId": "Dungeon_Altera_Battle_Air_Ship_Normal-3",
+      "ravenNpc": "NUI_RAVEN",
+      "directorNpc": "NUI_EVENT_NPC_BATTLE_AIR_SHIP",
+      "directorPresent": true,
+      "ravenReadyState": "RAVEN_START_READY",
+      "ravenStartState": "RAVEN_START",
+      "ravenWaitState": "RAVEN_WAIT",
+      "directorDuration": 14.5,
+      "directorDyingDuration": 0.2,
+      "ravenStartDuration": 3.8,
+      "directorSourceAnimSpeed": 1,
+      "sourceDirectorDeclaration": {
+        "NPC_ID": {
+          "$symbol": "NPC_UNIT_ID.NUI_EVENT_NPC_BATTLE_AIR_SHIP",
+          "$unsupported": "native/global value not resolved"
+        },
+        "START_POS": {
+          "1": 19
+        },
+        "ACTIVE": {
+          "$symbol": "FALSE",
+          "$unsupported": "native/global value not resolved"
+        },
+        "GAGE_BAR": {
+          "$symbol": "FALSE",
+          "$unsupported": "native/global value not resolved"
+        },
+        "NO_DROP": {
+          "$symbol": "TRUE",
+          "$unsupported": "native/global value not resolved"
+        }
+      },
+      "sourceRavenDeclaration": {
+        "MONSTER_GRADE": 1,
+        "BOSS_GAUGE_HP_LINES": 3,
+        "NPC_ID": {
+          "$symbol": "NPC_UNIT_ID.NUI_RAVEN",
+          "$unsupported": "native/global value not resolved"
+        },
+        "START_POS": {
+          "1": 19
+        },
+        "HAVE_BOSS_GAGE": {
+          "$symbol": "TRUE",
+          "$unsupported": "native/global value not resolved"
+        },
+        "STOP_AT_START_STATE": {
+          "$symbol": "TRUE",
+          "$unsupported": "native/global value not resolved"
+        },
+        "SHOW_BOSS_NAME": {
+          "$symbol": "TRUE",
+          "$unsupported": "native/global value not resolved"
+        }
+      },
+      "captionEvents": [
+        {
+          "time": 3,
+          "sourceString": "STR_ID_31533",
+          "duration": 4.5
+        },
+        {
+          "time": 8.75,
+          "sourceString": "STR_ID_31534",
+          "duration": 3.5
+        }
+      ],
+      "sourceForcePositionStart": [
+        0,
+        0,
+        0
+      ],
+      "sourceForcePositionDying": [
+        0,
+        -5000,
+        0
+      ],
+      "sourceSounds": {
+        "SOUND_PLAY0": {
+          "1": 0.1,
+          "2": "AlteraCutScene_Whoosh.ogg",
+          "3": 100,
+          "5": 99999,
+          "4": {
+            "$symbol": "FALSE",
+            "$unsupported": "native/global value not resolved"
+          },
+          "6": {
+            "$symbol": "FALSE",
+            "$unsupported": "native/global value not resolved"
+          }
+        },
+        "SOUND_PLAY1": {
+          "1": 5.7,
+          "2": "AlteraCutScene_ArmourRattle.ogg",
+          "3": 100,
+          "5": 99999,
+          "4": {
+            "$symbol": "FALSE",
+            "$unsupported": "native/global value not resolved"
+          },
+          "6": {
+            "$symbol": "FALSE",
+            "$unsupported": "native/global value not resolved"
+          }
+        },
+        "SOUND_PLAY2": {
+          "1": 7.9,
+          "2": "Raven_PunchAttack1.ogg",
+          "3": 100,
+          "5": 99999,
+          "4": {
+            "$symbol": "FALSE",
+            "$unsupported": "native/global value not resolved"
+          },
+          "6": {
+            "$symbol": "FALSE",
+            "$unsupported": "native/global value not resolved"
+          }
+        },
+        "SOUND_PLAY3": {
+          "1": 8.24,
+          "2": "AlteraCutScene_Grab.ogg",
+          "3": 100,
+          "5": 99999,
+          "4": {
+            "$symbol": "FALSE",
+            "$unsupported": "native/global value not resolved"
+          },
+          "6": {
+            "$symbol": "FALSE",
+            "$unsupported": "native/global value not resolved"
+          }
+        },
+        "SOUND_PLAY4": {
+          "1": 11,
+          "2": "AlteraCutScene_BigJump.ogg",
+          "3": 100,
+          "5": 99999,
+          "4": {
+            "$symbol": "FALSE",
+            "$unsupported": "native/global value not resolved"
+          },
+          "6": {
+            "$symbol": "FALSE",
+            "$unsupported": "native/global value not resolved"
+          }
+        },
+        "SOUND_PLAY5": {
+          "1": 12.4,
+          "2": "AlteraCutScene_JumpLand.ogg",
+          "3": 100,
+          "5": 99999,
+          "4": {
+            "$symbol": "FALSE",
+            "$unsupported": "native/global value not resolved"
+          },
+          "6": {
+            "$symbol": "FALSE",
+            "$unsupported": "native/global value not resolved"
+          }
+        }
+      },
+      "sourceRelease": "Original director START SCT_MOTION_END enters DYING. DYING_STATE_START obtains NUI_RAVEN by TYPE and StateChange_LUA(RAVEN_START); no KEY_CODE required.",
+      "sourceMissingDirectorFallback": {
+        "animationThreshold": 0.5,
+        "method": "RAVEN_START_READY_FRAME_MOVE GetNPCUnitByType == nil",
+        "usedForThisOriginalRoom": false
+      },
+      "runtimeConsumerImplemented": false,
+      "boundary": "The source director remains a separate visual/script actor. Native SetPositionForce vectors are retained as presentation events, never substituted for a new enemy spawn or forced onto Raven. Source movie camera/animated director artwork and localized captions require their own presentation binding.",
+      "sourceSoundEvents": [
+        {
+          "time": 0.1,
+          "sourceName": "AlteraCutScene_Whoosh.ogg",
+          "sourceField": "SOUND_PLAY0",
+          "sourceVolume": 100,
+          "sound": "npc-alteracutscene_whoosh"
+        },
+        {
+          "time": 5.7,
+          "sourceName": "AlteraCutScene_ArmourRattle.ogg",
+          "sourceField": "SOUND_PLAY1",
+          "sourceVolume": 100,
+          "sound": "npc-alteracutscene_armourrattle"
+        },
+        {
+          "time": 7.9,
+          "sourceName": "Raven_PunchAttack1.ogg",
+          "sourceField": "SOUND_PLAY2",
+          "sourceVolume": 100,
+          "sound": "npc-raven_punchattack1"
+        },
+        {
+          "time": 8.24,
+          "sourceName": "AlteraCutScene_Grab.ogg",
+          "sourceField": "SOUND_PLAY3",
+          "sourceVolume": 100,
+          "sound": "npc-alteracutscene_grab"
+        },
+        {
+          "time": 11,
+          "sourceName": "AlteraCutScene_BigJump.ogg",
+          "sourceField": "SOUND_PLAY4",
+          "sourceVolume": 100,
+          "sound": "npc-alteracutscene_bigjump"
+        },
+        {
+          "time": 12.4,
+          "sourceName": "AlteraCutScene_JumpLand.ogg",
+          "sourceField": "SOUND_PLAY5",
+          "sourceVolume": 100,
+          "sound": "npc-alteracutscene_jumpland"
+        }
+      ]
+    }
+  ],
+  "sourceIntroContract": {
+    "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v18\\battle-air-ship\\intro-support.json",
+    "sha256": "e0e64108c90b028c7f66ddc4d48e42e9d8db245b40a08ef7b0981f1b479034aa"
+  },
+  "retaliations": [
+    {
+      "npc": "NUI_RAVEN",
+      "sourceState": "RAVEN_DAMAGE_SMALL_FRONT",
+      "sourceCallback": "RAVEN_DAMAGE_STATE_START_FUNC",
+      "cState": "RAVEN_SP_CANNON_BLADE_READY",
+      "specialState": "RAVEN_SP_SPECIAL_ATTACK_READY",
+      "timerIndex": 1,
+      "timerInitial": 0,
+      "timerEnabled": true,
+      "stateChangeArgument": true,
+      "minimumTimerExclusive": 1,
+      "maximumSourceDistance": 500,
+      "cHpMaximum": 0.7,
+      "specialHpMaximum": 0.4,
+      "cRollExclusive": 10,
+      "specialRollExclusive": 15,
+      "sourceDamageFromFrontOnly": true
+    }
+  ],
+  "draftRequiredCapabilities": [
+    "source-front-only-damage-entry"
+  ],
+  "alteraRavenMaximum": {
+    "npc": "NUI_RAVEN",
+    "readyState": "RAVEN_SP_MAXIMUM_CANNON_READY",
+    "attackState": "RAVEN_SP_MAXIMUM_CANNON",
+    "sourceCallback": "RAVEN_SP_MAXIMUM_CANNON_FRAME_MOVE",
+    "sourceBone": "Dummy2_Lhand",
+    "runtimeBone": "Dummy2_LHand",
+    "sound": "npc-raven_sp_maximum_cannon",
+    "cooldown": 8,
+    "sourceFirstAt": 0.01,
+    "sourceSecondAt": 1.3,
+    "sourceMoveTrue": 75,
+    "sourceMoveFalse": -75,
+    "sourceSecondOffsetY": 15,
+    "engineeringCombat": true
+  },
+  "maximumAttackComplete": false,
+  "engineeringCombatLoopCandidate": true,
+  "alteraRavenMissileRain": {
+    "npc": "NUI_RAVEN",
+    "state": "RAVEN_SP_SPECIAL_ATTACK",
+    "sourceCallback": "RAVEN_SP_SPECIAL_ATTACK_FRAME_MOVE",
+    "sound": "npc-raven_sp_specialattack",
+    "firstAt": 0.3,
+    "secondAt": 1.5,
+    "spacing": 800,
+    "firstCenter": 200,
+    "secondCenter": -200,
+    "skyHeight": 1600,
+    "loopLast": 3,
+    "cooldown": 20
+  }
+}

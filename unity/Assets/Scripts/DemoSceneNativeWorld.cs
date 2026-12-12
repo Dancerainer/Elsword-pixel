@@ -71,7 +71,18 @@ namespace ElswordPixel {
   MeshRenderer CreateNativeRoomRenderer(NativeScene scene,NativeWorldPart part,int index,Mesh mesh,Shader shader,Texture2D texture,Transform parent){
    var go=new GameObject(part.name);go.layer=28;go.transform.SetParent(parent,false);
    go.AddComponent<MeshFilter>().sharedMesh=mesh;
-   var mat=new Material(part.blend==0?shader:HamelBackdropShader(part.blend));
+   int blend=part.blend;
+   // These decorative cards were exported with the solid scenery pass.
+   // Keep the light and leaves in the color pass and out of actor depth.
+   if(blend==0 && part.texture=="Pixel/peita/textures/besma_air_in_redlight" &&
+      part.name.EndsWith("_fire_light.Y",StringComparison.OrdinalIgnoreCase))blend=2;
+   if(blend==0 && scene.id=="tree-2" && part.name.StartsWith("Ruben_El_Tree_Stage2_Grass",StringComparison.Ordinal))blend=1;
+   if(blend==0&&part.texture=="Pixel/velder/textures/velder_market_fire_uv")blend=2;
+   if(blend==0&&part.name=="VELDER_GATE_FLAG_FIRE.X"&&part.texture=="Pixel/velder/textures/velder_gate_stage2_flag_a")blend=1;
+   // Both sky cards use the same translucent haze. A cutout turns it into a solid wall.
+   if(blend==0 && (part.name=="Altera_Plain_Recycle_Stage2-1B_Cloud01.Y" ||
+                   part.name=="Altera_Plain_Recycle_Boss_Alpha_01.Y"))blend=1;
+   var mat=new Material(blend==0?shader:HamelBackdropShader(blend));
    var renderer=go.AddComponent<MeshRenderer>();renderer.sharedMaterial=mat;
    mat.SetColor("_Color",NativeColor(part.color));mat.SetColor("_FogColor",NativeColor(part.fogColor));
    mat.SetFloat("_FogNear",part.fogNear);mat.SetFloat("_FogFar",part.fogFar);
@@ -83,6 +94,33 @@ namespace ElswordPixel {
    if(texture){texture.filterMode=FilterMode.Point;texture.wrapMode=TextureWrapMode.Repeat;mat.mainTexture=texture;}
    SceneBackgroundStyleV25.Configure(mat,part.name,part.texture,texture);
    SceneBackdropPolicyV25.Configure(mat,scene.id,index,part.name,part.texture);
+   ApplyLakeNightWorldColor(mat,scene.id,part);
+  }
+  static void ApplyLakeNightWorldColor(Material material,string world,NativeWorldPart part){
+   Color origin,light;
+   // SetOriginColor_LUA / SetLightColor_LUA in the three 2016 Lake Night worlds.
+   // The scenery export stores object-local ColorFactor. Shared daytime albedos
+   // still require the world's color when they are bound to an unlit material.
+   switch(world){
+    case "WI_NEW_BESMA_LAKE_NIGHT_STAGE1":
+     origin=new Color(.258824f,.301961f,.72549f);light=new Color(.694118f,.72549f,1);break;
+    case "WI_NEW_BESMA_LAKE_NIGHT_STAGE2A":
+    case "WI_BESMA_LAKE_NIGHT_STAGE4":
+     origin=new Color(.259f,.3058f,.7294f);light=new Color(.698f,.7294f,1);break;
+    default:return;
+   }
+   if(part.name.EndsWith("_Sky_Night.Y",StringComparison.OrdinalIgnoreCase)){
+    // The dome has its own painted night gradient.
+    material.SetFloat("_FlatFarEnabled",0);return;
+   }
+   bool reflection=part.name.IndexOf("Water",StringComparison.OrdinalIgnoreCase)>=0 ||
+    part.name.Equals("Besma_Besma_Lake_Fog.Y",StringComparison.OrdinalIgnoreCase);
+   // The authored Road meshes carry the playable decks and their wooden edges.
+   // A horizontal tread receives 1/sqrt(6) of the moonlight from (1,1,-2).
+   // Keep the cliff and painted distance layers at the world's ambient color.
+   bool road=part.name.IndexOf("_Road",StringComparison.OrdinalIgnoreCase)>=0;
+   Color tint=reflection?light:road?Color.Lerp(origin,light,.4082483f):origin;
+   material.SetColor("_Color",NativeColor(part.color)*tint);
   }
   void BuildNativeWorld(NativeScene scene,byte[] bytes,Func<string,Texture2D> textureLoader,string id,MobileRoomWarmup warm=null){
    nativeScene=scene;var shader=Resources.Load<Shader>("Pixel/Shaders/NativeWorld");if(!shader)throw new InvalidOperationException("Missing NativeWorld shader");
@@ -107,7 +145,7 @@ namespace ElswordPixel {
      sceneRenderer=CreateNativeRoomRenderer(scene,p,nativePartIndex,mesh,shader,texture,nativeRoot);
     }
     var go=sceneRenderer.gameObject;var mat=sceneRenderer.sharedMaterial;nativeObjects.Add(mat);
-    RegisterNativeSceneOccluderR1461(sceneRenderer,v,warm?.walkingFaces?[nativePartIndex]);nativePartIndex++;
+    RegisterNativeSceneOccluderR1461(sceneRenderer,NativeRevealGroup(p),v,warm?.walkingFaces?[nativePartIndex]);nativePartIndex++;
     // This closed tunnel shell surrounds the playable lane. Its exterior
     // face hides the actors and the interior walls at the boss-room bend.
     if(scene.id=="WI_ELDER_BELOW_PASSAGE_STAGE4" && p.name=="Elder_Below_Passage_stage4_group2.Y" &&
@@ -273,6 +311,7 @@ if(factoryRavenCameraV21!=null && factoryRavenCameraV21.WholeSpriteScopeV22){
     projectionActorDepth[status.transform]=depth;
     var armorIcon=armorBreakIcons[i];
     if(armorIcon&&armorIcon.gameObject.activeSelf)projectionActorDepth[armorIcon.transform]=depth;
+    RegisterEnemyStatusDepth(i,depth);
     if(!skipEmptyIndicators)continue;
     if(!bar.enabled&&bar.transform.childCount==0)hiddenActorIndicators.Add(bar.transform);
     if(!warning.enabled&&warning.transform.childCount==0)hiddenActorIndicators.Add(warning.transform);
@@ -280,7 +319,10 @@ if(factoryRavenCameraV21!=null && factoryRavenCameraV21.WholeSpriteScopeV22){
    }
    worldRoot.GetComponentsInChildren(false,projectionCandidates);
    foreach(var renderer in projectionCandidates){
+    // The face is a child of the body. A second projection separates it on bends.
+    if(renderer==heroExpression)continue;
     var t=renderer.transform;
+    if(pressHeads.Count!=0&&t.parent&&pressHeads.TryGetValue(t.parent,out var head)&&renderer==head)continue;
     if(hiddenActorIndicators.Contains(t))continue;
     if(MonsterPixelOwnsRendererV53(renderer)||PlainPartOwnsRendererV35(renderer)||MachineOwnsRendererV35(renderer)||CannonOwnsRendererV35(renderer)||FactoryRavenOwnsRendererV35(renderer)||HealerBladerOwnsRendererV35(renderer)||MouseOwnsRendererV35(renderer)||AncientOwnsRendererV35(renderer)||BendersOwnsRendererV36(renderer)||ReusablePaintOwnsV37(renderer)||BatOwnsRendererV34(renderer)||TreeKnightA1OwnsRendererV30(renderer)||ChickenA1OwnsRendererV31(renderer)||FairyAuthoredOwnsRendererV33(renderer)||SheriffAuthoredOwnsRendererV32(renderer)||GuardOwnsRendererV35(renderer)||CoreEliteOwnsRendererV36(renderer))continue;
     if(renderer is LineRenderer||renderer==swordRibbonRenderer||renderer==sceneDim||renderer.transform.IsChildOf(stagesRoot)||renderer.gameObject==nativeScreen)continue;
@@ -290,6 +332,7 @@ if(factoryRavenCameraV21!=null && factoryRavenCameraV21.WholeSpriteScopeV22){
     if(!npcEffectDepths.TryGetValue(p.transform,out var depth))projectionActorDepth.TryGetValue(p.transform,out depth);
     var projected=ProjectNativePointWithEye(p.world,depth,out float eye);
     BindProjectedSceneOcclusion(p.renderer,p.world,depth,eye);
+    if(p.renderer==heroView&&heroExpression&&heroExpression.enabled)BindProjectedSceneOcclusion(heroExpression,p.world,depth,eye);
     p.transform.position=projected;
    }
    FinishEnemyInitialProjectionV25();PrepareMonsterPixelOwnersV53();UpdateSheriffAuthoredViewsV32();TryUpdateAncientSkinV37();UpdateGuardViewsV35();UpdateCoreElitePartsV36();UpdateBendersViewsV36();UpdateReusablePaintV37();UpdateBatViewsV34();UpdateMouseViewsV35();UpdatePlainPartViewsV35();UpdateHealerBladerViewsV35();UpdateFactoryRavenViewsV35();UpdateCannonViewsV35();UpdateMachineViewsV35();if(!OwnedSourceFramingR1111){UpdateTreeKnightA1ViewsV30();UpdateChickenA1ViewsV31();UpdateFairyAuthoredViewsV33();}UpdateMonsterPixelViewsV53();

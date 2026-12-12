@@ -30,7 +30,7 @@ namespace ElswordPixel {
                 "source identity");
             var sounds = target.npcSoundRules;
             Require(sounds != null && sounds.assets.Length == 21 && sounds.stateTracks.Length == 16 &&
-                target.npcSounds.Length == 73 && delta.assetsToAppend.Length == 4 &&
+                target.npcSounds.Length == 129 && delta.assetsToAppend.Length == 4 &&
                 delta.stateTracksToAppend.Length == 3 && delta.resourceBindingsToAppend.Length == 4,
                 "exact forest base and Fairy delta sizes");
             var assets = new List<NpcSoundAsset>(sounds.assets);

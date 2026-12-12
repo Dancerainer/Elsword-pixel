@@ -67,18 +67,24 @@ namespace ElswordPixel {
         }
         IEnumerator WarmHeroOpeners(){
             if(!StreamMobileArt||game==null||catalog?.hero==null)yield break;
+            var selected=MenuGame;
+            if(selected.IsBladeMaster){EnsureBladeMasterArt();EnsureBladeMasterCommandEffects();}
+            string heroId=selected.IsBladeMaster?"blade-master":catalog.hero.id;
             var pages=new List<HeroArtPage>();var seen=new HashSet<string>(StringComparer.Ordinal);
-            foreach(var clip in heroCommandOpeners)AddHeroArtPages(pages,seen,catalog.hero.id,clip,true);
+            if(selected.IsBladeMaster){
+                foreach(var clip in new[]{"idle","walk","run","jump","jump-rise","fall","land","bm-z1","bm-z2","bm-z3","bm-x1","bm-dash-z1","bm-air-z","bm-air-x"})
+                    AddHeroArtPages(pages,seen,heroId,clip,true);
+            }else foreach(var clip in heroCommandOpeners)AddHeroArtPages(pages,seen,heroId,clip,true);
             for(int i=0;i<GameModel.SkillSlotCount;i++){
-                var skill=game.GetEquippedSkill(i);
+                var skill=selected.GetEquippedSkill(i);
                 if(skill==null)continue;
-                AddHeroArtPages(pages,seen,catalog.hero.id,skill.clip,true);
+                AddHeroArtPages(pages,seen,heroId,skill.clip,true);
                 AddSkillArtPages(pages,seen,skill.id,true);
             }
             yield return WarmHeroPages(pages,heroWarmGeneration,true);
         }
         void KeepEntryLocomotionResident(){
-            if(!mobileProductEntryRunning||!libraries.TryGetValue(catalog.hero.id,out var hero))return;
+            if(!mobileProductEntryRunning||!libraries.TryGetValue(ActiveHeroArt.id,out var hero))return;
             // A new room can retire an older preview's idle/run pages before
             // the first controllable frame even when the other openers fit.
             hero.frames.KeepResident("idle",mobileArtRoom);
@@ -91,7 +97,7 @@ namespace ElswordPixel {
             heroWarmSkill=skill;
             if(string.IsNullOrEmpty(skill))return;
             var pages=new List<HeroArtPage>();var seen=new HashSet<string>(StringComparer.Ordinal);
-            AddHeroArtPages(pages,seen,catalog.hero.id,game.player.clip,false);
+            AddHeroArtPages(pages,seen,ActiveHeroArt.id,game.player.clip,false);
             AddSkillArtPages(pages,seen,skill,false);
             if(pages.Count>0)StartCoroutine(WarmHeroPages(pages,heroWarmGeneration,false));
         }

@@ -157,7 +157,7 @@ namespace ElswordPixel {
    string displayState;float displayTime;bool physical;PlainProductNeedR1320(plainReactionPoseMapR1473!=null,"Original Plain physical display binding absent");
    if(!game.TryPlainWatchLethalPoseV36(e,out displayState,out displayTime) && !TryOriginalWholeReactionV45(e,out displayState,out displayTime) && !plainReactionPoseMapR1473.TrySelect(e,out displayState,out displayTime,out physical) && !plainVisibleHurtPoseV44.TryHold(e,out displayState,out displayTime)){renderer.enabled=false;renderer.sprite=null;PlainWatchWholeMissingStateHoldsR1330++;return true;}
    var selected=plainWatchLookupR1330.Select(displayState,displayTime);var key=selected.Whole;plainVisibleHurtPoseV44.Remember(e,displayState,displayTime);
-   RecordMonsterPixelSourceV53(e,renderer,"Plain/Watch",displayState,selected.State.Motion,(float)selected.SourceMotionClock,1);
+   RecordMonsterPixelSourceV53(e,renderer,"Plain/Watch",displayState,selected.State.Motion,(float)selected.SourceMotionClock);
    renderer.enabled=true;renderer.sprite=plainWatchSpritesR1330[key.Key];renderer.flipX=renderer.flipY=false;renderer.transform.localScale=Vector3.one;renderer.transform.localRotation=Quaternion.identity;
    // Same signed full-PNG anchor formula as the original Core renderer. The
    // selected anchor already contains its display offset; do not add it again.
@@ -251,6 +251,11 @@ namespace ElswordPixel {
    string displayState=e.npcState;float displayTime=e.npcTime;bool physical;bool originalPose=!string.IsNullOrEmpty(displayState),visibilityAdapter=false,previousPose;
    if(!originalPose)originalPose=game.TryPlainGuardianLethalPoseV35(e,out displayState,out displayTime);
    if(!originalPose){originalPose=TryOriginalWholeReactionV45(e,out displayState,out displayTime);}
+   // This bank has a rise and a fall, but no directional fly animation.
+   if(!originalPose&&e.sourceNPC=="NUI_NASOD_GUARDIAN_SMALL"&&e.hp>0&&e.state==CombatState.Airborne&&e.clip=="launched"){
+    displayState=e.vy>0?"NASOD_GUARDIAN_SMALL_DAMAGE_AIR_UP":"NASOD_GUARDIAN_SMALL_DAMAGE_AIR_FALL";
+    displayTime=e.clock;originalPose=true;
+   }
    if(!originalPose){originalPose=plainReactionPoseMapR1473!=null&&plainReactionPoseMapR1473.TrySelect(e,out displayState,out displayTime,out physical);
     if(!originalPose){visibilityAdapter=plainReactionVisibilityCacheR1475!=null&&plainReactionVisibilityCacheR1475.TrySelect(e,game,bank,out displayState,out displayTime,out previousPose);if(!visibilityAdapter&&!plainVisibleHurtPoseV44.TryHold(e,out displayState,out displayTime)){renderer.enabled=false;renderer.sprite=null;PlainVariablePhaseMissingStateHoldsR1330++;return true;}}
    }
@@ -262,7 +267,7 @@ namespace ElswordPixel {
    // Actual/mapped poses use the model clock; explicit visibility adaptation
    // freezes this actor's remembered own pose/time, or its verified WAIT0.
    double clock=(double)displayTime*(double)(float)state.originalSourceAnimSpeed;if(state.originalLoop)clock%=motion.sourceMotionDuration;else clock=Math.Min(clock,motion.sourceMotionDuration);
-   RecordMonsterPixelSourceV53(e,renderer,"Plain/VariablePhase",displayState,motion.animation,(float)clock,e.facing<0?-1:1,e.sourceNPC==NasodSprayRigV35.Plain&&displayState=="NASOD_SPRAY_DAMAGE_FLY_FRONT"?-45:0);
+   RecordMonsterPixelSourceV53(e,renderer,"Plain/VariablePhase",displayState,motion.animation,(float)clock,e.facing<0?-1:1,e.sourceNPC==NasodSprayRigV35.Plain&&displayState=="NASOD_SPRAY_DAMAGE_FLY_FRONT"?(e.facing<0?45:-45):0);
    int lo=0,hi=motion.frameKeys.Length;while(lo+1<hi){int mid=lo+(hi-lo)/2;if(motion.frameKeys[mid].originalTime<=clock)lo=mid;else hi=mid;}var key=motion.frameKeys[lo];
    renderer.enabled=true;renderer.sprite=plainVariableSpritesR1330[PlainPhaseKeyR1330(bank.npc,key.poseID)];renderer.flipX=e.facing<0;renderer.flipY=false;renderer.transform.localScale=Vector3.one;renderer.transform.localRotation=Quaternion.identity;
    // Original scale is baked once. One full-image mirror also mirrors the

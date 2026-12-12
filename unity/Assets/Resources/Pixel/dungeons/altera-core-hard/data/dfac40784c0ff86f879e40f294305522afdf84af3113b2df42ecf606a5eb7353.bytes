@@ -1,0 +1,167 @@
+{
+  "schema": "core-hard-closure-source-visual-binding-v21",
+  "sourceDifficulty": "Hard",
+  "runtimeAdmitted": false,
+  "actualUnityVerified": false,
+  "nativeEquivalent": false,
+  "document": {
+    "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-remaining-fx-consumers-source-r276\\visual-candidate-r276.json",
+    "sha256": "d0a4cec87167b004f08553bb79e32a30f9b02d46b566734c476b4b439859f6e1",
+    "bytes": 361592
+  },
+  "meshManifest": {
+    "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-remaining-fx-consumers-source-r276\\components-manifest-r276.json",
+    "sha256": "b252eacefea568e5cd7a4b08b5726a6766847943f7fb87be48b11bbff139bb04",
+    "bytes": 552665
+  },
+  "sourceEffects": {
+    "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-core-hard-closure-v21\\visual-r6\\source\\effects.json",
+    "sha256": "6a4bad1c167da796184170add2e686bc79e2c3dd8fa3db08954d73a21abeee50"
+  },
+  "sourceRules": {
+    "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-core-hard-closure-v21\\visual-r6\\source\\rules.json",
+    "sha256": "863c195c11bd11aef5c7a57bddbf0e05a27590369b7fbcf5e7b9d72675f5ae72"
+  },
+  "sourceContract": {
+    "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-core-hard-closure-v21\\proposal-r3\\caster-and-child-source-contract.json",
+    "sha256": "8bdcf799fbfd7fbd68bffb04cd2aed236868d8d44238e390c7a7a34482341cf0"
+  },
+  "textures": [
+    {
+      "key": "textures/Arme_Damage_Center-78207cabb8.png",
+      "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-core-hard-closure-v21\\visual-r6\\textures\\Arme_Damage_Center-78207cabb8.png",
+      "sha256": "9a048f98ac8d31d9e43a2e083f3e1bf3b843cf33800e900c8d0ff5873a2d0058"
+    },
+    {
+      "key": "textures/RingAlpha-2e1741d0f5.png",
+      "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-core-hard-closure-v21\\visual-r6\\textures\\RingAlpha-2e1741d0f5.png",
+      "sha256": "faaddadd6783d1964a1e4c730e767f6dc3f21db537307819e2088f0d414a707b"
+    },
+    {
+      "key": "textures/star2-bd6213b438.png",
+      "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-core-hard-closure-v21\\visual-r6\\textures\\star2-bd6213b438.png",
+      "sha256": "29c6a76e78a019e8dc4443e821b1b3107245a0863880f0a37329de5953cd91fc"
+    },
+    {
+      "key": "textures/Arme_Damage_Ring-38fda3a9ec.png",
+      "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-core-hard-closure-v21\\visual-r6\\textures\\Arme_Damage_Ring-38fda3a9ec.png",
+      "sha256": "0a99409c1b48172763b872f7ad1881efd8341dfb6a8772e88c7eb8ad792b4104"
+    },
+    {
+      "key": "textures/Arme_Critical-ab54b7572e.png",
+      "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-core-hard-closure-v21\\visual-r6\\textures\\Arme_Critical-ab54b7572e.png",
+      "sha256": "2f84fdb0b55dd558af8170eaef15174be6a8fbd3e70a91518656be42d2d0b0ec"
+    },
+    {
+      "key": "textures/Arme_smoke-d106bc56cc.png",
+      "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-core-hard-closure-v21\\visual-r6\\textures\\Arme_smoke-d106bc56cc.png",
+      "sha256": "343cf5322c8448cf4a24e502fca390e1bf5017e9489b212db79115f348751706"
+    },
+    {
+      "key": "textures/stone-5043309909.png",
+      "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-core-hard-closure-v21\\visual-r6\\textures\\stone-5043309909.png",
+      "sha256": "fb526d2ce58479ef9321c578a289089fabd01528fa3cd3fc7e5cef4d53e7ba16"
+    },
+    {
+      "key": "textures/smoke-cd0af4fdbd.png",
+      "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-core-hard-closure-v21\\visual-r6\\textures\\smoke-cd0af4fdbd.png",
+      "sha256": "68dd2eb8a46116721ddc7d6206584fdf3aea87394d40a84a3f6f9456d289ecf5"
+    },
+    {
+      "key": "textures/smoke02-0497abcc20.png",
+      "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-core-hard-closure-v21\\visual-r6\\textures\\smoke02-0497abcc20.png",
+      "sha256": "2e2669397e2ded5b21aca6782028dc785d7b161d2c6effed6417d6cbd408c779"
+    },
+    {
+      "key": "textures/ColorBallFire-84381a3ea5.png",
+      "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-core-hard-closure-v21\\visual-r6\\textures\\ColorBallFire-84381a3ea5.png",
+      "sha256": "1b88dae1db08de8e22f338e2b2c2973bb8b7ce9b916d9ca1f32bdc0a8dc3da4e"
+    },
+    {
+      "key": "textures/Ice_Particle01-a68479c73d.png",
+      "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-core-hard-closure-v21\\visual-r6\\textures\\Ice_Particle01-a68479c73d.png",
+      "sha256": "6e3f5458c5683a7945dfb18934b017821db1b4e590027a8ac26604059379cefd"
+    },
+    {
+      "key": "components/effect-nasod-king-frozenmissile/atlas-0.png",
+      "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-core-hard-closure-v21\\visual-r6\\components\\effect-nasod-king-frozenmissile\\atlas-0.png",
+      "sha256": "ba1cce7af8d55386f8ec6eb9a09840461f6192dfbc706e69c9acc67f829fccca"
+    },
+    {
+      "key": "components/effect-nasod-king-guided-missile/atlas-0.png",
+      "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-core-hard-closure-v21\\visual-r6\\components\\effect-nasod-king-guided-missile\\atlas-0.png",
+      "sha256": "beafd086e16bcf29396063b60b6c013c1e12d072c27281d4bb4d95d498f29984"
+    },
+    {
+      "key": "components/effect-nasod-king-lightningbolt-a/atlas-0.png",
+      "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-core-hard-closure-v21\\visual-r6\\components\\effect-nasod-king-lightningbolt-a\\atlas-0.png",
+      "sha256": "cc69de34a3136c9b6f6f041e7810be4bf9f1b33cf4db6385a9015f6fdb2018d9"
+    },
+    {
+      "key": "components/effect-nasod-miner-fat-special-attack1/atlas-0.png",
+      "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-core-hard-closure-v21\\visual-r6\\components\\effect-nasod-miner-fat-special-attack1\\atlas-0.png",
+      "sha256": "3608c1ebe463137a9d2eb0af0d3ab8da4634d38aa039bddc2d1272af0eb32836"
+    },
+    {
+      "key": "components/effect-nasod-miner-fat-special-attack2/atlas-0.png",
+      "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-core-hard-closure-v21\\visual-r6\\components\\effect-nasod-miner-fat-special-attack2\\atlas-0.png",
+      "sha256": "5e09b2855701760fe3a49a0a08d1bc68ef7d096c3988b07be4030c2d4a74657b"
+    },
+    {
+      "key": "components/particle-major-arrowringgreen/atlas-0.png",
+      "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-core-hard-closure-v21\\visual-r6\\components\\particle-major-arrowringgreen\\atlas-0.png",
+      "sha256": "df994969e8a73d666517a186a486ca45b10322f4e80581d8a0f9e2f4be578643"
+    },
+    {
+      "key": "components/particle-major-wally8thmissileboost/atlas-0.png",
+      "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-core-hard-closure-v21\\visual-r6\\components\\particle-major-wally8thmissileboost\\atlas-0.png",
+      "sha256": "698170c773b5fa93cbdac830f0542c02370331903b912756b556a47320cf53cf"
+    },
+    {
+      "key": "components/particle-major-frozenmissile-explosion04/atlas-0.png",
+      "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-core-hard-closure-v21\\visual-r6\\components\\particle-major-frozenmissile-explosion04\\atlas-0.png",
+      "sha256": "57cb9a9af3de04ae9f68d99b14a1b13198891dde2bf015dfaa521de2a416bdbe"
+    },
+    {
+      "key": "components/particle-major-lightningbolt02-1/atlas-0.png",
+      "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-core-hard-closure-v21\\visual-r6\\components\\particle-major-lightningbolt02-1\\atlas-0.png",
+      "sha256": "ab7cd564501ba8bd5ae31b559170ac180c61b3199249f33226c39460044f9537"
+    },
+    {
+      "key": "components/particle-major-lightningbolt02-2/atlas-0.png",
+      "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-core-hard-closure-v21\\visual-r6\\components\\particle-major-lightningbolt02-2\\atlas-0.png",
+      "sha256": "63d02e9af99cf2c688f035929bee4b6b5167513249d5b737df559e33a96c9cba"
+    },
+    {
+      "key": "components/particle-major-lightningbolt02-4/atlas-0.png",
+      "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-core-hard-closure-v21\\visual-r6\\components\\particle-major-lightningbolt02-4\\atlas-0.png",
+      "sha256": "5cd4e3c015bcf23942618d16caef7da4c7a0fe1e9f0ec71578e3e0d619a05f73"
+    },
+    {
+      "key": "components/effect-nasod-king-laser/atlas-0.png",
+      "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-core-hard-closure-v21\\visual-r6\\components\\effect-nasod-king-laser\\atlas-0.png",
+      "sha256": "991240b80407c32cf820fdf8d630f3d156e8b412e8802273794383bbb18cec1f"
+    },
+    {
+      "key": "components/lightning03-view-pitch90/atlas-0.png",
+      "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-core-hard-closure-v21\\visual-r6\\components\\lightning03-view-pitch90\\atlas-0.png",
+      "sha256": "e83707774728c75d3903f2dba6f89d79be384dc4d7c5ed920691c389a6a6e981"
+    },
+    {
+      "key": "components/lightning03-view-pitch90/atlas-1.png",
+      "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-core-hard-closure-v21\\visual-r6\\components\\lightning03-view-pitch90\\atlas-1.png",
+      "sha256": "c7f716b166fd24f1a48e54b041cabdb7af37c90bec2554d047eb2a8c7f2bba0e"
+    },
+    {
+      "key": "components/particle-major-meteo-explosion03/atlas-0.png",
+      "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-explosion03-component-raster-correction-r274\\components\\particle-major-meteo-explosion03\\atlas-0.png",
+      "sha256": "57ce4f21381d7537a4170fc0a0f57b71fe22902fe7bb7880016c30b631fc4f81"
+    },
+    {
+      "key": "components/particle-major-frozenmissile-explosion03/atlas-0.png",
+      "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-explosion03-component-raster-correction-r274\\components\\particle-major-frozenmissile-explosion03\\atlas-0.png",
+      "sha256": "c54716844f266f9b4d3f2f15b146af289669eba7a26ef9bbe74638699afd3aeb"
+    }
+  ],
+  "declaredHolds": []
+}

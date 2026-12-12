@@ -45,10 +45,7 @@ namespace ElswordPixel {
   readonly Dictionary<Renderer,int> rendered=new Dictionary<Renderer,int>();
   readonly HashSet<string> captured=new HashSet<string>();
   readonly HashSet<string> copiedEvents=new HashSet<string>();
-#if UNITY_EDITOR
-  [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)]
-#endif
-  static void Attach(){
+  [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)] static void Attach(){
    var args=Environment.GetCommandLineArgs();int flags=0,outputs=0;string path=null;
    for(int i=0;i<args.Length;i++){if(args[i]==Flag)flags++;else if(args[i]==OutputFlag){outputs++;if(i+1<args.Length)path=args[++i];}}
    if(flags==0)return;
@@ -57,7 +54,7 @@ namespace ElswordPixel {
     Need(Application.platform==RuntimePlatform.WindowsPlayer&&!Application.isEditor&&!Application.isBatchMode,"Visible Windows Player required");
     Need(Path.IsPathRooted(path)&&string.Equals(Path.GetPathRoot(path),@"C:\",StringComparison.OrdinalIgnoreCase),"Absolute C output required");
     foreach(var part in path.Replace('\\','/').Split('/'))Need(part!=".."&&part!="."&&!part.Equals("project",StringComparison.OrdinalIgnoreCase)&&!part.Equals("cache",StringComparison.OrdinalIgnoreCase),"No project/cache/relative output");
-    path=Path.GetFullPath(path);Need(path.StartsWith(System.Environment.GetFolderPath(System.Environment.SpecialFolder.UserProfile) + @"\.codex\runtime-drafts\",StringComparison.OrdinalIgnoreCase),"Owned C drafts output required");
+    path=Path.GetFullPath(path);Need(path.StartsWith(@"ProjectInputs/runtime-drafts\",StringComparison.OrdinalIgnoreCase),"Owned C drafts output required");
     for(var p=new DirectoryInfo(path);p!=null;p=p.Parent)if(p.Exists)Need((p.Attributes&FileAttributes.ReparsePoint)==0,"No reparse output parent");
     Need(!Directory.Exists(path)&&!File.Exists(path),"Fresh output required");Directory.CreateDirectory(path);
     Need(SceneManager.GetActiveScene().path=="Assets/Scenes/TreeOfEl.unity","Original Main scene required");attached=true;

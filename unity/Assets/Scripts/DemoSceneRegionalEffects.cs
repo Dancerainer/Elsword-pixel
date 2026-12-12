@@ -43,7 +43,24 @@ namespace ElswordPixel {
             if(!index)throw new InvalidOperationException("Missing original combat effect artwork for "+region);
             foreach(var cue in JsonUtility.FromJson<RegionArtFXIndex>(index.text).rows) {
                 cue.explosion=PixelExplosionVisuals.RegionalBurst(cue.id);
-                foreach(var layer in cue.layers)cue.duration=Math.Max(cue.duration,layer.at+layer.life);
+                foreach(var layer in cue.layers) {
+                    // These five point sprites were exported with zero vertex
+                    // alpha. Their textures already contain the soft falloff.
+                    if(layer.color[3]==0) {
+                        switch(cue.id) {
+                            case "Effect_red_knight_lord_knight_Fatal_fury_particle":
+                                layer.color[3]=.85f;
+                                break;
+                            case "ARROW_CROSSBOW":
+                            case "ARROW_CROSSBOW_GLITER":
+                            case "ARROW_CROSSBOW_GLITER_TRAP":
+                            case "GLITER_ARCHER_GREAT_SIEGE_ATTACK_A_ARROW":
+                                layer.color[3]=.62f;
+                                break;
+                        }
+                    }
+                    cue.duration=Math.Max(cue.duration,layer.at+layer.life);
+                }
                 regionalFx[cue.id]=cue;
             }
             game.RegionalVisualCue=QueueRegionalCast;

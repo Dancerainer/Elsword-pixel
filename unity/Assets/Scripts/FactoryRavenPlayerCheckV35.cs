@@ -25,10 +25,7 @@ namespace ElswordPixel {
             public float clock,bossX,heroX,projectedX,projectedY;
             public string originalState;public PixelProof whole;
         }
-#if UNITY_EDITOR
         [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)]
-#endif
-        
         static void Attach(){
             var a=Environment.GetCommandLineArgs();if(Array.IndexOf(a,Flag)<0)return;
             try{int i=Array.IndexOf(a,Out);Need(i>=0&&i+1<a.Length,"Fresh Raven report");

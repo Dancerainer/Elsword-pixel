@@ -21,10 +21,7 @@ namespace ElswordPixel {
             public List<string> steps=new List<string>();public List<Sample> samples=new List<Sample>();}
         readonly Result report=new Result();string output,mode;bool done,priorBackground;double start;
         DemoScene scene;GameModel game;Enemy actor;SpriteRenderer view;Dictionary<string,Register> register;
-#if UNITY_EDITOR
         [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)]
-#endif
-        
         static void Attach(){
             var args=Environment.GetCommandLineArgs();int f=Array.IndexOf(args,Flag);if(f<0)return;
             try{

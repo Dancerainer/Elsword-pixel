@@ -1,0 +1,612 @@
+{
+  "schema": "altera-airship-source-world-layers-v19",
+  "rows": [
+    {
+      "world": "WI_ALTERA_BATTLE_AIR_SHIP_STAGE1",
+      "id": "object-10",
+      "sourceDeclaration": {
+        "id": "object-10",
+        "kind": "CreateWorldLayer",
+        "sourcePc": 70,
+        "declarations": [
+          {
+            "callee": "SetLayer",
+            "arguments": [
+              {
+                "symbol": "X2_LAYER.XL_SKY_WORLD_OBJECT_OVER_EFFECT_0",
+                "resolved": false
+              }
+            ],
+            "pc": 77
+          },
+          {
+            "callee": "SetBlendType",
+            "arguments": [
+              1
+            ],
+            "pc": 82
+          },
+          {
+            "callee": "SetTex",
+            "arguments": [
+              "WorldLayer_Velder_Gate.tga"
+            ],
+            "pc": 87
+          },
+          {
+            "callee": "SetAlphaObject",
+            "arguments": [
+              true
+            ],
+            "pc": 92
+          },
+          {
+            "callee": "SetPos",
+            "arguments": [
+              0,
+              0,
+              1,
+              2.8
+            ],
+            "pc": 100
+          },
+          {
+            "callee": "SetColor",
+            "arguments": [
+              [
+                0.192157,
+                0.431373,
+                1,
+                1
+              ]
+            ],
+            "pc": 110
+          },
+          {
+            "callee": "SetTexUV",
+            "arguments": [
+              -2,
+              0
+            ],
+            "pc": 116
+          },
+          {
+            "callee": "SetFeedBackUV",
+            "arguments": [
+              0,
+              0
+            ],
+            "pc": 122
+          },
+          {
+            "callee": "SetLayerId",
+            "arguments": [
+              0
+            ],
+            "pc": 127
+          },
+          {
+            "callee": "SetInitShow",
+            "arguments": [
+              true
+            ],
+            "pc": 132
+          }
+        ],
+        "renderParameters": {},
+        "nativePosition": [
+          0,
+          0,
+          1,
+          2.8
+        ],
+        "nativeScale": null,
+        "rotation": null,
+        "useWorldColor": true,
+        "useWorldColorEvidence": "fixedV5 CX2WorldObject constructor m_bUseWorldColor(true); blob 56ecae457beed4c973f4d393187dcfb1a604d0b8; target client unmeasured",
+        "layer": "X2_LAYER.XL_SKY_WORLD_OBJECT_OVER_EFFECT_0",
+        "alphaObject": true
+      },
+      "texture": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-preview-v19-r2\\world-layer-textures\\WorldLayer_Velder_Gate-4c22c0bbc2.png",
+        "sha256": "f13d17ed982aaaa233aa4b657711b0d90d6cb62eb4d685d1149503441ca4e631"
+      },
+      "sourceTexture": {
+        "name": "WorldLayer_Velder_Gate.tga",
+        "sha256": "4c22c0bbc2d9dfc4733ecc88cd968ae93cb46eb19743148db69dce34dd35abfc",
+        "archive": "D:\\elsword-na-2016\\data\\data046.kom",
+        "ordinal": 18,
+        "rawPath": "raw/data/data046.kom/WorldLayer_Velder_Gate.tga",
+        "bytes": 262188,
+        "equivalentSources": [
+          {
+            "archive": "data/data046.kom",
+            "ordinal": 18
+          }
+        ],
+        "offset": 1321934,
+        "compressedSha256": "6b408466987c5cd48b534c4bab51dfb8dee1dfa62b0f26c318224cc80bc1b895",
+        "verifiedTargetSha256": "4c22c0bbc2d9dfc4733ecc88cd968ae93cb46eb19743148db69dce34dd35abfc"
+      },
+      "decodedRgbaSha256": "664eb846cc63a474c25f5de98b323f381b818c789665fdb796d624d9eab1c0b6",
+      "sourcePositionParameters": [
+        0,
+        0,
+        1,
+        2.8
+      ],
+      "sourceColor": [
+        0.192157,
+        0.431373,
+        1,
+        1
+      ],
+      "sourceTexUV": [
+        -2,
+        0
+      ],
+      "sourceFeedbackUV": [
+        0,
+        0
+      ],
+      "nativeLayerProjectionMeasured": false,
+      "runtimeConsumerImplemented": false
+    },
+    {
+      "world": "WI_ALTERA_BATTLE_AIR_SHIP_STAGE2",
+      "id": "object-9",
+      "sourceDeclaration": {
+        "id": "object-9",
+        "kind": "CreateWorldLayer",
+        "sourcePc": 65,
+        "declarations": [
+          {
+            "callee": "SetLayer",
+            "arguments": [
+              {
+                "symbol": "X2_LAYER.XL_SKY_WORLD_OBJECT_OVER_EFFECT_0",
+                "resolved": false
+              }
+            ],
+            "pc": 72
+          },
+          {
+            "callee": "SetBlendType",
+            "arguments": [
+              1
+            ],
+            "pc": 77
+          },
+          {
+            "callee": "SetTex",
+            "arguments": [
+              "WorldLayer_Velder_Gate.tga"
+            ],
+            "pc": 82
+          },
+          {
+            "callee": "SetAlphaObject",
+            "arguments": [
+              true
+            ],
+            "pc": 87
+          },
+          {
+            "callee": "SetPos",
+            "arguments": [
+              0,
+              0,
+              1,
+              2.5
+            ],
+            "pc": 95
+          },
+          {
+            "callee": "SetColor",
+            "arguments": [
+              [
+                0.192157,
+                0.431373,
+                1,
+                1
+              ]
+            ],
+            "pc": 105
+          },
+          {
+            "callee": "SetTexUV",
+            "arguments": [
+              -2,
+              0
+            ],
+            "pc": 111
+          },
+          {
+            "callee": "SetFeedBackUV",
+            "arguments": [
+              0,
+              0
+            ],
+            "pc": 117
+          },
+          {
+            "callee": "SetLayerId",
+            "arguments": [
+              0
+            ],
+            "pc": 122
+          },
+          {
+            "callee": "SetInitShow",
+            "arguments": [
+              true
+            ],
+            "pc": 127
+          }
+        ],
+        "renderParameters": {},
+        "nativePosition": [
+          0,
+          0,
+          1,
+          2.5
+        ],
+        "nativeScale": null,
+        "rotation": null,
+        "useWorldColor": true,
+        "useWorldColorEvidence": "fixedV5 CX2WorldObject constructor m_bUseWorldColor(true); blob 56ecae457beed4c973f4d393187dcfb1a604d0b8; target client unmeasured",
+        "layer": "X2_LAYER.XL_SKY_WORLD_OBJECT_OVER_EFFECT_0",
+        "alphaObject": true
+      },
+      "texture": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-preview-v19-r2\\world-layer-textures\\WorldLayer_Velder_Gate-4c22c0bbc2.png",
+        "sha256": "f13d17ed982aaaa233aa4b657711b0d90d6cb62eb4d685d1149503441ca4e631"
+      },
+      "sourceTexture": {
+        "name": "WorldLayer_Velder_Gate.tga",
+        "sha256": "4c22c0bbc2d9dfc4733ecc88cd968ae93cb46eb19743148db69dce34dd35abfc",
+        "archive": "D:\\elsword-na-2016\\data\\data046.kom",
+        "ordinal": 18,
+        "rawPath": "raw/data/data046.kom/WorldLayer_Velder_Gate.tga",
+        "bytes": 262188,
+        "equivalentSources": [
+          {
+            "archive": "data/data046.kom",
+            "ordinal": 18
+          }
+        ],
+        "offset": 1321934,
+        "compressedSha256": "6b408466987c5cd48b534c4bab51dfb8dee1dfa62b0f26c318224cc80bc1b895",
+        "verifiedTargetSha256": "4c22c0bbc2d9dfc4733ecc88cd968ae93cb46eb19743148db69dce34dd35abfc"
+      },
+      "decodedRgbaSha256": "664eb846cc63a474c25f5de98b323f381b818c789665fdb796d624d9eab1c0b6",
+      "sourcePositionParameters": [
+        0,
+        0,
+        1,
+        2.5
+      ],
+      "sourceColor": [
+        0.192157,
+        0.431373,
+        1,
+        1
+      ],
+      "sourceTexUV": [
+        -2,
+        0
+      ],
+      "sourceFeedbackUV": [
+        0,
+        0
+      ],
+      "nativeLayerProjectionMeasured": false,
+      "runtimeConsumerImplemented": false
+    },
+    {
+      "world": "WI_ALTERA_BATTLE_AIR_SHIP_STAGE3",
+      "id": "object-10",
+      "sourceDeclaration": {
+        "id": "object-10",
+        "kind": "CreateWorldLayer",
+        "sourcePc": 70,
+        "declarations": [
+          {
+            "callee": "SetLayer",
+            "arguments": [
+              {
+                "symbol": "X2_LAYER.XL_SKY_WORLD_OBJECT_OVER_EFFECT_0",
+                "resolved": false
+              }
+            ],
+            "pc": 77
+          },
+          {
+            "callee": "SetBlendType",
+            "arguments": [
+              1
+            ],
+            "pc": 82
+          },
+          {
+            "callee": "SetTex",
+            "arguments": [
+              "WorldLayer_Velder_Gate.tga"
+            ],
+            "pc": 87
+          },
+          {
+            "callee": "SetAlphaObject",
+            "arguments": [
+              true
+            ],
+            "pc": 92
+          },
+          {
+            "callee": "SetPos",
+            "arguments": [
+              0,
+              0,
+              1,
+              2.5
+            ],
+            "pc": 100
+          },
+          {
+            "callee": "SetColor",
+            "arguments": [
+              [
+                0.192157,
+                0.431373,
+                1,
+                1
+              ]
+            ],
+            "pc": 110
+          },
+          {
+            "callee": "SetTexUV",
+            "arguments": [
+              -2,
+              0
+            ],
+            "pc": 116
+          },
+          {
+            "callee": "SetFeedBackUV",
+            "arguments": [
+              0,
+              0
+            ],
+            "pc": 122
+          },
+          {
+            "callee": "SetLayerId",
+            "arguments": [
+              0
+            ],
+            "pc": 127
+          },
+          {
+            "callee": "SetInitShow",
+            "arguments": [
+              true
+            ],
+            "pc": 132
+          }
+        ],
+        "renderParameters": {},
+        "nativePosition": [
+          0,
+          0,
+          1,
+          2.5
+        ],
+        "nativeScale": null,
+        "rotation": null,
+        "useWorldColor": true,
+        "useWorldColorEvidence": "fixedV5 CX2WorldObject constructor m_bUseWorldColor(true); blob 56ecae457beed4c973f4d393187dcfb1a604d0b8; target client unmeasured",
+        "layer": "X2_LAYER.XL_SKY_WORLD_OBJECT_OVER_EFFECT_0",
+        "alphaObject": true
+      },
+      "texture": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-preview-v19-r2\\world-layer-textures\\WorldLayer_Velder_Gate-4c22c0bbc2.png",
+        "sha256": "f13d17ed982aaaa233aa4b657711b0d90d6cb62eb4d685d1149503441ca4e631"
+      },
+      "sourceTexture": {
+        "name": "WorldLayer_Velder_Gate.tga",
+        "sha256": "4c22c0bbc2d9dfc4733ecc88cd968ae93cb46eb19743148db69dce34dd35abfc",
+        "archive": "D:\\elsword-na-2016\\data\\data046.kom",
+        "ordinal": 18,
+        "rawPath": "raw/data/data046.kom/WorldLayer_Velder_Gate.tga",
+        "bytes": 262188,
+        "equivalentSources": [
+          {
+            "archive": "data/data046.kom",
+            "ordinal": 18
+          }
+        ],
+        "offset": 1321934,
+        "compressedSha256": "6b408466987c5cd48b534c4bab51dfb8dee1dfa62b0f26c318224cc80bc1b895",
+        "verifiedTargetSha256": "4c22c0bbc2d9dfc4733ecc88cd968ae93cb46eb19743148db69dce34dd35abfc"
+      },
+      "decodedRgbaSha256": "664eb846cc63a474c25f5de98b323f381b818c789665fdb796d624d9eab1c0b6",
+      "sourcePositionParameters": [
+        0,
+        0,
+        1,
+        2.5
+      ],
+      "sourceColor": [
+        0.192157,
+        0.431373,
+        1,
+        1
+      ],
+      "sourceTexUV": [
+        -2,
+        0
+      ],
+      "sourceFeedbackUV": [
+        0,
+        0
+      ],
+      "nativeLayerProjectionMeasured": false,
+      "runtimeConsumerImplemented": false
+    },
+    {
+      "world": "WI_ALTERA_BATTLE_AIR_SHIP_STAGE4",
+      "id": "object-10",
+      "sourceDeclaration": {
+        "id": "object-10",
+        "kind": "CreateWorldLayer",
+        "sourcePc": 70,
+        "declarations": [
+          {
+            "callee": "SetLayer",
+            "arguments": [
+              {
+                "symbol": "X2_LAYER.XL_SKY_WORLD_OBJECT_OVER_EFFECT_0",
+                "resolved": false
+              }
+            ],
+            "pc": 77
+          },
+          {
+            "callee": "SetBlendType",
+            "arguments": [
+              1
+            ],
+            "pc": 82
+          },
+          {
+            "callee": "SetTex",
+            "arguments": [
+              "WorldLayer_Velder_Gate.tga"
+            ],
+            "pc": 87
+          },
+          {
+            "callee": "SetAlphaObject",
+            "arguments": [
+              true
+            ],
+            "pc": 92
+          },
+          {
+            "callee": "SetPos",
+            "arguments": [
+              0,
+              0,
+              1,
+              2.8
+            ],
+            "pc": 100
+          },
+          {
+            "callee": "SetColor",
+            "arguments": [
+              [
+                0.192157,
+                0.431373,
+                1,
+                1
+              ]
+            ],
+            "pc": 110
+          },
+          {
+            "callee": "SetTexUV",
+            "arguments": [
+              -2.8,
+              0
+            ],
+            "pc": 116
+          },
+          {
+            "callee": "SetFeedBackUV",
+            "arguments": [
+              0,
+              0
+            ],
+            "pc": 122
+          },
+          {
+            "callee": "SetLayerId",
+            "arguments": [
+              0
+            ],
+            "pc": 127
+          },
+          {
+            "callee": "SetInitShow",
+            "arguments": [
+              true
+            ],
+            "pc": 132
+          }
+        ],
+        "renderParameters": {},
+        "nativePosition": [
+          0,
+          0,
+          1,
+          2.8
+        ],
+        "nativeScale": null,
+        "rotation": null,
+        "useWorldColor": true,
+        "useWorldColorEvidence": "fixedV5 CX2WorldObject constructor m_bUseWorldColor(true); blob 56ecae457beed4c973f4d393187dcfb1a604d0b8; target client unmeasured",
+        "layer": "X2_LAYER.XL_SKY_WORLD_OBJECT_OVER_EFFECT_0",
+        "alphaObject": true
+      },
+      "texture": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-preview-v19-r2\\world-layer-textures\\WorldLayer_Velder_Gate-4c22c0bbc2.png",
+        "sha256": "f13d17ed982aaaa233aa4b657711b0d90d6cb62eb4d685d1149503441ca4e631"
+      },
+      "sourceTexture": {
+        "name": "WorldLayer_Velder_Gate.tga",
+        "sha256": "4c22c0bbc2d9dfc4733ecc88cd968ae93cb46eb19743148db69dce34dd35abfc",
+        "archive": "D:\\elsword-na-2016\\data\\data046.kom",
+        "ordinal": 18,
+        "rawPath": "raw/data/data046.kom/WorldLayer_Velder_Gate.tga",
+        "bytes": 262188,
+        "equivalentSources": [
+          {
+            "archive": "data/data046.kom",
+            "ordinal": 18
+          }
+        ],
+        "offset": 1321934,
+        "compressedSha256": "6b408466987c5cd48b534c4bab51dfb8dee1dfa62b0f26c318224cc80bc1b895",
+        "verifiedTargetSha256": "4c22c0bbc2d9dfc4733ecc88cd968ae93cb46eb19743148db69dce34dd35abfc"
+      },
+      "decodedRgbaSha256": "664eb846cc63a474c25f5de98b323f381b818c789665fdb796d624d9eab1c0b6",
+      "sourcePositionParameters": [
+        0,
+        0,
+        1,
+        2.8
+      ],
+      "sourceColor": [
+        0.192157,
+        0.431373,
+        1,
+        1
+      ],
+      "sourceTexUV": [
+        -2.8,
+        0
+      ],
+      "sourceFeedbackUV": [
+        0,
+        0
+      ],
+      "nativeLayerProjectionMeasured": false,
+      "runtimeConsumerImplemented": false
+    }
+  ],
+  "runtimeAdmitted": false,
+  "nativeProjectionMeasured": false,
+  "originalTextures": true
+}

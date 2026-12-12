@@ -52,7 +52,6 @@ namespace ElswordPixel {
   public bool FactoryProductSessionLoadingR1179 {get{return factoryProductSessionR1179&&factoryProductLoadingR1179;}}
   static void FactoryProductNeedR1179(bool valid,string why){FactoryProductResourceIndexR1168.Need(valid,why);}
   public void BeginFactoryProductR1179(){
-   RequireDevelopmentContent();
    FactoryProductNeedR1179(Application.isPlaying&&!plainProductSessionR1320&&openMenu=="dungeons"&&game.paused&&!mine2ProductSessionR1233&&!battleProductSessionR1325&&!cargoProductSessionR1288&&!factoryProductSessionR1179&&!factoryProductDisposingR1179&&!coreProductSessionR1147&&!belowPlayerSessionV21&&!belowPlayerLoadingV21&&!runAutomatedPlaythrough&&!calibrationRun&&!rubenReview&&!feedbackReview&&!BossIntroductionActive&&worldCamera&&worldCamera.targetTexture==null,"ordinary idle dungeon menu required");
 #if UNITY_EDITOR
    FactoryProductNeedR1179(!forestPreviewActive&&!forestPreviewLoading&&!factoryHostSessionR657&&string.IsNullOrEmpty(unifiedSourceSessionDescriptorV21)&&unifiedSourceLoadSessionV21==null&&unifiedSourceLoaderV21==null,"another Editor source owner is active");
@@ -73,7 +72,7 @@ namespace ElswordPixel {
   }
   IEnumerator LoadFactoryProductR1179(){
    factoryProductPlanR1179=FactoryProductDataPlanR1168.Build(factoryProductIndexR1179);var p=factoryProductPlanR1179;
-   FactoryProductNeedR1179(factoryProductComponentR1179==null,"component already constructed");factoryProductComponentR1179=p.CreateOriginalComponent();var component=factoryProductComponentR1179;
+   FactoryProductNeedR1179(factoryProductComponentR1179==null,"component already constructed");factoryProductComponentR1179=p.CreateOriginalComponent(factoryProductSavedR1179.game.ProfessionId);var component=factoryProductComponentR1179;
    component.Model.SetNpcEffectDefinitions(p.effects);component.Model.SetNpcSoundDefinitions(p.sounds);
    ConfigureFactoryProductBanksR1179();ConfigureFactoryReactionDisplayR1467(p.rules.definitions);PrepareFactoryProtoOverlayR1466();yield return null;
    factoryProductStagesR1179=new StageArt[3];factoryProductScenesR1179=new NativeScene[3];factoryProductGeometryR1179=new byte[3][];

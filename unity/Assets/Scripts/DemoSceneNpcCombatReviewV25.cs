@@ -22,10 +22,7 @@ namespace ElswordPixel {
   sealed class NativeCombatStepV25 {public string label,target;public int ticks,max=900,damage;public float minimumClock;public HitReaction reaction=HitReaction.Hurt;public bool unprotected;}
   NativeCombatReportV25 nativeCombatReportV25;string nativeCombatReportPathV25;int nativeCombatStepsV25;
   readonly List<NativeCombatObservationV25> nativeCombatRowsV25=new List<NativeCombatObservationV25>();
-#if UNITY_EDITOR
-  [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)]
-#endif
-  static void StartNativeCombatReviewV25(){
+  [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)] static void StartNativeCombatReviewV25(){
    if(Array.IndexOf(Environment.GetCommandLineArgs(),"--feedback-v25-npc-combat-review")<0)return;
    var scene=FindObjectOfType<DemoScene>();if(!scene)throw new InvalidOperationException("Native combat review needs real scene");scene.StartCoroutine(scene.GuardNativeCombatReviewV25());
   }

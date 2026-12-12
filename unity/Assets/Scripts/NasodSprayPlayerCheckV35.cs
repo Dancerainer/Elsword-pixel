@@ -23,10 +23,7 @@ namespace ElswordPixel {
         bool finished,priorBackground;
         bool Ice{get{return report.mode=="core";}}
         static void Require(bool yes,string label){if(!yes)throw new InvalidOperationException("Nasod Spray Player: "+label);}
-#if UNITY_EDITOR
         [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)]
-#endif
-        
         static void Attach(){
             var a=Environment.GetCommandLineArgs();int k=Array.IndexOf(a,Flag);if(k<0)return;
             try{

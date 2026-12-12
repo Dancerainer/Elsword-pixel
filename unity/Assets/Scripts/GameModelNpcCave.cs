@@ -15,11 +15,24 @@ namespace ElswordPixel {
         }
         readonly Dictionary<Enemy,CaveEnvironmentActor> caveEnvironmentActors=new Dictionary<Enemy,CaveEnvironmentActor>();
         public bool EnemyShowsHealthBar(Enemy enemy){
-            if(enemy==null||!enemy.active||enemy.dormant||enemy.hp<=0||enemy.passive)return false;
+            if(enemy==null||!enemy.active||enemy.dormant||enemy.hp<=0)return false;
+            if(enemy.passive){
+                // Normal extractors buff their encounter and can be broken with ordinary attacks.
+                if(enemy.sourceNPC!="NUI_EL_EXTRACTOR_NORMAL_A"&&enemy.sourceNPC!="NUI_EL_EXTRACTOR_NORMAL_B")return false;
+                return CoreHardBuffDeviceDamageableR1417(enemy)&&!EnemyHasNpcInvincibility(enemy);
+            }
+            if(enemy.sourceNPC=="NUI_EL_POWER_PLANT"||CoreHardExtractorV21(enemy.sourceNPC))
+                return !string.IsNullOrEmpty(enemy.npcState)&&!EnemyHasNpcInvincibility(enemy);
             if(FactoryPressIdV569(enemy.sourceNPC)||IsRegionMirror(enemy)||IsPeitaCrossbow(enemy)||IsHamelSurvivalSpawner(enemy))return false;
+            if(enemy.sourceNPC=="NUI_ALTERA_MINE"||enemy.sourceNPC=="NUI_SHOCK_STICK")
+                return !EnemyHasNpcInvincibility(enemy);
             // Summons may be active even when the same hazard's room placement is passive.
             // The gate switch uses damage to signal the gate, then restores its health.
             switch(enemy.kind){
+                case "golem_stone":
+                case "golem_stone_rage":
+                    // A hanging golem is a protected ceiling trap until it drops.
+                    return !PeitaRageStoneProtected(enemy);
                 case "down-stone-trap":
                 case "down-stone-trap-besma":
                     // Room entry can draw before the suspended stone's first AI tick.
@@ -36,6 +49,9 @@ namespace ElswordPixel {
             }
         }
         public bool EnemyHasNpcInvincibility(Enemy enemy){
+            // The countdown commits on state entry, before the next animation sample.
+            if(enemy!=null&&enemy.sourceNPC=="NUI_ALTERA_MINE"&&
+                (enemy.npcState=="ALTERA_MINE_READY_EXPLODE"||enemy.npcState=="ALTERA_MINE_EXPLODE"))return true;
             // Both factory presses run a permanent hazard cycle and have no damage or death state.
             if(enemy!=null&&FactoryPressIdV569(enemy.sourceNPC))return true;
             if(PeitaRageStoneProtected(enemy)||PeitaManaEaterProtected(enemy)||PeitaSpecialProtected(enemy)||ExitGateProtected(enemy)||SwampActorHiddenV39(enemy)||FactoryEventSourceInvincibleV21(enemy))return true;
@@ -80,6 +96,12 @@ namespace ElswordPixel {
                 TickNpcRule(enemy,dt);return true;
             }
             if(state.allowAirborne&&!Grounded(enemy)){
+                // The Dragon Road patrols can start these same air states from
+                // a planned step jump. Let that owner keep steering to its
+                // landing; ordinary airborne attacks still use the source rule.
+                if(CurrentRoom.id.StartsWith("dragon-road-",StringComparison.Ordinal)&&
+                    npcTraversal.TryGetValue(enemy,out var travel)&&travel.destination>=0&&
+                    (travel.phase==1||travel.phase==2)&&travel.sourceState==state.id)return false;
                 float clock=enemy.clock;TickEnemyCore(enemy,dt);
                 // Core already runs the rule if this packet lands. Do not
                 // advance a second time or dispatch after a reaction/state end.

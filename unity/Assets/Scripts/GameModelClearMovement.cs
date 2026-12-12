@@ -31,7 +31,7 @@ namespace ElswordPixel {
             float move = Finite(input.move) ? Clamp(input.move, -1, 1) : 0;
             bool grounded = Grounded(player);
             float previousClock = player.clock;
-            player.clock += dt;
+            player.clock += dt * PlayerMotionTempo;
             landing = Math.Max(0, landing - dt);
             if (grounded && input.jump) {
                 airborneDash = input.dash && move != 0;
@@ -46,9 +46,7 @@ namespace ElswordPixel {
             } else if (input.drop && grounded && NativeTerrain) {
                 var floor = SurfaceBelow(player.x, player.y + .1f);
                 if (floor != null && floor.platform) {
-                    player.dropThrough = .25f;
-                    player.groundLine = -1;
-                    player.y -= .1f;
+                    BeginPlatformDrop(player);
                     player.vy = -20;
                     player.state = CombatState.Airborne;
                 }
@@ -61,7 +59,7 @@ namespace ElswordPixel {
             float oldX = player.x;
             IntegrateBody(player, dt, true);
             TickPeitaFallRecovery();
-            if (player.clip == "walk") player.clock = previousClock + Math.Abs(player.x - oldX) / GroundWalkSpeed;
+            if (player.clip == "walk") player.clock = previousClock + Math.Abs(player.x - oldX) / GroundWalkSpeed * PlayerMotionTempo;
         }
     }
 }

@@ -69,6 +69,7 @@ namespace ElswordPixel
             if(paused)return;
             string clipId=game.player.clip;float current=game.player.clock;
             bool changed=clipId!=audioHeroClip||current+.0001f<audioHeroClock;
+            TickBladeMasterAudio(clipId,changed);
             float before=changed?-.00001f:audioHeroClock;
             SoundTimeline timeline;
             if(audioTimelines.TryGetValue(clipId,out timeline)&&timeline.events!=null)
@@ -134,9 +135,9 @@ namespace ElswordPixel
             if(audioMuted||game.paused)return false;AudioClip clip;if(!audioClips.TryGetValue(sound.sound,out clip))return false;
             float now=Time.unscaledTime,last;float minimum=importance>=150?.12f:.065f;
             if(audioLastPlayed.TryGetValue(sound.sound,out last)&&now-last<minimum)return false;
-            SoundVoice selected=null;
-            if(importance==20)foreach(var voice in audioVoices)
-                if(voice.impact&&voice.source.isPlaying&&voice.source.clip==clip&&voice.importance==importance){selected=voice;break;}
+            SoundVoice selected=null;
+            if(importance==20)foreach(var voice in audioVoices)
+                if(voice.impact&&voice.source.isPlaying&&voice.source.clip==clip&&voice.importance==importance){selected=voice;break;}
             if(selected==null)foreach(var v in audioVoices)if(v.impact==(importance<=20)&&!v.source.isPlaying){selected=v;break;}
             if(selected==null){foreach(var v in audioVoices)if(v.impact==(importance<=20)&&v.importance>=importance&&(selected==null||v.importance>selected.importance||v.importance==selected.importance&&v.started<selected.started))selected=v;}
             if(selected==null){AudioDroppedVoices++;return false;}

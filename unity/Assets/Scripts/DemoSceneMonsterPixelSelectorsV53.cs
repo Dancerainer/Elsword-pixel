@@ -108,21 +108,35 @@ namespace ElswordPixel {
         static readonly string[] PixelBackDownMotions={"DamageDownBack","DamageDown","DamageAirDownLanding","DamageDownFront"};
         static readonly string[] PixelFrontRiseMotions={"DamageStandUpFront","DamageStandUp","DamageStandUpBack","DamageDownFront","DamageDown"};
         static readonly string[] PixelBackRiseMotions={"DamageStandUpBack","DamageStandUp","DamageStandUpFront","DamageDownBack","DamageDown"};
+        static readonly string[] PixelFrontDeathMotions={"Death","Broken","DamageDownFront","DamageDown","DamageDownBack","DamageAirDownLanding"};
+        static readonly string[] PixelBackDeathMotions={"Death","Broken","DamageDownBack","DamageDown","DamageDownFront","DamageAirDownLanding"};
+        static readonly string[] PixelAirDeathMotions={"DamageAirDownLanding","DamageAirDown","Death","Broken","DamageDownFront","DamageDown"};
+
+        static bool IsMonsterLocomotionPose(string motion){
+            return motion=="Wait"||motion=="Walk"||motion=="WaitStart";
+        }
 
         void PreserveMonsterReactionPixels()
         {
             if(game==null)return;
+            bool altera=game.CurrentRoom.id.StartsWith("Dungeon_Altera_",StringComparison.Ordinal);
             for(int i=0;i<game.enemies.Count&&i<enemyViews.Count;i++){
                 var actor=game.enemies[i];
                 var carrier=enemyViews[i];
-                if(actor.hp<=0||!actor.active||actor.dormant||actor.isGate||actor.passive||
+                if(!actor.active||actor.dormant||actor.isGate||actor.passive||
                    !carrier||!carrier.enabled||!carrier.gameObject.activeInHierarchy||
-                   monsterPixelSourceHiddenV53.Contains(actor)||monsterPixelSelectionsV53.ContainsKey(actor))continue;
+                   monsterPixelSourceHiddenV53.Contains(actor))continue;
+                // Some Altera room renderers hold the last locomotion frame
+                // between a hit and their next AI state. Physics already owns
+                // the actor during that interval, including the killing frame.
+                if(monsterPixelSelectionsV53.TryGetValue(actor,out var previous)&&
+                   (!altera||!IsMonsterLocomotionPose(previous.motion)))continue;
 
                 string[] motions;
                 switch(actor.state){
                     case CombatState.Airborne:
                         bool launched=actor.clip=="launched"||actor.knockdownOnLanding;
+                        if(previous!=null&&!launched)continue;
                         motions=actor.vy>0?(launched?PixelLaunchMotions:PixelRiseMotions):
                             (launched?PixelInjuredDropMotions:PixelDropMotions);
                         break;
@@ -136,6 +150,13 @@ namespace ElswordPixel {
                     case CombatState.GettingUp:
                         motions=actor.originalHitBackV45?PixelBackRiseMotions:PixelFrontRiseMotions;
                         break;
+                    case CombatState.Dead:
+                        // Resource damage (burn/bleed) can kill an armored actor
+                        // without creating a typed hit record. Keep that corpse
+                        // on its whole-body raster through the normal fade.
+                        motions=actor.originalHitAirV45?PixelAirDeathMotions:
+                            actor.originalHitBackV45?PixelBackDeathMotions:PixelFrontDeathMotions;
+                        break;
                     default:
                         continue;
                 }
@@ -144,23 +165,23 @@ namespace ElswordPixel {
                     var library=MonsterPixelLibraryV53(definition);
                     if(OriginalReactionV45.TryPhysicalOrCommittedV45(actor,out var hurt,out float clock)){
                         string source=library.TryClip(hurt.motion,out _)?hurt.motion:hurt.rendered;
-                        if(library.TryClip(source,out _)&&
+                        if((previous==null||!IsMonsterLocomotionPose(source))&&library.TryClip(source,out _)&&
                            RecordMonsterPixelSourceV53(actor,carrier,"Pose/OriginalReactionV45",actor.clip,source,clock))continue;
                     }
                     bool selected=false;
                     foreach(string motion in motions){
                         if(!library.TryClip(motion,out var clip))continue;
-                        float phase=actor.clock;
+                        float phase=actor.state==CombatState.Dead?actor.deathTime:actor.clock;
                         if(actor.state==CombatState.Knockdown)phase=clip.duration;
                         else if(actor.state==CombatState.GettingUp)
                             phase=clip.duration*Mathf.Clamp01(1-actor.recoveryTime/game.EnemyRecoveryDuration(actor));
                         selected=RecordMonsterPixelSourceV53(actor,carrier,"Pose/PhysicalReaction",actor.clip,motion,
-                            Mathf.Clamp(phase,0,clip.duration));
+                            Mathf.Clamp(phase,0,clip.duration),previous!=null?previous.facing:0);
                         break;
                     }
                     // Some stationary or flying species have no damage raster of
                     // their own. They keep their current skin through that pose.
-                    if(!selected)RecordMonsterPixelSourceV53(actor,carrier,"Pose/PhysicalReactionHold",actor.clip,definition.standingMotion,0);
+                    if(!selected&&previous==null)RecordMonsterPixelSourceV53(actor,carrier,"Pose/PhysicalReactionHold",actor.clip,definition.standingMotion,0);
                 }catch(Exception error){
                     FailMonsterPixelV53(actor,"Pose/PhysicalReaction",actor.clip,"",actor.clock,error);
                 }
@@ -249,7 +270,10 @@ namespace ElswordPixel {
                     var track=Array.Find(fairyPixelClockBankV53.tracks,t=>t.alias==frame.alias);
                     if(track==null||track.duration<=0)throw new InvalidOperationException("Missing original Guardian source alias "+frame.alias);
                     float clock=track.loop?Mathf.Repeat(frame.sourceClock,track.duration):Mathf.Clamp(frame.sourceClock,0,track.duration);
-                    RecordMonsterPixelSourceV53(actor,enemyViews[i],"Fairy/V33-final-source-frame",frame.alias,track.animation,clock,frame.facing);
+                    // The old parts frame stores the gameplay direction. The whole
+                    // Guardian atlas faces left and must use its registered sign,
+                    // including when transitioning into or out of a hit reaction.
+                    RecordMonsterPixelSourceV53(actor,enemyViews[i],"Fairy/V33-final-source-frame",frame.alias,track.animation,clock);
                 }catch(Exception error){FailMonsterPixelV53(actor,"Fairy/V33-final-source-frame",actor.clip,"",actor.clock,error);}
             }
         }

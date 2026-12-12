@@ -1,0 +1,2519 @@
+{
+  "schema": "source-phase-whole-library-candidate-v21-r1",
+  "id": "nasod-watch",
+  "sourceNPC": "NUI_NASOD_WATCH",
+  "sourceRulesSha256": "863c195c11bd11aef5c7a57bddbf0e05a27590369b7fbcf5e7b9d72675f5ae72",
+  "fixedSourceFacing": "+X",
+  "logicalScale": 1,
+  "expectedModelVisualScale": 1,
+  "sourceVisualSampleEpsilon": 1e-06,
+  "paintedWholeKeys": 44,
+  "sourceMotionCount": 16,
+  "sourceStateCount": 28,
+  "sourcePoseSamples": 79,
+  "automaticSpawnFacingMirror": false,
+  "sourceOriginAlreadyRegistered": true,
+  "sourceClockChanged": false,
+  "artApproved": true,
+  "sampledPhaseSequenceApproved": true,
+  "animationLibraryComplete": true,
+  "animationLibraryApproved": false,
+  "nativeEquivalent": false,
+  "runtimeAdmitted": false,
+  "artAndSampledPhaseReview": {
+    "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-watch-recovery-v21-r1\\selected-library-independent-root-r2\\review.json",
+    "sha256": "40ff2920836a503f36aeaf7381d79e4c71637b7d981169bfbe59d8ce5eea81f2"
+  },
+  "keys": [
+    {
+      "key": "neutral",
+      "file": "whole/neutral.png",
+      "png": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-watch-recovery-v21-r1\\runtime-candidate-r1\\library\\whole\\neutral.png",
+        "sha256": "e674a2d8c487728deb075a5290e130a1e78b5653de167767916bd8da9baae005"
+      },
+      "rgbaSha256": "31804bd8b48e22a6d7310f5c7d812351e2fd1b863ebd91d4bad16bfac0663de4",
+      "width": 30,
+      "height": 38,
+      "anchor": [
+        16.535714285714285,
+        37.953571098189514
+      ]
+    },
+    {
+      "key": "walk-00",
+      "file": "whole/walk-00.png",
+      "png": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-watch-recovery-v21-r1\\runtime-candidate-r1\\library\\whole\\walk-00.png",
+        "sha256": "f920430da5a8006d3f7f125552b45a43f806d9afb6e44d53d9ae132c81892ea4"
+      },
+      "rgbaSha256": "dc74e80196ed21668ce690a909e289698905550459bd10e4397f921bd14b988b",
+      "width": 47,
+      "height": 48,
+      "anchor": [
+        15.0,
+        45.953571098189514
+      ]
+    },
+    {
+      "key": "walk-01",
+      "file": "whole/walk-01.png",
+      "png": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-watch-recovery-v21-r1\\runtime-candidate-r1\\library\\whole\\walk-01.png",
+        "sha256": "d0f4173a3cdc6f31f7ef95d81092e005c9ac3a9f2f43ba81dce9872fe088f6d4"
+      },
+      "rgbaSha256": "62fafc59beb1a1082ef1d907500d8292cdce130f5c142ed07e77e0acb188e2bf",
+      "width": 60,
+      "height": 57,
+      "anchor": [
+        30.058823529411764,
+        51.00938741528064
+      ]
+    },
+    {
+      "key": "walk-02",
+      "file": "whole/walk-02.png",
+      "png": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-watch-recovery-v21-r1\\runtime-candidate-r1\\library\\whole\\walk-02.png",
+        "sha256": "5fa0d68319a3ae37d7a913596abdab3a296fb9731fbbcf13b475ac0f97098c26"
+      },
+      "rgbaSha256": "a5e14c54cc50f3db35ef809e5302773c6213e22a03ae77cde03fee2c03ee725d",
+      "width": 57,
+      "height": 55,
+      "anchor": [
+        30.214285714285715,
+        52.06520373237177
+      ]
+    },
+    {
+      "key": "walk-03",
+      "file": "whole/walk-03.png",
+      "png": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-watch-recovery-v21-r1\\runtime-candidate-r1\\library\\whole\\walk-03.png",
+        "sha256": "12cb6b854eba51dff3ab556d563e4942c9583004af65c655d022a5827016b472"
+      },
+      "rgbaSha256": "74c576337700ac3acd3b0b09375b690a3d6cc25d8b4171c23078e4e9b3ff3b53",
+      "width": 59,
+      "height": 50,
+      "anchor": [
+        26.0,
+        45.06520373237177
+      ]
+    },
+    {
+      "key": "walk-04",
+      "file": "whole/walk-04.png",
+      "png": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-watch-recovery-v21-r1\\runtime-candidate-r1\\library\\whole\\walk-04.png",
+        "sha256": "cd5f7e79cc3c6ee0f65a15f652154dfee363613cf37bf4c592e0d7d9d85c58f2"
+      },
+      "rgbaSha256": "d1417ba6cbd353637f42123967c3f48fb7dee4f3775bb0dcba2b2980fb890cfe",
+      "width": 50,
+      "height": 50,
+      "anchor": [
+        22.466666666666665,
+        47.127310574553604
+      ]
+    },
+    {
+      "key": "walk-05",
+      "file": "whole/walk-05.png",
+      "png": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-watch-recovery-v21-r1\\runtime-candidate-r1\\library\\whole\\walk-05.png",
+        "sha256": "8acd634709d22d222191f21f44f5dd8d44eb7e36d879d9edf043ffe24487eb7c"
+      },
+      "rgbaSha256": "512e910bfba102263a53bdd234639c979aa839fbb227af2cd028f44e136dd69d",
+      "width": 61,
+      "height": 60,
+      "anchor": [
+        30.307692307692307,
+        51.127310574553604
+      ]
+    },
+    {
+      "key": "walk-06",
+      "file": "whole/walk-06.png",
+      "png": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-watch-recovery-v21-r1\\runtime-candidate-r1\\library\\whole\\walk-06.png",
+        "sha256": "12b5b9360390e84e251ec2ce7d55ae97b9dd989713d31b4c589c893e5c761796"
+      },
+      "rgbaSha256": "883a7f2c91364ad2c28550ac4342d84e0ef531e956ddaab9b7b496ea4694f203",
+      "width": 51,
+      "height": 54,
+      "anchor": [
+        15.114285714285714,
+        53.30105005091769
+      ]
+    },
+    {
+      "key": "walk-07",
+      "file": "whole/walk-07.png",
+      "png": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-watch-recovery-v21-r1\\runtime-candidate-r1\\library\\whole\\walk-07.png",
+        "sha256": "8d9a4f962980fe520868a46b0bfde2e2ec2b8865f395e31661d72be792fe8f44"
+      },
+      "rgbaSha256": "3213e5334432760f46f9548626b703079d26c0b4dd988f03e305791d4189d5c3",
+      "width": 46,
+      "height": 55,
+      "anchor": [
+        15.4,
+        45.95231626300544
+      ]
+    },
+    {
+      "key": "ready-00",
+      "file": "whole/ready-00.png",
+      "png": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-watch-recovery-v21-r1\\runtime-candidate-r1\\library\\whole\\ready-00.png",
+        "sha256": "022dd1ae9a6ebce401e64beff986f441c8f045ef64f52d6bbedcb048de405ee1"
+      },
+      "rgbaSha256": "ac58a6a5c2ba4bceacdf8cc3cb3496fbbb22a5816add06af165c5ecc5a8d8d75",
+      "width": 45,
+      "height": 45,
+      "anchor": [
+        19.07142857142857,
+        44.953571098189514
+      ]
+    },
+    {
+      "key": "ready-01",
+      "file": "whole/ready-01.png",
+      "png": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-watch-recovery-v21-r1\\runtime-candidate-r1\\library\\whole\\ready-01.png",
+        "sha256": "a87d911e90bb32b7485402c4025bbee8f2945f5a8de6d437eef078c802c6aa28"
+      },
+      "rgbaSha256": "0778288f3b24dd40aca8c4aa17d20d41352bf2707f09f3d920526ff4cb1f6fbb",
+      "width": 55,
+      "height": 47,
+      "anchor": [
+        29.0,
+        46.953571098189514
+      ]
+    },
+    {
+      "key": "ready-02",
+      "file": "whole/ready-02.png",
+      "png": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-watch-recovery-v21-r1\\runtime-candidate-r1\\library\\whole\\ready-02.png",
+        "sha256": "12fdd726465d16bdfadeccdad61910c00d434a310a942bf21cb51f0fb2cb288a"
+      },
+      "rgbaSha256": "b27ac28b78dfbe5176a9169aa6255319b844014ec9d6449a26853524fe55cfcb",
+      "width": 43,
+      "height": 47,
+      "anchor": [
+        14.5,
+        45.953571098189514
+      ]
+    },
+    {
+      "key": "ready-03",
+      "file": "whole/ready-03.png",
+      "png": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-watch-recovery-v21-r1\\runtime-candidate-r1\\library\\whole\\ready-03.png",
+        "sha256": "495bc668643ed36a6d212d7a9c1db0c178bbf2e38dbbba9241f8e19a9ae012c9"
+      },
+      "rgbaSha256": "43a32a1b70bdae412085e0d075b5357fbb11f0b22511ce87844fbdd3709bb72a",
+      "width": 52,
+      "height": 51,
+      "anchor": [
+        25.615384615384617,
+        48.953571098189514
+      ]
+    },
+    {
+      "key": "ready-04",
+      "file": "whole/ready-04.png",
+      "png": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-watch-recovery-v21-r1\\runtime-candidate-r1\\library\\whole\\ready-04.png",
+        "sha256": "489073d54ef393ec8d2c4041536691008f3b19b956a4a752a79d5b479c0241c6"
+      },
+      "rgbaSha256": "e474c57149817f35d53404ac808d6f74dd200e93b06a2ac079581a4467149e56",
+      "width": 32,
+      "height": 35,
+      "anchor": [
+        18.07142857142857,
+        34.95733560374171
+      ]
+    },
+    {
+      "key": "ready-05",
+      "file": "whole/ready-05.png",
+      "png": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-watch-recovery-v21-r1\\runtime-candidate-r1\\library\\whole\\ready-05.png",
+        "sha256": "8f96163a52165c8588e7c316fc626e167fa1f40e57bf94f5f0aea2f47e86b6ee"
+      },
+      "rgbaSha256": "ea366a4b8db5ad61100cd3b2d428985b0eba6e8003ad4e30337463b97091f116",
+      "width": 54,
+      "height": 47,
+      "anchor": [
+        25.266666666666666,
+        44.95608076855765
+      ]
+    },
+    {
+      "key": "ready-06",
+      "file": "whole/ready-06.png",
+      "png": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-watch-recovery-v21-r1\\runtime-candidate-r1\\library\\whole\\ready-06.png",
+        "sha256": "acce05d5329f635ddce3d789553adef67f5bf914956d04fe187bf8c589f86d5a"
+      },
+      "rgbaSha256": "f33926bf92c682f4d2a337088a4cba49fdb85fd11a9577a9b480d5e64e6b1aaf",
+      "width": 43,
+      "height": 47,
+      "anchor": [
+        13.25925925925926,
+        45.95608076855765
+      ]
+    },
+    {
+      "key": "ready-07",
+      "file": "whole/ready-07.png",
+      "png": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-watch-recovery-v21-r1\\runtime-candidate-r1\\library\\whole\\ready-07.png",
+        "sha256": "7c72ff9cb1057d8a3b4a5d1ef6bda63f5d04872c637cdcc7c2e9445f91f38b5f"
+      },
+      "rgbaSha256": "87c5138b689cfc4867a1c852cf79575920a4c9855e7331e55c1d7042d9cb65fe",
+      "width": 52,
+      "height": 36,
+      "anchor": [
+        26.88888888888889,
+        35.95733560374171
+      ]
+    },
+    {
+      "key": "fire-00",
+      "file": "whole/fire-00.png",
+      "png": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-watch-recovery-v21-r1\\runtime-candidate-r1\\library\\whole\\fire-00.png",
+        "sha256": "e1903ca6f7938dedcd2bfc8fafbd980ed23ee10b7d5ede7c4c6f8486e5f4e1f6"
+      },
+      "rgbaSha256": "7a0d54fdcd99fabd99c83b8353007934448338c31adc8dbbe740ffccd2bacd8e",
+      "width": 45,
+      "height": 49,
+      "anchor": [
+        20.0,
+        47.953571098189514
+      ]
+    },
+    {
+      "key": "fire-01",
+      "file": "whole/fire-01.png",
+      "png": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-watch-recovery-v21-r1\\runtime-candidate-r1\\library\\whole\\fire-01.png",
+        "sha256": "0af0b0e584e1726c98b0509bdd120c2826429fe9cf58d4a1cc162547b896d331"
+      },
+      "rgbaSha256": "9382bee4c00865ddad2e693afa6ea3c2a645cfa41ddaa80e1064cc9b1b4410e1",
+      "width": 51,
+      "height": 39,
+      "anchor": [
+        23.8,
+        37.95608076855765
+      ]
+    },
+    {
+      "key": "fire-02",
+      "file": "whole/fire-02.png",
+      "png": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-watch-recovery-v21-r1\\runtime-candidate-r1\\library\\whole\\fire-02.png",
+        "sha256": "8f82a8ee13d019274108c80f34d8f1b2d684498916f234db19143d12b2b038d6"
+      },
+      "rgbaSha256": "806fd03147bf0e3069d1d83c07c0627252f9f3ecc7d539f326f793807efaaa84",
+      "width": 47,
+      "height": 44,
+      "anchor": [
+        20.333333333333336,
+        43.95859043892578
+      ]
+    },
+    {
+      "key": "fire-03",
+      "file": "whole/fire-03.png",
+      "png": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-watch-recovery-v21-r1\\runtime-candidate-r1\\library\\whole\\fire-03.png",
+        "sha256": "6e2067a1d1010167d77081d7d80b743658ee3419d1f4c14a89a18f75a48653fe"
+      },
+      "rgbaSha256": "d9aa209b4cbd5e086e9fce26a4e70809c85145ba7fbea684b88fba42b7231e3b",
+      "width": 47,
+      "height": 43,
+      "anchor": [
+        21.57142857142857,
+        42.95859043892578
+      ]
+    },
+    {
+      "key": "fire-04",
+      "file": "whole/fire-04.png",
+      "png": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-watch-recovery-v21-r1\\runtime-candidate-r1\\library\\whole\\fire-04.png",
+        "sha256": "62e1183f6eb9b06b300ff05484dd5f780de4f87864aaadaa3ac80e9be4d321e2"
+      },
+      "rgbaSha256": "b6034f5ece145325a8690c6d8e239ee32c8bbbca59b8d642f799d82ebcaf0610",
+      "width": 39,
+      "height": 40,
+      "anchor": [
+        13.777777777777777,
+        39.95859043892578
+      ]
+    },
+    {
+      "key": "fire-05",
+      "file": "whole/fire-05.png",
+      "png": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-watch-recovery-v21-r1\\runtime-candidate-r1\\library\\whole\\fire-05.png",
+        "sha256": "1426d953c0e9cea6ed64c020187f5e587450390ded5e0e3cad88505a37900f10"
+      },
+      "rgbaSha256": "34befd1deeb2c9a68ed5a2bac4f41fd94b71002d1257aebe5fff16b552db575b",
+      "width": 48,
+      "height": 42,
+      "anchor": [
+        24.333333333333332,
+        41.95859043892578
+      ]
+    },
+    {
+      "key": "fire-06",
+      "file": "whole/fire-06.png",
+      "png": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-watch-recovery-v21-r1\\runtime-candidate-r1\\library\\whole\\fire-06.png",
+        "sha256": "c320699f15bd5db23c733ced0fe771684f316526236379e0185cd56d640b7da3"
+      },
+      "rgbaSha256": "47fbb3e480686f9edade46f4485a1ab570599bb7af557afd31dd813e2eb75064",
+      "width": 39,
+      "height": 38,
+      "anchor": [
+        15.37037037037037,
+        36.95859043892578
+      ]
+    },
+    {
+      "key": "fire-07",
+      "file": "whole/fire-07.png",
+      "png": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-watch-recovery-v21-r1\\runtime-candidate-r1\\library\\whole\\fire-07.png",
+        "sha256": "85765f3885acce853fc85f4b56c86c9bb74668a06a31c68c23b8ae20f66e9fe8"
+      },
+      "rgbaSha256": "19a8e2e1a43805caf5f0beb816446d5a5ee98327a09dda4bf5eff633e5312de1",
+      "width": 43,
+      "height": 46,
+      "anchor": [
+        18.407407407407405,
+        44.95859043892578
+      ]
+    },
+    {
+      "key": "fire-08",
+      "file": "whole/fire-08.png",
+      "png": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-watch-recovery-v21-r1\\runtime-candidate-r1\\library\\whole\\fire-08.png",
+        "sha256": "6d1ad39abafc5b73a4a207c35f89ca9e2f4e3e60b8ec49e3eceb80fa1364f143"
+      },
+      "rgbaSha256": "898dddf4fdc437b8fa7705bbfdd81fb19c27dace44721b494b75928bac0ce58c",
+      "width": 46,
+      "height": 44,
+      "anchor": [
+        22.10344827586207,
+        42.95608076855765
+      ]
+    },
+    {
+      "key": "fire-09",
+      "file": "whole/fire-09.png",
+      "png": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-watch-recovery-v21-r1\\runtime-candidate-r1\\library\\whole\\fire-09.png",
+        "sha256": "6b93e24281ec143cd81f1b06ec69e6a49bd0c5453883950fa5ef31a3ee0dddcd"
+      },
+      "rgbaSha256": "977de9671ad9224e6a0493b34c6888d6d2a8c0f800c56fd83331c10bad97ea54",
+      "width": 51,
+      "height": 43,
+      "anchor": [
+        29.53333333333333,
+        42.95608076855765
+      ]
+    },
+    {
+      "key": "fire-10",
+      "file": "whole/fire-10.png",
+      "png": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-watch-recovery-v21-r1\\runtime-candidate-r1\\library\\whole\\fire-10.png",
+        "sha256": "d51d9dd25a530f1a2bdde29a7525a00c487762d84f09d7508241290f32d384cc"
+      },
+      "rgbaSha256": "58b14f159209434a1b1ca4fb2974f5155808b9b8832c03664f6afb53485f7f18",
+      "width": 44,
+      "height": 45,
+      "anchor": [
+        25.0,
+        42.95733560374171
+      ]
+    },
+    {
+      "key": "fire-11",
+      "file": "whole/fire-11.png",
+      "png": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-watch-recovery-v21-r1\\runtime-candidate-r1\\library\\whole\\fire-11.png",
+        "sha256": "9a5c1884457293bd8ee2721c0184aab40dffcb7d9c83f404f8fb6516e99fac10"
+      },
+      "rgbaSha256": "9daa4adfbb7bfad16173c4e502af537876d3a1c8d6cbdf2fa188b63ff88844e1",
+      "width": 49,
+      "height": 45,
+      "anchor": [
+        29.464285714285715,
+        43.95608076855765
+      ]
+    },
+    {
+      "key": "reaction-00",
+      "file": "whole/reaction-00.png",
+      "png": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-watch-recovery-v21-r1\\runtime-candidate-r1\\library\\whole\\reaction-00.png",
+        "sha256": "0212e7b010d7df5945b47ba22752d4d8a28ef9e0d024e62bd863c943d7ccc7d5"
+      },
+      "rgbaSha256": "443b592bbcff6dfb21faac420f36a1ece0a9ac8123476dc79963827f45814131",
+      "width": 37,
+      "height": 44,
+      "anchor": [
+        17.0,
+        43.89930523435091
+      ]
+    },
+    {
+      "key": "reaction-01",
+      "file": "whole/reaction-01.png",
+      "png": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-watch-recovery-v21-r1\\runtime-candidate-r1\\library\\whole\\reaction-01.png",
+        "sha256": "7b49b10b60d7deeb9a53b7bcd9b838fb7884b07a02c5df0154a4dd6051f0b3e7"
+      },
+      "rgbaSha256": "ee48e88fd5f0a9de1022ed0475f91af776a6bb901a8f105a1de7f10a13de94e5",
+      "width": 37,
+      "height": 50,
+      "anchor": [
+        24.0,
+        47.05851617007723
+      ]
+    },
+    {
+      "key": "reaction-02",
+      "file": "whole/reaction-02.png",
+      "png": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-watch-recovery-v21-r1\\runtime-candidate-r1\\library\\whole\\reaction-02.png",
+        "sha256": "53e63995abe3c2af8ad9edfbaa4dc47ffcdcb7153d223a5fe473722d194024eb"
+      },
+      "rgbaSha256": "0e95e09fb44a1802dec3b6f89a912f79d84c79e5feda6a8754a0b73e43455aaa",
+      "width": 43,
+      "height": 50,
+      "anchor": [
+        12.450000000000001,
+        50.953571098189514
+      ]
+    },
+    {
+      "key": "reaction-03",
+      "file": "whole/reaction-03.png",
+      "png": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-watch-recovery-v21-r1\\runtime-candidate-r1\\library\\whole\\reaction-03.png",
+        "sha256": "1b591bf3bd15653d2a23354ccb55c6d00061fc0910edcb6ea2607134f91b32f2"
+      },
+      "rgbaSha256": "497e6f5e373edd2764dfdadfa64b15db470c69246d8ee3a0d55887907f90e131",
+      "width": 53,
+      "height": 50,
+      "anchor": [
+        23.558139534883722,
+        52.29679768778225
+      ]
+    },
+    {
+      "key": "reaction-04",
+      "file": "whole/reaction-04.png",
+      "png": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-watch-recovery-v21-r1\\runtime-candidate-r1\\library\\whole\\reaction-04.png",
+        "sha256": "f0fad21dd631db438fc86a4eda363c15cac8d266aba3408210be2760ffd0fcef"
+      },
+      "rgbaSha256": "792adca00c8e4b23f1f094c05b61639c58a04728ed05defc1fa53777fae76432",
+      "width": 46,
+      "height": 43,
+      "anchor": [
+        27.0,
+        48.36285687855161
+      ]
+    },
+    {
+      "key": "reaction-05",
+      "file": "whole/reaction-05.png",
+      "png": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-watch-recovery-v21-r1\\runtime-candidate-r1\\library\\whole\\reaction-05.png",
+        "sha256": "9e3a89f5bb3c9a39f8aa485f882ec55b8fd563024c24c09c1d7fc97f77466a79"
+      },
+      "rgbaSha256": "8b877b5e4a77708c4d3722b65156400ee8a6dbe0f17b50f70e862de129ccb1e2",
+      "width": 37,
+      "height": 49,
+      "anchor": [
+        14.0,
+        41.953571098189514
+      ]
+    },
+    {
+      "key": "reaction-06",
+      "file": "whole/reaction-06.png",
+      "png": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-watch-recovery-v21-r1\\runtime-candidate-r1\\library\\whole\\reaction-06.png",
+        "sha256": "46544c45ef97fac03b3fc33c694fa911d9ca06cee1ea5cef191ba388be839677"
+      },
+      "rgbaSha256": "313c33c4e1fb8a035f98daea631240393ad6427d908e561b50610ae0ee9fd47b",
+      "width": 36,
+      "height": 50,
+      "anchor": [
+        13.478260869565217,
+        42.14177709362256
+      ]
+    },
+    {
+      "key": "reaction-07",
+      "file": "whole/reaction-07.png",
+      "png": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-watch-recovery-v21-r1\\runtime-candidate-r1\\library\\whole\\reaction-07.png",
+        "sha256": "a92c24d3d84ddc311656af3079b6871efff6895d1898d2afe1b3e80303363012"
+      },
+      "rgbaSha256": "6b0a860125bd4e9d9ce9a78def616c81d441cf8b0329c545c20716efea8e7575",
+      "width": 47,
+      "height": 49,
+      "anchor": [
+        24.0,
+        56.372172302431615
+      ]
+    },
+    {
+      "key": "standup-00",
+      "file": "whole/standup-00.png",
+      "png": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-watch-recovery-v21-r1\\runtime-candidate-r1\\library\\whole\\standup-00.png",
+        "sha256": "956a9b56f65d8bd3abd0696800a7ca6e5dc2ab24cec933b3250c8164e07ef8f2"
+      },
+      "rgbaSha256": "cc44bb3eb98a91ad1099ec67e50a9d37f7656cc13ea357cc952019c7af8731da",
+      "width": 52,
+      "height": 44,
+      "anchor": [
+        31.767441860465116,
+        55.953571098189514
+      ]
+    },
+    {
+      "key": "standup-02",
+      "file": "whole/standup-02.png",
+      "png": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-watch-recovery-v21-r1\\runtime-candidate-r1\\library\\whole\\standup-02.png",
+        "sha256": "4d270811f4f9eb97478f385bacc30935f4ebe4060d495c6adcb95bb4310ca809"
+      },
+      "rgbaSha256": "7a5ee3fb77d9d88f7bde5439d7cacd2941c9c89de0b57c95d2fda3f0f5099f9a",
+      "width": 50,
+      "height": 49,
+      "anchor": [
+        31.0,
+        47.60992023112052
+      ]
+    },
+    {
+      "key": "standup-03",
+      "file": "whole/standup-03.png",
+      "png": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-watch-recovery-v21-r1\\runtime-candidate-r1\\library\\whole\\standup-03.png",
+        "sha256": "ac20f984ffc8d40a06a78ea6ac2be50b25a26787fd2a231422c7bbe89a1c6561"
+      },
+      "rgbaSha256": "573a381cf05c76f782c91210f98805e1b0f65916687fbcd2f7d69b9693f8205f",
+      "width": 52,
+      "height": 53,
+      "anchor": [
+        29.0,
+        45.086011528493614
+      ]
+    },
+    {
+      "key": "jump-00",
+      "file": "whole/jump-00.png",
+      "png": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-watch-recovery-v21-r1\\runtime-candidate-r1\\library\\whole\\jump-00.png",
+        "sha256": "b757ac250b87dc68d9aa528aab9786d19789e946ed5d2e9d0242774d29fc5c46"
+      },
+      "rgbaSha256": "922dc55488d121e65d427da48b39c8926574ed8a9d285af6fcb59743556ee96e",
+      "width": 41,
+      "height": 42,
+      "anchor": [
+        19.487179487179485,
+        37.953571098189514
+      ]
+    },
+    {
+      "key": "jump-01",
+      "file": "whole/jump-01.png",
+      "png": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-watch-recovery-v21-r1\\runtime-candidate-r1\\library\\whole\\jump-01.png",
+        "sha256": "ef1399b689b21f016ba012886c107adbdff34ae9300ef04e4b3e59a9e13773dd"
+      },
+      "rgbaSha256": "3995e1395c315177a617ec74b7b1f1b61eef6626bdbedf5b4704bb6de660f90d",
+      "width": 43,
+      "height": 42,
+      "anchor": [
+        26.0,
+        36.05851617007723
+      ]
+    },
+    {
+      "key": "jump-02",
+      "file": "whole/jump-02.png",
+      "png": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-watch-recovery-v21-r1\\runtime-candidate-r1\\library\\whole\\jump-02.png",
+        "sha256": "9c7770af72f1e9bf854d30f7ee7d843b7d136a4d8ccec3e1770c8643f6995093"
+      },
+      "rgbaSha256": "244c9aaf0b0afe19a79efa7afb659fb1e1e2775b92a840500c56657380d3f5e3",
+      "width": 46,
+      "height": 50,
+      "anchor": [
+        25.157894736842103,
+        49.130787881135426
+      ]
+    },
+    {
+      "key": "jump-03",
+      "file": "whole/jump-03.png",
+      "png": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-watch-recovery-v21-r1\\runtime-candidate-r1\\library\\whole\\jump-03.png",
+        "sha256": "781841c4214c8885c91b65539bef05118966bde0766ddc9b573dd5f4f36b1560"
+      },
+      "rgbaSha256": "3f4d02998f671f452d115caa7a8454c2f14bb0820e82db46fa10e8adbdf51c24",
+      "width": 49,
+      "height": 41,
+      "anchor": [
+        26.354838709677416,
+        36.953571098189514
+      ]
+    }
+  ],
+  "motions": [
+    {
+      "id": "Wait",
+      "sourceMotionDuration": 0.6666666666666666,
+      "sourceMotionDurationOriginal": 0.6666666666666666,
+      "phases": [
+        {
+          "sourcePose": "pose-000",
+          "paintedWholeKey": "neutral",
+          "reuseBasis": "original approved neutral",
+          "sourceTimeOriginal": 0.0,
+          "sourcePhaseClock": 0.0,
+          "anchor": [
+            16.535714285714285,
+            37.953571098189514
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        }
+      ]
+    },
+    {
+      "id": "AttackA_Fire",
+      "sourceMotionDuration": 1.1,
+      "sourceMotionDurationOriginal": 1.1,
+      "phases": [
+        {
+          "sourcePose": "pose-001",
+          "paintedWholeKey": "fire-00",
+          "reuseBasis": "independently accepted direct whole phase",
+          "sourceTimeOriginal": 0.0,
+          "sourcePhaseClock": 0.0,
+          "anchor": [
+            20.0,
+            47.953571098189514
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "pose-002",
+          "paintedWholeKey": "fire-01",
+          "reuseBasis": "independently accepted direct whole phase",
+          "sourceTimeOriginal": 0.1,
+          "sourcePhaseClock": 0.1,
+          "anchor": [
+            23.8,
+            37.95608076855765
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "pose-003",
+          "paintedWholeKey": "fire-02",
+          "reuseBasis": "independently accepted direct whole phase",
+          "sourceTimeOriginal": 0.2,
+          "sourcePhaseClock": 0.2,
+          "anchor": [
+            20.333333333333336,
+            43.95859043892578
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "pose-004",
+          "paintedWholeKey": "fire-03",
+          "reuseBasis": "independently accepted direct whole phase",
+          "sourceTimeOriginal": 0.3,
+          "sourcePhaseClock": 0.3,
+          "anchor": [
+            21.57142857142857,
+            42.95859043892578
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "pose-005",
+          "paintedWholeKey": "fire-04",
+          "reuseBasis": "independently accepted direct whole phase",
+          "sourceTimeOriginal": 0.4,
+          "sourcePhaseClock": 0.4,
+          "anchor": [
+            13.777777777777777,
+            39.95859043892578
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "pose-006",
+          "paintedWholeKey": "fire-05",
+          "reuseBasis": "independently accepted direct whole phase",
+          "sourceTimeOriginal": 0.5,
+          "sourcePhaseClock": 0.5,
+          "anchor": [
+            24.333333333333332,
+            41.95859043892578
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "pose-007",
+          "paintedWholeKey": "fire-06",
+          "reuseBasis": "independently accepted direct whole phase",
+          "sourceTimeOriginal": 0.6,
+          "sourcePhaseClock": 0.6,
+          "anchor": [
+            15.37037037037037,
+            36.95859043892578
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "pose-008",
+          "paintedWholeKey": "fire-07",
+          "reuseBasis": "independently accepted direct whole phase",
+          "sourceTimeOriginal": 0.7000000000000001,
+          "sourcePhaseClock": 0.7000000000000001,
+          "anchor": [
+            18.407407407407405,
+            44.95859043892578
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "pose-009",
+          "paintedWholeKey": "fire-08",
+          "reuseBasis": "independently accepted direct whole phase",
+          "sourceTimeOriginal": 0.8,
+          "sourcePhaseClock": 0.8,
+          "anchor": [
+            22.10344827586207,
+            42.95608076855765
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "pose-010",
+          "paintedWholeKey": "fire-09",
+          "reuseBasis": "independently accepted direct whole phase",
+          "sourceTimeOriginal": 0.9000000000000001,
+          "sourcePhaseClock": 0.9000000000000001,
+          "anchor": [
+            29.53333333333333,
+            42.95608076855765
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "pose-011",
+          "paintedWholeKey": "fire-10",
+          "reuseBasis": "independently accepted direct whole phase",
+          "sourceTimeOriginal": 1.0,
+          "sourcePhaseClock": 1.0,
+          "anchor": [
+            25.0,
+            42.95733560374171
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "pose-012",
+          "paintedWholeKey": "fire-11",
+          "reuseBasis": "independently accepted direct whole phase",
+          "sourceTimeOriginal": 1.1,
+          "sourcePhaseClock": 1.1,
+          "anchor": [
+            29.464285714285715,
+            43.95608076855765
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        }
+      ]
+    },
+    {
+      "id": "AttackA_Ready",
+      "sourceMotionDuration": 1.8,
+      "sourceMotionDurationOriginal": 1.8,
+      "phases": [
+        {
+          "sourcePose": "pose-013",
+          "paintedWholeKey": "ready-00",
+          "reuseBasis": "independently accepted direct whole phase",
+          "sourceTimeOriginal": 0.0,
+          "sourcePhaseClock": 0.0,
+          "anchor": [
+            19.07142857142857,
+            44.953571098189514
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "pose-014",
+          "paintedWholeKey": "ready-01",
+          "reuseBasis": "independently accepted direct whole phase",
+          "sourceTimeOriginal": 0.2571428571428571,
+          "sourcePhaseClock": 0.2571428571428571,
+          "anchor": [
+            29.0,
+            46.953571098189514
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "pose-015",
+          "paintedWholeKey": "ready-02",
+          "reuseBasis": "independently accepted direct whole phase",
+          "sourceTimeOriginal": 0.5142857142857142,
+          "sourcePhaseClock": 0.5142857142857142,
+          "anchor": [
+            14.5,
+            45.953571098189514
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "pose-016",
+          "paintedWholeKey": "ready-03",
+          "reuseBasis": "independently accepted direct whole phase",
+          "sourceTimeOriginal": 0.7714285714285714,
+          "sourcePhaseClock": 0.7714285714285714,
+          "anchor": [
+            25.615384615384617,
+            48.953571098189514
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "pose-017",
+          "paintedWholeKey": "ready-04",
+          "reuseBasis": "independently accepted direct whole phase",
+          "sourceTimeOriginal": 1.0285714285714285,
+          "sourcePhaseClock": 1.0285714285714285,
+          "anchor": [
+            18.07142857142857,
+            34.95733560374171
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "pose-018",
+          "paintedWholeKey": "ready-05",
+          "reuseBasis": "independently accepted direct whole phase",
+          "sourceTimeOriginal": 1.2857142857142858,
+          "sourcePhaseClock": 1.2857142857142858,
+          "anchor": [
+            25.266666666666666,
+            44.95608076855765
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "pose-019",
+          "paintedWholeKey": "ready-06",
+          "reuseBasis": "independently accepted direct whole phase",
+          "sourceTimeOriginal": 1.5428571428571427,
+          "sourcePhaseClock": 1.5428571428571427,
+          "anchor": [
+            13.25925925925926,
+            45.95608076855765
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "pose-020",
+          "paintedWholeKey": "ready-07",
+          "reuseBasis": "independently accepted direct whole phase",
+          "sourceTimeOriginal": 1.8,
+          "sourcePhaseClock": 1.8,
+          "anchor": [
+            26.88888888888889,
+            35.95733560374171
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        }
+      ]
+    },
+    {
+      "id": "Damage",
+      "sourceMotionDuration": 0.8333333333333334,
+      "sourceMotionDurationOriginal": 0.8333333333333334,
+      "phases": [
+        {
+          "sourcePose": "pose-021",
+          "paintedWholeKey": "reaction-00",
+          "reuseBasis": "finite complete-whole causal hold",
+          "sourceTimeOriginal": 0.0,
+          "sourcePhaseClock": 0.0,
+          "anchor": [
+            17.0,
+            43.89930523435091
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "pose-022",
+          "paintedWholeKey": "reaction-00",
+          "reuseBasis": "finite complete-whole causal hold",
+          "sourceTimeOriginal": 0.275,
+          "sourcePhaseClock": 0.275,
+          "anchor": [
+            17.0,
+            43.89930523435091
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "pose-023",
+          "paintedWholeKey": "reaction-00",
+          "reuseBasis": "finite complete-whole causal hold",
+          "sourceTimeOriginal": 0.55,
+          "sourcePhaseClock": 0.55,
+          "anchor": [
+            17.0,
+            43.89930523435091
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "pose-024",
+          "paintedWholeKey": "neutral",
+          "reuseBasis": "raster endpoint neutral",
+          "sourceTimeOriginal": 0.8333333333333334,
+          "sourcePhaseClock": 0.8333333333333334,
+          "anchor": [
+            16.535714285714285,
+            37.953571098189514
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        }
+      ]
+    },
+    {
+      "id": "DamageAirDown",
+      "sourceMotionDuration": 0.4666666666666667,
+      "sourceMotionDurationOriginal": 0.4666666666666667,
+      "phases": [
+        {
+          "sourcePose": "pose-025",
+          "paintedWholeKey": "reaction-01",
+          "reuseBasis": "direct phase / finite complete-whole causal hold",
+          "sourceTimeOriginal": 0.0,
+          "sourcePhaseClock": 0.0,
+          "anchor": [
+            24.0,
+            47.05851617007723
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "pose-026",
+          "paintedWholeKey": "reaction-01",
+          "reuseBasis": "direct phase / finite complete-whole causal hold",
+          "sourceTimeOriginal": 0.154,
+          "sourcePhaseClock": 0.154,
+          "anchor": [
+            24.0,
+            47.05851617007723
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "pose-027",
+          "paintedWholeKey": "reaction-02",
+          "reuseBasis": "independently accepted direct whole phase",
+          "sourceTimeOriginal": 0.308,
+          "sourcePhaseClock": 0.308,
+          "anchor": [
+            12.450000000000001,
+            50.953571098189514
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "pose-028",
+          "paintedWholeKey": "reaction-03",
+          "reuseBasis": "independently accepted direct whole phase",
+          "sourceTimeOriginal": 0.4666666666666667,
+          "sourcePhaseClock": 0.4666666666666667,
+          "anchor": [
+            23.558139534883722,
+            52.29679768778225
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        }
+      ]
+    },
+    {
+      "id": "DamageAirDownLanding",
+      "sourceMotionDuration": 0.9333333333333333,
+      "sourceMotionDurationOriginal": 0.9333333333333333,
+      "phases": [
+        {
+          "sourcePose": "pose-029",
+          "paintedWholeKey": "reaction-03",
+          "reuseBasis": "finite complete-whole causal hold",
+          "sourceTimeOriginal": 0.0,
+          "sourcePhaseClock": 0.0,
+          "anchor": [
+            23.558139534883722,
+            52.29679768778225
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "pose-030",
+          "paintedWholeKey": "reaction-03",
+          "reuseBasis": "finite complete-whole causal hold",
+          "sourceTimeOriginal": 0.308,
+          "sourcePhaseClock": 0.308,
+          "anchor": [
+            23.558139534883722,
+            52.29679768778225
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "pose-031",
+          "paintedWholeKey": "reaction-04",
+          "reuseBasis": "direct phase / finite complete-whole causal hold",
+          "sourceTimeOriginal": 0.616,
+          "sourcePhaseClock": 0.616,
+          "anchor": [
+            27.0,
+            48.36285687855161
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "pose-032",
+          "paintedWholeKey": "reaction-04",
+          "reuseBasis": "direct phase / finite complete-whole causal hold",
+          "sourceTimeOriginal": 0.9333333333333333,
+          "sourcePhaseClock": 0.9333333333333333,
+          "anchor": [
+            27.0,
+            48.36285687855161
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        }
+      ]
+    },
+    {
+      "id": "DamageAirFall",
+      "sourceMotionDuration": 1.0,
+      "sourceMotionDurationOriginal": 1.0,
+      "phases": [
+        {
+          "sourcePose": "pose-033",
+          "paintedWholeKey": "reaction-03",
+          "reuseBasis": "same-source air-fall whole hold; quantified evidence in source pair audit",
+          "sourceTimeOriginal": 0.0,
+          "sourcePhaseClock": 0.0,
+          "anchor": [
+            23.558139534883722,
+            52.29679768778225
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "pose-034",
+          "paintedWholeKey": "reaction-03",
+          "reuseBasis": "same-source air-fall whole hold; quantified evidence in source pair audit",
+          "sourceTimeOriginal": 0.33,
+          "sourcePhaseClock": 0.33,
+          "anchor": [
+            23.558139534883722,
+            52.29679768778225
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "pose-035",
+          "paintedWholeKey": "reaction-03",
+          "reuseBasis": "same-source air-fall whole hold; quantified evidence in source pair audit",
+          "sourceTimeOriginal": 0.66,
+          "sourcePhaseClock": 0.66,
+          "anchor": [
+            23.558139534883722,
+            52.29679768778225
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "pose-036",
+          "paintedWholeKey": "reaction-03",
+          "reuseBasis": "same-source air-fall whole hold; quantified evidence in source pair audit",
+          "sourceTimeOriginal": 1.0,
+          "sourcePhaseClock": 1.0,
+          "anchor": [
+            23.558139534883722,
+            52.29679768778225
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        }
+      ]
+    },
+    {
+      "id": "DamageAirFly",
+      "sourceMotionDuration": 1.0,
+      "sourceMotionDurationOriginal": 1.0,
+      "phases": [
+        {
+          "sourcePose": "pose-037",
+          "paintedWholeKey": "reaction-00",
+          "reuseBasis": "same-source air-fly whole hold; quantified evidence in source pair audit",
+          "sourceTimeOriginal": 0.0,
+          "sourcePhaseClock": 0.0,
+          "anchor": [
+            17.0,
+            43.89930523435091
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "pose-038",
+          "paintedWholeKey": "reaction-00",
+          "reuseBasis": "same-source air-fly whole hold; quantified evidence in source pair audit",
+          "sourceTimeOriginal": 0.33,
+          "sourcePhaseClock": 0.33,
+          "anchor": [
+            17.0,
+            43.89930523435091
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "pose-039",
+          "paintedWholeKey": "reaction-00",
+          "reuseBasis": "same-source air-fly whole hold; quantified evidence in source pair audit",
+          "sourceTimeOriginal": 0.66,
+          "sourcePhaseClock": 0.66,
+          "anchor": [
+            17.0,
+            43.89930523435091
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "pose-040",
+          "paintedWholeKey": "reaction-00",
+          "reuseBasis": "same-source air-fly whole hold; quantified evidence in source pair audit",
+          "sourceTimeOriginal": 1.0,
+          "sourcePhaseClock": 1.0,
+          "anchor": [
+            17.0,
+            43.89930523435091
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        }
+      ]
+    },
+    {
+      "id": "DamageAirUp",
+      "sourceMotionDuration": 1.0,
+      "sourceMotionDurationOriginal": 1.0,
+      "phases": [
+        {
+          "sourcePose": "pose-041",
+          "paintedWholeKey": "reaction-05",
+          "reuseBasis": "direct phase / finite complete-whole causal hold",
+          "sourceTimeOriginal": 0.0,
+          "sourcePhaseClock": 0.0,
+          "anchor": [
+            14.0,
+            41.953571098189514
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "pose-042",
+          "paintedWholeKey": "reaction-05",
+          "reuseBasis": "direct phase / finite complete-whole causal hold",
+          "sourceTimeOriginal": 0.33,
+          "sourcePhaseClock": 0.33,
+          "anchor": [
+            14.0,
+            41.953571098189514
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "pose-043",
+          "paintedWholeKey": "reaction-06",
+          "reuseBasis": "direct phase / finite complete-whole causal hold",
+          "sourceTimeOriginal": 0.66,
+          "sourcePhaseClock": 0.66,
+          "anchor": [
+            13.478260869565217,
+            42.14177709362256
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "pose-044",
+          "paintedWholeKey": "reaction-06",
+          "reuseBasis": "direct phase / finite complete-whole causal hold",
+          "sourceTimeOriginal": 1.0,
+          "sourcePhaseClock": 1.0,
+          "anchor": [
+            13.478260869565217,
+            42.14177709362256
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        }
+      ]
+    },
+    {
+      "id": "DamageDown",
+      "sourceMotionDuration": 1.5666666666666667,
+      "sourceMotionDurationOriginal": 1.5666666666666667,
+      "phases": [
+        {
+          "sourcePose": "pose-045",
+          "paintedWholeKey": "reaction-00",
+          "reuseBasis": "finite complete-whole causal hold",
+          "sourceTimeOriginal": 0.0,
+          "sourcePhaseClock": 0.0,
+          "anchor": [
+            17.0,
+            43.89930523435091
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "pose-046",
+          "paintedWholeKey": "reaction-00",
+          "reuseBasis": "finite complete-whole causal hold",
+          "sourceTimeOriginal": 0.517,
+          "sourcePhaseClock": 0.517,
+          "anchor": [
+            17.0,
+            43.89930523435091
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "pose-047",
+          "paintedWholeKey": "reaction-07",
+          "reuseBasis": "direct phase / finite complete-whole causal hold",
+          "sourceTimeOriginal": 1.034,
+          "sourcePhaseClock": 1.034,
+          "anchor": [
+            24.0,
+            56.372172302431615
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "pose-048",
+          "paintedWholeKey": "reaction-07",
+          "reuseBasis": "direct phase / finite complete-whole causal hold",
+          "sourceTimeOriginal": 1.5666666666666667,
+          "sourcePhaseClock": 1.5666666666666667,
+          "anchor": [
+            24.0,
+            56.372172302431615
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        }
+      ]
+    },
+    {
+      "id": "DamageStandUp",
+      "sourceMotionDuration": 1.2333333333333334,
+      "sourceMotionDurationOriginal": 1.2333333333333334,
+      "phases": [
+        {
+          "sourcePose": "pose-049",
+          "paintedWholeKey": "reaction-07",
+          "reuseBasis": "rasterExact_geometryEpsilon",
+          "sourceTimeOriginal": 0.0,
+          "sourcePhaseClock": 0.0,
+          "anchor": [
+            24.0,
+            56.372172302431615
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "pose-050",
+          "paintedWholeKey": "standup-00",
+          "reuseBasis": "independently accepted direct whole phase",
+          "sourceTimeOriginal": 0.2466666666666667,
+          "sourcePhaseClock": 0.2466666666666667,
+          "anchor": [
+            31.767441860465116,
+            55.953571098189514
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "pose-051",
+          "paintedWholeKey": "standup-00",
+          "reuseBasis": "Root-accepted finite whole hold; NOT exactXYZ",
+          "sourceTimeOriginal": 0.4933333333333334,
+          "sourcePhaseClock": 0.4933333333333334,
+          "anchor": [
+            31.767441860465116,
+            55.953571098189514
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "pose-052",
+          "paintedWholeKey": "standup-02",
+          "reuseBasis": "Root-accepted direct whole phase with proportion note",
+          "sourceTimeOriginal": 0.74,
+          "sourcePhaseClock": 0.74,
+          "anchor": [
+            31.0,
+            47.60992023112052
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "pose-053",
+          "paintedWholeKey": "standup-03",
+          "reuseBasis": "Root-accepted direct whole phase with proportion note",
+          "sourceTimeOriginal": 0.9866666666666668,
+          "sourcePhaseClock": 0.9866666666666668,
+          "anchor": [
+            29.0,
+            45.086011528493614
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "pose-054",
+          "paintedWholeKey": "neutral",
+          "reuseBasis": "rasterExact_geometryEpsilon",
+          "sourceTimeOriginal": 1.2333333333333334,
+          "sourcePhaseClock": 1.2333333333333334,
+          "anchor": [
+            16.535714285714285,
+            37.953571098189514
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        }
+      ]
+    },
+    {
+      "id": "JumpDown",
+      "sourceMotionDuration": 1.0,
+      "sourceMotionDurationOriginal": 1.0,
+      "phases": [
+        {
+          "sourcePose": "pose-055",
+          "paintedWholeKey": "jump-00",
+          "reuseBasis": "direct source phase / static whole hold; quantified equality audit",
+          "sourceTimeOriginal": 0.0,
+          "sourcePhaseClock": 0.0,
+          "anchor": [
+            19.487179487179485,
+            37.953571098189514
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "pose-056",
+          "paintedWholeKey": "jump-00",
+          "reuseBasis": "direct source phase / static whole hold; quantified equality audit",
+          "sourceTimeOriginal": 0.33,
+          "sourcePhaseClock": 0.33,
+          "anchor": [
+            19.487179487179485,
+            37.953571098189514
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "pose-057",
+          "paintedWholeKey": "jump-00",
+          "reuseBasis": "direct source phase / static whole hold; quantified equality audit",
+          "sourceTimeOriginal": 0.66,
+          "sourcePhaseClock": 0.66,
+          "anchor": [
+            19.487179487179485,
+            37.953571098189514
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "pose-058",
+          "paintedWholeKey": "jump-00",
+          "reuseBasis": "direct source phase / static whole hold; quantified equality audit",
+          "sourceTimeOriginal": 1.0,
+          "sourcePhaseClock": 1.0,
+          "anchor": [
+            19.487179487179485,
+            37.953571098189514
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        }
+      ]
+    },
+    {
+      "id": "JumpLanding",
+      "sourceMotionDuration": 1.0666666666666667,
+      "sourceMotionDurationOriginal": 1.0666666666666667,
+      "phases": [
+        {
+          "sourcePose": "pose-059",
+          "paintedWholeKey": "jump-01",
+          "reuseBasis": "Root-accepted direct whole phase",
+          "sourceTimeOriginal": 0.0,
+          "sourcePhaseClock": 0.0,
+          "anchor": [
+            26.0,
+            36.05851617007723
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "pose-060",
+          "paintedWholeKey": "jump-02",
+          "reuseBasis": "Root-accepted direct whole phase",
+          "sourceTimeOriginal": 0.35200000000000004,
+          "sourcePhaseClock": 0.35200000000000004,
+          "anchor": [
+            25.157894736842103,
+            49.130787881135426
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "pose-061",
+          "paintedWholeKey": "jump-03",
+          "reuseBasis": "Root-accepted direct whole phase",
+          "sourceTimeOriginal": 0.7040000000000001,
+          "sourcePhaseClock": 0.7040000000000001,
+          "anchor": [
+            26.354838709677416,
+            36.953571098189514
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "pose-062",
+          "paintedWholeKey": "neutral",
+          "reuseBasis": "rasterExact_geometryEpsilon",
+          "sourceTimeOriginal": 1.0666666666666667,
+          "sourcePhaseClock": 1.0666666666666667,
+          "anchor": [
+            16.535714285714285,
+            37.953571098189514
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        }
+      ]
+    },
+    {
+      "id": "JumpUp",
+      "sourceMotionDuration": 1.0,
+      "sourceMotionDurationOriginal": 1.0,
+      "phases": [
+        {
+          "sourcePose": "pose-063",
+          "paintedWholeKey": "reaction-01",
+          "reuseBasis": "exactXYZ_UV_material_bodySet_root_raster",
+          "sourceTimeOriginal": 0.0,
+          "sourcePhaseClock": 0.0,
+          "anchor": [
+            24.0,
+            47.05851617007723
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "pose-064",
+          "paintedWholeKey": "reaction-01",
+          "reuseBasis": "exactXYZ_UV_material_bodySet_root_raster",
+          "sourceTimeOriginal": 0.33,
+          "sourcePhaseClock": 0.33,
+          "anchor": [
+            24.0,
+            47.05851617007723
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "pose-065",
+          "paintedWholeKey": "reaction-01",
+          "reuseBasis": "exactXYZ_UV_material_bodySet_root_raster",
+          "sourceTimeOriginal": 0.66,
+          "sourcePhaseClock": 0.66,
+          "anchor": [
+            24.0,
+            47.05851617007723
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "pose-066",
+          "paintedWholeKey": "reaction-01",
+          "reuseBasis": "exactXYZ_UV_material_bodySet_root_raster",
+          "sourceTimeOriginal": 1.0,
+          "sourcePhaseClock": 1.0,
+          "anchor": [
+            24.0,
+            47.05851617007723
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        }
+      ]
+    },
+    {
+      "id": "WaitStart",
+      "sourceMotionDuration": 1.5333333333333334,
+      "sourceMotionDurationOriginal": 1.5333333333333334,
+      "phases": [
+        {
+          "sourcePose": "pose-067",
+          "paintedWholeKey": "neutral",
+          "reuseBasis": "rasterExact_geometryEpsilon",
+          "sourceTimeOriginal": 0.0,
+          "sourcePhaseClock": 0.0,
+          "anchor": [
+            16.535714285714285,
+            37.953571098189514
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "pose-068",
+          "paintedWholeKey": "ready-06",
+          "reuseBasis": "PENDING finite complete-whole slight-fold hold; NOT exactXYZ",
+          "sourceTimeOriginal": 0.506,
+          "sourcePhaseClock": 0.506,
+          "anchor": [
+            13.25925925925926,
+            47.953571098189514
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            1.9974903296318658
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "pose-069",
+          "paintedWholeKey": "ready-07",
+          "reuseBasis": "PENDING finite complete-whole slight-fold hold; NOT exactXYZ",
+          "sourceTimeOriginal": 1.012,
+          "sourcePhaseClock": 1.012,
+          "anchor": [
+            26.88888888888889,
+            38.953571098189514
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            2.9962354944478022
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "pose-070",
+          "paintedWholeKey": "neutral",
+          "reuseBasis": "rasterExact_geometryEpsilon",
+          "sourceTimeOriginal": 1.5333333333333334,
+          "sourcePhaseClock": 1.5333333333333334,
+          "anchor": [
+            16.535714285714285,
+            37.953571098189514
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        }
+      ]
+    },
+    {
+      "id": "Walk",
+      "sourceMotionDuration": 0.7,
+      "sourceMotionDurationOriginal": 0.7,
+      "phases": [
+        {
+          "sourcePose": "pose-071",
+          "paintedWholeKey": "walk-00",
+          "reuseBasis": "independently accepted direct whole phase",
+          "sourceTimeOriginal": 0.0,
+          "sourcePhaseClock": 0.0,
+          "anchor": [
+            15.0,
+            45.953571098189514
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "pose-072",
+          "paintedWholeKey": "walk-01",
+          "reuseBasis": "independently accepted direct whole phase",
+          "sourceTimeOriginal": 0.09999999999999999,
+          "sourcePhaseClock": 0.09999999999999999,
+          "anchor": [
+            30.058823529411764,
+            51.00938741528064
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "pose-073",
+          "paintedWholeKey": "walk-02",
+          "reuseBasis": "independently accepted direct whole phase",
+          "sourceTimeOriginal": 0.19999999999999998,
+          "sourcePhaseClock": 0.19999999999999998,
+          "anchor": [
+            30.214285714285715,
+            52.06520373237177
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "pose-074",
+          "paintedWholeKey": "walk-03",
+          "reuseBasis": "independently accepted direct whole phase",
+          "sourceTimeOriginal": 0.3,
+          "sourcePhaseClock": 0.3,
+          "anchor": [
+            26.0,
+            45.06520373237177
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "pose-075",
+          "paintedWholeKey": "walk-04",
+          "reuseBasis": "independently accepted direct whole phase",
+          "sourceTimeOriginal": 0.39999999999999997,
+          "sourcePhaseClock": 0.39999999999999997,
+          "anchor": [
+            22.466666666666665,
+            47.127310574553604
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "pose-076",
+          "paintedWholeKey": "walk-05",
+          "reuseBasis": "independently accepted direct whole phase",
+          "sourceTimeOriginal": 0.5,
+          "sourcePhaseClock": 0.5,
+          "anchor": [
+            30.307692307692307,
+            51.127310574553604
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "pose-077",
+          "paintedWholeKey": "walk-06",
+          "reuseBasis": "independently accepted direct whole phase",
+          "sourceTimeOriginal": 0.6,
+          "sourcePhaseClock": 0.6,
+          "anchor": [
+            15.114285714285714,
+            53.30105005091769
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "pose-078",
+          "paintedWholeKey": "walk-07",
+          "reuseBasis": "independently accepted direct whole phase",
+          "sourceTimeOriginal": 0.7,
+          "sourcePhaseClock": 0.7,
+          "anchor": [
+            15.4,
+            45.95231626300544
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        }
+      ]
+    }
+  ],
+  "states": [
+    {
+      "state": "NASOD_WATCH_START",
+      "modelClip": "start",
+      "sourceAnimation": "WaitStart",
+      "nextState": "NASOD_WATCH_WAIT",
+      "sourceStateDuration": 1.5333333333333334,
+      "sourceStateDurationOriginal": 1.5333333333333334,
+      "sourceMotionDuration": 1.5333333333333334,
+      "sourceAnimSpeed": 1,
+      "sourceLoop": false,
+      "hasSourceShow": false,
+      "sourceShow": false
+    },
+    {
+      "state": "NASOD_WATCH_WAIT",
+      "modelClip": "idle",
+      "sourceAnimation": "Wait",
+      "nextState": "NASOD_WATCH_WAIT",
+      "sourceStateDuration": 0.6666666666666666,
+      "sourceStateDurationOriginal": 0.6666666666666666,
+      "sourceMotionDuration": 0.6666666666666666,
+      "sourceAnimSpeed": 1,
+      "sourceLoop": true,
+      "hasSourceShow": false,
+      "sourceShow": false
+    },
+    {
+      "state": "NASOD_WATCH_WALK",
+      "modelClip": "walk",
+      "sourceAnimation": "Walk",
+      "nextState": "NASOD_WATCH_WAIT",
+      "sourceStateDuration": 0.7,
+      "sourceStateDurationOriginal": 0.7,
+      "sourceMotionDuration": 0.7,
+      "sourceAnimSpeed": 1,
+      "sourceLoop": true,
+      "hasSourceShow": false,
+      "sourceShow": false
+    },
+    {
+      "state": "NASOD_WATCH_ATTACK_A_READY",
+      "modelClip": "attack-a-ready",
+      "sourceAnimation": "AttackA_Ready",
+      "nextState": "NASOD_WATCH_ATTACK",
+      "sourceStateDuration": 1.8,
+      "sourceStateDurationOriginal": 1.8,
+      "sourceMotionDuration": 1.8,
+      "sourceAnimSpeed": 1,
+      "sourceLoop": false,
+      "hasSourceShow": false,
+      "sourceShow": false
+    },
+    {
+      "state": "NASOD_WATCH_ATTACK",
+      "modelClip": "attack-a",
+      "sourceAnimation": "AttackA_Fire",
+      "nextState": "NASOD_WATCH_WAIT",
+      "sourceStateDuration": 1.1,
+      "sourceStateDurationOriginal": 1.1,
+      "sourceMotionDuration": 1.1,
+      "sourceAnimSpeed": 1,
+      "sourceLoop": false,
+      "hasSourceShow": false,
+      "sourceShow": false
+    },
+    {
+      "state": "NASOD_WATCH_ATTACK_B_READY",
+      "modelClip": "attack-a-ready",
+      "sourceAnimation": "AttackA_Ready",
+      "nextState": "NASOD_WATCH_THUNDERBALL_ATTACK",
+      "sourceStateDuration": 1.8,
+      "sourceStateDurationOriginal": 1.8,
+      "sourceMotionDuration": 1.8,
+      "sourceAnimSpeed": 1,
+      "sourceLoop": false,
+      "hasSourceShow": false,
+      "sourceShow": false
+    },
+    {
+      "state": "NASOD_WATCH_THUNDERBALL_ATTACK",
+      "modelClip": "attack-a",
+      "sourceAnimation": "AttackA_Fire",
+      "nextState": "NASOD_WATCH_WAIT",
+      "sourceStateDuration": 1.1,
+      "sourceStateDurationOriginal": 1.1,
+      "sourceMotionDuration": 1.1,
+      "sourceAnimSpeed": 1,
+      "sourceLoop": false,
+      "hasSourceShow": false,
+      "sourceShow": false
+    },
+    {
+      "state": "NASOD_WATCH_JUMP_UP",
+      "modelClip": "jump",
+      "sourceAnimation": "JumpUp",
+      "nextState": "NASOD_WATCH_WAIT",
+      "sourceStateDuration": 1.0,
+      "sourceStateDurationOriginal": 1.0,
+      "sourceMotionDuration": 1.0,
+      "sourceAnimSpeed": 1,
+      "sourceLoop": true,
+      "hasSourceShow": false,
+      "sourceShow": false
+    },
+    {
+      "state": "NASOD_WATCH_JUMP_DOWN",
+      "modelClip": "jump-down",
+      "sourceAnimation": "JumpDown",
+      "nextState": "NASOD_WATCH_WAIT",
+      "sourceStateDuration": 1.0,
+      "sourceStateDurationOriginal": 1.0,
+      "sourceMotionDuration": 1.0,
+      "sourceAnimSpeed": 1,
+      "sourceLoop": true,
+      "hasSourceShow": false,
+      "sourceShow": false
+    },
+    {
+      "state": "NASOD_WATCH_JUMP_UP_DIR",
+      "modelClip": "jump",
+      "sourceAnimation": "JumpUp",
+      "nextState": "NASOD_WATCH_WAIT",
+      "sourceStateDuration": 1.0,
+      "sourceStateDurationOriginal": 1.0,
+      "sourceMotionDuration": 1.0,
+      "sourceAnimSpeed": 1,
+      "sourceLoop": true,
+      "hasSourceShow": false,
+      "sourceShow": false
+    },
+    {
+      "state": "NASOD_WATCH_JUMP_DOWN_DIR",
+      "modelClip": "jump-down",
+      "sourceAnimation": "JumpDown",
+      "nextState": "NASOD_WATCH_WAIT",
+      "sourceStateDuration": 1.0,
+      "sourceStateDurationOriginal": 1.0,
+      "sourceMotionDuration": 1.0,
+      "sourceAnimSpeed": 1,
+      "sourceLoop": true,
+      "hasSourceShow": false,
+      "sourceShow": false
+    },
+    {
+      "state": "NASOD_WATCH_JUMP_LANDING",
+      "modelClip": "jump-landing",
+      "sourceAnimation": "JumpLanding",
+      "nextState": "NASOD_WATCH_WAIT",
+      "sourceStateDuration": 1.0666666666666667,
+      "sourceStateDurationOriginal": 1.0666666666666667,
+      "sourceMotionDuration": 1.0666666666666667,
+      "sourceAnimSpeed": 1,
+      "sourceLoop": false,
+      "hasSourceShow": false,
+      "sourceShow": false
+    },
+    {
+      "state": "NASOD_WATCH_DAMAGE_SMALL",
+      "modelClip": "hurt",
+      "sourceAnimation": "Damage",
+      "nextState": "NASOD_WATCH_WAIT",
+      "sourceStateDuration": 0.8333333333333334,
+      "sourceStateDurationOriginal": 0.8333333333333334,
+      "sourceMotionDuration": 0.8333333333333334,
+      "sourceAnimSpeed": 1,
+      "sourceLoop": false,
+      "hasSourceShow": false,
+      "sourceShow": false
+    },
+    {
+      "state": "NASOD_WATCH_DAMAGE_BIG",
+      "modelClip": "hurt",
+      "sourceAnimation": "Damage",
+      "nextState": "NASOD_WATCH_WAIT",
+      "sourceStateDuration": 0.8333333333333334,
+      "sourceStateDurationOriginal": 0.8333333333333334,
+      "sourceMotionDuration": 0.8333333333333334,
+      "sourceAnimSpeed": 1,
+      "sourceLoop": false,
+      "hasSourceShow": false,
+      "sourceShow": false
+    },
+    {
+      "state": "NASOD_WATCH_DAMAGE_DOWN_FRONT",
+      "modelClip": "source-damage-down",
+      "sourceAnimation": "DamageDown",
+      "nextState": "NASOD_WATCH_STAND_UP_FRONT",
+      "sourceStateDuration": 1.5666666666666667,
+      "sourceStateDurationOriginal": 1.5666666666666667,
+      "sourceMotionDuration": 1.5666666666666667,
+      "sourceAnimSpeed": 1,
+      "sourceLoop": false,
+      "hasSourceShow": false,
+      "sourceShow": false
+    },
+    {
+      "state": "NASOD_WATCH_DAMAGE_DOWN_BACK",
+      "modelClip": "source-damage-down",
+      "sourceAnimation": "DamageDown",
+      "nextState": "NASOD_WATCH_STAND_UP_BACK",
+      "sourceStateDuration": 1.5666666666666667,
+      "sourceStateDurationOriginal": 1.5666666666666667,
+      "sourceMotionDuration": 1.5666666666666667,
+      "sourceAnimSpeed": 1,
+      "sourceLoop": false,
+      "hasSourceShow": false,
+      "sourceShow": false
+    },
+    {
+      "state": "NASOD_WATCH_DAMAGE_FLY_FRONT",
+      "modelClip": "source-damage-air-fly",
+      "sourceAnimation": "DamageAirFly",
+      "nextState": "NASOD_WATCH_WAIT",
+      "sourceStateDuration": 1.0,
+      "sourceStateDurationOriginal": 1.0,
+      "sourceMotionDuration": 1.0,
+      "sourceAnimSpeed": 1,
+      "sourceLoop": false,
+      "hasSourceShow": false,
+      "sourceShow": false
+    },
+    {
+      "state": "NASOD_WATCH_DAMAGE_FLY_BACK",
+      "modelClip": "source-damage-air-fly",
+      "sourceAnimation": "DamageAirFly",
+      "nextState": "NASOD_WATCH_WAIT",
+      "sourceStateDuration": 1.0,
+      "sourceStateDurationOriginal": 1.0,
+      "sourceMotionDuration": 1.0,
+      "sourceAnimSpeed": 1,
+      "sourceLoop": false,
+      "hasSourceShow": false,
+      "sourceShow": false
+    },
+    {
+      "state": "NASOD_WATCH_DAMAGE_AIR",
+      "modelClip": "air-up",
+      "sourceAnimation": "DamageAirUp",
+      "nextState": "NASOD_WATCH_WAIT",
+      "sourceStateDuration": 1.0,
+      "sourceStateDurationOriginal": 1.0,
+      "sourceMotionDuration": 1.0,
+      "sourceAnimSpeed": 1,
+      "sourceLoop": false,
+      "hasSourceShow": false,
+      "sourceShow": false
+    },
+    {
+      "state": "NASOD_WATCH_DAMAGE_AIR_DOWN",
+      "modelClip": "air-down",
+      "sourceAnimation": "DamageAirDown",
+      "nextState": "NASOD_WATCH_WAIT",
+      "sourceStateDuration": 0.4666666666666667,
+      "sourceStateDurationOriginal": 0.4666666666666667,
+      "sourceMotionDuration": 0.4666666666666667,
+      "sourceAnimSpeed": 1,
+      "sourceLoop": false,
+      "hasSourceShow": false,
+      "sourceShow": false
+    },
+    {
+      "state": "NASOD_WATCH_DAMAGE_AIR_UP",
+      "modelClip": "air-up",
+      "sourceAnimation": "DamageAirUp",
+      "nextState": "NASOD_WATCH_WAIT",
+      "sourceStateDuration": 1.0,
+      "sourceStateDurationOriginal": 1.0,
+      "sourceMotionDuration": 1.0,
+      "sourceAnimSpeed": 1,
+      "sourceLoop": false,
+      "hasSourceShow": false,
+      "sourceShow": false
+    },
+    {
+      "state": "NASOD_WATCH_DAMAGE_AIR_FALL",
+      "modelClip": "fall",
+      "sourceAnimation": "DamageAirFall",
+      "nextState": "NASOD_WATCH_WAIT",
+      "sourceStateDuration": 1.0,
+      "sourceStateDurationOriginal": 1.0,
+      "sourceMotionDuration": 1.0,
+      "sourceAnimSpeed": 1,
+      "sourceLoop": false,
+      "hasSourceShow": false,
+      "sourceShow": false
+    },
+    {
+      "state": "NASOD_WATCH_DAMAGE_AIR_DOWN_LANDING",
+      "modelClip": "air-landing",
+      "sourceAnimation": "DamageAirDownLanding",
+      "nextState": "NASOD_WATCH_STAND_UP_FRONT",
+      "sourceStateDuration": 0.9333333333333333,
+      "sourceStateDurationOriginal": 0.9333333333333333,
+      "sourceMotionDuration": 0.9333333333333333,
+      "sourceAnimSpeed": 1,
+      "sourceLoop": false,
+      "hasSourceShow": false,
+      "sourceShow": false
+    },
+    {
+      "state": "NASOD_WATCH_STAND_UP_FRONT",
+      "modelClip": "source-damage-stand-up",
+      "sourceAnimation": "DamageStandUp",
+      "nextState": "NASOD_WATCH_WAIT",
+      "sourceStateDuration": 1.2333333333333334,
+      "sourceStateDurationOriginal": 1.2333333333333334,
+      "sourceMotionDuration": 1.2333333333333334,
+      "sourceAnimSpeed": 1,
+      "sourceLoop": false,
+      "hasSourceShow": false,
+      "sourceShow": false
+    },
+    {
+      "state": "NASOD_WATCH_STAND_UP_BACK",
+      "modelClip": "source-damage-stand-up",
+      "sourceAnimation": "DamageStandUp",
+      "nextState": "NASOD_WATCH_WAIT",
+      "sourceStateDuration": 1.2333333333333334,
+      "sourceStateDurationOriginal": 1.2333333333333334,
+      "sourceMotionDuration": 1.2333333333333334,
+      "sourceAnimSpeed": 1,
+      "sourceLoop": false,
+      "hasSourceShow": false,
+      "sourceShow": false
+    },
+    {
+      "state": "NASOD_WATCH_DYING_LAND_FRONT",
+      "modelClip": "source-damage-down",
+      "sourceAnimation": "DamageDown",
+      "nextState": "NASOD_WATCH_WAIT",
+      "sourceStateDuration": 1.5666666666666667,
+      "sourceStateDurationOriginal": 1.5666666666666667,
+      "sourceMotionDuration": 1.5666666666666667,
+      "sourceAnimSpeed": 1,
+      "sourceLoop": false,
+      "hasSourceShow": false,
+      "sourceShow": false
+    },
+    {
+      "state": "NASOD_WATCH_DYING_LAND_BACK",
+      "modelClip": "source-damage-down",
+      "sourceAnimation": "DamageDown",
+      "nextState": "NASOD_WATCH_WAIT",
+      "sourceStateDuration": 1.5666666666666667,
+      "sourceStateDurationOriginal": 1.5666666666666667,
+      "sourceMotionDuration": 1.5666666666666667,
+      "sourceAnimSpeed": 1,
+      "sourceLoop": false,
+      "hasSourceShow": false,
+      "sourceShow": false
+    },
+    {
+      "state": "NASOD_WATCH_DYING_SKY",
+      "modelClip": "air-landing",
+      "sourceAnimation": "DamageAirDownLanding",
+      "nextState": "NASOD_WATCH_WAIT",
+      "sourceStateDuration": 0.9333333333333333,
+      "sourceStateDurationOriginal": 0.9333333333333333,
+      "sourceMotionDuration": 0.9333333333333333,
+      "sourceAnimSpeed": 1,
+      "sourceLoop": false,
+      "hasSourceShow": false,
+      "sourceShow": false
+    }
+  ],
+  "externalArtApprovalAuthority": "root",
+  "externalArtVerdict": "PASS_WITH_NOTES_FINITE_SELECTION_ONLY",
+  "producerSelectedLibraryUnmodified": {
+    "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-watch-recovery-v21-r1\\selected-library-r2\\library.json",
+    "sha256": "d4bf8e65ffa6738cd0a11010b967f2142cf38dc8590e3d9fe94ed505daa192a0"
+  },
+  "boundary": "Finite Root-approved complete whole selection only. No Unity JsonUtility/texture/GPU/lifecycle/native visibility execution. Same fixed+X as current controlled source renderer; e.facing +/-1 must not introduce a new mirror policy."
+}

@@ -30,10 +30,7 @@ namespace ElswordPixel {
         DemoScene scene;
         GameModel game,main;
         bool Active=>rail?scene.Mine2ProductSessionActiveR1233:scene.PlainProductSessionActiveR1320;
-#if UNITY_EDITOR
         [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)]
-#endif
-        
         static void Attach(){
             string[] a=Environment.GetCommandLineArgs();if(Array.IndexOf(a,Flag)<0)return;
             try{

@@ -37,17 +37,14 @@ namespace ElswordPixel {
   }
   internal readonly Report report=new Report(); internal readonly List<Background41RoomV32> selected=new List<Background41RoomV32>();
   internal string output; DemoScene scene; double started; bool finished,previousBackground;
-#if UNITY_EDITOR
-  [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)]
-#endif
-  static void Attach(){
+  [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)] static void Attach(){
    string[] args=Environment.GetCommandLineArgs();if(Array.IndexOf(args,Flag)<0)return;
    try {
     Need(Array.FindAll(args,v=>v==Flag).Length==1,"One explicit audit flag required");
     Need(!Application.isEditor&&SystemInfo.graphicsDeviceType!=GraphicsDeviceType.Null,"Standalone GPU required");
     string path=Path.GetFullPath(Argument(args,OutputFlag,true));string route=Argument(args,RouteFlag,true);string roomArg=Argument(args,RoomFlag,false);string view=Argument(args,ViewFlag,false)??"spawn";
     Need(view=="spawn"||view=="middle","View must be spawn or middle");
-    Need(path.StartsWith(System.Environment.GetFolderPath(System.Environment.SpecialFolder.UserProfile) + @"\.codex\runtime-drafts\",StringComparison.OrdinalIgnoreCase)&&!Directory.Exists(path)&&!File.Exists(path),"Fresh runtime-drafts output required");
+    Need(path.StartsWith(@"ProjectInputs/runtime-drafts\",StringComparison.OrdinalIgnoreCase)&&!Directory.Exists(path)&&!File.Exists(path),"Fresh runtime-drafts output required");
     int room=-1;if(roomArg!=null)Need(route!="all"&&int.TryParse(roomArg,out room)&&room>=0&&roomArg==room.ToString(CultureInfo.InvariantCulture),"Single canonical zero-based room within one route required");
     var targets=Array.FindAll(Background41RoomV32.All,r=>(route=="all"||r.route==route)&&(room<0||r.room==room));Need(targets.Length>0,"Requested scope outside the 41 new rooms");
     Directory.CreateDirectory(path);var owner=new GameObject("Explicit 41-room native background audit V32").AddComponent<Background41PlayerAuditV32>();

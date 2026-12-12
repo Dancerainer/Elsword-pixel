@@ -32,10 +32,7 @@ namespace ElswordPixel {
   }
   WaterwayNpcReviewPlanV26 waterwayNpcPlanV26;WaterwayNpcPlayerReportV26 waterwayNpcReportV26;string waterwayNpcReportPathV26;
   readonly List<WaterwayNpcObservationV26> waterwayNpcRowsV26=new List<WaterwayNpcObservationV26>();
-#if UNITY_EDITOR
-  [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)]
-#endif
-  static void StartWaterwayNpcReviewV26(){
+  [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)] static void StartWaterwayNpcReviewV26(){
    var args=Environment.GetCommandLineArgs();if(Array.IndexOf(args,"--feedback-v26-waterway-npc-review")<0)return;
    if(Array.IndexOf(args,"--feedback-v25-npc-review")>=0||Array.IndexOf(args,"--feedback-v25-npc-combat-review")>=0||Array.IndexOf(args,"--feedback-review")>=0||Array.IndexOf(args,"--smoke")>=0)throw new InvalidOperationException("Independent Waterway review cannot share another fixture");
    var scene=FindObjectOfType<DemoScene>();if(!scene)throw new InvalidOperationException("Waterway review needs real DemoScene");scene.StartCoroutine(scene.GuardWaterwayNpcReviewV26());

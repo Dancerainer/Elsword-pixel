@@ -8,6 +8,54 @@ namespace ElswordPixel {
  }
  public sealed partial class GameModel {
   int arrivalTeleportLine=-1;
+  static GroundSurface[] CopyGroundSurfaces(RoomDefinition room){
+   var source=room.surfaces;
+   if(source==null)return Array.Empty<GroundSurface>();
+   // The legacy projection included the shaft wall rails among the one-way
+   // footholds. These LT_WALL lines have no spawns or walkable connections.
+   if(room.id=="Dungeon_Altera_Below_Tunnel_Normal-0")
+    source=Array.FindAll(source,s=>s.id<27||s.id>39);
+   else if(room.id=="Dungeon_Altera_Below_Tunnel_Normal-2")
+    source=Array.FindAll(source,s=>s.id!=11);
+   bool kingArena=room.id=="Dungeon_Altera_Core_Hard-4";
+   var copied=Array.ConvertAll(source,s=>new GroundSurface{
+    id=s.id,x1=s.x1,y1=s.y1,x2=s.x2,y2=s.y2,water=s.water,
+    hamelTrigger=s.hamelTrigger,initiallyDisabled=s.initiallyDisabled,bungeeTargetPlusOne=s.bungeeTargetPlusOne,
+    // The King's separate LT_MONSTER_ROAD lies in the back of the 3D room.
+    // Its projected overlap must not turn the arena floor into a trapdoor.
+    platform=s.platform&&!(kingArena&&s.id>=33&&s.id<=35),
+    npcOnly=s.npcOnly||(kingArena&&s.id==42)
+   });
+   if(room.id=="dragon-road-2"){
+    // The lower deck ends 1.32 world pixels short of the bridge-end riser.
+    // The collision query uses the centre of the foot. Close that sliver at
+    // the LOWER height so a slow step down still falls and lands normally.
+    var lower=Array.Find(copied,s=>s.id==42);
+    var upper=Array.Find(copied,s=>s.id==43);
+    if(lower!=null&&upper!=null&&lower.y1==lower.y2&&upper.y1>lower.y2&&
+       lower.x2<upper.x1&&upper.x1-lower.x2<NativePlayerHalfWidth)
+     lower.x2=upper.x1;
+   }
+   // The exported walking centreline has four sub-footprint gaps with no
+   // support underneath. Join only the measured solid runs. Leave jump gaps,
+   // bungee lines and trigger-controlled bridges intact.
+   switch(room.id){
+    case "peita-spiral-corridor-1":CloseFloorSeam(copied,15,16);break;
+    case "peita-spiral-corridor-3":CloseFloorSeam(copied,12,21);break;
+    case "peita-chapel-1":CloseFloorSeam(copied,17,18);break;
+    case "velder-gate-2":CloseFloorSeam(copied,38,36);break;
+   }
+   return copied;
+  }
+  static void CloseFloorSeam(GroundSurface[] floors,int before,int after){
+   var left=Array.Find(floors,s=>s.id==before);
+   var right=Array.Find(floors,s=>s.id==after);
+   if(left==null||right==null||left.platform||right.platform||left.npcOnly||right.npcOnly||
+      left.initiallyDisabled||right.initiallyDisabled||left.y1!=left.y2)return;
+   float gap=right.x1-left.x2;
+   if(gap>0&&gap<2*NativePlayerHalfWidth&&Math.Abs(left.y2-right.y1)<=NativeWalkStepHeight)
+    left.x2=right.x1;
+  }
   static GroundTeleport[] CopyGroundTeleports(GroundTeleport[] source,GroundSurface[] surfaces){
    if(source==null||source.Length==0)return null;
    var result=new GroundTeleport[source.Length];
@@ -47,21 +95,28 @@ namespace ElswordPixel {
   float NativeClampX(float x,bool includeNpcRoads=false){float lo=float.PositiveInfinity,hi=float.NegativeInfinity;foreach(var s in CurrentRoom.surfaces)if(!s.platform&&(includeNpcRoads||!s.npcOnly)){lo=Math.Min(lo,s.x1);hi=Math.Max(hi,s.x2);}return Clamp(x,lo+.03f,hi-.03f);}
   public GroundSurface SurfaceBelow(float x,float ceiling,bool ignorePlatforms=false,bool includeNpcRoads=false){GroundSurface found=null;float y=float.NegativeInfinity;if(CurrentRoom.surfaces!=null)foreach(var s in CurrentRoom.surfaces){if(s.hamelDisabled||s.npcOnly&&!includeNpcRoads||x<s.x1-.02f||x>s.x2+.02f||ignorePlatforms&&s.platform)continue;float h=s.Y(x);if(h<=ceiling+.02f&&h>y){found=s;y=h;}}return found;}
   static bool UsesNpcRoad(Fighter fighter){return fighter is Enemy enemy && enemy.usesNpcRoad;}
+  static void BeginPlatformDrop(Fighter fighter){
+   fighter.dropOriginY=fighter.y;
+   fighter.dropThrough=.25f;
+   fighter.groundLine=-1;
+   fighter.y-=.1f;
+  }
   float NativeFloor(Fighter f){var s=SurfaceBelow(f.x,f.y+.05f,f.dropThrough>0,UsesNpcRoad(f));return s==null?-1000:s.Y(f.x);}
   bool NativeGrounded(Fighter f){var s=SurfaceBelow(f.x,f.y+.05f,f.dropThrough>0,UsesNpcRoad(f));return s!=null&&Math.Abs(f.y-s.Y(f.x))<.06f&&f.vy<=0;}
-  void ResolveNativePlayerJoinContactV17(){
-   if(player.dropThrough>0||SurfaceBelow(player.x,player.y+.05f)!=null)return;
+  void ResolveNativeJoinContactV17(Fighter fighter){
+   bool npcRoads=UsesNpcRoad(fighter);
+   if(fighter.dropThrough>0||SurfaceBelow(fighter.x,fighter.y+.05f,false,npcRoads)!=null)return;
    // A centre can enter a narrow join while leaving the higher support, then
    // reverse or release direction after groundLine has cleared. Resolve the
    // source-width body's overlap with that tall wall onto the real lower
    // edge. This is horizontal contact correction only: no Y change, new
    // floor, extended span, or recovery from below the lower platform.
-   foreach(var lower in CurrentRoom.surfaces){if(lower.hamelDisabled||lower.platform||lower.npcOnly)continue;
-    foreach(var upper in CurrentRoom.surfaces){if(upper.hamelDisabled||upper.platform||upper.npcOnly||lower.id==upper.id)continue;
+   foreach(var lower in CurrentRoom.surfaces){if(lower.hamelDisabled||lower.platform||lower.npcOnly&&!npcRoads)continue;
+    foreach(var upper in CurrentRoom.surfaces){if(upper.hamelDisabled||upper.platform||upper.npcOnly&&!npcRoads||lower.id==upper.id)continue;
      float gap=upper.x1-lower.x2;
-     if(gap>0&&gap<=9.8f&&player.x>lower.x2&&player.x<upper.x1&&upper.y1>lower.y2+7&&player.y>=lower.y2-.02f&&player.y<upper.y1-.02f){player.x=lower.x2-.025f;player.groundLine=lower.id;return;}
+     if(gap>0&&gap<=NativePlayerHalfWidth&&fighter.x>lower.x2&&fighter.x<upper.x1&&upper.y1>lower.y2+NativeWalkStepHeight&&fighter.y>=lower.y2-.02f&&fighter.y<upper.y1-.02f){fighter.x=lower.x2-.025f;fighter.groundLine=lower.id;return;}
      gap=lower.x1-upper.x2;
-     if(gap>0&&gap<=9.8f&&player.x>upper.x2&&player.x<lower.x1&&upper.y2>lower.y1+7&&player.y>=lower.y1-.02f&&player.y<upper.y2-.02f){player.x=lower.x1+.025f;player.groundLine=lower.id;return;}
+     if(gap>0&&gap<=NativePlayerHalfWidth&&fighter.x>upper.x2&&fighter.x<lower.x1&&upper.y2>lower.y1+NativeWalkStepHeight&&fighter.y>=lower.y1-.02f&&fighter.y<upper.y2-.02f){fighter.x=lower.x1+.025f;fighter.groundLine=lower.id;return;}
     }
    }
   }
@@ -85,7 +140,7 @@ namespace ElswordPixel {
    try{MoveNativeGroundCoreV17(f,target);}finally{TraceNativeMovementV17(f,"move-after",oldX,oldY,target);}
   }
   void MoveNativeGroundCoreV17(Fighter f,float target){
-   if(object.ReferenceEquals(f,player))ResolveNativePlayerJoinContactV17();
+   if(ReferenceEquals(f,player))ResolveNativeJoinContactV17(f);
    target=Mine2RailNativeMoveV21(f,ConstrainEncounterX(f,NativeClampX(target,UsesNpcRoad(f))));
    if(ReferenceEquals(f,player))target=ConstrainVoidCrossing(target);
    bool grounded=NativeGrounded(f);float old=f.x;var standing=Surface(f.groundLine);
@@ -192,8 +247,8 @@ namespace ElswordPixel {
    // Both Waterway mirrors have FIX_POS in every source state. The left one
    // stands on a platform extending beyond the horizontal walking clamp.
    if(f is Enemy mirror&&IsRegionMirror(mirror)){mirror.x=mirror.spawnX;mirror.vx=mirror.vy=0;return;}
-   if(isPlayer&&f.y< -120){RecoverFromNativeFall(f,true);return;}
-   if(isPlayer)ResolveNativePlayerJoinContactV17();
+   if(f.y< -120&&(isPlayer||!IsEncounterObjective((Enemy)f))){RecoverFromNativeFall(f,isPlayer);return;}
+   if(isPlayer||f.hp>0&&f.vy<=0)ResolveNativeJoinContactV17(f);
    f.dropThrough=Math.Max(0,f.dropThrough-dt);
    if(f.state==CombatState.Knockdown||f.state==CombatState.GettingUp){
     var support=Surface(f.groundLine);
@@ -203,8 +258,11 @@ namespace ElswordPixel {
    float conveyorSpeed=0;bool grounded=NativeGrounded(f);if(grounded){var s=SurfaceBelow(f.x,f.y+.05f,f.dropThrough>0,UsesNpcRoad(f));conveyorSpeed=s.conveyorSpeed;if(isPlayer)RememberNativeFooting(s);f.y=s.Y(f.x);f.groundLine=s.id;f.vy=0;if(f.knockdownOnLanding&&f.state==CombatState.Airborne){BeginKnockdown(f,isPlayer);return;}if(f.state==CombatState.Airborne){f.state=CombatState.Normal;if(isPlayer)LandPlayer();}}
    int cargoChartBeforeR1479=cargoProjectionChartSerialR1479;float oldX=f.x,oldY=f.y;f.vx=Math.Sign(f.vx)*Math.Max(0,Math.Abs(f.vx)-RegionalAcceleration(f,560,false)*dt);if(isPlayer)MovePlayerAlongGround(f.x+(f.vx*HamelWaterResistance+conveyorSpeed)*dt);else MoveNativeGround(f,f.x+(f.vx+conveyorSpeed)*dt);
    if(!NativeGrounded(f)&&!(isPlayer&&SkillSuppressGravity)){
-    float gravity=isPlayer&&airborneDash&&actionTiming==null?takeoffGravity:RegionalAcceleration(f,1120,true);f.vy=Math.Max(-FallSpeedLimit(isPlayer)*(isPlayer?HamelGravityScale:1),f.vy-gravity*dt*(isPlayer?HamelGravityScale:1));float before=f.y;f.y+=f.vy*dt;
+    float gravity=isPlayer&&CommandSuppressGravity?0:isPlayer&&airborneDash&&actionTiming==null?takeoffGravity:RegionalAcceleration(f,1120,true);f.vy=Math.Max(-FallSpeedLimit(isPlayer)*(isPlayer?HamelGravityScale:1),f.vy-gravity*dt*(isPlayer?HamelGravityScale:1));float before=f.y;f.y+=f.vy*dt;
     if(f.knockdownOnLanding&&f.hp>0)f.clip=f.vy>0?"launched":"fall";
+    // Ignore a joined tread only until we clear its step tolerance. A timer
+    // alone skips close platforms, especially the two staggered cave shelves.
+    if(f.dropThrough>0 && f.y<f.dropOriginY-7 && f.vy<0)f.dropThrough=0;
     if(f.vy<=0){var landingSurface=SurfaceBelow(f.x,before+.05f,f.dropThrough>0,UsesNpcRoad(f));if(landingSurface!=null&&f.y<=landingSurface.Y(f.x)){f.y=landingSurface.Y(f.x);f.vy=0;f.groundLine=landingSurface.id;if(!isPlayer||springDirection==0)SpawnEffect("dust",f.x,f.y);if(f.hp>0&&f.knockdownOnLanding)BeginKnockdown(f,isPlayer);else if(f.hp>0){f.state=CombatState.Normal;if(isPlayer)LandPlayer();}}}
    }
    if(isPlayer&&cargoChartBeforeR1479==cargoProjectionChartSerialR1479)BlockPlayerBodies(oldX,oldY);f.x=ConstrainEncounterX(f,NativeClampX(f.x,UsesNpcRoad(f)));

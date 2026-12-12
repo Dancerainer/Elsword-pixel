@@ -56,7 +56,7 @@ namespace ElswordPixel { public sealed partial class DemoScene {
     // Same centered FullRect + signed anchor placement as the real Core renderers.
     // No clamping, rounding, SpriteOffset, scale rebake, spawn-facing mirror or rerender.
     var offset=new Vector2((float)(width*.5-x),(float)(y-height*.5));var p=RenderEnemyPosition(e)+offset;renderer.transform.localPosition=new Vector3(p.x,p.y,0);
-    RecordMonsterPixelSourceV53(e,renderer,"Factory/Whole",displayState,diagnosticMotion,diagnosticClock,e.sourceNPC=="NUI_WALLY_9TH_TYPE2"?(e.facing<0?-1:1):1);
+    RecordMonsterPixelSourceV53(e,renderer,"Factory/Whole",displayState,diagnosticMotion,diagnosticClock);
     if(e.sourceNPC=="NUI_WALLY_9TH_TYPE2")FitCoreEliteWholeV35(e,renderer,diagnosticMotion,diagnosticClock);
     if(healerSelection!=null)RecordHealerBladerSelectionV35(e,renderer,healerSelection);
     factoryProductLastNpcR1179=e.sourceNPC;factoryProductLastStateR1179=displayState;factoryProductLastKeyR1179=key;factoryProductLastTimeR1179=displayTime;return true;
@@ -70,11 +70,13 @@ namespace ElswordPixel { public sealed partial class DemoScene {
    if(e.sourceNPC=="NUI_FACTORY_PRESS"||e.sourceNPC=="NUI_FACTORY_PRESS3"){
     FactoryPressFrameV569 f;FactoryProductNeedR1179(factoryProductPressFramesR1179.TryGetValue(e,out f)&&f!=null&&ReferenceEquals(f.actualOwner,e)&&f.npc==e.sourceNPC&&f.state==e.npcState,"Same actual Press owner/state frame required; no reconstructed clock");selected=lookup.SelectOriginalReferenceSourceClockR718(f.state,e.npcTime,f.sourcePoseTime);
    }else selected=lookup.Select(displayState,displayTime);
-   RecordMonsterPixelSourceV53(e,renderer,"Factory/Reference",displayState,selected.State.Motion,(float)selected.SourceMotionClock,1);
+   bool directional=e.sourceNPC=="NUI_NASOD_GUARD"||e.sourceNPC=="NUI_NASOD_SHERIFF"||e.sourceNPC=="NUI_RAVEN_CLONE";
+   RecordMonsterPixelSourceV53(e,renderer,"Factory/Reference",displayState,selected.State.Motion,(float)selected.SourceMotionClock,directional?0:1);
    var key=selected.Whole;renderer.enabled=true;renderer.sprite=factoryProductSpritesR1179[FactoryProductKeyR1179(e.sourceNPC,key.Key)];renderer.flipX=renderer.flipY=false;renderer.transform.localScale=Vector3.one;renderer.transform.localRotation=Quaternion.identity;
    // Keep model-owned GameObject visibility. Only the signed source anchor
    // offsets the already baked whole; no model SHOW/FSM/clock/facing is written.
    var offset=new Vector2((float)(key.Width*.5-selected.AnchorX),(float)(selected.AnchorY-key.Height*.5));var p=RenderEnemyPosition(e)+offset;renderer.transform.localPosition=new Vector3(p.x,p.y,0);
+   if(e.sourceNPC=="NUI_FACTORY_PRESS"||e.sourceNPC=="NUI_FACTORY_PRESS3")DrawFactoryPress(e,renderer);
    factoryProductLastNpcR1179=e.sourceNPC;factoryProductLastStateR1179=displayState;factoryProductLastKeyR1179=key.Key;factoryProductLastTimeR1179=displayTime;factoryProductLastSourceTimeR1179=selected.SourceMotionClock;if(!MonsterPixelOwnsActorV53(e))RecordFactoryRavenIntroSelectionV21(e,renderer);RecordFactoryRavenSelectionV35(e,renderer,selected);RecordSheriffAuthoredSelectionV32(e,renderer,selected);RecordGuardSelectionV35(e,renderer,selected);return true;
   }
 }}

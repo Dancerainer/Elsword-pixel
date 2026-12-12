@@ -72,6 +72,10 @@ namespace ElswordPixel {
   void DrawOutskirtsMesh(ref int used,string id,float age,Vector3 origin,int facing,float unit,float depth){
    var m=outskirtsMeshes[id];if(age<0||age>=m.data.durationSeconds)return;int i=Mathf.Clamp(Mathf.FloorToInt(age*m.data.fps),0,m.sprites.Length-1);var f=m.data.frames[i];float scale=unit/m.data.pixelsPerNativeUnit;
    var s=OutskirtsSprite(ref used,m.sprites[i],m.material,14);s.flipX=facing<0;s.transform.localRotation=Quaternion.identity;s.transform.localScale=Vector3.one*scale;s.transform.localPosition=origin+new Vector3((f.rect[2]*.5f-f.anchor[0])*facing,f.anchor[1]-f.rect[3]*.5f,0)*scale;npcEffectDepths[s.transform]=depth;
+   // The Dragon Road slam draws this sheet underneath a second burst of
+   // bright impact particles. Keep the flame tips visible through the flash.
+   if(id=="high-landing"&&outskirtsNpcVisual.schema=="dragon-road-source-visual-v17")
+    s.color=new Color(1,1,1,.35f);
   }
   static float OutskirtsRandom(int seed,int channel){unchecked{uint n=(uint)(seed*374761393+channel*668265263);n=(n^(n>>13))*1274126177;return(n^(n>>16))/(float)uint.MaxValue;}}
   static float OutskirtsRange(float[] values,int channel,int seed,int salt){return Mathf.Lerp(values[channel*2],values[channel*2+1],OutskirtsRandom(seed,salt+channel));}
@@ -85,6 +89,55 @@ namespace ElswordPixel {
   }
   static Vector3 OutskirtsAttachment(OutskirtsVisualState state,OutskirtsVisualEmission emission,Enemy enemy,float at){
    var track=Array.Find(state.tracks,t=>t.bone==emission.bone);RequireOutskirtsVisual(track!=null&&track.samples!=null&&track.samples.Length>0,"missing source visual bone");float frame=Mathf.Clamp(at*60,0,track.samples.Length-1);int a=(int)frame,b=Mathf.Min(a+1,track.samples.Length-1);var p=track.samples[a];var q=track.samples[b];float u=frame-a;return new Vector3(enemy.x+enemy.facing*(Mathf.Lerp(p.x,q.x,u)+emission.offset[0])*enemy.visualScale,enemy.y+(Mathf.Lerp(p.y,q.y,u)+emission.offset[1])*enemy.visualScale,(Mathf.Lerp(p.z,q.z,u)+emission.offset[2])*enemy.visualScale);
+  }
+  Sprite cactusRoot;
+  void DisposeCactusRoots(){
+   if(!cactusRoot)return;
+   Destroy(cactusRoot.texture);Destroy(cactusRoot);cactusRoot=null;
+  }
+  void DrawCactusRoot(ref int used,NpcEffectInstance effect,Vector3 origin,float depth,float age,Material material){
+   // One short runner grows from the previous root towards each new thorn.
+   // Reuse the live effect and depth so an interruption also removes the tell.
+   if(age<0||age>=2.68f)return;
+   if(!cactusRoot){
+    string[] rows={
+     "              X      ",
+     "             XHX     ",
+     "          XX XHX  XX ",
+     "         XHLXXGXXXHX ",
+     "          XGLGLXLGLX ",
+     "    XXX    XGLGLGXX  ",
+     "XXXXLLXXXXXXGGGGXX   ",
+     "GGGGGGLLLLGGGDGGDXX  ",
+     "DDDDDDGGGGGDDDDDDDX  ",
+     "XXXXXXXXXXXXXX  XX   "};
+    int width=rows[0].Length,height=rows.Length;
+    var ink=new Color32[width*height];
+    for(int y=0;y<height;y++)for(int x=0;x<width;x++){
+     uint rgb;
+     switch(rows[y][x]){
+      case 'X':rgb=0x311d26;break;
+      case 'D':rgb=0x384726;break;
+      case 'G':rgb=0x71a42e;break;
+      case 'L':rgb=0xc2e847;break;
+      case 'H':rgb=0xffec83;break;
+      default:continue;
+     }
+     ink[(height-y-1)*width+x]=C(rgb);
+    }
+    var page=new Texture2D(width,height,TextureFormat.RGBA32,false){name="Cactus runner",filterMode=FilterMode.Point,wrapMode=TextureWrapMode.Clamp};
+    page.SetPixels32(ink);page.Apply(false,true);
+    cactusRoot=Sprite.Create(page,new Rect(0,0,width,height),new Vector2(14.5f/width,1f/height),1,0,SpriteMeshType.FullRect);
+   }
+   var root=OutskirtsSprite(ref used,cactusRoot,material,13);
+   root.flipX=effect.facing<0;
+   root.transform.localPosition=origin;
+   root.transform.localRotation=Quaternion.identity;
+   float growth=Mathf.SmoothStep(.25f,1,age/.15f)*(1-Mathf.SmoothStep(0,1,(age-2.51f)/.17f));
+   root.transform.localScale=Vector3.Scale(new Vector3(1,growth,1),Vector3.one*(2*effect.ownerScale));
+   float pulse=age>1.25f&&age<1.75f?Mathf.Pow(Mathf.Sin((age-1.25f)*Mathf.PI*4),2):0;
+   root.color=Color.Lerp(Color.white,new Color(1,.56f,.34f),pulse);
+   npcEffectDepths[root.transform]=depth;
   }
   void RenderOutskirtsNpcVisual(){
    if(outskirtsNpcVisual==null)return;
@@ -109,6 +162,10 @@ namespace ElswordPixel {
     float depth=(effect.owner==null?0:effect.owner.nativeDepth)+origin.z/.28f;origin.z=0;int first=used;
     DrawOutskirtsMesh(ref used,binding.mesh,age,origin,effect.facing,.28f*effect.ownerScale,depth);
     if(used>first){var sprite=outskirtsVisualSprites[first];float angle=game.NpcEffectVisual(effect,age).angle;if(outskirtsNpcVisual.schema==AirshipSourceVisualSchemaV19&&binding.compensateSourceAngle)angle-=binding.bakedTemplateRotationZ;var rotation=Quaternion.Euler(0,0,angle);var scale=new Vector3(effect.scaleX,effect.scaleY,1);sprite.transform.localPosition=origin+rotation*Vector3.Scale(sprite.transform.localPosition-origin,scale);sprite.transform.localScale=Vector3.Scale(sprite.transform.localScale,scale);sprite.transform.localRotation=rotation;SourceNpcMeshDrawFrames++;if(sourceNpcMeshesObserved.Add(binding.effect))Debug.Log("SOURCE_NPC_MESH_DRAW effect="+binding.effect+" mesh="+binding.mesh+" realEffectOrigin=true");}
+    if(effect.id==GameModel.CactusThorn)
+     DrawCactusRoot(ref used,effect,origin,depth,age,outskirtsMeshes[binding.mesh].material);
+    if(binding.mesh=="older-lightning"&&effect.owner!=null&&effect.owner.sourceNPC=="NUI_LIZARDMAN_OLDER")
+     DrawElderStrike(ref used,effect,origin,depth,age,outskirtsMeshes[binding.mesh].material);
    }
    foreach(var enemy in game.enemies){OutskirtsStateClock old;bool known=outskirtsStateClocks.TryGetValue(enemy,out old);outskirtsStateClocks[enemy]=new OutskirtsStateClock{state=enemy.npcState,time=enemy.npcTime};if(enemy.hp<=0||!enemy.active||enemy.dormant)continue;
     if(outskirtsNpcVisual.schema!=NightSourceVisualSchemaV19)foreach(var state in outskirtsNpcVisual.stateVisuals){if(state.npc!=enemy.sourceNPC||state.state!=enemy.npcState)continue;bool fresh=!known||old.state!=enemy.npcState||old.time>enemy.npcTime+.0001f;

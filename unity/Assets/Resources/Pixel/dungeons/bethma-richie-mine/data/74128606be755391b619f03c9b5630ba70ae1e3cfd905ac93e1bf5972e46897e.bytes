@@ -1,0 +1,46 @@
+{
+  "schema": "mine2-source-worldlayer-display-v20-r1",
+  "worldId": "WI_BESMA_MINE2_STAGE1",
+  "roomIndex": 0,
+  "sourceLuaSha256": "646aea39ea810ab6766b39c6b9239903d5c7736a7cf0a7647de8f7a577ce64c5",
+  "sourceTextureSha256": "74f6d2ea13708ed3212274015e9c7b8f459aa8c97e578ba57152f05210c411a7",
+  "sourceIRJson": "{\"create\":{\"id\":7,\"target\":{\"$symbol\":\"g_pWorld\"},\"callee\":\"CreateWorldLayer\",\"arguments\":[],\"pc\":51,\"result\":{\"$result\":7}},\"setters\":[{\"id\":8,\"target\":{\"$result\":7},\"callee\":\"SetLayer\",\"arguments\":[{\"$field\":\"XL_SKY_WORLD_OBJECT_OVER_EFFECT_0\",\"target\":{\"$symbol\":\"X2_LAYER\"}}],\"pc\":58},{\"id\":9,\"target\":{\"$result\":7},\"callee\":\"SetBlendType\",\"arguments\":[0],\"pc\":63},{\"id\":10,\"target\":{\"$result\":7},\"callee\":\"SetTex\",\"arguments\":[\"besma_secret_red.tga\"],\"pc\":68},{\"id\":11,\"target\":{\"$result\":7},\"callee\":\"SetAlphaObject\",\"arguments\":[true],\"pc\":73},{\"id\":12,\"target\":{\"$result\":7},\"callee\":\"SetPos\",\"arguments\":[0,0,1,1],\"pc\":81},{\"id\":14,\"target\":{\"$result\":7},\"callee\":\"SetColor\",\"arguments\":[{\"$constructor\":\"D3DXCOLOR\",\"values\":[0.4,0.8,1,0.568627]}],\"pc\":91},{\"id\":15,\"target\":{\"$result\":7},\"callee\":\"SetTexUV\",\"arguments\":[0,0],\"pc\":97},{\"id\":16,\"target\":{\"$result\":7},\"callee\":\"SetFeedBackUV\",\"arguments\":[0,0],\"pc\":103},{\"id\":17,\"target\":{\"$result\":7},\"callee\":\"SetLayerId\",\"arguments\":[0],\"pc\":108},{\"id\":18,\"target\":{\"$result\":7},\"callee\":\"SetInitShow\",\"arguments\":[true],\"pc\":113}],\"sourceLuaSha256\":\"646aea39ea810ab6766b39c6b9239903d5c7736a7cf0a7647de8f7a577ce64c5\",\"sourceTextureSha256\":\"74f6d2ea13708ed3212274015e9c7b8f459aa8c97e578ba57152f05210c411a7\"}",
+  "sourceIRSha256": "945336acb75e91e1ac891cca9876ebf9731a009d4045ffb203b2b223aab46deb",
+  "rgbaSha256": "9f6a89b9111d7f3b1fad9b44543a20c7751c79db923b23d0c18e086bfce5ffaf",
+  "textureWidth": 256,
+  "textureHeight": 256,
+  "sourceSetPos": [
+    0,
+    0,
+    1,
+    1
+  ],
+  "sourceColor": [
+    0.4,
+    0.8,
+    1,
+    0.568627
+  ],
+  "sourceTexUV": [
+    0,
+    0
+  ],
+  "sourceFeedBackUV": [
+    0,
+    0
+  ],
+  "sourceLayerId": 0,
+  "sourceBlendType": 0,
+  "sourceAlphaObject": true,
+  "sourceInitShow": true,
+  "sourceLayer": "X2_LAYER.XL_SKY_WORLD_OBJECT_OVER_EFFECT_0",
+  "viewportAdapter": "caller-dedicated-world-viewport-full-normalized-ui-quad-v20",
+  "blendAdapter": "source-blendtype0-unmeasured-UI-Default-straight-alpha-display-v20",
+  "samplerAdapter": "source-original-RGBA-Point-Clamp-no-color-repaint-v20",
+  "nativeSetPosMeasured": false,
+  "nativeBlendTypeMeasured": false,
+  "nativeLayerNumericOrderMeasured": false,
+  "sourceMeshDeclared": false,
+  "actualUnityComponentVerified": false,
+  "runtimeAdmitted": false
+}

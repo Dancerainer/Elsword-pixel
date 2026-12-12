@@ -1,0 +1,249 @@
+{
+  "id": "WI_ALTERA_CORE_STAGE2_MIDDLE",
+  "unit": 0.28,
+  "offsetX": 32,
+  "offsetY": -2165.3164,
+  "width": 559,
+  "height": 350,
+  "path": [
+    {
+      "lineId": 0,
+      "s": 0,
+      "length": 544.5725576082588,
+      "start": [
+        2841.1,
+        7926.13,
+        -6615.52
+      ],
+      "end": [
+        3348.23,
+        7926.13,
+        -6417.08
+      ],
+      "lineSet": 0
+    },
+    {
+      "lineId": 1,
+      "s": 544.5725576082588,
+      "length": 562.9628984222676,
+      "start": [
+        3348.23,
+        7926.13,
+        -6417.08
+      ],
+      "end": [
+        3837.28,
+        7926.13,
+        -6138.23
+      ],
+      "lineSet": 0
+    },
+    {
+      "lineId": 2,
+      "s": 1107.5354560305263,
+      "length": 658.7504660339908,
+      "start": [
+        3837.28,
+        7926.13,
+        -6138.23
+      ],
+      "end": [
+        4356.31,
+        7926.13,
+        -5732.57
+      ],
+      "lineSet": 0
+    }
+  ],
+  "surfaces": [
+    {
+      "id": 0,
+      "lineSet": 0,
+      "x1": 32.0,
+      "y1": 54.0,
+      "x2": 184.48031613031247,
+      "y2": 54.0,
+      "sourceStartX": 32.0,
+      "sourceEndX": 184.48031613031247,
+      "platform": false
+    },
+    {
+      "id": 1,
+      "lineSet": 0,
+      "x1": 184.48031613031247,
+      "y1": 54.0,
+      "x2": 342.10992768854743,
+      "y2": 54.0,
+      "sourceStartX": 184.48031613031247,
+      "sourceEndX": 342.10992768854743,
+      "platform": false
+    },
+    {
+      "id": 2,
+      "lineSet": 0,
+      "x1": 342.10992768854743,
+      "y1": 54.0,
+      "x2": 526.5600581780649,
+      "y2": 54.0,
+      "sourceStartX": 342.10992768854743,
+      "sourceEndX": 526.5600581780649,
+      "platform": false
+    }
+  ],
+  "groundNodes": [
+    {
+      "x": 32.0,
+      "y": 54.0
+    },
+    {
+      "x": 184.48031613031247,
+      "y": 54.0
+    },
+    {
+      "x": 184.48031613031247,
+      "y": 54.0
+    },
+    {
+      "x": 342.10992768854743,
+      "y": 54.0
+    },
+    {
+      "x": 342.10992768854743,
+      "y": 54.0
+    },
+    {
+      "x": 526.5600581780649,
+      "y": 54.0
+    }
+  ],
+  "spawnX": 202.31681741333,
+  "spawnY": 54.0,
+  "spawnLineId": 1,
+  "hasSpawnY": true,
+  "encounters": [
+    {
+      "dungeonFile": "Dungeon_Altera_Core_Normal.lua",
+      "stage": "STAGE3",
+      "substage": "SUB_STAGE0",
+      "declaration": {
+        "MAIN_LINE_SET": 0,
+        "START_LINE_SET": -1,
+        "END_LINE_SET": -1,
+        "GO_TYPE": {
+          "$symbol": "GO_TYPE.GT_NONE",
+          "$unsupported": "native/global value not resolved"
+        },
+        "CLEAR_COND0": {
+          "1": {
+            "$symbol": "CLEAR_CONDITION.CC_KILL_KEYCODE_NPC",
+            "$unsupported": "native/global value not resolved"
+          },
+          "NPC_KEYCODE": {
+            "1": 1
+          },
+          "NEXT_STAGE0": {
+            "2": 4,
+            "3": 0,
+            "4": 100,
+            "1": {
+              "$symbol": "CLEAR_TYPE.CT_STAGE",
+              "$unsupported": "native/global value not resolved"
+            }
+          }
+        },
+        "NPC_GROUP": {
+          "1": {
+            "KEY_CODE": 1,
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_PD_MONSTER",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 4
+            }
+          }
+        },
+        "TRIGGER_LIST": {}
+      },
+      "spawns": [
+        {
+          "sourceOrder": "1",
+          "npc": "NPC_UNIT_ID.NUI_PD_MONSTER",
+          "declaration": {
+            "KEY_CODE": 1,
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_PD_MONSTER",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 4
+            }
+          },
+          "positions": [
+            {
+              "choice": "1",
+              "kind": "AddStartPos",
+              "index": 7,
+              "position": [
+                4111.97,
+                7926.13,
+                -5923.54
+              ],
+              "facingRight": false,
+              "lineId": 2,
+              "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+              "teamFlag": null,
+              "spawnNumber": 4,
+              "arguments": [
+                4,
+                [
+                  4111.97,
+                  7926.13,
+                  -5923.54
+                ],
+                false,
+                2
+              ],
+              "sourcePc": 100,
+              "x": 439.7277393238896,
+              "y": 54.0,
+              "nativeDepth": 0.00029555956351075247,
+              "railDistance": 0.00029555956351075247
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "cameraConnectors": [],
+  "projectionDeviations": [
+    {
+      "lineId": 0,
+      "nativeXZLength": 544.5725576082588,
+      "projectedNativeLength": 544.5725576082588,
+      "relativeLengthError": 0.0,
+      "maxNativeRailDistance": 0.0
+    },
+    {
+      "lineId": 1,
+      "nativeXZLength": 562.9628984222676,
+      "projectedNativeLength": 562.9628984222676,
+      "relativeLengthError": 0.0,
+      "maxNativeRailDistance": 0.0
+    },
+    {
+      "lineId": 2,
+      "nativeXZLength": 658.7504660339908,
+      "projectedNativeLength": 658.750466033991,
+      "relativeLengthError": 1.7257951771338848e-16,
+      "maxNativeRailDistance": 0.0
+    }
+  ],
+  "policy": "Authored line-set primary rails, extended only in camera XZ where disconnected supports reach beyond them. Only original supports are collision surfaces. Lowest support defines the base-floor/upper-one-way adaptation; original native line type is retained in the source scene.",
+  "sourceScene": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\WI_ALTERA_CORE_STAGE2_MIDDLE\\scene.json",
+  "runtimeAdmitted": false,
+  "sourceV16Projection": {
+    "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v16\\projection\\WI_ALTERA_CORE_STAGE2_MIDDLE.json",
+    "sha256": "92d5a8195c0002504211e745bc123e23cf7f824d85041448f56cbc1ede06acde"
+  }
+}

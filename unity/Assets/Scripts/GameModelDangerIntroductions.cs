@@ -22,11 +22,14 @@ namespace ElswordPixel {
             "NUI_PLANT_OVERLOAD_QUEST", "NUI_CUTTYSARK", "NUI_SUMMON_BOSS_A"
         };
 
-        // Promoted only at their authored encounters. NPC names and body/AI
-        // variants are reused by ordinary groups, random rolls and summons.
         public bool IsBossIntroductionActor(Enemy actor) {
-            if (!IsCombatMonster(actor) || actor.regionalAlly) return false;
-            if (IsDungeonBoss(actor)) return true;
+            return IsDungeonBoss(actor) && IsCombatMonster(actor) && !actor.regionalAlly;
+        }
+
+        // An elite can unlock a gauge on approach without pausing play for DANGER.
+        // NPC names and body variants also occur in ordinary groups and summons.
+        public bool IsEliteGaugeActor(Enemy actor) {
+            if (!IsCombatMonster(actor) || actor.regionalAlly || IsDungeonBoss(actor)) return false;
             if (!actor.countsForClear || actor.recoverySpawn == null) return false;
             switch (CurrentRoom.id) {
                 case "cave-2": return actor.encounterIndex == 0 && actor.sourceNPC == "NUI_PPORU_GIANT_RED";
@@ -56,6 +59,38 @@ namespace ElswordPixel {
             // Room construction may have run before a product host hands its
             // new model to DemoScene. Release those already constructed actors.
             foreach (var actor in enemies) ReleaseSimpleDangerOpening(actor);
+        }
+
+        // The regional scripts have a separate state machine. Keep the spawn
+        // callbacks (phase variables, timers and positioning), then release
+        // the input and visibility locks normally owned by the opening movie.
+        // Only run this on initial creation. Mid-fight phase changes, the
+        // Nephilim chase, Spriggan's summon and Vanguard's terrain setup stay live.
+        void FinishRegionalBossOpening(Enemy enemy, RegionActorState actor) {
+            var spec=actor.spec;
+            if (!spec.nodes.TryGetValue(spec.wait ?? "", out var ready)) return;
+            switch (actor.node.id) {
+                case "VICTOR_WAITSTART":
+                    if (spec.nodes.TryGetValue("VICTOR_WAITSTART_END",out var end))
+                        EnterRegionNode(enemy,actor,end);
+                    break;
+                case "RAN_WAIT_START":
+                    if (spec.nodes.TryGetValue("RAN_PHASE1_START",out var phase))
+                        EnterRegionNode(enemy,actor,phase);
+                    break;
+                case "TARANVASH_WAITSTART":
+                case "SHADOW_MASTER_WAIT_START":
+                case "AVALANCHE_START":
+                case "CORAL_SERPENT_START":
+                case "MA_GMANTA_START":
+                case "DARKELF_BOSS_START":
+                case "UNOHOUND_START":
+                    break;
+                default: return;
+            }
+            EnterRegionNode(enemy,actor,ready);
+            actor.capturesInput=false;
+            actor.hidden=false;
         }
 
         static bool IsDangerOpeningState(Enemy actor, string state) {

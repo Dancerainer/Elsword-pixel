@@ -1,0 +1,225 @@
+{
+  "schema": "core-three-source-stop-authored-Internal85-owner-v21-r2",
+  "sourceContractSha256": "991de0216fd9b794f8a84d666dfbf62dbc3431d6289866a2570a77b23450ce78",
+  "sourceRulesSha256": "863c195c11bd11aef5c7a57bddbf0e05a27590369b7fbcf5e7b9d72675f5ae72",
+  "policy": "authored-Internal85-2D;exact-original-three-STOP-births;temporary-opening-hit-protection;actual-focus-observation-ack;ordinary-Step-only-source-START-clock;once-motion-end-original-WAIT;presentation-consumer-unbound",
+  "enabled": true,
+  "nativeEquivalent": false,
+  "runtimeAdmitted": false,
+  "rules": [
+    {
+      "room": 0,
+      "encounter": 1,
+      "order": 32,
+      "npc": "NUI_RAVEN_CLONE_B",
+      "initialState": "RAVEN_CLONE_B_START",
+      "nextState": "RAVEN_CLONE_B_WAIT",
+      "animation": "WaitStart",
+      "duration": 3.8,
+      "speed": 1,
+      "startCallback": "",
+      "cameraCallback": "RAVEN_CLONE_B_START_CAMERA_MOVE",
+      "frameCallback": "",
+      "particles": [],
+      "sounds": [
+        {
+          "at": 1.797,
+          "sound": "npc-raven_dashattack",
+          "sourceField": "SOUND_PLAY0"
+        },
+        {
+          "at": 3.078,
+          "sound": "npc-raven_punchattack1",
+          "sourceField": "SOUND_PLAY1"
+        }
+      ]
+    },
+    {
+      "room": 2,
+      "encounter": 1,
+      "order": 30,
+      "npc": "NUI_NASOD_ELEMENT_FIRE_B",
+      "initialState": "NASOD_ELEMENT_FIRE_SOLO_B_START",
+      "nextState": "NASOD_ELEMENT_FIRE_SOLO_B_WAIT",
+      "animation": "WaitStart",
+      "duration": 4.033333333333333,
+      "speed": 1,
+      "startCallback": "NASOD_ELEMENT_FIRE_SOLO_B_START_STATE_START",
+      "cameraCallback": "NASOD_ELEMENT_FIRE_SOLO_B_START_CAMERA_MOVE",
+      "frameCallback": "NASOD_ELEMENT_FIRE_SOLO_B_START_FRAME_MOVE",
+      "particles": [
+        {
+          "sourceIndex": 1,
+          "at": 0.3,
+          "template": "Nasod_Element_Fire_WaitStart01",
+          "bone": "ATTACK_SPHERE2_Rhand",
+          "flag1": "FALSE",
+          "flag4": "FALSE",
+          "flag6": "TRUE",
+          "flag7": "TRUE",
+          "x": 0,
+          "y": 0,
+          "z": 50
+        },
+        {
+          "sourceIndex": 2,
+          "at": 0.3,
+          "template": "Nasod_Element_Fire_WaitStart01",
+          "bone": "ATTACK_SPHERE4_Lhand",
+          "flag1": "FALSE",
+          "flag4": "FALSE",
+          "flag6": "TRUE",
+          "flag7": "TRUE",
+          "x": 0,
+          "y": 0,
+          "z": 50
+        },
+        {
+          "sourceIndex": 3,
+          "at": 0.6,
+          "template": "Nasod_Element_Fire_WaitStart01",
+          "bone": "COLLISION_SPHERE2_Upbody",
+          "flag1": "FALSE",
+          "flag4": "FALSE",
+          "flag6": "TRUE",
+          "flag7": "TRUE",
+          "x": 25,
+          "y": 0,
+          "z": 50
+        },
+        {
+          "sourceIndex": 4,
+          "at": 1.2,
+          "template": "Fire_Particle_Nasod_Element_Fire_WaitStart02",
+          "bone": "ATTACK_SPHERE2_Rhand",
+          "flag1": "FALSE",
+          "flag4": "FALSE",
+          "flag6": "TRUE",
+          "flag7": "TRUE",
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "sourceIndex": 5,
+          "at": 1.2,
+          "template": "Fire_Particle_Nasod_Element_Fire_WaitStart02",
+          "bone": "ATTACK_SPHERE4_Lhand",
+          "flag1": "FALSE",
+          "flag4": "FALSE",
+          "flag6": "TRUE",
+          "flag7": "TRUE",
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      ],
+      "sounds": [
+        {
+          "at": 1.336,
+          "sound": "npc-nasod_element_waitstart1",
+          "sourceField": "SOUND_PLAY0"
+        },
+        {
+          "at": 2.861,
+          "sound": "npc-nasod_element_jumplanding1",
+          "sourceField": "SOUND_PLAY1"
+        }
+      ]
+    },
+    {
+      "room": 2,
+      "encounter": 2,
+      "order": 41,
+      "npc": "NUI_NASOD_ELEMENT_ICE_B",
+      "initialState": "NASOD_ELEMENT_ICE_SOLO_B_START",
+      "nextState": "NASOD_ELEMENT_ICE_SOLO_B_WAIT",
+      "animation": "WaitStart",
+      "duration": 4.033333333333333,
+      "speed": 1,
+      "startCallback": "NASOD_ELEMENT_ICE_SOLO_B_START_STATE_START",
+      "cameraCallback": "",
+      "frameCallback": "NASOD_ELEMENT_ICE_SOLO_B_START_FRAME_MOVE",
+      "particles": [
+        {
+          "sourceIndex": 1,
+          "at": 0.3,
+          "template": "Nasod_Element_Ice_WaitStart01",
+          "bone": "ATTACK_SPHERE2_Rhand",
+          "flag1": "FALSE",
+          "flag4": "FALSE",
+          "flag6": "TRUE",
+          "flag7": "TRUE",
+          "x": 0,
+          "y": 0,
+          "z": 50
+        },
+        {
+          "sourceIndex": 2,
+          "at": 0.3,
+          "template": "Nasod_Element_Ice_WaitStart01",
+          "bone": "ATTACK_SPHERE4_Lhand",
+          "flag1": "FALSE",
+          "flag4": "FALSE",
+          "flag6": "TRUE",
+          "flag7": "TRUE",
+          "x": 0,
+          "y": 0,
+          "z": 50
+        },
+        {
+          "sourceIndex": 3,
+          "at": 0.6,
+          "template": "Nasod_Element_Ice_WaitStart01",
+          "bone": "COLLISION_SPHERE2_Upbody",
+          "flag1": "FALSE",
+          "flag4": "FALSE",
+          "flag6": "TRUE",
+          "flag7": "TRUE",
+          "x": 25,
+          "y": 0,
+          "z": 50
+        },
+        {
+          "sourceIndex": 4,
+          "at": 1.2,
+          "template": "Ice_Particle_Nasod_Element_Ice_WaitStart02",
+          "bone": "ATTACK_SPHERE2_Rhand",
+          "flag1": "FALSE",
+          "flag4": "FALSE",
+          "flag6": "TRUE",
+          "flag7": "TRUE",
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "sourceIndex": 5,
+          "at": 1.2,
+          "template": "Ice_Particle_Nasod_Element_Ice_WaitStart02",
+          "bone": "ATTACK_SPHERE4_Lhand",
+          "flag1": "FALSE",
+          "flag4": "FALSE",
+          "flag6": "TRUE",
+          "flag7": "TRUE",
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      ],
+      "sounds": [
+        {
+          "at": 1.336,
+          "sound": "npc-nasod_element_waitstart1",
+          "sourceField": "SOUND_PLAY0"
+        },
+        {
+          "at": 2.861,
+          "sound": "npc-nasod_element_jumplanding1",
+          "sourceField": "SOUND_PLAY1"
+        }
+      ]
+    }
+  ],
+  "receipt": "c052e04f53c6eb9ed2980f39ccf916dfd0b925c0a991d51686327a8bf5f646a7"
+}

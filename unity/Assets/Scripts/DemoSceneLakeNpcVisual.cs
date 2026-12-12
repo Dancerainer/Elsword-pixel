@@ -49,7 +49,57 @@ namespace ElswordPixel {
    lakeSequencesV18.Clear();lakeHandlesV18.Clear();lakePassiveV18.Clear();lakeForceHitV18.Clear();
    lakeWorldV18=null;lakeRoomV18=lakeGenerationV18=-1;lakeLastEventV18=lakeLastEffectEventV18=0;lakeLastTimeV18=-1;
   }
-  void DisposeLakeNpcVisual(){ClearLakeNpcVisual();foreach(var p in lakeMinorViewsV18.Values)if(p.sprite)Destroy(p.sprite);lakeMinorViewsV18.Clear();lakeVisualConfiguredV18=false;}
+  void DisposeLakeNpcVisual(){ClearLakeNpcVisual();foreach(var p in lakeMinorViewsV18.Values)if(p.sprite)Destroy(p.sprite);lakeMinorViewsV18.Clear();lakeVisualConfiguredV18=false;
+   if(elderGroundFlash)Destroy(elderGroundFlash);if(elderStrikeFan)Destroy(elderStrikeFan);if(elderPortablePage)Destroy(elderPortablePage);
+   elderGroundFlash=null;elderStrikeFan=null;elderPortablePage=null;
+  }
+  Sprite elderGroundFlash,elderStrikeFan;
+  Texture2D elderPortablePage;
+  void EnsureElderStrikePage(){
+   if(elderGroundFlash)return;
+   var page=Resources.Load<Texture2D>("Pixel/npc-fx/besma-lake/elder-strike");
+#if UNITY_STANDALONE
+   if(!page){
+    string path=System.IO.Path.Combine(Application.streamingAssetsPath,"besma-lake","elder-strike.png");
+    if(System.IO.File.Exists(path)){
+     elderPortablePage=new Texture2D(2,2,TextureFormat.RGBA32,false);
+     if(elderPortablePage.LoadImage(System.IO.File.ReadAllBytes(path),true))page=elderPortablePage;
+    }
+   }
+#endif
+   if(!page||page.width!=128||page.height!=128)throw new InvalidOperationException("Missing Elder lightning particle page.");
+   page.filterMode=FilterMode.Point;page.wrapMode=TextureWrapMode.Clamp;
+   // Original mesh UVs on Lightning02.tga, in Unity's bottom-up image coordinates.
+   elderGroundFlash=Sprite.Create(page,new Rect(76,86,42,41),new Vector2(.5f,.5f),1,0,SpriteMeshType.FullRect);
+   elderStrikeFan=Sprite.Create(page,new Rect(0,0,128,85),new Vector2(.5f,0),1,0,SpriteMeshType.FullRect);
+  }
+  void DrawElderStrike(ref int used,NpcEffectInstance effect,Vector3 origin,float depth,float age,Material material){
+   if(age<0||age>=1)return;
+   EnsureElderStrikePage();
+   float unit=.28f*effect.ownerScale;
+   // Lightning02.Y is a horizontal square. Project its depth span through the
+   // active scene camera so the glow lies on the same ground as the real bolt.
+   float alpha=age<.033f?Mathf.InverseLerp(.01f,.033f,age):1-Mathf.InverseLerp(.3f,1,age);
+   if(alpha>0){
+    float span=465.13f*unit,depthRadius=232.565f*effect.ownerScale;
+    var center=effectsRoot.TransformPoint(origin);
+    float height=NativeWorldActive?Mathf.Abs(ProjectNativePoint(center,depth+depthRadius).y-ProjectNativePoint(center,depth-depthRadius).y)/effectsRoot.lossyScale.y:span*.15f;
+    for(int pass=0;pass<2;pass++){
+     var flash=OutskirtsSprite(ref used,elderGroundFlash,material,14);
+     flash.transform.localRotation=Quaternion.identity;flash.transform.localPosition=origin+Vector3.up*2.5f*unit;
+     flash.transform.localScale=new Vector3(span/42,Mathf.Max(1,height)/41,1);flash.color=new Color(1,1,1,alpha);npcEffectDepths[flash.transform]=depth;
+    }
+   }
+   // Lightning03.Y emits five upright flares a fifteenth of a second apart.
+   for(int pulse=0;pulse<5;pulse++){
+    float t=age-pulse/15f;if(t<0||t>=.2f)continue;
+    var fan=OutskirtsSprite(ref used,elderStrikeFan,material,14);
+    fan.transform.localRotation=Quaternion.identity;fan.transform.localPosition=origin;
+    float width=676.88f*unit*Mathf.Lerp(.7f,1f,OutskirtsRandom(effect.serial,pulse+43));
+    fan.transform.localScale=new Vector3(width/128,386.78f*unit/85,1);
+    fan.color=new Color(1,1,1,.7f*(1-Mathf.InverseLerp(.1f,.2f,t)));npcEffectDepths[fan.transform]=depth;
+   }
+  }
   OutskirtsParticleView LakeViewV18(string id){OutskirtsParticleView view;if(lakeMinorViewsV18.TryGetValue(id,out view)||outskirtsParticles.TryGetValue(id,out view))return view;return null;}
   LakeParticleSequenceV18 AddLakeSequenceV18(string id,float started,Vector3 origin,float depth,int facing,float unit,int seed,int multiplier=1){
    // The source Heal04 plane has RotateX90, but its initial PT_3D_PLANE

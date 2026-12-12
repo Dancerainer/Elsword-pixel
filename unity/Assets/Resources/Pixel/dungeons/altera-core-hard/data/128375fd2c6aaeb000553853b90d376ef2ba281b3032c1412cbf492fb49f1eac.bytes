@@ -1,0 +1,374 @@
+{
+  "schema": "source-phase-whole-library-candidate-v21-r1",
+  "id": "event-npc-altera-core-boss",
+  "sourceNPC": "NUI_EVENT_NPC_ALTERA_CORE_BOSS",
+  "sourceRulesSha256": "863c195c11bd11aef5c7a57bddbf0e05a27590369b7fbcf5e7b9d72675f5ae72",
+  "fixedSourceFacing": "+X",
+  "automaticSpawnFacingMirror": false,
+  "logicalScale": 1,
+  "expectedModelVisualScale": 1,
+  "sourceVisualSampleEpsilon": 9.999999974752427e-07,
+  "sourceOriginAlreadyRegistered": true,
+  "sourceClockChanged": false,
+  "paintedWholeKeys": 4,
+  "sourceMotionCount": 2,
+  "sourceStateCount": 2,
+  "sourcePoseSamples": 5,
+  "artApproved": true,
+  "sampledPhaseSequenceApproved": true,
+  "animationLibraryComplete": true,
+  "animationLibraryApproved": false,
+  "nativeEquivalent": false,
+  "runtimeAdmitted": false,
+  "artAndSampledPhaseReview": {
+    "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-core-event-boss-art-v21\\independent-root-r1\\review.json",
+    "sha256": "562a3635ea3b2e95fd34ce660d8f48f3457a9aeb421bb5f026e62b5897d0e42b"
+  },
+  "keys": [
+    {
+      "key": "bank-01",
+      "file": "whole/bank-01.png",
+      "png": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-core-event-boss-art-v21\\runtime-library-r1\\whole\\bank-01.png",
+        "sha256": "669a4dd09af40a3a904a21f35ce55bbcb928a043526c2f36c3cf6f7a3b847af4"
+      },
+      "rgbaSha256": "4a4d0991ab6a0fa2fdf47171688cf7f88cfdb42544a8cda626e53d4ae57190ca",
+      "width": 1717,
+      "height": 785,
+      "anchor": [
+        859,
+        766
+      ],
+      "approvedOriginalPNG": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-core-event-boss-art-v21\\initial-r1\\bank-01\\whole-candidate.png",
+        "sha256": "06f650cd40f16d6a4f80be035a31f4ac6047742449c99f9dd4a5e1b006ead537"
+      },
+      "approvedOriginalCanvas": [
+        3072,
+        3072
+      ],
+      "approvedOriginalAnchor": [
+        1536,
+        2688
+      ],
+      "losslessAlphaAllCropXYXY": [
+        677,
+        1922,
+        2394,
+        2707
+      ],
+      "cropOriginXY": [
+        677,
+        1922
+      ],
+      "noResizeOrRGBAChange": true,
+      "sourceArtHandoff": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-core-event-boss-art-v21\\initial-r1\\bank-01\\handoff.json",
+        "sha256": "cf37dac733ef90be00d577b29dbd6317d8c30232efc46cf40da2b1c18872ce3d"
+      }
+    },
+    {
+      "key": "bank-02",
+      "file": "whole/bank-02.png",
+      "png": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-core-event-boss-art-v21\\runtime-library-r1\\whole\\bank-02.png",
+        "sha256": "4a9698d5f1baf4e54168e8bb897ca99ca0f0efa679d0f39b8ad4d7728273775a"
+      },
+      "rgbaSha256": "2ec31cbe7b31c3781e5c5945ee22c02e1a296b986bcad41485ef78998e6f8847",
+      "width": 1596,
+      "height": 848,
+      "anchor": [
+        865,
+        960
+      ],
+      "approvedOriginalPNG": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-core-event-boss-art-v21\\initial-r1\\bank-02\\whole-candidate.png",
+        "sha256": "5e0caefd221bf3fa6a59eb955fade823d3454bf75fb383c66e0b8609fa4aaeb8"
+      },
+      "approvedOriginalCanvas": [
+        3072,
+        3072
+      ],
+      "approvedOriginalAnchor": [
+        1536,
+        2688
+      ],
+      "losslessAlphaAllCropXYXY": [
+        671,
+        1728,
+        2267,
+        2576
+      ],
+      "cropOriginXY": [
+        671,
+        1728
+      ],
+      "noResizeOrRGBAChange": true,
+      "sourceArtHandoff": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-core-event-boss-art-v21\\initial-r1\\bank-02\\handoff.json",
+        "sha256": "a21676e83b8cd7f1ab13624528e844c49c7a214b293b869f13a337734073c014"
+      }
+    },
+    {
+      "key": "bank-03",
+      "file": "whole/bank-03.png",
+      "png": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-core-event-boss-art-v21\\runtime-library-r1\\whole\\bank-03.png",
+        "sha256": "4fe85c8842443ccabe0e05d8dd8de4fe794597300eba0ce251a1d2ac4e02ac58"
+      },
+      "rgbaSha256": "7a30fe8168c5f625968fa43ca5582e229387615b2c54dc58f3c995ee03f9fbfd",
+      "width": 1569,
+      "height": 859,
+      "anchor": [
+        822,
+        959
+      ],
+      "approvedOriginalPNG": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-core-event-boss-art-v21\\initial-r1\\bank-03\\whole-candidate.png",
+        "sha256": "4e501436d917d547419c57e2ab272088cdb01291519c67bb12effe04ecea3b28"
+      },
+      "approvedOriginalCanvas": [
+        3072,
+        3072
+      ],
+      "approvedOriginalAnchor": [
+        1536,
+        2688
+      ],
+      "losslessAlphaAllCropXYXY": [
+        714,
+        1729,
+        2283,
+        2588
+      ],
+      "cropOriginXY": [
+        714,
+        1729
+      ],
+      "noResizeOrRGBAChange": true,
+      "sourceArtHandoff": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-core-event-boss-art-v21\\initial-r1\\bank-03\\handoff.json",
+        "sha256": "bf47c59f1f5c26e121adccf469ed0ae9deb86f8d7921a1ce83e0c98ca1abe8f2"
+      }
+    },
+    {
+      "key": "bank-04",
+      "file": "whole/bank-04.png",
+      "png": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-core-event-boss-art-v21\\runtime-library-r1\\whole\\bank-04.png",
+        "sha256": "411b3bd4546a68c172c22ac04924b5e8df8577668ee1d38204eab49282858276"
+      },
+      "rgbaSha256": "020bfda8414f83caab7ec3e1e6db6d88d223f1964b2d4e116b1f8edef91914a5",
+      "width": 1564,
+      "height": 899,
+      "anchor": [
+        782,
+        960
+      ],
+      "approvedOriginalPNG": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-core-event-boss-art-v21\\initial-r1\\bank-04\\whole-candidate.png",
+        "sha256": "b7b59ae677d32b23cfe0f5627f0b754bb1b5ddc527cf72335fd437e28140c5ee"
+      },
+      "approvedOriginalCanvas": [
+        3072,
+        3072
+      ],
+      "approvedOriginalAnchor": [
+        1536,
+        2688
+      ],
+      "losslessAlphaAllCropXYXY": [
+        754,
+        1728,
+        2318,
+        2627
+      ],
+      "cropOriginXY": [
+        754,
+        1728
+      ],
+      "noResizeOrRGBAChange": true,
+      "sourceArtHandoff": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-core-event-boss-art-v21\\initial-r1\\bank-04\\handoff.json",
+        "sha256": "f0c0099efb76179007f64389c9a49aa13925a77c69da40a40cf08892fb1ea075"
+      }
+    }
+  ],
+  "motions": [
+    {
+      "id": "Start",
+      "sourceMotionDuration": 13.333333015441895,
+      "sourceMotionDurationOriginal": 13.333333333333334,
+      "phases": [
+        {
+          "sourcePose": "pose-000",
+          "paintedWholeKey": "bank-01",
+          "sourceTimeOriginal": 0.0,
+          "sourcePhaseClock": 0.0,
+          "anchor": [
+            859,
+            766
+          ],
+          "wholeDisplayOffsetXY": [
+            0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "reuseBasis": "Root accepted distinct complete source-phase whole",
+          "sourceGeometryOffset": 0
+        },
+        {
+          "sourcePose": "pose-001",
+          "paintedWholeKey": "bank-02",
+          "sourceTimeOriginal": 4.4,
+          "sourcePhaseClock": 4.400000095367432,
+          "anchor": [
+            865,
+            960
+          ],
+          "wholeDisplayOffsetXY": [
+            0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "reuseBasis": "Root accepted distinct complete source-phase whole",
+          "sourceGeometryOffset": 264960
+        },
+        {
+          "sourcePose": "pose-002",
+          "paintedWholeKey": "bank-03",
+          "sourceTimeOriginal": 8.8,
+          "sourcePhaseClock": 8.800000190734863,
+          "anchor": [
+            822,
+            959
+          ],
+          "wholeDisplayOffsetXY": [
+            0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "reuseBasis": "Root accepted distinct complete source-phase whole",
+          "sourceGeometryOffset": 529920
+        },
+        {
+          "sourcePose": "pose-003",
+          "paintedWholeKey": "bank-04",
+          "sourceTimeOriginal": 13.333333333333334,
+          "sourcePhaseClock": 13.333333015441895,
+          "anchor": [
+            782,
+            960
+          ],
+          "wholeDisplayOffsetXY": [
+            0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "reuseBasis": "Root accepted distinct complete source-phase whole",
+          "sourceGeometryOffset": 794880
+        }
+      ]
+    },
+    {
+      "id": "Dying",
+      "sourceMotionDuration": 0.20000000298023224,
+      "sourceMotionDurationOriginal": 0.2,
+      "phases": [
+        {
+          "sourcePose": "pose-004",
+          "paintedWholeKey": "bank-01",
+          "sourceTimeOriginal": 0.0,
+          "sourcePhaseClock": 0.0,
+          "anchor": [
+            859,
+            766
+          ],
+          "wholeDisplayOffsetXY": [
+            0,
+            0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "reuseBasis": "Dying0 completeXYZ/RGBA equals Start0; source pose ID retained",
+          "sourceGeometryOffset": 1059840
+        }
+      ]
+    }
+  ],
+  "states": [
+    {
+      "state": "EVENT_NPC_ALTERA_CORE_BOSS_START",
+      "modelClip": "source-start",
+      "sourceAnimation": "Start",
+      "nextState": "EVENT_NPC_ALTERA_CORE_BOSS_DYING",
+      "sourceStateDuration": 13.333333015441895,
+      "sourceStateDurationOriginal": 13.333333333333334,
+      "sourceMotionDuration": 13.333333015441895,
+      "sourceAnimSpeed": 1.0,
+      "sourceLoop": false,
+      "hasSourceShow": false,
+      "sourceShow": false,
+      "sourceStateExpirySeparateFromMotion": true,
+      "holdAfterNonLoopMotionEnd": true,
+      "useExistingNpcStateAndNpcTime": true,
+      "sourceClockChanged": false
+    },
+    {
+      "state": "EVENT_NPC_ALTERA_CORE_BOSS_DYING",
+      "modelClip": "source-dying",
+      "sourceAnimation": "Dying",
+      "nextState": "EVENT_NPC_ALTERA_CORE_BOSS_START",
+      "sourceStateDuration": 0.20000000298023224,
+      "sourceStateDurationOriginal": 0.2,
+      "sourceMotionDuration": 0.20000000298023224,
+      "sourceAnimSpeed": 1.0,
+      "sourceLoop": false,
+      "hasSourceShow": false,
+      "sourceShow": false,
+      "sourceStateExpirySeparateFromMotion": true,
+      "holdAfterNonLoopMotionEnd": true,
+      "useExistingNpcStateAndNpcTime": true,
+      "sourceClockChanged": false
+    }
+  ],
+  "sourceOriginEvidence": {
+    "identity": {
+      "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\remaining-art-v21\\geometry\\NUI_EVENT_NPC_ALTERA_CORE_BOSS\\identity.json",
+      "sha256": "65592abab0954781d1aaa3359f0d804792e23f8607034227267716d8fe6bffc5"
+    },
+    "sourceAnalysis": {
+      "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-core-event-boss-art-v21\\source-packet-r1\\analysis.json",
+      "sha256": "dc4596244b36f5f0188b67b1e4519f0c70f20efe551c28c53566031631ca5b4e"
+    },
+    "sourceCommonReferenceOffset": [
+      -1.4960804891763928,
+      0.0,
+      -479.8226794737353
+    ],
+    "sourceWaitFloorNative": -66.36058922782058,
+    "sourceWaitFloorLogical": -18.580964983789766,
+    "originalRootInReferenceCanvas": [
+      896.4189025369694,
+      1709.4190350162103
+    ],
+    "approvedRoot3072": [
+      1536,
+      2688
+    ],
+    "runtimeMustNotAddFloorCommonOffsetOrCropOriginAgain": true
+  },
+  "losslessCropProof": {
+    "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-core-event-boss-art-v21\\runtime-library-r1\\lossless-crop-proof.json",
+    "sha256": "b7f8869f8d30144aa50485c12bae94a45681c55bfa08a4c772767cdc51806418"
+  },
+  "playbackPolicy": "Read existing npcState/npcTime only. Exact source speed, nonloop clamp and +1e-6f causal phase epsilon. Motion sample lookup never expires a model state or dispatches director callbacks.",
+  "drawingCountPolicy": "Four approved complete wholes; five original phase samples across two source motions; Dying0 reuses Start0 exactwhole with distinct source pose metadata.",
+  "sourceShowConsumerPolicy": "Neither source state authors SHOW. Preserve model/activation visibility, including original director callback hiding Event while entering KingSTART.",
+  "sampledHoldLimitation": "Start maximum causal phase gap4.533333333s; no smooth skeletal playback claim.",
+  "rawBoundaryReviewLimit": "Root accepted recorded bank1/2/3 contacts with visible extrema; generator continuation outside raw canvas not certified."
+}

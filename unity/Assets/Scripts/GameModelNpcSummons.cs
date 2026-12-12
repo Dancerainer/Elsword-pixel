@@ -101,7 +101,14 @@ namespace ElswordPixel {
                 var p=npcDefinitions[r.npc];var t=r.template;float hp=t.hp;
                 var created=new Enemy{sourceNPC=r.npc,kind=p.kind,x=r.x,spawnX=r.x,y=r.y,groundLine=r.line,facing=r.facing!=0?r.facing:player.x>=r.x?1:-1,
                     hp=hp,maxHp=hp,aggroRange=p.senseRange,visualScale=t.visualScale,nativeDepth=t.nativeDepth,encounterIndex=r.encounter,
-                    active=true,aiEnabled=true,countsForClear=true,passive=false,dormant=false,state=CombatState.Normal};enemies.Add(created);InitializeNpcBirthStateV26(created);OnDragonSummonedV20(created);
+                    active=true,aiEnabled=true,countsForClear=true,passive=false,dormant=false,state=CombatState.Normal};
+                enemies.Add(created);
+                InitializeNpcBirthStateV26(created);
+                // Factory placements receive their initial Wally pose from the room.
+                // A Wally emitted by the Maker has no placement to run that callback.
+                if(r.owner.sourceNPC=="NUI_NASOD_MAKER"&&created.sourceNPC=="NUI_WALLY_9TH_TYPE2"&&string.IsNullOrEmpty(created.npcState))
+                    EnterNpcState(created,npcStates[p.id+"/"+p.waitState]);
+                OnDragonSummonedV20(created);
                 SummonEvent("spawn",r.owner,r.npc,r.x,r.y,r.line);npcSummonRequests.RemoveAt(i);
             }
         }

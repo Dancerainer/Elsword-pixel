@@ -1,0 +1,29 @@
+{
+  "schema": "altera-airship-authored-deferred-gate-v20",
+  "sourceRulesSha256": "04415c253e02fd9916e3b1656f4908cdf4c81709a9590b728108f548ce798f07",
+  "originalAdapter": {
+    "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\cannon-deferred-adapter.json",
+    "sha256": "745c5d66210ba35eb0cff5b68ce130e27f43a33204ecad4b11bfcbceec9a3b36"
+  },
+  "normalBalance": {
+    "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-preview-v19-r2\\normal-balance.json",
+    "sha256": "48b1835e24e79fa5d6d7553e1bdf278c778c45844b581ea28f72b0f62556daea"
+  },
+  "originalHp": 3000,
+  "authoredPreviewHp": 42,
+  "definitions": [
+    {
+      "roomId": "Dungeon_Altera_Battle_Air_Ship_Normal-2",
+      "roomIndex": 2,
+      "encounterIndex": 0,
+      "parentKeyCode": 2,
+      "targetKeyCode": 1,
+      "originalMissingStart": 33,
+      "kind": "cannon-big-down",
+      "hp": 42
+    }
+  ],
+  "coordinateInvented": false,
+  "originalMissingStart": 33,
+  "boundary": "Caller authoredHP-only override42; original key2→key1 parent death position and .9 source dying clock remain existing exact consumer."
+}

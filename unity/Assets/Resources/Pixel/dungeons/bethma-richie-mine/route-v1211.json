@@ -1,0 +1,3967 @@
+{
+  "schema": "mine2-normal-product-runtime-data-v1211",
+  "dataOnly": true,
+  "sourceDungeon": "Dungeon_Besma_MINE2_Normal",
+  "sourceDescriptorSha256": "77c45bff3e719f980a0fc0231141d58bf7787b55623df1ee2aa9b53359f1d88c",
+  "currentCatalogSha256": "05a8b62aaa462f4e57de18c6bbeee89a62190dab7caf79e6d2f62203877b97b3",
+  "currentCatalogBytes": 41191929,
+  "routeId": "bethma-richie-mine",
+  "routeTitle": "RICHIE MINE",
+  "routeRegion": "bethma",
+  "roomsCount": 3,
+  "births": 68,
+  "profiles": 13,
+  "states": 178,
+  "sourceActiveDeclarations": 47,
+  "supports": 54,
+  "zones": 5,
+  "displayAliasCount": 7,
+  "sourceMissingTransitionRows": 5,
+  "sourceAITargetPolicy": "sourceActive-and-exact-six-combat-IDs-only-after-real-model-gate-v20",
+  "runtimeReleaseAccepted": false,
+  "pixelArtAccepted": false,
+  "naturalRouteAccepted": false,
+  "nativeEquivalent": false,
+  "normalEntryActuallyVerified": false,
+  "roots": [
+    {
+      "id": "model",
+      "path": "ProjectInputs/tools\\runtime-drafts\\besma-mine2-preview-v20\\candidate-r3\\rooms.json",
+      "sha256": "79b2414bdb3f8f47e838db6428ecf2c4405897ed03acf80d823bdf5d688266c4"
+    },
+    {
+      "id": "rules",
+      "path": "ProjectInputs/tools\\runtime-drafts\\besma-mine2-preview-v20\\candidate-r3\\source-contract\\rules.json",
+      "sha256": "f4866ebd2e654a5674d69bd523b547c80207c90fc93192e525914f87e20e8f49"
+    },
+    {
+      "id": "effects",
+      "path": "ProjectInputs/tools\\runtime-drafts\\besma-mine2-preview-v20\\candidate-r3\\source-contract\\effects.json",
+      "sha256": "3343ea16cc5c988d73a5776e6e5b462af06e83b5432b2baa32b8ac6069a3cf66"
+    },
+    {
+      "id": "sounds",
+      "path": "ProjectInputs/tools\\runtime-drafts\\besma-mine2-preview-v20\\candidate-r3\\source-contract\\sounds.json",
+      "sha256": "f6e188e8c9c43ee56f002de15af7377695ed8b2484a4f19c11fd0760bb505555"
+    },
+    {
+      "id": "runtimeMechanisms",
+      "path": "ProjectInputs/tools\\runtime-drafts\\mine2-mechanisms-v21\\candidate-r1\\mechanisms-timer-adapter.json",
+      "sha256": "5104ff1791389e9ee0de4f3566fc2a70c6ff71d28e4a0c4328e53c2b12bf8e4f"
+    }
+  ],
+  "worlds": [
+    {
+      "id": "WI_BESMA_MINE2_STAGE1",
+      "room": 0,
+      "scene": {
+        "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\WI_BESMA_MINE2_STAGE1\\scene.json",
+        "sha256": "7d448ef36210996b7e2263dcb3822b7806924ee74590baf1c7cd4c598b4dff13"
+      },
+      "projection": {
+        "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\regions-v08\\projection\\WI_BESMA_MINE2_STAGE1.json",
+        "sha256": "13b68bb55d0ee9ee44b353e6970d70720245318a75130bfc782131eca74e27c9"
+      },
+      "binary": {
+        "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\WI_BESMA_MINE2_STAGE1\\geometry.bin",
+        "sha256": "c148ea4888a568758c548fa7275ae0dfac41088c13962b35c84ec105dee89040"
+      },
+      "textures": [
+        {
+          "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_BC.png",
+          "selected": {
+            "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_BC.png",
+            "sha256": "ef05b917b8aa2278e5cf2d408cc779499a7a66afaaeeac4511632ded3cef370f"
+          },
+          "singleMaterialTrial": false
+        },
+        {
+          "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_LINE.png",
+          "selected": {
+            "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_LINE.png",
+            "sha256": "93b919785eed24f92da2a912e35f435a99509d03859ad85f079e9c66c22e86bd"
+          },
+          "singleMaterialTrial": false
+        },
+        {
+          "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_basket.png",
+          "selected": {
+            "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_basket.png",
+            "sha256": "3c2d9100290e4f4d87f5cdffb8a4e62a04479e63f694a89c3b2c51f9ba852cf6"
+          },
+          "singleMaterialTrial": false
+        },
+        {
+          "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_bottom2.png",
+          "selected": {
+            "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_bottom2.png",
+            "sha256": "204c03e2f302c85c37c7e805bf32af0dd4a72ef462914a60d9feba8a8adb6434"
+          },
+          "singleMaterialTrial": false
+        },
+        {
+          "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_bottom3.png",
+          "selected": {
+            "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_bottom3.png",
+            "sha256": "c329d643377df0637e6de94bf2bbd7d3e5fb39ab7e9708b68b1ff948403e72dd"
+          },
+          "singleMaterialTrial": false
+        },
+        {
+          "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_bottom4.png",
+          "selected": {
+            "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_bottom4.png",
+            "sha256": "d6e978d555a04d14ded15521b0f9f73792d485438a07edfd0aba9e89165398bd"
+          },
+          "singleMaterialTrial": false
+        },
+        {
+          "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_column2.png",
+          "selected": {
+            "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_column2.png",
+            "sha256": "5f130140f76133941c53cea7fba2322e6b7a24f6e82d689ddef1e10889c22626"
+          },
+          "singleMaterialTrial": false
+        },
+        {
+          "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_column3.png",
+          "selected": {
+            "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_column3.png",
+            "sha256": "6b7d0831a9da89f9ecca4b359b22e98d877cb613e67e4391cd8e1a183e261ec8"
+          },
+          "singleMaterialTrial": false
+        },
+        {
+          "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_column4.png",
+          "selected": {
+            "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_column4.png",
+            "sha256": "b3da6f428729a9096d0d06da0a859de708492fd1e501bde3e096240e810ea9ff"
+          },
+          "singleMaterialTrial": false
+        },
+        {
+          "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_columnlight1.png",
+          "selected": {
+            "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_columnlight1.png",
+            "sha256": "cc03cf01132ecd4db6a33a173f1f44d7d8c9bbdc7e79494539d4eef81d4435b2"
+          },
+          "singleMaterialTrial": false
+        },
+        {
+          "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_crystal.png",
+          "selected": {
+            "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_crystal.png",
+            "sha256": "9df92bde8d5ecef64a117e196d811ca34b1e82903cd636fa269230d6952cff3d"
+          },
+          "singleMaterialTrial": false
+        },
+        {
+          "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_footing.png",
+          "selected": {
+            "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_footing.png",
+            "sha256": "9585f1e0c94cc362ba589904c77e05da61938a394e53b6a63be62c7934b4b69b"
+          },
+          "singleMaterialTrial": false
+        },
+        {
+          "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_gate.png",
+          "selected": {
+            "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_gate.png",
+            "sha256": "dc0fa152e88427083debe5967e0c835041d412186dd6887af35cfbbb0a87deea"
+          },
+          "singleMaterialTrial": false
+        },
+        {
+          "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_lamp.png",
+          "selected": {
+            "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_lamp.png",
+            "sha256": "a6e2e33585466d5b8126471d640c48d4e2d67ae2541f4a8723a054e4108f2340"
+          },
+          "singleMaterialTrial": false
+        },
+        {
+          "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_lamp2.png",
+          "selected": {
+            "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_lamp2.png",
+            "sha256": "091e33cd5754ad6b88151b8636b01c0850a1952d55b147021bb75b4c36e11d67"
+          },
+          "singleMaterialTrial": false
+        },
+        {
+          "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_pipe.png",
+          "selected": {
+            "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_pipe.png",
+            "sha256": "9abfdff4af1a8ff327627cfaea12ecf0c97f3ae6450662576c8835e2bff13b68"
+          },
+          "singleMaterialTrial": false
+        },
+        {
+          "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_pipemiddle.png",
+          "selected": {
+            "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_pipemiddle.png",
+            "sha256": "e5bd2032d0c2813dd9e1d02a7a7b4c1afbfee50fe8a6875dc83b158a4f3a9ffc"
+          },
+          "singleMaterialTrial": false
+        },
+        {
+          "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_rail.png",
+          "selected": {
+            "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_rail.png",
+            "sha256": "17f21d86400c75ecba4d3f71cc8f11ba55a365fde01ce1e2e484bb108222addb"
+          },
+          "singleMaterialTrial": false
+        },
+        {
+          "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_rail_start.png",
+          "selected": {
+            "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_rail_start.png",
+            "sha256": "1444f7196e601d83e1070e12f9f2997f927ef54e45f3aebfa1b8b0f807a6403c"
+          },
+          "singleMaterialTrial": false
+        },
+        {
+          "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_rockrail.png",
+          "selected": {
+            "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_rockrail.png",
+            "sha256": "9e84107f4ea5904fefe9ed5acb77c35995305ed27b708c9d86bf777b7eec6b83"
+          },
+          "singleMaterialTrial": false
+        },
+        {
+          "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_sinho.png",
+          "selected": {
+            "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_sinho.png",
+            "sha256": "3508a615a9ba8dd26322153ece6e4f4e00ff6a762e977d9e44665264feaa0f9a"
+          },
+          "singleMaterialTrial": false
+        },
+        {
+          "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_stone.png",
+          "selected": {
+            "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_stone.png",
+            "sha256": "63d6c20412559940917b88b15a4eb5f284075a7283b1c12636bac9cf163131f1"
+          },
+          "singleMaterialTrial": false
+        },
+        {
+          "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_toprail.png",
+          "selected": {
+            "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_toprail.png",
+            "sha256": "0f2cefce902e4b46aa2d378fa7726c999566294c75dd28e53d780865805506a4"
+          },
+          "singleMaterialTrial": false
+        },
+        {
+          "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_tower.png",
+          "selected": {
+            "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_tower.png",
+            "sha256": "6b2ac87410bc0ed3481031809c400cedc7be57ec4b25836b3aec472877f10e05"
+          },
+          "singleMaterialTrial": false
+        },
+        {
+          "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_underrail_02.png",
+          "selected": {
+            "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_underrail_02.png",
+            "sha256": "d13e336dd37b2fa3847d0ee6d778db9fcc6cb61f369924b96c716c0113ffabfb"
+          },
+          "singleMaterialTrial": false
+        },
+        {
+          "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_underrail_03.png",
+          "selected": {
+            "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_underrail_03.png",
+            "sha256": "9838d5d527ce59f330eee40c9474e106abd75b819c889a7a314cd6a386a29997"
+          },
+          "singleMaterialTrial": false
+        },
+        {
+          "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_underrail_04.png",
+          "selected": {
+            "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_underrail_04.png",
+            "sha256": "e380df33ae4b491d42c287efd1f054947f21d51914f3b666445fc81efc97709c"
+          },
+          "singleMaterialTrial": false
+        },
+        {
+          "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_underrail_train.png",
+          "selected": {
+            "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_underrail_train.png",
+            "sha256": "f711e91f286ba354542876b35c7a65b345cdfce5e416ffb173b3d970c6210b30"
+          },
+          "singleMaterialTrial": false
+        },
+        {
+          "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\besma_besma_mine_flare.png",
+          "selected": {
+            "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\besma_besma_mine_flare.png",
+            "sha256": "9400956c9be24e75f297cb6d9d6547e80de43752edc818ea560dc255ccaae293"
+          },
+          "singleMaterialTrial": false
+        },
+        {
+          "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\besma_besma_mine_top2.png",
+          "selected": {
+            "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\besma_besma_mine_top2.png",
+            "sha256": "e111fd85a2980ae9ccec5a86e056b9adfaf78eca7746d006024f40efd3c2705b"
+          },
+          "singleMaterialTrial": false
+        }
+      ]
+    },
+    {
+      "id": "WI_BESMA_MINE2_STAGE2A",
+      "room": 1,
+      "scene": {
+        "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\WI_BESMA_MINE2_STAGE2A\\scene.json",
+        "sha256": "7553ceb86d3b717e964f67dda95079183514eea743f22203436b62701d51e3a1"
+      },
+      "projection": {
+        "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\regions-v08\\projection\\WI_BESMA_MINE2_STAGE2A.json",
+        "sha256": "c66483262951736fd309b104d8b79e4ca1290fa7d61023d7e8be7071673f5e6d"
+      },
+      "binary": {
+        "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\WI_BESMA_MINE2_STAGE2A\\geometry.bin",
+        "sha256": "358ab93b07cd8038371f29ff92b42c105d879a59cf6edbbcd6690ef74fb337e2"
+      },
+      "textures": [
+        {
+          "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_BC.png",
+          "selected": {
+            "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_BC.png",
+            "sha256": "ef05b917b8aa2278e5cf2d408cc779499a7a66afaaeeac4511632ded3cef370f"
+          },
+          "singleMaterialTrial": false
+        },
+        {
+          "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_LINE.png",
+          "selected": {
+            "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_LINE.png",
+            "sha256": "93b919785eed24f92da2a912e35f435a99509d03859ad85f079e9c66c22e86bd"
+          },
+          "singleMaterialTrial": false
+        },
+        {
+          "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_basket.png",
+          "selected": {
+            "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_basket.png",
+            "sha256": "3c2d9100290e4f4d87f5cdffb8a4e62a04479e63f694a89c3b2c51f9ba852cf6"
+          },
+          "singleMaterialTrial": false
+        },
+        {
+          "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_bottom2.png",
+          "selected": {
+            "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_bottom2.png",
+            "sha256": "204c03e2f302c85c37c7e805bf32af0dd4a72ef462914a60d9feba8a8adb6434"
+          },
+          "singleMaterialTrial": false
+        },
+        {
+          "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_bottom3.png",
+          "selected": {
+            "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_bottom3.png",
+            "sha256": "c329d643377df0637e6de94bf2bbd7d3e5fb39ab7e9708b68b1ff948403e72dd"
+          },
+          "singleMaterialTrial": false
+        },
+        {
+          "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_bottom4.png",
+          "selected": {
+            "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_bottom4.png",
+            "sha256": "d6e978d555a04d14ded15521b0f9f73792d485438a07edfd0aba9e89165398bd"
+          },
+          "singleMaterialTrial": false
+        },
+        {
+          "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_column2.png",
+          "selected": {
+            "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_column2.png",
+            "sha256": "5f130140f76133941c53cea7fba2322e6b7a24f6e82d689ddef1e10889c22626"
+          },
+          "singleMaterialTrial": false
+        },
+        {
+          "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_column3.png",
+          "selected": {
+            "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_column3.png",
+            "sha256": "6b7d0831a9da89f9ecca4b359b22e98d877cb613e67e4391cd8e1a183e261ec8"
+          },
+          "singleMaterialTrial": false
+        },
+        {
+          "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_column4.png",
+          "selected": {
+            "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_column4.png",
+            "sha256": "b3da6f428729a9096d0d06da0a859de708492fd1e501bde3e096240e810ea9ff"
+          },
+          "singleMaterialTrial": false
+        },
+        {
+          "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_columnlight1.png",
+          "selected": {
+            "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_columnlight1.png",
+            "sha256": "cc03cf01132ecd4db6a33a173f1f44d7d8c9bbdc7e79494539d4eef81d4435b2"
+          },
+          "singleMaterialTrial": false
+        },
+        {
+          "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_crystal.png",
+          "selected": {
+            "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_crystal.png",
+            "sha256": "9df92bde8d5ecef64a117e196d811ca34b1e82903cd636fa269230d6952cff3d"
+          },
+          "singleMaterialTrial": false
+        },
+        {
+          "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_footing.png",
+          "selected": {
+            "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_footing.png",
+            "sha256": "9585f1e0c94cc362ba589904c77e05da61938a394e53b6a63be62c7934b4b69b"
+          },
+          "singleMaterialTrial": false
+        },
+        {
+          "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_gate.png",
+          "selected": {
+            "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_gate.png",
+            "sha256": "dc0fa152e88427083debe5967e0c835041d412186dd6887af35cfbbb0a87deea"
+          },
+          "singleMaterialTrial": false
+        },
+        {
+          "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_lamp.png",
+          "selected": {
+            "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_lamp.png",
+            "sha256": "a6e2e33585466d5b8126471d640c48d4e2d67ae2541f4a8723a054e4108f2340"
+          },
+          "singleMaterialTrial": false
+        },
+        {
+          "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_lamp2.png",
+          "selected": {
+            "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_lamp2.png",
+            "sha256": "091e33cd5754ad6b88151b8636b01c0850a1952d55b147021bb75b4c36e11d67"
+          },
+          "singleMaterialTrial": false
+        },
+        {
+          "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_pipe.png",
+          "selected": {
+            "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_pipe.png",
+            "sha256": "9abfdff4af1a8ff327627cfaea12ecf0c97f3ae6450662576c8835e2bff13b68"
+          },
+          "singleMaterialTrial": false
+        },
+        {
+          "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_pipemiddle.png",
+          "selected": {
+            "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_pipemiddle.png",
+            "sha256": "e5bd2032d0c2813dd9e1d02a7a7b4c1afbfee50fe8a6875dc83b158a4f3a9ffc"
+          },
+          "singleMaterialTrial": false
+        },
+        {
+          "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_rail.png",
+          "selected": {
+            "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_rail.png",
+            "sha256": "17f21d86400c75ecba4d3f71cc8f11ba55a365fde01ce1e2e484bb108222addb"
+          },
+          "singleMaterialTrial": false
+        },
+        {
+          "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_rail_start.png",
+          "selected": {
+            "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_rail_start.png",
+            "sha256": "1444f7196e601d83e1070e12f9f2997f927ef54e45f3aebfa1b8b0f807a6403c"
+          },
+          "singleMaterialTrial": false
+        },
+        {
+          "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_rockrail.png",
+          "selected": {
+            "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_rockrail.png",
+            "sha256": "9e84107f4ea5904fefe9ed5acb77c35995305ed27b708c9d86bf777b7eec6b83"
+          },
+          "singleMaterialTrial": false
+        },
+        {
+          "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_sinho.png",
+          "selected": {
+            "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_sinho.png",
+            "sha256": "3508a615a9ba8dd26322153ece6e4f4e00ff6a762e977d9e44665264feaa0f9a"
+          },
+          "singleMaterialTrial": false
+        },
+        {
+          "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_stone.png",
+          "selected": {
+            "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_stone.png",
+            "sha256": "63d6c20412559940917b88b15a4eb5f284075a7283b1c12636bac9cf163131f1"
+          },
+          "singleMaterialTrial": false
+        },
+        {
+          "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_toprail.png",
+          "selected": {
+            "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_toprail.png",
+            "sha256": "0f2cefce902e4b46aa2d378fa7726c999566294c75dd28e53d780865805506a4"
+          },
+          "singleMaterialTrial": false
+        },
+        {
+          "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_tower.png",
+          "selected": {
+            "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_tower.png",
+            "sha256": "6b2ac87410bc0ed3481031809c400cedc7be57ec4b25836b3aec472877f10e05"
+          },
+          "singleMaterialTrial": false
+        },
+        {
+          "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_underrail_02.png",
+          "selected": {
+            "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_underrail_02.png",
+            "sha256": "d13e336dd37b2fa3847d0ee6d778db9fcc6cb61f369924b96c716c0113ffabfb"
+          },
+          "singleMaterialTrial": false
+        },
+        {
+          "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_underrail_03.png",
+          "selected": {
+            "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_underrail_03.png",
+            "sha256": "9838d5d527ce59f330eee40c9474e106abd75b819c889a7a314cd6a386a29997"
+          },
+          "singleMaterialTrial": false
+        },
+        {
+          "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_underrail_train.png",
+          "selected": {
+            "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_underrail_train.png",
+            "sha256": "f711e91f286ba354542876b35c7a65b345cdfce5e416ffb173b3d970c6210b30"
+          },
+          "singleMaterialTrial": false
+        },
+        {
+          "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\besma_besma_mine_flare.png",
+          "selected": {
+            "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\besma_besma_mine_flare.png",
+            "sha256": "9400956c9be24e75f297cb6d9d6547e80de43752edc818ea560dc255ccaae293"
+          },
+          "singleMaterialTrial": false
+        },
+        {
+          "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\besma_besma_mine_top2.png",
+          "selected": {
+            "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\besma_besma_mine_top2.png",
+            "sha256": "e111fd85a2980ae9ccec5a86e056b9adfaf78eca7746d006024f40efd3c2705b"
+          },
+          "singleMaterialTrial": false
+        }
+      ]
+    },
+    {
+      "id": "WI_BESMA_MINE2_STAGE4",
+      "room": 2,
+      "scene": {
+        "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\WI_BESMA_MINE2_STAGE4\\scene.json",
+        "sha256": "8b6761cdbcc20a5ed99ca5767925040634daac8f97a2db87569e190c832d89d4"
+      },
+      "projection": {
+        "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\regions-v08\\projection\\WI_BESMA_MINE2_STAGE4.json",
+        "sha256": "b57c6e10a71b0d41f05f511263e76a5d4bd539c424f2821001ebd990578b111b"
+      },
+      "binary": {
+        "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\WI_BESMA_MINE2_STAGE4\\geometry.bin",
+        "sha256": "fe6d0a9660a69e16305da20e98fa0ab34f06caf0e600c3ff45f4e706b80ef156"
+      },
+      "textures": [
+        {
+          "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_BC.png",
+          "selected": {
+            "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_BC.png",
+            "sha256": "ef05b917b8aa2278e5cf2d408cc779499a7a66afaaeeac4511632ded3cef370f"
+          },
+          "singleMaterialTrial": false
+        },
+        {
+          "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_airship.png",
+          "selected": {
+            "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_airship.png",
+            "sha256": "148fb1af3de946b8e2c71a89c920232056410a2438e42dd5b2709e47f76f3891"
+          },
+          "singleMaterialTrial": false
+        },
+        {
+          "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_airship_front.png",
+          "selected": {
+            "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_airship_front.png",
+            "sha256": "fc1ca575f935957089d795a0cedba9f3445ea9d427f839d5ab75e9a4783ded19"
+          },
+          "singleMaterialTrial": false
+        },
+        {
+          "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_airship_mini.png",
+          "selected": {
+            "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_airship_mini.png",
+            "sha256": "c868dfa21b81f3f2b00b42b32fb3416eac1c1b6ba2878d21a05790cd61d4203f"
+          },
+          "singleMaterialTrial": false
+        },
+        {
+          "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_basket.png",
+          "selected": {
+            "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_basket.png",
+            "sha256": "3c2d9100290e4f4d87f5cdffb8a4e62a04479e63f694a89c3b2c51f9ba852cf6"
+          },
+          "singleMaterialTrial": false
+        },
+        {
+          "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_basket_shadow.png",
+          "selected": {
+            "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_basket_shadow.png",
+            "sha256": "7f6b5402a6f74dd2efc8adad02947c4ee546b262848ce40b261d13c567745a9b"
+          },
+          "singleMaterialTrial": false
+        },
+        {
+          "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_bottom2.png",
+          "selected": {
+            "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_bottom2.png",
+            "sha256": "204c03e2f302c85c37c7e805bf32af0dd4a72ef462914a60d9feba8a8adb6434"
+          },
+          "singleMaterialTrial": false
+        },
+        {
+          "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_bottom4.png",
+          "selected": {
+            "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_bottom4.png",
+            "sha256": "d6e978d555a04d14ded15521b0f9f73792d485438a07edfd0aba9e89165398bd"
+          },
+          "singleMaterialTrial": false
+        },
+        {
+          "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_column2.png",
+          "selected": {
+            "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_column2.png",
+            "sha256": "5f130140f76133941c53cea7fba2322e6b7a24f6e82d689ddef1e10889c22626"
+          },
+          "singleMaterialTrial": false
+        },
+        {
+          "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_columnlight1.png",
+          "selected": {
+            "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_columnlight1.png",
+            "sha256": "cc03cf01132ecd4db6a33a173f1f44d7d8c9bbdc7e79494539d4eef81d4435b2"
+          },
+          "singleMaterialTrial": false
+        },
+        {
+          "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_footing.png",
+          "selected": {
+            "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_footing.png",
+            "sha256": "9585f1e0c94cc362ba589904c77e05da61938a394e53b6a63be62c7934b4b69b"
+          },
+          "singleMaterialTrial": false
+        },
+        {
+          "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_gate.png",
+          "selected": {
+            "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_gate.png",
+            "sha256": "dc0fa152e88427083debe5967e0c835041d412186dd6887af35cfbbb0a87deea"
+          },
+          "singleMaterialTrial": false
+        },
+        {
+          "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_lamp.png",
+          "selected": {
+            "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_lamp.png",
+            "sha256": "a6e2e33585466d5b8126471d640c48d4e2d67ae2541f4a8723a054e4108f2340"
+          },
+          "singleMaterialTrial": false
+        },
+        {
+          "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_lamp2.png",
+          "selected": {
+            "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_lamp2.png",
+            "sha256": "091e33cd5754ad6b88151b8636b01c0850a1952d55b147021bb75b4c36e11d67"
+          },
+          "singleMaterialTrial": false
+        },
+        {
+          "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_pipe.png",
+          "selected": {
+            "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_pipe.png",
+            "sha256": "9abfdff4af1a8ff327627cfaea12ecf0c97f3ae6450662576c8835e2bff13b68"
+          },
+          "singleMaterialTrial": false
+        },
+        {
+          "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_pipemiddle.png",
+          "selected": {
+            "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_pipemiddle.png",
+            "sha256": "e5bd2032d0c2813dd9e1d02a7a7b4c1afbfee50fe8a6875dc83b158a4f3a9ffc"
+          },
+          "singleMaterialTrial": false
+        },
+        {
+          "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_rail.png",
+          "selected": {
+            "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_rail.png",
+            "sha256": "17f21d86400c75ecba4d3f71cc8f11ba55a365fde01ce1e2e484bb108222addb"
+          },
+          "singleMaterialTrial": false
+        },
+        {
+          "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_rail_start.png",
+          "selected": {
+            "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_rail_start.png",
+            "sha256": "1444f7196e601d83e1070e12f9f2997f927ef54e45f3aebfa1b8b0f807a6403c"
+          },
+          "singleMaterialTrial": false
+        },
+        {
+          "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_road.png",
+          "selected": {
+            "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_road.png",
+            "sha256": "f433403db66e46cf74a938d067f3954d04e81dd86eef8c54d3d6d6614bc926f3"
+          },
+          "singleMaterialTrial": false
+        },
+        {
+          "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_road2.png",
+          "selected": {
+            "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_road2.png",
+            "sha256": "5b1860ce3ef55f61292cb4d2ab4d2842f12cd23a5041ed0dc2e715f3736c7203"
+          },
+          "singleMaterialTrial": false
+        },
+        {
+          "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_scarp1.png",
+          "selected": {
+            "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_scarp1.png",
+            "sha256": "7be20ede7670bba02936066a14fd2fbe0db1649dcfa32ab2b1d15834bf98fb65"
+          },
+          "singleMaterialTrial": false
+        },
+        {
+          "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_scarp2.png",
+          "selected": {
+            "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_scarp2.png",
+            "sha256": "caccd74fd96ffa26ddd58d7aa462d0ceacfe936398a4e8e95f05a398b96660fc"
+          },
+          "singleMaterialTrial": false
+        },
+        {
+          "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_scarp3.png",
+          "selected": {
+            "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_scarp3.png",
+            "sha256": "9f520aa9f4c034b3f2796c6ca549324b5bbabbc3c76e6fff2091045555565d00"
+          },
+          "singleMaterialTrial": false
+        },
+        {
+          "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_sinho.png",
+          "selected": {
+            "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_sinho.png",
+            "sha256": "3508a615a9ba8dd26322153ece6e4f4e00ff6a762e977d9e44665264feaa0f9a"
+          },
+          "singleMaterialTrial": false
+        },
+        {
+          "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_stone.png",
+          "selected": {
+            "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_stone.png",
+            "sha256": "63d6c20412559940917b88b15a4eb5f284075a7283b1c12636bac9cf163131f1"
+          },
+          "singleMaterialTrial": false
+        },
+        {
+          "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_toprail.png",
+          "selected": {
+            "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_toprail.png",
+            "sha256": "0f2cefce902e4b46aa2d378fa7726c999566294c75dd28e53d780865805506a4"
+          },
+          "singleMaterialTrial": false
+        },
+        {
+          "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_toprail_light.png",
+          "selected": {
+            "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_toprail_light.png",
+            "sha256": "a95e35af7c8b17ecd5abe5b095e8aa4c754da46b4620a843e15011cb533af753"
+          },
+          "singleMaterialTrial": false
+        },
+        {
+          "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_toprail_shadowboss.png",
+          "selected": {
+            "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_toprail_shadowboss.png",
+            "sha256": "c181d2ee4f6a9f2b2849c35fb489f4ac36d8b74ebea8f4e11ece279b5ebb5146"
+          },
+          "singleMaterialTrial": false
+        },
+        {
+          "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_underrail_02.png",
+          "selected": {
+            "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_underrail_02.png",
+            "sha256": "d13e336dd37b2fa3847d0ee6d778db9fcc6cb61f369924b96c716c0113ffabfb"
+          },
+          "singleMaterialTrial": false
+        },
+        {
+          "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_underrail_train.png",
+          "selected": {
+            "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_underrail_train.png",
+            "sha256": "f711e91f286ba354542876b35c7a65b345cdfce5e416ffb173b3d970c6210b30"
+          },
+          "singleMaterialTrial": false
+        },
+        {
+          "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\besma_besma_mine_flare.png",
+          "selected": {
+            "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\besma_besma_mine_flare.png",
+            "sha256": "9400956c9be24e75f297cb6d9d6547e80de43752edc818ea560dc255ccaae293"
+          },
+          "singleMaterialTrial": false
+        },
+        {
+          "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\besma_besma_mine_nightsky.png",
+          "selected": {
+            "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\besma_besma_mine_nightsky.png",
+            "sha256": "359fcb9638e2c4e97d5738715e9ba89875aa51cb66d904db5b4b53fbcd4fbda3"
+          },
+          "singleMaterialTrial": false
+        }
+      ]
+    }
+  ],
+  "stages": [
+    {
+      "id": "Dungeon_Besma_MINE2_Normal-0",
+      "sourceWorldId": "WI_BESMA_MINE2_STAGE1",
+      "title": "Richie Mine / Area 1",
+      "width": 3723,
+      "height": 726,
+      "spawnX": 3626.007200000001,
+      "spawnY": 54.0,
+      "hasSpawnY": true,
+      "exitX": 3683,
+      "entryEncounter": 0,
+      "bgm": "music020_stage"
+    },
+    {
+      "id": "Dungeon_Besma_MINE2_Normal-1",
+      "sourceWorldId": "WI_BESMA_MINE2_STAGE2A",
+      "title": "Richie Mine / Area 2",
+      "width": 5450,
+      "height": 615,
+      "spawnX": 5285.696000000001,
+      "spawnY": 149.2,
+      "hasSpawnY": true,
+      "exitX": 5410,
+      "entryEncounter": 0,
+      "bgm": "music020_stage"
+    },
+    {
+      "id": "Dungeon_Besma_MINE2_Normal-2",
+      "sourceWorldId": "WI_BESMA_MINE2_STAGE4",
+      "title": "Richie Mine / Area 3",
+      "width": 1017,
+      "height": 429,
+      "spawnX": 879.6552,
+      "spawnY": 188.4,
+      "hasSpawnY": true,
+      "exitX": 977,
+      "entryEncounter": 0,
+      "bgm": "music011_boss"
+    }
+  ],
+  "libraries": [
+    {
+      "id": "box-besma2",
+      "npc": "NUI_BOX_BESMA2",
+      "document": {
+        "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\besma-mine2-art-v20\\source-point-props-v20-r1\\box-besma2\\animations.json",
+        "sha256": "eb4cba97e02945fd6ef2f7bf12891c1fd88847f8a433869623ea48be6d01c413"
+      },
+      "atlas": {
+        "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\besma-mine2-art-v20\\source-point-props-v20-r1\\box-besma2\\atlas.png",
+        "sha256": "4bd37a635e1778c853c9f155ed54848f272a82bae0952dd56630296ff651bd95"
+      }
+    },
+    {
+      "id": "down-stone-trap-besma",
+      "npc": "NUI_DOWN_STONE_TRAP_BESMA",
+      "document": {
+        "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\besma-mine2-art-v20\\source-point-props-v20-r1\\down-stone-trap-besma\\animations.json",
+        "sha256": "8306eea1c3500407ad7fbd41dce3177a3bb1e79c165d6ba98b1a7436771044a8"
+      },
+      "atlas": {
+        "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\besma-mine2-art-v20\\source-point-props-v20-r1\\down-stone-trap-besma\\atlas.png",
+        "sha256": "1c754788cf011450fe8e10d2ef3baf1fdfd63e9a1afae3ee476bf1e87a7e2754"
+      }
+    },
+    {
+      "id": "nasod-healer",
+      "npc": "NUI_NASOD_HEALER",
+      "document": {
+        "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\besma-mine2-art-v20\\fat-c-healer-assemblies-v20-r1\\nasod-healer\\animations.json",
+        "sha256": "8078e1356778acb56dcaaad72675cdbfe0c85a294f6f449a63f002c823102983"
+      },
+      "atlas": {
+        "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\besma-mine2-art-v20\\fat-c-healer-assemblies-v20-r1\\nasod-healer\\atlas.png",
+        "sha256": "677996a5d7a1981dc7daea9e48771ead19edc772b818dd2d6dfaee18d0abb533"
+      }
+    },
+    {
+      "id": "nasod-miner-fat-b",
+      "npc": "NUI_NASOD_MINER_FAT_B",
+      "document": {
+        "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\besma-mine2-art-v20\\two-miners-assemblies-v20-r1\\nasod-miner-fat-b\\animations.json",
+        "sha256": "7510d9aa575073979386c6cf4a4dc6ef840a8b7e4ab0ceb9762693d3bd3b47ab"
+      },
+      "atlas": {
+        "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\besma-mine2-art-v20\\two-miners-assemblies-v20-r1\\nasod-miner-fat-b\\atlas.png",
+        "sha256": "318324a9ef0f803d72ee30e4fd9acbc3278f3fa5bd3cf99e7f4a81addc825bc9"
+      }
+    },
+    {
+      "id": "nasod-miner-fat-c",
+      "npc": "NUI_NASOD_MINER_FAT_C",
+      "document": {
+        "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\besma-mine2-art-v20\\fat-c-healer-assemblies-v20-r1\\nasod-miner-fat-c\\animations.json",
+        "sha256": "bc65fc9b869fc5bbb372430f53727bc2ec1fc0968860ce0f8c503879e0d01034"
+      },
+      "atlas": {
+        "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\besma-mine2-art-v20\\fat-c-healer-assemblies-v20-r1\\nasod-miner-fat-c\\atlas.png",
+        "sha256": "4c3d6745b87e7c3138424a5d2e4d90707f1d267de0a9b120a2ebc1d8957c2deb"
+      }
+    },
+    {
+      "id": "nasod-miner-thin",
+      "npc": "NUI_NASOD_MINER_THIN",
+      "document": {
+        "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\besma-mine2-art-v20\\two-miners-assemblies-v20-r1\\nasod-miner-thin\\animations.json",
+        "sha256": "22828b60154fd837330d79ccb0058ec147daf6ee976254fbc9165477b76f45c1"
+      },
+      "atlas": {
+        "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\besma-mine2-art-v20\\two-miners-assemblies-v20-r1\\nasod-miner-thin\\atlas.png",
+        "sha256": "4f3b7633eb801eafa07da8993aa0fdb6c45008f9ac9ae1f652cec1113d636cac"
+      }
+    },
+    {
+      "id": "nasod-rail",
+      "npc": "NUI_NASOD_RAIL",
+      "document": {
+        "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\besma-mine2-art-v20\\source-point-props-v20-r1\\nasod-rail\\animations.json",
+        "sha256": "276c40d196c2d25c3cd7632aa3cbe1493b08a7e85e4101e1c2425e074aaeab26"
+      },
+      "atlas": {
+        "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\besma-mine2-art-v20\\source-point-props-v20-r1\\nasod-rail\\atlas.png",
+        "sha256": "bf80daafbeeaf7e076e3a3e3532c59a5ab4858f0b6623b37e12de7a2f9b98e0e"
+      }
+    },
+    {
+      "id": "nasod-rail-house",
+      "npc": "NUI_NASOD_RAIL_HOUSE",
+      "document": {
+        "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\besma-mine2-art-v20\\source-point-props-v20-r1\\nasod-rail-house\\animations.json",
+        "sha256": "cec03cdcbcb51a4504bd74047ddd17e318776462bfa65e5811b3cb79d1c7d3f1"
+      },
+      "atlas": {
+        "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\besma-mine2-art-v20\\source-point-props-v20-r1\\nasod-rail-house\\atlas.png",
+        "sha256": "1bf0dd137f8ea303214cbe77ec45f918b835c5f7dbed2173d7b2afa2b6a3dbd1"
+      }
+    },
+    {
+      "id": "smallgate-besma-mine",
+      "npc": "NUI_SMALLGATE_BESMA_MINE",
+      "document": {
+        "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\besma-mine2-art-v20\\source-point-props-v20-r1\\smallgate-besma-mine\\animations.json",
+        "sha256": "f7c8f462a96d5a4504f0dfda7eda8be88976735cf3b2e18223a9510706ccbd93"
+      },
+      "atlas": {
+        "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\besma-mine2-art-v20\\source-point-props-v20-r1\\smallgate-besma-mine\\atlas.png",
+        "sha256": "5f2e69fd0532dc5a8ade22709024075cb1ae859d78a34732e315b94bac7af401"
+      }
+    },
+    {
+      "id": "smallgate-boss-besma-mine",
+      "npc": "NUI_SMALLGATE_BOSS_BESMA_MINE",
+      "document": {
+        "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\besma-mine2-art-v20\\source-point-props-v20-r1\\smallgate-boss-besma-mine\\animations.json",
+        "sha256": "25efe5f02f06732887130a99e3c12351167abf4f947dbce81dde3ebd0eec5d6d"
+      },
+      "atlas": {
+        "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\besma-mine2-art-v20\\source-point-props-v20-r1\\smallgate-boss-besma-mine\\atlas.png",
+        "sha256": "ab08f2f84c8e37e96f0e816904eee84101cb8e03d5eaa532a7596bb758a52159"
+      }
+    },
+    {
+      "id": "smallgate-boss-post-besma-mine",
+      "npc": "NUI_SMALLGATE_BOSS_POST_BESMA_MINE",
+      "document": {
+        "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\besma-mine2-art-v20\\source-point-props-v20-r1\\smallgate-boss-post-besma-mine\\animations.json",
+        "sha256": "2f0b82b6be60bd1f2dc9ab30fa2eb265637756f133b4447440f2e7f0b421b1d1"
+      },
+      "atlas": {
+        "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\besma-mine2-art-v20\\source-point-props-v20-r1\\smallgate-boss-post-besma-mine\\atlas.png",
+        "sha256": "5cb2ef5e5cf5e692ac211f04701a3456bdf3e69c6976d08b8613a9d5f72596c4"
+      }
+    },
+    {
+      "id": "smallgate-post-besma-mine",
+      "npc": "NUI_SMALLGATE_POST_BESMA_MINE",
+      "document": {
+        "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\besma-mine2-art-v20\\source-point-props-v20-r1\\smallgate-post-besma-mine\\animations.json",
+        "sha256": "015abb7f19b2999710327e6403c6f9f60d95fd091b51053f6bcb9f977cbad2b3"
+      },
+      "atlas": {
+        "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\besma-mine2-art-v20\\source-point-props-v20-r1\\smallgate-post-besma-mine\\atlas.png",
+        "sha256": "c54d97fd5ee81e0dbe23b244f166697c63918e6c1e1ace26511e0ab87da04406"
+      }
+    },
+    {
+      "id": "wally-8th-mk2",
+      "npc": "NUI_WALLY_8TH_MK2",
+      "document": {
+        "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\besma-mine2-art-v20\\wally-mk2-actions-v20-r2\\library\\wally-8th-mk2\\animations.json",
+        "sha256": "2f00c36d57db6fdad7e8f3f2b3b2801f5858a52a4886c5b828ac41bbe90fff84"
+      },
+      "atlas": {
+        "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\besma-mine2-art-v20\\wally-mk2-actions-v20-r2\\library\\wally-8th-mk2\\atlas.png",
+        "sha256": "cb1513af76719a8c3daab4066a8c6fd366fd06c60c1672722a83407a113574a9"
+      }
+    }
+  ],
+  "audio": [
+    {
+      "id": "npc-breakground",
+      "file": {
+        "path": "ProjectInputs/tools\\runtime-drafts\\besma-mine2-preview-v20\\candidate-r3\\audio\\npc-breakground.wav",
+        "sha256": "6aea65c01aa13099bcd568653c59409a38f446f958bc45cd2566457494383c5b"
+      },
+      "originalSha256": "0d0ffdf113c19d805c3058b7c9a35d48936b1b0544736049b5c9c941adcf3937",
+      "decodedPcm16Sha256": "5cf88ff90811b391715039c985e2a58dad25e5cd8e292f47f9a7ec59b4f7a2e8",
+      "sampleRate": 22050,
+      "channels": 1,
+      "samples": 24166
+    },
+    {
+      "id": "npc-broken_wood_1",
+      "file": {
+        "path": "ProjectInputs/tools\\runtime-drafts\\besma-mine2-preview-v20\\candidate-r3\\audio\\npc-broken_wood_1.wav",
+        "sha256": "86e56c36bd32a11645eaad408987e6f626b22db451cdd920b4be84dede40be02"
+      },
+      "originalSha256": "ac973f51b983f17fc5c6e2f91d400016f158db37ca169b953c8b7c3c1b2bad69",
+      "decodedPcm16Sha256": "8ee1fd783de662e9204e824c1acd65108d03360fbd42ba81dccefc5539e0ba45",
+      "sampleRate": 44100,
+      "channels": 1,
+      "samples": 56752
+    },
+    {
+      "id": "npc-dielight",
+      "file": {
+        "path": "ProjectInputs/tools\\runtime-drafts\\besma-mine2-preview-v20\\candidate-r3\\audio\\npc-dielight.wav",
+        "sha256": "023973263c593123405d7a4925d5a3dddd9f0ffadec1ef5077ecaac19dcab91a"
+      },
+      "originalSha256": "e555d04c7b80dcdc99cd22a6b99c37e44d2004512c2517b2a1316692f6fe6466",
+      "decodedPcm16Sha256": "5c0ee673e9f39503c593c644ee7d288d2f6f8a85c5f53d3f9737bfb865e2d9e2",
+      "sampleRate": 44100,
+      "channels": 1,
+      "samples": 175172
+    },
+    {
+      "id": "npc-down",
+      "file": {
+        "path": "ProjectInputs/tools\\runtime-drafts\\besma-mine2-preview-v20\\candidate-r3\\audio\\npc-down.wav",
+        "sha256": "4c1895646e8f840edd3c6b6efe5cc0e69afaf9409118a7a09330577cc0bee8a8"
+      },
+      "originalSha256": "80c66dd309d83f310ba3e18e3de585dd7969cdc55e54256b163278858ba9582d",
+      "decodedPcm16Sha256": "2b292b44ba5646b572129c5c2a0da3e97717a79d0a7b6cb88620a1ed931f20d7",
+      "sampleRate": 22050,
+      "channels": 1,
+      "samples": 10240
+    },
+    {
+      "id": "npc-downstone",
+      "file": {
+        "path": "ProjectInputs/tools\\runtime-drafts\\besma-mine2-preview-v20\\candidate-r3\\audio\\npc-downstone.wav",
+        "sha256": "dfce0222e928a198481ca234def29f48050d3d4b8298639949dcd6c665f8feda"
+      },
+      "originalSha256": "430a667d3e9ec096201a624495cccfdec3b61ed762f40349b0d837bdafcf7f91",
+      "decodedPcm16Sha256": "7aaff89f2a87588eb0a82eac391696fe3fa5b9107462bd2af303b033e451f0f4",
+      "sampleRate": 44100,
+      "channels": 1,
+      "samples": 23009
+    },
+    {
+      "id": "npc-downstonedust",
+      "file": {
+        "path": "ProjectInputs/tools\\runtime-drafts\\besma-mine2-preview-v20\\candidate-r3\\audio\\npc-downstonedust.wav",
+        "sha256": "b374b352715434fc7836389e154e6747593ce9aa5f0cd9af3e42f2fe2e28ede5"
+      },
+      "originalSha256": "4976119f17e47771220da3007aed106175c6e133ce65426eee90fc1db8943e1b",
+      "decodedPcm16Sha256": "fd8ce26d9e5c78e0a8bb28863b86f20e2224a10e79085846fa5e6f939589e09b",
+      "sampleRate": 44100,
+      "channels": 1,
+      "samples": 117572
+    },
+    {
+      "id": "npc-explosion",
+      "file": {
+        "path": "ProjectInputs/tools\\runtime-drafts\\besma-mine2-preview-v20\\candidate-r3\\audio\\npc-explosion.wav",
+        "sha256": "9f691504e9d55e0408bdb8287ec969ffb7110da69c06393d0fd3c6fbac2985bb"
+      },
+      "originalSha256": "26a63c0fc7d25484500f32a383b0fe167d4eb5d561345d07470c51361620a200",
+      "decodedPcm16Sha256": "ca8a6091115cec85c3eba515766f1077f2be3c3e8a853ead989be7b6deafcc0e",
+      "sampleRate": 44100,
+      "channels": 1,
+      "samples": 80896
+    },
+    {
+      "id": "npc-nasod_engine_big",
+      "file": {
+        "path": "ProjectInputs/tools\\runtime-drafts\\besma-mine2-preview-v20\\candidate-r3\\audio\\npc-nasod_engine_big.wav",
+        "sha256": "5df6fdfdb5735a76ba6225dd5e9022e4f966372106ad96fc8d4eeed46338e5ad"
+      },
+      "originalSha256": "9261d027869f9967da2c3391f6adcd90bcfa16c067fdf30ef58fa30f9a943bae",
+      "decodedPcm16Sha256": "931ae3693bd9497e2ece9fdd6618e2ebdac658841bcbabd6db43e9dad7eb8462",
+      "sampleRate": 22050,
+      "channels": 1,
+      "samples": 33704
+    },
+    {
+      "id": "npc-nasod_engine_rail",
+      "file": {
+        "path": "ProjectInputs/tools\\runtime-drafts\\besma-mine2-preview-v20\\candidate-r3\\audio\\npc-nasod_engine_rail.wav",
+        "sha256": "d032c319981af80d436d92873195f5bc0da1332ca9e765522905579ad60893ce"
+      },
+      "originalSha256": "e8ca5134ba02aeebcb2e340eca1c3c01ecc816f1eb4b4ac50cb182b9cbae2cbb",
+      "decodedPcm16Sha256": "e00e911d0633e7282f9983305ad2a117d60a2f181ea1e43bd4ce8d5939870ede",
+      "sampleRate": 22050,
+      "channels": 1,
+      "samples": 34547
+    },
+    {
+      "id": "npc-nasod_engine_small",
+      "file": {
+        "path": "ProjectInputs/tools\\runtime-drafts\\besma-mine2-preview-v20\\candidate-r3\\audio\\npc-nasod_engine_small.wav",
+        "sha256": "e612a59d5f414bcccca69e47cfa12f7acbd1be057594f7f141b5984e48e3a220"
+      },
+      "originalSha256": "26fb35fa8563be8ccc283a51d15884768dbcb11c62fd7e6a36583c131388b734",
+      "decodedPcm16Sha256": "d1ef1e03ad7d2cda3274149cdaa08d286875dbd44604dcba3ddf3ed8c38e3429",
+      "sampleRate": 22050,
+      "channels": 1,
+      "samples": 31210
+    },
+    {
+      "id": "npc-nasod_healer_heal",
+      "file": {
+        "path": "ProjectInputs/tools\\runtime-drafts\\besma-mine2-preview-v20\\candidate-r3\\audio\\npc-nasod_healer_heal.wav",
+        "sha256": "54af5e1033216c47c8d4c84fbf812a0f41d5b4a39b956465d736d5e8e1afc02a"
+      },
+      "originalSha256": "838ffac1b77230195a915d39fc54732d95a144a13ecb5e9a17a74cca90c9fa8d",
+      "decodedPcm16Sha256": "efd7a7f8c3474323fd0ba55cab174cb7327013e16bc0699b6c4b35e93baf2932",
+      "sampleRate": 22050,
+      "channels": 1,
+      "samples": 17683
+    },
+    {
+      "id": "npc-nasod_minerc_fat_down",
+      "file": {
+        "path": "ProjectInputs/tools\\runtime-drafts\\besma-mine2-preview-v20\\candidate-r3\\audio\\npc-nasod_minerc_fat_down.wav",
+        "sha256": "64c4879eb7ac7835a2b1def6929f019d265ed5db81ce66f8279b59a995d144a7"
+      },
+      "originalSha256": "c900e2595800b6bab05c726c82662a01ce32b13b22ad050151dc4a0aea9f4eda",
+      "decodedPcm16Sha256": "4829c33611a214926e689e269ed2df8f86b9ae640785e44aadcb992b9f153bc5",
+      "sampleRate": 22050,
+      "channels": 1,
+      "samples": 16797
+    },
+    {
+      "id": "npc-nasod_minerc_fat_down2",
+      "file": {
+        "path": "ProjectInputs/tools\\runtime-drafts\\besma-mine2-preview-v20\\candidate-r3\\audio\\npc-nasod_minerc_fat_down2.wav",
+        "sha256": "f11529d073c052aeb4aebd3fcf1d44d47969f0aacac5d9dda74aa40d89c4750a"
+      },
+      "originalSha256": "0016c0aab55ddbee94ad76d21e92e683383b696e1a90695bf334b2ee6ea2d42d",
+      "decodedPcm16Sha256": "1a92665780d8efe62f8a462f61a467d3480344ebf65812f3dbd6c58ae4466986",
+      "sampleRate": 22050,
+      "channels": 1,
+      "samples": 19669
+    },
+    {
+      "id": "npc-nasod_minerc_steplanding",
+      "file": {
+        "path": "ProjectInputs/tools\\runtime-drafts\\besma-mine2-preview-v20\\candidate-r3\\audio\\npc-nasod_minerc_steplanding.wav",
+        "sha256": "24f8015b65f3873b95525d4696e6e124eff90a3f913c0f2e8110887d60834c9c"
+      },
+      "originalSha256": "5f3746909b2385e43437e74653c6a3b8792dcfffec6bfe988c4b122853ccf05f",
+      "decodedPcm16Sha256": "ab9f53c8132c0f1982b348c57392984a598d309a5de38d0a855a33cfbc793a15",
+      "sampleRate": 22050,
+      "channels": 1,
+      "samples": 14619
+    },
+    {
+      "id": "npc-nasod_miner_fat_attack",
+      "file": {
+        "path": "ProjectInputs/tools\\runtime-drafts\\besma-mine2-preview-v20\\candidate-r3\\audio\\npc-nasod_miner_fat_attack.wav",
+        "sha256": "ead1504247da35d50d35396dc9f4713df6bb9be7038ff309d012f6178427b123"
+      },
+      "originalSha256": "8090e0bee0b9937edc8add1ca152242e3f523df458df43c7080bc0ebe2e132bd",
+      "decodedPcm16Sha256": "532ca20bb4efac345bbef856f9251e761cbc865acdf3684d0bb800ec39f3083e",
+      "sampleRate": 22050,
+      "channels": 1,
+      "samples": 10999
+    },
+    {
+      "id": "npc-nasod_miner_fat_attack2",
+      "file": {
+        "path": "ProjectInputs/tools\\runtime-drafts\\besma-mine2-preview-v20\\candidate-r3\\audio\\npc-nasod_miner_fat_attack2.wav",
+        "sha256": "471176ad109c8b5c8d4be53f9147a69c9c60c0c7e0afda7e85e22c1243b51c03"
+      },
+      "originalSha256": "bcb246017a5f2a02e2a8c9276605569587b18e87a7fed349f84e6a0ae7ab80e7",
+      "decodedPcm16Sha256": "8031e81566354e5055a43483bfd2098c4337998e89554345510275b5e3828593",
+      "sampleRate": 22050,
+      "channels": 1,
+      "samples": 7230
+    },
+    {
+      "id": "npc-nasod_miner_fat_comboc",
+      "file": {
+        "path": "ProjectInputs/tools\\runtime-drafts\\besma-mine2-preview-v20\\candidate-r3\\audio\\npc-nasod_miner_fat_comboc.wav",
+        "sha256": "851f9b23eeacd8fd05bccb2381dabe3c26325d894d16d2a0cd8851a3964d81eb"
+      },
+      "originalSha256": "e446f199b23eb0cee46c9e93977915853c7d822a9572dc851e0c4766a9e997e9",
+      "decodedPcm16Sha256": "4c1b7452e3e903b749dd8e707e7526220b72189d6a7e25f8c2587c1a99afbc5b",
+      "sampleRate": 22050,
+      "channels": 1,
+      "samples": 17845
+    },
+    {
+      "id": "npc-nasod_miner_fat_damagestandupback1",
+      "file": {
+        "path": "ProjectInputs/tools\\runtime-drafts\\besma-mine2-preview-v20\\candidate-r3\\audio\\npc-nasod_miner_fat_damagestandupback1.wav",
+        "sha256": "3e742d358bcfafbc158d0fd708c85b571d5b5ed635e3d642c2c8d4c58149f3ff"
+      },
+      "originalSha256": "0709c90c906b015b4afb6bad27a761c8b9acc4bdae938f219be49c9e780ed09e",
+      "decodedPcm16Sha256": "cf09a3611ea2151dd7bea82cc2c9727317852097a559c19b4c8ce2029a41dd9a",
+      "sampleRate": 22050,
+      "channels": 1,
+      "samples": 36461
+    },
+    {
+      "id": "npc-nasod_miner_fat_damagestandupback2",
+      "file": {
+        "path": "ProjectInputs/tools\\runtime-drafts\\besma-mine2-preview-v20\\candidate-r3\\audio\\npc-nasod_miner_fat_damagestandupback2.wav",
+        "sha256": "ccc031f9e5da9211e721e92f847d64679cd4bdc7337b0acd23bfdee2d1628d85"
+      },
+      "originalSha256": "8d240d447929e71008da41180c6fd15042d41270ab40493b5622a2f662bc2506",
+      "decodedPcm16Sha256": "93aa3b4f93cf2f47e07b38b8ba36bf97990a981d1641db92f5cd305fde43e107",
+      "sampleRate": 22050,
+      "channels": 1,
+      "samples": 13557
+    },
+    {
+      "id": "npc-nasod_miner_fat_damagestandupfront",
+      "file": {
+        "path": "ProjectInputs/tools\\runtime-drafts\\besma-mine2-preview-v20\\candidate-r3\\audio\\npc-nasod_miner_fat_damagestandupfront.wav",
+        "sha256": "4f64cec759951b23626ad23eb14dc1ee63642328947b39a862923f87e1d4530c"
+      },
+      "originalSha256": "48b472a2b276094c62a680bcebbae5cbf13ae73e467b906ba5f828578f998084",
+      "decodedPcm16Sha256": "0faac7a531c09d8bdf854f44f86d875c776f20b7e6017c6d135ee114b9f41f74",
+      "sampleRate": 22050,
+      "channels": 1,
+      "samples": 20853
+    },
+    {
+      "id": "npc-nasod_miner_fat_down",
+      "file": {
+        "path": "ProjectInputs/tools\\runtime-drafts\\besma-mine2-preview-v20\\candidate-r3\\audio\\npc-nasod_miner_fat_down.wav",
+        "sha256": "8548bf97a34e8110ec01fa83d3ea4d946f80f9764a86f0955fa453858a7b6346"
+      },
+      "originalSha256": "339b3e0c09b2decd9a810455b26e497c666f6c40b732000916d8c7d71e6dd2e9",
+      "decodedPcm16Sha256": "c6d0d5653d5b60dcca4e993e6d12351ad6997068c6ff3a5c72193fe24d7dbb00",
+      "sampleRate": 22050,
+      "channels": 1,
+      "samples": 16797
+    },
+    {
+      "id": "npc-nasod_miner_fat_down2",
+      "file": {
+        "path": "ProjectInputs/tools\\runtime-drafts\\besma-mine2-preview-v20\\candidate-r3\\audio\\npc-nasod_miner_fat_down2.wav",
+        "sha256": "783bdb0744aac892f3d5f02b8362cc65918c8c1f2bd5bee5264a1c9e6f28476b"
+      },
+      "originalSha256": "85d139353bce19c82d03e72d5827cbee16fc365d888a4fdb0a998555fbd30072",
+      "decodedPcm16Sha256": "d84e016172a8aac4197a812362b7de51e7dd20bddc595c6a1dd5c4195ab78f90",
+      "sampleRate": 22050,
+      "channels": 1,
+      "samples": 16501
+    },
+    {
+      "id": "npc-nasod_miner_fat_groundhit",
+      "file": {
+        "path": "ProjectInputs/tools\\runtime-drafts\\besma-mine2-preview-v20\\candidate-r3\\audio\\npc-nasod_miner_fat_groundhit.wav",
+        "sha256": "6aea65c01aa13099bcd568653c59409a38f446f958bc45cd2566457494383c5b"
+      },
+      "originalSha256": "30bbfc450a233292c10cea034b46f3fa2984ddf8bf7490a7c262e92455c2c27e",
+      "decodedPcm16Sha256": "5cf88ff90811b391715039c985e2a58dad25e5cd8e292f47f9a7ec59b4f7a2e8",
+      "sampleRate": 22050,
+      "channels": 1,
+      "samples": 24166
+    },
+    {
+      "id": "npc-nasod_miner_fat_specialattack",
+      "file": {
+        "path": "ProjectInputs/tools\\runtime-drafts\\besma-mine2-preview-v20\\candidate-r3\\audio\\npc-nasod_miner_fat_specialattack.wav",
+        "sha256": "66384170beda73a9d5f04a9836d9469a96d14c4530c6f62280d4628ada34dbfd"
+      },
+      "originalSha256": "335a20fcd734774fcc746d04f7ac7675c22fd98d5f106e4ad577abdce11814ac",
+      "decodedPcm16Sha256": "804a83c93ef887183088a69e657ee9cd3b4a29c6e75375747e924404b01aa6dd",
+      "sampleRate": 22050,
+      "channels": 1,
+      "samples": 30261
+    },
+    {
+      "id": "npc-nasod_miner_fat_steplanding",
+      "file": {
+        "path": "ProjectInputs/tools\\runtime-drafts\\besma-mine2-preview-v20\\candidate-r3\\audio\\npc-nasod_miner_fat_steplanding.wav",
+        "sha256": "ac699b2557d219af6a358a3bbf66295ce9b500a07594069f2313b4bcdc7e943e"
+      },
+      "originalSha256": "d9986c34d6ab38271645255340f81def8a954a246b10f587b59a1eb83a745a2a",
+      "decodedPcm16Sha256": "46f4738c1fa77d7e6f02381142260f5dd5311289da1d6026a88f2b449ec14094",
+      "sampleRate": 22050,
+      "channels": 1,
+      "samples": 13027
+    },
+    {
+      "id": "npc-nasod_miner_fat_walk",
+      "file": {
+        "path": "ProjectInputs/tools\\runtime-drafts\\besma-mine2-preview-v20\\candidate-r3\\audio\\npc-nasod_miner_fat_walk.wav",
+        "sha256": "8aae10eabb7218e6ba0e73a1743cbe68be424e5682218bdbb290deb9f46eca81"
+      },
+      "originalSha256": "c84d396f8cc416d0b2709868cda8b8545daa8724efa4c448e076b041cc081f41",
+      "decodedPcm16Sha256": "74a6fe24aa53bf3280fc253e4185274a44be49fb48167fc532b1261244175fe3",
+      "sampleRate": 22050,
+      "channels": 1,
+      "samples": 13253
+    },
+    {
+      "id": "npc-nasod_miner_thin_attack",
+      "file": {
+        "path": "ProjectInputs/tools\\runtime-drafts\\besma-mine2-preview-v20\\candidate-r3\\audio\\npc-nasod_miner_thin_attack.wav",
+        "sha256": "bef1057b2cae329d8695cead6712f12931deca5d54cb9cb83d6bca933c9e1874"
+      },
+      "originalSha256": "f2e22d38c52bbd4eb8a5157129110d0f3ad66e81903d24a717dc0183003d4bc3",
+      "decodedPcm16Sha256": "6c03c7d8eb03d2f68abbabb17497d4526bea08b5daead4dd3e825c6022c15698",
+      "sampleRate": 22050,
+      "channels": 1,
+      "samples": 13729
+    },
+    {
+      "id": "npc-nasod_miner_thin_down",
+      "file": {
+        "path": "ProjectInputs/tools\\runtime-drafts\\besma-mine2-preview-v20\\candidate-r3\\audio\\npc-nasod_miner_thin_down.wav",
+        "sha256": "1b318a223f5827f4601624c5cf30db0ca07d274ff6d60301ea64539251ede4e1"
+      },
+      "originalSha256": "5ddc44361fe554a60de639924025544dc985a2c30722897cc4b541667b8368df",
+      "decodedPcm16Sha256": "43d0e2d5fa488232ea9f14941cb9cb78bddc4f7431854d580f71c09fc98d886c",
+      "sampleRate": 22050,
+      "channels": 1,
+      "samples": 21404
+    },
+    {
+      "id": "npc-nasod_miner_thin_fall",
+      "file": {
+        "path": "ProjectInputs/tools\\runtime-drafts\\besma-mine2-preview-v20\\candidate-r3\\audio\\npc-nasod_miner_thin_fall.wav",
+        "sha256": "be46f27ef412e763de2ffd2fff3b5b5fe6dce0da67000d084d0ddf3e27c2a7b4"
+      },
+      "originalSha256": "4780318e42ceede0e5903a50cdfa9648d4192b33cc694be4af6ca7813f7e3f1e",
+      "decodedPcm16Sha256": "d11135ba1b2cb35910bed85d20c1cc43734c72525619d30b6a5a4ddb5ea20cde",
+      "sampleRate": 22050,
+      "channels": 1,
+      "samples": 15824
+    },
+    {
+      "id": "npc-nasod_miner_thin_jumpland",
+      "file": {
+        "path": "ProjectInputs/tools\\runtime-drafts\\besma-mine2-preview-v20\\candidate-r3\\audio\\npc-nasod_miner_thin_jumpland.wav",
+        "sha256": "5a5d8103b546fc21c49fdacb53c0245bd2750c30febaaba0b188eafc5d6b3201"
+      },
+      "originalSha256": "70a3964a6f2597bdeeda5888210fe318750c1cade8c59588ae431b9b38f7fb27",
+      "decodedPcm16Sha256": "9aab7a30356280bbdf593904b076bd035343ae20e891b833da944ca9e382fbd2",
+      "sampleRate": 22050,
+      "channels": 1,
+      "samples": 15824
+    },
+    {
+      "id": "npc-nasod_miner_thin_waitstart",
+      "file": {
+        "path": "ProjectInputs/tools\\runtime-drafts\\besma-mine2-preview-v20\\candidate-r3\\audio\\npc-nasod_miner_thin_waitstart.wav",
+        "sha256": "b8cdd2039336db3340b94a21275e8b63b03e10bfcc466760abe8a2bb9d2f668e"
+      },
+      "originalSha256": "65436b36b8b2890ad8188cf342868cc3e4d38b58bd86571d20e9517b8ef981c4",
+      "decodedPcm16Sha256": "09366549d3d59e4908d8df20cbb877d61342fc9f0ec66aa5f637e995d34b42a2",
+      "sampleRate": 22050,
+      "channels": 1,
+      "samples": 23569
+    },
+    {
+      "id": "npc-nasod_miner_thin_walk",
+      "file": {
+        "path": "ProjectInputs/tools\\runtime-drafts\\besma-mine2-preview-v20\\candidate-r3\\audio\\npc-nasod_miner_thin_walk.wav",
+        "sha256": "7c419728cb08f57dac5a4c4daaefae9a439051adebd4929b8fa4f25e1a63952d"
+      },
+      "originalSha256": "f23127858adf3f864d4ddc27fd2b85977c98e324549bf95697ffa36b07c422da",
+      "decodedPcm16Sha256": "87dd95ac507aae88b73a89c837f12faf097d8faf1b0693b3ef16746f2a74f33b",
+      "sampleRate": 22050,
+      "channels": 1,
+      "samples": 6834
+    },
+    {
+      "id": "npc-nasod_railer_walk",
+      "file": {
+        "path": "ProjectInputs/tools\\runtime-drafts\\besma-mine2-preview-v20\\candidate-r3\\audio\\npc-nasod_railer_walk.wav",
+        "sha256": "8a10ddd818ca9ec5d2e35ef934cf83dded8dd9c2e001c4b93936d1b6d1f41fba"
+      },
+      "originalSha256": "03a5ec4a2e3fb4891a2a8333e94245f90df4eafac2cd806c7f42273b36360c6f",
+      "decodedPcm16Sha256": "cb78bf12a2983747015ab4c17d5d50e257957856e9b9a87bafa1cdb7c6882a93",
+      "sampleRate": 22050,
+      "channels": 1,
+      "samples": 14447
+    },
+    {
+      "id": "npc-rock_broken",
+      "file": {
+        "path": "ProjectInputs/tools\\runtime-drafts\\besma-mine2-preview-v20\\candidate-r3\\audio\\npc-rock_broken.wav",
+        "sha256": "3c894ad98e209e18cf11165f408ffeaf154a25924c5cc909dce43345e46caffa"
+      },
+      "originalSha256": "74bd165ed4517c98dd936df9d25965307edee49933e27547c8eb0a59b9021ce7",
+      "decodedPcm16Sha256": "a0a2af022aac2b530777ed26bf5c4d0f9a6b3d6540e928c760d7fad077a588e1",
+      "sampleRate": 44100,
+      "channels": 1,
+      "samples": 99072
+    },
+    {
+      "id": "npc-wally8_arm",
+      "file": {
+        "path": "ProjectInputs/tools\\runtime-drafts\\besma-mine2-preview-v20\\candidate-r3\\audio\\npc-wally8_arm.wav",
+        "sha256": "e95a18e5e46bfbc58d878e895fc4a0c14aa6e98d8ee81f404a5fb0a8a8046e08"
+      },
+      "originalSha256": "1e73f160b1a01d4307ea78e09d727fa4240d0a242ac62ce09203e77f3a670965",
+      "decodedPcm16Sha256": "d190b23deee2b0aa5127b9b9c0acc25de757ec1eaa2dbeb5c7f9f9245c73e3e2",
+      "sampleRate": 22050,
+      "channels": 1,
+      "samples": 8898
+    },
+    {
+      "id": "npc-wally8_dashattackslash",
+      "file": {
+        "path": "ProjectInputs/tools\\runtime-drafts\\besma-mine2-preview-v20\\candidate-r3\\audio\\npc-wally8_dashattackslash.wav",
+        "sha256": "2e2eee8143decf2163572c39c64f45d74602a8b2007d83c7a952bbd37bcde402"
+      },
+      "originalSha256": "9a63e4de45721a249e2797f726807a01e8e29d54bcc44e964ca14faff49904dd",
+      "decodedPcm16Sha256": "c2c9e57e742e8891a619a905125b6de0caad4b539774df5e066f610843b7248b",
+      "sampleRate": 22050,
+      "channels": 1,
+      "samples": 11443
+    },
+    {
+      "id": "npc-wally8_dashend",
+      "file": {
+        "path": "ProjectInputs/tools\\runtime-drafts\\besma-mine2-preview-v20\\candidate-r3\\audio\\npc-wally8_dashend.wav",
+        "sha256": "defba4b43a38929989843eff2aef20aa16d360c358209f5f87dcdc591a947b4e"
+      },
+      "originalSha256": "8796d9c4bc4515cbd912a0b887b2ef1d68a88a3c1ac9153019c64ae1214e2a15",
+      "decodedPcm16Sha256": "a718a9899654fa6ffa2667a694a2c2ae887b260a3876e3c59c16cad915d9217e",
+      "sampleRate": 22050,
+      "channels": 1,
+      "samples": 24405
+    },
+    {
+      "id": "npc-wally8_eye",
+      "file": {
+        "path": "ProjectInputs/tools\\runtime-drafts\\besma-mine2-preview-v20\\candidate-r3\\audio\\npc-wally8_eye.wav",
+        "sha256": "5bcbb507d2e8b5100e19c20af8f6fd312e100688ec75568182c1b2d66710df81"
+      },
+      "originalSha256": "0060e19093d8753e684ce1aba539ac546e4549d47f117405cec6c05a1da286a8",
+      "decodedPcm16Sha256": "a4045ff5828e5dcf526a0c60f68a1ae0e784f742a950a29ea2a99f43aa02d156",
+      "sampleRate": 22050,
+      "channels": 1,
+      "samples": 34933
+    },
+    {
+      "id": "npc-wally8_finger",
+      "file": {
+        "path": "ProjectInputs/tools\\runtime-drafts\\besma-mine2-preview-v20\\candidate-r3\\audio\\npc-wally8_finger.wav",
+        "sha256": "afd40694527cf8f873391eebbf1d211887b8e004189a69e4e1ce1024eb4b0c56"
+      },
+      "originalSha256": "0f3fcab81841674d3db6146a54ede3959ace504688d0b08136e58794ff3380fb",
+      "decodedPcm16Sha256": "b212aa40c25b81dbc69307e582cd85c1ab08cf999b558eaecf3fe603c81c1672",
+      "sampleRate": 22050,
+      "channels": 1,
+      "samples": 6877
+    },
+    {
+      "id": "npc-wally8_guidemissile",
+      "file": {
+        "path": "ProjectInputs/tools\\runtime-drafts\\besma-mine2-preview-v20\\candidate-r3\\audio\\npc-wally8_guidemissile.wav",
+        "sha256": "dc8ef7ffbc91a2a4be54c63a36285a309c348859193a7c6a7f285eed812aa7d4"
+      },
+      "originalSha256": "ac8c8856a9383986d5a3480623288b329b30d13f232dba7520bccdacbe56562b",
+      "decodedPcm16Sha256": "21ee5a551437a87dc2e2874aec82226c1264a3209814d7a4eaf2adfbbd23660e",
+      "sampleRate": 22050,
+      "channels": 2,
+      "samples": 41717
+    },
+    {
+      "id": "npc-wally8_legframe",
+      "file": {
+        "path": "ProjectInputs/tools\\runtime-drafts\\besma-mine2-preview-v20\\candidate-r3\\audio\\npc-wally8_legframe.wav",
+        "sha256": "7c1d651a79d062dd1bd1e462cc80c23f70a2af5e9d7e3e0c88afc59efbbf6cf1"
+      },
+      "originalSha256": "7993db4fcc5bc0bb1267eb41ca2065cfa49b1146fdaabd9d0eee87edbc5af5d3",
+      "decodedPcm16Sha256": "b1f6e97a5e058673da8125fa36e05a35f1204b579369559fe8fc49d3a00014fc",
+      "sampleRate": 22050,
+      "channels": 1,
+      "samples": 12464
+    },
+    {
+      "id": "npc-wally8_slash",
+      "file": {
+        "path": "ProjectInputs/tools\\runtime-drafts\\besma-mine2-preview-v20\\candidate-r3\\audio\\npc-wally8_slash.wav",
+        "sha256": "b113b612ee33326d2ab01f03e2cdd123d4aae38adc8f11473d51843d50dc271f"
+      },
+      "originalSha256": "a6738795ed8d52dc1a08adfd0a85584814b0e9c50d088d3d382b042f38f1987d",
+      "decodedPcm16Sha256": "a02d596ab6dee7b618028c42311a41d6b6311deb5c3173497e5702d84ab5a00c",
+      "sampleRate": 22050,
+      "channels": 1,
+      "samples": 8081
+    },
+    {
+      "id": "npc-wally8_slash2",
+      "file": {
+        "path": "ProjectInputs/tools\\runtime-drafts\\besma-mine2-preview-v20\\candidate-r3\\audio\\npc-wally8_slash2.wav",
+        "sha256": "37903dde3cad2a6734c31ee313242c46dc6c919e284a1c789eae1d1c0559eb1c"
+      },
+      "originalSha256": "7fb6a74700229b114d7868cac0b554380a578beb52110b076c4f4fd6beba6ff4",
+      "decodedPcm16Sha256": "58ad51ca681bde3f8b10ec13abac816d57ff5cf492a3fdfb0718945c0247a24c",
+      "sampleRate": 22050,
+      "channels": 1,
+      "samples": 8437
+    },
+    {
+      "id": "npc-wally8_slash3",
+      "file": {
+        "path": "ProjectInputs/tools\\runtime-drafts\\besma-mine2-preview-v20\\candidate-r3\\audio\\npc-wally8_slash3.wav",
+        "sha256": "568ddb582e0ee85cc7c275256e2866f056a916f43a968e235bac28201a740f7d"
+      },
+      "originalSha256": "5929ae020575fee9d4502e460ac0158d30a132bd18e8269ffbdf93dde021b92f",
+      "decodedPcm16Sha256": "2feca29a0cbdcbd7bbaffd8560807bb0e93ac8e69ba5a479ef9b6fbe81f194c4",
+      "sampleRate": 22050,
+      "channels": 1,
+      "samples": 12968
+    },
+    {
+      "id": "npc-wally8_spark",
+      "file": {
+        "path": "ProjectInputs/tools\\runtime-drafts\\besma-mine2-preview-v20\\candidate-r3\\audio\\npc-wally8_spark.wav",
+        "sha256": "6f1ba715d4fd754bd3ef7009725759621561b795c7d6942950903b9e14e2b962"
+      },
+      "originalSha256": "a4565d6b874260ff0b66274f90eefe5d9f40ee10647712f7b13cc6201bc17a7a",
+      "decodedPcm16Sha256": "b893cb9b7336cd0bea839c0c8f83fc4a2ec363382d95ec39e69e722a7f94fe41",
+      "sampleRate": 22050,
+      "channels": 1,
+      "samples": 51061
+    },
+    {
+      "id": "npc-wally8_special1",
+      "file": {
+        "path": "ProjectInputs/tools\\runtime-drafts\\besma-mine2-preview-v20\\candidate-r3\\audio\\npc-wally8_special1.wav",
+        "sha256": "03fc662974f0b1f2c5c94cfc298eab3ac10f47b9304b6568b2c7a15810abc285"
+      },
+      "originalSha256": "9eac4d9632e798eccc0f38294f4e2e59162edb03b90b25b6d6de3b5228841031",
+      "decodedPcm16Sha256": "813623a81b6ec5ea008b107fa2d2f5277172bc0511bf1ef0c99340bb9db9acf8",
+      "sampleRate": 22050,
+      "channels": 1,
+      "samples": 44903
+    },
+    {
+      "id": "npc-wally8_specialattack",
+      "file": {
+        "path": "ProjectInputs/tools\\runtime-drafts\\besma-mine2-preview-v20\\candidate-r3\\audio\\npc-wally8_specialattack.wav",
+        "sha256": "150636e49d0add94b7872e7d56b32b926c617f55cd2b5a762a21be4b4640a62f"
+      },
+      "originalSha256": "6811277594a6fce6960d0d1fbdad470e8a167d4d5eeed318bc478767935f0314",
+      "decodedPcm16Sha256": "ccf27f61e8d70a6c140a172a7d9b9929fd3b8f9ac22956599a83bbb6a5a46362",
+      "sampleRate": 22050,
+      "channels": 1,
+      "samples": 46901
+    },
+    {
+      "id": "npc-wally8_stand",
+      "file": {
+        "path": "ProjectInputs/tools\\runtime-drafts\\besma-mine2-preview-v20\\candidate-r3\\audio\\npc-wally8_stand.wav",
+        "sha256": "577ecde5ca2b2849bf79e90614805d47ac205801ecec210a7ee11730fce57c4c"
+      },
+      "originalSha256": "2846c958c0d53c0b507a535bf5431c06ccbcb3f56041ff1c767ceb8fcb1d0724",
+      "decodedPcm16Sha256": "fe32179e847f30c40ca539b5590e050cc676c88d345fe7278ccd41b95a0e1691",
+      "sampleRate": 22050,
+      "channels": 1,
+      "samples": 19699
+    },
+    {
+      "id": "npc-wally8_standup",
+      "file": {
+        "path": "ProjectInputs/tools\\runtime-drafts\\besma-mine2-preview-v20\\candidate-r3\\audio\\npc-wally8_standup.wav",
+        "sha256": "09ca9065a1df52ee64e8c19fbe7df36b02b0b8566e4d3f0a038f81b0e289a775"
+      },
+      "originalSha256": "3cb3cb17f69aab58cb92a3998d5c05d0abe25f6dd7dd07557cd9d613cb63c693",
+      "decodedPcm16Sha256": "ae08a27651125f50928515e7a4b64e39c4258a1c7b5020ee83a5772a7e4d9f8e",
+      "sampleRate": 22050,
+      "channels": 1,
+      "samples": 15160
+    },
+    {
+      "id": "npc-wally8_stepattacklanding",
+      "file": {
+        "path": "ProjectInputs/tools\\runtime-drafts\\besma-mine2-preview-v20\\candidate-r3\\audio\\npc-wally8_stepattacklanding.wav",
+        "sha256": "0ad138679e606f082d9356da4dec252fdb5fd0ad566c76fd1c360c2085acc980"
+      },
+      "originalSha256": "6a4423dc181064af4580c31dfee13354cefe44f4b5d061ed4c397fb8f33eca3d",
+      "decodedPcm16Sha256": "d67ea2648c4be25608a61fdeae010e020a7473d530cbc0aa563ec283ac706545",
+      "sampleRate": 22050,
+      "channels": 1,
+      "samples": 14517
+    },
+    {
+      "id": "npc-wally8_stepattacklanding2",
+      "file": {
+        "path": "ProjectInputs/tools\\runtime-drafts\\besma-mine2-preview-v20\\candidate-r3\\audio\\npc-wally8_stepattacklanding2.wav",
+        "sha256": "879b600665d71ebcda866a2167133dc2cdce4b101338133d79af8b666ed7af4e"
+      },
+      "originalSha256": "cafde60291ebb7c16efa11cb39256edb3ac22cc7d390b42c4999dd4960b4e8cd",
+      "decodedPcm16Sha256": "78fb4ef766d01054094aa21343a251beaa503b84b0c6f0451927111b70433ac2",
+      "sampleRate": 22050,
+      "channels": 1,
+      "samples": 13453
+    },
+    {
+      "id": "npc-wally8_steplanding",
+      "file": {
+        "path": "ProjectInputs/tools\\runtime-drafts\\besma-mine2-preview-v20\\candidate-r3\\audio\\npc-wally8_steplanding.wav",
+        "sha256": "dd9721a5c4d92ba86e9e986d6117d5941649aa504207915292d4552161f4a84c"
+      },
+      "originalSha256": "dacfc5e800f72da5debee66a874c1372ed7b80262228e25c3ab2d224b30e0a34",
+      "decodedPcm16Sha256": "09b5ebb8f3936c8ac3eb06e866170a07293687878c0cc381fd4f778b8e47f3dd",
+      "sampleRate": 22050,
+      "channels": 1,
+      "samples": 18645
+    },
+    {
+      "id": "npc-wally8_steplanding2",
+      "file": {
+        "path": "ProjectInputs/tools\\runtime-drafts\\besma-mine2-preview-v20\\candidate-r3\\audio\\npc-wally8_steplanding2.wav",
+        "sha256": "541764f564b5c3c0fc2f1120129193112b300f78c1e444c74fb98619c8f685bc"
+      },
+      "originalSha256": "90f6ee0636ebfdee3b2c8beac2c38cc880c5c8e8eac042393c60b2972e2345ab",
+      "decodedPcm16Sha256": "7cc5f6527bd29692a38cd73a59304c9a42bd8b68273d27a75009f65ff8e82387",
+      "sampleRate": 22050,
+      "channels": 1,
+      "samples": 8821
+    },
+    {
+      "id": "npc-wally8_walk",
+      "file": {
+        "path": "ProjectInputs/tools\\runtime-drafts\\besma-mine2-preview-v20\\candidate-r3\\audio\\npc-wally8_walk.wav",
+        "sha256": "2fda3e6b9728586a092946c488286735da2b7d6ad9290eab1ec02b85fc5b6e8b"
+      },
+      "originalSha256": "d15077dbef14c6cc5df824fea7df1c2b065d30f747ac7d2a6c02f21f8bb3bce5",
+      "decodedPcm16Sha256": "fc7d30fcd51d731d64b5aa00e12bec5102348c962bdc4601e69e136a3356a163",
+      "sampleRate": 22050,
+      "channels": 1,
+      "samples": 10229
+    },
+    {
+      "id": "npc-wally8_walk2",
+      "file": {
+        "path": "ProjectInputs/tools\\runtime-drafts\\besma-mine2-preview-v20\\candidate-r3\\audio\\npc-wally8_walk2.wav",
+        "sha256": "50c1757bc558929f66173c2d0e733cdce8c07385ba9abbc718c56feea4dce9d2"
+      },
+      "originalSha256": "aaf4b19884b998b4b13f1bee2b1420fb9a151436d41985fe703b76568b57003f",
+      "decodedPcm16Sha256": "29114a680b08cb1187214bd4eded2cf2d7fb5500e4d638ce5d8fd0bf4bf08cc2",
+      "sampleRate": 22050,
+      "channels": 1,
+      "samples": 9617
+    },
+    {
+      "id": "npc-wally8_win1",
+      "file": {
+        "path": "ProjectInputs/tools\\runtime-drafts\\besma-mine2-preview-v20\\candidate-r3\\audio\\npc-wally8_win1.wav",
+        "sha256": "23fe5a59c17a696692fc84c9dec1f3196d08b7f7d95255e11b4adb0810580df4"
+      },
+      "originalSha256": "39acfe4e310dd87711812eee956fb1c032031f1dd33a76a41190c7e120abefbc",
+      "decodedPcm16Sha256": "4d2ed96b5886cf9bb7c2f9cbd5e69d2d7edbc5a1bae59edc848b18acc95598ad",
+      "sampleRate": 22050,
+      "channels": 1,
+      "samples": 10080
+    }
+  ],
+  "music": [
+    {
+      "room": 0,
+      "id": "music020_stage",
+      "resource": "Pixel/music/music020_stage",
+      "file": {
+        "path": "ProjectInputs/unity\\Assets\\Resources\\Pixel\\music\\music020_stage.ogg",
+        "sha256": "2aaee411a3f051bb88375b3996dca5228c8c3e33abbcb1c779459b9aaec47d31"
+      },
+      "inheritFromRoom": -1,
+      "originalLiteral": "Music020_Stage.ogg",
+      "originalLiteralMissing": false
+    },
+    {
+      "room": 1,
+      "id": "music020_stage",
+      "resource": "Pixel/music/music020_stage",
+      "file": {
+        "path": "ProjectInputs/unity\\Assets\\Resources\\Pixel\\music\\music020_stage.ogg",
+        "sha256": "2aaee411a3f051bb88375b3996dca5228c8c3e33abbcb1c779459b9aaec47d31"
+      },
+      "inheritFromRoom": 0,
+      "originalLiteral": "Besma_Besma_Mine2_Stage2A.ogg",
+      "originalLiteralMissing": true
+    },
+    {
+      "room": 2,
+      "id": "music011_boss",
+      "resource": "Pixel/music/music011_boss",
+      "file": {
+        "path": "ProjectInputs/unity\\Assets\\Resources\\Pixel\\music\\music011_boss.ogg",
+        "sha256": "85123135e880f97f1a5f1a7c42433eb91241fcc776bd41b4395a4e320083f068"
+      },
+      "inheritFromRoom": -1,
+      "originalLiteral": "Music011_Boss.ogg",
+      "originalLiteralMissing": false
+    }
+  ],
+  "displayAliases": [
+    {
+      "npc": "NUI_DOWN_STONE_TRAP_BESMA",
+      "state": "DOWN_STONE_TRAP_BESMA_DAMAGE",
+      "originalClip": "idle",
+      "displayClip": "source-wait-once",
+      "sourceAnimation": "Wait",
+      "sourceMotionDuration": 0.8333333333333334,
+      "sourceAnimSpeed": 1,
+      "sourceStateDuration": 0.8333333333333334,
+      "loop": false,
+      "onlyDisplayClipChanged": true
+    },
+    {
+      "npc": "NUI_NASOD_HEALER",
+      "state": "NASOD_HEALER_JUMP_LANDING",
+      "originalClip": "idle",
+      "displayClip": "source-wait-once",
+      "sourceAnimation": "Wait",
+      "sourceMotionDuration": 0.7,
+      "sourceAnimSpeed": 1,
+      "sourceStateDuration": 0.7,
+      "loop": false,
+      "onlyDisplayClipChanged": true
+    },
+    {
+      "npc": "NUI_NASOD_RAIL",
+      "state": "NASOD_RAIL_WAIT",
+      "originalClip": "attack-b",
+      "displayClip": "source-dash-attack-once",
+      "sourceAnimation": "DashAttack",
+      "sourceMotionDuration": 0.6,
+      "sourceAnimSpeed": 1,
+      "sourceStateDuration": 0.6,
+      "loop": false,
+      "onlyDisplayClipChanged": true
+    },
+    {
+      "npc": "NUI_NASOD_RAIL",
+      "state": "NASOD_RAIL_TURN",
+      "originalClip": "attack-b",
+      "displayClip": "source-dash-attack-once",
+      "sourceAnimation": "DashAttack",
+      "sourceMotionDuration": 0.6,
+      "sourceAnimSpeed": 1,
+      "sourceStateDuration": 0.6,
+      "loop": false,
+      "onlyDisplayClipChanged": true
+    },
+    {
+      "npc": "NUI_WALLY_8TH_MK2",
+      "state": "WALLY_8TH_MK2_START",
+      "originalClip": "idle",
+      "displayClip": "source-wait-once",
+      "sourceAnimation": "Wait",
+      "sourceMotionDuration": 2.933333333333333,
+      "sourceAnimSpeed": 1,
+      "sourceStateDuration": 2.933333333333333,
+      "loop": false,
+      "onlyDisplayClipChanged": true
+    },
+    {
+      "npc": "NUI_WALLY_8TH_MK2",
+      "state": "WALLY_8TH_MK2_ATTACK_C",
+      "originalClip": "walk",
+      "displayClip": "source-dash",
+      "sourceAnimation": "Dash",
+      "sourceMotionDuration": 1.0,
+      "sourceAnimSpeed": 1,
+      "sourceStateDuration": 1.0,
+      "loop": false,
+      "onlyDisplayClipChanged": true
+    },
+    {
+      "npc": "NUI_WALLY_8TH_MK2",
+      "state": "WALLY_8TH_MK2_ATTACK_C_END",
+      "originalClip": "attack-b",
+      "displayClip": "source-dash-attack",
+      "sourceAnimation": "DashAttack",
+      "sourceMotionDuration": 3.066666666666667,
+      "sourceAnimSpeed": 1,
+      "sourceStateDuration": 3.066666666666667,
+      "loop": false,
+      "onlyDisplayClipChanged": true
+    }
+  ],
+  "visual": {
+    "document": {
+      "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\mine2-visual-v21\\visual.json",
+      "sha256": "8542c600c3c3cc198a0c89fa646c506315c5e0cac3302ca18fd384a0a0b07e42"
+    },
+    "meshManifest": {
+      "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\mine2-visual-v21\\components\\manifest.json",
+      "sha256": "3eb415a7571c0f72cdc66e94ff757ab7e18f3558619798f353289d7790241b08"
+    },
+    "textures": [
+      {
+        "key": "components/particle-major-arrowringgreen/atlas-0.png",
+        "file": {
+          "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\mine2-visual-v21\\components\\particle-major-arrowringgreen\\atlas-0.png",
+          "sha256": "df994969e8a73d666517a186a486ca45b10322f4e80581d8a0f9e2f4be578643"
+        }
+      },
+      {
+        "key": "components/particle-major-wally8thmissileboost/atlas-0.png",
+        "file": {
+          "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\mine2-visual-v21\\components\\particle-major-wally8thmissileboost\\atlas-0.png",
+          "sha256": "698170c773b5fa93cbdac830f0542c02370331903b912756b556a47320cf53cf"
+        }
+      },
+      {
+        "key": "components/particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+        "file": {
+          "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\mine2-visual-v21\\components\\particle-minor-nasod-minerfat-attack-meshparticle01\\atlas-0.png",
+          "sha256": "c41e6c0c576d59481a566d1215abdd49fa8f5138e5c8aaf4128afbd7a69ee015"
+        }
+      },
+      {
+        "key": "components/particle-minor-wally8thdashboost/atlas-0.png",
+        "file": {
+          "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\mine2-visual-v21\\components\\particle-minor-wally8thdashboost\\atlas-0.png",
+          "sha256": "cec12fa7594acca332671f7ef4bfe87c3d1d44b9ac3261a33a00bff8d1482e55"
+        }
+      },
+      {
+        "key": "components/wally-laser/atlas-0.png",
+        "file": {
+          "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\mine2-visual-v21\\components\\wally-laser\\atlas-0.png",
+          "sha256": "b6227e97cd9974865d5828abaf6ea715286f31a0756ba80b2c40879db4697854"
+        }
+      },
+      {
+        "key": "components/wally-laser/atlas-1.png",
+        "file": {
+          "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\mine2-visual-v21\\components\\wally-laser\\atlas-1.png",
+          "sha256": "d0647b90299e1d7d4cd1f0abc1eb703d2616b1d9bff964768fef5d7a448ccafd"
+        }
+      },
+      {
+        "key": "components/wally-missile/atlas-0.png",
+        "file": {
+          "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\mine2-visual-v21\\components\\wally-missile\\atlas-0.png",
+          "sha256": "90189e76c793ef9cd98a11b10c036e871c68c177bf15aade5036b90d29d36b37"
+        }
+      },
+      {
+        "key": "textures/Arme_Critical-ab54b7572e.png",
+        "file": {
+          "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\mine2-visual-v21\\textures\\Arme_Critical-ab54b7572e.png",
+          "sha256": "2f84fdb0b55dd558af8170eaef15174be6a8fbd3e70a91518656be42d2d0b0ec"
+        }
+      },
+      {
+        "key": "textures/Arme_Damage_Center-78207cabb8.png",
+        "file": {
+          "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\mine2-visual-v21\\textures\\Arme_Damage_Center-78207cabb8.png",
+          "sha256": "9a048f98ac8d31d9e43a2e083f3e1bf3b843cf33800e900c8d0ff5873a2d0058"
+        }
+      },
+      {
+        "key": "textures/Arme_Damage_Ring-38fda3a9ec.png",
+        "file": {
+          "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\mine2-visual-v21\\textures\\Arme_Damage_Ring-38fda3a9ec.png",
+          "sha256": "0a99409c1b48172763b872f7ad1881efd8341dfb6a8772e88c7eb8ad792b4104"
+        }
+      },
+      {
+        "key": "textures/Arme_SpecialAttack1-2a9898bd60.png",
+        "file": {
+          "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\mine2-visual-v21\\textures\\Arme_SpecialAttack1-2a9898bd60.png",
+          "sha256": "5489d90da82049294695de2b49e9f3c9f75a098d38cd111a3e287d3bdb8f0a9c"
+        }
+      },
+      {
+        "key": "textures/Arme_smoke-d106bc56cc.png",
+        "file": {
+          "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\mine2-visual-v21\\textures\\Arme_smoke-d106bc56cc.png",
+          "sha256": "343cf5322c8448cf4a24e502fca390e1bf5017e9489b212db79115f348751706"
+        }
+      },
+      {
+        "key": "textures/ColorBallFire-84381a3ea5.png",
+        "file": {
+          "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\mine2-visual-v21\\textures\\ColorBallFire-84381a3ea5.png",
+          "sha256": "1b88dae1db08de8e22f338e2b2c2973bb8b7ce9b916d9ca1f32bdc0a8dc3da4e"
+        }
+      },
+      {
+        "key": "textures/Damage_Center-35030c8408.png",
+        "file": {
+          "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\mine2-visual-v21\\textures\\Damage_Center-35030c8408.png",
+          "sha256": "fb6066fb01816e78bbb9cf1ee76139f50415f1f9d11e5f1f2c619b1543541b6e"
+        }
+      },
+      {
+        "key": "textures/Damage_Line-8d328ee9dc.png",
+        "file": {
+          "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\mine2-visual-v21\\textures\\Damage_Line-8d328ee9dc.png",
+          "sha256": "58451bfb4fc4f22ac41d1aba1a08854cd161214414c90eae172a7022777ab542"
+        }
+      },
+      {
+        "key": "textures/Damage_Ling-1480c4694a.png",
+        "file": {
+          "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\mine2-visual-v21\\textures\\Damage_Ling-1480c4694a.png",
+          "sha256": "31d2fcc64e6bf4b261c9c9467c9c2e80617b8c80876b866d3ecec7eb051fddea"
+        }
+      },
+      {
+        "key": "textures/Explosion_Sphere-a7b20861c3.png",
+        "file": {
+          "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\mine2-visual-v21\\textures\\Explosion_Sphere-a7b20861c3.png",
+          "sha256": "d153cf217fa6d77a3370bc80547d86051f208b0c889ea66f2c1ffa5515b08cd6"
+        }
+      },
+      {
+        "key": "textures/Gate_Light1-ea1eecc4ae.png",
+        "file": {
+          "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\mine2-visual-v21\\textures\\Gate_Light1-ea1eecc4ae.png",
+          "sha256": "444cf4e250fcdc5db9472a5f54fc26ac464fd8bfece1d33ff26654ade8c0ebe6"
+        }
+      },
+      {
+        "key": "textures/Gate_Light2-0b887b252b.png",
+        "file": {
+          "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\mine2-visual-v21\\textures\\Gate_Light2-0b887b252b.png",
+          "sha256": "fa2da8088e3d551e066943258f3f21de00adead244eba1a3dc65cd262adc0f23"
+        }
+      },
+      {
+        "key": "textures/GroundShockWave-2c3c493997.png",
+        "file": {
+          "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\mine2-visual-v21\\textures\\GroundShockWave-2c3c493997.png",
+          "sha256": "ba598ccad4780e65a6663eb00f95aa2f58ad6040e330b86407818cb65acc10fd"
+        }
+      },
+      {
+        "key": "textures/Heal01-3b5728b455.png",
+        "file": {
+          "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\mine2-visual-v21\\textures\\Heal01-3b5728b455.png",
+          "sha256": "6c60cd88d73a7c2b4e3ae5ce335b53f47781b080cd790fac64e1eecb09b05ab4"
+        }
+      },
+      {
+        "key": "textures/Smoke_Machine03-a9e2290d20.png",
+        "file": {
+          "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\mine2-visual-v21\\textures\\Smoke_Machine03-a9e2290d20.png",
+          "sha256": "97a247249c0c0d8d5bdd411b78b01bf295be0ba57ed7eda910525a1bca71545b"
+        }
+      },
+      {
+        "key": "textures/Star-ad155d522e.png",
+        "file": {
+          "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\mine2-visual-v21\\textures\\Star-ad155d522e.png",
+          "sha256": "d1996b1b9d10d61219bccce524e2dd8c1cc7846fcd2862b289190e230ca1838e"
+        }
+      },
+      {
+        "key": "textures/smoke-cd0af4fdbd.png",
+        "file": {
+          "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\mine2-visual-v21\\textures\\smoke-cd0af4fdbd.png",
+          "sha256": "68dd2eb8a46116721ddc7d6206584fdf3aea87394d40a84a3f6f9456d289ecf5"
+        }
+      },
+      {
+        "key": "textures/star2-bd6213b438.png",
+        "file": {
+          "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\mine2-visual-v21\\textures\\star2-bd6213b438.png",
+          "sha256": "29c6a76e78a019e8dc4443e821b1b3107245a0863880f0a37329de5953cd91fc"
+        }
+      },
+      {
+        "key": "textures/stone-5043309909.png",
+        "file": {
+          "path": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\mine2-visual-v21\\textures\\stone-5043309909.png",
+          "sha256": "fb526d2ce58479ef9321c578a289089fabd01528fa3cd3fc7e5cef4d53e7ba16"
+        }
+      }
+    ]
+  },
+  "worldLayer": {
+    "document": {
+      "path": "ProjectInputs/tools\\runtime-drafts\\besma-mine2-worldlayer-v20-r1\\data\\document.json",
+      "sha256": "74128606be755391b619f03c9b5630ba70ae1e3cfd905ac93e1bf5972e46897e"
+    },
+    "texture": {
+      "path": "ProjectInputs/tools\\runtime-drafts\\besma-mine2-worldlayer-v20-r1\\data\\besma_secret_red.png",
+      "sha256": "578256da91489d952aa96deb75a24a0de8a983672aa9936e3c656ac97f167edd"
+    }
+  },
+  "files": [
+    {
+      "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\besma-mine2-art-v20\\fat-c-healer-assemblies-v20-r1\\nasod-healer\\animations.json",
+      "sha256": "8078e1356778acb56dcaaad72675cdbfe0c85a294f6f449a63f002c823102983",
+      "bytes": 396849,
+      "resource": "Pixel/dungeons/bethma-richie-mine/data/8078e1356778acb56dcaaad72675cdbfe0c85a294f6f449a63f002c823102983",
+      "assetType": "TextAsset",
+      "sharedPublished": false,
+      "consumers": [
+        "library-nasod-healer"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\besma-mine2-art-v20\\fat-c-healer-assemblies-v20-r1\\nasod-healer\\atlas.png",
+      "sha256": "677996a5d7a1981dc7daea9e48771ead19edc772b818dd2d6dfaee18d0abb533",
+      "bytes": 151937,
+      "resource": "Pixel/dungeons/bethma-richie-mine/data/677996a5d7a1981dc7daea9e48771ead19edc772b818dd2d6dfaee18d0abb533",
+      "assetType": "TextAsset",
+      "sharedPublished": false,
+      "consumers": [
+        "atlas-nasod-healer"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\besma-mine2-art-v20\\fat-c-healer-assemblies-v20-r1\\nasod-miner-fat-c\\animations.json",
+      "sha256": "bc65fc9b869fc5bbb372430f53727bc2ec1fc0968860ce0f8c503879e0d01034",
+      "bytes": 524432,
+      "resource": "Pixel/dungeons/bethma-richie-mine/data/bc65fc9b869fc5bbb372430f53727bc2ec1fc0968860ce0f8c503879e0d01034",
+      "assetType": "TextAsset",
+      "sharedPublished": false,
+      "consumers": [
+        "library-nasod-miner-fat-c"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\besma-mine2-art-v20\\fat-c-healer-assemblies-v20-r1\\nasod-miner-fat-c\\atlas.png",
+      "sha256": "4c3d6745b87e7c3138424a5d2e4d90707f1d267de0a9b120a2ebc1d8957c2deb",
+      "bytes": 2537973,
+      "resource": "Pixel/dungeons/bethma-richie-mine/data/4c3d6745b87e7c3138424a5d2e4d90707f1d267de0a9b120a2ebc1d8957c2deb",
+      "assetType": "TextAsset",
+      "sharedPublished": false,
+      "consumers": [
+        "atlas-nasod-miner-fat-c"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\besma-mine2-art-v20\\source-point-props-v20-r1\\box-besma2\\animations.json",
+      "sha256": "eb4cba97e02945fd6ef2f7bf12891c1fd88847f8a433869623ea48be6d01c413",
+      "bytes": 85919,
+      "resource": "Pixel/dungeons/bethma-richie-mine/data/eb4cba97e02945fd6ef2f7bf12891c1fd88847f8a433869623ea48be6d01c413",
+      "assetType": "TextAsset",
+      "sharedPublished": false,
+      "consumers": [
+        "library-box-besma2"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\besma-mine2-art-v20\\source-point-props-v20-r1\\box-besma2\\atlas.png",
+      "sha256": "4bd37a635e1778c853c9f155ed54848f272a82bae0952dd56630296ff651bd95",
+      "bytes": 21579,
+      "resource": "Pixel/dungeons/bethma-richie-mine/data/4bd37a635e1778c853c9f155ed54848f272a82bae0952dd56630296ff651bd95",
+      "assetType": "TextAsset",
+      "sharedPublished": false,
+      "consumers": [
+        "atlas-box-besma2"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\besma-mine2-art-v20\\source-point-props-v20-r1\\down-stone-trap-besma\\animations.json",
+      "sha256": "8306eea1c3500407ad7fbd41dce3177a3bb1e79c165d6ba98b1a7436771044a8",
+      "bytes": 46637,
+      "resource": "Pixel/dungeons/bethma-richie-mine/data/8306eea1c3500407ad7fbd41dce3177a3bb1e79c165d6ba98b1a7436771044a8",
+      "assetType": "TextAsset",
+      "sharedPublished": false,
+      "consumers": [
+        "library-down-stone-trap-besma"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\besma-mine2-art-v20\\source-point-props-v20-r1\\down-stone-trap-besma\\atlas.png",
+      "sha256": "1c754788cf011450fe8e10d2ef3baf1fdfd63e9a1afae3ee476bf1e87a7e2754",
+      "bytes": 17897,
+      "resource": "Pixel/dungeons/bethma-richie-mine/data/1c754788cf011450fe8e10d2ef3baf1fdfd63e9a1afae3ee476bf1e87a7e2754",
+      "assetType": "TextAsset",
+      "sharedPublished": false,
+      "consumers": [
+        "atlas-down-stone-trap-besma"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\besma-mine2-art-v20\\source-point-props-v20-r1\\nasod-rail-house\\animations.json",
+      "sha256": "cec03cdcbcb51a4504bd74047ddd17e318776462bfa65e5811b3cb79d1c7d3f1",
+      "bytes": 85633,
+      "resource": "Pixel/dungeons/bethma-richie-mine/data/cec03cdcbcb51a4504bd74047ddd17e318776462bfa65e5811b3cb79d1c7d3f1",
+      "assetType": "TextAsset",
+      "sharedPublished": false,
+      "consumers": [
+        "library-nasod-rail-house"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\besma-mine2-art-v20\\source-point-props-v20-r1\\nasod-rail-house\\atlas.png",
+      "sha256": "1bf0dd137f8ea303214cbe77ec45f918b835c5f7dbed2173d7b2afa2b6a3dbd1",
+      "bytes": 75219,
+      "resource": "Pixel/dungeons/bethma-richie-mine/data/1bf0dd137f8ea303214cbe77ec45f918b835c5f7dbed2173d7b2afa2b6a3dbd1",
+      "assetType": "TextAsset",
+      "sharedPublished": false,
+      "consumers": [
+        "atlas-nasod-rail-house"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\besma-mine2-art-v20\\source-point-props-v20-r1\\nasod-rail\\animations.json",
+      "sha256": "276c40d196c2d25c3cd7632aa3cbe1493b08a7e85e4101e1c2425e074aaeab26",
+      "bytes": 55399,
+      "resource": "Pixel/dungeons/bethma-richie-mine/data/276c40d196c2d25c3cd7632aa3cbe1493b08a7e85e4101e1c2425e074aaeab26",
+      "assetType": "TextAsset",
+      "sharedPublished": false,
+      "consumers": [
+        "library-nasod-rail"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\besma-mine2-art-v20\\source-point-props-v20-r1\\nasod-rail\\atlas.png",
+      "sha256": "bf80daafbeeaf7e076e3a3e3532c59a5ab4858f0b6623b37e12de7a2f9b98e0e",
+      "bytes": 28838,
+      "resource": "Pixel/dungeons/bethma-richie-mine/data/bf80daafbeeaf7e076e3a3e3532c59a5ab4858f0b6623b37e12de7a2f9b98e0e",
+      "assetType": "TextAsset",
+      "sharedPublished": false,
+      "consumers": [
+        "atlas-nasod-rail"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\besma-mine2-art-v20\\source-point-props-v20-r1\\smallgate-besma-mine\\animations.json",
+      "sha256": "f7c8f462a96d5a4504f0dfda7eda8be88976735cf3b2e18223a9510706ccbd93",
+      "bytes": 71482,
+      "resource": "Pixel/dungeons/bethma-richie-mine/data/f7c8f462a96d5a4504f0dfda7eda8be88976735cf3b2e18223a9510706ccbd93",
+      "assetType": "TextAsset",
+      "sharedPublished": false,
+      "consumers": [
+        "library-smallgate-besma-mine"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\besma-mine2-art-v20\\source-point-props-v20-r1\\smallgate-besma-mine\\atlas.png",
+      "sha256": "5f2e69fd0532dc5a8ade22709024075cb1ae859d78a34732e315b94bac7af401",
+      "bytes": 18111,
+      "resource": "Pixel/dungeons/bethma-richie-mine/data/5f2e69fd0532dc5a8ade22709024075cb1ae859d78a34732e315b94bac7af401",
+      "assetType": "TextAsset",
+      "sharedPublished": false,
+      "consumers": [
+        "atlas-smallgate-besma-mine"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\besma-mine2-art-v20\\source-point-props-v20-r1\\smallgate-boss-besma-mine\\animations.json",
+      "sha256": "25efe5f02f06732887130a99e3c12351167abf4f947dbce81dde3ebd0eec5d6d",
+      "bytes": 79768,
+      "resource": "Pixel/dungeons/bethma-richie-mine/data/25efe5f02f06732887130a99e3c12351167abf4f947dbce81dde3ebd0eec5d6d",
+      "assetType": "TextAsset",
+      "sharedPublished": false,
+      "consumers": [
+        "library-smallgate-boss-besma-mine"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\besma-mine2-art-v20\\source-point-props-v20-r1\\smallgate-boss-besma-mine\\atlas.png",
+      "sha256": "ab08f2f84c8e37e96f0e816904eee84101cb8e03d5eaa532a7596bb758a52159",
+      "bytes": 18227,
+      "resource": "Pixel/dungeons/bethma-richie-mine/data/ab08f2f84c8e37e96f0e816904eee84101cb8e03d5eaa532a7596bb758a52159",
+      "assetType": "TextAsset",
+      "sharedPublished": false,
+      "consumers": [
+        "atlas-smallgate-boss-besma-mine"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\besma-mine2-art-v20\\source-point-props-v20-r1\\smallgate-boss-post-besma-mine\\animations.json",
+      "sha256": "2f0b82b6be60bd1f2dc9ab30fa2eb265637756f133b4447440f2e7f0b421b1d1",
+      "bytes": 80467,
+      "resource": "Pixel/dungeons/bethma-richie-mine/data/2f0b82b6be60bd1f2dc9ab30fa2eb265637756f133b4447440f2e7f0b421b1d1",
+      "assetType": "TextAsset",
+      "sharedPublished": false,
+      "consumers": [
+        "library-smallgate-boss-post-besma-mine"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\besma-mine2-art-v20\\source-point-props-v20-r1\\smallgate-boss-post-besma-mine\\atlas.png",
+      "sha256": "5cb2ef5e5cf5e692ac211f04701a3456bdf3e69c6976d08b8613a9d5f72596c4",
+      "bytes": 36171,
+      "resource": "Pixel/dungeons/bethma-richie-mine/data/5cb2ef5e5cf5e692ac211f04701a3456bdf3e69c6976d08b8613a9d5f72596c4",
+      "assetType": "TextAsset",
+      "sharedPublished": false,
+      "consumers": [
+        "atlas-smallgate-boss-post-besma-mine"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\besma-mine2-art-v20\\source-point-props-v20-r1\\smallgate-post-besma-mine\\animations.json",
+      "sha256": "015abb7f19b2999710327e6403c6f9f60d95fd091b51053f6bcb9f977cbad2b3",
+      "bytes": 72074,
+      "resource": "Pixel/dungeons/bethma-richie-mine/data/015abb7f19b2999710327e6403c6f9f60d95fd091b51053f6bcb9f977cbad2b3",
+      "assetType": "TextAsset",
+      "sharedPublished": false,
+      "consumers": [
+        "library-smallgate-post-besma-mine"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\besma-mine2-art-v20\\source-point-props-v20-r1\\smallgate-post-besma-mine\\atlas.png",
+      "sha256": "c54d97fd5ee81e0dbe23b244f166697c63918e6c1e1ace26511e0ab87da04406",
+      "bytes": 37362,
+      "resource": "Pixel/dungeons/bethma-richie-mine/data/c54d97fd5ee81e0dbe23b244f166697c63918e6c1e1ace26511e0ab87da04406",
+      "assetType": "TextAsset",
+      "sharedPublished": false,
+      "consumers": [
+        "atlas-smallgate-post-besma-mine"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\besma-mine2-art-v20\\two-miners-assemblies-v20-r1\\nasod-miner-fat-b\\animations.json",
+      "sha256": "7510d9aa575073979386c6cf4a4dc6ef840a8b7e4ab0ceb9762693d3bd3b47ab",
+      "bytes": 423103,
+      "resource": "Pixel/dungeons/bethma-richie-mine/data/7510d9aa575073979386c6cf4a4dc6ef840a8b7e4ab0ceb9762693d3bd3b47ab",
+      "assetType": "TextAsset",
+      "sharedPublished": false,
+      "consumers": [
+        "library-nasod-miner-fat-b"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\besma-mine2-art-v20\\two-miners-assemblies-v20-r1\\nasod-miner-fat-b\\atlas.png",
+      "sha256": "318324a9ef0f803d72ee30e4fd9acbc3278f3fa5bd3cf99e7f4a81addc825bc9",
+      "bytes": 1339457,
+      "resource": "Pixel/dungeons/bethma-richie-mine/data/318324a9ef0f803d72ee30e4fd9acbc3278f3fa5bd3cf99e7f4a81addc825bc9",
+      "assetType": "TextAsset",
+      "sharedPublished": false,
+      "consumers": [
+        "atlas-nasod-miner-fat-b"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\besma-mine2-art-v20\\two-miners-assemblies-v20-r1\\nasod-miner-thin\\animations.json",
+      "sha256": "22828b60154fd837330d79ccb0058ec147daf6ee976254fbc9165477b76f45c1",
+      "bytes": 414824,
+      "resource": "Pixel/dungeons/bethma-richie-mine/data/22828b60154fd837330d79ccb0058ec147daf6ee976254fbc9165477b76f45c1",
+      "assetType": "TextAsset",
+      "sharedPublished": false,
+      "consumers": [
+        "library-nasod-miner-thin"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\besma-mine2-art-v20\\two-miners-assemblies-v20-r1\\nasod-miner-thin\\atlas.png",
+      "sha256": "4f3b7633eb801eafa07da8993aa0fdb6c45008f9ac9ae1f652cec1113d636cac",
+      "bytes": 586709,
+      "resource": "Pixel/dungeons/bethma-richie-mine/data/4f3b7633eb801eafa07da8993aa0fdb6c45008f9ac9ae1f652cec1113d636cac",
+      "assetType": "TextAsset",
+      "sharedPublished": false,
+      "consumers": [
+        "atlas-nasod-miner-thin"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\besma-mine2-art-v20\\wally-mk2-actions-v20-r2\\library\\wally-8th-mk2\\animations.json",
+      "sha256": "2f00c36d57db6fdad7e8f3f2b3b2801f5858a52a4886c5b828ac41bbe90fff84",
+      "bytes": 815036,
+      "resource": "Pixel/dungeons/bethma-richie-mine/data/2f00c36d57db6fdad7e8f3f2b3b2801f5858a52a4886c5b828ac41bbe90fff84",
+      "assetType": "TextAsset",
+      "sharedPublished": false,
+      "consumers": [
+        "library-wally-8th-mk2"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\besma-mine2-art-v20\\wally-mk2-actions-v20-r2\\library\\wally-8th-mk2\\atlas.png",
+      "sha256": "cb1513af76719a8c3daab4066a8c6fd366fd06c60c1672722a83407a113574a9",
+      "bytes": 5576731,
+      "resource": "Pixel/dungeons/bethma-richie-mine/data/cb1513af76719a8c3daab4066a8c6fd366fd06c60c1672722a83407a113574a9",
+      "assetType": "TextAsset",
+      "sharedPublished": false,
+      "consumers": [
+        "atlas-wally-8th-mk2"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\mine2-visual-v21\\components\\manifest.json",
+      "sha256": "3eb415a7571c0f72cdc66e94ff757ab7e18f3558619798f353289d7790241b08",
+      "bytes": 185271,
+      "resource": "Pixel/dungeons/bethma-richie-mine/data/3eb415a7571c0f72cdc66e94ff757ab7e18f3558619798f353289d7790241b08",
+      "assetType": "TextAsset",
+      "sharedPublished": false,
+      "consumers": [
+        "visual-meshManifest"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\mine2-visual-v21\\components\\particle-major-arrowringgreen\\atlas-0.png",
+      "sha256": "df994969e8a73d666517a186a486ca45b10322f4e80581d8a0f9e2f4be578643",
+      "bytes": 102933,
+      "resource": "Pixel/dungeons/bethma-richie-mine/data/df994969e8a73d666517a186a486ca45b10322f4e80581d8a0f9e2f4be578643",
+      "assetType": "TextAsset",
+      "sharedPublished": false,
+      "consumers": [
+        "visual-texture-components/particle-major-arrowringgreen/atlas-0.png"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\mine2-visual-v21\\components\\particle-major-wally8thmissileboost\\atlas-0.png",
+      "sha256": "698170c773b5fa93cbdac830f0542c02370331903b912756b556a47320cf53cf",
+      "bytes": 31845,
+      "resource": "Pixel/dungeons/bethma-richie-mine/data/698170c773b5fa93cbdac830f0542c02370331903b912756b556a47320cf53cf",
+      "assetType": "TextAsset",
+      "sharedPublished": false,
+      "consumers": [
+        "visual-texture-components/particle-major-wally8thmissileboost/atlas-0.png"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\mine2-visual-v21\\components\\particle-minor-nasod-minerfat-attack-meshparticle01\\atlas-0.png",
+      "sha256": "c41e6c0c576d59481a566d1215abdd49fa8f5138e5c8aaf4128afbd7a69ee015",
+      "bytes": 2791,
+      "resource": "Pixel/dungeons/bethma-richie-mine/data/c41e6c0c576d59481a566d1215abdd49fa8f5138e5c8aaf4128afbd7a69ee015",
+      "assetType": "TextAsset",
+      "sharedPublished": false,
+      "consumers": [
+        "visual-texture-components/particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\mine2-visual-v21\\components\\particle-minor-wally8thdashboost\\atlas-0.png",
+      "sha256": "cec12fa7594acca332671f7ef4bfe87c3d1d44b9ac3261a33a00bff8d1482e55",
+      "bytes": 33529,
+      "resource": "Pixel/dungeons/bethma-richie-mine/data/cec12fa7594acca332671f7ef4bfe87c3d1d44b9ac3261a33a00bff8d1482e55",
+      "assetType": "TextAsset",
+      "sharedPublished": false,
+      "consumers": [
+        "visual-texture-components/particle-minor-wally8thdashboost/atlas-0.png"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\mine2-visual-v21\\components\\wally-laser\\atlas-0.png",
+      "sha256": "b6227e97cd9974865d5828abaf6ea715286f31a0756ba80b2c40879db4697854",
+      "bytes": 205424,
+      "resource": "Pixel/dungeons/bethma-richie-mine/data/b6227e97cd9974865d5828abaf6ea715286f31a0756ba80b2c40879db4697854",
+      "assetType": "TextAsset",
+      "sharedPublished": false,
+      "consumers": [
+        "visual-texture-components/wally-laser/atlas-0.png"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\mine2-visual-v21\\components\\wally-laser\\atlas-1.png",
+      "sha256": "d0647b90299e1d7d4cd1f0abc1eb703d2616b1d9bff964768fef5d7a448ccafd",
+      "bytes": 59088,
+      "resource": "Pixel/dungeons/bethma-richie-mine/data/d0647b90299e1d7d4cd1f0abc1eb703d2616b1d9bff964768fef5d7a448ccafd",
+      "assetType": "TextAsset",
+      "sharedPublished": false,
+      "consumers": [
+        "visual-texture-components/wally-laser/atlas-1.png"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\mine2-visual-v21\\components\\wally-missile\\atlas-0.png",
+      "sha256": "90189e76c793ef9cd98a11b10c036e871c68c177bf15aade5036b90d29d36b37",
+      "bytes": 45596,
+      "resource": "Pixel/dungeons/bethma-richie-mine/data/90189e76c793ef9cd98a11b10c036e871c68c177bf15aade5036b90d29d36b37",
+      "assetType": "TextAsset",
+      "sharedPublished": false,
+      "consumers": [
+        "visual-texture-components/wally-missile/atlas-0.png"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\mine2-visual-v21\\textures\\Arme_Critical-ab54b7572e.png",
+      "sha256": "2f84fdb0b55dd558af8170eaef15174be6a8fbd3e70a91518656be42d2d0b0ec",
+      "bytes": 10548,
+      "resource": "Pixel/dungeons/bethma-richie-mine/data/2f84fdb0b55dd558af8170eaef15174be6a8fbd3e70a91518656be42d2d0b0ec",
+      "assetType": "TextAsset",
+      "sharedPublished": false,
+      "consumers": [
+        "visual-texture-textures/Arme_Critical-ab54b7572e.png"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\mine2-visual-v21\\textures\\Arme_Damage_Center-78207cabb8.png",
+      "sha256": "9a048f98ac8d31d9e43a2e083f3e1bf3b843cf33800e900c8d0ff5873a2d0058",
+      "bytes": 7816,
+      "resource": "Pixel/dungeons/bethma-richie-mine/data/9a048f98ac8d31d9e43a2e083f3e1bf3b843cf33800e900c8d0ff5873a2d0058",
+      "assetType": "TextAsset",
+      "sharedPublished": false,
+      "consumers": [
+        "visual-texture-textures/Arme_Damage_Center-78207cabb8.png"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\mine2-visual-v21\\textures\\Arme_Damage_Ring-38fda3a9ec.png",
+      "sha256": "0a99409c1b48172763b872f7ad1881efd8341dfb6a8772e88c7eb8ad792b4104",
+      "bytes": 63631,
+      "resource": "Pixel/dungeons/bethma-richie-mine/data/0a99409c1b48172763b872f7ad1881efd8341dfb6a8772e88c7eb8ad792b4104",
+      "assetType": "TextAsset",
+      "sharedPublished": false,
+      "consumers": [
+        "visual-texture-textures/Arme_Damage_Ring-38fda3a9ec.png"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\mine2-visual-v21\\textures\\Arme_smoke-d106bc56cc.png",
+      "sha256": "343cf5322c8448cf4a24e502fca390e1bf5017e9489b212db79115f348751706",
+      "bytes": 2703,
+      "resource": "Pixel/dungeons/bethma-richie-mine/data/343cf5322c8448cf4a24e502fca390e1bf5017e9489b212db79115f348751706",
+      "assetType": "TextAsset",
+      "sharedPublished": false,
+      "consumers": [
+        "visual-texture-textures/Arme_smoke-d106bc56cc.png"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\mine2-visual-v21\\textures\\Arme_SpecialAttack1-2a9898bd60.png",
+      "sha256": "5489d90da82049294695de2b49e9f3c9f75a098d38cd111a3e287d3bdb8f0a9c",
+      "bytes": 56773,
+      "resource": "Pixel/dungeons/bethma-richie-mine/data/5489d90da82049294695de2b49e9f3c9f75a098d38cd111a3e287d3bdb8f0a9c",
+      "assetType": "TextAsset",
+      "sharedPublished": false,
+      "consumers": [
+        "visual-texture-textures/Arme_SpecialAttack1-2a9898bd60.png"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\mine2-visual-v21\\textures\\ColorBallFire-84381a3ea5.png",
+      "sha256": "1b88dae1db08de8e22f338e2b2c2973bb8b7ce9b916d9ca1f32bdc0a8dc3da4e",
+      "bytes": 3492,
+      "resource": "Pixel/dungeons/bethma-richie-mine/data/1b88dae1db08de8e22f338e2b2c2973bb8b7ce9b916d9ca1f32bdc0a8dc3da4e",
+      "assetType": "TextAsset",
+      "sharedPublished": false,
+      "consumers": [
+        "visual-texture-textures/ColorBallFire-84381a3ea5.png"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\mine2-visual-v21\\textures\\Damage_Center-35030c8408.png",
+      "sha256": "fb6066fb01816e78bbb9cf1ee76139f50415f1f9d11e5f1f2c619b1543541b6e",
+      "bytes": 6699,
+      "resource": "Pixel/dungeons/bethma-richie-mine/data/fb6066fb01816e78bbb9cf1ee76139f50415f1f9d11e5f1f2c619b1543541b6e",
+      "assetType": "TextAsset",
+      "sharedPublished": false,
+      "consumers": [
+        "visual-texture-textures/Damage_Center-35030c8408.png"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\mine2-visual-v21\\textures\\Damage_Line-8d328ee9dc.png",
+      "sha256": "58451bfb4fc4f22ac41d1aba1a08854cd161214414c90eae172a7022777ab542",
+      "bytes": 2420,
+      "resource": "Pixel/dungeons/bethma-richie-mine/data/58451bfb4fc4f22ac41d1aba1a08854cd161214414c90eae172a7022777ab542",
+      "assetType": "TextAsset",
+      "sharedPublished": false,
+      "consumers": [
+        "visual-texture-textures/Damage_Line-8d328ee9dc.png"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\mine2-visual-v21\\textures\\Damage_Ling-1480c4694a.png",
+      "sha256": "31d2fcc64e6bf4b261c9c9467c9c2e80617b8c80876b866d3ecec7eb051fddea",
+      "bytes": 6130,
+      "resource": "Pixel/dungeons/bethma-richie-mine/data/31d2fcc64e6bf4b261c9c9467c9c2e80617b8c80876b866d3ecec7eb051fddea",
+      "assetType": "TextAsset",
+      "sharedPublished": false,
+      "consumers": [
+        "visual-texture-textures/Damage_Ling-1480c4694a.png"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\mine2-visual-v21\\textures\\Explosion_Sphere-a7b20861c3.png",
+      "sha256": "d153cf217fa6d77a3370bc80547d86051f208b0c889ea66f2c1ffa5515b08cd6",
+      "bytes": 35282,
+      "resource": "Pixel/dungeons/bethma-richie-mine/data/d153cf217fa6d77a3370bc80547d86051f208b0c889ea66f2c1ffa5515b08cd6",
+      "assetType": "TextAsset",
+      "sharedPublished": false,
+      "consumers": [
+        "visual-texture-textures/Explosion_Sphere-a7b20861c3.png"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\mine2-visual-v21\\textures\\Gate_Light1-ea1eecc4ae.png",
+      "sha256": "444cf4e250fcdc5db9472a5f54fc26ac464fd8bfece1d33ff26654ade8c0ebe6",
+      "bytes": 12929,
+      "resource": "Pixel/dungeons/bethma-richie-mine/data/444cf4e250fcdc5db9472a5f54fc26ac464fd8bfece1d33ff26654ade8c0ebe6",
+      "assetType": "TextAsset",
+      "sharedPublished": false,
+      "consumers": [
+        "visual-texture-textures/Gate_Light1-ea1eecc4ae.png"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\mine2-visual-v21\\textures\\Gate_Light2-0b887b252b.png",
+      "sha256": "fa2da8088e3d551e066943258f3f21de00adead244eba1a3dc65cd262adc0f23",
+      "bytes": 14500,
+      "resource": "Pixel/dungeons/bethma-richie-mine/data/fa2da8088e3d551e066943258f3f21de00adead244eba1a3dc65cd262adc0f23",
+      "assetType": "TextAsset",
+      "sharedPublished": false,
+      "consumers": [
+        "visual-texture-textures/Gate_Light2-0b887b252b.png"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\mine2-visual-v21\\textures\\GroundShockWave-2c3c493997.png",
+      "sha256": "ba598ccad4780e65a6663eb00f95aa2f58ad6040e330b86407818cb65acc10fd",
+      "bytes": 76328,
+      "resource": "Pixel/dungeons/bethma-richie-mine/data/ba598ccad4780e65a6663eb00f95aa2f58ad6040e330b86407818cb65acc10fd",
+      "assetType": "TextAsset",
+      "sharedPublished": false,
+      "consumers": [
+        "visual-texture-textures/GroundShockWave-2c3c493997.png"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\mine2-visual-v21\\textures\\Heal01-3b5728b455.png",
+      "sha256": "6c60cd88d73a7c2b4e3ae5ce335b53f47781b080cd790fac64e1eecb09b05ab4",
+      "bytes": 4314,
+      "resource": "Pixel/dungeons/bethma-richie-mine/data/6c60cd88d73a7c2b4e3ae5ce335b53f47781b080cd790fac64e1eecb09b05ab4",
+      "assetType": "TextAsset",
+      "sharedPublished": false,
+      "consumers": [
+        "visual-texture-textures/Heal01-3b5728b455.png"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\mine2-visual-v21\\textures\\smoke-cd0af4fdbd.png",
+      "sha256": "68dd2eb8a46116721ddc7d6206584fdf3aea87394d40a84a3f6f9456d289ecf5",
+      "bytes": 3003,
+      "resource": "Pixel/dungeons/bethma-richie-mine/data/68dd2eb8a46116721ddc7d6206584fdf3aea87394d40a84a3f6f9456d289ecf5",
+      "assetType": "TextAsset",
+      "sharedPublished": false,
+      "consumers": [
+        "visual-texture-textures/smoke-cd0af4fdbd.png"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\mine2-visual-v21\\textures\\Smoke_Machine03-a9e2290d20.png",
+      "sha256": "97a247249c0c0d8d5bdd411b78b01bf295be0ba57ed7eda910525a1bca71545b",
+      "bytes": 2934,
+      "resource": "Pixel/dungeons/bethma-richie-mine/data/97a247249c0c0d8d5bdd411b78b01bf295be0ba57ed7eda910525a1bca71545b",
+      "assetType": "TextAsset",
+      "sharedPublished": false,
+      "consumers": [
+        "visual-texture-textures/Smoke_Machine03-a9e2290d20.png"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\mine2-visual-v21\\textures\\Star-ad155d522e.png",
+      "sha256": "d1996b1b9d10d61219bccce524e2dd8c1cc7846fcd2862b289190e230ca1838e",
+      "bytes": 3325,
+      "resource": "Pixel/dungeons/bethma-richie-mine/data/d1996b1b9d10d61219bccce524e2dd8c1cc7846fcd2862b289190e230ca1838e",
+      "assetType": "TextAsset",
+      "sharedPublished": false,
+      "consumers": [
+        "visual-texture-textures/Star-ad155d522e.png"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\mine2-visual-v21\\textures\\star2-bd6213b438.png",
+      "sha256": "29c6a76e78a019e8dc4443e821b1b3107245a0863880f0a37329de5953cd91fc",
+      "bytes": 2711,
+      "resource": "Pixel/dungeons/bethma-richie-mine/data/29c6a76e78a019e8dc4443e821b1b3107245a0863880f0a37329de5953cd91fc",
+      "assetType": "TextAsset",
+      "sharedPublished": false,
+      "consumers": [
+        "visual-texture-textures/star2-bd6213b438.png"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\mine2-visual-v21\\textures\\stone-5043309909.png",
+      "sha256": "fb526d2ce58479ef9321c578a289089fabd01528fa3cd3fc7e5cef4d53e7ba16",
+      "bytes": 1479,
+      "resource": "Pixel/dungeons/bethma-richie-mine/data/fb526d2ce58479ef9321c578a289089fabd01528fa3cd3fc7e5cef4d53e7ba16",
+      "assetType": "TextAsset",
+      "sharedPublished": false,
+      "consumers": [
+        "visual-texture-textures/stone-5043309909.png"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\mine2-visual-v21\\visual.json",
+      "sha256": "8542c600c3c3cc198a0c89fa646c506315c5e0cac3302ca18fd384a0a0b07e42",
+      "bytes": 277125,
+      "resource": "Pixel/dungeons/bethma-richie-mine/data/8542c600c3c3cc198a0c89fa646c506315c5e0cac3302ca18fd384a0a0b07e42",
+      "assetType": "TextAsset",
+      "sharedPublished": false,
+      "consumers": [
+        "visual-document"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_airship.png",
+      "sha256": "148fb1af3de946b8e2c71a89c920232056410a2438e42dd5b2709e47f76f3891",
+      "bytes": 349307,
+      "resource": "Pixel/dungeons/bethma-richie-mine/data/148fb1af3de946b8e2c71a89c920232056410a2438e42dd5b2709e47f76f3891",
+      "assetType": "TextAsset",
+      "sharedPublished": false,
+      "consumers": [
+        "world-texture-2"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_airship_front.png",
+      "sha256": "fc1ca575f935957089d795a0cedba9f3445ea9d427f839d5ab75e9a4783ded19",
+      "bytes": 27969,
+      "resource": "Pixel/dungeons/bethma-richie-mine/data/fc1ca575f935957089d795a0cedba9f3445ea9d427f839d5ab75e9a4783ded19",
+      "assetType": "TextAsset",
+      "sharedPublished": false,
+      "consumers": [
+        "world-texture-2"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_airship_mini.png",
+      "sha256": "c868dfa21b81f3f2b00b42b32fb3416eac1c1b6ba2878d21a05790cd61d4203f",
+      "bytes": 1428,
+      "resource": "Pixel/dungeons/bethma-richie-mine/data/c868dfa21b81f3f2b00b42b32fb3416eac1c1b6ba2878d21a05790cd61d4203f",
+      "assetType": "TextAsset",
+      "sharedPublished": false,
+      "consumers": [
+        "world-texture-2"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_basket.png",
+      "sha256": "3c2d9100290e4f4d87f5cdffb8a4e62a04479e63f694a89c3b2c51f9ba852cf6",
+      "bytes": 24216,
+      "resource": "Pixel/dungeons/bethma-richie-mine/data/3c2d9100290e4f4d87f5cdffb8a4e62a04479e63f694a89c3b2c51f9ba852cf6",
+      "assetType": "TextAsset",
+      "sharedPublished": false,
+      "consumers": [
+        "world-texture-0",
+        "world-texture-1",
+        "world-texture-2"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_basket_shadow.png",
+      "sha256": "7f6b5402a6f74dd2efc8adad02947c4ee546b262848ce40b261d13c567745a9b",
+      "bytes": 8633,
+      "resource": "Pixel/dungeons/bethma-richie-mine/data/7f6b5402a6f74dd2efc8adad02947c4ee546b262848ce40b261d13c567745a9b",
+      "assetType": "TextAsset",
+      "sharedPublished": false,
+      "consumers": [
+        "world-texture-2"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_BC.png",
+      "sha256": "ef05b917b8aa2278e5cf2d408cc779499a7a66afaaeeac4511632ded3cef370f",
+      "bytes": 15528,
+      "resource": "Pixel/dungeons/bethma-richie-mine/data/ef05b917b8aa2278e5cf2d408cc779499a7a66afaaeeac4511632ded3cef370f",
+      "assetType": "TextAsset",
+      "sharedPublished": false,
+      "consumers": [
+        "world-texture-0",
+        "world-texture-1",
+        "world-texture-2"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_bottom2.png",
+      "sha256": "204c03e2f302c85c37c7e805bf32af0dd4a72ef462914a60d9feba8a8adb6434",
+      "bytes": 22325,
+      "resource": "Pixel/dungeons/bethma-richie-mine/data/204c03e2f302c85c37c7e805bf32af0dd4a72ef462914a60d9feba8a8adb6434",
+      "assetType": "TextAsset",
+      "sharedPublished": false,
+      "consumers": [
+        "world-texture-0",
+        "world-texture-1",
+        "world-texture-2"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_bottom3.png",
+      "sha256": "c329d643377df0637e6de94bf2bbd7d3e5fb39ab7e9708b68b1ff948403e72dd",
+      "bytes": 24524,
+      "resource": "Pixel/dungeons/bethma-richie-mine/data/c329d643377df0637e6de94bf2bbd7d3e5fb39ab7e9708b68b1ff948403e72dd",
+      "assetType": "TextAsset",
+      "sharedPublished": false,
+      "consumers": [
+        "world-texture-0",
+        "world-texture-1"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_bottom4.png",
+      "sha256": "d6e978d555a04d14ded15521b0f9f73792d485438a07edfd0aba9e89165398bd",
+      "bytes": 7270,
+      "resource": "Pixel/dungeons/bethma-richie-mine/data/d6e978d555a04d14ded15521b0f9f73792d485438a07edfd0aba9e89165398bd",
+      "assetType": "TextAsset",
+      "sharedPublished": false,
+      "consumers": [
+        "world-texture-0",
+        "world-texture-1",
+        "world-texture-2"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_column2.png",
+      "sha256": "5f130140f76133941c53cea7fba2322e6b7a24f6e82d689ddef1e10889c22626",
+      "bytes": 23775,
+      "resource": "Pixel/dungeons/bethma-richie-mine/data/5f130140f76133941c53cea7fba2322e6b7a24f6e82d689ddef1e10889c22626",
+      "assetType": "TextAsset",
+      "sharedPublished": false,
+      "consumers": [
+        "world-texture-0",
+        "world-texture-1",
+        "world-texture-2"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_column3.png",
+      "sha256": "6b7d0831a9da89f9ecca4b359b22e98d877cb613e67e4391cd8e1a183e261ec8",
+      "bytes": 30216,
+      "resource": "Pixel/dungeons/bethma-richie-mine/data/6b7d0831a9da89f9ecca4b359b22e98d877cb613e67e4391cd8e1a183e261ec8",
+      "assetType": "TextAsset",
+      "sharedPublished": false,
+      "consumers": [
+        "world-texture-0",
+        "world-texture-1"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_column4.png",
+      "sha256": "b3da6f428729a9096d0d06da0a859de708492fd1e501bde3e096240e810ea9ff",
+      "bytes": 8598,
+      "resource": "Pixel/dungeons/bethma-richie-mine/data/b3da6f428729a9096d0d06da0a859de708492fd1e501bde3e096240e810ea9ff",
+      "assetType": "TextAsset",
+      "sharedPublished": false,
+      "consumers": [
+        "world-texture-0",
+        "world-texture-1"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_columnlight1.png",
+      "sha256": "cc03cf01132ecd4db6a33a173f1f44d7d8c9bbdc7e79494539d4eef81d4435b2",
+      "bytes": 114119,
+      "resource": "Pixel/dungeons/bethma-richie-mine/data/cc03cf01132ecd4db6a33a173f1f44d7d8c9bbdc7e79494539d4eef81d4435b2",
+      "assetType": "TextAsset",
+      "sharedPublished": false,
+      "consumers": [
+        "world-texture-0",
+        "world-texture-1",
+        "world-texture-2"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_crystal.png",
+      "sha256": "9df92bde8d5ecef64a117e196d811ca34b1e82903cd636fa269230d6952cff3d",
+      "bytes": 4411,
+      "resource": "Pixel/dungeons/bethma-richie-mine/data/9df92bde8d5ecef64a117e196d811ca34b1e82903cd636fa269230d6952cff3d",
+      "assetType": "TextAsset",
+      "sharedPublished": false,
+      "consumers": [
+        "world-texture-0",
+        "world-texture-1"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\besma_besma_mine_flare.png",
+      "sha256": "9400956c9be24e75f297cb6d9d6547e80de43752edc818ea560dc255ccaae293",
+      "bytes": 3631,
+      "resource": "Pixel/dungeons/bethma-richie-mine/data/9400956c9be24e75f297cb6d9d6547e80de43752edc818ea560dc255ccaae293",
+      "assetType": "TextAsset",
+      "sharedPublished": false,
+      "consumers": [
+        "world-texture-0",
+        "world-texture-1",
+        "world-texture-2"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_footing.png",
+      "sha256": "9585f1e0c94cc362ba589904c77e05da61938a394e53b6a63be62c7934b4b69b",
+      "bytes": 31600,
+      "resource": "Pixel/dungeons/bethma-richie-mine/data/9585f1e0c94cc362ba589904c77e05da61938a394e53b6a63be62c7934b4b69b",
+      "assetType": "TextAsset",
+      "sharedPublished": false,
+      "consumers": [
+        "world-texture-0",
+        "world-texture-1",
+        "world-texture-2"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_gate.png",
+      "sha256": "dc0fa152e88427083debe5967e0c835041d412186dd6887af35cfbbb0a87deea",
+      "bytes": 126198,
+      "resource": "Pixel/dungeons/bethma-richie-mine/data/dc0fa152e88427083debe5967e0c835041d412186dd6887af35cfbbb0a87deea",
+      "assetType": "TextAsset",
+      "sharedPublished": false,
+      "consumers": [
+        "world-texture-0",
+        "world-texture-1",
+        "world-texture-2"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_lamp.png",
+      "sha256": "a6e2e33585466d5b8126471d640c48d4e2d67ae2541f4a8723a054e4108f2340",
+      "bytes": 3069,
+      "resource": "Pixel/dungeons/bethma-richie-mine/data/a6e2e33585466d5b8126471d640c48d4e2d67ae2541f4a8723a054e4108f2340",
+      "assetType": "TextAsset",
+      "sharedPublished": false,
+      "consumers": [
+        "world-texture-0",
+        "world-texture-1",
+        "world-texture-2"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_lamp2.png",
+      "sha256": "091e33cd5754ad6b88151b8636b01c0850a1952d55b147021bb75b4c36e11d67",
+      "bytes": 3463,
+      "resource": "Pixel/dungeons/bethma-richie-mine/data/091e33cd5754ad6b88151b8636b01c0850a1952d55b147021bb75b4c36e11d67",
+      "assetType": "TextAsset",
+      "sharedPublished": false,
+      "consumers": [
+        "world-texture-0",
+        "world-texture-1",
+        "world-texture-2"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_LINE.png",
+      "sha256": "93b919785eed24f92da2a912e35f435a99509d03859ad85f079e9c66c22e86bd",
+      "bytes": 2028,
+      "resource": "Pixel/dungeons/bethma-richie-mine/data/93b919785eed24f92da2a912e35f435a99509d03859ad85f079e9c66c22e86bd",
+      "assetType": "TextAsset",
+      "sharedPublished": false,
+      "consumers": [
+        "world-texture-0",
+        "world-texture-1"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\besma_besma_mine_nightsky.png",
+      "sha256": "359fcb9638e2c4e97d5738715e9ba89875aa51cb66d904db5b4b53fbcd4fbda3",
+      "bytes": 146045,
+      "resource": "Pixel/dungeons/bethma-richie-mine/data/359fcb9638e2c4e97d5738715e9ba89875aa51cb66d904db5b4b53fbcd4fbda3",
+      "assetType": "TextAsset",
+      "sharedPublished": false,
+      "consumers": [
+        "world-texture-2"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_pipe.png",
+      "sha256": "9abfdff4af1a8ff327627cfaea12ecf0c97f3ae6450662576c8835e2bff13b68",
+      "bytes": 5258,
+      "resource": "Pixel/dungeons/bethma-richie-mine/data/9abfdff4af1a8ff327627cfaea12ecf0c97f3ae6450662576c8835e2bff13b68",
+      "assetType": "TextAsset",
+      "sharedPublished": false,
+      "consumers": [
+        "world-texture-0",
+        "world-texture-1",
+        "world-texture-2"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_pipemiddle.png",
+      "sha256": "e5bd2032d0c2813dd9e1d02a7a7b4c1afbfee50fe8a6875dc83b158a4f3a9ffc",
+      "bytes": 1684,
+      "resource": "Pixel/dungeons/bethma-richie-mine/data/e5bd2032d0c2813dd9e1d02a7a7b4c1afbfee50fe8a6875dc83b158a4f3a9ffc",
+      "assetType": "TextAsset",
+      "sharedPublished": false,
+      "consumers": [
+        "world-texture-0",
+        "world-texture-1",
+        "world-texture-2"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_rail.png",
+      "sha256": "17f21d86400c75ecba4d3f71cc8f11ba55a365fde01ce1e2e484bb108222addb",
+      "bytes": 10041,
+      "resource": "Pixel/dungeons/bethma-richie-mine/data/17f21d86400c75ecba4d3f71cc8f11ba55a365fde01ce1e2e484bb108222addb",
+      "assetType": "TextAsset",
+      "sharedPublished": false,
+      "consumers": [
+        "world-texture-0",
+        "world-texture-1",
+        "world-texture-2"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_rail_start.png",
+      "sha256": "1444f7196e601d83e1070e12f9f2997f927ef54e45f3aebfa1b8b0f807a6403c",
+      "bytes": 11267,
+      "resource": "Pixel/dungeons/bethma-richie-mine/data/1444f7196e601d83e1070e12f9f2997f927ef54e45f3aebfa1b8b0f807a6403c",
+      "assetType": "TextAsset",
+      "sharedPublished": false,
+      "consumers": [
+        "world-texture-0",
+        "world-texture-1",
+        "world-texture-2"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_road.png",
+      "sha256": "f433403db66e46cf74a938d067f3954d04e81dd86eef8c54d3d6d6614bc926f3",
+      "bytes": 20220,
+      "resource": "Pixel/dungeons/bethma-richie-mine/data/f433403db66e46cf74a938d067f3954d04e81dd86eef8c54d3d6d6614bc926f3",
+      "assetType": "TextAsset",
+      "sharedPublished": false,
+      "consumers": [
+        "world-texture-2"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_road2.png",
+      "sha256": "5b1860ce3ef55f61292cb4d2ab4d2842f12cd23a5041ed0dc2e715f3736c7203",
+      "bytes": 16298,
+      "resource": "Pixel/dungeons/bethma-richie-mine/data/5b1860ce3ef55f61292cb4d2ab4d2842f12cd23a5041ed0dc2e715f3736c7203",
+      "assetType": "TextAsset",
+      "sharedPublished": false,
+      "consumers": [
+        "world-texture-2"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_rockrail.png",
+      "sha256": "9e84107f4ea5904fefe9ed5acb77c35995305ed27b708c9d86bf777b7eec6b83",
+      "bytes": 11726,
+      "resource": "Pixel/dungeons/bethma-richie-mine/data/9e84107f4ea5904fefe9ed5acb77c35995305ed27b708c9d86bf777b7eec6b83",
+      "assetType": "TextAsset",
+      "sharedPublished": false,
+      "consumers": [
+        "world-texture-0",
+        "world-texture-1"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_scarp1.png",
+      "sha256": "7be20ede7670bba02936066a14fd2fbe0db1649dcfa32ab2b1d15834bf98fb65",
+      "bytes": 71535,
+      "resource": "Pixel/dungeons/bethma-richie-mine/data/7be20ede7670bba02936066a14fd2fbe0db1649dcfa32ab2b1d15834bf98fb65",
+      "assetType": "TextAsset",
+      "sharedPublished": false,
+      "consumers": [
+        "world-texture-2"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_scarp2.png",
+      "sha256": "caccd74fd96ffa26ddd58d7aa462d0ceacfe936398a4e8e95f05a398b96660fc",
+      "bytes": 17809,
+      "resource": "Pixel/dungeons/bethma-richie-mine/data/caccd74fd96ffa26ddd58d7aa462d0ceacfe936398a4e8e95f05a398b96660fc",
+      "assetType": "TextAsset",
+      "sharedPublished": false,
+      "consumers": [
+        "world-texture-2"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_scarp3.png",
+      "sha256": "9f520aa9f4c034b3f2796c6ca549324b5bbabbc3c76e6fff2091045555565d00",
+      "bytes": 58118,
+      "resource": "Pixel/dungeons/bethma-richie-mine/data/9f520aa9f4c034b3f2796c6ca549324b5bbabbc3c76e6fff2091045555565d00",
+      "assetType": "TextAsset",
+      "sharedPublished": false,
+      "consumers": [
+        "world-texture-2"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_sinho.png",
+      "sha256": "3508a615a9ba8dd26322153ece6e4f4e00ff6a762e977d9e44665264feaa0f9a",
+      "bytes": 11586,
+      "resource": "Pixel/dungeons/bethma-richie-mine/data/3508a615a9ba8dd26322153ece6e4f4e00ff6a762e977d9e44665264feaa0f9a",
+      "assetType": "TextAsset",
+      "sharedPublished": false,
+      "consumers": [
+        "world-texture-0",
+        "world-texture-1",
+        "world-texture-2"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_stone.png",
+      "sha256": "63d6c20412559940917b88b15a4eb5f284075a7283b1c12636bac9cf163131f1",
+      "bytes": 2154,
+      "resource": "Pixel/dungeons/bethma-richie-mine/data/63d6c20412559940917b88b15a4eb5f284075a7283b1c12636bac9cf163131f1",
+      "assetType": "TextAsset",
+      "sharedPublished": false,
+      "consumers": [
+        "world-texture-0",
+        "world-texture-1",
+        "world-texture-2"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\besma_besma_mine_top2.png",
+      "sha256": "e111fd85a2980ae9ccec5a86e056b9adfaf78eca7746d006024f40efd3c2705b",
+      "bytes": 20646,
+      "resource": "Pixel/dungeons/bethma-richie-mine/data/e111fd85a2980ae9ccec5a86e056b9adfaf78eca7746d006024f40efd3c2705b",
+      "assetType": "TextAsset",
+      "sharedPublished": false,
+      "consumers": [
+        "world-texture-0",
+        "world-texture-1"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_toprail.png",
+      "sha256": "0f2cefce902e4b46aa2d378fa7726c999566294c75dd28e53d780865805506a4",
+      "bytes": 3814,
+      "resource": "Pixel/dungeons/bethma-richie-mine/data/0f2cefce902e4b46aa2d378fa7726c999566294c75dd28e53d780865805506a4",
+      "assetType": "TextAsset",
+      "sharedPublished": false,
+      "consumers": [
+        "world-texture-0",
+        "world-texture-1",
+        "world-texture-2"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_toprail_light.png",
+      "sha256": "a95e35af7c8b17ecd5abe5b095e8aa4c754da46b4620a843e15011cb533af753",
+      "bytes": 5302,
+      "resource": "Pixel/dungeons/bethma-richie-mine/data/a95e35af7c8b17ecd5abe5b095e8aa4c754da46b4620a843e15011cb533af753",
+      "assetType": "TextAsset",
+      "sharedPublished": false,
+      "consumers": [
+        "world-texture-2"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_toprail_shadowboss.png",
+      "sha256": "c181d2ee4f6a9f2b2849c35fb489f4ac36d8b74ebea8f4e11ece279b5ebb5146",
+      "bytes": 810,
+      "resource": "Pixel/dungeons/bethma-richie-mine/data/c181d2ee4f6a9f2b2849c35fb489f4ac36d8b74ebea8f4e11ece279b5ebb5146",
+      "assetType": "TextAsset",
+      "sharedPublished": false,
+      "consumers": [
+        "world-texture-2"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_tower.png",
+      "sha256": "6b2ac87410bc0ed3481031809c400cedc7be57ec4b25836b3aec472877f10e05",
+      "bytes": 44557,
+      "resource": "Pixel/dungeons/bethma-richie-mine/data/6b2ac87410bc0ed3481031809c400cedc7be57ec4b25836b3aec472877f10e05",
+      "assetType": "TextAsset",
+      "sharedPublished": false,
+      "consumers": [
+        "world-texture-0",
+        "world-texture-1"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_underrail_02.png",
+      "sha256": "d13e336dd37b2fa3847d0ee6d778db9fcc6cb61f369924b96c716c0113ffabfb",
+      "bytes": 22648,
+      "resource": "Pixel/dungeons/bethma-richie-mine/data/d13e336dd37b2fa3847d0ee6d778db9fcc6cb61f369924b96c716c0113ffabfb",
+      "assetType": "TextAsset",
+      "sharedPublished": false,
+      "consumers": [
+        "world-texture-0",
+        "world-texture-1",
+        "world-texture-2"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_underrail_03.png",
+      "sha256": "9838d5d527ce59f330eee40c9474e106abd75b819c889a7a314cd6a386a29997",
+      "bytes": 24527,
+      "resource": "Pixel/dungeons/bethma-richie-mine/data/9838d5d527ce59f330eee40c9474e106abd75b819c889a7a314cd6a386a29997",
+      "assetType": "TextAsset",
+      "sharedPublished": false,
+      "consumers": [
+        "world-texture-0",
+        "world-texture-1"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_underrail_04.png",
+      "sha256": "e380df33ae4b491d42c287efd1f054947f21d51914f3b666445fc81efc97709c",
+      "bytes": 23522,
+      "resource": "Pixel/dungeons/bethma-richie-mine/data/e380df33ae4b491d42c287efd1f054947f21d51914f3b666445fc81efc97709c",
+      "assetType": "TextAsset",
+      "sharedPublished": false,
+      "consumers": [
+        "world-texture-0"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_besma_mine_underrail_train.png",
+      "sha256": "f711e91f286ba354542876b35c7a65b345cdfce5e416ffb173b3d970c6210b30",
+      "bytes": 24583,
+      "resource": "Pixel/dungeons/bethma-richie-mine/data/f711e91f286ba354542876b35c7a65b345cdfce5e416ffb173b3d970c6210b30",
+      "assetType": "TextAsset",
+      "sharedPublished": false,
+      "consumers": [
+        "world-texture-0",
+        "world-texture-1",
+        "world-texture-2"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\WI_BESMA_MINE2_STAGE1\\geometry.bin",
+      "sha256": "c148ea4888a568758c548fa7275ae0dfac41088c13962b35c84ec105dee89040",
+      "bytes": 988440,
+      "resource": "Pixel/dungeons/bethma-richie-mine/data/c148ea4888a568758c548fa7275ae0dfac41088c13962b35c84ec105dee89040",
+      "assetType": "TextAsset",
+      "sharedPublished": false,
+      "consumers": [
+        "world-binary-0"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\WI_BESMA_MINE2_STAGE1\\scene.json",
+      "sha256": "7d448ef36210996b7e2263dcb3822b7806924ee74590baf1c7cd4c598b4dff13",
+      "bytes": 535089,
+      "resource": "Pixel/dungeons/bethma-richie-mine/data/7d448ef36210996b7e2263dcb3822b7806924ee74590baf1c7cd4c598b4dff13",
+      "assetType": "TextAsset",
+      "sharedPublished": false,
+      "consumers": [
+        "world-scene-0"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\WI_BESMA_MINE2_STAGE2A\\geometry.bin",
+      "sha256": "358ab93b07cd8038371f29ff92b42c105d879a59cf6edbbcd6690ef74fb337e2",
+      "bytes": 1252080,
+      "resource": "Pixel/dungeons/bethma-richie-mine/data/358ab93b07cd8038371f29ff92b42c105d879a59cf6edbbcd6690ef74fb337e2",
+      "assetType": "TextAsset",
+      "sharedPublished": false,
+      "consumers": [
+        "world-binary-1"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\WI_BESMA_MINE2_STAGE2A\\scene.json",
+      "sha256": "7553ceb86d3b717e964f67dda95079183514eea743f22203436b62701d51e3a1",
+      "bytes": 570815,
+      "resource": "Pixel/dungeons/bethma-richie-mine/data/7553ceb86d3b717e964f67dda95079183514eea743f22203436b62701d51e3a1",
+      "assetType": "TextAsset",
+      "sharedPublished": false,
+      "consumers": [
+        "world-scene-1"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\WI_BESMA_MINE2_STAGE4\\geometry.bin",
+      "sha256": "fe6d0a9660a69e16305da20e98fa0ab34f06caf0e600c3ff45f4e706b80ef156",
+      "bytes": 675420,
+      "resource": "Pixel/dungeons/bethma-richie-mine/data/fe6d0a9660a69e16305da20e98fa0ab34f06caf0e600c3ff45f4e706b80ef156",
+      "assetType": "TextAsset",
+      "sharedPublished": false,
+      "consumers": [
+        "world-binary-2"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\WI_BESMA_MINE2_STAGE4\\scene.json",
+      "sha256": "8b6761cdbcc20a5ed99ca5767925040634daac8f97a2db87569e190c832d89d4",
+      "bytes": 159572,
+      "resource": "Pixel/dungeons/bethma-richie-mine/data/8b6761cdbcc20a5ed99ca5767925040634daac8f97a2db87569e190c832d89d4",
+      "assetType": "TextAsset",
+      "sharedPublished": false,
+      "consumers": [
+        "world-scene-2"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\regions-v08\\projection\\WI_BESMA_MINE2_STAGE1.json",
+      "sha256": "13b68bb55d0ee9ee44b353e6970d70720245318a75130bfc782131eca74e27c9",
+      "bytes": 218763,
+      "resource": "Pixel/dungeons/bethma-richie-mine/data/13b68bb55d0ee9ee44b353e6970d70720245318a75130bfc782131eca74e27c9",
+      "assetType": "TextAsset",
+      "sharedPublished": false,
+      "consumers": [
+        "world-projection-0"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\regions-v08\\projection\\WI_BESMA_MINE2_STAGE2A.json",
+      "sha256": "c66483262951736fd309b104d8b79e4ca1290fa7d61023d7e8be7071673f5e6d",
+      "bytes": 238010,
+      "resource": "Pixel/dungeons/bethma-richie-mine/data/c66483262951736fd309b104d8b79e4ca1290fa7d61023d7e8be7071673f5e6d",
+      "assetType": "TextAsset",
+      "sharedPublished": false,
+      "consumers": [
+        "world-projection-1"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/art\\production\\lk-native-v02\\dungeon\\regions-v08\\projection\\WI_BESMA_MINE2_STAGE4.json",
+      "sha256": "b57c6e10a71b0d41f05f511263e76a5d4bd539c424f2821001ebd990578b111b",
+      "bytes": 26517,
+      "resource": "Pixel/dungeons/bethma-richie-mine/data/b57c6e10a71b0d41f05f511263e76a5d4bd539c424f2821001ebd990578b111b",
+      "assetType": "TextAsset",
+      "sharedPublished": false,
+      "consumers": [
+        "world-projection-2"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/tools\\runtime-drafts\\besma-mine2-preview-v20\\candidate-r3\\audio\\npc-breakground.wav",
+      "sha256": "6aea65c01aa13099bcd568653c59409a38f446f958bc45cd2566457494383c5b",
+      "bytes": 48376,
+      "resource": "Pixel/dungeons/bethma-richie-mine/audio/6aea65c01aa13099bcd568653c59409a38f446f958bc45cd2566457494383c5b",
+      "assetType": "AudioClip",
+      "sharedPublished": false,
+      "consumers": [
+        "audio-npc-breakground"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/tools\\runtime-drafts\\besma-mine2-preview-v20\\candidate-r3\\audio\\npc-broken_wood_1.wav",
+      "sha256": "86e56c36bd32a11645eaad408987e6f626b22db451cdd920b4be84dede40be02",
+      "bytes": 113548,
+      "resource": "Pixel/dungeons/bethma-richie-mine/audio/86e56c36bd32a11645eaad408987e6f626b22db451cdd920b4be84dede40be02",
+      "assetType": "AudioClip",
+      "sharedPublished": false,
+      "consumers": [
+        "audio-npc-broken_wood_1"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/tools\\runtime-drafts\\besma-mine2-preview-v20\\candidate-r3\\audio\\npc-dielight.wav",
+      "sha256": "023973263c593123405d7a4925d5a3dddd9f0ffadec1ef5077ecaac19dcab91a",
+      "bytes": 350388,
+      "resource": "Pixel/dungeons/bethma-richie-mine/audio/023973263c593123405d7a4925d5a3dddd9f0ffadec1ef5077ecaac19dcab91a",
+      "assetType": "AudioClip",
+      "sharedPublished": false,
+      "consumers": [
+        "audio-npc-dielight"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/tools\\runtime-drafts\\besma-mine2-preview-v20\\candidate-r3\\audio\\npc-down.wav",
+      "sha256": "4c1895646e8f840edd3c6b6efe5cc0e69afaf9409118a7a09330577cc0bee8a8",
+      "bytes": 20524,
+      "resource": "Pixel/dungeons/bethma-richie-mine/audio/4c1895646e8f840edd3c6b6efe5cc0e69afaf9409118a7a09330577cc0bee8a8",
+      "assetType": "AudioClip",
+      "sharedPublished": false,
+      "consumers": [
+        "audio-npc-down"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/tools\\runtime-drafts\\besma-mine2-preview-v20\\candidate-r3\\audio\\npc-downstone.wav",
+      "sha256": "dfce0222e928a198481ca234def29f48050d3d4b8298639949dcd6c665f8feda",
+      "bytes": 46062,
+      "resource": "Pixel/dungeons/bethma-richie-mine/audio/dfce0222e928a198481ca234def29f48050d3d4b8298639949dcd6c665f8feda",
+      "assetType": "AudioClip",
+      "sharedPublished": false,
+      "consumers": [
+        "audio-npc-downstone"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/tools\\runtime-drafts\\besma-mine2-preview-v20\\candidate-r3\\audio\\npc-downstonedust.wav",
+      "sha256": "b374b352715434fc7836389e154e6747593ce9aa5f0cd9af3e42f2fe2e28ede5",
+      "bytes": 235188,
+      "resource": "Pixel/dungeons/bethma-richie-mine/audio/b374b352715434fc7836389e154e6747593ce9aa5f0cd9af3e42f2fe2e28ede5",
+      "assetType": "AudioClip",
+      "sharedPublished": false,
+      "consumers": [
+        "audio-npc-downstonedust"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/tools\\runtime-drafts\\besma-mine2-preview-v20\\candidate-r3\\audio\\npc-explosion.wav",
+      "sha256": "9f691504e9d55e0408bdb8287ec969ffb7110da69c06393d0fd3c6fbac2985bb",
+      "bytes": 161836,
+      "resource": "Pixel/dungeons/bethma-richie-mine/audio/9f691504e9d55e0408bdb8287ec969ffb7110da69c06393d0fd3c6fbac2985bb",
+      "assetType": "AudioClip",
+      "sharedPublished": false,
+      "consumers": [
+        "audio-npc-explosion"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/tools\\runtime-drafts\\besma-mine2-preview-v20\\candidate-r3\\audio\\npc-nasod_engine_big.wav",
+      "sha256": "5df6fdfdb5735a76ba6225dd5e9022e4f966372106ad96fc8d4eeed46338e5ad",
+      "bytes": 67452,
+      "resource": "Pixel/dungeons/bethma-richie-mine/audio/5df6fdfdb5735a76ba6225dd5e9022e4f966372106ad96fc8d4eeed46338e5ad",
+      "assetType": "AudioClip",
+      "sharedPublished": false,
+      "consumers": [
+        "audio-npc-nasod_engine_big"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/tools\\runtime-drafts\\besma-mine2-preview-v20\\candidate-r3\\audio\\npc-nasod_engine_rail.wav",
+      "sha256": "d032c319981af80d436d92873195f5bc0da1332ca9e765522905579ad60893ce",
+      "bytes": 69138,
+      "resource": "Pixel/dungeons/bethma-richie-mine/audio/d032c319981af80d436d92873195f5bc0da1332ca9e765522905579ad60893ce",
+      "assetType": "AudioClip",
+      "sharedPublished": false,
+      "consumers": [
+        "audio-npc-nasod_engine_rail"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/tools\\runtime-drafts\\besma-mine2-preview-v20\\candidate-r3\\audio\\npc-nasod_engine_small.wav",
+      "sha256": "e612a59d5f414bcccca69e47cfa12f7acbd1be057594f7f141b5984e48e3a220",
+      "bytes": 62464,
+      "resource": "Pixel/dungeons/bethma-richie-mine/audio/e612a59d5f414bcccca69e47cfa12f7acbd1be057594f7f141b5984e48e3a220",
+      "assetType": "AudioClip",
+      "sharedPublished": false,
+      "consumers": [
+        "audio-npc-nasod_engine_small"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/tools\\runtime-drafts\\besma-mine2-preview-v20\\candidate-r3\\audio\\npc-nasod_healer_heal.wav",
+      "sha256": "54af5e1033216c47c8d4c84fbf812a0f41d5b4a39b956465d736d5e8e1afc02a",
+      "bytes": 35410,
+      "resource": "Pixel/dungeons/bethma-richie-mine/audio/54af5e1033216c47c8d4c84fbf812a0f41d5b4a39b956465d736d5e8e1afc02a",
+      "assetType": "AudioClip",
+      "sharedPublished": false,
+      "consumers": [
+        "audio-npc-nasod_healer_heal"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/tools\\runtime-drafts\\besma-mine2-preview-v20\\candidate-r3\\audio\\npc-nasod_miner_fat_attack.wav",
+      "sha256": "ead1504247da35d50d35396dc9f4713df6bb9be7038ff309d012f6178427b123",
+      "bytes": 22042,
+      "resource": "Pixel/dungeons/bethma-richie-mine/audio/ead1504247da35d50d35396dc9f4713df6bb9be7038ff309d012f6178427b123",
+      "assetType": "AudioClip",
+      "sharedPublished": false,
+      "consumers": [
+        "audio-npc-nasod_miner_fat_attack"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/tools\\runtime-drafts\\besma-mine2-preview-v20\\candidate-r3\\audio\\npc-nasod_miner_fat_attack2.wav",
+      "sha256": "471176ad109c8b5c8d4be53f9147a69c9c60c0c7e0afda7e85e22c1243b51c03",
+      "bytes": 14504,
+      "resource": "Pixel/dungeons/bethma-richie-mine/audio/471176ad109c8b5c8d4be53f9147a69c9c60c0c7e0afda7e85e22c1243b51c03",
+      "assetType": "AudioClip",
+      "sharedPublished": false,
+      "consumers": [
+        "audio-npc-nasod_miner_fat_attack2"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/tools\\runtime-drafts\\besma-mine2-preview-v20\\candidate-r3\\audio\\npc-nasod_miner_fat_comboc.wav",
+      "sha256": "851f9b23eeacd8fd05bccb2381dabe3c26325d894d16d2a0cd8851a3964d81eb",
+      "bytes": 35734,
+      "resource": "Pixel/dungeons/bethma-richie-mine/audio/851f9b23eeacd8fd05bccb2381dabe3c26325d894d16d2a0cd8851a3964d81eb",
+      "assetType": "AudioClip",
+      "sharedPublished": false,
+      "consumers": [
+        "audio-npc-nasod_miner_fat_comboc"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/tools\\runtime-drafts\\besma-mine2-preview-v20\\candidate-r3\\audio\\npc-nasod_miner_fat_damagestandupback1.wav",
+      "sha256": "3e742d358bcfafbc158d0fd708c85b571d5b5ed635e3d642c2c8d4c58149f3ff",
+      "bytes": 72966,
+      "resource": "Pixel/dungeons/bethma-richie-mine/audio/3e742d358bcfafbc158d0fd708c85b571d5b5ed635e3d642c2c8d4c58149f3ff",
+      "assetType": "AudioClip",
+      "sharedPublished": false,
+      "consumers": [
+        "audio-npc-nasod_miner_fat_damagestandupback1"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/tools\\runtime-drafts\\besma-mine2-preview-v20\\candidate-r3\\audio\\npc-nasod_miner_fat_damagestandupback2.wav",
+      "sha256": "ccc031f9e5da9211e721e92f847d64679cd4bdc7337b0acd23bfdee2d1628d85",
+      "bytes": 27158,
+      "resource": "Pixel/dungeons/bethma-richie-mine/audio/ccc031f9e5da9211e721e92f847d64679cd4bdc7337b0acd23bfdee2d1628d85",
+      "assetType": "AudioClip",
+      "sharedPublished": false,
+      "consumers": [
+        "audio-npc-nasod_miner_fat_damagestandupback2"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/tools\\runtime-drafts\\besma-mine2-preview-v20\\candidate-r3\\audio\\npc-nasod_miner_fat_damagestandupfront.wav",
+      "sha256": "4f64cec759951b23626ad23eb14dc1ee63642328947b39a862923f87e1d4530c",
+      "bytes": 41750,
+      "resource": "Pixel/dungeons/bethma-richie-mine/audio/4f64cec759951b23626ad23eb14dc1ee63642328947b39a862923f87e1d4530c",
+      "assetType": "AudioClip",
+      "sharedPublished": false,
+      "consumers": [
+        "audio-npc-nasod_miner_fat_damagestandupfront"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/tools\\runtime-drafts\\besma-mine2-preview-v20\\candidate-r3\\audio\\npc-nasod_miner_fat_down.wav",
+      "sha256": "8548bf97a34e8110ec01fa83d3ea4d946f80f9764a86f0955fa453858a7b6346",
+      "bytes": 33638,
+      "resource": "Pixel/dungeons/bethma-richie-mine/audio/8548bf97a34e8110ec01fa83d3ea4d946f80f9764a86f0955fa453858a7b6346",
+      "assetType": "AudioClip",
+      "sharedPublished": false,
+      "consumers": [
+        "audio-npc-nasod_miner_fat_down"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/tools\\runtime-drafts\\besma-mine2-preview-v20\\candidate-r3\\audio\\npc-nasod_miner_fat_down2.wav",
+      "sha256": "783bdb0744aac892f3d5f02b8362cc65918c8c1f2bd5bee5264a1c9e6f28476b",
+      "bytes": 33046,
+      "resource": "Pixel/dungeons/bethma-richie-mine/audio/783bdb0744aac892f3d5f02b8362cc65918c8c1f2bd5bee5264a1c9e6f28476b",
+      "assetType": "AudioClip",
+      "sharedPublished": false,
+      "consumers": [
+        "audio-npc-nasod_miner_fat_down2"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/tools\\runtime-drafts\\besma-mine2-preview-v20\\candidate-r3\\audio\\npc-nasod_miner_fat_groundhit.wav",
+      "sha256": "6aea65c01aa13099bcd568653c59409a38f446f958bc45cd2566457494383c5b",
+      "bytes": 48376,
+      "resource": "Pixel/dungeons/bethma-richie-mine/audio/6aea65c01aa13099bcd568653c59409a38f446f958bc45cd2566457494383c5b",
+      "assetType": "AudioClip",
+      "sharedPublished": false,
+      "consumers": [
+        "audio-npc-nasod_miner_fat_groundhit"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/tools\\runtime-drafts\\besma-mine2-preview-v20\\candidate-r3\\audio\\npc-nasod_miner_fat_specialattack.wav",
+      "sha256": "66384170beda73a9d5f04a9836d9469a96d14c4530c6f62280d4628ada34dbfd",
+      "bytes": 60566,
+      "resource": "Pixel/dungeons/bethma-richie-mine/audio/66384170beda73a9d5f04a9836d9469a96d14c4530c6f62280d4628ada34dbfd",
+      "assetType": "AudioClip",
+      "sharedPublished": false,
+      "consumers": [
+        "audio-npc-nasod_miner_fat_specialattack"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/tools\\runtime-drafts\\besma-mine2-preview-v20\\candidate-r3\\audio\\npc-nasod_miner_fat_steplanding.wav",
+      "sha256": "ac699b2557d219af6a358a3bbf66295ce9b500a07594069f2313b4bcdc7e943e",
+      "bytes": 26098,
+      "resource": "Pixel/dungeons/bethma-richie-mine/audio/ac699b2557d219af6a358a3bbf66295ce9b500a07594069f2313b4bcdc7e943e",
+      "assetType": "AudioClip",
+      "sharedPublished": false,
+      "consumers": [
+        "audio-npc-nasod_miner_fat_steplanding"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/tools\\runtime-drafts\\besma-mine2-preview-v20\\candidate-r3\\audio\\npc-nasod_miner_fat_walk.wav",
+      "sha256": "8aae10eabb7218e6ba0e73a1743cbe68be424e5682218bdbb290deb9f46eca81",
+      "bytes": 26550,
+      "resource": "Pixel/dungeons/bethma-richie-mine/audio/8aae10eabb7218e6ba0e73a1743cbe68be424e5682218bdbb290deb9f46eca81",
+      "assetType": "AudioClip",
+      "sharedPublished": false,
+      "consumers": [
+        "audio-npc-nasod_miner_fat_walk"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/tools\\runtime-drafts\\besma-mine2-preview-v20\\candidate-r3\\audio\\npc-nasod_miner_thin_attack.wav",
+      "sha256": "bef1057b2cae329d8695cead6712f12931deca5d54cb9cb83d6bca933c9e1874",
+      "bytes": 27502,
+      "resource": "Pixel/dungeons/bethma-richie-mine/audio/bef1057b2cae329d8695cead6712f12931deca5d54cb9cb83d6bca933c9e1874",
+      "assetType": "AudioClip",
+      "sharedPublished": false,
+      "consumers": [
+        "audio-npc-nasod_miner_thin_attack"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/tools\\runtime-drafts\\besma-mine2-preview-v20\\candidate-r3\\audio\\npc-nasod_miner_thin_down.wav",
+      "sha256": "1b318a223f5827f4601624c5cf30db0ca07d274ff6d60301ea64539251ede4e1",
+      "bytes": 42852,
+      "resource": "Pixel/dungeons/bethma-richie-mine/audio/1b318a223f5827f4601624c5cf30db0ca07d274ff6d60301ea64539251ede4e1",
+      "assetType": "AudioClip",
+      "sharedPublished": false,
+      "consumers": [
+        "audio-npc-nasod_miner_thin_down"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/tools\\runtime-drafts\\besma-mine2-preview-v20\\candidate-r3\\audio\\npc-nasod_miner_thin_fall.wav",
+      "sha256": "be46f27ef412e763de2ffd2fff3b5b5fe6dce0da67000d084d0ddf3e27c2a7b4",
+      "bytes": 31692,
+      "resource": "Pixel/dungeons/bethma-richie-mine/audio/be46f27ef412e763de2ffd2fff3b5b5fe6dce0da67000d084d0ddf3e27c2a7b4",
+      "assetType": "AudioClip",
+      "sharedPublished": false,
+      "consumers": [
+        "audio-npc-nasod_miner_thin_fall"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/tools\\runtime-drafts\\besma-mine2-preview-v20\\candidate-r3\\audio\\npc-nasod_miner_thin_jumpland.wav",
+      "sha256": "5a5d8103b546fc21c49fdacb53c0245bd2750c30febaaba0b188eafc5d6b3201",
+      "bytes": 31692,
+      "resource": "Pixel/dungeons/bethma-richie-mine/audio/5a5d8103b546fc21c49fdacb53c0245bd2750c30febaaba0b188eafc5d6b3201",
+      "assetType": "AudioClip",
+      "sharedPublished": false,
+      "consumers": [
+        "audio-npc-nasod_miner_thin_jumpland"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/tools\\runtime-drafts\\besma-mine2-preview-v20\\candidate-r3\\audio\\npc-nasod_miner_thin_waitstart.wav",
+      "sha256": "b8cdd2039336db3340b94a21275e8b63b03e10bfcc466760abe8a2bb9d2f668e",
+      "bytes": 47182,
+      "resource": "Pixel/dungeons/bethma-richie-mine/audio/b8cdd2039336db3340b94a21275e8b63b03e10bfcc466760abe8a2bb9d2f668e",
+      "assetType": "AudioClip",
+      "sharedPublished": false,
+      "consumers": [
+        "audio-npc-nasod_miner_thin_waitstart"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/tools\\runtime-drafts\\besma-mine2-preview-v20\\candidate-r3\\audio\\npc-nasod_miner_thin_walk.wav",
+      "sha256": "7c419728cb08f57dac5a4c4daaefae9a439051adebd4929b8fa4f25e1a63952d",
+      "bytes": 13712,
+      "resource": "Pixel/dungeons/bethma-richie-mine/audio/7c419728cb08f57dac5a4c4daaefae9a439051adebd4929b8fa4f25e1a63952d",
+      "assetType": "AudioClip",
+      "sharedPublished": false,
+      "consumers": [
+        "audio-npc-nasod_miner_thin_walk"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/tools\\runtime-drafts\\besma-mine2-preview-v20\\candidate-r3\\audio\\npc-nasod_minerc_fat_down.wav",
+      "sha256": "64c4879eb7ac7835a2b1def6929f019d265ed5db81ce66f8279b59a995d144a7",
+      "bytes": 33638,
+      "resource": "Pixel/dungeons/bethma-richie-mine/audio/64c4879eb7ac7835a2b1def6929f019d265ed5db81ce66f8279b59a995d144a7",
+      "assetType": "AudioClip",
+      "sharedPublished": false,
+      "consumers": [
+        "audio-npc-nasod_minerc_fat_down"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/tools\\runtime-drafts\\besma-mine2-preview-v20\\candidate-r3\\audio\\npc-nasod_minerc_fat_down2.wav",
+      "sha256": "f11529d073c052aeb4aebd3fcf1d44d47969f0aacac5d9dda74aa40d89c4750a",
+      "bytes": 39382,
+      "resource": "Pixel/dungeons/bethma-richie-mine/audio/f11529d073c052aeb4aebd3fcf1d44d47969f0aacac5d9dda74aa40d89c4750a",
+      "assetType": "AudioClip",
+      "sharedPublished": false,
+      "consumers": [
+        "audio-npc-nasod_minerc_fat_down2"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/tools\\runtime-drafts\\besma-mine2-preview-v20\\candidate-r3\\audio\\npc-nasod_minerc_steplanding.wav",
+      "sha256": "24f8015b65f3873b95525d4696e6e124eff90a3f913c0f2e8110887d60834c9c",
+      "bytes": 29282,
+      "resource": "Pixel/dungeons/bethma-richie-mine/audio/24f8015b65f3873b95525d4696e6e124eff90a3f913c0f2e8110887d60834c9c",
+      "assetType": "AudioClip",
+      "sharedPublished": false,
+      "consumers": [
+        "audio-npc-nasod_minerc_steplanding"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/tools\\runtime-drafts\\besma-mine2-preview-v20\\candidate-r3\\audio\\npc-nasod_railer_walk.wav",
+      "sha256": "8a10ddd818ca9ec5d2e35ef934cf83dded8dd9c2e001c4b93936d1b6d1f41fba",
+      "bytes": 28938,
+      "resource": "Pixel/dungeons/bethma-richie-mine/audio/8a10ddd818ca9ec5d2e35ef934cf83dded8dd9c2e001c4b93936d1b6d1f41fba",
+      "assetType": "AudioClip",
+      "sharedPublished": false,
+      "consumers": [
+        "audio-npc-nasod_railer_walk"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/tools\\runtime-drafts\\besma-mine2-preview-v20\\candidate-r3\\audio\\npc-rock_broken.wav",
+      "sha256": "3c894ad98e209e18cf11165f408ffeaf154a25924c5cc909dce43345e46caffa",
+      "bytes": 198188,
+      "resource": "Pixel/dungeons/bethma-richie-mine/audio/3c894ad98e209e18cf11165f408ffeaf154a25924c5cc909dce43345e46caffa",
+      "assetType": "AudioClip",
+      "sharedPublished": false,
+      "consumers": [
+        "audio-npc-rock_broken"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/tools\\runtime-drafts\\besma-mine2-preview-v20\\candidate-r3\\audio\\npc-wally8_arm.wav",
+      "sha256": "e95a18e5e46bfbc58d878e895fc4a0c14aa6e98d8ee81f404a5fb0a8a8046e08",
+      "bytes": 17840,
+      "resource": "Pixel/dungeons/bethma-richie-mine/audio/e95a18e5e46bfbc58d878e895fc4a0c14aa6e98d8ee81f404a5fb0a8a8046e08",
+      "assetType": "AudioClip",
+      "sharedPublished": false,
+      "consumers": [
+        "audio-npc-wally8_arm"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/tools\\runtime-drafts\\besma-mine2-preview-v20\\candidate-r3\\audio\\npc-wally8_dashattackslash.wav",
+      "sha256": "2e2eee8143decf2163572c39c64f45d74602a8b2007d83c7a952bbd37bcde402",
+      "bytes": 22930,
+      "resource": "Pixel/dungeons/bethma-richie-mine/audio/2e2eee8143decf2163572c39c64f45d74602a8b2007d83c7a952bbd37bcde402",
+      "assetType": "AudioClip",
+      "sharedPublished": false,
+      "consumers": [
+        "audio-npc-wally8_dashattackslash"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/tools\\runtime-drafts\\besma-mine2-preview-v20\\candidate-r3\\audio\\npc-wally8_dashend.wav",
+      "sha256": "defba4b43a38929989843eff2aef20aa16d360c358209f5f87dcdc591a947b4e",
+      "bytes": 48854,
+      "resource": "Pixel/dungeons/bethma-richie-mine/audio/defba4b43a38929989843eff2aef20aa16d360c358209f5f87dcdc591a947b4e",
+      "assetType": "AudioClip",
+      "sharedPublished": false,
+      "consumers": [
+        "audio-npc-wally8_dashend"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/tools\\runtime-drafts\\besma-mine2-preview-v20\\candidate-r3\\audio\\npc-wally8_eye.wav",
+      "sha256": "5bcbb507d2e8b5100e19c20af8f6fd312e100688ec75568182c1b2d66710df81",
+      "bytes": 69910,
+      "resource": "Pixel/dungeons/bethma-richie-mine/audio/5bcbb507d2e8b5100e19c20af8f6fd312e100688ec75568182c1b2d66710df81",
+      "assetType": "AudioClip",
+      "sharedPublished": false,
+      "consumers": [
+        "audio-npc-wally8_eye"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/tools\\runtime-drafts\\besma-mine2-preview-v20\\candidate-r3\\audio\\npc-wally8_finger.wav",
+      "sha256": "afd40694527cf8f873391eebbf1d211887b8e004189a69e4e1ce1024eb4b0c56",
+      "bytes": 13798,
+      "resource": "Pixel/dungeons/bethma-richie-mine/audio/afd40694527cf8f873391eebbf1d211887b8e004189a69e4e1ce1024eb4b0c56",
+      "assetType": "AudioClip",
+      "sharedPublished": false,
+      "consumers": [
+        "audio-npc-wally8_finger"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/tools\\runtime-drafts\\besma-mine2-preview-v20\\candidate-r3\\audio\\npc-wally8_guidemissile.wav",
+      "sha256": "dc8ef7ffbc91a2a4be54c63a36285a309c348859193a7c6a7f285eed812aa7d4",
+      "bytes": 166912,
+      "resource": "Pixel/dungeons/bethma-richie-mine/audio/dc8ef7ffbc91a2a4be54c63a36285a309c348859193a7c6a7f285eed812aa7d4",
+      "assetType": "AudioClip",
+      "sharedPublished": false,
+      "consumers": [
+        "audio-npc-wally8_guidemissile"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/tools\\runtime-drafts\\besma-mine2-preview-v20\\candidate-r3\\audio\\npc-wally8_legframe.wav",
+      "sha256": "7c1d651a79d062dd1bd1e462cc80c23f70a2af5e9d7e3e0c88afc59efbbf6cf1",
+      "bytes": 24972,
+      "resource": "Pixel/dungeons/bethma-richie-mine/audio/7c1d651a79d062dd1bd1e462cc80c23f70a2af5e9d7e3e0c88afc59efbbf6cf1",
+      "assetType": "AudioClip",
+      "sharedPublished": false,
+      "consumers": [
+        "audio-npc-wally8_legframe"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/tools\\runtime-drafts\\besma-mine2-preview-v20\\candidate-r3\\audio\\npc-wally8_slash.wav",
+      "sha256": "b113b612ee33326d2ab01f03e2cdd123d4aae38adc8f11473d51843d50dc271f",
+      "bytes": 16206,
+      "resource": "Pixel/dungeons/bethma-richie-mine/audio/b113b612ee33326d2ab01f03e2cdd123d4aae38adc8f11473d51843d50dc271f",
+      "assetType": "AudioClip",
+      "sharedPublished": false,
+      "consumers": [
+        "audio-npc-wally8_slash"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/tools\\runtime-drafts\\besma-mine2-preview-v20\\candidate-r3\\audio\\npc-wally8_slash2.wav",
+      "sha256": "37903dde3cad2a6734c31ee313242c46dc6c919e284a1c789eae1d1c0559eb1c",
+      "bytes": 16918,
+      "resource": "Pixel/dungeons/bethma-richie-mine/audio/37903dde3cad2a6734c31ee313242c46dc6c919e284a1c789eae1d1c0559eb1c",
+      "assetType": "AudioClip",
+      "sharedPublished": false,
+      "consumers": [
+        "audio-npc-wally8_slash2"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/tools\\runtime-drafts\\besma-mine2-preview-v20\\candidate-r3\\audio\\npc-wally8_slash3.wav",
+      "sha256": "568ddb582e0ee85cc7c275256e2866f056a916f43a968e235bac28201a740f7d",
+      "bytes": 25980,
+      "resource": "Pixel/dungeons/bethma-richie-mine/audio/568ddb582e0ee85cc7c275256e2866f056a916f43a968e235bac28201a740f7d",
+      "assetType": "AudioClip",
+      "sharedPublished": false,
+      "consumers": [
+        "audio-npc-wally8_slash3"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/tools\\runtime-drafts\\besma-mine2-preview-v20\\candidate-r3\\audio\\npc-wally8_spark.wav",
+      "sha256": "6f1ba715d4fd754bd3ef7009725759621561b795c7d6942950903b9e14e2b962",
+      "bytes": 102166,
+      "resource": "Pixel/dungeons/bethma-richie-mine/audio/6f1ba715d4fd754bd3ef7009725759621561b795c7d6942950903b9e14e2b962",
+      "assetType": "AudioClip",
+      "sharedPublished": false,
+      "consumers": [
+        "audio-npc-wally8_spark"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/tools\\runtime-drafts\\besma-mine2-preview-v20\\candidate-r3\\audio\\npc-wally8_special1.wav",
+      "sha256": "03fc662974f0b1f2c5c94cfc298eab3ac10f47b9304b6568b2c7a15810abc285",
+      "bytes": 89850,
+      "resource": "Pixel/dungeons/bethma-richie-mine/audio/03fc662974f0b1f2c5c94cfc298eab3ac10f47b9304b6568b2c7a15810abc285",
+      "assetType": "AudioClip",
+      "sharedPublished": false,
+      "consumers": [
+        "audio-npc-wally8_special1"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/tools\\runtime-drafts\\besma-mine2-preview-v20\\candidate-r3\\audio\\npc-wally8_specialattack.wav",
+      "sha256": "150636e49d0add94b7872e7d56b32b926c617f55cd2b5a762a21be4b4640a62f",
+      "bytes": 93846,
+      "resource": "Pixel/dungeons/bethma-richie-mine/audio/150636e49d0add94b7872e7d56b32b926c617f55cd2b5a762a21be4b4640a62f",
+      "assetType": "AudioClip",
+      "sharedPublished": false,
+      "consumers": [
+        "audio-npc-wally8_specialattack"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/tools\\runtime-drafts\\besma-mine2-preview-v20\\candidate-r3\\audio\\npc-wally8_stand.wav",
+      "sha256": "577ecde5ca2b2849bf79e90614805d47ac205801ecec210a7ee11730fce57c4c",
+      "bytes": 39442,
+      "resource": "Pixel/dungeons/bethma-richie-mine/audio/577ecde5ca2b2849bf79e90614805d47ac205801ecec210a7ee11730fce57c4c",
+      "assetType": "AudioClip",
+      "sharedPublished": false,
+      "consumers": [
+        "audio-npc-wally8_stand"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/tools\\runtime-drafts\\besma-mine2-preview-v20\\candidate-r3\\audio\\npc-wally8_standup.wav",
+      "sha256": "09ca9065a1df52ee64e8c19fbe7df36b02b0b8566e4d3f0a038f81b0e289a775",
+      "bytes": 30364,
+      "resource": "Pixel/dungeons/bethma-richie-mine/audio/09ca9065a1df52ee64e8c19fbe7df36b02b0b8566e4d3f0a038f81b0e289a775",
+      "assetType": "AudioClip",
+      "sharedPublished": false,
+      "consumers": [
+        "audio-npc-wally8_standup"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/tools\\runtime-drafts\\besma-mine2-preview-v20\\candidate-r3\\audio\\npc-wally8_stepattacklanding.wav",
+      "sha256": "0ad138679e606f082d9356da4dec252fdb5fd0ad566c76fd1c360c2085acc980",
+      "bytes": 29078,
+      "resource": "Pixel/dungeons/bethma-richie-mine/audio/0ad138679e606f082d9356da4dec252fdb5fd0ad566c76fd1c360c2085acc980",
+      "assetType": "AudioClip",
+      "sharedPublished": false,
+      "consumers": [
+        "audio-npc-wally8_stepattacklanding"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/tools\\runtime-drafts\\besma-mine2-preview-v20\\candidate-r3\\audio\\npc-wally8_stepattacklanding2.wav",
+      "sha256": "879b600665d71ebcda866a2167133dc2cdce4b101338133d79af8b666ed7af4e",
+      "bytes": 26950,
+      "resource": "Pixel/dungeons/bethma-richie-mine/audio/879b600665d71ebcda866a2167133dc2cdce4b101338133d79af8b666ed7af4e",
+      "assetType": "AudioClip",
+      "sharedPublished": false,
+      "consumers": [
+        "audio-npc-wally8_stepattacklanding2"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/tools\\runtime-drafts\\besma-mine2-preview-v20\\candidate-r3\\audio\\npc-wally8_steplanding.wav",
+      "sha256": "dd9721a5c4d92ba86e9e986d6117d5941649aa504207915292d4552161f4a84c",
+      "bytes": 37334,
+      "resource": "Pixel/dungeons/bethma-richie-mine/audio/dd9721a5c4d92ba86e9e986d6117d5941649aa504207915292d4552161f4a84c",
+      "assetType": "AudioClip",
+      "sharedPublished": false,
+      "consumers": [
+        "audio-npc-wally8_steplanding"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/tools\\runtime-drafts\\besma-mine2-preview-v20\\candidate-r3\\audio\\npc-wally8_steplanding2.wav",
+      "sha256": "541764f564b5c3c0fc2f1120129193112b300f78c1e444c74fb98619c8f685bc",
+      "bytes": 17686,
+      "resource": "Pixel/dungeons/bethma-richie-mine/audio/541764f564b5c3c0fc2f1120129193112b300f78c1e444c74fb98619c8f685bc",
+      "assetType": "AudioClip",
+      "sharedPublished": false,
+      "consumers": [
+        "audio-npc-wally8_steplanding2"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/tools\\runtime-drafts\\besma-mine2-preview-v20\\candidate-r3\\audio\\npc-wally8_walk.wav",
+      "sha256": "2fda3e6b9728586a092946c488286735da2b7d6ad9290eab1ec02b85fc5b6e8b",
+      "bytes": 20502,
+      "resource": "Pixel/dungeons/bethma-richie-mine/audio/2fda3e6b9728586a092946c488286735da2b7d6ad9290eab1ec02b85fc5b6e8b",
+      "assetType": "AudioClip",
+      "sharedPublished": false,
+      "consumers": [
+        "audio-npc-wally8_walk"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/tools\\runtime-drafts\\besma-mine2-preview-v20\\candidate-r3\\audio\\npc-wally8_walk2.wav",
+      "sha256": "50c1757bc558929f66173c2d0e733cdce8c07385ba9abbc718c56feea4dce9d2",
+      "bytes": 19278,
+      "resource": "Pixel/dungeons/bethma-richie-mine/audio/50c1757bc558929f66173c2d0e733cdce8c07385ba9abbc718c56feea4dce9d2",
+      "assetType": "AudioClip",
+      "sharedPublished": false,
+      "consumers": [
+        "audio-npc-wally8_walk2"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/tools\\runtime-drafts\\besma-mine2-preview-v20\\candidate-r3\\audio\\npc-wally8_win1.wav",
+      "sha256": "23fe5a59c17a696692fc84c9dec1f3196d08b7f7d95255e11b4adb0810580df4",
+      "bytes": 20204,
+      "resource": "Pixel/dungeons/bethma-richie-mine/audio/23fe5a59c17a696692fc84c9dec1f3196d08b7f7d95255e11b4adb0810580df4",
+      "assetType": "AudioClip",
+      "sharedPublished": false,
+      "consumers": [
+        "audio-npc-wally8_win1"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/tools\\runtime-drafts\\besma-mine2-preview-v20\\candidate-r3\\rooms.json",
+      "sha256": "79b2414bdb3f8f47e838db6428ecf2c4405897ed03acf80d823bdf5d688266c4",
+      "bytes": 204210,
+      "resource": "Pixel/dungeons/bethma-richie-mine/data/79b2414bdb3f8f47e838db6428ecf2c4405897ed03acf80d823bdf5d688266c4",
+      "assetType": "TextAsset",
+      "sharedPublished": false,
+      "consumers": [
+        "root-model"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/tools\\runtime-drafts\\besma-mine2-preview-v20\\candidate-r3\\source-contract\\effects.json",
+      "sha256": "3343ea16cc5c988d73a5776e6e5b462af06e83b5432b2baa32b8ac6069a3cf66",
+      "bytes": 1557546,
+      "resource": "Pixel/dungeons/bethma-richie-mine/data/3343ea16cc5c988d73a5776e6e5b462af06e83b5432b2baa32b8ac6069a3cf66",
+      "assetType": "TextAsset",
+      "sharedPublished": false,
+      "consumers": [
+        "root-effects"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/tools\\runtime-drafts\\besma-mine2-preview-v20\\candidate-r3\\source-contract\\rules.json",
+      "sha256": "f4866ebd2e654a5674d69bd523b547c80207c90fc93192e525914f87e20e8f49",
+      "bytes": 7282190,
+      "resource": "Pixel/dungeons/bethma-richie-mine/data/f4866ebd2e654a5674d69bd523b547c80207c90fc93192e525914f87e20e8f49",
+      "assetType": "TextAsset",
+      "sharedPublished": false,
+      "consumers": [
+        "root-rules"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/tools\\runtime-drafts\\besma-mine2-preview-v20\\candidate-r3\\source-contract\\sounds.json",
+      "sha256": "f6e188e8c9c43ee56f002de15af7377695ed8b2484a4f19c11fd0760bb505555",
+      "bytes": 108339,
+      "resource": "Pixel/dungeons/bethma-richie-mine/data/f6e188e8c9c43ee56f002de15af7377695ed8b2484a4f19c11fd0760bb505555",
+      "assetType": "TextAsset",
+      "sharedPublished": false,
+      "consumers": [
+        "root-sounds"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/tools\\runtime-drafts\\besma-mine2-worldlayer-v20-r1\\data\\besma_secret_red.png",
+      "sha256": "578256da91489d952aa96deb75a24a0de8a983672aa9936e3c656ac97f167edd",
+      "bytes": 21788,
+      "resource": "Pixel/dungeons/bethma-richie-mine/data/578256da91489d952aa96deb75a24a0de8a983672aa9936e3c656ac97f167edd",
+      "assetType": "TextAsset",
+      "sharedPublished": false,
+      "consumers": [
+        "worldLayer-texture"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/tools\\runtime-drafts\\besma-mine2-worldlayer-v20-r1\\data\\document.json",
+      "sha256": "74128606be755391b619f03c9b5630ba70ae1e3cfd905ac93e1bf5972e46897e",
+      "bytes": 2860,
+      "resource": "Pixel/dungeons/bethma-richie-mine/data/74128606be755391b619f03c9b5630ba70ae1e3cfd905ac93e1bf5972e46897e",
+      "assetType": "TextAsset",
+      "sharedPublished": false,
+      "consumers": [
+        "worldLayer-document"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/tools\\runtime-drafts\\mine2-mechanisms-v21\\candidate-r1\\mechanisms-timer-adapter.json",
+      "sha256": "5104ff1791389e9ee0de4f3566fc2a70c6ff71d28e4a0c4328e53c2b12bf8e4f",
+      "bytes": 101914,
+      "resource": "Pixel/dungeons/bethma-richie-mine/data/5104ff1791389e9ee0de4f3566fc2a70c6ff71d28e4a0c4328e53c2b12bf8e4f",
+      "assetType": "TextAsset",
+      "sharedPublished": false,
+      "consumers": [
+        "root-runtimeMechanisms"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/unity\\Assets\\Resources\\Pixel\\music\\music011_boss.ogg",
+      "sha256": "85123135e880f97f1a5f1a7c42433eb91241fcc776bd41b4395a4e320083f068",
+      "bytes": 2787935,
+      "resource": "Pixel/music/music011_boss",
+      "assetType": "AudioClip",
+      "sharedPublished": true,
+      "consumers": [
+        "published-music-2"
+      ]
+    },
+    {
+      "sourcePath": "ProjectInputs/unity\\Assets\\Resources\\Pixel\\music\\music020_stage.ogg",
+      "sha256": "2aaee411a3f051bb88375b3996dca5228c8c3e33abbcb1c779459b9aaec47d31",
+      "bytes": 1677759,
+      "resource": "Pixel/music/music020_stage",
+      "assetType": "AudioClip",
+      "sharedPublished": true,
+      "consumers": [
+        "published-music-0",
+        "published-music-1"
+      ]
+    }
+  ],
+  "aliasCount": 170,
+  "uniqueResources": 169,
+  "knownUniqueBytes": 37733676,
+  "unknownSizeResources": 0,
+  "sourceCombatDeclarations": 47,
+  "sourceActiveCombatDeclarations": 45,
+  "sourceInactiveDeclarations": 21
+}

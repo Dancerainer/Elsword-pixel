@@ -1,0 +1,7516 @@
+{
+  "schema": 1,
+  "originalClientMeasured": false,
+  "scope": "Original mesh/UV/decoded-key single-emitter component sprites, evaluated at 60fps. Geometry and source event colors/sizes/rotations retained.",
+  "limitations": [
+    "Orthographic XY projection; per-component documented view rotation for attached sword.",
+    "Source random values use midpoint; no randomized multi-particle emission, Crash acceleration, template parenting, depth-buffer or exact D3D blend equivalence.",
+    "Ordinary alpha rasterization; source blend declarations remain templates.json for runtime composition.",
+    "The same skill may require several components, emitter transforms, and externally timed spawning. These sheets are not complete original skill recordings."
+  ],
+  "components": [
+    {
+      "id": "wally-missile",
+      "sourceTemplate": "Wally8thMk2MissileRain",
+      "templateSource": {
+        "name": "GameMajorXMeshPlayer.txt",
+        "sha256": "b3927c83e113e3b931f29ca5058063a63440a85d2c211bf335cb1fd4054757d5",
+        "archive": "D:\\elsword-na-2016\\data\\data036.kom",
+        "ordinal": 144,
+        "rawPath": "raw/data/data036.kom/GameMajorXMeshPlayer.txt",
+        "bytes": 3452494,
+        "equivalentSources": [
+          {
+            "archive": "data/data036.kom",
+            "ordinal": 144
+          }
+        ],
+        "offset": 4177247,
+        "compressedSha256": "4dade95be5fe5bf9b413805c18a946fb695fb82217c5cd4e941bcf2f7cae4fe3",
+        "verifiedTargetSha256": "b3927c83e113e3b931f29ca5058063a63440a85d2c211bf335cb1fd4054757d5"
+      },
+      "declarationSha256": "4e9fb7925fec0ba1f57ae08da1858e753c027b7ced385832eeba1e5f7cf1583c",
+      "mesh": "meshes/Missile_WR8.glb",
+      "meshSha256": "effb1790b0fe03af374b7b03e93961ab3f5a64dc63767647783fbd9b94410bc0",
+      "sourceBlend": "D3DBLEND_SRCALPHA",
+      "destinationBlend": "D3DBLEND_INVSRCALPHA",
+      "fps": 60,
+      "durationSeconds": 3.9,
+      "frameCount": 234,
+      "loop": true,
+      "pixelsPerNativeUnit": 0.4,
+      "logicalScaleAtPoint28": 0.7000000000000001,
+      "projection": {
+        "plane": "native XY",
+        "viewYawDegrees": 0,
+        "parentRollDegrees": 0,
+        "originAnchor": "original mesh/template local origin; top-left pixel anchor"
+      },
+      "uniformScalePolicy": "Source Scale multiplied into Size; random scalar/vector values use their midpoint. Double streak/ray azimuths are dispersed deterministically by the runtime emitter.",
+      "nativeXYBounds": [
+        -75.5914532396459,
+        -75.5914532396459,
+        75.58462144027214,
+        75.58462144027214
+      ],
+      "atlas": "wally-missile/atlas-0.png",
+      "pages": [
+        {
+          "file": "wally-missile/atlas-0.png",
+          "width": 2040,
+          "height": 850
+        }
+      ],
+      "frames": [
+        {
+          "frame": 0,
+          "timeSeconds": 0,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            0,
+            0,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 1,
+          "timeSeconds": 0.016666666666666666,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            85,
+            0,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 2,
+          "timeSeconds": 0.03333333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            170,
+            0,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 3,
+          "timeSeconds": 0.05,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            255,
+            0,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 4,
+          "timeSeconds": 0.06666666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            340,
+            0,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 5,
+          "timeSeconds": 0.08333333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            425,
+            0,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 6,
+          "timeSeconds": 0.1,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            510,
+            0,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 7,
+          "timeSeconds": 0.11666666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            595,
+            0,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 8,
+          "timeSeconds": 0.13333333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            680,
+            0,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 9,
+          "timeSeconds": 0.15,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            765,
+            0,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 10,
+          "timeSeconds": 0.16666666666666666,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            850,
+            0,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 11,
+          "timeSeconds": 0.18333333333333332,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            935,
+            0,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 12,
+          "timeSeconds": 0.2,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            1020,
+            0,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 13,
+          "timeSeconds": 0.21666666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            1105,
+            0,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 14,
+          "timeSeconds": 0.23333333333333334,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            1190,
+            0,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 15,
+          "timeSeconds": 0.25,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            1275,
+            0,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 16,
+          "timeSeconds": 0.26666666666666666,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            1360,
+            0,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 17,
+          "timeSeconds": 0.2833333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            1445,
+            0,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 18,
+          "timeSeconds": 0.3,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            1530,
+            0,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 19,
+          "timeSeconds": 0.31666666666666665,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            1615,
+            0,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 20,
+          "timeSeconds": 0.3333333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            1700,
+            0,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 21,
+          "timeSeconds": 0.35,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            1785,
+            0,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 22,
+          "timeSeconds": 0.36666666666666664,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            1870,
+            0,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 23,
+          "timeSeconds": 0.38333333333333336,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            1955,
+            0,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 24,
+          "timeSeconds": 0.4,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            0,
+            85,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 25,
+          "timeSeconds": 0.4166666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            85,
+            85,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 26,
+          "timeSeconds": 0.43333333333333335,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            170,
+            85,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 27,
+          "timeSeconds": 0.45,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            255,
+            85,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 28,
+          "timeSeconds": 0.4666666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            340,
+            85,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 29,
+          "timeSeconds": 0.48333333333333334,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            425,
+            85,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 30,
+          "timeSeconds": 0.5,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            510,
+            85,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 31,
+          "timeSeconds": 0.5166666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            595,
+            85,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 32,
+          "timeSeconds": 0.5333333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            680,
+            85,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 33,
+          "timeSeconds": 0.55,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            765,
+            85,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 34,
+          "timeSeconds": 0.5666666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            850,
+            85,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 35,
+          "timeSeconds": 0.5833333333333334,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            935,
+            85,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 36,
+          "timeSeconds": 0.6,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            1020,
+            85,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 37,
+          "timeSeconds": 0.6166666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            1105,
+            85,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 38,
+          "timeSeconds": 0.6333333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            1190,
+            85,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 39,
+          "timeSeconds": 0.65,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            1275,
+            85,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 40,
+          "timeSeconds": 0.6666666666666666,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            1360,
+            85,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 41,
+          "timeSeconds": 0.6833333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            1445,
+            85,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 42,
+          "timeSeconds": 0.7,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            1530,
+            85,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 43,
+          "timeSeconds": 0.7166666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            1615,
+            85,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 44,
+          "timeSeconds": 0.7333333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            1700,
+            85,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 45,
+          "timeSeconds": 0.75,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            1785,
+            85,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 46,
+          "timeSeconds": 0.7666666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            1870,
+            85,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 47,
+          "timeSeconds": 0.7833333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            1955,
+            85,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 48,
+          "timeSeconds": 0.8,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            0,
+            170,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 49,
+          "timeSeconds": 0.8166666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            85,
+            170,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 50,
+          "timeSeconds": 0.8333333333333334,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            170,
+            170,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 51,
+          "timeSeconds": 0.85,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            255,
+            170,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 52,
+          "timeSeconds": 0.8666666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            340,
+            170,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 53,
+          "timeSeconds": 0.8833333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            425,
+            170,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 54,
+          "timeSeconds": 0.9,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            510,
+            170,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 55,
+          "timeSeconds": 0.9166666666666666,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            595,
+            170,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 56,
+          "timeSeconds": 0.9333333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            680,
+            170,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 57,
+          "timeSeconds": 0.95,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            765,
+            170,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 58,
+          "timeSeconds": 0.9666666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            850,
+            170,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 59,
+          "timeSeconds": 0.9833333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            935,
+            170,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 60,
+          "timeSeconds": 1,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            1020,
+            170,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 61,
+          "timeSeconds": 1.0166666666666666,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            1105,
+            170,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 62,
+          "timeSeconds": 1.0333333333333334,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            1190,
+            170,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 63,
+          "timeSeconds": 1.05,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            1275,
+            170,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 64,
+          "timeSeconds": 1.0666666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            1360,
+            170,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 65,
+          "timeSeconds": 1.0833333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            1445,
+            170,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 66,
+          "timeSeconds": 1.1,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            1530,
+            170,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 67,
+          "timeSeconds": 1.1166666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            1615,
+            170,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 68,
+          "timeSeconds": 1.1333333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            1700,
+            170,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 69,
+          "timeSeconds": 1.15,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            1785,
+            170,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 70,
+          "timeSeconds": 1.1666666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            1870,
+            170,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 71,
+          "timeSeconds": 1.1833333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            1955,
+            170,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 72,
+          "timeSeconds": 1.2,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            0,
+            255,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 73,
+          "timeSeconds": 1.2166666666666666,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            85,
+            255,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 74,
+          "timeSeconds": 1.2333333333333334,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            170,
+            255,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 75,
+          "timeSeconds": 1.25,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            255,
+            255,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 76,
+          "timeSeconds": 1.2666666666666666,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            340,
+            255,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 77,
+          "timeSeconds": 1.2833333333333334,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            425,
+            255,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 78,
+          "timeSeconds": 1.3,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            510,
+            255,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 79,
+          "timeSeconds": 1.3166666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            595,
+            255,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 80,
+          "timeSeconds": 1.3333333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            680,
+            255,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 81,
+          "timeSeconds": 1.35,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            765,
+            255,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 82,
+          "timeSeconds": 1.3666666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            850,
+            255,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 83,
+          "timeSeconds": 1.3833333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            935,
+            255,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 84,
+          "timeSeconds": 1.4,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            1020,
+            255,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 85,
+          "timeSeconds": 1.4166666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            1105,
+            255,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 86,
+          "timeSeconds": 1.4333333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            1190,
+            255,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 87,
+          "timeSeconds": 1.45,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            1275,
+            255,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 88,
+          "timeSeconds": 1.4666666666666666,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            1360,
+            255,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 89,
+          "timeSeconds": 1.4833333333333334,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            1445,
+            255,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 90,
+          "timeSeconds": 1.5,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            1530,
+            255,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 91,
+          "timeSeconds": 1.5166666666666666,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            1615,
+            255,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 92,
+          "timeSeconds": 1.5333333333333334,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            1700,
+            255,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 93,
+          "timeSeconds": 1.55,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            1785,
+            255,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 94,
+          "timeSeconds": 1.5666666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            1870,
+            255,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 95,
+          "timeSeconds": 1.5833333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            1955,
+            255,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 96,
+          "timeSeconds": 1.6,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            0,
+            340,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 97,
+          "timeSeconds": 1.6166666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            85,
+            340,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 98,
+          "timeSeconds": 1.6333333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            170,
+            340,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 99,
+          "timeSeconds": 1.65,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            255,
+            340,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 100,
+          "timeSeconds": 1.6666666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            340,
+            340,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 101,
+          "timeSeconds": 1.6833333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            425,
+            340,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 102,
+          "timeSeconds": 1.7,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            510,
+            340,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 103,
+          "timeSeconds": 1.7166666666666666,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            595,
+            340,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 104,
+          "timeSeconds": 1.7333333333333334,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            680,
+            340,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 105,
+          "timeSeconds": 1.75,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            765,
+            340,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 106,
+          "timeSeconds": 1.7666666666666666,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            850,
+            340,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 107,
+          "timeSeconds": 1.7833333333333334,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            935,
+            340,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 108,
+          "timeSeconds": 1.8,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            1020,
+            340,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 109,
+          "timeSeconds": 1.8166666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            1105,
+            340,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 110,
+          "timeSeconds": 1.8333333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            1190,
+            340,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 111,
+          "timeSeconds": 1.85,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            1275,
+            340,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 112,
+          "timeSeconds": 1.8666666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            1360,
+            340,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 113,
+          "timeSeconds": 1.8833333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            1445,
+            340,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 114,
+          "timeSeconds": 1.9,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            1530,
+            340,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 115,
+          "timeSeconds": 1.9166666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            1615,
+            340,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 116,
+          "timeSeconds": 1.9333333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            1700,
+            340,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 117,
+          "timeSeconds": 1.95,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            1785,
+            340,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 118,
+          "timeSeconds": 1.9666666666666666,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            1870,
+            340,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 119,
+          "timeSeconds": 1.9833333333333334,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            1955,
+            340,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 120,
+          "timeSeconds": 2,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            0,
+            425,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 121,
+          "timeSeconds": 2.0166666666666666,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            85,
+            425,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 122,
+          "timeSeconds": 2.033333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            170,
+            425,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 123,
+          "timeSeconds": 2.05,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            255,
+            425,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 124,
+          "timeSeconds": 2.066666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            340,
+            425,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 125,
+          "timeSeconds": 2.0833333333333335,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            425,
+            425,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 126,
+          "timeSeconds": 2.1,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            510,
+            425,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 127,
+          "timeSeconds": 2.1166666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            595,
+            425,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 128,
+          "timeSeconds": 2.1333333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            680,
+            425,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 129,
+          "timeSeconds": 2.15,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            765,
+            425,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 130,
+          "timeSeconds": 2.1666666666666665,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            850,
+            425,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 131,
+          "timeSeconds": 2.183333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            935,
+            425,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 132,
+          "timeSeconds": 2.2,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            1020,
+            425,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 133,
+          "timeSeconds": 2.216666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            1105,
+            425,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 134,
+          "timeSeconds": 2.2333333333333334,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            1190,
+            425,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 135,
+          "timeSeconds": 2.25,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            1275,
+            425,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 136,
+          "timeSeconds": 2.2666666666666666,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            1360,
+            425,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 137,
+          "timeSeconds": 2.283333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            1445,
+            425,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 138,
+          "timeSeconds": 2.3,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            1530,
+            425,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 139,
+          "timeSeconds": 2.316666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            1615,
+            425,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 140,
+          "timeSeconds": 2.3333333333333335,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            1700,
+            425,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 141,
+          "timeSeconds": 2.35,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            1785,
+            425,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 142,
+          "timeSeconds": 2.3666666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            1870,
+            425,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 143,
+          "timeSeconds": 2.3833333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            1955,
+            425,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 144,
+          "timeSeconds": 2.4,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            0,
+            510,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 145,
+          "timeSeconds": 2.4166666666666665,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            85,
+            510,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 146,
+          "timeSeconds": 2.433333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            170,
+            510,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 147,
+          "timeSeconds": 2.45,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            255,
+            510,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 148,
+          "timeSeconds": 2.466666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            340,
+            510,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 149,
+          "timeSeconds": 2.4833333333333334,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            425,
+            510,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 150,
+          "timeSeconds": 2.5,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            510,
+            510,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 151,
+          "timeSeconds": 2.5166666666666666,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            595,
+            510,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 152,
+          "timeSeconds": 2.533333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            680,
+            510,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 153,
+          "timeSeconds": 2.55,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            765,
+            510,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 154,
+          "timeSeconds": 2.566666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            850,
+            510,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 155,
+          "timeSeconds": 2.5833333333333335,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            935,
+            510,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 156,
+          "timeSeconds": 2.6,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            1020,
+            510,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 157,
+          "timeSeconds": 2.6166666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            1105,
+            510,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 158,
+          "timeSeconds": 2.6333333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            1190,
+            510,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 159,
+          "timeSeconds": 2.65,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            1275,
+            510,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 160,
+          "timeSeconds": 2.6666666666666665,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            1360,
+            510,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 161,
+          "timeSeconds": 2.683333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            1445,
+            510,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 162,
+          "timeSeconds": 2.7,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            1530,
+            510,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 163,
+          "timeSeconds": 2.716666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            1615,
+            510,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 164,
+          "timeSeconds": 2.7333333333333334,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            1700,
+            510,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 165,
+          "timeSeconds": 2.75,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            1785,
+            510,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 166,
+          "timeSeconds": 2.7666666666666666,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            1870,
+            510,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 167,
+          "timeSeconds": 2.783333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            1955,
+            510,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 168,
+          "timeSeconds": 2.8,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            0,
+            595,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 169,
+          "timeSeconds": 2.816666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            85,
+            595,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 170,
+          "timeSeconds": 2.8333333333333335,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            170,
+            595,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 171,
+          "timeSeconds": 2.85,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            255,
+            595,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 172,
+          "timeSeconds": 2.8666666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            340,
+            595,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 173,
+          "timeSeconds": 2.8833333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            425,
+            595,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 174,
+          "timeSeconds": 2.9,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            510,
+            595,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 175,
+          "timeSeconds": 2.9166666666666665,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            595,
+            595,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 176,
+          "timeSeconds": 2.933333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            680,
+            595,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 177,
+          "timeSeconds": 2.95,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            765,
+            595,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 178,
+          "timeSeconds": 2.966666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            850,
+            595,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 179,
+          "timeSeconds": 2.9833333333333334,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            935,
+            595,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 180,
+          "timeSeconds": 3,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            1020,
+            595,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 181,
+          "timeSeconds": 3.0166666666666666,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            1105,
+            595,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 182,
+          "timeSeconds": 3.033333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            1190,
+            595,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 183,
+          "timeSeconds": 3.05,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            1275,
+            595,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 184,
+          "timeSeconds": 3.066666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            1360,
+            595,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 185,
+          "timeSeconds": 3.0833333333333335,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            1445,
+            595,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 186,
+          "timeSeconds": 3.1,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            1530,
+            595,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 187,
+          "timeSeconds": 3.1166666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            1615,
+            595,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 188,
+          "timeSeconds": 3.1333333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            1700,
+            595,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 189,
+          "timeSeconds": 3.15,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            1785,
+            595,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 190,
+          "timeSeconds": 3.1666666666666665,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            1870,
+            595,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 191,
+          "timeSeconds": 3.183333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            1955,
+            595,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 192,
+          "timeSeconds": 3.2,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            0,
+            680,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 193,
+          "timeSeconds": 3.216666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            85,
+            680,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 194,
+          "timeSeconds": 3.2333333333333334,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            170,
+            680,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 195,
+          "timeSeconds": 3.25,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            255,
+            680,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 196,
+          "timeSeconds": 3.2666666666666666,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            340,
+            680,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 197,
+          "timeSeconds": 3.283333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            425,
+            680,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 198,
+          "timeSeconds": 3.3,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            510,
+            680,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 199,
+          "timeSeconds": 3.316666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            595,
+            680,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 200,
+          "timeSeconds": 3.3333333333333335,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            680,
+            680,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 201,
+          "timeSeconds": 3.35,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            765,
+            680,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 202,
+          "timeSeconds": 3.3666666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            850,
+            680,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 203,
+          "timeSeconds": 3.3833333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            935,
+            680,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 204,
+          "timeSeconds": 3.4,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            1020,
+            680,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 205,
+          "timeSeconds": 3.4166666666666665,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            1105,
+            680,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 206,
+          "timeSeconds": 3.433333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            1190,
+            680,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 207,
+          "timeSeconds": 3.45,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            1275,
+            680,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 208,
+          "timeSeconds": 3.466666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            1360,
+            680,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 209,
+          "timeSeconds": 3.4833333333333334,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            1445,
+            680,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 210,
+          "timeSeconds": 3.5,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            1530,
+            680,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 211,
+          "timeSeconds": 3.5166666666666666,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            1615,
+            680,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 212,
+          "timeSeconds": 3.533333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            1700,
+            680,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 213,
+          "timeSeconds": 3.55,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            1785,
+            680,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 214,
+          "timeSeconds": 3.566666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            1870,
+            680,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 215,
+          "timeSeconds": 3.5833333333333335,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            1955,
+            680,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 216,
+          "timeSeconds": 3.6,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            0,
+            765,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 217,
+          "timeSeconds": 3.6166666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            85,
+            765,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 218,
+          "timeSeconds": 3.6333333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            170,
+            765,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 219,
+          "timeSeconds": 3.65,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            255,
+            765,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 220,
+          "timeSeconds": 3.6666666666666665,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            340,
+            765,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 221,
+          "timeSeconds": 3.683333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            425,
+            765,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 222,
+          "timeSeconds": 3.7,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            510,
+            765,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 223,
+          "timeSeconds": 3.716666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            595,
+            765,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 224,
+          "timeSeconds": 3.7333333333333334,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            680,
+            765,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 225,
+          "timeSeconds": 3.75,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            765,
+            765,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 226,
+          "timeSeconds": 3.7666666666666666,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            850,
+            765,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 227,
+          "timeSeconds": 3.783333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            935,
+            765,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 228,
+          "timeSeconds": 3.8,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            1020,
+            765,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 229,
+          "timeSeconds": 3.816666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            1105,
+            765,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 230,
+          "timeSeconds": 3.8333333333333335,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            1190,
+            765,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 231,
+          "timeSeconds": 3.85,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            1275,
+            765,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 232,
+          "timeSeconds": 3.8666666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            1360,
+            765,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        },
+        {
+          "frame": 233,
+          "timeSeconds": 3.8833333333333333,
+          "durationSeconds": 0.016666666666666607,
+          "atlas": "wally-missile/atlas-0.png",
+          "rect": [
+            1445,
+            765,
+            85,
+            85
+          ],
+          "anchor": [
+            42.23658129585836,
+            42.233848576108855
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wally-laser",
+      "sourceTemplate": "SpecialAttack_WR8_Mk2",
+      "templateSource": {
+        "name": "GameMajorXMeshPlayer.txt",
+        "sha256": "b3927c83e113e3b931f29ca5058063a63440a85d2c211bf335cb1fd4054757d5",
+        "archive": "D:\\elsword-na-2016\\data\\data036.kom",
+        "ordinal": 144,
+        "rawPath": "raw/data/data036.kom/GameMajorXMeshPlayer.txt",
+        "bytes": 3452494,
+        "equivalentSources": [
+          {
+            "archive": "data/data036.kom",
+            "ordinal": 144
+          }
+        ],
+        "offset": 4177247,
+        "compressedSha256": "4dade95be5fe5bf9b413805c18a946fb695fb82217c5cd4e941bcf2f7cae4fe3",
+        "verifiedTargetSha256": "b3927c83e113e3b931f29ca5058063a63440a85d2c211bf335cb1fd4054757d5"
+      },
+      "declarationSha256": "f1760882be15f174da58a4a705919089da92dcb201d5a5aae966c8ea2dd65aef",
+      "mesh": "meshes/SpecialAttack_WR8_Mk2.glb",
+      "meshSha256": "59fe3d3fdcd0a7edb162c19cd045eb317d9e111acf18e8ecd2ac717e36da999c",
+      "sourceBlend": "D3DBLEND_SRCALPHA",
+      "destinationBlend": "D3DBLEND_DESTALPHA",
+      "fps": 60,
+      "durationSeconds": 1.9666666666666666,
+      "frameCount": 118,
+      "loop": false,
+      "pixelsPerNativeUnit": 0.053520722756084965,
+      "logicalScaleAtPoint28": 5.231618438264939,
+      "projection": {
+        "plane": "native XY",
+        "viewYawDegrees": 0,
+        "parentRollDegrees": 0,
+        "originAnchor": "original mesh/template local origin; top-left pixel anchor"
+      },
+      "uniformScalePolicy": "Source Scale multiplied into Size; random scalar/vector values use their midpoint. Double streak/ray azimuths are dispersed deterministically by the runtime emitter.",
+      "nativeXYBounds": [
+        -24.740636671478114,
+        -1268.548805619651,
+        4310.028926462328,
+        1572.4724946718702
+      ],
+      "atlas": "wally-laser/atlas-0.png",
+      "pages": [
+        {
+          "file": "wally-laser/atlas-0.png",
+          "width": 2048,
+          "height": 1947
+        },
+        {
+          "file": "wally-laser/atlas-1.png",
+          "width": 2048,
+          "height": 708
+        }
+      ],
+      "frames": [
+        {
+          "frame": 0,
+          "timeSeconds": 0,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-laser/atlas-0.png",
+          "rect": [
+            0,
+            0,
+            256,
+            177
+          ],
+          "anchor": [
+            13.32413675610321,
+            96.15986442890245
+          ]
+        },
+        {
+          "frame": 1,
+          "timeSeconds": 0.016666666666666666,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-laser/atlas-0.png",
+          "rect": [
+            256,
+            0,
+            256,
+            177
+          ],
+          "anchor": [
+            13.32413675610321,
+            96.15986442890245
+          ]
+        },
+        {
+          "frame": 2,
+          "timeSeconds": 0.03333333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-laser/atlas-0.png",
+          "rect": [
+            512,
+            0,
+            256,
+            177
+          ],
+          "anchor": [
+            13.32413675610321,
+            96.15986442890245
+          ]
+        },
+        {
+          "frame": 3,
+          "timeSeconds": 0.05,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-laser/atlas-0.png",
+          "rect": [
+            768,
+            0,
+            256,
+            177
+          ],
+          "anchor": [
+            13.32413675610321,
+            96.15986442890245
+          ]
+        },
+        {
+          "frame": 4,
+          "timeSeconds": 0.06666666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-laser/atlas-0.png",
+          "rect": [
+            1024,
+            0,
+            256,
+            177
+          ],
+          "anchor": [
+            13.32413675610321,
+            96.15986442890245
+          ]
+        },
+        {
+          "frame": 5,
+          "timeSeconds": 0.08333333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-laser/atlas-0.png",
+          "rect": [
+            1280,
+            0,
+            256,
+            177
+          ],
+          "anchor": [
+            13.32413675610321,
+            96.15986442890245
+          ]
+        },
+        {
+          "frame": 6,
+          "timeSeconds": 0.1,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-laser/atlas-0.png",
+          "rect": [
+            1536,
+            0,
+            256,
+            177
+          ],
+          "anchor": [
+            13.32413675610321,
+            96.15986442890245
+          ]
+        },
+        {
+          "frame": 7,
+          "timeSeconds": 0.11666666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-laser/atlas-0.png",
+          "rect": [
+            1792,
+            0,
+            256,
+            177
+          ],
+          "anchor": [
+            13.32413675610321,
+            96.15986442890245
+          ]
+        },
+        {
+          "frame": 8,
+          "timeSeconds": 0.13333333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-laser/atlas-0.png",
+          "rect": [
+            0,
+            177,
+            256,
+            177
+          ],
+          "anchor": [
+            13.32413675610321,
+            96.15986442890245
+          ]
+        },
+        {
+          "frame": 9,
+          "timeSeconds": 0.15,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-laser/atlas-0.png",
+          "rect": [
+            256,
+            177,
+            256,
+            177
+          ],
+          "anchor": [
+            13.32413675610321,
+            96.15986442890245
+          ]
+        },
+        {
+          "frame": 10,
+          "timeSeconds": 0.16666666666666666,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-laser/atlas-0.png",
+          "rect": [
+            512,
+            177,
+            256,
+            177
+          ],
+          "anchor": [
+            13.32413675610321,
+            96.15986442890245
+          ]
+        },
+        {
+          "frame": 11,
+          "timeSeconds": 0.18333333333333332,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-laser/atlas-0.png",
+          "rect": [
+            768,
+            177,
+            256,
+            177
+          ],
+          "anchor": [
+            13.32413675610321,
+            96.15986442890245
+          ]
+        },
+        {
+          "frame": 12,
+          "timeSeconds": 0.2,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-laser/atlas-0.png",
+          "rect": [
+            1024,
+            177,
+            256,
+            177
+          ],
+          "anchor": [
+            13.32413675610321,
+            96.15986442890245
+          ]
+        },
+        {
+          "frame": 13,
+          "timeSeconds": 0.21666666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-laser/atlas-0.png",
+          "rect": [
+            1280,
+            177,
+            256,
+            177
+          ],
+          "anchor": [
+            13.32413675610321,
+            96.15986442890245
+          ]
+        },
+        {
+          "frame": 14,
+          "timeSeconds": 0.23333333333333334,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-laser/atlas-0.png",
+          "rect": [
+            1536,
+            177,
+            256,
+            177
+          ],
+          "anchor": [
+            13.32413675610321,
+            96.15986442890245
+          ]
+        },
+        {
+          "frame": 15,
+          "timeSeconds": 0.25,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-laser/atlas-0.png",
+          "rect": [
+            1792,
+            177,
+            256,
+            177
+          ],
+          "anchor": [
+            13.32413675610321,
+            96.15986442890245
+          ]
+        },
+        {
+          "frame": 16,
+          "timeSeconds": 0.26666666666666666,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-laser/atlas-0.png",
+          "rect": [
+            0,
+            354,
+            256,
+            177
+          ],
+          "anchor": [
+            13.32413675610321,
+            96.15986442890245
+          ]
+        },
+        {
+          "frame": 17,
+          "timeSeconds": 0.2833333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-laser/atlas-0.png",
+          "rect": [
+            256,
+            354,
+            256,
+            177
+          ],
+          "anchor": [
+            13.32413675610321,
+            96.15986442890245
+          ]
+        },
+        {
+          "frame": 18,
+          "timeSeconds": 0.3,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-laser/atlas-0.png",
+          "rect": [
+            512,
+            354,
+            256,
+            177
+          ],
+          "anchor": [
+            13.32413675610321,
+            96.15986442890245
+          ]
+        },
+        {
+          "frame": 19,
+          "timeSeconds": 0.31666666666666665,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-laser/atlas-0.png",
+          "rect": [
+            768,
+            354,
+            256,
+            177
+          ],
+          "anchor": [
+            13.32413675610321,
+            96.15986442890245
+          ]
+        },
+        {
+          "frame": 20,
+          "timeSeconds": 0.3333333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-laser/atlas-0.png",
+          "rect": [
+            1024,
+            354,
+            256,
+            177
+          ],
+          "anchor": [
+            13.32413675610321,
+            96.15986442890245
+          ]
+        },
+        {
+          "frame": 21,
+          "timeSeconds": 0.35,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-laser/atlas-0.png",
+          "rect": [
+            1280,
+            354,
+            256,
+            177
+          ],
+          "anchor": [
+            13.32413675610321,
+            96.15986442890245
+          ]
+        },
+        {
+          "frame": 22,
+          "timeSeconds": 0.36666666666666664,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-laser/atlas-0.png",
+          "rect": [
+            1536,
+            354,
+            256,
+            177
+          ],
+          "anchor": [
+            13.32413675610321,
+            96.15986442890245
+          ]
+        },
+        {
+          "frame": 23,
+          "timeSeconds": 0.38333333333333336,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-laser/atlas-0.png",
+          "rect": [
+            1792,
+            354,
+            256,
+            177
+          ],
+          "anchor": [
+            13.32413675610321,
+            96.15986442890245
+          ]
+        },
+        {
+          "frame": 24,
+          "timeSeconds": 0.4,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-laser/atlas-0.png",
+          "rect": [
+            0,
+            531,
+            256,
+            177
+          ],
+          "anchor": [
+            13.32413675610321,
+            96.15986442890245
+          ]
+        },
+        {
+          "frame": 25,
+          "timeSeconds": 0.4166666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-laser/atlas-0.png",
+          "rect": [
+            256,
+            531,
+            256,
+            177
+          ],
+          "anchor": [
+            13.32413675610321,
+            96.15986442890245
+          ]
+        },
+        {
+          "frame": 26,
+          "timeSeconds": 0.43333333333333335,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-laser/atlas-0.png",
+          "rect": [
+            512,
+            531,
+            256,
+            177
+          ],
+          "anchor": [
+            13.32413675610321,
+            96.15986442890245
+          ]
+        },
+        {
+          "frame": 27,
+          "timeSeconds": 0.45,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-laser/atlas-0.png",
+          "rect": [
+            768,
+            531,
+            256,
+            177
+          ],
+          "anchor": [
+            13.32413675610321,
+            96.15986442890245
+          ]
+        },
+        {
+          "frame": 28,
+          "timeSeconds": 0.4666666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-laser/atlas-0.png",
+          "rect": [
+            1024,
+            531,
+            256,
+            177
+          ],
+          "anchor": [
+            13.32413675610321,
+            96.15986442890245
+          ]
+        },
+        {
+          "frame": 29,
+          "timeSeconds": 0.48333333333333334,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-laser/atlas-0.png",
+          "rect": [
+            1280,
+            531,
+            256,
+            177
+          ],
+          "anchor": [
+            13.32413675610321,
+            96.15986442890245
+          ]
+        },
+        {
+          "frame": 30,
+          "timeSeconds": 0.5,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-laser/atlas-0.png",
+          "rect": [
+            1536,
+            531,
+            256,
+            177
+          ],
+          "anchor": [
+            13.32413675610321,
+            96.15986442890245
+          ]
+        },
+        {
+          "frame": 31,
+          "timeSeconds": 0.5166666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-laser/atlas-0.png",
+          "rect": [
+            1792,
+            531,
+            256,
+            177
+          ],
+          "anchor": [
+            13.32413675610321,
+            96.15986442890245
+          ]
+        },
+        {
+          "frame": 32,
+          "timeSeconds": 0.5333333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-laser/atlas-0.png",
+          "rect": [
+            0,
+            708,
+            256,
+            177
+          ],
+          "anchor": [
+            13.32413675610321,
+            96.15986442890245
+          ]
+        },
+        {
+          "frame": 33,
+          "timeSeconds": 0.55,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-laser/atlas-0.png",
+          "rect": [
+            256,
+            708,
+            256,
+            177
+          ],
+          "anchor": [
+            13.32413675610321,
+            96.15986442890245
+          ]
+        },
+        {
+          "frame": 34,
+          "timeSeconds": 0.5666666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-laser/atlas-0.png",
+          "rect": [
+            512,
+            708,
+            256,
+            177
+          ],
+          "anchor": [
+            13.32413675610321,
+            96.15986442890245
+          ]
+        },
+        {
+          "frame": 35,
+          "timeSeconds": 0.5833333333333334,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-laser/atlas-0.png",
+          "rect": [
+            768,
+            708,
+            256,
+            177
+          ],
+          "anchor": [
+            13.32413675610321,
+            96.15986442890245
+          ]
+        },
+        {
+          "frame": 36,
+          "timeSeconds": 0.6,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-laser/atlas-0.png",
+          "rect": [
+            1024,
+            708,
+            256,
+            177
+          ],
+          "anchor": [
+            13.32413675610321,
+            96.15986442890245
+          ]
+        },
+        {
+          "frame": 37,
+          "timeSeconds": 0.6166666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-laser/atlas-0.png",
+          "rect": [
+            1280,
+            708,
+            256,
+            177
+          ],
+          "anchor": [
+            13.32413675610321,
+            96.15986442890245
+          ]
+        },
+        {
+          "frame": 38,
+          "timeSeconds": 0.6333333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-laser/atlas-0.png",
+          "rect": [
+            1536,
+            708,
+            256,
+            177
+          ],
+          "anchor": [
+            13.32413675610321,
+            96.15986442890245
+          ]
+        },
+        {
+          "frame": 39,
+          "timeSeconds": 0.65,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-laser/atlas-0.png",
+          "rect": [
+            1792,
+            708,
+            256,
+            177
+          ],
+          "anchor": [
+            13.32413675610321,
+            96.15986442890245
+          ]
+        },
+        {
+          "frame": 40,
+          "timeSeconds": 0.6666666666666666,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-laser/atlas-0.png",
+          "rect": [
+            0,
+            885,
+            256,
+            177
+          ],
+          "anchor": [
+            13.32413675610321,
+            96.15986442890245
+          ]
+        },
+        {
+          "frame": 41,
+          "timeSeconds": 0.6833333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-laser/atlas-0.png",
+          "rect": [
+            256,
+            885,
+            256,
+            177
+          ],
+          "anchor": [
+            13.32413675610321,
+            96.15986442890245
+          ]
+        },
+        {
+          "frame": 42,
+          "timeSeconds": 0.7,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-laser/atlas-0.png",
+          "rect": [
+            512,
+            885,
+            256,
+            177
+          ],
+          "anchor": [
+            13.32413675610321,
+            96.15986442890245
+          ]
+        },
+        {
+          "frame": 43,
+          "timeSeconds": 0.7166666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-laser/atlas-0.png",
+          "rect": [
+            768,
+            885,
+            256,
+            177
+          ],
+          "anchor": [
+            13.32413675610321,
+            96.15986442890245
+          ]
+        },
+        {
+          "frame": 44,
+          "timeSeconds": 0.7333333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-laser/atlas-0.png",
+          "rect": [
+            1024,
+            885,
+            256,
+            177
+          ],
+          "anchor": [
+            13.32413675610321,
+            96.15986442890245
+          ]
+        },
+        {
+          "frame": 45,
+          "timeSeconds": 0.75,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-laser/atlas-0.png",
+          "rect": [
+            1280,
+            885,
+            256,
+            177
+          ],
+          "anchor": [
+            13.32413675610321,
+            96.15986442890245
+          ]
+        },
+        {
+          "frame": 46,
+          "timeSeconds": 0.7666666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-laser/atlas-0.png",
+          "rect": [
+            1536,
+            885,
+            256,
+            177
+          ],
+          "anchor": [
+            13.32413675610321,
+            96.15986442890245
+          ]
+        },
+        {
+          "frame": 47,
+          "timeSeconds": 0.7833333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-laser/atlas-0.png",
+          "rect": [
+            1792,
+            885,
+            256,
+            177
+          ],
+          "anchor": [
+            13.32413675610321,
+            96.15986442890245
+          ]
+        },
+        {
+          "frame": 48,
+          "timeSeconds": 0.8,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-laser/atlas-0.png",
+          "rect": [
+            0,
+            1062,
+            256,
+            177
+          ],
+          "anchor": [
+            13.32413675610321,
+            96.15986442890245
+          ]
+        },
+        {
+          "frame": 49,
+          "timeSeconds": 0.8166666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-laser/atlas-0.png",
+          "rect": [
+            256,
+            1062,
+            256,
+            177
+          ],
+          "anchor": [
+            13.32413675610321,
+            96.15986442890245
+          ]
+        },
+        {
+          "frame": 50,
+          "timeSeconds": 0.8333333333333334,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-laser/atlas-0.png",
+          "rect": [
+            512,
+            1062,
+            256,
+            177
+          ],
+          "anchor": [
+            13.32413675610321,
+            96.15986442890245
+          ]
+        },
+        {
+          "frame": 51,
+          "timeSeconds": 0.85,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-laser/atlas-0.png",
+          "rect": [
+            768,
+            1062,
+            256,
+            177
+          ],
+          "anchor": [
+            13.32413675610321,
+            96.15986442890245
+          ]
+        },
+        {
+          "frame": 52,
+          "timeSeconds": 0.8666666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-laser/atlas-0.png",
+          "rect": [
+            1024,
+            1062,
+            256,
+            177
+          ],
+          "anchor": [
+            13.32413675610321,
+            96.15986442890245
+          ]
+        },
+        {
+          "frame": 53,
+          "timeSeconds": 0.8833333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-laser/atlas-0.png",
+          "rect": [
+            1280,
+            1062,
+            256,
+            177
+          ],
+          "anchor": [
+            13.32413675610321,
+            96.15986442890245
+          ]
+        },
+        {
+          "frame": 54,
+          "timeSeconds": 0.9,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-laser/atlas-0.png",
+          "rect": [
+            1536,
+            1062,
+            256,
+            177
+          ],
+          "anchor": [
+            13.32413675610321,
+            96.15986442890245
+          ]
+        },
+        {
+          "frame": 55,
+          "timeSeconds": 0.9166666666666666,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-laser/atlas-0.png",
+          "rect": [
+            1792,
+            1062,
+            256,
+            177
+          ],
+          "anchor": [
+            13.32413675610321,
+            96.15986442890245
+          ]
+        },
+        {
+          "frame": 56,
+          "timeSeconds": 0.9333333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-laser/atlas-0.png",
+          "rect": [
+            0,
+            1239,
+            256,
+            177
+          ],
+          "anchor": [
+            13.32413675610321,
+            96.15986442890245
+          ]
+        },
+        {
+          "frame": 57,
+          "timeSeconds": 0.95,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-laser/atlas-0.png",
+          "rect": [
+            256,
+            1239,
+            256,
+            177
+          ],
+          "anchor": [
+            13.32413675610321,
+            96.15986442890245
+          ]
+        },
+        {
+          "frame": 58,
+          "timeSeconds": 0.9666666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-laser/atlas-0.png",
+          "rect": [
+            512,
+            1239,
+            256,
+            177
+          ],
+          "anchor": [
+            13.32413675610321,
+            96.15986442890245
+          ]
+        },
+        {
+          "frame": 59,
+          "timeSeconds": 0.9833333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-laser/atlas-0.png",
+          "rect": [
+            768,
+            1239,
+            256,
+            177
+          ],
+          "anchor": [
+            13.32413675610321,
+            96.15986442890245
+          ]
+        },
+        {
+          "frame": 60,
+          "timeSeconds": 1,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-laser/atlas-0.png",
+          "rect": [
+            1024,
+            1239,
+            256,
+            177
+          ],
+          "anchor": [
+            13.32413675610321,
+            96.15986442890245
+          ]
+        },
+        {
+          "frame": 61,
+          "timeSeconds": 1.0166666666666666,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-laser/atlas-0.png",
+          "rect": [
+            1280,
+            1239,
+            256,
+            177
+          ],
+          "anchor": [
+            13.32413675610321,
+            96.15986442890245
+          ]
+        },
+        {
+          "frame": 62,
+          "timeSeconds": 1.0333333333333334,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-laser/atlas-0.png",
+          "rect": [
+            1536,
+            1239,
+            256,
+            177
+          ],
+          "anchor": [
+            13.32413675610321,
+            96.15986442890245
+          ]
+        },
+        {
+          "frame": 63,
+          "timeSeconds": 1.05,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-laser/atlas-0.png",
+          "rect": [
+            1792,
+            1239,
+            256,
+            177
+          ],
+          "anchor": [
+            13.32413675610321,
+            96.15986442890245
+          ]
+        },
+        {
+          "frame": 64,
+          "timeSeconds": 1.0666666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-laser/atlas-0.png",
+          "rect": [
+            0,
+            1416,
+            256,
+            177
+          ],
+          "anchor": [
+            13.32413675610321,
+            96.15986442890245
+          ]
+        },
+        {
+          "frame": 65,
+          "timeSeconds": 1.0833333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-laser/atlas-0.png",
+          "rect": [
+            256,
+            1416,
+            256,
+            177
+          ],
+          "anchor": [
+            13.32413675610321,
+            96.15986442890245
+          ]
+        },
+        {
+          "frame": 66,
+          "timeSeconds": 1.1,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-laser/atlas-0.png",
+          "rect": [
+            512,
+            1416,
+            256,
+            177
+          ],
+          "anchor": [
+            13.32413675610321,
+            96.15986442890245
+          ]
+        },
+        {
+          "frame": 67,
+          "timeSeconds": 1.1166666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-laser/atlas-0.png",
+          "rect": [
+            768,
+            1416,
+            256,
+            177
+          ],
+          "anchor": [
+            13.32413675610321,
+            96.15986442890245
+          ]
+        },
+        {
+          "frame": 68,
+          "timeSeconds": 1.1333333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-laser/atlas-0.png",
+          "rect": [
+            1024,
+            1416,
+            256,
+            177
+          ],
+          "anchor": [
+            13.32413675610321,
+            96.15986442890245
+          ]
+        },
+        {
+          "frame": 69,
+          "timeSeconds": 1.15,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-laser/atlas-0.png",
+          "rect": [
+            1280,
+            1416,
+            256,
+            177
+          ],
+          "anchor": [
+            13.32413675610321,
+            96.15986442890245
+          ]
+        },
+        {
+          "frame": 70,
+          "timeSeconds": 1.1666666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-laser/atlas-0.png",
+          "rect": [
+            1536,
+            1416,
+            256,
+            177
+          ],
+          "anchor": [
+            13.32413675610321,
+            96.15986442890245
+          ]
+        },
+        {
+          "frame": 71,
+          "timeSeconds": 1.1833333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-laser/atlas-0.png",
+          "rect": [
+            1792,
+            1416,
+            256,
+            177
+          ],
+          "anchor": [
+            13.32413675610321,
+            96.15986442890245
+          ]
+        },
+        {
+          "frame": 72,
+          "timeSeconds": 1.2,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-laser/atlas-0.png",
+          "rect": [
+            0,
+            1593,
+            256,
+            177
+          ],
+          "anchor": [
+            13.32413675610321,
+            96.15986442890245
+          ]
+        },
+        {
+          "frame": 73,
+          "timeSeconds": 1.2166666666666666,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-laser/atlas-0.png",
+          "rect": [
+            256,
+            1593,
+            256,
+            177
+          ],
+          "anchor": [
+            13.32413675610321,
+            96.15986442890245
+          ]
+        },
+        {
+          "frame": 74,
+          "timeSeconds": 1.2333333333333334,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-laser/atlas-0.png",
+          "rect": [
+            512,
+            1593,
+            256,
+            177
+          ],
+          "anchor": [
+            13.32413675610321,
+            96.15986442890245
+          ]
+        },
+        {
+          "frame": 75,
+          "timeSeconds": 1.25,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-laser/atlas-0.png",
+          "rect": [
+            768,
+            1593,
+            256,
+            177
+          ],
+          "anchor": [
+            13.32413675610321,
+            96.15986442890245
+          ]
+        },
+        {
+          "frame": 76,
+          "timeSeconds": 1.2666666666666666,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-laser/atlas-0.png",
+          "rect": [
+            1024,
+            1593,
+            256,
+            177
+          ],
+          "anchor": [
+            13.32413675610321,
+            96.15986442890245
+          ]
+        },
+        {
+          "frame": 77,
+          "timeSeconds": 1.2833333333333334,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-laser/atlas-0.png",
+          "rect": [
+            1280,
+            1593,
+            256,
+            177
+          ],
+          "anchor": [
+            13.32413675610321,
+            96.15986442890245
+          ]
+        },
+        {
+          "frame": 78,
+          "timeSeconds": 1.3,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-laser/atlas-0.png",
+          "rect": [
+            1536,
+            1593,
+            256,
+            177
+          ],
+          "anchor": [
+            13.32413675610321,
+            96.15986442890245
+          ]
+        },
+        {
+          "frame": 79,
+          "timeSeconds": 1.3166666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-laser/atlas-0.png",
+          "rect": [
+            1792,
+            1593,
+            256,
+            177
+          ],
+          "anchor": [
+            13.32413675610321,
+            96.15986442890245
+          ]
+        },
+        {
+          "frame": 80,
+          "timeSeconds": 1.3333333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-laser/atlas-0.png",
+          "rect": [
+            0,
+            1770,
+            256,
+            177
+          ],
+          "anchor": [
+            13.32413675610321,
+            96.15986442890245
+          ]
+        },
+        {
+          "frame": 81,
+          "timeSeconds": 1.35,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-laser/atlas-0.png",
+          "rect": [
+            256,
+            1770,
+            256,
+            177
+          ],
+          "anchor": [
+            13.32413675610321,
+            96.15986442890245
+          ]
+        },
+        {
+          "frame": 82,
+          "timeSeconds": 1.3666666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-laser/atlas-0.png",
+          "rect": [
+            512,
+            1770,
+            256,
+            177
+          ],
+          "anchor": [
+            13.32413675610321,
+            96.15986442890245
+          ]
+        },
+        {
+          "frame": 83,
+          "timeSeconds": 1.3833333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-laser/atlas-0.png",
+          "rect": [
+            768,
+            1770,
+            256,
+            177
+          ],
+          "anchor": [
+            13.32413675610321,
+            96.15986442890245
+          ]
+        },
+        {
+          "frame": 84,
+          "timeSeconds": 1.4,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-laser/atlas-0.png",
+          "rect": [
+            1024,
+            1770,
+            256,
+            177
+          ],
+          "anchor": [
+            13.32413675610321,
+            96.15986442890245
+          ]
+        },
+        {
+          "frame": 85,
+          "timeSeconds": 1.4166666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-laser/atlas-0.png",
+          "rect": [
+            1280,
+            1770,
+            256,
+            177
+          ],
+          "anchor": [
+            13.32413675610321,
+            96.15986442890245
+          ]
+        },
+        {
+          "frame": 86,
+          "timeSeconds": 1.4333333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-laser/atlas-0.png",
+          "rect": [
+            1536,
+            1770,
+            256,
+            177
+          ],
+          "anchor": [
+            13.32413675610321,
+            96.15986442890245
+          ]
+        },
+        {
+          "frame": 87,
+          "timeSeconds": 1.45,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-laser/atlas-0.png",
+          "rect": [
+            1792,
+            1770,
+            256,
+            177
+          ],
+          "anchor": [
+            13.32413675610321,
+            96.15986442890245
+          ]
+        },
+        {
+          "frame": 88,
+          "timeSeconds": 1.4666666666666666,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-laser/atlas-1.png",
+          "rect": [
+            0,
+            0,
+            256,
+            177
+          ],
+          "anchor": [
+            13.32413675610321,
+            96.15986442890245
+          ]
+        },
+        {
+          "frame": 89,
+          "timeSeconds": 1.4833333333333334,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-laser/atlas-1.png",
+          "rect": [
+            256,
+            0,
+            256,
+            177
+          ],
+          "anchor": [
+            13.32413675610321,
+            96.15986442890245
+          ]
+        },
+        {
+          "frame": 90,
+          "timeSeconds": 1.5,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-laser/atlas-1.png",
+          "rect": [
+            512,
+            0,
+            256,
+            177
+          ],
+          "anchor": [
+            13.32413675610321,
+            96.15986442890245
+          ]
+        },
+        {
+          "frame": 91,
+          "timeSeconds": 1.5166666666666666,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-laser/atlas-1.png",
+          "rect": [
+            768,
+            0,
+            256,
+            177
+          ],
+          "anchor": [
+            13.32413675610321,
+            96.15986442890245
+          ]
+        },
+        {
+          "frame": 92,
+          "timeSeconds": 1.5333333333333334,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-laser/atlas-1.png",
+          "rect": [
+            1024,
+            0,
+            256,
+            177
+          ],
+          "anchor": [
+            13.32413675610321,
+            96.15986442890245
+          ]
+        },
+        {
+          "frame": 93,
+          "timeSeconds": 1.55,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-laser/atlas-1.png",
+          "rect": [
+            1280,
+            0,
+            256,
+            177
+          ],
+          "anchor": [
+            13.32413675610321,
+            96.15986442890245
+          ]
+        },
+        {
+          "frame": 94,
+          "timeSeconds": 1.5666666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-laser/atlas-1.png",
+          "rect": [
+            1536,
+            0,
+            256,
+            177
+          ],
+          "anchor": [
+            13.32413675610321,
+            96.15986442890245
+          ]
+        },
+        {
+          "frame": 95,
+          "timeSeconds": 1.5833333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-laser/atlas-1.png",
+          "rect": [
+            1792,
+            0,
+            256,
+            177
+          ],
+          "anchor": [
+            13.32413675610321,
+            96.15986442890245
+          ]
+        },
+        {
+          "frame": 96,
+          "timeSeconds": 1.6,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-laser/atlas-1.png",
+          "rect": [
+            0,
+            177,
+            256,
+            177
+          ],
+          "anchor": [
+            13.32413675610321,
+            96.15986442890245
+          ]
+        },
+        {
+          "frame": 97,
+          "timeSeconds": 1.6166666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-laser/atlas-1.png",
+          "rect": [
+            256,
+            177,
+            256,
+            177
+          ],
+          "anchor": [
+            13.32413675610321,
+            96.15986442890245
+          ]
+        },
+        {
+          "frame": 98,
+          "timeSeconds": 1.6333333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-laser/atlas-1.png",
+          "rect": [
+            512,
+            177,
+            256,
+            177
+          ],
+          "anchor": [
+            13.32413675610321,
+            96.15986442890245
+          ]
+        },
+        {
+          "frame": 99,
+          "timeSeconds": 1.65,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-laser/atlas-1.png",
+          "rect": [
+            768,
+            177,
+            256,
+            177
+          ],
+          "anchor": [
+            13.32413675610321,
+            96.15986442890245
+          ]
+        },
+        {
+          "frame": 100,
+          "timeSeconds": 1.6666666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-laser/atlas-1.png",
+          "rect": [
+            1024,
+            177,
+            256,
+            177
+          ],
+          "anchor": [
+            13.32413675610321,
+            96.15986442890245
+          ]
+        },
+        {
+          "frame": 101,
+          "timeSeconds": 1.6833333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-laser/atlas-1.png",
+          "rect": [
+            1280,
+            177,
+            256,
+            177
+          ],
+          "anchor": [
+            13.32413675610321,
+            96.15986442890245
+          ]
+        },
+        {
+          "frame": 102,
+          "timeSeconds": 1.7,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-laser/atlas-1.png",
+          "rect": [
+            1536,
+            177,
+            256,
+            177
+          ],
+          "anchor": [
+            13.32413675610321,
+            96.15986442890245
+          ]
+        },
+        {
+          "frame": 103,
+          "timeSeconds": 1.7166666666666666,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-laser/atlas-1.png",
+          "rect": [
+            1792,
+            177,
+            256,
+            177
+          ],
+          "anchor": [
+            13.32413675610321,
+            96.15986442890245
+          ]
+        },
+        {
+          "frame": 104,
+          "timeSeconds": 1.7333333333333334,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-laser/atlas-1.png",
+          "rect": [
+            0,
+            354,
+            256,
+            177
+          ],
+          "anchor": [
+            13.32413675610321,
+            96.15986442890245
+          ]
+        },
+        {
+          "frame": 105,
+          "timeSeconds": 1.75,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-laser/atlas-1.png",
+          "rect": [
+            256,
+            354,
+            256,
+            177
+          ],
+          "anchor": [
+            13.32413675610321,
+            96.15986442890245
+          ]
+        },
+        {
+          "frame": 106,
+          "timeSeconds": 1.7666666666666666,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-laser/atlas-1.png",
+          "rect": [
+            512,
+            354,
+            256,
+            177
+          ],
+          "anchor": [
+            13.32413675610321,
+            96.15986442890245
+          ]
+        },
+        {
+          "frame": 107,
+          "timeSeconds": 1.7833333333333334,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-laser/atlas-1.png",
+          "rect": [
+            768,
+            354,
+            256,
+            177
+          ],
+          "anchor": [
+            13.32413675610321,
+            96.15986442890245
+          ]
+        },
+        {
+          "frame": 108,
+          "timeSeconds": 1.8,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-laser/atlas-1.png",
+          "rect": [
+            1024,
+            354,
+            256,
+            177
+          ],
+          "anchor": [
+            13.32413675610321,
+            96.15986442890245
+          ]
+        },
+        {
+          "frame": 109,
+          "timeSeconds": 1.8166666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-laser/atlas-1.png",
+          "rect": [
+            1280,
+            354,
+            256,
+            177
+          ],
+          "anchor": [
+            13.32413675610321,
+            96.15986442890245
+          ]
+        },
+        {
+          "frame": 110,
+          "timeSeconds": 1.8333333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-laser/atlas-1.png",
+          "rect": [
+            1536,
+            354,
+            256,
+            177
+          ],
+          "anchor": [
+            13.32413675610321,
+            96.15986442890245
+          ]
+        },
+        {
+          "frame": 111,
+          "timeSeconds": 1.85,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-laser/atlas-1.png",
+          "rect": [
+            1792,
+            354,
+            256,
+            177
+          ],
+          "anchor": [
+            13.32413675610321,
+            96.15986442890245
+          ]
+        },
+        {
+          "frame": 112,
+          "timeSeconds": 1.8666666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-laser/atlas-1.png",
+          "rect": [
+            0,
+            531,
+            256,
+            177
+          ],
+          "anchor": [
+            13.32413675610321,
+            96.15986442890245
+          ]
+        },
+        {
+          "frame": 113,
+          "timeSeconds": 1.8833333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-laser/atlas-1.png",
+          "rect": [
+            256,
+            531,
+            256,
+            177
+          ],
+          "anchor": [
+            13.32413675610321,
+            96.15986442890245
+          ]
+        },
+        {
+          "frame": 114,
+          "timeSeconds": 1.9,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-laser/atlas-1.png",
+          "rect": [
+            512,
+            531,
+            256,
+            177
+          ],
+          "anchor": [
+            13.32413675610321,
+            96.15986442890245
+          ]
+        },
+        {
+          "frame": 115,
+          "timeSeconds": 1.9166666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-laser/atlas-1.png",
+          "rect": [
+            768,
+            531,
+            256,
+            177
+          ],
+          "anchor": [
+            13.32413675610321,
+            96.15986442890245
+          ]
+        },
+        {
+          "frame": 116,
+          "timeSeconds": 1.9333333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "wally-laser/atlas-1.png",
+          "rect": [
+            1024,
+            531,
+            256,
+            177
+          ],
+          "anchor": [
+            13.32413675610321,
+            96.15986442890245
+          ]
+        },
+        {
+          "frame": 117,
+          "timeSeconds": 1.95,
+          "durationSeconds": 0.016666666666666607,
+          "atlas": "wally-laser/atlas-1.png",
+          "rect": [
+            1280,
+            531,
+            256,
+            177
+          ],
+          "anchor": [
+            13.32413675610321,
+            96.15986442890245
+          ]
+        }
+      ]
+    },
+    {
+      "id": "particle-major-arrowringgreen",
+      "sourceTemplate": "__Major_ArrowRingGreen",
+      "templateSource": {
+        "name": "GameMajorParticle.txt",
+        "sha256": "b816a3314febc612c484f6f7585f19b8764b2b3a855039598a88281414fd3bbb",
+        "archive": "D:\\elsword-na-2016\\data\\data036.kom",
+        "ordinal": 91,
+        "rawPath": "raw/data/data036.kom/GameMajorParticle.txt",
+        "bytes": 316223,
+        "equivalentSources": [
+          {
+            "archive": "data/data036.kom",
+            "ordinal": 91
+          }
+        ],
+        "offset": 3032381,
+        "compressedSha256": "99da8326791d72effc6c429c8871825f7b14000a11445dd16dd882eb218f073c",
+        "verifiedTargetSha256": "b816a3314febc612c484f6f7585f19b8764b2b3a855039598a88281414fd3bbb"
+      },
+      "declarationSha256": "073f6c9990cd7c95b0def90d9f02198bf79e3f5beba32e9fea41b6a4292f0d99",
+      "mesh": "meshes/Ring_Plane.glb",
+      "meshSha256": "b3c5cef4d8ea20151690a628451eae12f0356be53cd04cb86bce3a9b7f759384",
+      "sourceBlend": "D3DBLEND_SRCALPHA",
+      "destinationBlend": "D3DBLEND_DESTALPHA",
+      "fps": 60,
+      "durationSeconds": 0.3,
+      "frameCount": 18,
+      "loop": false,
+      "pixelsPerNativeUnit": 0.3070588235294118,
+      "logicalScaleAtPoint28": 0.9118773946360154,
+      "projection": {
+        "plane": "native XY",
+        "viewYawDegrees": 0,
+        "parentRollDegrees": 0,
+        "originAnchor": "original mesh/template local origin; top-left pixel anchor"
+      },
+      "uniformScalePolicy": "Source Scale multiplied into Size; random scalar/vector values use their midpoint. Double streak/ray azimuths are dispersed deterministically by the runtime emitter.",
+      "nativeXYBounds": [
+        -131.10773712549684,
+        -377.77777777777777,
+        131.10773712549684,
+        377.77777777777777
+      ],
+      "atlas": "particle-major-arrowringgreen/atlas-0.png",
+      "pages": [
+        {
+          "file": "particle-major-arrowringgreen/atlas-0.png",
+          "width": 1890,
+          "height": 256
+        }
+      ],
+      "frames": [
+        {
+          "frame": 0,
+          "timeSeconds": 0,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-major-arrowringgreen/atlas-0.png",
+          "rect": [
+            0,
+            0,
+            105,
+            256
+          ],
+          "anchor": [
+            52.257787517358445,
+            128
+          ]
+        },
+        {
+          "frame": 1,
+          "timeSeconds": 0.016666666666666666,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-major-arrowringgreen/atlas-0.png",
+          "rect": [
+            105,
+            0,
+            105,
+            256
+          ],
+          "anchor": [
+            52.257787517358445,
+            128
+          ]
+        },
+        {
+          "frame": 2,
+          "timeSeconds": 0.03333333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-major-arrowringgreen/atlas-0.png",
+          "rect": [
+            210,
+            0,
+            105,
+            256
+          ],
+          "anchor": [
+            52.257787517358445,
+            128
+          ]
+        },
+        {
+          "frame": 3,
+          "timeSeconds": 0.05,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-major-arrowringgreen/atlas-0.png",
+          "rect": [
+            315,
+            0,
+            105,
+            256
+          ],
+          "anchor": [
+            52.257787517358445,
+            128
+          ]
+        },
+        {
+          "frame": 4,
+          "timeSeconds": 0.06666666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-major-arrowringgreen/atlas-0.png",
+          "rect": [
+            420,
+            0,
+            105,
+            256
+          ],
+          "anchor": [
+            52.257787517358445,
+            128
+          ]
+        },
+        {
+          "frame": 5,
+          "timeSeconds": 0.08333333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-major-arrowringgreen/atlas-0.png",
+          "rect": [
+            525,
+            0,
+            105,
+            256
+          ],
+          "anchor": [
+            52.257787517358445,
+            128
+          ]
+        },
+        {
+          "frame": 6,
+          "timeSeconds": 0.1,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-major-arrowringgreen/atlas-0.png",
+          "rect": [
+            630,
+            0,
+            105,
+            256
+          ],
+          "anchor": [
+            52.257787517358445,
+            128
+          ]
+        },
+        {
+          "frame": 7,
+          "timeSeconds": 0.11666666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-major-arrowringgreen/atlas-0.png",
+          "rect": [
+            735,
+            0,
+            105,
+            256
+          ],
+          "anchor": [
+            52.257787517358445,
+            128
+          ]
+        },
+        {
+          "frame": 8,
+          "timeSeconds": 0.13333333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-major-arrowringgreen/atlas-0.png",
+          "rect": [
+            840,
+            0,
+            105,
+            256
+          ],
+          "anchor": [
+            52.257787517358445,
+            128
+          ]
+        },
+        {
+          "frame": 9,
+          "timeSeconds": 0.15,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-major-arrowringgreen/atlas-0.png",
+          "rect": [
+            945,
+            0,
+            105,
+            256
+          ],
+          "anchor": [
+            52.257787517358445,
+            128
+          ]
+        },
+        {
+          "frame": 10,
+          "timeSeconds": 0.16666666666666666,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-major-arrowringgreen/atlas-0.png",
+          "rect": [
+            1050,
+            0,
+            105,
+            256
+          ],
+          "anchor": [
+            52.257787517358445,
+            128
+          ]
+        },
+        {
+          "frame": 11,
+          "timeSeconds": 0.18333333333333332,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-major-arrowringgreen/atlas-0.png",
+          "rect": [
+            1155,
+            0,
+            105,
+            256
+          ],
+          "anchor": [
+            52.257787517358445,
+            128
+          ]
+        },
+        {
+          "frame": 12,
+          "timeSeconds": 0.2,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-major-arrowringgreen/atlas-0.png",
+          "rect": [
+            1260,
+            0,
+            105,
+            256
+          ],
+          "anchor": [
+            52.257787517358445,
+            128
+          ]
+        },
+        {
+          "frame": 13,
+          "timeSeconds": 0.21666666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-major-arrowringgreen/atlas-0.png",
+          "rect": [
+            1365,
+            0,
+            105,
+            256
+          ],
+          "anchor": [
+            52.257787517358445,
+            128
+          ]
+        },
+        {
+          "frame": 14,
+          "timeSeconds": 0.23333333333333334,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-major-arrowringgreen/atlas-0.png",
+          "rect": [
+            1470,
+            0,
+            105,
+            256
+          ],
+          "anchor": [
+            52.257787517358445,
+            128
+          ]
+        },
+        {
+          "frame": 15,
+          "timeSeconds": 0.25,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-major-arrowringgreen/atlas-0.png",
+          "rect": [
+            1575,
+            0,
+            105,
+            256
+          ],
+          "anchor": [
+            52.257787517358445,
+            128
+          ]
+        },
+        {
+          "frame": 16,
+          "timeSeconds": 0.26666666666666666,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-major-arrowringgreen/atlas-0.png",
+          "rect": [
+            1680,
+            0,
+            105,
+            256
+          ],
+          "anchor": [
+            52.257787517358445,
+            128
+          ]
+        },
+        {
+          "frame": 17,
+          "timeSeconds": 0.2833333333333333,
+          "durationSeconds": 0.016666666666666663,
+          "atlas": "particle-major-arrowringgreen/atlas-0.png",
+          "rect": [
+            1785,
+            0,
+            105,
+            256
+          ],
+          "anchor": [
+            52.257787517358445,
+            128
+          ]
+        }
+      ]
+    },
+    {
+      "id": "particle-major-wally8thmissileboost",
+      "sourceTemplate": "__Major_Wally8thMissileBoost",
+      "templateSource": {
+        "name": "GameMajorParticle.txt",
+        "sha256": "b816a3314febc612c484f6f7585f19b8764b2b3a855039598a88281414fd3bbb",
+        "archive": "D:\\elsword-na-2016\\data\\data036.kom",
+        "ordinal": 91,
+        "rawPath": "raw/data/data036.kom/GameMajorParticle.txt",
+        "bytes": 316223,
+        "equivalentSources": [
+          {
+            "archive": "data/data036.kom",
+            "ordinal": 91
+          }
+        ],
+        "offset": 3032381,
+        "compressedSha256": "99da8326791d72effc6c429c8871825f7b14000a11445dd16dd882eb218f073c",
+        "verifiedTargetSha256": "b816a3314febc612c484f6f7585f19b8764b2b3a855039598a88281414fd3bbb"
+      },
+      "declarationSha256": "c5f2176343827741b7599c9fbeb02f99d8dabe95bdcf1d31ca4ba8a423ffb513",
+      "mesh": "meshes/Booster01_WR8.glb",
+      "meshSha256": "e02fb6cc73a96343b0dc332f6103569f3f157b3851871f300843dd2bbf9f47c9",
+      "sourceBlend": "D3DBLEND_SRCALPHA",
+      "destinationBlend": "D3DBLEND_DESTALPHA",
+      "fps": 60,
+      "durationSeconds": 0.05,
+      "frameCount": 3,
+      "loop": false,
+      "pixelsPerNativeUnit": 0.4,
+      "logicalScaleAtPoint28": 0.7000000000000001,
+      "projection": {
+        "plane": "native XY",
+        "viewYawDegrees": 0,
+        "parentRollDegrees": 0,
+        "originAnchor": "original mesh/template local origin; top-left pixel anchor"
+      },
+      "uniformScalePolicy": "Source Scale multiplied into Size; random scalar/vector values use their midpoint. Double streak/ray azimuths are dispersed deterministically by the runtime emitter.",
+      "nativeXYBounds": [
+        -221.81790364583333,
+        -130.5,
+        39.182096354166674,
+        130.5
+      ],
+      "atlas": "particle-major-wally8thmissileboost/atlas-0.png",
+      "pages": [
+        {
+          "file": "particle-major-wally8thmissileboost/atlas-0.png",
+          "width": 387,
+          "height": 129
+        }
+      ],
+      "frames": [
+        {
+          "frame": 0,
+          "timeSeconds": 0,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-major-wally8thmissileboost/atlas-0.png",
+          "rect": [
+            0,
+            0,
+            129,
+            129
+          ],
+          "anchor": [
+            100.72716145833334,
+            64.2
+          ]
+        },
+        {
+          "frame": 1,
+          "timeSeconds": 0.016666666666666666,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-major-wally8thmissileboost/atlas-0.png",
+          "rect": [
+            129,
+            0,
+            129,
+            129
+          ],
+          "anchor": [
+            100.72716145833334,
+            64.2
+          ]
+        },
+        {
+          "frame": 2,
+          "timeSeconds": 0.03333333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-major-wally8thmissileboost/atlas-0.png",
+          "rect": [
+            258,
+            0,
+            129,
+            129
+          ],
+          "anchor": [
+            100.72716145833334,
+            64.2
+          ]
+        }
+      ]
+    },
+    {
+      "id": "particle-minor-wally8thdashboost",
+      "sourceTemplate": "__Minor_Wally8thDashBoost",
+      "templateSource": {
+        "name": "GameMinorParticle.txt",
+        "sha256": "c94f61653d3aeb22f72252e2e5b596c55064f4963ff1a599197c5efcb7e83370",
+        "archive": "D:\\elsword-na-2016\\data\\data036.kom",
+        "ordinal": 145,
+        "rawPath": "raw/data/data036.kom/GameMinorParticle.txt",
+        "bytes": 288639,
+        "equivalentSources": [
+          {
+            "archive": "data/data036.kom",
+            "ordinal": 145
+          }
+        ],
+        "offset": 4381196,
+        "compressedSha256": "3d8fbfc6563bd2baf0cf570079ec5439c5d7685eab055e0cfda314e9372dea4d",
+        "verifiedTargetSha256": "c94f61653d3aeb22f72252e2e5b596c55064f4963ff1a599197c5efcb7e83370"
+      },
+      "declarationSha256": "a5abec2322b7f5945cdcac86c52dd54545bc39ca62be937a545cfd484a162841",
+      "mesh": "meshes/Booster01_WR8.glb",
+      "meshSha256": "e02fb6cc73a96343b0dc332f6103569f3f157b3851871f300843dd2bbf9f47c9",
+      "sourceBlend": "D3DBLEND_SRCALPHA",
+      "destinationBlend": "D3DBLEND_DESTALPHA",
+      "fps": 60,
+      "durationSeconds": 0.05,
+      "frameCount": 3,
+      "loop": false,
+      "pixelsPerNativeUnit": 0.4,
+      "logicalScaleAtPoint28": 0.7000000000000001,
+      "projection": {
+        "plane": "native XY",
+        "viewYawDegrees": 0,
+        "parentRollDegrees": 0,
+        "originAnchor": "original mesh/template local origin; top-left pixel anchor"
+      },
+      "uniformScalePolicy": "Source Scale multiplied into Size; random scalar/vector values use their midpoint. Double streak/ray azimuths are dispersed deterministically by the runtime emitter.",
+      "nativeXYBounds": [
+        -99.18269081623798,
+        -223.92526701678594,
+        257.3499395715005,
+        132.60736337095256
+      ],
+      "atlas": "particle-minor-wally8thdashboost/atlas-0.png",
+      "pages": [
+        {
+          "file": "particle-minor-wally8thdashboost/atlas-0.png",
+          "width": 501,
+          "height": 167
+        }
+      ],
+      "frames": [
+        {
+          "frame": 0,
+          "timeSeconds": 0,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-wally8thdashboost/atlas-0.png",
+          "rect": [
+            0,
+            0,
+            167,
+            167
+          ],
+          "anchor": [
+            51.67307632649519,
+            65.04294534838102
+          ]
+        },
+        {
+          "frame": 1,
+          "timeSeconds": 0.016666666666666666,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-wally8thdashboost/atlas-0.png",
+          "rect": [
+            167,
+            0,
+            167,
+            167
+          ],
+          "anchor": [
+            51.67307632649519,
+            65.04294534838102
+          ]
+        },
+        {
+          "frame": 2,
+          "timeSeconds": 0.03333333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-wally8thdashboost/atlas-0.png",
+          "rect": [
+            334,
+            0,
+            167,
+            167
+          ],
+          "anchor": [
+            51.67307632649519,
+            65.04294534838102
+          ]
+        }
+      ]
+    },
+    {
+      "id": "particle-minor-nasod-minerfat-attack-meshparticle01",
+      "sourceTemplate": "__Minor_Nasod_MinerFat_Attack_MeshParticle01",
+      "templateSource": {
+        "name": "GameMinorParticle.txt",
+        "sha256": "c94f61653d3aeb22f72252e2e5b596c55064f4963ff1a599197c5efcb7e83370",
+        "archive": "D:\\elsword-na-2016\\data\\data036.kom",
+        "ordinal": 145,
+        "rawPath": "raw/data/data036.kom/GameMinorParticle.txt",
+        "bytes": 288639,
+        "equivalentSources": [
+          {
+            "archive": "data/data036.kom",
+            "ordinal": 145
+          }
+        ],
+        "offset": 4381196,
+        "compressedSha256": "3d8fbfc6563bd2baf0cf570079ec5439c5d7685eab055e0cfda314e9372dea4d",
+        "verifiedTargetSha256": "c94f61653d3aeb22f72252e2e5b596c55064f4963ff1a599197c5efcb7e83370"
+      },
+      "declarationSha256": "6c59f5b8c82fc8ab461b12682aa675b53176534958420f2cac0eac89bd3eb811",
+      "mesh": "meshes/Thief_Fat_JumpAttackA_Stone01.glb",
+      "meshSha256": "7e962e688227c1cbff9aa90305d240b4506f63db95b9baf70f346a37d5500500",
+      "sourceBlend": "D3DBLEND_SRCALPHA",
+      "destinationBlend": "D3DBLEND_INVSRCALPHA",
+      "fps": 60,
+      "durationSeconds": 1.2,
+      "frameCount": 72,
+      "loop": false,
+      "pixelsPerNativeUnit": 0.4,
+      "logicalScaleAtPoint28": 0.7000000000000001,
+      "projection": {
+        "plane": "native XY",
+        "viewYawDegrees": 0,
+        "parentRollDegrees": 0,
+        "originAnchor": "original mesh/template local origin; top-left pixel anchor"
+      },
+      "uniformScalePolicy": "Source Scale multiplied into Size; random scalar/vector values use their midpoint. Double streak/ray azimuths are dispersed deterministically by the runtime emitter.",
+      "nativeXYBounds": [
+        -23.479481717396787,
+        -13.600601469608227,
+        25.329097065801637,
+        13.600601469608227
+      ],
+      "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+      "pages": [
+        {
+          "file": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "width": 2024,
+          "height": 70
+        }
+      ],
+      "frames": [
+        {
+          "frame": 0,
+          "timeSeconds": 0,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            0,
+            0,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 1,
+          "timeSeconds": 0.016666666666666666,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            44,
+            0,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 2,
+          "timeSeconds": 0.03333333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            88,
+            0,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 3,
+          "timeSeconds": 0.05,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            132,
+            0,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 4,
+          "timeSeconds": 0.06666666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            176,
+            0,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 5,
+          "timeSeconds": 0.08333333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            220,
+            0,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 6,
+          "timeSeconds": 0.1,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            264,
+            0,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 7,
+          "timeSeconds": 0.11666666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            308,
+            0,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 8,
+          "timeSeconds": 0.13333333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            352,
+            0,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 9,
+          "timeSeconds": 0.15,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            396,
+            0,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 10,
+          "timeSeconds": 0.16666666666666666,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            440,
+            0,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 11,
+          "timeSeconds": 0.18333333333333332,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            484,
+            0,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 12,
+          "timeSeconds": 0.2,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            528,
+            0,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 13,
+          "timeSeconds": 0.21666666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            572,
+            0,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 14,
+          "timeSeconds": 0.23333333333333334,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            616,
+            0,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 15,
+          "timeSeconds": 0.25,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            660,
+            0,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 16,
+          "timeSeconds": 0.26666666666666666,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            704,
+            0,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 17,
+          "timeSeconds": 0.2833333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            748,
+            0,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 18,
+          "timeSeconds": 0.3,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            792,
+            0,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 19,
+          "timeSeconds": 0.31666666666666665,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            836,
+            0,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 20,
+          "timeSeconds": 0.3333333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            880,
+            0,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 21,
+          "timeSeconds": 0.35,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            924,
+            0,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 22,
+          "timeSeconds": 0.36666666666666664,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            968,
+            0,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 23,
+          "timeSeconds": 0.38333333333333336,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            1012,
+            0,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 24,
+          "timeSeconds": 0.4,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            1056,
+            0,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 25,
+          "timeSeconds": 0.4166666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            1100,
+            0,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 26,
+          "timeSeconds": 0.43333333333333335,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            1144,
+            0,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 27,
+          "timeSeconds": 0.45,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            1188,
+            0,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 28,
+          "timeSeconds": 0.4666666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            1232,
+            0,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 29,
+          "timeSeconds": 0.48333333333333334,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            1276,
+            0,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 30,
+          "timeSeconds": 0.5,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            1320,
+            0,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 31,
+          "timeSeconds": 0.5166666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            1364,
+            0,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 32,
+          "timeSeconds": 0.5333333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            1408,
+            0,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 33,
+          "timeSeconds": 0.55,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            1452,
+            0,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 34,
+          "timeSeconds": 0.5666666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            1496,
+            0,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 35,
+          "timeSeconds": 0.5833333333333334,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            1540,
+            0,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 36,
+          "timeSeconds": 0.6,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            1584,
+            0,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 37,
+          "timeSeconds": 0.6166666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            1628,
+            0,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 38,
+          "timeSeconds": 0.6333333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            1672,
+            0,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 39,
+          "timeSeconds": 0.65,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            1716,
+            0,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 40,
+          "timeSeconds": 0.6666666666666666,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            1760,
+            0,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 41,
+          "timeSeconds": 0.6833333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            1804,
+            0,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 42,
+          "timeSeconds": 0.7,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            1848,
+            0,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 43,
+          "timeSeconds": 0.7166666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            1892,
+            0,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 44,
+          "timeSeconds": 0.7333333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            1936,
+            0,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 45,
+          "timeSeconds": 0.75,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            1980,
+            0,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 46,
+          "timeSeconds": 0.7666666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            0,
+            35,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 47,
+          "timeSeconds": 0.7833333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            44,
+            35,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 48,
+          "timeSeconds": 0.8,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            88,
+            35,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 49,
+          "timeSeconds": 0.8166666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            132,
+            35,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 50,
+          "timeSeconds": 0.8333333333333334,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            176,
+            35,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 51,
+          "timeSeconds": 0.85,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            220,
+            35,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 52,
+          "timeSeconds": 0.8666666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            264,
+            35,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 53,
+          "timeSeconds": 0.8833333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            308,
+            35,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 54,
+          "timeSeconds": 0.9,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            352,
+            35,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 55,
+          "timeSeconds": 0.9166666666666666,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            396,
+            35,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 56,
+          "timeSeconds": 0.9333333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            440,
+            35,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 57,
+          "timeSeconds": 0.95,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            484,
+            35,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 58,
+          "timeSeconds": 0.9666666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            528,
+            35,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 59,
+          "timeSeconds": 0.9833333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            572,
+            35,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 60,
+          "timeSeconds": 1,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            616,
+            35,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 61,
+          "timeSeconds": 1.0166666666666666,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            660,
+            35,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 62,
+          "timeSeconds": 1.0333333333333334,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            704,
+            35,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 63,
+          "timeSeconds": 1.05,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            748,
+            35,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 64,
+          "timeSeconds": 1.0666666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            792,
+            35,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 65,
+          "timeSeconds": 1.0833333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            836,
+            35,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 66,
+          "timeSeconds": 1.1,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            880,
+            35,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 67,
+          "timeSeconds": 1.1166666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            924,
+            35,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 68,
+          "timeSeconds": 1.1333333333333333,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            968,
+            35,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 69,
+          "timeSeconds": 1.15,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            1012,
+            35,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 70,
+          "timeSeconds": 1.1666666666666667,
+          "durationSeconds": 0.016666666666666666,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            1056,
+            35,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        },
+        {
+          "frame": 71,
+          "timeSeconds": 1.1833333333333333,
+          "durationSeconds": 0.016666666666666607,
+          "atlas": "particle-minor-nasod-minerfat-attack-meshparticle01/atlas-0.png",
+          "rect": [
+            1100,
+            35,
+            44,
+            35
+          ],
+          "anchor": [
+            21.391792686958716,
+            17.44024058784329
+          ]
+        }
+      ]
+    }
+  ]
+}

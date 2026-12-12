@@ -19,10 +19,7 @@ namespace ElswordPixel {
             public List<string> errors=new List<string>();public List<Row> shots=new List<Row>();public List<Hit> hits=new List<Hit>();
         }
         readonly Audit audit=new Audit();DemoScene scene;GameModel game,main;Enemy actor;string dir;double started;bool done,bg;
-#if UNITY_EDITOR
         [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)]
-#endif
-        
         static void Attach(){
             var a=Environment.GetCommandLineArgs();if(Array.IndexOf(a,Flag)<0)return;
             try{

@@ -4,10 +4,24 @@ using UnityEngine;
 
 namespace ElswordPixel {
     public sealed partial class DemoScene {
+        static float CrossbowDragonGroundContact(Enemy actor) {
+            if(actor.sourceNPC!="NUI_CUTTYSARK" || actor.peitaAttack?.attack==null)return 0;
+            var state=actor.peitaAttack;
+            if(state.bossPhase==3 || state.bossPhase==4)return 1;
+            if(state.bossPhase!=5)return 0;
+            // Blend back to the native flight registration before scripted lift-off.
+            float progress=state.elapsed/state.attack.duration;
+            return 1-Mathf.SmoothStep(0,1,Mathf.InverseLerp(.7f,1,progress));
+        }
         static bool IsPeitaInteriorWall(NativeWorldPart part) {
             // These shells place the route between two textured walls. Render the
             // inside face so the outside facing the camera cannot bury the lane.
             switch (part.name) {
+                case "Peita_Offerings_Stage2_Cloud01.Y":
+                case "Peita_Offerings_Stage2_Cloud02.Y":
+                    // The outside of the aurora cylinder cuts across the lane
+                    // when the camera passes through it on the last bend.
+                    return part.texture.EndsWith("/peita_offerings_back_aurora", StringComparison.Ordinal);
                 case "Peita_Tower_Heart_s1_Back.Y":
                 case "Peita_Tower_Heart_s2_back.Y":
                 case "Peita_Tower_Heart_s3_back.Y":
@@ -33,7 +47,7 @@ namespace ElswordPixel {
             public SpriteLibraryData[] monsters;
         }
 
-        static readonly string[] PackagedRegions = { "peita", "velder", "hamel" };
+        static readonly string[] PackagedRegions = Array.Empty<string>();
         readonly Dictionary<string, DungeonRegionPack> regionPacks = new Dictionary<string, DungeonRegionPack>();
         readonly Dictionary<string, Library> replacedActors = new Dictionary<string, Library>();
         DungeonArt[] mainDungeons, regionalDungeons;
@@ -68,8 +82,67 @@ namespace ElswordPixel {
         bool regionalSession { get { return activeDungeonRegion != null; } }
         bool peitaSession { get { return activeDungeonRegion == "peita"; } }
 
+        static void AlignRegionalTrapMarkers(StageArt stage) {
+            if (stage.spawns == null) return;
+            // The temple's third room repeats marker 24 in slots 4 and 6 of
+            // the same group. Both have an unconditional, simultaneous start.
+            if (stage.id == "hamel-frozen-water-temple-3") {
+                SpawnArt first = null;
+                for (int i = 0; i < stage.spawns.Length; ++i) {
+                    var s = stage.spawns[i];
+                    if (s.sourceNPC != "NUI_CHILLING_SPINE_TRAP" || s.sourceSpawnIndex != 24 ||
+                        s.encounterIndex != 0 || s.groundLine != 12 || !s.passive || s.countsForClear ||
+                        s.spawnDelay != 0 || !string.IsNullOrEmpty(s.spawnAfterDeath) || s.spawnChance != 0 ||
+                        s.sourceKeyCode != 0 || s.positions?.Length > 0 || s.choices?.Length > 0) continue;
+                    if (first == null) { first = s; continue; }
+                    if (s.x != first.x || s.y != first.y || s.nativeDepth != first.nativeDepth || s.facing != first.facing) continue;
+                    var unique = new List<SpawnArt>(stage.spawns);
+                    unique.RemoveAt(i);
+                    stage.spawns = unique.ToArray();
+                    break;
+                }
+                return;
+            }
+
+            // Burning Hope Bridge uses distant archer rails. The nearest road
+            // projection clamped several different markers to the same bend.
+            // These station/depth pairs invert NativePathPoint + NativeNormal
+            // (35-unit tangent) at the original XZ starts, on the same deck.
+            switch (stage.id) {
+                case "velder-bridge-burning-2":
+                    AlignBridgeArcher(stage, 142, 32, 4919.12f, 4218.0153f, -8092f);
+                    break;
+                case "velder-bridge-burning-3":
+                    AlignBridgeArcher(stage, 114, 34, 32f, 718.1736f, -7978f);
+                    AlignBridgeArcher(stage, 131, 34, 2252.07f, 2704.2993f, -7978f);
+                    AlignBridgeArcher(stage, 133, 34, 2252.07f, 2989.9448f, -7978.7295f);
+                    break;
+                case "velder-bridge-burning-4":
+                    AlignBridgeArcher(stage, 91, 29, 2653.64f, 2628.1302f, -7543.575f);
+                    AlignBridgeArcher(stage, 93, 29, 2653.64f, 2989.2158f, -7838f);
+                    AlignBridgeArcher(stage, 95, 29, 2653.64f, 3203.9282f, -7838f);
+                    break;
+            }
+        }
+
+        static void AlignBridgeArcher(StageArt stage, int marker, int line, float oldX, float x, float depth) {
+            var actor = Array.Find(stage.spawns, s => s.sourceNPC == "NUI_GLITER_ARCHER_GREAT_TRAP" &&
+                s.sourceSpawnIndex == marker && s.groundLine == line && s.passive && Math.Abs(s.x - oldX) < .05f);
+            if (actor == null || stage.surfaces == null) return;
+            var rail = Array.Find(stage.surfaces, s => s.id == line && s.npcOnly);
+            if (rail == null) return;
+            if (line == 34 && x > rail.x2) {
+                // Lines 34 and 45 share the native endpoint (2783, 1803, 6318).
+                // Only reconnect the background rail, never the walkable bridge.
+                var next = Array.Find(stage.surfaces, s => s.id == 45 && s.npcOnly && s.y1 == rail.y2);
+                if (next != null) rail.x2 = next.x1;
+            }
+            if (x < rail.x1 || x > rail.x2) return;
+            actor.x = x;
+            actor.nativeDepth = depth;
+        }
+
         void AddRegionalMapRoutes() {
-            if (IsRubenElderRelease) return;
             if (regionalStages == null) {
                 mainDungeons = catalog.dungeons;
                 mainStages = catalog.stages;
@@ -79,6 +152,7 @@ namespace ElswordPixel {
                     var asset = Resources.Load<TextAsset>("Pixel/" + region + "/catalog");
                     if (!asset) throw new InvalidOperationException("Missing dungeon catalog for " + region);
                     var pack = JsonUtility.FromJson<DungeonRegionPack>(asset.text);
+                    foreach (var stage in pack.stages) AlignRegionalTrapMarkers(stage);
                     int offset = stages.Count;
                     foreach (var route in pack.dungeons) {
                         if (route.region != region || route.start < 0 || route.count < 1 ||
@@ -173,7 +247,6 @@ namespace ElswordPixel {
         }
 
         bool TryEnterRegionalDungeon() {
-            if (IsRubenElderRelease) return false;
             if (!regionPacks.TryGetValue(mapRegion, out var pack) || mapSelected < 0 || mapSelected >= mapDungeons.Count) return false;
             var row = mapDungeons[mapSelected];
             if (row.region != mapRegion || row.runtimeIndex < mainDungeons.Length ||

@@ -11,7 +11,7 @@ namespace ElswordPixel {
   public NpcDefinition Remaining3SourceProfileDefinitionV28(Enemy e){var p=NpcProfile(e);return Remaining3AttackSourceRulesV28.SourceProfile(p)?p:null;}
   public bool Remaining3SourceProfileV28(Enemy e){return Remaining3SourceProfileDefinitionV28(e)!=null;}
   float Remaining3SourceAlertRangeV28(Enemy e,NpcDefinition p){return Remaining3SourceProfileV28(e)?p.senseRange:System.Math.Max(0,e.aggroRange);}
-  bool Remaining3AllowsKnockdownV28(Enemy e){return Remaining3AttackSourceRulesV28.AllowsKnockdown(Remaining3SourceProfileDefinitionV28(e));}
+  bool Remaining3AllowsKnockdownV28(Enemy e){return !SourceDownReplacement(e).HasValue&&Remaining3AttackSourceRulesV28.AllowsKnockdown(Remaining3SourceProfileDefinitionV28(e));}
   HitReaction Remaining3ReactionV28(Enemy e,HitReaction reaction){return Remaining3AttackSourceRulesV28.Reaction(Remaining3SourceProfileDefinitionV28(e),reaction);}
  }
 }

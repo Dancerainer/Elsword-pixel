@@ -1,0 +1,3946 @@
+{
+  "schema": "cargo-source-visual-v21",
+  "sourceRulesSha256": "b2a3dd831d9cdbffd1cac400400af1cdf573a146c250a6007df6618c2018f20e",
+  "sourceEffectsSha256": "326a4987918b5a82269d9b640a6973c181b1ce6c74c55fd4fc5159cf900ee2c0",
+  "sourceSitesSha256": "a5850673be6c5a20a4d0dedd0f55559e2368010ffd76077d14bce05ec43f59ad",
+  "runtimeAdmitted": false,
+  "actualUnityVerified": false,
+  "unit": 0.28,
+  "particles": [
+    {
+      "particleJson": "{\"billboardType\":\"BT_ALL\",\"capacity\":10,\"curves\":[{\"end\":0.0,\"fade\":false,\"property\":\"Size\",\"ranges\":[70.0,70.0,70.0,70.0,1.0,1.0],\"start\":0.0},{\"end\":0.0,\"fade\":false,\"property\":\"Rotate\",\"ranges\":[0.0,0.0,0.0,0.0,0.0,360.0],\"start\":0.0},{\"end\":1.0,\"fade\":true,\"property\":\"Color\",\"ranges\":[1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0],\"start\":0.7},{\"end\":0.0,\"fade\":false,\"property\":\"Velocity\",\"ranges\":[-500.0,-100.0,-10.0,600.0,-100.0,100.0],\"start\":0.0}],\"destinationBlend\":\"D3DBLEND_DESTALPHA\",\"drawCount\":1,\"gravity\":[0.0,-2500.0,0.0],\"gravityRanges\":[0.0,0.0,-2000.0,-3000.0,0.0,0.0],\"id\":\"Major/ArrowBackTick\",\"layer\":14,\"lifetime\":[1.0,1.0],\"particleType\":\"PT_3D_PLANE\",\"radius\":[0,0,0,0,0,0],\"rate\":[1000.0,1000.0],\"sourceBlend\":\"D3DBLEND_SRCALPHA\",\"texture\":\"textures/Arme_Damage_Center-78207cabb8.png\",\"triggerCount\":1,\"triggerTime\":0,\"useLand\":true}",
+      "particleJsonSha256": "7718833f586b4c458ca23463867e908984bf50bec42a0c64c41b9eb830318fcd",
+      "key": "Major/ArrowBackTick",
+      "textureKey": "textures/Arme_Damage_Center-78207cabb8.png",
+      "textureRgbaSha256": "7c0149ba3c647dad9c5c0e69a73d8d6005594803d09071c3e8ed2b7ae089b695",
+      "supported": true,
+      "holdReason": "",
+      "sourceTextSha256": "df188f5c170b32c32965b324138d38633d8fbb49acb6e9b472cf80b79eaac1a6"
+    },
+    {
+      "particleJson": "{\"billboardType\":\"BT_ALL\",\"capacity\":10,\"curves\":[{\"end\":0.0,\"fade\":false,\"property\":\"Color\",\"ranges\":[1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0],\"start\":0.0},{\"end\":0.0,\"fade\":false,\"property\":\"Size\",\"ranges\":[256.0,256.0,256.0,256.0,1.0,1.0],\"start\":0.0},{\"end\":0.4,\"fade\":true,\"property\":\"Size\",\"ranges\":[0.0,0.0,0.0,0.0,1.0,1.0],\"start\":0.0}],\"destinationBlend\":\"D3DBLEND_DESTALPHA\",\"drawCount\":1,\"gravity\":[0.0,0.0,0.0],\"gravityRanges\":[0,0,0,0,0,0],\"id\":\"Major/DamageImpactCoreRed\",\"layer\":14,\"lifetime\":[0.4,0.4],\"particleType\":\"PT_3D_PLANE\",\"radius\":[0,0,0,0,0,0],\"rate\":[100.0,100.0],\"sourceBlend\":\"D3DBLEND_SRCALPHA\",\"texture\":\"textures/Damage_Center-35030c8408.png\",\"triggerCount\":1,\"triggerTime\":0,\"useLand\":false}",
+      "particleJsonSha256": "a8e5d47ff5e892d54853d4720646b5a85230585339d300a4424100e62e84fe3c",
+      "key": "Major/DamageImpactCoreRed",
+      "textureKey": "textures/Damage_Center-35030c8408.png",
+      "textureRgbaSha256": "84c6b0d656d799e5192cd06a883f33691d91a0af2e9ff3898f167ead56a8b169",
+      "supported": true,
+      "holdReason": "",
+      "sourceTextSha256": "4bf36c9fe75db95603db069da1890ae744650065608be5d1f2c2f41af35916d4"
+    },
+    {
+      "particleJson": "{\"billboardType\":\"BT_ALL\",\"capacity\":20,\"curves\":[{\"end\":0.0,\"fade\":false,\"property\":\"Color\",\"ranges\":[0.3,1.0,0.3,1.0,0.3,1.0,100.0,100.0],\"start\":0.0},{\"end\":0.4,\"fade\":true,\"property\":\"Color\",\"ranges\":[0.0,0.0,0.0,0.0,1.0,1.0,0.0,0.0],\"start\":0.0},{\"end\":0.0,\"fade\":false,\"property\":\"Size\",\"ranges\":[128.0,128.0,128.0,128.0,1.0,1.0],\"start\":0.0},{\"end\":0.4,\"fade\":true,\"property\":\"Size\",\"ranges\":[32.0,32.0,32.0,32.0,1.0,1.0],\"start\":0.0},{\"end\":0.0,\"fade\":false,\"property\":\"Velocity\",\"ranges\":[-1500.0,1500.0,-1500.0,1500.0,-1500.0,1500.0],\"start\":0.0},{\"end\":0.4,\"fade\":true,\"property\":\"Velocity\",\"ranges\":[0.0,0.0,0.0,0.0,0.0,0.0],\"start\":0.0},{\"end\":0.0,\"fade\":false,\"property\":\"Rotate\",\"ranges\":[0.0,0.0,0.0,0.0,0.0,360.0],\"start\":0.0}],\"destinationBlend\":\"D3DBLEND_DESTALPHA\",\"drawCount\":1,\"gravity\":[0.0,0.0,0.0],\"gravityRanges\":[0,0,0,0,0,0],\"id\":\"Major/DamageImpactRed\",\"layer\":14,\"lifetime\":[0.2,0.4],\"particleType\":\"PT_3D_PLANE\",\"radius\":[-10.0,10.0,-10.0,10.0,-10.0,10.0],\"rate\":[100.0,200.0],\"sourceBlend\":\"D3DBLEND_SRCALPHA\",\"texture\":\"textures/Star-ad155d522e.png\",\"triggerCount\":1,\"triggerTime\":0,\"useLand\":false}",
+      "particleJsonSha256": "e6a663b16667878a8f85ca83549bc89894db2123367d57579f286ba12ac74aad",
+      "key": "Major/DamageImpactRed",
+      "textureKey": "textures/Star-ad155d522e.png",
+      "textureRgbaSha256": "e2d51d1309642cb7fce95258144e123e7833009e66eff547f3392ef22583dd7e",
+      "supported": true,
+      "holdReason": "",
+      "sourceTextSha256": "2a3ab301e5b51cc0393f9dd1d29641d60f715a06caad6f42522b2a0ff5e0fc8e"
+    },
+    {
+      "particleJson": "{\"billboardType\":\"BT_ALL\",\"capacity\":10,\"curves\":[{\"end\":0.0,\"fade\":false,\"property\":\"Color\",\"ranges\":[1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0],\"start\":0.0},{\"end\":0.4,\"fade\":true,\"property\":\"Color\",\"ranges\":[0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],\"start\":0.0},{\"end\":0.0,\"fade\":false,\"property\":\"Size\",\"ranges\":[0.0,0.0,0.0,0.0,1.0,1.0],\"start\":0.0},{\"end\":0.4,\"fade\":true,\"property\":\"Size\",\"ranges\":[384.0,384.0,384.0,384.0,1.0,1.0],\"start\":0.0}],\"destinationBlend\":\"D3DBLEND_DESTALPHA\",\"drawCount\":1,\"gravity\":[0.0,0.0,0.0],\"gravityRanges\":[0,0,0,0,0,0],\"id\":\"Major/DamageImpactRingRed\",\"layer\":14,\"lifetime\":[0.4,0.4],\"particleType\":\"PT_3D_PLANE\",\"radius\":[0,0,0,0,0,0],\"rate\":[100.0,200.0],\"sourceBlend\":\"D3DBLEND_SRCALPHA\",\"texture\":\"textures/Damage_Ling-1480c4694a.png\",\"triggerCount\":1,\"triggerTime\":0,\"useLand\":false}",
+      "particleJsonSha256": "1c88d21b1026a6dbe7abc6aae0ea892e81e2c2843d50507803a76d4a9ec5b1dd",
+      "key": "Major/DamageImpactRingRed",
+      "textureKey": "textures/Damage_Ling-1480c4694a.png",
+      "textureRgbaSha256": "23240ba37802b147c9990936a755f4ecb757443f1fce35ffdfa0ed7ac3d9b77a",
+      "supported": true,
+      "holdReason": "",
+      "sourceTextSha256": "f42639546de4b369bdce6c04b064fefeeb57fd3ddde418e0f6c3bd1546ab1d6a"
+    },
+    {
+      "particleJson": "{\"billboardType\":\"BT_ALL\",\"capacity\":20,\"curves\":[{\"end\":0.0,\"fade\":false,\"property\":\"Color\",\"ranges\":[1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0],\"start\":0.0},{\"end\":0.2,\"fade\":true,\"property\":\"Color\",\"ranges\":[1.0,1.0,1.0,1.0,1.0,1.0,0.6,0.6],\"start\":0.0},{\"end\":0.0,\"fade\":false,\"property\":\"Size\",\"ranges\":[1024.0,2048.0,768.0,1280.0,1.0,1.0],\"start\":0.0},{\"end\":0.2,\"fade\":true,\"property\":\"Size\",\"ranges\":[512.0,768.0,0.0,0.0,1.0,1.0],\"start\":0.0},{\"end\":0.0,\"fade\":false,\"property\":\"Rotate\",\"ranges\":[0.0,0.0,0.0,0.0,0.0,120.0],\"start\":0.0}],\"destinationBlend\":\"D3DBLEND_ONE\",\"drawCount\":1,\"gravity\":[0.0,0.0,0.0],\"gravityRanges\":[0,0,0,0,0,0],\"id\":\"Major/DamageImpactSlashRed\",\"layer\":14,\"lifetime\":[0.2,0.2],\"particleType\":\"PT_3D_PLANE\",\"radius\":[0,0,0,0,0,0],\"rate\":[50.0,50.0],\"sourceBlend\":\"D3DBLEND_SRCALPHA\",\"texture\":\"textures/Damage_Line-8d328ee9dc.png\",\"triggerCount\":1,\"triggerTime\":0,\"useLand\":false}",
+      "particleJsonSha256": "d8a11a2faefbb02b948085893e128a05f80beea3f7739be53f72450b37d57d0b",
+      "key": "Major/DamageImpactSlashRed",
+      "textureKey": "textures/Damage_Line-8d328ee9dc.png",
+      "textureRgbaSha256": "df12dd4bb0d78f5008aa1b5092afc90cbb1bcb9be124c8478e896076aa4d6f8d",
+      "supported": true,
+      "holdReason": "",
+      "sourceTextSha256": "343c4870a71d0740bf97b7a28eefd1599f3c36894532c2c1f47275e6dd9e74d0"
+    },
+    {
+      "particleJson": "{\"billboardType\":\"BT_NONE\",\"capacity\":10,\"curves\":[{\"end\":0.0,\"fade\":false,\"property\":\"Color\",\"ranges\":[1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0],\"start\":0.0},{\"end\":0.5,\"fade\":true,\"property\":\"Color\",\"ranges\":[1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0],\"start\":0.0},{\"end\":0.0,\"fade\":false,\"property\":\"Size\",\"ranges\":[0.0,0.0,0.0,0.0,1.0,1.0],\"start\":0.0},{\"end\":0.5,\"fade\":true,\"property\":\"Size\",\"ranges\":[1000.0,1000.0,1000.0,1000.0,1.0,1.0],\"start\":0.0},{\"end\":0.0,\"fade\":false,\"property\":\"Rotate\",\"ranges\":[0.0,360.0,0.0,360.0,0.0,360.0],\"start\":0.0}],\"destinationBlend\":\"D3DBLEND_DESTALPHA\",\"drawCount\":1,\"gravity\":[0.0,0.0,0.0],\"gravityRanges\":[0,0,0,0,0,0],\"id\":\"Major/ExplodeImpactRingRed\",\"layer\":14,\"lifetime\":[0.5,0.5],\"particleType\":\"PT_3D_PLANE\",\"radius\":[0,0,0,0,0,0],\"rate\":[100.0,200.0],\"sourceBlend\":\"D3DBLEND_SRCALPHA\",\"texture\":\"textures/Arme_Damage_Ring-38fda3a9ec.png\",\"triggerCount\":1,\"triggerTime\":0,\"useLand\":false}",
+      "particleJsonSha256": "80b0c931d579c714aa61fb17d6257217ec7736f64aea6a1963427efc9d104e1a",
+      "key": "Major/ExplodeImpactRingRed",
+      "textureKey": "textures/Arme_Damage_Ring-38fda3a9ec.png",
+      "textureRgbaSha256": "eb2ed17ce805184b2580355af694644977b7141dba63d7ce09080a3243cb3043",
+      "supported": true,
+      "holdReason": "",
+      "sourceTextSha256": "5edca278f9d260df20128a9a2449db11f2b400e9f57609b6a81e5d462197444b",
+      "mesh": "projected-major-explodeimpactringred"
+    },
+    {
+      "particleJson": "{\"billboardType\":\"BT_ALL\",\"capacity\":20,\"curves\":[{\"end\":0.0,\"fade\":false,\"property\":\"Color\",\"ranges\":[1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0],\"start\":0.0},{\"end\":0.5,\"fade\":true,\"property\":\"Color\",\"ranges\":[1.0,1.0,1.0,1.0,1.0,1.0,0.6,0.6],\"start\":0.0},{\"end\":0.0,\"fade\":false,\"property\":\"Size\",\"ranges\":[1000.0,1500.0,1000.0,1500.0,1.0,1.0],\"start\":0.0},{\"end\":0.5,\"fade\":true,\"property\":\"Size\",\"ranges\":[500.0,1000.0,500.0,1000.0,1.0,1.0],\"start\":0.0},{\"end\":0.0,\"fade\":false,\"property\":\"Rotate\",\"ranges\":[0.0,0.0,0.0,0.0,0.0,120.0],\"start\":0.0}],\"destinationBlend\":\"D3DBLEND_ONE\",\"drawCount\":2,\"gravity\":[0.0,0.0,0.0],\"gravityRanges\":[0,0,0,0,0,0],\"id\":\"Major/ExplodeImpactSlashRed\",\"layer\":14,\"lifetime\":[0.5,0.5],\"particleType\":\"PT_3D_PLANE\",\"radius\":[0,0,0,0,0,0],\"rate\":[50.0,50.0],\"sourceBlend\":\"D3DBLEND_SRCALPHA\",\"texture\":\"textures/Arme_Critical-ab54b7572e.png\",\"triggerCount\":1,\"triggerTime\":0,\"useLand\":false}",
+      "particleJsonSha256": "a644fa6decf67638988d9e1886c3ed0bab243f0b00a0266e339d0112429983a7",
+      "key": "Major/ExplodeImpactSlashRed",
+      "textureKey": "textures/Arme_Critical-ab54b7572e.png",
+      "textureRgbaSha256": "63d7ac4243562478ab259d8a7530dfbfcad0d7c671ea59f67f87842e56e76311",
+      "supported": true,
+      "holdReason": "",
+      "sourceTextSha256": "c734f4e46bd049283537af9430829bccb17854a478cbabe64ef6b7cb2a421aed"
+    },
+    {
+      "particleJson": "{\"billboardType\":\"BT_ALL\",\"capacity\":20,\"curves\":[{\"end\":1.0,\"fade\":true,\"property\":\"Color\",\"ranges\":[1.0,1.0,1.0,1.0,1.0,1.0,0.3,0.3],\"start\":0.0},{\"end\":0.0,\"fade\":false,\"property\":\"Size\",\"ranges\":[64.0,64.0,64.0,64.0,1.0,1.0],\"start\":0.0},{\"end\":1.0,\"fade\":true,\"property\":\"Size\",\"ranges\":[32.0,32.0,32.0,32.0,1.0,1.0],\"start\":0.0},{\"end\":0.0,\"fade\":false,\"property\":\"Rotate\",\"ranges\":[0.0,0.0,0.0,0.0,0.0,100.0],\"start\":0.0},{\"end\":1.0,\"fade\":true,\"property\":\"Rotate\",\"ranges\":[0.0,0.0,0.0,0.0,220.0,240.0],\"start\":0.0},{\"end\":0.0,\"fade\":false,\"property\":\"Velocity\",\"ranges\":[-50.0,50.0,-50.0,50.0,-50.0,50.0],\"start\":0.0}],\"destinationBlend\":\"D3DBLEND_INVSRCALPHA\",\"drawCount\":1,\"gravity\":[0.0,0.0,0.0],\"gravityRanges\":[0,0,0,0,0,0],\"id\":\"Major/ExplodeSmoke\",\"layer\":14,\"lifetime\":[1.0,1.0],\"particleType\":\"PT_3D_PLANE\",\"radius\":[-50.0,50.0,-50.0,50.0,-50.0,50.0],\"rate\":[50.0,100.0],\"sourceBlend\":\"D3DBLEND_SRCALPHA\",\"texture\":\"textures/Arme_smoke-d106bc56cc.png\",\"triggerCount\":1,\"triggerTime\":0,\"useLand\":false}",
+      "particleJsonSha256": "8e6e74ccecda753fe8a7e290d3b9da85b4b00b1518866b3e19a2d42dcbc5d606",
+      "key": "Major/ExplodeSmoke",
+      "textureKey": "textures/Arme_smoke-d106bc56cc.png",
+      "textureRgbaSha256": "70fa92b257a7969676d8d5066372bcf16ca918ec28ec58a80aa3fb994b6b6a87",
+      "supported": true,
+      "holdReason": "",
+      "sourceTextSha256": "dd4cf90ad708981331aa4ec2a69d02272d9edd3ca975c2ba255520702fd9c517"
+    },
+    {
+      "particleJson": "{\"billboardType\":\"BT_ALL\",\"capacity\":50,\"curves\":[{\"end\":0.0,\"fade\":false,\"property\":\"Size\",\"ranges\":[20.0,20.0,20.0,20.0,1.0,1.0],\"start\":0.0},{\"end\":2.0,\"fade\":true,\"property\":\"Size\",\"ranges\":[10.0,10.0,10.0,10.0,1.0,1.0],\"start\":0.0},{\"end\":0.0,\"fade\":false,\"property\":\"Velocity\",\"ranges\":[-200.0,200.0,700.0,1000.0,-200.0,200.0],\"start\":0.0}],\"destinationBlend\":\"D3DBLEND_INVSRCALPHA\",\"drawCount\":1,\"gravity\":[0.0,-1500.0,0.0],\"gravityRanges\":[0.0,0.0,-1500.0,-1500.0,0.0,0.0],\"id\":\"Major/ExplodeTail\",\"layer\":14,\"lifetime\":[2.0,2.0],\"particleType\":\"PT_3D_PLANE\",\"radius\":[-30.0,30.0,-30.0,30.0,-30.0,30.0],\"rate\":[50.0,100.0],\"sourceBlend\":\"D3DBLEND_SRCALPHA\",\"texture\":\"textures/stone-5043309909.png\",\"triggerCount\":1,\"triggerTime\":0,\"useLand\":true}",
+      "particleJsonSha256": "774cd2295da39c722998df814cf7cb42a14e28f20f4b17be05a4ddbb0962cedd",
+      "key": "Major/ExplodeTail",
+      "textureKey": "textures/stone-5043309909.png",
+      "textureRgbaSha256": "89f9d44170a3320d9d8e2422015cc3fa1daac782399b54b3def98566e0d75e6c",
+      "supported": false,
+      "holdReason": "Original trace/final emitter lifetime requires separate proved owner",
+      "sourceTextSha256": "de01fe056affdbebb46b0e237aa94ab85468d945984bc06c0945bd043631ee09"
+    },
+    {
+      "particleJson": "{\"billboardType\":\"BT_ALL\",\"capacity\":20,\"curves\":[{\"end\":0.0,\"fade\":false,\"property\":\"Color\",\"ranges\":[0.3,1.0,0.3,1.0,0.3,1.0,100.0,100.0],\"start\":0.0},{\"end\":0.4,\"fade\":true,\"property\":\"Color\",\"ranges\":[0.0,0.0,0.0,0.0,1.0,1.0,0.0,0.0],\"start\":0.0},{\"end\":0.0,\"fade\":false,\"property\":\"Size\",\"ranges\":[64.0,64.0,64.0,64.0,1.0,1.0],\"start\":0.0},{\"end\":0.4,\"fade\":true,\"property\":\"Size\",\"ranges\":[32.0,32.0,32.0,32.0,1.0,1.0],\"start\":0.0},{\"end\":0.0,\"fade\":false,\"property\":\"Velocity\",\"ranges\":[-1500.0,1500.0,-1500.0,1500.0,-1500.0,1500.0],\"start\":0.0},{\"end\":0.4,\"fade\":true,\"property\":\"Velocity\",\"ranges\":[0.0,0.0,0.0,0.0,0.0,0.0],\"start\":0.0},{\"end\":0.0,\"fade\":false,\"property\":\"Rotate\",\"ranges\":[0.0,0.0,0.0,0.0,0.0,360.0],\"start\":0.0}],\"destinationBlend\":\"D3DBLEND_DESTALPHA\",\"drawCount\":2,\"gravity\":[0.0,0.0,0.0],\"gravityRanges\":[0,0,0,0,0,0],\"id\":\"Major/FireDamageImpact\",\"layer\":14,\"lifetime\":[0.2,0.4],\"particleType\":\"PT_3D_PLANE\",\"radius\":[-10.0,10.0,-10.0,10.0,-10.0,10.0],\"rate\":[100.0,200.0],\"sourceBlend\":\"D3DBLEND_SRCALPHA\",\"texture\":\"textures/star1-c207645850.png\",\"triggerCount\":1,\"triggerTime\":0,\"useLand\":false}",
+      "particleJsonSha256": "0154ba730b60fc133f00cc065b5519fbb605d01ecf0d65076eef07221a3797fa",
+      "key": "Major/FireDamageImpact",
+      "textureKey": "textures/star1-c207645850.png",
+      "textureRgbaSha256": "c887403a2acc56598ab46883359b963bf069f3a8789f3a0258d0077e5b60e337",
+      "supported": true,
+      "holdReason": "",
+      "sourceTextSha256": "509d2d46b19b579296dd33b03a67fa474528cdbd88c6add039be31e63a1580b7"
+    },
+    {
+      "particleJson": "{\"billboardType\":\"BT_ALL\",\"capacity\":20,\"curves\":[{\"end\":0.0,\"fade\":false,\"property\":\"Color\",\"ranges\":[1.0,1.0,1.0,1.0,1.0,1.0,100.0,100.0],\"start\":0.0},{\"end\":0.4,\"fade\":true,\"property\":\"Color\",\"ranges\":[0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],\"start\":0.0},{\"end\":0.0,\"fade\":false,\"property\":\"Size\",\"ranges\":[512.0,512.0,512.0,512.0,1.0,1.0],\"start\":0.0},{\"end\":0.4,\"fade\":true,\"property\":\"Size\",\"ranges\":[0.0,0.0,0.0,0.0,1.0,1.0],\"start\":0.0}],\"destinationBlend\":\"D3DBLEND_DESTALPHA\",\"drawCount\":2,\"gravity\":[0.0,0.0,0.0],\"gravityRanges\":[0,0,0,0,0,0],\"id\":\"Major/FireDamageImpactCore\",\"layer\":14,\"lifetime\":[0.4,0.4],\"particleType\":\"PT_3D_PLANE\",\"radius\":[0,0,0,0,0,0],\"rate\":[100.0,200.0],\"sourceBlend\":\"D3DBLEND_SRCALPHA\",\"texture\":\"textures/Arme_Damage_Center-78207cabb8.png\",\"triggerCount\":1,\"triggerTime\":0,\"useLand\":false}",
+      "particleJsonSha256": "b51322647dbc6ab38d9289e08f8535a25240725b7ab047fd128dcfe469d7a3de",
+      "key": "Major/FireDamageImpactCore",
+      "textureKey": "textures/Arme_Damage_Center-78207cabb8.png",
+      "textureRgbaSha256": "7c0149ba3c647dad9c5c0e69a73d8d6005594803d09071c3e8ed2b7ae089b695",
+      "supported": true,
+      "holdReason": "",
+      "sourceTextSha256": "b05084d54f2567d6c27fbc41cc7fc82471d678b20dc9b1df4ceb554374919060"
+    },
+    {
+      "particleJson": "{\"billboardType\":\"BT_ALL\",\"capacity\":10,\"curves\":[{\"end\":0.0,\"fade\":false,\"property\":\"Color\",\"ranges\":[1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0],\"start\":0.0},{\"end\":0.0,\"fade\":false,\"property\":\"Size\",\"ranges\":[512.0,512.0,512.0,512.0,1.0,1.0],\"start\":0.0},{\"end\":0.4,\"fade\":true,\"property\":\"Size\",\"ranges\":[0.0,0.0,0.0,0.0,1.0,1.0],\"start\":0.0}],\"destinationBlend\":\"D3DBLEND_DESTALPHA\",\"drawCount\":1,\"gravity\":[0.0,0.0,0.0],\"gravityRanges\":[0,0,0,0,0,0],\"id\":\"Major/FireDamageImpactCoreRed\",\"layer\":14,\"lifetime\":[0.4,0.4],\"particleType\":\"PT_3D_PLANE\",\"radius\":[0,0,0,0,0,0],\"rate\":[100.0,200.0],\"sourceBlend\":\"D3DBLEND_SRCALPHA\",\"texture\":\"textures/Arme_Damage_Center-78207cabb8.png\",\"triggerCount\":1,\"triggerTime\":0,\"useLand\":false}",
+      "particleJsonSha256": "da8a4dbf5b9e0f68e123311a8de977632024b0b6af2a2777bb0d1c368ff90e9f",
+      "key": "Major/FireDamageImpactCoreRed",
+      "textureKey": "textures/Arme_Damage_Center-78207cabb8.png",
+      "textureRgbaSha256": "7c0149ba3c647dad9c5c0e69a73d8d6005594803d09071c3e8ed2b7ae089b695",
+      "supported": true,
+      "holdReason": "",
+      "sourceTextSha256": "4f98082cffb819df1971ec0bd7ff8bf43d26a2006e2747d0e018af6477b1f9ff"
+    },
+    {
+      "particleJson": "{\"billboardType\":\"BT_ALL\",\"capacity\":20,\"curves\":[{\"end\":0.0,\"fade\":false,\"property\":\"Color\",\"ranges\":[0.3,1.0,0.3,1.0,0.3,1.0,100.0,100.0],\"start\":0.0},{\"end\":0.4,\"fade\":true,\"property\":\"Color\",\"ranges\":[0.0,0.0,0.0,0.0,1.0,1.0,0.0,0.0],\"start\":0.0},{\"end\":0.0,\"fade\":false,\"property\":\"Size\",\"ranges\":[128.0,128.0,128.0,128.0,1.0,1.0],\"start\":0.0},{\"end\":0.4,\"fade\":true,\"property\":\"Size\",\"ranges\":[32.0,32.0,32.0,32.0,1.0,1.0],\"start\":0.0},{\"end\":0.0,\"fade\":false,\"property\":\"Velocity\",\"ranges\":[-1500.0,1500.0,-1500.0,1500.0,-1500.0,1500.0],\"start\":0.0},{\"end\":0.4,\"fade\":true,\"property\":\"Velocity\",\"ranges\":[0.0,0.0,0.0,0.0,0.0,0.0],\"start\":0.0},{\"end\":0.0,\"fade\":false,\"property\":\"Rotate\",\"ranges\":[0.0,0.0,0.0,0.0,0.0,360.0],\"start\":0.0}],\"destinationBlend\":\"D3DBLEND_DESTALPHA\",\"drawCount\":2,\"gravity\":[0.0,0.0,0.0],\"gravityRanges\":[0,0,0,0,0,0],\"id\":\"Major/FireDamageImpactRed\",\"layer\":14,\"lifetime\":[0.2,0.4],\"particleType\":\"PT_3D_PLANE\",\"radius\":[-10.0,10.0,-10.0,10.0,-10.0,10.0],\"rate\":[100.0,200.0],\"sourceBlend\":\"D3DBLEND_SRCALPHA\",\"texture\":\"textures/star2-bd6213b438.png\",\"triggerCount\":1,\"triggerTime\":0,\"useLand\":false}",
+      "particleJsonSha256": "2ed163f6d6eb10b3ca8f6f35046e8f0ac2e664de2e92ac510f44f350b2487b50",
+      "key": "Major/FireDamageImpactRed",
+      "textureKey": "textures/star2-bd6213b438.png",
+      "textureRgbaSha256": "ed4ceae15ad16a1c32cb1f6fd35e2a9dde24c658c2d76bdf470a36a52cb2bcc9",
+      "supported": true,
+      "holdReason": "",
+      "sourceTextSha256": "592f90173b3aa4dba951748c9d56a14acd637bd54173383e42d9e9da3ef0bc5e"
+    },
+    {
+      "particleJson": "{\"billboardType\":\"BT_ALL\",\"capacity\":10,\"curves\":[{\"end\":0.0,\"fade\":false,\"property\":\"Color\",\"ranges\":[1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0],\"start\":0.0},{\"end\":0.4,\"fade\":true,\"property\":\"Color\",\"ranges\":[0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],\"start\":0.0},{\"end\":0.0,\"fade\":false,\"property\":\"Size\",\"ranges\":[0.0,0.0,0.0,0.0,1.0,1.0],\"start\":0.0},{\"end\":0.4,\"fade\":true,\"property\":\"Size\",\"ranges\":[768.0,768.0,768.0,768.0,1.0,1.0],\"start\":0.0}],\"destinationBlend\":\"D3DBLEND_DESTALPHA\",\"drawCount\":1,\"gravity\":[0.0,0.0,0.0],\"gravityRanges\":[0,0,0,0,0,0],\"id\":\"Major/FireDamageImpactRingRed\",\"layer\":14,\"lifetime\":[0.4,0.4],\"particleType\":\"PT_3D_PLANE\",\"radius\":[0,0,0,0,0,0],\"rate\":[100.0,200.0],\"sourceBlend\":\"D3DBLEND_SRCALPHA\",\"texture\":\"textures/Arme_Damage_Ring-38fda3a9ec.png\",\"triggerCount\":1,\"triggerTime\":0,\"useLand\":false}",
+      "particleJsonSha256": "6fbc447fe32cb2c65bac54c7cc5e24d510a0b834f1712f44d852799571baf8c4",
+      "key": "Major/FireDamageImpactRingRed",
+      "textureKey": "textures/Arme_Damage_Ring-38fda3a9ec.png",
+      "textureRgbaSha256": "eb2ed17ce805184b2580355af694644977b7141dba63d7ce09080a3243cb3043",
+      "supported": true,
+      "holdReason": "",
+      "sourceTextSha256": "450aec713048a4429ee28d232b8a063062190b75f6db5a41ae3eb2bb99eaafc9"
+    },
+    {
+      "particleJson": "{\"billboardType\":\"BT_ALL\",\"capacity\":20,\"curves\":[{\"end\":0.0,\"fade\":false,\"property\":\"Color\",\"ranges\":[0.7,0.7,0.7,0.7,1.0,1.0,1.0,1.0],\"start\":0.0},{\"end\":0.2,\"fade\":true,\"property\":\"Color\",\"ranges\":[0.7,0.7,0.7,0.7,1.0,1.0,0.3,0.3],\"start\":0.0},{\"end\":0.0,\"fade\":false,\"property\":\"Size\",\"ranges\":[256.0,3328.0,0.4,0.4,1.0,1.0],\"start\":0.0},{\"end\":0.2,\"fade\":true,\"property\":\"Size\",\"ranges\":[768.0,1024.0,0.0,0.0,1.0,1.0],\"start\":0.0},{\"end\":0.0,\"fade\":false,\"property\":\"Rotate\",\"ranges\":[0.0,0.0,0.0,0.0,0.0,120.0],\"start\":0.0}],\"destinationBlend\":\"D3DBLEND_ONE\",\"drawCount\":2,\"gravity\":[0.0,0.0,0.0],\"gravityRanges\":[0,0,0,0,0,0],\"id\":\"Major/FireDamageImpactSlash\",\"layer\":14,\"lifetime\":[0.2,0.2],\"particleType\":\"PT_3D_PLANE\",\"radius\":[0,0,0,0,0,0],\"rate\":[100.0,200.0],\"sourceBlend\":\"D3DBLEND_SRCALPHA\",\"texture\":\"textures/Arme_Critical-ab54b7572e.png\",\"triggerCount\":1,\"triggerTime\":0,\"useLand\":false}",
+      "particleJsonSha256": "ef01fd170aec7896a60590ea973907a78ccb95974195f0112666d35fce8fe276",
+      "key": "Major/FireDamageImpactSlash",
+      "textureKey": "textures/Arme_Critical-ab54b7572e.png",
+      "textureRgbaSha256": "63d7ac4243562478ab259d8a7530dfbfcad0d7c671ea59f67f87842e56e76311",
+      "supported": true,
+      "holdReason": "",
+      "sourceTextSha256": "fc574cbaf928ea31b5f5ac391d89b1d9a44c923ea9468d76c8cda1cbaa9a4fd9"
+    },
+    {
+      "particleJson": "{\"billboardType\":\"BT_ALL\",\"capacity\":20,\"curves\":[{\"end\":0.0,\"fade\":false,\"property\":\"Color\",\"ranges\":[1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0],\"start\":0.0},{\"end\":0.03,\"fade\":true,\"property\":\"Color\",\"ranges\":[1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0],\"start\":0.01},{\"end\":0.2,\"fade\":true,\"property\":\"Color\",\"ranges\":[1.0,1.0,1.0,1.0,1.0,1.0,0.6,0.6],\"start\":0.1},{\"end\":0.0,\"fade\":false,\"property\":\"Size\",\"ranges\":[1300.0,2000.0,836.0,1360.0,1.0,1.0],\"start\":0.0},{\"end\":0.2,\"fade\":true,\"property\":\"Size\",\"ranges\":[600.0,836.0,0.0,0.0,1.0,1.0],\"start\":0.0},{\"end\":0.0,\"fade\":false,\"property\":\"Rotate\",\"ranges\":[0.0,0.0,0.0,0.0,0.0,120.0],\"start\":0.0}],\"destinationBlend\":\"D3DBLEND_ONE\",\"drawCount\":2,\"gravity\":[0.0,0.0,0.0],\"gravityRanges\":[0,0,0,0,0,0],\"id\":\"Major/FireDamageImpactSlashRed\",\"layer\":14,\"lifetime\":[0.2,0.2],\"particleType\":\"PT_3D_PLANE\",\"radius\":[0,0,0,0,0,0],\"rate\":[50.0,50.0],\"sourceBlend\":\"D3DBLEND_SRCALPHA\",\"texture\":\"textures/Arme_Critical-ab54b7572e.png\",\"triggerCount\":1,\"triggerTime\":0,\"useLand\":false}",
+      "particleJsonSha256": "2381f192473ea49e9f2bf002c7ce25101058cdcc72858e92f161508bb53c0eeb",
+      "key": "Major/FireDamageImpactSlashRed",
+      "textureKey": "textures/Arme_Critical-ab54b7572e.png",
+      "textureRgbaSha256": "63d7ac4243562478ab259d8a7530dfbfcad0d7c671ea59f67f87842e56e76311",
+      "supported": true,
+      "holdReason": "",
+      "sourceTextSha256": "802ed3e440484e9d4a800c640bd2c6da19d62374a9b6dc679a3108f9a316eefd"
+    },
+    {
+      "particleJson": "{\"billboardType\":\"BT_ALL\",\"capacity\":100,\"curves\":[{\"end\":0.0,\"fade\":false,\"property\":\"Color\",\"ranges\":[1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0],\"start\":0.0},{\"end\":0.066,\"fade\":true,\"property\":\"Color\",\"ranges\":[1.0,1.0,1.0,1.0,1.0,1.0,0.8,0.8],\"start\":0.01},{\"end\":0.8,\"fade\":true,\"property\":\"Color\",\"ranges\":[1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0],\"start\":0.6},{\"end\":0.0,\"fade\":false,\"property\":\"Size\",\"ranges\":[50.0,50.0,50.0,50.0,1.0,1.0],\"start\":0.0},{\"end\":0.8,\"fade\":true,\"property\":\"Size\",\"ranges\":[10.0,10.0,10.0,10.0,1.0,1.0],\"start\":0.3},{\"end\":0.0,\"fade\":false,\"property\":\"Velocity\",\"ranges\":[-200.0,200.0,800.0,1000.0,0.0,0.0],\"start\":0.0}],\"destinationBlend\":\"D3DBLEND_DESTALPHA\",\"drawCount\":1,\"gravity\":[0.0,-1500.0,0.0],\"gravityRanges\":[0.0,0.0,-1500.0,-1500.0,0.0,0.0],\"id\":\"Major/Flare_Nasod_DR_Attack02\",\"layer\":14,\"lifetime\":[0.8,0.8],\"particleType\":\"PT_3D_PLANE\",\"radius\":[-50.0,50.0,-10.0,10.0,0.0,0.0],\"rate\":[50.0,50.0],\"sourceBlend\":\"D3DBLEND_SRCALPHA\",\"texture\":\"textures/ColorBallFire-84381a3ea5.png\",\"triggerCount\":1,\"triggerTime\":0.8,\"useLand\":true}",
+      "particleJsonSha256": "4925a656102ce4306ec7087b83bbab3a2c7055bb19a4020089d5b7a2923d035a",
+      "key": "Major/Flare_Nasod_DR_Attack02",
+      "textureKey": "textures/ColorBallFire-84381a3ea5.png",
+      "textureRgbaSha256": "0fa573543f27944148048adc1220bc1eeffa925e3d7cf05206d5a8728b5e35f3",
+      "supported": true,
+      "holdReason": "",
+      "sourceTextSha256": "8bc47a46e8987a694d791a32c9dee855a65e3dc3cae166b298f0dc7fbe6587da"
+    },
+    {
+      "particleJson": "{\"billboardType\":\"BT_ALL\",\"capacity\":100,\"curves\":[{\"end\":0.0,\"fade\":false,\"property\":\"Color\",\"ranges\":[1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0],\"start\":0.0},{\"end\":0.15,\"fade\":true,\"property\":\"Color\",\"ranges\":[0.4,0.4,0.7,0.7,1.0,1.0,0.3,0.3],\"start\":0.01},{\"end\":0.6,\"fade\":true,\"property\":\"Color\",\"ranges\":[1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0],\"start\":0.4},{\"end\":0.0,\"fade\":false,\"property\":\"Size\",\"ranges\":[64.0,64.0,64.0,64.0,1.0,1.0],\"start\":0.0},{\"end\":0.4,\"fade\":true,\"property\":\"Size\",\"ranges\":[64.0,64.0,350.0,350.0,1.0,1.0],\"start\":0.01},{\"end\":0.0,\"fade\":false,\"property\":\"Rotate\",\"ranges\":[0.0,0.0,0.0,0.0,0.0,0.0],\"start\":0.0},{\"end\":0.8,\"fade\":true,\"property\":\"Rotate\",\"ranges\":[0.0,0.0,0.0,0.0,0.0,0.0],\"start\":0.0},{\"end\":0.0,\"fade\":false,\"property\":\"Velocity\",\"ranges\":[0.0,0.0,0.0,0.0,0.0,0.0],\"start\":0.0}],\"destinationBlend\":\"D3DBLEND_DESTALPHA\",\"drawCount\":1,\"gravity\":[0.0,0.0,0.0],\"gravityRanges\":[0,0,0,0,0,0],\"id\":\"Major/Heal_Effect01\",\"layer\":14,\"lifetime\":[0.8,0.8],\"particleType\":\"PT_3D_PLANE\",\"radius\":[-60.0,60.0,80.0,60.0,-60.0,60.0],\"rate\":[60.0,60.0],\"sourceBlend\":\"D3DBLEND_SRCALPHA\",\"texture\":\"textures/Heal01-3b5728b455.png\",\"triggerCount\":1,\"triggerTime\":0.6,\"useLand\":true}",
+      "particleJsonSha256": "867f59e3cc349dc973c84fee02eda5faac8cea2229e098715170e3c03d292487",
+      "key": "Major/Heal_Effect01",
+      "textureKey": "textures/Heal01-3b5728b455.png",
+      "textureRgbaSha256": "f83c64b5c8a2a87193cf31e11cee01212f9b425a8df3bbcc0580a44136316009",
+      "supported": true,
+      "holdReason": "",
+      "sourceTextSha256": "b0f61251549d69f0ff73787d5e13593a5b8c0b1cdc6903b18be861de51b65242"
+    },
+    {
+      "particleJson": "{\"billboardType\":\"BT_ALL\",\"capacity\":100,\"curves\":[{\"end\":0.0,\"fade\":false,\"property\":\"Color\",\"ranges\":[1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0],\"start\":0.0},{\"end\":0.15,\"fade\":true,\"property\":\"Color\",\"ranges\":[1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0],\"start\":0.01},{\"end\":0.8,\"fade\":true,\"property\":\"Color\",\"ranges\":[1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0],\"start\":0.65},{\"end\":0.0,\"fade\":false,\"property\":\"Size\",\"ranges\":[170.0,170.0,170.0,170.0,1.0,1.0],\"start\":0.0},{\"end\":0.5,\"fade\":true,\"property\":\"Size\",\"ranges\":[134.0,134.0,134.0,134.0,1.0,1.0],\"start\":0.25},{\"end\":0.0,\"fade\":false,\"property\":\"Velocity\",\"ranges\":[0.0,0.0,200.0,300.0,0.0,0.0],\"start\":0.0}],\"destinationBlend\":\"D3DBLEND_DESTALPHA\",\"drawCount\":1,\"gravity\":[0.0,-50.0,0.0],\"gravityRanges\":[0.0,0.0,-50.0,-50.0,0.0,0.0],\"id\":\"Major/LobbyLevelUp01\",\"layer\":14,\"lifetime\":[0.8,0.8],\"particleType\":\"PT_3D_PLANE\",\"radius\":[-80.0,80.0,-10.0,10.0,-80.0,80.0],\"rate\":[30.0,30.0],\"sourceBlend\":\"D3DBLEND_SRCALPHA\",\"texture\":\"textures/Explosion_Sphere-a7b20861c3.png\",\"triggerCount\":1,\"triggerTime\":0.8,\"useLand\":true}",
+      "particleJsonSha256": "6138970b66f85d560c6197b0d5ac6e4c0ef1fda645bfeb0d77f201dd796185bf",
+      "key": "Major/LobbyLevelUp01",
+      "textureKey": "textures/Explosion_Sphere-a7b20861c3.png",
+      "textureRgbaSha256": "93ceb07062d4b138592919bcbeb06ed485ebaf16ae0e298153cb2981e1e5f6a5",
+      "supported": true,
+      "holdReason": "",
+      "sourceTextSha256": "b1d6dba51565a813221d24528eb4b11ff5a20fc36e415ca5a38387c23444d84c"
+    },
+    {
+      "particleJson": "{\"billboardType\":\"BT_ALL\",\"capacity\":100,\"curves\":[{\"end\":0.0,\"fade\":false,\"property\":\"Color\",\"ranges\":[1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0],\"start\":0.0},{\"end\":0.066,\"fade\":true,\"property\":\"Color\",\"ranges\":[1.0,1.0,1.0,1.0,1.0,1.0,0.8,0.8],\"start\":0.01},{\"end\":0.8,\"fade\":true,\"property\":\"Color\",\"ranges\":[1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0],\"start\":0.6},{\"end\":0.0,\"fade\":false,\"property\":\"Size\",\"ranges\":[10.0,20.0,10.0,20.0,1.0,1.0],\"start\":0.0},{\"end\":0.8,\"fade\":true,\"property\":\"Size\",\"ranges\":[10.0,10.0,10.0,10.0,1.0,1.0],\"start\":0.3},{\"end\":0.0,\"fade\":false,\"property\":\"Velocity\",\"ranges\":[-350.0,350.0,600.0,800.0,0.0,0.0],\"start\":0.0}],\"destinationBlend\":\"D3DBLEND_INVSRCALPHA\",\"drawCount\":1,\"gravity\":[0.0,-1500.0,0.0],\"gravityRanges\":[0.0,0.0,-1500.0,-1500.0,0.0,0.0],\"id\":\"Major/Stone_Nasod_Driller01\",\"layer\":14,\"lifetime\":[0.8,0.8],\"particleType\":\"PT_3D_PLANE\",\"radius\":[-50.0,50.0,-10.0,10.0,0.0,0.0],\"rate\":[50.0,50.0],\"sourceBlend\":\"D3DBLEND_SRCALPHA\",\"texture\":\"textures/stone-5043309909.png\",\"triggerCount\":1,\"triggerTime\":0.8,\"useLand\":true}",
+      "particleJsonSha256": "998d3cc281f8eefd0df398f44dcaea3c3b7bd3a9f700da1614676aeaacf7190a",
+      "key": "Major/Stone_Nasod_Driller01",
+      "textureKey": "textures/stone-5043309909.png",
+      "textureRgbaSha256": "89f9d44170a3320d9d8e2422015cc3fa1daac782399b54b3def98566e0d75e6c",
+      "supported": true,
+      "holdReason": "",
+      "sourceTextSha256": "32f3aeb768b9d5641da5e663977daf709756d809dd821e7d90c687f3ef322594"
+    },
+    {
+      "particleJson": "{\"billboardType\":\"BT_ALL\",\"capacity\":100,\"curves\":[{\"end\":0.0,\"fade\":false,\"property\":\"Color\",\"ranges\":[1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0],\"start\":0.0},{\"end\":0.15,\"fade\":true,\"property\":\"Color\",\"ranges\":[1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0],\"start\":0.01},{\"end\":0.6,\"fade\":true,\"property\":\"Color\",\"ranges\":[1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0],\"start\":0.4},{\"end\":0.0,\"fade\":false,\"property\":\"Size\",\"ranges\":[160.0,160.0,160.0,160.0,1.0,1.0],\"start\":0.0},{\"end\":0.5,\"fade\":true,\"property\":\"Size\",\"ranges\":[80.0,80.0,80.0,80.0,1.0,1.0],\"start\":0.25},{\"end\":0.0,\"fade\":false,\"property\":\"Rotate\",\"ranges\":[0.0,0.0,0.0,0.0,-90.0,90.0],\"start\":0.0},{\"end\":0.8,\"fade\":true,\"property\":\"Rotate\",\"ranges\":[0.0,0.0,0.0,0.0,-180.0,180.0],\"start\":0.0},{\"end\":0.0,\"fade\":false,\"property\":\"Velocity\",\"ranges\":[-160.0,160.0,-40.0,160.0,-160.0,160.0],\"start\":0.0}],\"destinationBlend\":\"D3DBLEND_INVSRCALPHA\",\"drawCount\":1,\"gravity\":[0.0,-100.0,0.0],\"gravityRanges\":[0.0,0.0,-100.0,-100.0,0.0,0.0],\"id\":\"Major/Wally8thMissileExplosion\",\"layer\":14,\"lifetime\":[0.8,0.8],\"particleType\":\"PT_3D_PLANE\",\"radius\":[-125.0,125.0,10.0,165.0,0.0,0.0],\"rate\":[60.0,60.0],\"sourceBlend\":\"D3DBLEND_SRCALPHA\",\"texture\":\"textures/Arme_smoke-d106bc56cc.png\",\"triggerCount\":1,\"triggerTime\":0.6,\"useLand\":true}",
+      "particleJsonSha256": "5ee7243109c453e36edf2f05f5e157961b93a4d6dfae793312d2e6e871eaf238",
+      "key": "Major/Wally8thMissileExplosion",
+      "textureKey": "textures/Arme_smoke-d106bc56cc.png",
+      "textureRgbaSha256": "70fa92b257a7969676d8d5066372bcf16ca918ec28ec58a80aa3fb994b6b6a87",
+      "supported": true,
+      "holdReason": "",
+      "sourceTextSha256": "6dd05b5b07656d4882af11d0622792676eecff4cab981c6d92e832bbbf36f999"
+    },
+    {
+      "particleJson": "{\"billboardType\":\"BT_ALL\",\"capacity\":50,\"curves\":[{\"end\":0.0,\"fade\":false,\"property\":\"Color\",\"ranges\":[1.0,1.0,1.0,1.0,1.0,1.0,0.7,0.7],\"start\":0.0},{\"end\":0.7,\"fade\":true,\"property\":\"Color\",\"ranges\":[0.7,0.7,0.7,0.7,0.7,0.7,0.0,0.0],\"start\":0.4},{\"end\":0.0,\"fade\":false,\"property\":\"Size\",\"ranges\":[100.0,100.0,100.0,100.0,1.0,1.0],\"start\":0.0},{\"end\":0.7,\"fade\":true,\"property\":\"Size\",\"ranges\":[0.0,0.0,0.0,0.0,1.0,1.0],\"start\":0.0},{\"end\":0.0,\"fade\":false,\"property\":\"Rotate\",\"ranges\":[0.0,0.0,0.0,0.0,0.0,200.0],\"start\":0.0},{\"end\":0.7,\"fade\":true,\"property\":\"Rotate\",\"ranges\":[0.0,0.0,0.0,0.0,220.0,240.0],\"start\":0.0},{\"end\":0.0,\"fade\":false,\"property\":\"Velocity\",\"ranges\":[-10.0,10.0,0.0,0.0,-10.0,10.0],\"start\":0.0}],\"destinationBlend\":\"D3DBLEND_INVSRCALPHA\",\"drawCount\":1,\"gravity\":[0.0,0.0,0.0],\"gravityRanges\":[0,0,0,0,0,0],\"id\":\"Major/Wally8thMissileSmoke\",\"layer\":14,\"lifetime\":[0.7,0.7],\"particleType\":\"PT_3D_PLANE\",\"radius\":[-20.0,20.0,-20.0,20.0,-20.0,20.0],\"rate\":[20.0,30.0],\"sourceBlend\":\"D3DBLEND_SRCALPHA\",\"texture\":\"textures/smoke-cd0af4fdbd.png\",\"triggerCount\":1,\"triggerTime\":0,\"useLand\":false}",
+      "particleJsonSha256": "7b2fcfaf52634827814c9ae09b9297fd710048b22f4e7cc23a0f0e80c4a70089",
+      "key": "Major/Wally8thMissileSmoke",
+      "textureKey": "textures/smoke-cd0af4fdbd.png",
+      "textureRgbaSha256": "7c89935d0696d44a2f695551929c18ac1360f523890cf964cb22e21d6bf025a8",
+      "supported": true,
+      "holdReason": "",
+      "sourceTextSha256": "002bdfe7929998deb9075467faff0b2f44f6d7b78bc03ee3e4bb9616bc9dfe2d"
+    },
+    {
+      "particleJson": "{\"billboardType\":\"BT_ALL\",\"capacity\":100,\"curves\":[{\"end\":0.0,\"fade\":false,\"property\":\"Color\",\"ranges\":[1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0],\"start\":0.0},{\"end\":0.1,\"fade\":true,\"property\":\"Color\",\"ranges\":[1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0],\"start\":0.01},{\"end\":0.2,\"fade\":true,\"property\":\"Color\",\"ranges\":[1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0],\"start\":0.1},{\"end\":0.0,\"fade\":false,\"property\":\"Size\",\"ranges\":[600.0,600.0,600.0,600.0,1.0,1.0],\"start\":0.0},{\"end\":0.2,\"fade\":true,\"property\":\"Size\",\"ranges\":[1200.0,1200.0,1200.0,1200.0,1.0,1.0],\"start\":0.0}],\"destinationBlend\":\"D3DBLEND_DESTALPHA\",\"drawCount\":2,\"gravity\":[0.0,0.0,0.0],\"gravityRanges\":[0,0,0,0,0,0],\"id\":\"Major/Wally9th_Armor_ChargeBall02\",\"layer\":14,\"lifetime\":[0.2,0.2],\"particleType\":\"PT_3D_PLANE\",\"radius\":[-50.0,50.0,-50.0,50.0,-50.0,50.0],\"rate\":[30.0,30.0],\"sourceBlend\":\"D3DBLEND_SRCALPHA\",\"texture\":\"textures/ColorBallBlue-4cb5402fc7.png\",\"triggerCount\":1,\"triggerTime\":1.5,\"useLand\":true}",
+      "particleJsonSha256": "5ef6e09e76e35a33523a02ad819d64ed106747cc7075ea5c167dac4806e89f67",
+      "key": "Major/Wally9th_Armor_ChargeBall02",
+      "textureKey": "textures/ColorBallBlue-4cb5402fc7.png",
+      "textureRgbaSha256": "a783e3b4dbb8d4650d464f9a4df251d78863930fefe7f988ddcea67b98e97287",
+      "supported": true,
+      "holdReason": "",
+      "sourceTextSha256": "a7ed4d0fa76a0a6a5a335690faf24e88dff46f30b1d90599cc11f0041acd116f"
+    },
+    {
+      "particleJson": "{\"billboardType\":\"BT_ALL\",\"capacity\":50,\"curves\":[{\"end\":0.0,\"fade\":false,\"property\":\"Size\",\"ranges\":[16.0,16.0,16.0,16.0,1.0,1.0],\"start\":0.0},{\"end\":2.0,\"fade\":true,\"property\":\"Size\",\"ranges\":[3.0,3.0,3.0,3.0,1.0,1.0],\"start\":0.0},{\"end\":0.0,\"fade\":false,\"property\":\"Velocity\",\"ranges\":[-400.0,400.0,0.0,800.0,-400.0,400.0],\"start\":0.0}],\"destinationBlend\":\"D3DBLEND_INVSRCALPHA\",\"drawCount\":1,\"gravity\":[0.0,-2000.0,0.0],\"gravityRanges\":[0.0,0.0,-2000.0,-2000.0,0.0,0.0],\"id\":\"Minor/AirDownTick\",\"layer\":14,\"lifetime\":[2.0,2.0],\"particleType\":\"PT_3D_PLANE\",\"radius\":[-30.0,30.0,-30.0,30.0,-30.0,30.0],\"rate\":[60,60],\"sourceBlend\":\"D3DBLEND_SRCALPHA\",\"texture\":\"textures/stone-5043309909.png\",\"triggerCount\":1,\"triggerTime\":0,\"useLand\":true}",
+      "particleJsonSha256": "6f28fb57569cb58b54028a1f823b9654f8cc8aad5de02f3def2c33fc2990fc66",
+      "key": "Minor/AirDownTick",
+      "textureKey": "textures/stone-5043309909.png",
+      "textureRgbaSha256": "89f9d44170a3320d9d8e2422015cc3fa1daac782399b54b3def98566e0d75e6c",
+      "supported": true,
+      "holdReason": "",
+      "sourceTextSha256": "30330e25247ae754d67b1f2dc10b89b7660bc0d476e1f2417d99457c6d27feb8"
+    },
+    {
+      "particleJson": "{\"billboardType\":\"BT_NONE\",\"capacity\":1,\"curves\":[{\"end\":0.0,\"fade\":false,\"property\":\"Color\",\"ranges\":[1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0],\"start\":0.0},{\"end\":0.0,\"fade\":false,\"property\":\"Size\",\"ranges\":[280.0,280.0,280.0,280.0,1.0,1.0],\"start\":0.0},{\"end\":10000.0,\"fade\":true,\"property\":\"Rotate\",\"ranges\":[0.0,0.0,0.0,0.0,-1500000.0,-1500000.0],\"start\":0.0}],\"destinationBlend\":\"D3DBLEND_DESTALPHA\",\"drawCount\":1,\"gravity\":[0.0,0.0,0.0],\"gravityRanges\":[0.0,0.0,0.0,0.0,0.0,0.0],\"id\":\"Minor/ChainGateLight1\",\"layer\":14,\"lifetime\":[10000.0,10000.0],\"particleType\":\"PT_3D_PLANE\",\"radius\":[0.0,0.0,-20.0,-20.0,0.0,0.0],\"rate\":[1000.0,1000.0],\"sourceBlend\":\"D3DBLEND_SRCALPHA\",\"texture\":\"textures/Gate_Light1-ea1eecc4ae.png\",\"triggerCount\":1,\"triggerTime\":0,\"useLand\":false}",
+      "particleJsonSha256": "aae99fffce738144f0cf5ef57187748efa21674a6b4902307c64d465b3b4a0aa",
+      "key": "Minor/ChainGateLight1",
+      "textureKey": "textures/Gate_Light1-ea1eecc4ae.png",
+      "textureRgbaSha256": "3da769745d3c20b4a70034ff57a472390bc43ab625309f6f161e7281dd7e4915",
+      "supported": true,
+      "holdReason": "",
+      "sourceTextSha256": "5d9dd14411cabc06a7aeb22766802066f5affa8ccbd526b48d5a3dd7cdb7a6c6",
+      "mesh": "",
+      "explicitBasisAdapter": "authored-fixedXY-unit-plane-source-only-Z-rotation-v21"
+    },
+    {
+      "particleJson": "{\"billboardType\":\"BT_NONE\",\"capacity\":1,\"curves\":[{\"end\":0.0,\"fade\":false,\"property\":\"Color\",\"ranges\":[1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0],\"start\":0.0},{\"end\":0.0,\"fade\":false,\"property\":\"Size\",\"ranges\":[280.0,280.0,280.0,280.0,1.0,1.0],\"start\":0.0},{\"end\":10000.0,\"fade\":true,\"property\":\"Rotate\",\"ranges\":[0.0,0.0,0.0,0.0,500000.0,500000.0],\"start\":0.0}],\"destinationBlend\":\"D3DBLEND_DESTALPHA\",\"drawCount\":1,\"gravity\":[0.0,0.0,0.0],\"gravityRanges\":[0.0,0.0,0.0,0.0,0.0,0.0],\"id\":\"Minor/ChainGateLight2\",\"layer\":14,\"lifetime\":[10000.0,10000.0],\"particleType\":\"PT_3D_PLANE\",\"radius\":[0.0,0.0,-20.0,-20.0,0.0,0.0],\"rate\":[1000.0,1000.0],\"sourceBlend\":\"D3DBLEND_SRCALPHA\",\"texture\":\"textures/Gate_Light2-0b887b252b.png\",\"triggerCount\":1,\"triggerTime\":0,\"useLand\":false}",
+      "particleJsonSha256": "1b52cfcc1f60b0f527b57693768324f67ebbc291001f26e4de36713029c0bba6",
+      "key": "Minor/ChainGateLight2",
+      "textureKey": "textures/Gate_Light2-0b887b252b.png",
+      "textureRgbaSha256": "f9ed146aa5ce6ab1c09271d3d6b7f123874b1a1a3e29b64efca8f7904a324777",
+      "supported": true,
+      "holdReason": "",
+      "sourceTextSha256": "7a6c5c67fed51ad5f8797100688b73c7f1a64d03e975c7883802f18c791855c9",
+      "mesh": "",
+      "explicitBasisAdapter": "authored-fixedXY-unit-plane-source-only-Z-rotation-v21"
+    },
+    {
+      "particleJson": "{\"billboardType\":\"BT_ALL\",\"capacity\":100,\"curves\":[{\"end\":0.0,\"fade\":false,\"property\":\"Color\",\"ranges\":[1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0],\"start\":0.0},{\"end\":0.3,\"fade\":true,\"property\":\"Color\",\"ranges\":[1.0,1.0,1.0,1.0,1.0,1.0,0.8,0.8],\"start\":0.001},{\"end\":0.8,\"fade\":true,\"property\":\"Color\",\"ranges\":[1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0],\"start\":0.6},{\"end\":0.0,\"fade\":false,\"property\":\"Size\",\"ranges\":[30.0,30.0,30.0,30.0,1.0,1.0],\"start\":0.0},{\"end\":0.8,\"fade\":true,\"property\":\"Size\",\"ranges\":[10.0,10.0,10.0,10.0,1.0,1.0],\"start\":0.3},{\"end\":0.0,\"fade\":false,\"property\":\"Velocity\",\"ranges\":[-300.0,-200.0,-100.0,250.0,0.0,0.0],\"start\":0.0}],\"destinationBlend\":\"D3DBLEND_DESTALPHA\",\"drawCount\":1,\"gravity\":[0.0,-200.0,0.0],\"gravityRanges\":[0.0,0.0,-200.0,-200.0,0.0,0.0],\"id\":\"Minor/Flare_Nasod_DR_Attack01\",\"layer\":14,\"lifetime\":[0.8,0.8],\"particleType\":\"PT_3D_PLANE\",\"radius\":[-100.0,0.0,-50.0,50.0,-20.0,20.0],\"rate\":[100.0,100.0],\"sourceBlend\":\"D3DBLEND_SRCALPHA\",\"texture\":\"textures/ColorBallFire-84381a3ea5.png\",\"triggerCount\":1,\"triggerTime\":1.0,\"useLand\":true}",
+      "particleJsonSha256": "2c5af85a627652d9d96297b5a7cd2b330c93c173a49009cce53bf86c27b37736",
+      "key": "Minor/Flare_Nasod_DR_Attack01",
+      "textureKey": "textures/ColorBallFire-84381a3ea5.png",
+      "textureRgbaSha256": "0fa573543f27944148048adc1220bc1eeffa925e3d7cf05206d5a8728b5e35f3",
+      "supported": true,
+      "holdReason": "",
+      "sourceTextSha256": "f283231edd8559c02c2e6a20dd3de6ea80fa77d32eccd94e7b2fc7a41a251bfc"
+    },
+    {
+      "particleJson": "{\"billboardType\":\"BT_ALL\",\"capacity\":100,\"curves\":[{\"end\":0.0,\"fade\":false,\"property\":\"Color\",\"ranges\":[1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0],\"start\":0.0},{\"end\":0.3,\"fade\":true,\"property\":\"Color\",\"ranges\":[1.0,1.0,1.0,1.0,1.0,1.0,0.8,0.8],\"start\":0.001},{\"end\":0.8,\"fade\":true,\"property\":\"Color\",\"ranges\":[1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0],\"start\":0.6},{\"end\":0.0,\"fade\":false,\"property\":\"Size\",\"ranges\":[15.0,15.0,15.0,15.0,1.0,1.0],\"start\":0.0},{\"end\":0.8,\"fade\":true,\"property\":\"Size\",\"ranges\":[7.0,7.0,7.0,7.0,1.0,1.0],\"start\":0.3},{\"end\":0.0,\"fade\":false,\"property\":\"Velocity\",\"ranges\":[-300.0,-200.0,-100.0,250.0,0.0,0.0],\"start\":0.0}],\"destinationBlend\":\"D3DBLEND_DESTALPHA\",\"drawCount\":1,\"gravity\":[0.0,-200.0,0.0],\"gravityRanges\":[0.0,0.0,-200.0,-200.0,0.0,0.0],\"id\":\"Minor/Flare_Nasod_DR_Combo01\",\"layer\":14,\"lifetime\":[0.8,0.8],\"particleType\":\"PT_3D_PLANE\",\"radius\":[-100.0,0.0,-30.0,30.0,-20.0,20.0],\"rate\":[100.0,100.0],\"sourceBlend\":\"D3DBLEND_SRCALPHA\",\"texture\":\"textures/ColorBallFire-84381a3ea5.png\",\"triggerCount\":1,\"triggerTime\":0.8,\"useLand\":true}",
+      "particleJsonSha256": "f29727888ba89faa157b220ec265e6860322a857b161fcad00f1554bb6c3669b",
+      "key": "Minor/Flare_Nasod_DR_Combo01",
+      "textureKey": "textures/ColorBallFire-84381a3ea5.png",
+      "textureRgbaSha256": "0fa573543f27944148048adc1220bc1eeffa925e3d7cf05206d5a8728b5e35f3",
+      "supported": true,
+      "holdReason": "",
+      "sourceTextSha256": "4bd4adf3caeaddc6ef8c9342ea4d92016cde1b0656b7e1e1d31287cf324114da"
+    },
+    {
+      "particleJson": "{\"billboardType\":\"BT_ALL\",\"capacity\":100,\"curves\":[{\"end\":0.0,\"fade\":false,\"property\":\"Color\",\"ranges\":[1.0,1.0,0.5,0.5,0.2,0.2,0.0,0.0],\"start\":0.0},{\"end\":0.1,\"fade\":true,\"property\":\"Color\",\"ranges\":[1.0,1.0,0.5,0.5,0.2,0.2,0.4,0.4],\"start\":0.001},{\"end\":0.2,\"fade\":true,\"property\":\"Color\",\"ranges\":[1.0,1.0,0.5,0.5,0.2,0.2,0.0,0.0],\"start\":0.1},{\"end\":0.0,\"fade\":false,\"property\":\"Size\",\"ranges\":[10.0,10.0,10.0,10.0,1.0,1.0],\"start\":0.0},{\"end\":0.2,\"fade\":true,\"property\":\"Size\",\"ranges\":[300.0,300.0,300.0,300.0,1.0,1.0],\"start\":0.0}],\"destinationBlend\":\"D3DBLEND_DESTALPHA\",\"drawCount\":1,\"gravity\":[0.0,0.0,0.0],\"gravityRanges\":[0.0,0.0,0.0,0.0,0.0,0.0],\"id\":\"Minor/LED_Wally9th_Armor_MissileAttack_EyeLed01\",\"layer\":14,\"lifetime\":[0.2,0.2],\"particleType\":\"PT_3D_PLANE\",\"radius\":[0.0,0.0,0.0,0.0,0.0,0.0],\"rate\":[70.0,70.0],\"sourceBlend\":\"D3DBLEND_SRCALPHA\",\"texture\":\"textures/GuideArrow01-87f63589e1.png\",\"triggerCount\":1,\"triggerTime\":0.5,\"useLand\":true}",
+      "particleJsonSha256": "ce400098f3b1bd3931118ecedf358983d0d82ca77b106080351741d2367757e2",
+      "key": "Minor/LED_Wally9th_Armor_MissileAttack_EyeLed01",
+      "textureKey": "textures/GuideArrow01-87f63589e1.png",
+      "textureRgbaSha256": "f3a2c548b1cfa997bfa8f7de571d13a3e7f1035cfb1f0f12a8d2a0e4a883c9cd",
+      "supported": true,
+      "holdReason": "",
+      "sourceTextSha256": "fc5cf2b904807bdd8c3d32ce8c6c6666fa18e32e7598d85562f6d82e84f25af9"
+    },
+    {
+      "particleJson": "{\"billboardType\":\"BT_ALL\",\"capacity\":100,\"curves\":[{\"end\":0.0,\"fade\":false,\"property\":\"Color\",\"ranges\":[1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0],\"start\":0.0},{\"end\":0.3,\"fade\":true,\"property\":\"Color\",\"ranges\":[1.0,1.0,1.0,1.0,1.0,1.0,0.8,0.8],\"start\":0.001},{\"end\":0.8,\"fade\":true,\"property\":\"Color\",\"ranges\":[1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0],\"start\":0.6},{\"end\":0.0,\"fade\":false,\"property\":\"Size\",\"ranges\":[80.0,100.0,80.0,100.0,1.0,1.0],\"start\":0.0},{\"end\":0.8,\"fade\":true,\"property\":\"Size\",\"ranges\":[30.0,50.0,30.0,50.0,1.0,1.0],\"start\":0.3},{\"end\":0.0,\"fade\":false,\"property\":\"Rotate\",\"ranges\":[0.0,0.0,0.0,0.0,0.0,360.0],\"start\":0.0},{\"end\":0.8,\"fade\":true,\"property\":\"Rotate\",\"ranges\":[0.0,0.0,0.0,0.0,-45.0,45.0],\"start\":0.0},{\"end\":0.0,\"fade\":false,\"property\":\"Velocity\",\"ranges\":[-100.0,-50.0,50.0,150.0,0.0,0.0],\"start\":0.0}],\"destinationBlend\":\"D3DBLEND_INVSRCALPHA\",\"drawCount\":1,\"gravity\":[0.0,50.0,0.0],\"gravityRanges\":[0.0,0.0,50.0,50.0,0.0,0.0],\"id\":\"Minor/Smoke_Nasod_DR_Attack01\",\"layer\":14,\"lifetime\":[0.8,0.8],\"particleType\":\"PT_3D_PLANE\",\"radius\":[-20.0,20.0,-10.0,10.0,-20.0,20.0],\"rate\":[50.0,50.0],\"sourceBlend\":\"D3DBLEND_SRCALPHA\",\"texture\":\"textures/Smoke_Machine03-a9e2290d20.png\",\"triggerCount\":1,\"triggerTime\":1.0,\"useLand\":true}",
+      "particleJsonSha256": "08d6cf8bd54754368406cc7ddfc4e5307c2fcca1430d1518896a872ba69ce2ef",
+      "key": "Minor/Smoke_Nasod_DR_Attack01",
+      "textureKey": "textures/Smoke_Machine03-a9e2290d20.png",
+      "textureRgbaSha256": "30868260a8a5f54f3e1ea439ee9c9d632a09c2fbfb75ad7fa38ec0ef6b6adbea",
+      "supported": true,
+      "holdReason": "",
+      "sourceTextSha256": "dc59adc8d0530578fb2896214628c3d81d69b82c1e1efb44a30f20b433bdc97d"
+    },
+    {
+      "particleJson": "{\"billboardType\":\"BT_ALL\",\"capacity\":100,\"curves\":[{\"end\":0.0,\"fade\":false,\"property\":\"Color\",\"ranges\":[1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0],\"start\":0.0},{\"end\":0.3,\"fade\":true,\"property\":\"Color\",\"ranges\":[1.0,1.0,1.0,1.0,1.0,1.0,0.8,0.8],\"start\":0.001},{\"end\":0.8,\"fade\":true,\"property\":\"Color\",\"ranges\":[1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0],\"start\":0.6},{\"end\":0.0,\"fade\":false,\"property\":\"Size\",\"ranges\":[80.0,100.0,80.0,100.0,1.0,1.0],\"start\":0.0},{\"end\":0.8,\"fade\":true,\"property\":\"Size\",\"ranges\":[30.0,50.0,30.0,50.0,1.0,1.0],\"start\":0.3},{\"end\":0.0,\"fade\":false,\"property\":\"Rotate\",\"ranges\":[0.0,0.0,0.0,0.0,0.0,360.0],\"start\":0.0},{\"end\":0.8,\"fade\":true,\"property\":\"Rotate\",\"ranges\":[0.0,0.0,0.0,0.0,-45.0,45.0],\"start\":0.0},{\"end\":0.0,\"fade\":false,\"property\":\"Velocity\",\"ranges\":[-100.0,-50.0,50.0,150.0,0.0,0.0],\"start\":0.0}],\"destinationBlend\":\"D3DBLEND_INVSRCALPHA\",\"drawCount\":1,\"gravity\":[0.0,50.0,0.0],\"gravityRanges\":[0.0,0.0,50.0,50.0,0.0,0.0],\"id\":\"Minor/Smoke_Nasod_DR_Combo01\",\"layer\":14,\"lifetime\":[0.8,0.8],\"particleType\":\"PT_3D_PLANE\",\"radius\":[-20.0,20.0,-10.0,10.0,-20.0,20.0],\"rate\":[50.0,50.0],\"sourceBlend\":\"D3DBLEND_SRCALPHA\",\"texture\":\"textures/Smoke_Machine03-a9e2290d20.png\",\"triggerCount\":1,\"triggerTime\":1.6,\"useLand\":true}",
+      "particleJsonSha256": "e182701603b800ac0b83252037cd38ab1a913e9a6b01a4b4dac305319182d50e",
+      "key": "Minor/Smoke_Nasod_DR_Combo01",
+      "textureKey": "textures/Smoke_Machine03-a9e2290d20.png",
+      "textureRgbaSha256": "30868260a8a5f54f3e1ea439ee9c9d632a09c2fbfb75ad7fa38ec0ef6b6adbea",
+      "supported": true,
+      "holdReason": "",
+      "sourceTextSha256": "ef94ec38344dbacf6cb1abca74b8544f7b5cf73be4f2ecf20c7fd84e924f7167"
+    },
+    {
+      "particleJson": "{\"billboardType\":\"BT_ALL\",\"capacity\":100,\"curves\":[{\"end\":0.0,\"fade\":false,\"property\":\"Color\",\"ranges\":[1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0],\"start\":0.0},{\"end\":0.3,\"fade\":true,\"property\":\"Color\",\"ranges\":[1.0,1.0,1.0,1.0,1.0,1.0,0.8,0.8],\"start\":0.001},{\"end\":0.8,\"fade\":true,\"property\":\"Color\",\"ranges\":[1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0],\"start\":0.6},{\"end\":0.0,\"fade\":false,\"property\":\"Size\",\"ranges\":[50.0,70.0,50.0,70.0,1.0,1.0],\"start\":0.0},{\"end\":0.8,\"fade\":true,\"property\":\"Size\",\"ranges\":[15.0,30.0,15.0,30.0,1.0,1.0],\"start\":0.3},{\"end\":0.0,\"fade\":false,\"property\":\"Rotate\",\"ranges\":[0.0,0.0,0.0,0.0,0.0,360.0],\"start\":0.0},{\"end\":0.8,\"fade\":true,\"property\":\"Rotate\",\"ranges\":[0.0,0.0,0.0,0.0,-45.0,45.0],\"start\":0.0},{\"end\":0.0,\"fade\":false,\"property\":\"Velocity\",\"ranges\":[-100.0,-50.0,50.0,150.0,0.0,0.0],\"start\":0.0}],\"destinationBlend\":\"D3DBLEND_INVSRCALPHA\",\"drawCount\":1,\"gravity\":[0.0,50.0,0.0],\"gravityRanges\":[0.0,0.0,50.0,50.0,0.0,0.0],\"id\":\"Minor/Smoke_Nasod_MinerThin_Attack\",\"layer\":14,\"lifetime\":[0.8,0.8],\"particleType\":\"PT_3D_PLANE\",\"radius\":[-20.0,20.0,-10.0,10.0,-20.0,20.0],\"rate\":[50.0,50.0],\"sourceBlend\":\"D3DBLEND_SRCALPHA\",\"texture\":\"textures/Smoke_Machine03-a9e2290d20.png\",\"triggerCount\":1,\"triggerTime\":1.2,\"useLand\":false}",
+      "particleJsonSha256": "bdd9fa7ee7838679b8c69b7636b0d2dabc9155066951cbae1479d8b0cd06ccb9",
+      "key": "Minor/Smoke_Nasod_MinerThin_Attack",
+      "textureKey": "textures/Smoke_Machine03-a9e2290d20.png",
+      "textureRgbaSha256": "30868260a8a5f54f3e1ea439ee9c9d632a09c2fbfb75ad7fa38ec0ef6b6adbea",
+      "supported": true,
+      "holdReason": "",
+      "sourceTextSha256": "65ac6cca5b7f21b2a834fa4b8ac65e3d2bf49c2088c8525e5a571bd909cad0b7"
+    },
+    {
+      "particleJson": "{\"billboardType\":\"BT_ALL\",\"capacity\":100,\"curves\":[{\"end\":0.0,\"fade\":false,\"property\":\"Color\",\"ranges\":[1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0],\"start\":0.0},{\"end\":0.3,\"fade\":true,\"property\":\"Color\",\"ranges\":[1.0,1.0,1.0,1.0,1.0,1.0,0.6,0.6],\"start\":0.001},{\"end\":0.8,\"fade\":true,\"property\":\"Color\",\"ranges\":[1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0],\"start\":0.6},{\"end\":0.0,\"fade\":false,\"property\":\"Size\",\"ranges\":[80.0,80.0,80.0,80.0,1.0,1.0],\"start\":0.0},{\"end\":0.8,\"fade\":true,\"property\":\"Size\",\"ranges\":[120.0,120.0,120.0,120.0,1.0,1.0],\"start\":0.3},{\"end\":0.0,\"fade\":false,\"property\":\"Rotate\",\"ranges\":[0.0,0.0,0.0,0.0,-90.0,90.0],\"start\":0.0},{\"end\":0.8,\"fade\":true,\"property\":\"Rotate\",\"ranges\":[0.0,0.0,0.0,0.0,-90.0,90.0],\"start\":0.0},{\"end\":0.0,\"fade\":false,\"property\":\"Velocity\",\"ranges\":[-400.0,-600.0,0.0,200.0,0.0,0.0],\"start\":0.0}],\"destinationBlend\":\"D3DBLEND_INVSRCALPHA\",\"drawCount\":1,\"gravity\":[0.0,-75.0,0.0],\"gravityRanges\":[0.0,0.0,-50.0,-100.0,0.0,0.0],\"id\":\"Minor/Smoke_Wally9th_Armor01\",\"layer\":14,\"lifetime\":[0.8,0.8],\"particleType\":\"PT_3D_PLANE\",\"radius\":[-100.0,100.0,0.0,30.0,-10.0,10.0],\"rate\":[100.0,100.0],\"sourceBlend\":\"D3DBLEND_SRCALPHA\",\"texture\":\"textures/smoke-cd0af4fdbd.png\",\"triggerCount\":1,\"triggerTime\":1.0,\"useLand\":true}",
+      "particleJsonSha256": "4132a0f5bdf68740b553cc9bc317ccffaacd554cb503cd18ba3823c77bd93ee0",
+      "key": "Minor/Smoke_Wally9th_Armor01",
+      "textureKey": "textures/smoke-cd0af4fdbd.png",
+      "textureRgbaSha256": "7c89935d0696d44a2f695551929c18ac1360f523890cf964cb22e21d6bf025a8",
+      "supported": true,
+      "holdReason": "",
+      "sourceTextSha256": "cbda047bf86449dd2270f6d2df2cf5e6535f8a569b06dc52f36792acf91734e0"
+    },
+    {
+      "particleJson": "{\"billboardType\":\"BT_ALL\",\"capacity\":20,\"curves\":[{\"end\":0.0,\"fade\":false,\"property\":\"Color\",\"ranges\":[1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0],\"start\":0.0},{\"end\":1.0,\"fade\":true,\"property\":\"Color\",\"ranges\":[1.0,1.0,1.0,1.0,1.0,1.0,0.3,0.3],\"start\":0.0},{\"end\":0.0,\"fade\":false,\"property\":\"Size\",\"ranges\":[64.0,64.0,64.0,64.0,1.0,1.0],\"start\":0.0},{\"end\":1.0,\"fade\":true,\"property\":\"Size\",\"ranges\":[0.0,0.0,0.0,0.0,0.0,0.0],\"start\":0.0},{\"end\":0.0,\"fade\":false,\"property\":\"Rotate\",\"ranges\":[0.0,0.0,0.0,0.0,0.0,200.0],\"start\":0.0},{\"end\":1.0,\"fade\":true,\"property\":\"Rotate\",\"ranges\":[0.0,0.0,0.0,0.0,220.0,240.0],\"start\":0.0},{\"end\":0.0,\"fade\":false,\"property\":\"Velocity\",\"ranges\":[-50.0,50.0,0.0,0.0,-50.0,50.0],\"start\":0.0}],\"destinationBlend\":\"D3DBLEND_INVSRCALPHA\",\"drawCount\":1,\"gravity\":[0.0,0.0,0.0],\"gravityRanges\":[0.0,0.0,0.0,0.0,0.0,0.0],\"id\":\"Minor/StepSmoke\",\"layer\":14,\"lifetime\":[1.0,1.0],\"particleType\":\"PT_3D_PLANE\",\"radius\":[-50.0,50.0,20.0,20.0,-50.0,50.0],\"rate\":[60,60],\"sourceBlend\":\"D3DBLEND_SRCALPHA\",\"texture\":\"textures/smoke-cd0af4fdbd.png\",\"triggerCount\":1,\"triggerTime\":0,\"useLand\":false}",
+      "particleJsonSha256": "5401aa0f41b5df5a6d6f9b2652dc115c1b85a5d3b149a3a3a839d158946a324c",
+      "key": "Minor/StepSmoke",
+      "textureKey": "textures/smoke-cd0af4fdbd.png",
+      "textureRgbaSha256": "7c89935d0696d44a2f695551929c18ac1360f523890cf964cb22e21d6bf025a8",
+      "supported": true,
+      "holdReason": "",
+      "sourceTextSha256": "61b8ea5281d31f34839d809563dfef402b88d91d232ff45707ef6319b4e41110"
+    },
+    {
+      "particleJson": "{\"billboardType\":\"BT_ALL\",\"capacity\":100,\"curves\":[{\"end\":0.0,\"fade\":false,\"property\":\"Color\",\"ranges\":[1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0],\"start\":0.0},{\"end\":0.066,\"fade\":true,\"property\":\"Color\",\"ranges\":[1.0,1.0,1.0,1.0,1.0,1.0,0.8,0.8],\"start\":0.001},{\"end\":0.8,\"fade\":true,\"property\":\"Color\",\"ranges\":[1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0],\"start\":0.6},{\"end\":0.0,\"fade\":false,\"property\":\"Size\",\"ranges\":[10.0,20.0,10.0,20.0,1.0,1.0],\"start\":0.0},{\"end\":0.8,\"fade\":true,\"property\":\"Size\",\"ranges\":[10.0,10.0,10.0,10.0,1.0,1.0],\"start\":0.3},{\"end\":0.0,\"fade\":false,\"property\":\"Velocity\",\"ranges\":[-350.0,350.0,600.0,800.0,0.0,0.0],\"start\":0.0}],\"destinationBlend\":\"D3DBLEND_INVSRCALPHA\",\"drawCount\":1,\"gravity\":[0.0,-1500.0,0.0],\"gravityRanges\":[0.0,0.0,-1500.0,-1500.0,0.0,0.0],\"id\":\"Minor/Stone_Nasod_MinerFat_Attack\",\"layer\":14,\"lifetime\":[0.8,0.8],\"particleType\":\"PT_3D_PLANE\",\"radius\":[-80.0,80.0,-10.0,10.0,0.0,0.0],\"rate\":[50.0,50.0],\"sourceBlend\":\"D3DBLEND_SRCALPHA\",\"texture\":\"textures/stone-5043309909.png\",\"triggerCount\":1,\"triggerTime\":0.4,\"useLand\":true}",
+      "particleJsonSha256": "525c9682c1d2b33e32e8285a8fb4333bb8651685a1e2b096e8f2673612e0df97",
+      "key": "Minor/Stone_Nasod_MinerFat_Attack",
+      "textureKey": "textures/stone-5043309909.png",
+      "textureRgbaSha256": "89f9d44170a3320d9d8e2422015cc3fa1daac782399b54b3def98566e0d75e6c",
+      "supported": true,
+      "holdReason": "",
+      "sourceTextSha256": "364f6e726f36d8f5c8a6a2438b778f70ae9421b944e4d326c5519cd81a5c3b73"
+    },
+    {
+      "particleJson": "{\"billboardType\":\"BT_ALL\",\"capacity\":5,\"curves\":[{\"end\":0.0,\"fade\":false,\"property\":\"Color\",\"ranges\":[1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0],\"start\":0.0},{\"end\":0.2,\"fade\":true,\"property\":\"Color\",\"ranges\":[1.0,1.0,1.0,1.0,1.0,1.0,0.3,0.3],\"start\":0.0},{\"end\":0.4,\"fade\":true,\"property\":\"Color\",\"ranges\":[1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0],\"start\":0.2},{\"end\":0.0,\"fade\":false,\"property\":\"Size\",\"ranges\":[0.0,0.0,0.0,0.0,1.0,1.0],\"start\":0.0},{\"end\":0.2,\"fade\":true,\"property\":\"Size\",\"ranges\":[1000.0,1000.0,1000.0,1000.0,1.0,1.0],\"start\":0.0}],\"destinationBlend\":\"D3DBLEND_DESTALPHA\",\"drawCount\":1,\"gravity\":[0.0,0.0,0.0],\"gravityRanges\":[0.0,0.0,0.0,0.0,0.0,0.0],\"id\":\"Minor/TimeStop1\",\"layer\":14,\"lifetime\":[0.4,0.4],\"particleType\":\"PT_3D_PLANE\",\"radius\":[0.0,0.0,0.0,0.0,0.0,0.0],\"rate\":[20.0,40.0],\"sourceBlend\":\"D3DBLEND_SRCALPHA\",\"texture\":\"textures/Arme_SpecialAttack1-2a9898bd60.png\",\"triggerCount\":5,\"triggerTime\":0,\"useLand\":false}",
+      "particleJsonSha256": "4d71f38f3ebae0d8b32d3b3df2da12d076b4b58ad6f43145a5e8e877689a6d25",
+      "key": "Minor/TimeStop1",
+      "textureKey": "textures/Arme_SpecialAttack1-2a9898bd60.png",
+      "textureRgbaSha256": "d900a1c229b7647463e624cdc135cd314f2a283de9677001b30e4c2b3930e50d",
+      "supported": true,
+      "holdReason": "",
+      "sourceTextSha256": "cd846f2911cd57df8c627cdae25650951befe856b2ddc9b26385f6ea67c76e04"
+    },
+    {
+      "particleJson": "{\"billboardType\":\"BT_ALL\",\"capacity\":10,\"curves\":[{\"end\":0.0,\"fade\":false,\"property\":\"Color\",\"ranges\":[1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0],\"start\":0.0},{\"end\":0.2,\"fade\":true,\"property\":\"Color\",\"ranges\":[1.0,1.0,1.0,1.0,1.0,1.0,0.3,0.3],\"start\":0.0},{\"end\":0.0,\"fade\":false,\"property\":\"Size\",\"ranges\":[100.0,100.0,100.0,100.0,1.0,1.0],\"start\":0.0},{\"end\":0.2,\"fade\":true,\"property\":\"Size\",\"ranges\":[220.0,220.0,220.0,220.0,1.0,1.0],\"start\":0.0},{\"end\":0.0,\"fade\":false,\"property\":\"Rotate\",\"ranges\":[0.0,0.0,0.0,0.0,0.0,360.0],\"start\":0.0}],\"destinationBlend\":\"D3DBLEND_DESTALPHA\",\"drawCount\":1,\"gravity\":[0.0,0.0,0.0],\"gravityRanges\":[0.0,0.0,0.0,0.0,0.0,0.0],\"id\":\"Minor/Wally9th_MissileAttack02\",\"layer\":14,\"lifetime\":[0.2,0.2],\"particleType\":\"PT_3D_PLANE\",\"radius\":[0.0,0.0,0.0,0.0,0.0,0.0],\"rate\":[30.0,30.0],\"sourceBlend\":\"D3DBLEND_SRCALPHA\",\"texture\":\"textures/ColorBallBlue-4cb5402fc7.png\",\"triggerCount\":1,\"triggerTime\":0.2,\"useLand\":false}",
+      "particleJsonSha256": "850f68dd57a92385f99992d227a0fcaa0e827bb57ccb51e3e085f2ce0b0c7397",
+      "key": "Minor/Wally9th_MissileAttack02",
+      "textureKey": "textures/ColorBallBlue-4cb5402fc7.png",
+      "textureRgbaSha256": "a783e3b4dbb8d4650d464f9a4df251d78863930fefe7f988ddcea67b98e97287",
+      "supported": true,
+      "holdReason": "",
+      "sourceTextSha256": "0f3f3dc05a151aad7a098942e7eb25c5b0be43922a77cab99919b1592e81b26d"
+    },
+    {
+      "key": "Major/ArrowRingGreen",
+      "particleJson": "{\"billboardType\":\"BT_NONE\",\"capacity\":5,\"curves\":[{\"end\":0.0,\"fade\":false,\"property\":\"Color\",\"ranges\":[1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0],\"start\":0.0},{\"end\":0.3,\"fade\":true,\"property\":\"Color\",\"ranges\":[0.0,0.0,1.0,1.0,0.0,0.0,0.0,0.0],\"start\":0.0},{\"end\":0.0,\"fade\":false,\"property\":\"Size\",\"ranges\":[0.0,0.0,0.0,0.0,1.0,1.0],\"start\":0.0},{\"end\":0.3,\"fade\":true,\"property\":\"Size\",\"ranges\":[4.0,4.0,4.0,4.0,4.0,4.0],\"start\":0.0}],\"destinationBlend\":\"D3DBLEND_DESTALPHA\",\"drawCount\":1,\"gravity\":[0.0,0.0,0.0],\"gravityRanges\":[0,0,0,0,0,0],\"id\":\"Major/ArrowRingGreen\",\"layer\":14,\"lifetime\":[0.3,0.3],\"particleType\":\"PT_MESH\",\"radius\":[0,0,0,0,0,0],\"rate\":[10.0,10.0],\"sourceBlend\":\"D3DBLEND_SRCALPHA\",\"texture\":\"\",\"triggerCount\":1,\"triggerTime\":0,\"useLand\":false}",
+      "particleJsonSha256": "e9e62eb7f773936ef632d8a53a9b66836bc5fd63a4a10177add26f618c410970",
+      "textureKey": "",
+      "textureRgbaSha256": "",
+      "sourceTextSha256": "073f6c9990cd7c95b0def90d9f02198bf79e3f5beba32e9fea41b6a4292f0d99",
+      "mesh": "particle-major-arrowringgreen",
+      "supported": true,
+      "holdReason": ""
+    },
+    {
+      "key": "Major/Wally8thMissileBoost",
+      "particleJson": "{\"billboardType\":\"BT_NONE\",\"capacity\":5,\"curves\":[{\"end\":0.0,\"fade\":false,\"property\":\"Color\",\"ranges\":[1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0],\"start\":0.0},{\"end\":0.03,\"fade\":true,\"property\":\"Color\",\"ranges\":[1.0,1.0,0.7,0.9,0.7,0.9,1.0,1.0],\"start\":0.01},{\"end\":0.05,\"fade\":true,\"property\":\"Color\",\"ranges\":[1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0],\"start\":0.0},{\"end\":0.0,\"fade\":false,\"property\":\"Size\",\"ranges\":[0.5,0.5,0.5,0.5,1.0,1.0],\"start\":0.0},{\"end\":0.02,\"fade\":true,\"property\":\"Size\",\"ranges\":[1.0,1.2,1.0,1.2,1.0,1.0],\"start\":0.01},{\"end\":0.04,\"fade\":true,\"property\":\"Size\",\"ranges\":[0.7,0.9,0.7,0.9,1.0,1.0],\"start\":0.02},{\"end\":0.05,\"fade\":true,\"property\":\"Size\",\"ranges\":[1.0,1.0,1.0,1.0,1.0,1.0],\"start\":0.0}],\"destinationBlend\":\"D3DBLEND_DESTALPHA\",\"drawCount\":1,\"gravity\":[0.0,0.0,0.0],\"gravityRanges\":[0,0,0,0,0,0],\"id\":\"Major/Wally8thMissileBoost\",\"layer\":14,\"lifetime\":[0.05,0.05],\"particleType\":\"PT_MESH\",\"radius\":[0,0,0,0,0,0],\"rate\":[20.0,20.0],\"sourceBlend\":\"D3DBLEND_SRCALPHA\",\"texture\":\"\",\"triggerCount\":1,\"triggerTime\":0,\"useLand\":false}",
+      "particleJsonSha256": "593743a3a2cb837a19a0d1e64853e7c80e269e404f633183a7ae8fc760264bc3",
+      "textureKey": "",
+      "textureRgbaSha256": "",
+      "sourceTextSha256": "c5f2176343827741b7599c9fbeb02f99d8dabe95bdcf1d31ca4ba8a423ffb513",
+      "mesh": "particle-major-wally8thmissileboost",
+      "supported": true,
+      "holdReason": ""
+    },
+    {
+      "key": "Minor/Nasod_MinerFat_Attack_MeshParticle01",
+      "particleJson": "{\"billboardType\":\"BT_NONE\",\"capacity\":100,\"curves\":[{\"end\":0.0,\"fade\":false,\"property\":\"Velocity\",\"ranges\":[-400.0,400.0,700.0,1100.0,-100.0,100.0],\"start\":0.0},{\"end\":0.0,\"fade\":false,\"property\":\"Rotate\",\"ranges\":[-360.0,360.0,-360.0,360.0,0.0,0.0],\"start\":0.0},{\"end\":0.0,\"fade\":false,\"property\":\"Size\",\"ranges\":[0.5,0.7,0.5,0.7,0.5,0.7],\"start\":0.0},{\"end\":0.0,\"fade\":false,\"property\":\"Color\",\"ranges\":[1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0],\"start\":0.0},{\"end\":1.2,\"fade\":true,\"property\":\"Color\",\"ranges\":[1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0],\"start\":1.15}],\"destinationBlend\":\"D3DBLEND_INVSRCALPHA\",\"drawCount\":1,\"gravity\":[0.0,-2000.0,0.0],\"gravityRanges\":[0.0,0.0,-2000.0,-2000.0,0.0,0.0],\"id\":\"Minor/Nasod_MinerFat_Attack_MeshParticle01\",\"layer\":14,\"lifetime\":[1.2,1.2],\"particleType\":\"PT_MESH\",\"radius\":[-80.0,80.0,10.0,15.0,-30.0,30.0],\"rate\":[15.0,15.0],\"sourceBlend\":\"D3DBLEND_SRCALPHA\",\"texture\":\"\",\"triggerCount\":1,\"triggerTime\":0.4,\"useLand\":true}",
+      "particleJsonSha256": "ef90f8186f9cb2790e412705645c8e2da54835e3033f61951a60c7a66efad69d",
+      "textureKey": "",
+      "textureRgbaSha256": "",
+      "sourceTextSha256": "6c59f5b8c82fc8ab461b12682aa675b53176534958420f2cac0eac89bd3eb811",
+      "mesh": "particle-minor-nasod-minerfat-attack-meshparticle01",
+      "supported": true,
+      "holdReason": ""
+    },
+    {
+      "key": "Major/Wally_9th_Spark01",
+      "particleJson": "{\"billboardType\":\"BT_ALL\",\"capacity\":80,\"curves\":[{\"end\":0.0,\"fade\":false,\"property\":\"Color\",\"ranges\":[1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0],\"start\":0.0},{\"end\":0.2,\"fade\":true,\"property\":\"Color\",\"ranges\":[1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0],\"start\":0.01},{\"end\":0.2,\"fade\":false,\"property\":\"Color\",\"ranges\":[1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0],\"start\":0.2},{\"end\":0.4,\"fade\":true,\"property\":\"Color\",\"ranges\":[1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0],\"start\":0.201},{\"end\":0.4,\"fade\":false,\"property\":\"Color\",\"ranges\":[1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0],\"start\":0.4},{\"end\":0.6,\"fade\":true,\"property\":\"Color\",\"ranges\":[1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0],\"start\":0.401},{\"end\":0.0,\"fade\":false,\"property\":\"Rotate\",\"ranges\":[0.0,0.0,0.0,0.0,0.0,360.0],\"start\":0.0},{\"end\":0.0,\"fade\":false,\"property\":\"Size\",\"ranges\":[130.0,170.0,130.0,170.0,1.0,1.0],\"start\":0.0}],\"destinationBlend\":\"D3DBLEND_DESTALPHA\",\"drawCount\":2,\"gravity\":[0.0,0.0,0.0],\"gravityRanges\":[0,0,0,0,0,0],\"id\":\"Major/Wally_9th_Spark01\",\"layer\":14,\"lifetime\":[0.7,0.7],\"particleType\":\"PT_3D_PLANE\",\"radius\":[-20.0,20.0,-20.0,20.0,-10.0,10.0],\"rate\":[7.0,7.0],\"sourceBlend\":\"D3DBLEND_SRCALPHA\",\"texture\":\"textures/Spark01-e7b244b3ef.png\",\"triggerCount\":1,\"triggerTime\":0.8,\"useLand\":false}",
+      "particleJsonSha256": "06789bac97f9359da26566e486926af72a41186703b5a8894dcc699c12e8171c",
+      "sourceTextSha256": "d5bd69474e13865b17806d436f4396b102800f9016ff48df41960319061d5abe",
+      "textureKey": "textures/Spark01-e7b244b3ef.png",
+      "textureRgbaSha256": "782a3e386d77b44072f57cf7200e8526590e9dd14ba871273799ef970a4c105d",
+      "textureFrames": [
+        {
+          "at": 0.0,
+          "textureKey": "textures/Spark01-e7b244b3ef.png",
+          "textureRgbaSha256": "782a3e386d77b44072f57cf7200e8526590e9dd14ba871273799ef970a4c105d"
+        },
+        {
+          "at": 0.2,
+          "textureKey": "textures/Spark02-b431268034.png",
+          "textureRgbaSha256": "53ae1b6f5502f55e33ecda5038acb81f4c28fc0a531600678d6827957db3d986"
+        },
+        {
+          "at": 0.4,
+          "textureKey": "textures/Spark03-db537d9b86.png",
+          "textureRgbaSha256": "b50017d3bb2852c026194a7c7b999fd64cebdd06ef2674b3e49e47d965ff21d3"
+        }
+      ],
+      "supported": true,
+      "holdReason": ""
+    },
+    {
+      "key": "Major/Wally_9th_Death_FadeOut",
+      "particleJson": "",
+      "particleJsonSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sourceTextSha256": "ff2e02b36fffc240ef20dbed759b1939007401a3a90e719d400770ebf0c4ec76",
+      "supported": false,
+      "holdReason": "Original PT_2D_PLANE needs source mesh-particle curve/rotation consumer",
+      "mesh": "",
+      "textureKey": "",
+      "textureRgbaSha256": ""
+    }
+  ],
+  "effectParticles": [
+    {
+      "effect": "DamageEffect_BEE_NASOD_ATTACK_A",
+      "sourceField": "HIT_PARTICLE0",
+      "bone": "",
+      "particleKey": "Major/FireDamageImpact",
+      "positionType": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+      "sourceDeclaration": {
+        "TRIGGER_COUNT": 10,
+        "PARTICLE_NAME": "FireDamageImpact",
+        "POSITION_TYPE": {
+          "$symbol": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+          "$unsupported": "native/global value not resolved"
+        }
+      },
+      "eventType": "hit",
+      "count": 10,
+      "supported": true,
+      "holdReason": ""
+    },
+    {
+      "effect": "DamageEffect_BEE_NASOD_ATTACK_A",
+      "sourceField": "HIT_PARTICLE1",
+      "bone": "",
+      "particleKey": "Major/FireDamageImpactCore",
+      "positionType": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+      "sourceDeclaration": {
+        "TRIGGER_COUNT": 10,
+        "PARTICLE_NAME": "FireDamageImpactCore",
+        "POSITION_TYPE": {
+          "$symbol": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+          "$unsupported": "native/global value not resolved"
+        }
+      },
+      "eventType": "hit",
+      "count": 10,
+      "supported": true,
+      "holdReason": ""
+    },
+    {
+      "effect": "DamageEffect_BEE_NASOD_ATTACK_A",
+      "sourceField": "HIT_PARTICLE2",
+      "bone": "",
+      "particleKey": "Major/FireDamageImpactSlash",
+      "positionType": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+      "sourceDeclaration": {
+        "TRIGGER_COUNT": 2,
+        "PARTICLE_NAME": "FireDamageImpactSlash",
+        "POSITION_TYPE": {
+          "$symbol": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+          "$unsupported": "native/global value not resolved"
+        }
+      },
+      "eventType": "hit",
+      "count": 2,
+      "supported": true,
+      "holdReason": ""
+    },
+    {
+      "effect": "DamageEffect_NASOD_MINER_FAT_B_ATTACK_A",
+      "sourceField": "HIT_PARTICLE0",
+      "bone": "",
+      "particleKey": "Major/FireDamageImpactRed",
+      "positionType": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+      "sourceDeclaration": {
+        "TRIGGER_COUNT": 10,
+        "PARTICLE_NAME": "FireDamageImpactRed",
+        "POSITION_TYPE": {
+          "$symbol": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+          "$unsupported": "native/global value not resolved"
+        }
+      },
+      "eventType": "hit",
+      "count": 10,
+      "supported": true,
+      "holdReason": ""
+    },
+    {
+      "effect": "DamageEffect_NASOD_MINER_FAT_B_ATTACK_A",
+      "sourceField": "HIT_PARTICLE1",
+      "bone": "",
+      "particleKey": "Major/FireDamageImpactRingRed",
+      "positionType": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+      "sourceDeclaration": {
+        "TRIGGER_COUNT": 1,
+        "PARTICLE_NAME": "FireDamageImpactRingRed",
+        "POSITION_TYPE": {
+          "$symbol": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+          "$unsupported": "native/global value not resolved"
+        }
+      },
+      "eventType": "hit",
+      "count": 1,
+      "supported": true,
+      "holdReason": ""
+    },
+    {
+      "effect": "DamageEffect_NASOD_MINER_FAT_B_ATTACK_A",
+      "sourceField": "HIT_PARTICLE2",
+      "bone": "",
+      "particleKey": "Major/FireDamageImpactCoreRed",
+      "positionType": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+      "sourceDeclaration": {
+        "TRIGGER_COUNT": 1,
+        "PARTICLE_NAME": "FireDamageImpactCoreRed",
+        "POSITION_TYPE": {
+          "$symbol": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+          "$unsupported": "native/global value not resolved"
+        }
+      },
+      "eventType": "hit",
+      "count": 1,
+      "supported": true,
+      "holdReason": ""
+    },
+    {
+      "effect": "DamageEffect_NASOD_MINER_FAT_B_ATTACK_A",
+      "sourceField": "HIT_PARTICLE3",
+      "bone": "",
+      "particleKey": "Major/FireDamageImpactSlashRed",
+      "positionType": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+      "sourceDeclaration": {
+        "TRIGGER_COUNT": 1,
+        "PARTICLE_NAME": "FireDamageImpactSlashRed",
+        "POSITION_TYPE": {
+          "$symbol": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+          "$unsupported": "native/global value not resolved"
+        }
+      },
+      "eventType": "hit",
+      "count": 1,
+      "supported": true,
+      "holdReason": ""
+    },
+    {
+      "effect": "DamageEffect_NASOD_MINER_FAT_C_ATTACK_A",
+      "sourceField": "HIT_PARTICLE0",
+      "bone": "",
+      "particleKey": "Major/FireDamageImpactRed",
+      "positionType": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+      "sourceDeclaration": {
+        "TRIGGER_COUNT": 10,
+        "PARTICLE_NAME": "FireDamageImpactRed",
+        "POSITION_TYPE": {
+          "$symbol": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+          "$unsupported": "native/global value not resolved"
+        }
+      },
+      "eventType": "hit",
+      "count": 10,
+      "supported": true,
+      "holdReason": ""
+    },
+    {
+      "effect": "DamageEffect_NASOD_MINER_FAT_C_ATTACK_A",
+      "sourceField": "HIT_PARTICLE1",
+      "bone": "",
+      "particleKey": "Major/FireDamageImpactRingRed",
+      "positionType": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+      "sourceDeclaration": {
+        "TRIGGER_COUNT": 1,
+        "PARTICLE_NAME": "FireDamageImpactRingRed",
+        "POSITION_TYPE": {
+          "$symbol": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+          "$unsupported": "native/global value not resolved"
+        }
+      },
+      "eventType": "hit",
+      "count": 1,
+      "supported": true,
+      "holdReason": ""
+    },
+    {
+      "effect": "DamageEffect_NASOD_MINER_FAT_C_ATTACK_A",
+      "sourceField": "HIT_PARTICLE2",
+      "bone": "",
+      "particleKey": "Major/FireDamageImpactCoreRed",
+      "positionType": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+      "sourceDeclaration": {
+        "TRIGGER_COUNT": 1,
+        "PARTICLE_NAME": "FireDamageImpactCoreRed",
+        "POSITION_TYPE": {
+          "$symbol": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+          "$unsupported": "native/global value not resolved"
+        }
+      },
+      "eventType": "hit",
+      "count": 1,
+      "supported": true,
+      "holdReason": ""
+    },
+    {
+      "effect": "DamageEffect_NASOD_MINER_FAT_C_ATTACK_A",
+      "sourceField": "HIT_PARTICLE3",
+      "bone": "",
+      "particleKey": "Major/FireDamageImpactSlashRed",
+      "positionType": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+      "sourceDeclaration": {
+        "TRIGGER_COUNT": 1,
+        "PARTICLE_NAME": "FireDamageImpactSlashRed",
+        "POSITION_TYPE": {
+          "$symbol": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+          "$unsupported": "native/global value not resolved"
+        }
+      },
+      "eventType": "hit",
+      "count": 1,
+      "supported": true,
+      "holdReason": ""
+    },
+    {
+      "effect": "DamageEffect_NASOD_MINER_FAT_C_ATTACK_A2",
+      "sourceField": "HIT_PARTICLE0",
+      "bone": "",
+      "particleKey": "Major/FireDamageImpactRed",
+      "positionType": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+      "sourceDeclaration": {
+        "TRIGGER_COUNT": 10,
+        "PARTICLE_NAME": "FireDamageImpactRed",
+        "POSITION_TYPE": {
+          "$symbol": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+          "$unsupported": "native/global value not resolved"
+        }
+      },
+      "eventType": "hit",
+      "count": 10,
+      "supported": true,
+      "holdReason": ""
+    },
+    {
+      "effect": "DamageEffect_NASOD_MINER_FAT_C_ATTACK_A2",
+      "sourceField": "HIT_PARTICLE1",
+      "bone": "",
+      "particleKey": "Major/FireDamageImpactRingRed",
+      "positionType": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+      "sourceDeclaration": {
+        "TRIGGER_COUNT": 1,
+        "PARTICLE_NAME": "FireDamageImpactRingRed",
+        "POSITION_TYPE": {
+          "$symbol": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+          "$unsupported": "native/global value not resolved"
+        }
+      },
+      "eventType": "hit",
+      "count": 1,
+      "supported": true,
+      "holdReason": ""
+    },
+    {
+      "effect": "DamageEffect_NASOD_MINER_FAT_C_ATTACK_A2",
+      "sourceField": "HIT_PARTICLE2",
+      "bone": "",
+      "particleKey": "Major/FireDamageImpactCoreRed",
+      "positionType": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+      "sourceDeclaration": {
+        "TRIGGER_COUNT": 1,
+        "PARTICLE_NAME": "FireDamageImpactCoreRed",
+        "POSITION_TYPE": {
+          "$symbol": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+          "$unsupported": "native/global value not resolved"
+        }
+      },
+      "eventType": "hit",
+      "count": 1,
+      "supported": true,
+      "holdReason": ""
+    },
+    {
+      "effect": "DamageEffect_NASOD_MINER_FAT_C_ATTACK_A2",
+      "sourceField": "HIT_PARTICLE3",
+      "bone": "",
+      "particleKey": "Major/FireDamageImpactSlashRed",
+      "positionType": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+      "sourceDeclaration": {
+        "TRIGGER_COUNT": 1,
+        "PARTICLE_NAME": "FireDamageImpactSlashRed",
+        "POSITION_TYPE": {
+          "$symbol": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+          "$unsupported": "native/global value not resolved"
+        }
+      },
+      "eventType": "hit",
+      "count": 1,
+      "supported": true,
+      "holdReason": ""
+    },
+    {
+      "effect": "DamageEffect_NASOD_MINER_FAT_C_ATTACK_B",
+      "sourceField": "HIT_PARTICLE0",
+      "bone": "",
+      "particleKey": "Major/FireDamageImpactRed",
+      "positionType": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+      "sourceDeclaration": {
+        "TRIGGER_COUNT": 10,
+        "PARTICLE_NAME": "FireDamageImpactRed",
+        "POSITION_TYPE": {
+          "$symbol": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+          "$unsupported": "native/global value not resolved"
+        }
+      },
+      "eventType": "hit",
+      "count": 10,
+      "supported": true,
+      "holdReason": ""
+    },
+    {
+      "effect": "DamageEffect_NASOD_MINER_FAT_C_ATTACK_B",
+      "sourceField": "HIT_PARTICLE1",
+      "bone": "",
+      "particleKey": "Major/FireDamageImpactRingRed",
+      "positionType": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+      "sourceDeclaration": {
+        "TRIGGER_COUNT": 1,
+        "PARTICLE_NAME": "FireDamageImpactRingRed",
+        "POSITION_TYPE": {
+          "$symbol": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+          "$unsupported": "native/global value not resolved"
+        }
+      },
+      "eventType": "hit",
+      "count": 1,
+      "supported": true,
+      "holdReason": ""
+    },
+    {
+      "effect": "DamageEffect_NASOD_MINER_FAT_C_ATTACK_B",
+      "sourceField": "HIT_PARTICLE2",
+      "bone": "",
+      "particleKey": "Major/FireDamageImpactCoreRed",
+      "positionType": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+      "sourceDeclaration": {
+        "TRIGGER_COUNT": 1,
+        "PARTICLE_NAME": "FireDamageImpactCoreRed",
+        "POSITION_TYPE": {
+          "$symbol": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+          "$unsupported": "native/global value not resolved"
+        }
+      },
+      "eventType": "hit",
+      "count": 1,
+      "supported": true,
+      "holdReason": ""
+    },
+    {
+      "effect": "DamageEffect_NASOD_MINER_FAT_C_ATTACK_B",
+      "sourceField": "HIT_PARTICLE3",
+      "bone": "",
+      "particleKey": "Major/FireDamageImpactSlashRed",
+      "positionType": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+      "sourceDeclaration": {
+        "TRIGGER_COUNT": 1,
+        "PARTICLE_NAME": "FireDamageImpactSlashRed",
+        "POSITION_TYPE": {
+          "$symbol": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+          "$unsupported": "native/global value not resolved"
+        }
+      },
+      "eventType": "hit",
+      "count": 1,
+      "supported": true,
+      "holdReason": ""
+    },
+    {
+      "effect": "DamageEffect_WALLY_9TH_ARMOR_ATTACK_A",
+      "sourceField": "HIT_PARTICLE0",
+      "bone": "",
+      "particleKey": "Major/DamageImpactRed",
+      "positionType": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+      "sourceDeclaration": {
+        "TRIGGER_COUNT": 10,
+        "PARTICLE_NAME": "DamageImpactRed",
+        "POSITION_TYPE": {
+          "$symbol": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+          "$unsupported": "native/global value not resolved"
+        }
+      },
+      "eventType": "hit",
+      "count": 10,
+      "supported": true,
+      "holdReason": ""
+    },
+    {
+      "effect": "DamageEffect_WALLY_9TH_ARMOR_ATTACK_A",
+      "sourceField": "HIT_PARTICLE1",
+      "bone": "",
+      "particleKey": "Major/DamageImpactRingRed",
+      "positionType": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+      "sourceDeclaration": {
+        "TRIGGER_COUNT": 1,
+        "PARTICLE_NAME": "DamageImpactRingRed",
+        "POSITION_TYPE": {
+          "$symbol": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+          "$unsupported": "native/global value not resolved"
+        }
+      },
+      "eventType": "hit",
+      "count": 1,
+      "supported": true,
+      "holdReason": ""
+    },
+    {
+      "effect": "DamageEffect_WALLY_9TH_ARMOR_ATTACK_A",
+      "sourceField": "HIT_PARTICLE2",
+      "bone": "",
+      "particleKey": "Major/DamageImpactCoreRed",
+      "positionType": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+      "sourceDeclaration": {
+        "TRIGGER_COUNT": 1,
+        "PARTICLE_NAME": "DamageImpactCoreRed",
+        "POSITION_TYPE": {
+          "$symbol": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+          "$unsupported": "native/global value not resolved"
+        }
+      },
+      "eventType": "hit",
+      "count": 1,
+      "supported": true,
+      "holdReason": ""
+    },
+    {
+      "effect": "DamageEffect_WALLY_9TH_ARMOR_ATTACK_A",
+      "sourceField": "HIT_PARTICLE3",
+      "bone": "",
+      "particleKey": "Major/DamageImpactSlashRed",
+      "positionType": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+      "sourceDeclaration": {
+        "TRIGGER_COUNT": 1,
+        "PARTICLE_NAME": "DamageImpactSlashRed",
+        "POSITION_TYPE": {
+          "$symbol": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+          "$unsupported": "native/global value not resolved"
+        }
+      },
+      "eventType": "hit",
+      "count": 1,
+      "supported": true,
+      "holdReason": ""
+    },
+    {
+      "effect": "DamageEffect_WALLY_9TH_ARMOR_ATTACK_B",
+      "sourceField": "HIT_PARTICLE0",
+      "bone": "",
+      "particleKey": "Major/DamageImpactRed",
+      "positionType": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+      "sourceDeclaration": {
+        "TRIGGER_COUNT": 10,
+        "PARTICLE_NAME": "DamageImpactRed",
+        "POSITION_TYPE": {
+          "$symbol": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+          "$unsupported": "native/global value not resolved"
+        }
+      },
+      "eventType": "hit",
+      "count": 10,
+      "supported": true,
+      "holdReason": ""
+    },
+    {
+      "effect": "DamageEffect_WALLY_9TH_ARMOR_ATTACK_B",
+      "sourceField": "HIT_PARTICLE1",
+      "bone": "",
+      "particleKey": "Major/DamageImpactRingRed",
+      "positionType": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+      "sourceDeclaration": {
+        "TRIGGER_COUNT": 1,
+        "PARTICLE_NAME": "DamageImpactRingRed",
+        "POSITION_TYPE": {
+          "$symbol": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+          "$unsupported": "native/global value not resolved"
+        }
+      },
+      "eventType": "hit",
+      "count": 1,
+      "supported": true,
+      "holdReason": ""
+    },
+    {
+      "effect": "DamageEffect_WALLY_9TH_ARMOR_ATTACK_B",
+      "sourceField": "HIT_PARTICLE2",
+      "bone": "",
+      "particleKey": "Major/DamageImpactCoreRed",
+      "positionType": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+      "sourceDeclaration": {
+        "TRIGGER_COUNT": 1,
+        "PARTICLE_NAME": "DamageImpactCoreRed",
+        "POSITION_TYPE": {
+          "$symbol": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+          "$unsupported": "native/global value not resolved"
+        }
+      },
+      "eventType": "hit",
+      "count": 1,
+      "supported": true,
+      "holdReason": ""
+    },
+    {
+      "effect": "DamageEffect_WALLY_9TH_ARMOR_ATTACK_B",
+      "sourceField": "HIT_PARTICLE3",
+      "bone": "",
+      "particleKey": "Major/DamageImpactSlashRed",
+      "positionType": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+      "sourceDeclaration": {
+        "TRIGGER_COUNT": 1,
+        "PARTICLE_NAME": "DamageImpactSlashRed",
+        "POSITION_TYPE": {
+          "$symbol": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+          "$unsupported": "native/global value not resolved"
+        }
+      },
+      "eventType": "hit",
+      "count": 1,
+      "supported": true,
+      "holdReason": ""
+    },
+    {
+      "effect": "DamageEffect_WALLY_9TH_ARMOR_ATTACK_C",
+      "sourceField": "START_PARTICLE0",
+      "bone": "Dummy01_Missile",
+      "particleKey": "Major/ArrowBackTick",
+      "positionType": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_UNIT_BONE",
+      "sourceDeclaration": {
+        "BONE_NAME": "Dummy01_Missile",
+        "TRIGGER_COUNT": 5,
+        "PARTICLE_NAME": "ArrowBackTick",
+        "POSITION_TYPE": {
+          "$symbol": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_UNIT_BONE",
+          "$unsupported": "native/global value not resolved"
+        }
+      },
+      "eventType": "spawn",
+      "count": 5,
+      "supported": false,
+      "holdReason": "Original owner-bone transform absent from committed event; no substitute chosen."
+    },
+    {
+      "effect": "DamageEffect_WALLY_9TH_ARMOR_ATTACK_C",
+      "sourceField": "START_PARTICLE1",
+      "bone": "COLLISION_LINE_START1",
+      "particleKey": "Major/ArrowRingGreen",
+      "positionType": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_BONE",
+      "sourceDeclaration": {
+        "BONE_NAME": "COLLISION_LINE_START1",
+        "TRIGGER_COUNT": 2,
+        "PARTICLE_NAME": "ArrowRingGreen",
+        "POSITION_TYPE": {
+          "$symbol": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_BONE",
+          "$unsupported": "native/global value not resolved"
+        }
+      },
+      "eventType": "spawn",
+      "count": 2,
+      "supported": false,
+      "holdReason": "Exact named original effect bone does not exist in original Wally9th_Armor_Missile.X frame tree; no alias/substitute origin invented."
+    },
+    {
+      "effect": "DamageEffect_WALLY_9TH_ARMOR_ATTACK_C",
+      "sourceField": "HIT_PARTICLE0",
+      "bone": "",
+      "particleKey": "Major/FireDamageImpactRed",
+      "positionType": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+      "sourceDeclaration": {
+        "TRIGGER_COUNT": 10,
+        "PARTICLE_NAME": "FireDamageImpactRed",
+        "POSITION_TYPE": {
+          "$symbol": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+          "$unsupported": "native/global value not resolved"
+        }
+      },
+      "eventType": "hit",
+      "count": 10,
+      "supported": true,
+      "holdReason": ""
+    },
+    {
+      "effect": "DamageEffect_WALLY_9TH_ARMOR_ATTACK_C",
+      "sourceField": "HIT_PARTICLE1",
+      "bone": "",
+      "particleKey": "Major/FireDamageImpactRingRed",
+      "positionType": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+      "sourceDeclaration": {
+        "TRIGGER_COUNT": 1,
+        "PARTICLE_NAME": "FireDamageImpactRingRed",
+        "POSITION_TYPE": {
+          "$symbol": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+          "$unsupported": "native/global value not resolved"
+        }
+      },
+      "eventType": "hit",
+      "count": 1,
+      "supported": true,
+      "holdReason": ""
+    },
+    {
+      "effect": "DamageEffect_WALLY_9TH_ARMOR_ATTACK_C",
+      "sourceField": "HIT_PARTICLE2",
+      "bone": "",
+      "particleKey": "Major/FireDamageImpactCoreRed",
+      "positionType": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+      "sourceDeclaration": {
+        "TRIGGER_COUNT": 1,
+        "PARTICLE_NAME": "FireDamageImpactCoreRed",
+        "POSITION_TYPE": {
+          "$symbol": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+          "$unsupported": "native/global value not resolved"
+        }
+      },
+      "eventType": "hit",
+      "count": 1,
+      "supported": true,
+      "holdReason": ""
+    },
+    {
+      "effect": "DamageEffect_WALLY_9TH_ARMOR_ATTACK_C",
+      "sourceField": "HIT_PARTICLE3",
+      "bone": "",
+      "particleKey": "Major/FireDamageImpactSlashRed",
+      "positionType": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+      "sourceDeclaration": {
+        "TRIGGER_COUNT": 1,
+        "PARTICLE_NAME": "FireDamageImpactSlashRed",
+        "POSITION_TYPE": {
+          "$symbol": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+          "$unsupported": "native/global value not resolved"
+        }
+      },
+      "eventType": "hit",
+      "count": 1,
+      "supported": true,
+      "holdReason": ""
+    },
+    {
+      "effect": "DamageEffect_WALLY_9TH_ARMOR_ATTACK_C",
+      "sourceField": "HIT_PARTICLE4",
+      "bone": "",
+      "particleKey": "Major/ExplodeImpactRingRed",
+      "positionType": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+      "sourceDeclaration": {
+        "TRIGGER_COUNT": 4,
+        "PARTICLE_NAME": "ExplodeImpactRingRed",
+        "POSITION_TYPE": {
+          "$symbol": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+          "$unsupported": "native/global value not resolved"
+        }
+      },
+      "eventType": "hit",
+      "count": 4,
+      "supported": true,
+      "holdReason": ""
+    },
+    {
+      "effect": "DamageEffect_WALLY_9TH_ARMOR_ATTACK_C",
+      "sourceField": "HIT_PARTICLE5",
+      "bone": "",
+      "particleKey": "Major/ExplodeImpactSlashRed",
+      "positionType": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+      "sourceDeclaration": {
+        "TRIGGER_COUNT": 3,
+        "PARTICLE_NAME": "ExplodeImpactSlashRed",
+        "POSITION_TYPE": {
+          "$symbol": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+          "$unsupported": "native/global value not resolved"
+        }
+      },
+      "eventType": "hit",
+      "count": 3,
+      "supported": true,
+      "holdReason": ""
+    },
+    {
+      "effect": "DamageEffect_WALLY_9TH_ARMOR_ATTACK_C",
+      "sourceField": "HIT_PARTICLE6",
+      "bone": "",
+      "particleKey": "Major/ExplodeSmoke",
+      "positionType": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+      "sourceDeclaration": {
+        "TRIGGER_COUNT": 20,
+        "PARTICLE_NAME": "ExplodeSmoke",
+        "POSITION_TYPE": {
+          "$symbol": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+          "$unsupported": "native/global value not resolved"
+        }
+      },
+      "eventType": "hit",
+      "count": 20,
+      "supported": true,
+      "holdReason": ""
+    },
+    {
+      "effect": "DamageEffect_WALLY_9TH_ARMOR_ATTACK_C",
+      "sourceField": "HIT_PARTICLE7",
+      "bone": "",
+      "particleKey": "Major/ExplodeTail",
+      "positionType": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+      "sourceDeclaration": {
+        "TRIGGER_COUNT": 3,
+        "PARTICLE_NAME": "ExplodeTail",
+        "POSITION_TYPE": {
+          "$symbol": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+          "$unsupported": "native/global value not resolved"
+        }
+      },
+      "eventType": "hit",
+      "count": 3,
+      "supported": true,
+      "holdReason": ""
+    },
+    {
+      "effect": "DamageEffect_WALLY_9TH_ARMOR_ATTACK_C_EXPLOSION",
+      "sourceField": "START_PARTICLE0",
+      "bone": "",
+      "particleKey": "Major/Wally8thMissileExplosion",
+      "positionType": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_POS",
+      "sourceDeclaration": {
+        "TRIGGER_COUNT": 40,
+        "PARTICLE_NAME": "Wally8thMissileExplosion",
+        "POSITION_TYPE": {
+          "$symbol": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_POS",
+          "$unsupported": "native/global value not resolved"
+        }
+      },
+      "eventType": "spawn",
+      "count": 40,
+      "supported": true,
+      "holdReason": ""
+    },
+    {
+      "effect": "DamageEffect_WALLY_9TH_ARMOR_ATTACK_C_EXPLOSION",
+      "sourceField": "START_PARTICLE1",
+      "bone": "",
+      "particleKey": "Major/FireDamageImpactRed",
+      "positionType": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_POS",
+      "sourceDeclaration": {
+        "TRIGGER_COUNT": 10,
+        "PARTICLE_NAME": "FireDamageImpactRed",
+        "POSITION_TYPE": {
+          "$symbol": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_POS",
+          "$unsupported": "native/global value not resolved"
+        }
+      },
+      "eventType": "spawn",
+      "count": 10,
+      "supported": true,
+      "holdReason": ""
+    },
+    {
+      "effect": "DamageEffect_WALLY_9TH_ARMOR_ATTACK_C_EXPLOSION",
+      "sourceField": "START_PARTICLE2",
+      "bone": "",
+      "particleKey": "Major/FireDamageImpactRingRed",
+      "positionType": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_POS",
+      "sourceDeclaration": {
+        "TRIGGER_COUNT": 1,
+        "PARTICLE_NAME": "FireDamageImpactRingRed",
+        "POSITION_TYPE": {
+          "$symbol": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_POS",
+          "$unsupported": "native/global value not resolved"
+        }
+      },
+      "eventType": "spawn",
+      "count": 1,
+      "supported": true,
+      "holdReason": ""
+    },
+    {
+      "effect": "DamageEffect_WALLY_9TH_ARMOR_ATTACK_C_EXPLOSION",
+      "sourceField": "START_PARTICLE3",
+      "bone": "",
+      "particleKey": "Major/FireDamageImpactCoreRed",
+      "positionType": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_POS",
+      "sourceDeclaration": {
+        "TRIGGER_COUNT": 1,
+        "PARTICLE_NAME": "FireDamageImpactCoreRed",
+        "POSITION_TYPE": {
+          "$symbol": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_POS",
+          "$unsupported": "native/global value not resolved"
+        }
+      },
+      "eventType": "spawn",
+      "count": 1,
+      "supported": true,
+      "holdReason": ""
+    },
+    {
+      "effect": "DamageEffect_WALLY_9TH_ARMOR_ATTACK_C_EXPLOSION",
+      "sourceField": "START_PARTICLE4",
+      "bone": "",
+      "particleKey": "Major/FireDamageImpactSlashRed",
+      "positionType": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_POS",
+      "sourceDeclaration": {
+        "TRIGGER_COUNT": 1,
+        "PARTICLE_NAME": "FireDamageImpactSlashRed",
+        "POSITION_TYPE": {
+          "$symbol": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_POS",
+          "$unsupported": "native/global value not resolved"
+        }
+      },
+      "eventType": "spawn",
+      "count": 1,
+      "supported": true,
+      "holdReason": ""
+    },
+    {
+      "effect": "DamageEffect_WALLY_9TH_ARMOR_SPECIAL_ATTACK_A",
+      "sourceField": "HIT_PARTICLE0",
+      "bone": "",
+      "particleKey": "Major/DamageImpactRed",
+      "positionType": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+      "sourceDeclaration": {
+        "TRIGGER_COUNT": 10,
+        "PARTICLE_NAME": "DamageImpactRed",
+        "POSITION_TYPE": {
+          "$symbol": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+          "$unsupported": "native/global value not resolved"
+        }
+      },
+      "eventType": "hit",
+      "count": 10,
+      "supported": true,
+      "holdReason": ""
+    },
+    {
+      "effect": "DamageEffect_WALLY_9TH_ARMOR_SPECIAL_ATTACK_A",
+      "sourceField": "HIT_PARTICLE1",
+      "bone": "",
+      "particleKey": "Major/DamageImpactRingRed",
+      "positionType": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+      "sourceDeclaration": {
+        "TRIGGER_COUNT": 1,
+        "PARTICLE_NAME": "DamageImpactRingRed",
+        "POSITION_TYPE": {
+          "$symbol": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+          "$unsupported": "native/global value not resolved"
+        }
+      },
+      "eventType": "hit",
+      "count": 1,
+      "supported": true,
+      "holdReason": ""
+    },
+    {
+      "effect": "DamageEffect_WALLY_9TH_ARMOR_SPECIAL_ATTACK_A",
+      "sourceField": "HIT_PARTICLE2",
+      "bone": "",
+      "particleKey": "Major/DamageImpactCoreRed",
+      "positionType": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+      "sourceDeclaration": {
+        "TRIGGER_COUNT": 1,
+        "PARTICLE_NAME": "DamageImpactCoreRed",
+        "POSITION_TYPE": {
+          "$symbol": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+          "$unsupported": "native/global value not resolved"
+        }
+      },
+      "eventType": "hit",
+      "count": 1,
+      "supported": true,
+      "holdReason": ""
+    },
+    {
+      "effect": "DamageEffect_WALLY_9TH_ARMOR_SPECIAL_ATTACK_A",
+      "sourceField": "HIT_PARTICLE3",
+      "bone": "",
+      "particleKey": "Major/DamageImpactSlashRed",
+      "positionType": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+      "sourceDeclaration": {
+        "TRIGGER_COUNT": 1,
+        "PARTICLE_NAME": "DamageImpactSlashRed",
+        "POSITION_TYPE": {
+          "$symbol": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+          "$unsupported": "native/global value not resolved"
+        }
+      },
+      "eventType": "hit",
+      "count": 1,
+      "supported": true,
+      "holdReason": ""
+    }
+  ],
+  "effectMeshes": [
+    {
+      "effect": "DamageEffect_BEE_NASOD_ATTACK_A",
+      "mesh": "effect-damageeffect-bee-nasod-attack-a",
+      "template": "Nasod_Bee_Attack01_Bullet"
+    },
+    {
+      "effect": "DamageEffect_WALLY_9TH_ARMOR_ATTACK_C",
+      "mesh": "effect-damageeffect-wally-9th-armor-attack-c",
+      "template": "Wally9thMissile"
+    }
+  ],
+  "effectPassiveParticles": [
+    {
+      "effect": "DamageEffect_WALLY_9TH_ARMOR_ATTACK_C",
+      "sourceField": "PASSIVE_PARTICLE0",
+      "bone": "Dummy01_Missile",
+      "particleKey": "Major/Wally8thMissileBoost",
+      "positionType": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_BONE",
+      "sourceDeclaration": {
+        "BONE_NAME": "Dummy01_Missile",
+        "PARTICLE_NAME": "Wally8thMissileBoost",
+        "POSITION_TYPE": {
+          "$symbol": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_BONE",
+          "$unsupported": "native/global value not resolved"
+        },
+        "APPLY_ROTATE": {
+          "$symbol": "TRUE",
+          "$unsupported": "native/global value not resolved"
+        }
+      },
+      "applyRotate": true,
+      "eventTime": 0
+    },
+    {
+      "effect": "DamageEffect_WALLY_9TH_ARMOR_ATTACK_C",
+      "sourceField": "PASSIVE_PARTICLE1",
+      "bone": "Dummy01_Missile",
+      "particleKey": "Major/Wally8thMissileSmoke",
+      "positionType": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_BONE",
+      "sourceDeclaration": {
+        "BONE_NAME": "Dummy01_Missile",
+        "PARTICLE_NAME": "Wally8thMissileSmoke",
+        "POSITION_TYPE": {
+          "$symbol": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_BONE",
+          "$unsupported": "native/global value not resolved"
+        },
+        "APPLY_ROTATE": {
+          "$symbol": "TRUE",
+          "$unsupported": "native/global value not resolved"
+        }
+      },
+      "applyRotate": true,
+      "eventTime": 0
+    }
+  ],
+  "heldTemplates": [
+    {
+      "key": "Major/ExplodeTail",
+      "reason": "Original trace/final emitter lifetime requires separate proved owner",
+      "sourceTextSha256": "de01fe056affdbebb46b0e237aa94ab85468d945984bc06c0945bd043631ee09"
+    },
+    {
+      "key": "Major/Wally_9th_Death_FadeOut",
+      "reason": "Original PT_2D_PLANE needs source mesh-particle curve/rotation consumer",
+      "sourceTextSha256": "ff2e02b36fffc240ef20dbed759b1939007401a3a90e719d400770ebf0c4ec76"
+    }
+  ],
+  "newPaintedPoses": 0,
+  "adapters": [
+    "Original mesh/UV raster through existing source converter; source samples do not count as painted poses.",
+    "Source PT_3D_PLANE BT_ALL uses camera-facing XY and source Z spin. Unsupported bases stay HOLD.",
+    "Original source DrawCount retained; one renderer perparticle is explicit display adaptation.",
+    "Actual model effect position, angle, scale and lifetime own projectiles; renderer never integrates flight or damage.",
+    "State particles use exact original source callback clocks/bones only when bound, with deterministic display seed.",
+    "PT_MESH and BT_NONE original full XYZ fields are rasterized through explicit midpoint XY adapter, not native projection parity.",
+    "Source effect bones sampled241×60Hz on actual missile; model/live effect owns position/angle/scale/lifetime. No rendered proxy movement.",
+    "One event burst uses count×triggerCount simultaneously when TriggerTime0; positive window repeats burst at Emitrate. Native trace/final scheduling is HOLD.",
+    "PT_MESH and BT_NONE original full XYZ fields are rasterized through explicit midpoint XY adapter, not native projection parity.",
+    "Source effect bones sampled241×60Hz on actual missile; model/live effect owns position/angle/scale/lifetime. No rendered proxy movement.",
+    "One event burst uses count×triggerCount simultaneously when TriggerTime0; positive window repeats burst at Emitrate. Native trace/final scheduling is HOLD."
+  ],
+  "particleMeshBindings": {
+    "Major/ArrowRingGreen": {
+      "mesh": "particle-major-arrowringgreen",
+      "template": "__Major_ArrowRingGreen",
+      "sourceMesh": {
+        "name": "Ring_Plane.Y",
+        "sha256": "42fae4cbd431c4c71747bec32452a526db976e351458eab2fa3a19d3539c488d",
+        "archive": "D:\\elsword-na-2016\\data\\data002.kom",
+        "ordinal": 1786,
+        "rawPath": "raw/data/data002.kom/Ring_Plane.Y",
+        "bytes": 554,
+        "equivalentSources": [
+          {
+            "archive": "data/data002.kom",
+            "ordinal": 1786
+          }
+        ],
+        "offset": 32877169,
+        "compressedSha256": "7997fd3aeb70c85e5ea41b266675eb8f558b503959085480767dc33ccdb59ae1",
+        "verifiedTargetSha256": "42fae4cbd431c4c71747bec32452a526db976e351458eab2fa3a19d3539c488d"
+      },
+      "explicitAdapter": "source-native-XYZ-midpoint-orthographic-XY-component-v21",
+      "nativeBillboardOrTraceEquivalent": false
+    },
+    "Major/ExplodeImpactRingRed": {
+      "mesh": "projected-major-explodeimpactringred",
+      "template": "__Major_ExplodeImpactRingRed",
+      "sourceMesh": null,
+      "explicitAdapter": "source-native-XYZ-midpoint-orthographic-XY-component-v21",
+      "nativeBillboardOrTraceEquivalent": false
+    },
+    "Major/Wally8thMissileBoost": {
+      "mesh": "particle-major-wally8thmissileboost",
+      "template": "__Major_Wally8thMissileBoost",
+      "sourceMesh": {
+        "name": "Booster01_WR8.Y",
+        "sha256": "ed69301dd2a6e46b7bc59bdcf3331301e4180965a2f49e7ab589ee8f83eebdb4",
+        "archive": "D:\\elsword-na-2016\\data\\data002.kom",
+        "ordinal": 201,
+        "rawPath": "raw/data/data002.kom/Booster01_WR8.Y",
+        "bytes": 569,
+        "equivalentSources": [
+          {
+            "archive": "data/data002.kom",
+            "ordinal": 201
+          }
+        ],
+        "offset": 2839951,
+        "compressedSha256": "9061ff58db3d0b7f278ec50f7efad6af5e10c95fb909e42bea1d1f86b048bb45",
+        "verifiedTargetSha256": "ed69301dd2a6e46b7bc59bdcf3331301e4180965a2f49e7ab589ee8f83eebdb4"
+      },
+      "explicitAdapter": "source-native-XYZ-midpoint-orthographic-XY-component-v21",
+      "nativeBillboardOrTraceEquivalent": false
+    },
+    "Minor/Nasod_MinerFat_Attack_MeshParticle01": {
+      "mesh": "particle-minor-nasod-minerfat-attack-meshparticle01",
+      "template": "__Minor_Nasod_MinerFat_Attack_MeshParticle01",
+      "sourceMesh": {
+        "name": "Thief_Fat_JumpAttackA_Stone01.Y",
+        "sha256": "fa5278a0085d4b74e9fefd458b67fe77329335d154659f4f9ed4e1940639145e",
+        "archive": "D:\\elsword-na-2016\\data\\data002.kom",
+        "ordinal": 1985,
+        "rawPath": "raw/data/data002.kom/Thief_Fat_JumpAttackA_Stone01.Y",
+        "bytes": 1411,
+        "equivalentSources": [
+          {
+            "archive": "data/data002.kom",
+            "ordinal": 1985
+          }
+        ],
+        "offset": 35827007,
+        "compressedSha256": "733af48cb8811c0f46266123af24786d01959646bf6dfc0e561fca26cbecc595",
+        "verifiedTargetSha256": "fa5278a0085d4b74e9fefd458b67fe77329335d154659f4f9ed4e1940639145e"
+      },
+      "explicitAdapter": "source-native-XYZ-midpoint-orthographic-XY-component-v21",
+      "nativeBillboardOrTraceEquivalent": false
+    }
+  },
+  "effectBoneTracks": [
+    {
+      "effect": "DamageEffect_WALLY_9TH_ARMOR_ATTACK_C",
+      "bone": "Dummy01_Missile",
+      "samples": [
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        },
+        {
+          "x": -11.227358703613282,
+          "y": 0.0,
+          "z": 0.0
+        }
+      ],
+      "source": {
+        "name": "Wally9th_Armor_Missile.X",
+        "sha256": "7fcbad74f62595eb889ab64bbfb493213914191805697ea85f39f5a9c00ec72e",
+        "archive": "D:\\elsword-na-2016\\data\\data002.kom",
+        "ordinal": 2030,
+        "rawPath": "raw/data/data002.kom/Wally9th_Armor_Missile.X",
+        "bytes": 3073,
+        "equivalentSources": [
+          {
+            "archive": "data/data002.kom",
+            "ordinal": 2030
+          }
+        ],
+        "offset": 38625664,
+        "compressedSha256": "69f4a5fb1c94cde64b37b026ef12ec0570eead5ceac48f8ae4906e157ab06c64",
+        "verifiedTargetSha256": "7fcbad74f62595eb889ab64bbfb493213914191805697ea85f39f5a9c00ec72e"
+      },
+      "adapter": "original-effect-mesh-4800-display-clock-template-AniName-AniSpeed-Size-Scale-XYZ-projection-v21"
+    }
+  ],
+  "definitions": [
+    {
+      "id": "DamageEffect_BEE_NASOD_ATTACK_A",
+      "lifetime": 0.2,
+      "sourceVisibleMesh": true,
+      "mainMeshRequired": true,
+      "sourceDrawCount": 1
+    },
+    {
+      "id": "DamageEffect_NASOD_MINER_FAT_B_ATTACK_A",
+      "lifetime": 0.2,
+      "sourceVisibleMesh": false,
+      "mainMeshRequired": false,
+      "sourceDrawCount": 0
+    },
+    {
+      "id": "DamageEffect_NASOD_MINER_FAT_C_ATTACK_A",
+      "lifetime": 1.02,
+      "sourceVisibleMesh": false,
+      "mainMeshRequired": false,
+      "sourceDrawCount": 0
+    },
+    {
+      "id": "DamageEffect_NASOD_MINER_FAT_C_ATTACK_A2",
+      "lifetime": 0.2,
+      "sourceVisibleMesh": false,
+      "mainMeshRequired": false,
+      "sourceDrawCount": 0
+    },
+    {
+      "id": "DamageEffect_NASOD_MINER_FAT_C_ATTACK_B",
+      "lifetime": 1.0,
+      "sourceVisibleMesh": false,
+      "mainMeshRequired": false,
+      "sourceDrawCount": 0
+    },
+    {
+      "id": "DamageEffect_WALLY_9TH_ARMOR_ATTACK_A",
+      "lifetime": 0.1,
+      "sourceVisibleMesh": false,
+      "mainMeshRequired": false,
+      "sourceDrawCount": 0
+    },
+    {
+      "id": "DamageEffect_WALLY_9TH_ARMOR_ATTACK_B",
+      "lifetime": 1.9,
+      "sourceVisibleMesh": false,
+      "mainMeshRequired": false,
+      "sourceDrawCount": 0
+    },
+    {
+      "id": "DamageEffect_WALLY_9TH_ARMOR_ATTACK_C",
+      "lifetime": 4.0,
+      "sourceVisibleMesh": true,
+      "mainMeshRequired": true,
+      "sourceDrawCount": 1
+    },
+    {
+      "id": "DamageEffect_WALLY_9TH_ARMOR_ATTACK_C_EXPLOSION",
+      "lifetime": 0.1,
+      "sourceVisibleMesh": false,
+      "mainMeshRequired": false,
+      "sourceDrawCount": 0
+    },
+    {
+      "id": "DamageEffect_WALLY_9TH_ARMOR_SPECIAL_ATTACK_A",
+      "lifetime": 1.8,
+      "sourceVisibleMesh": false,
+      "mainMeshRequired": false,
+      "sourceDrawCount": 0
+    }
+  ],
+  "callbackBindings": [
+    {
+      "id": "NUI_NASOD_HEALER/NASOD_HEALER_HEAL/NASOD_HEALER_HEAL_FRAME_MOVE/113",
+      "npc": "NUI_NASOD_HEALER",
+      "state": "NASOD_HEALER_HEAL",
+      "sourceCallback": "NASOD_HEALER_HEAL_FRAME_MOVE",
+      "sourceInstructionsSha256": "723fca5704773d8518a1001c52e3be40e9b524f2fead908107055871938bb59e",
+      "sourceLiteralPC": 113,
+      "particleKey": "Major/Heal_Effect01",
+      "phase": "LUA_FRAME_MOVE_FUNC",
+      "sourceVectorArguments": [
+        [
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1
+        ]
+      ],
+      "observedHostRequestRequired": true,
+      "nativeCallbackExecutionClaimed": false,
+      "timerCandidates": [
+        {
+          "pc": 1,
+          "method": "AnimEventTimer_LUA",
+          "argument": 1.43
+        },
+        {
+          "pc": 31,
+          "method": "AnimEventTimer_LUA",
+          "argument": 1.55
+        }
+      ]
+    },
+    {
+      "id": "NUI_NASOD_HEALER/NASOD_HEALER_HEAL/NASOD_HEALER_HEAL_FRAME_MOVE/131",
+      "npc": "NUI_NASOD_HEALER",
+      "state": "NASOD_HEALER_HEAL",
+      "sourceCallback": "NASOD_HEALER_HEAL_FRAME_MOVE",
+      "sourceInstructionsSha256": "723fca5704773d8518a1001c52e3be40e9b524f2fead908107055871938bb59e",
+      "sourceLiteralPC": 131,
+      "particleKey": "Major/LobbyLevelUp01",
+      "phase": "LUA_FRAME_MOVE_FUNC",
+      "sourceVectorArguments": [
+        [
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1
+        ]
+      ],
+      "observedHostRequestRequired": true,
+      "nativeCallbackExecutionClaimed": false,
+      "timerCandidates": [
+        {
+          "pc": 1,
+          "method": "AnimEventTimer_LUA",
+          "argument": 1.43
+        },
+        {
+          "pc": 31,
+          "method": "AnimEventTimer_LUA",
+          "argument": 1.55
+        }
+      ]
+    },
+    {
+      "id": "NUI_NASOD_HEALER/NASOD_HEALER_HEAL/NASOD_HEALER_HEAL_FRAME_MOVE/19",
+      "npc": "NUI_NASOD_HEALER",
+      "state": "NASOD_HEALER_HEAL",
+      "sourceCallback": "NASOD_HEALER_HEAL_FRAME_MOVE",
+      "sourceInstructionsSha256": "723fca5704773d8518a1001c52e3be40e9b524f2fead908107055871938bb59e",
+      "sourceLiteralPC": 19,
+      "particleKey": "Minor/TimeStop1",
+      "phase": "LUA_FRAME_MOVE_FUNC",
+      "sourceVectorArguments": [
+        [
+          100,
+          100
+        ],
+        [
+          1,
+          -1
+        ]
+      ],
+      "observedHostRequestRequired": true,
+      "nativeCallbackExecutionClaimed": false,
+      "timerCandidates": [
+        {
+          "pc": 1,
+          "method": "AnimEventTimer_LUA",
+          "argument": 1.43
+        },
+        {
+          "pc": 31,
+          "method": "AnimEventTimer_LUA",
+          "argument": 1.55
+        }
+      ]
+    },
+    {
+      "id": "NUI_NASOD_MINER_FAT_B_AIR/NASOD_MINER_FAT_B_AIR_ATTACK_A/NASOD_MINER_FAT_B_AIR_ATTACK_A_FRAME_MOVE/87",
+      "npc": "NUI_NASOD_MINER_FAT_B_AIR",
+      "state": "NASOD_MINER_FAT_B_AIR_ATTACK_A",
+      "sourceCallback": "NASOD_MINER_FAT_B_AIR_ATTACK_A_FRAME_MOVE",
+      "sourceInstructionsSha256": "6dacd4265a717a5f87ba6348230919b1463ba4873076cae9b994d5ade678a9de",
+      "sourceLiteralPC": 87,
+      "particleKey": "Minor/Smoke_Nasod_DR_Attack01",
+      "phase": "LUA_FRAME_MOVE_FUNC",
+      "sourceVectorArguments": [
+        [
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1
+        ]
+      ],
+      "observedHostRequestRequired": true,
+      "nativeCallbackExecutionClaimed": false,
+      "timerCandidates": [
+        {
+          "pc": 69,
+          "method": "AnimEventTimer_LUA",
+          "argument": 0.053
+        },
+        {
+          "pc": 125,
+          "method": "AnimEventTimer_LUA",
+          "argument": 0.14
+        }
+      ]
+    },
+    {
+      "id": "NUI_NASOD_MINER_FAT_B_AIR/NASOD_MINER_FAT_B_AIR_ATTACK_A/NASOD_MINER_FAT_B_AIR_ATTACK_A_FRAME_MOVE/176",
+      "npc": "NUI_NASOD_MINER_FAT_B_AIR",
+      "state": "NASOD_MINER_FAT_B_AIR_ATTACK_A",
+      "sourceCallback": "NASOD_MINER_FAT_B_AIR_ATTACK_A_FRAME_MOVE",
+      "sourceInstructionsSha256": "6dacd4265a717a5f87ba6348230919b1463ba4873076cae9b994d5ade678a9de",
+      "sourceLiteralPC": 176,
+      "particleKey": "Minor/Stone_Nasod_MinerFat_Attack",
+      "phase": "LUA_FRAME_MOVE_FUNC",
+      "sourceVectorArguments": [
+        [
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1
+        ]
+      ],
+      "observedHostRequestRequired": true,
+      "nativeCallbackExecutionClaimed": false,
+      "timerCandidates": [
+        {
+          "pc": 69,
+          "method": "AnimEventTimer_LUA",
+          "argument": 0.053
+        },
+        {
+          "pc": 125,
+          "method": "AnimEventTimer_LUA",
+          "argument": 0.14
+        }
+      ]
+    },
+    {
+      "id": "NUI_NASOD_MINER_FAT_B_AIR/NASOD_MINER_FAT_B_AIR_ATTACK_A/NASOD_MINER_FAT_B_AIR_ATTACK_A_FRAME_MOVE/241",
+      "npc": "NUI_NASOD_MINER_FAT_B_AIR",
+      "state": "NASOD_MINER_FAT_B_AIR_ATTACK_A",
+      "sourceCallback": "NASOD_MINER_FAT_B_AIR_ATTACK_A_FRAME_MOVE",
+      "sourceInstructionsSha256": "6dacd4265a717a5f87ba6348230919b1463ba4873076cae9b994d5ade678a9de",
+      "sourceLiteralPC": 241,
+      "particleKey": "Minor/Nasod_MinerFat_Attack_MeshParticle01",
+      "phase": "LUA_FRAME_MOVE_FUNC",
+      "sourceVectorArguments": [
+        [
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1
+        ]
+      ],
+      "observedHostRequestRequired": true,
+      "nativeCallbackExecutionClaimed": false,
+      "timerCandidates": [
+        {
+          "pc": 69,
+          "method": "AnimEventTimer_LUA",
+          "argument": 0.053
+        },
+        {
+          "pc": 125,
+          "method": "AnimEventTimer_LUA",
+          "argument": 0.14
+        }
+      ]
+    },
+    {
+      "id": "NUI_NASOD_MINER_FAT_C_AIR/NASOD_MINER_FAT_C_AIR_START/NASOD_MINER_FAT_C_AIR_START_FRAME_MOVE/155",
+      "npc": "NUI_NASOD_MINER_FAT_C_AIR",
+      "state": "NASOD_MINER_FAT_C_AIR_START",
+      "sourceCallback": "NASOD_MINER_FAT_C_AIR_START_FRAME_MOVE",
+      "sourceInstructionsSha256": "e31289d0232e1e8080e35ca57479f4aa768bd77bbf245d357eed524e1df827c6",
+      "sourceLiteralPC": 155,
+      "particleKey": "Minor/Smoke_Nasod_DR_Attack01",
+      "phase": "LUA_FRAME_MOVE_FUNC",
+      "sourceVectorArguments": [
+        [
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1
+        ]
+      ],
+      "observedHostRequestRequired": true,
+      "nativeCallbackExecutionClaimed": false,
+      "timerCandidates": [
+        {
+          "pc": 69,
+          "method": "AnimEventTimer_LUA",
+          "argument": 0.01
+        },
+        {
+          "pc": 133,
+          "method": "AnimEventTimer_LUA",
+          "argument": 0.5
+        }
+      ]
+    },
+    {
+      "id": "NUI_NASOD_MINER_FAT_C_AIR/NASOD_MINER_FAT_C_AIR_START/NASOD_MINER_FAT_C_AIR_START_FRAME_MOVE/87",
+      "npc": "NUI_NASOD_MINER_FAT_C_AIR",
+      "state": "NASOD_MINER_FAT_C_AIR_START",
+      "sourceCallback": "NASOD_MINER_FAT_C_AIR_START_FRAME_MOVE",
+      "sourceInstructionsSha256": "e31289d0232e1e8080e35ca57479f4aa768bd77bbf245d357eed524e1df827c6",
+      "sourceLiteralPC": 87,
+      "particleKey": "Minor/Flare_Nasod_DR_Attack01",
+      "phase": "LUA_FRAME_MOVE_FUNC",
+      "sourceVectorArguments": [
+        [
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1
+        ]
+      ],
+      "observedHostRequestRequired": true,
+      "nativeCallbackExecutionClaimed": false,
+      "timerCandidates": [
+        {
+          "pc": 69,
+          "method": "AnimEventTimer_LUA",
+          "argument": 0.01
+        },
+        {
+          "pc": 133,
+          "method": "AnimEventTimer_LUA",
+          "argument": 0.5
+        }
+      ]
+    },
+    {
+      "id": "NUI_NASOD_MINER_FAT_C_AIR/NASOD_MINER_FAT_C_AIR_WALK/NASOD_MINER_FAT_C_AIR_WALK_FRAME_MOVE/58",
+      "npc": "NUI_NASOD_MINER_FAT_C_AIR",
+      "state": "NASOD_MINER_FAT_C_AIR_WALK",
+      "sourceCallback": "NASOD_MINER_FAT_C_AIR_WALK_FRAME_MOVE",
+      "sourceInstructionsSha256": "5ec60fbeffae4344d3bec1cf828f2212f020489c1f7933bfb668dac2077d1531",
+      "sourceLiteralPC": 58,
+      "particleKey": "Minor/StepSmoke",
+      "phase": "LUA_FRAME_MOVE_FUNC",
+      "sourceVectorArguments": [
+        [
+          100,
+          100
+        ],
+        [
+          5,
+          -1
+        ]
+      ],
+      "observedHostRequestRequired": true,
+      "nativeCallbackExecutionClaimed": false,
+      "timerCandidates": [
+        {
+          "pc": 7,
+          "method": "AnimTimer_LUA",
+          "argument": "fTime"
+        }
+      ]
+    },
+    {
+      "id": "NUI_NASOD_MINER_FAT_C_AIR/NASOD_MINER_FAT_C_AIR_WALK/NASOD_MINER_FAT_C_AIR_WALK_STATE_END/8",
+      "npc": "NUI_NASOD_MINER_FAT_C_AIR",
+      "state": "NASOD_MINER_FAT_C_AIR_WALK",
+      "sourceCallback": "NASOD_MINER_FAT_C_AIR_WALK_STATE_END",
+      "sourceInstructionsSha256": "6e68dfe3c4319ec1d4830edc99a47c5b7aad1d67c2701c5605397a4a69dae80d",
+      "sourceLiteralPC": 8,
+      "particleKey": "Minor/StepSmoke",
+      "phase": "LUA_STATE_END_FUNC",
+      "sourceVectorArguments": [
+        [
+          100,
+          100
+        ],
+        [
+          5,
+          -1
+        ]
+      ],
+      "observedHostRequestRequired": true,
+      "nativeCallbackExecutionClaimed": false,
+      "timerCandidates": []
+    },
+    {
+      "id": "NUI_NASOD_MINER_FAT_C_AIR/NASOD_MINER_FAT_C_AIR_ATTACK_A/NASOD_MINER_FAT_C_AIR_ATTACK_A_FRAME_MOVE/75",
+      "npc": "NUI_NASOD_MINER_FAT_C_AIR",
+      "state": "NASOD_MINER_FAT_C_AIR_ATTACK_A",
+      "sourceCallback": "NASOD_MINER_FAT_C_AIR_ATTACK_A_FRAME_MOVE",
+      "sourceInstructionsSha256": "becd91ee6747cddaaeff10c3d78694f4e74d80d11fff1810f80b28555ce61f9b",
+      "sourceLiteralPC": 75,
+      "particleKey": "Minor/Flare_Nasod_DR_Combo01",
+      "phase": "LUA_FRAME_MOVE_FUNC",
+      "sourceVectorArguments": [
+        [
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1
+        ]
+      ],
+      "observedHostRequestRequired": true,
+      "nativeCallbackExecutionClaimed": false,
+      "timerCandidates": [
+        {
+          "pc": 1,
+          "method": "AnimEventTimer_LUA",
+          "argument": 0.01
+        },
+        {
+          "pc": 57,
+          "method": "AnimEventTimer_LUA",
+          "argument": 0.125
+        }
+      ]
+    },
+    {
+      "id": "NUI_NASOD_MINER_FAT_C_AIR/NASOD_MINER_FAT_C_AIR_ATTACK_A/NASOD_MINER_FAT_C_AIR_ATTACK_A_FRAME_MOVE/19",
+      "npc": "NUI_NASOD_MINER_FAT_C_AIR",
+      "state": "NASOD_MINER_FAT_C_AIR_ATTACK_A",
+      "sourceCallback": "NASOD_MINER_FAT_C_AIR_ATTACK_A_FRAME_MOVE",
+      "sourceInstructionsSha256": "becd91ee6747cddaaeff10c3d78694f4e74d80d11fff1810f80b28555ce61f9b",
+      "sourceLiteralPC": 19,
+      "particleKey": "Minor/Smoke_Nasod_DR_Combo01",
+      "phase": "LUA_FRAME_MOVE_FUNC",
+      "sourceVectorArguments": [
+        [
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1
+        ]
+      ],
+      "observedHostRequestRequired": true,
+      "nativeCallbackExecutionClaimed": false,
+      "timerCandidates": [
+        {
+          "pc": 1,
+          "method": "AnimEventTimer_LUA",
+          "argument": 0.01
+        },
+        {
+          "pc": 57,
+          "method": "AnimEventTimer_LUA",
+          "argument": 0.125
+        }
+      ]
+    },
+    {
+      "id": "NUI_NASOD_MINER_FAT_C_AIR/NASOD_MINER_FAT_C_AIR_ATTACK_B/NASOD_MINER_FAT_C_AIR_ATTACK_B_FRAME_MOVE/213",
+      "npc": "NUI_NASOD_MINER_FAT_C_AIR",
+      "state": "NASOD_MINER_FAT_C_AIR_ATTACK_B",
+      "sourceCallback": "NASOD_MINER_FAT_C_AIR_ATTACK_B_FRAME_MOVE",
+      "sourceInstructionsSha256": "64b7a4fca2ab3ec41f3a75df42633b1594451ba88dcf1e0d97e382592c683868",
+      "sourceLiteralPC": 213,
+      "particleKey": "Major/Stone_Nasod_Driller01",
+      "phase": "LUA_FRAME_MOVE_FUNC",
+      "sourceVectorArguments": [
+        [
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1
+        ]
+      ],
+      "observedHostRequestRequired": true,
+      "nativeCallbackExecutionClaimed": false,
+      "timerCandidates": [
+        {
+          "pc": 1,
+          "method": "AnimEventTimer_LUA",
+          "argument": 0.5
+        },
+        {
+          "pc": 29,
+          "method": "AnimEventTimer_LUA",
+          "argument": 0.01
+        },
+        {
+          "pc": 195,
+          "method": "AnimEventTimer_LUA",
+          "argument": 0.237
+        }
+      ]
+    },
+    {
+      "id": "NUI_NASOD_MINER_FAT_C_AIR/NASOD_MINER_FAT_C_AIR_ATTACK_B/NASOD_MINER_FAT_C_AIR_ATTACK_B_FRAME_MOVE/242",
+      "npc": "NUI_NASOD_MINER_FAT_C_AIR",
+      "state": "NASOD_MINER_FAT_C_AIR_ATTACK_B",
+      "sourceCallback": "NASOD_MINER_FAT_C_AIR_ATTACK_B_FRAME_MOVE",
+      "sourceInstructionsSha256": "64b7a4fca2ab3ec41f3a75df42633b1594451ba88dcf1e0d97e382592c683868",
+      "sourceLiteralPC": 242,
+      "particleKey": "Major/Flare_Nasod_DR_Attack02",
+      "phase": "LUA_FRAME_MOVE_FUNC",
+      "sourceVectorArguments": [
+        [
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1
+        ]
+      ],
+      "observedHostRequestRequired": true,
+      "nativeCallbackExecutionClaimed": false,
+      "timerCandidates": [
+        {
+          "pc": 1,
+          "method": "AnimEventTimer_LUA",
+          "argument": 0.5
+        },
+        {
+          "pc": 29,
+          "method": "AnimEventTimer_LUA",
+          "argument": 0.01
+        },
+        {
+          "pc": 195,
+          "method": "AnimEventTimer_LUA",
+          "argument": 0.237
+        }
+      ]
+    },
+    {
+      "id": "NUI_NASOD_MINER_FAT_C_AIR/NASOD_MINER_FAT_C_AIR_ATTACK_B/NASOD_MINER_FAT_C_AIR_ATTACK_B_FRAME_MOVE/93",
+      "npc": "NUI_NASOD_MINER_FAT_C_AIR",
+      "state": "NASOD_MINER_FAT_C_AIR_ATTACK_B",
+      "sourceCallback": "NASOD_MINER_FAT_C_AIR_ATTACK_B_FRAME_MOVE",
+      "sourceInstructionsSha256": "64b7a4fca2ab3ec41f3a75df42633b1594451ba88dcf1e0d97e382592c683868",
+      "sourceLiteralPC": 93,
+      "particleKey": "Minor/Smoke_Nasod_DR_Attack01",
+      "phase": "LUA_FRAME_MOVE_FUNC",
+      "sourceVectorArguments": [
+        [
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1
+        ]
+      ],
+      "observedHostRequestRequired": true,
+      "nativeCallbackExecutionClaimed": false,
+      "timerCandidates": [
+        {
+          "pc": 1,
+          "method": "AnimEventTimer_LUA",
+          "argument": 0.5
+        },
+        {
+          "pc": 29,
+          "method": "AnimEventTimer_LUA",
+          "argument": 0.01
+        },
+        {
+          "pc": 195,
+          "method": "AnimEventTimer_LUA",
+          "argument": 0.237
+        }
+      ]
+    },
+    {
+      "id": "NUI_NASOD_MINER_FAT_C_AIR/NASOD_MINER_FAT_C_AIR_ATTACK_B/NASOD_MINER_FAT_C_AIR_ATTACK_B_FRAME_MOVE/51",
+      "npc": "NUI_NASOD_MINER_FAT_C_AIR",
+      "state": "NASOD_MINER_FAT_C_AIR_ATTACK_B",
+      "sourceCallback": "NASOD_MINER_FAT_C_AIR_ATTACK_B_FRAME_MOVE",
+      "sourceInstructionsSha256": "64b7a4fca2ab3ec41f3a75df42633b1594451ba88dcf1e0d97e382592c683868",
+      "sourceLiteralPC": 51,
+      "particleKey": "Minor/Flare_Nasod_DR_Combo01",
+      "phase": "LUA_FRAME_MOVE_FUNC",
+      "sourceVectorArguments": [
+        [
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1
+        ]
+      ],
+      "observedHostRequestRequired": true,
+      "nativeCallbackExecutionClaimed": false,
+      "timerCandidates": [
+        {
+          "pc": 1,
+          "method": "AnimEventTimer_LUA",
+          "argument": 0.5
+        },
+        {
+          "pc": 29,
+          "method": "AnimEventTimer_LUA",
+          "argument": 0.01
+        },
+        {
+          "pc": 195,
+          "method": "AnimEventTimer_LUA",
+          "argument": 0.237
+        }
+      ]
+    },
+    {
+      "id": "NUI_NASOD_MINER_THIN_AIR/NASOD_MINER_THIN_AIR_ATTACK_A_READY/NASOD_MINER_THIN_AIR_ATTACK_A_READY_FRAME_MOVE/73",
+      "npc": "NUI_NASOD_MINER_THIN_AIR",
+      "state": "NASOD_MINER_THIN_AIR_ATTACK_A_READY",
+      "sourceCallback": "NASOD_MINER_THIN_AIR_ATTACK_A_READY_FRAME_MOVE",
+      "sourceInstructionsSha256": "667008801c535d2047ef335b8f26d904306000fd841aa82ac7fdbd529dfed2a6",
+      "sourceLiteralPC": 73,
+      "particleKey": "Minor/Smoke_Nasod_MinerThin_Attack",
+      "phase": "LUA_FRAME_MOVE_FUNC",
+      "sourceVectorArguments": [
+        [
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1
+        ]
+      ],
+      "observedHostRequestRequired": true,
+      "nativeCallbackExecutionClaimed": false,
+      "timerCandidates": [
+        {
+          "pc": 9,
+          "method": "AnimEventTimer_LUA",
+          "argument": 0.089
+        },
+        {
+          "pc": 51,
+          "method": "AnimEventTimer_LUA",
+          "argument": 0.01
+        }
+      ]
+    },
+    {
+      "id": "NUI_SMALLGATE_BOSS_POST_BESMA_AIR_SHIP/SMALL_GATE_BOSS_POST_BROKEN/SMALL_GATE_BOSS_POST_BROKEN_START_STATE/8",
+      "npc": "NUI_SMALLGATE_BOSS_POST_BESMA_AIR_SHIP",
+      "state": "SMALL_GATE_BOSS_POST_BROKEN",
+      "sourceCallback": "SMALL_GATE_BOSS_POST_BROKEN_START_STATE",
+      "sourceInstructionsSha256": "de0fd5cb3ad80b011dd6164eebceff6c360fa6c7ca80388922f9a48761bc0139",
+      "sourceLiteralPC": 8,
+      "particleKey": "Minor/ChainGateLight1",
+      "phase": "LUA_STATE_START_FUNC",
+      "sourceVectorArguments": [
+        [
+          1000,
+          1000
+        ],
+        [
+          1,
+          -1
+        ]
+      ],
+      "observedHostRequestRequired": true,
+      "nativeCallbackExecutionClaimed": false,
+      "timerCandidates": []
+    },
+    {
+      "id": "NUI_SMALLGATE_BOSS_POST_BESMA_AIR_SHIP/SMALL_GATE_BOSS_POST_BROKEN/SMALL_GATE_BOSS_POST_BROKEN_START_STATE/42",
+      "npc": "NUI_SMALLGATE_BOSS_POST_BESMA_AIR_SHIP",
+      "state": "SMALL_GATE_BOSS_POST_BROKEN",
+      "sourceCallback": "SMALL_GATE_BOSS_POST_BROKEN_START_STATE",
+      "sourceInstructionsSha256": "de0fd5cb3ad80b011dd6164eebceff6c360fa6c7ca80388922f9a48761bc0139",
+      "sourceLiteralPC": 42,
+      "particleKey": "Minor/ChainGateLight2",
+      "phase": "LUA_STATE_START_FUNC",
+      "sourceVectorArguments": [
+        [
+          1000,
+          1000
+        ],
+        [
+          1,
+          -1
+        ]
+      ],
+      "observedHostRequestRequired": true,
+      "nativeCallbackExecutionClaimed": false,
+      "timerCandidates": []
+    },
+    {
+      "id": "NUI_SMALLGATE_POST_BESMA_AIR_SHIP/SMALL_GATE_POST_BROKEN/SMALL_GATE_POST_BROKEN_START_STATE/8",
+      "npc": "NUI_SMALLGATE_POST_BESMA_AIR_SHIP",
+      "state": "SMALL_GATE_POST_BROKEN",
+      "sourceCallback": "SMALL_GATE_POST_BROKEN_START_STATE",
+      "sourceInstructionsSha256": "de0fd5cb3ad80b011dd6164eebceff6c360fa6c7ca80388922f9a48761bc0139",
+      "sourceLiteralPC": 8,
+      "particleKey": "Minor/ChainGateLight1",
+      "phase": "LUA_STATE_START_FUNC",
+      "sourceVectorArguments": [
+        [
+          1000,
+          1000
+        ],
+        [
+          1,
+          -1
+        ]
+      ],
+      "observedHostRequestRequired": true,
+      "nativeCallbackExecutionClaimed": false,
+      "timerCandidates": []
+    },
+    {
+      "id": "NUI_SMALLGATE_POST_BESMA_AIR_SHIP/SMALL_GATE_POST_BROKEN/SMALL_GATE_POST_BROKEN_START_STATE/42",
+      "npc": "NUI_SMALLGATE_POST_BESMA_AIR_SHIP",
+      "state": "SMALL_GATE_POST_BROKEN",
+      "sourceCallback": "SMALL_GATE_POST_BROKEN_START_STATE",
+      "sourceInstructionsSha256": "de0fd5cb3ad80b011dd6164eebceff6c360fa6c7ca80388922f9a48761bc0139",
+      "sourceLiteralPC": 42,
+      "particleKey": "Minor/ChainGateLight2",
+      "phase": "LUA_STATE_START_FUNC",
+      "sourceVectorArguments": [
+        [
+          1000,
+          1000
+        ],
+        [
+          1,
+          -1
+        ]
+      ],
+      "observedHostRequestRequired": true,
+      "nativeCallbackExecutionClaimed": false,
+      "timerCandidates": []
+    },
+    {
+      "id": "NUI_WALLY_9TH_ARMOR/WALLY_9TH_ARMOR_ATTACK_A/WALLY_9TH_ARMOR_ATTACK_A_FRAME_MOVE/53",
+      "npc": "NUI_WALLY_9TH_ARMOR",
+      "state": "WALLY_9TH_ARMOR_ATTACK_A",
+      "sourceCallback": "WALLY_9TH_ARMOR_ATTACK_A_FRAME_MOVE",
+      "sourceInstructionsSha256": "30a48de9d715bd6e60ec2f4848f642ccad7f1af938b4be3af7aaa5ce5e8aca67",
+      "sourceLiteralPC": 53,
+      "particleKey": "Minor/Smoke_Wally9th_Armor01",
+      "phase": "LUA_FRAME_MOVE_FUNC",
+      "sourceVectorArguments": [
+        [
+          100,
+          100
+        ],
+        [
+          2,
+          -1
+        ]
+      ],
+      "observedHostRequestRequired": true,
+      "nativeCallbackExecutionClaimed": false,
+      "timerCandidates": [
+        {
+          "pc": 1,
+          "method": "AnimEventTimer_LUA",
+          "argument": 0.01
+        }
+      ]
+    },
+    {
+      "id": "NUI_WALLY_9TH_ARMOR/WALLY_9TH_ARMOR_ATTACK_C/WALLY_9TH_ARMOR_ATTACK_C_FRAME_MOVE/126",
+      "npc": "NUI_WALLY_9TH_ARMOR",
+      "state": "WALLY_9TH_ARMOR_ATTACK_C",
+      "sourceCallback": "WALLY_9TH_ARMOR_ATTACK_C_FRAME_MOVE",
+      "sourceInstructionsSha256": "6e680b9d43316ed8e21e87ea1c1b5c7f6fb94175d79a5e835f2f49cf82e05f9f",
+      "sourceLiteralPC": 126,
+      "particleKey": "Minor/LED_Wally9th_Armor_MissileAttack_EyeLed01",
+      "phase": "LUA_FRAME_MOVE_FUNC",
+      "sourceVectorArguments": [
+        [
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1
+        ]
+      ],
+      "observedHostRequestRequired": true,
+      "nativeCallbackExecutionClaimed": false,
+      "timerCandidates": [
+        {
+          "pc": 1,
+          "method": "AnimEventTimer_LUA",
+          "argument": 2.1
+        }
+      ]
+    },
+    {
+      "id": "NUI_WALLY_9TH_ARMOR/WALLY_9TH_ARMOR_SPECIAL_ATTACK_A/WALLY_9TH_ARMOR_SPECIAL_ATTACK_A_FRAME_MOVE/71",
+      "npc": "NUI_WALLY_9TH_ARMOR",
+      "state": "WALLY_9TH_ARMOR_SPECIAL_ATTACK_A",
+      "sourceCallback": "WALLY_9TH_ARMOR_SPECIAL_ATTACK_A_FRAME_MOVE",
+      "sourceInstructionsSha256": "dd249cf762decd6b25a72e9774250e8bb27a67883fb46be7487ab2e67d62f9fb",
+      "sourceLiteralPC": 71,
+      "particleKey": "Major/Wally9th_Armor_ChargeBall02",
+      "phase": "LUA_FRAME_MOVE_FUNC",
+      "sourceVectorArguments": [
+        [
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1
+        ]
+      ],
+      "observedHostRequestRequired": true,
+      "nativeCallbackExecutionClaimed": false,
+      "timerCandidates": [
+        {
+          "pc": 1,
+          "method": "AnimEventTimer_LUA",
+          "argument": 0.01
+        }
+      ]
+    },
+    {
+      "id": "NUI_WALLY_9TH_ARMOR/WALLY_9TH_ARMOR_SPECIAL_ATTACK_A/WALLY_9TH_ARMOR_SPECIAL_ATTACK_A_FRAME_MOVE/148",
+      "npc": "NUI_WALLY_9TH_ARMOR",
+      "state": "WALLY_9TH_ARMOR_SPECIAL_ATTACK_A",
+      "sourceCallback": "WALLY_9TH_ARMOR_SPECIAL_ATTACK_A_FRAME_MOVE",
+      "sourceInstructionsSha256": "dd249cf762decd6b25a72e9774250e8bb27a67883fb46be7487ab2e67d62f9fb",
+      "sourceLiteralPC": 148,
+      "particleKey": "Major/Wally9th_Armor_ChargeBall02",
+      "phase": "LUA_FRAME_MOVE_FUNC",
+      "sourceVectorArguments": [
+        [
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1
+        ]
+      ],
+      "observedHostRequestRequired": true,
+      "nativeCallbackExecutionClaimed": false,
+      "timerCandidates": [
+        {
+          "pc": 1,
+          "method": "AnimEventTimer_LUA",
+          "argument": 0.01
+        }
+      ]
+    },
+    {
+      "id": "NUI_WALLY_9TH_ARMOR/WALLY_9TH_ARMOR_DAMAGE_DOWN/WALLY_9TH_ARMOR_DAMAGE_DOWN_FRAME_MOVE/38",
+      "npc": "NUI_WALLY_9TH_ARMOR",
+      "state": "WALLY_9TH_ARMOR_DAMAGE_DOWN",
+      "sourceCallback": "WALLY_9TH_ARMOR_DAMAGE_DOWN_FRAME_MOVE",
+      "sourceInstructionsSha256": "fc06ce2bf2ac188733272782317daf642d4eb2aadb59e2e9694973988837c575",
+      "sourceLiteralPC": 38,
+      "particleKey": "Major/Wally_9th_Spark01",
+      "phase": "LUA_FRAME_MOVE_FUNC",
+      "sourceVectorArguments": [
+        [
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1
+        ]
+      ],
+      "observedHostRequestRequired": true,
+      "nativeCallbackExecutionClaimed": false,
+      "timerCandidates": [
+        {
+          "pc": 1,
+          "method": "AnimEventTimer_LUA",
+          "argument": 0.3
+        },
+        {
+          "pc": 50,
+          "method": "AnimEventTimer_LUA",
+          "argument": 0.5
+        },
+        {
+          "pc": 94,
+          "method": "AnimEventTimer_LUA",
+          "argument": 0.65
+        }
+      ]
+    },
+    {
+      "id": "NUI_WALLY_9TH_ARMOR/WALLY_9TH_ARMOR_DAMAGE_DOWN/WALLY_9TH_ARMOR_DAMAGE_DOWN_FRAME_MOVE/82",
+      "npc": "NUI_WALLY_9TH_ARMOR",
+      "state": "WALLY_9TH_ARMOR_DAMAGE_DOWN",
+      "sourceCallback": "WALLY_9TH_ARMOR_DAMAGE_DOWN_FRAME_MOVE",
+      "sourceInstructionsSha256": "fc06ce2bf2ac188733272782317daf642d4eb2aadb59e2e9694973988837c575",
+      "sourceLiteralPC": 82,
+      "particleKey": "Major/Wally_9th_Spark01",
+      "phase": "LUA_FRAME_MOVE_FUNC",
+      "sourceVectorArguments": [
+        [
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1
+        ]
+      ],
+      "observedHostRequestRequired": true,
+      "nativeCallbackExecutionClaimed": false,
+      "timerCandidates": [
+        {
+          "pc": 1,
+          "method": "AnimEventTimer_LUA",
+          "argument": 0.3
+        },
+        {
+          "pc": 50,
+          "method": "AnimEventTimer_LUA",
+          "argument": 0.5
+        },
+        {
+          "pc": 94,
+          "method": "AnimEventTimer_LUA",
+          "argument": 0.65
+        }
+      ]
+    },
+    {
+      "id": "NUI_WALLY_9TH_ARMOR/WALLY_9TH_ARMOR_DAMAGE_DOWN/WALLY_9TH_ARMOR_DAMAGE_DOWN_FRAME_MOVE/140",
+      "npc": "NUI_WALLY_9TH_ARMOR",
+      "state": "WALLY_9TH_ARMOR_DAMAGE_DOWN",
+      "sourceCallback": "WALLY_9TH_ARMOR_DAMAGE_DOWN_FRAME_MOVE",
+      "sourceInstructionsSha256": "fc06ce2bf2ac188733272782317daf642d4eb2aadb59e2e9694973988837c575",
+      "sourceLiteralPC": 140,
+      "particleKey": "Major/Wally_9th_Spark01",
+      "phase": "LUA_FRAME_MOVE_FUNC",
+      "sourceVectorArguments": [
+        [
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1
+        ]
+      ],
+      "observedHostRequestRequired": true,
+      "nativeCallbackExecutionClaimed": false,
+      "timerCandidates": [
+        {
+          "pc": 1,
+          "method": "AnimEventTimer_LUA",
+          "argument": 0.3
+        },
+        {
+          "pc": 50,
+          "method": "AnimEventTimer_LUA",
+          "argument": 0.5
+        },
+        {
+          "pc": 94,
+          "method": "AnimEventTimer_LUA",
+          "argument": 0.65
+        }
+      ]
+    },
+    {
+      "id": "NUI_WALLY_9TH_ARMOR/WALLY_9TH_ARMOR_DYING_LAND_FRONT/WALLY_9TH_ARMOR_DYING_LAND_FRONT_FRAME_MOVE/65",
+      "npc": "NUI_WALLY_9TH_ARMOR",
+      "state": "WALLY_9TH_ARMOR_DYING_LAND_FRONT",
+      "sourceCallback": "WALLY_9TH_ARMOR_DYING_LAND_FRONT_FRAME_MOVE",
+      "sourceInstructionsSha256": "76ed57e1be18faaba165ad369217ec567a3f4e06b7fc863b3e825165d520d764",
+      "sourceLiteralPC": 65,
+      "particleKey": "Major/Wally_9th_Death_FadeOut",
+      "phase": "LUA_FRAME_MOVE_FUNC",
+      "sourceVectorArguments": [
+        [
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1
+        ]
+      ],
+      "observedHostRequestRequired": true,
+      "nativeCallbackExecutionClaimed": false,
+      "timerCandidates": [
+        {
+          "pc": 1,
+          "method": "AnimEventTimer_LUA",
+          "argument": 0.6
+        },
+        {
+          "pc": 18,
+          "method": "AnimEventTimer_LUA",
+          "argument": 2.2
+        },
+        {
+          "pc": 35,
+          "method": "AnimEventTimer_LUA",
+          "argument": 4
+        },
+        {
+          "pc": 52,
+          "method": "AnimEventTimer_LUA",
+          "argument": 2.6
+        }
+      ]
+    },
+    {
+      "id": "NUI_WALLY_9TH_ARMOR/WALLY_9TH_ARMOR_DYING_LAND_BACK/WALLY_9TH_ARMOR_DYING_LAND_FRONT_FRAME_MOVE/65",
+      "npc": "NUI_WALLY_9TH_ARMOR",
+      "state": "WALLY_9TH_ARMOR_DYING_LAND_BACK",
+      "sourceCallback": "WALLY_9TH_ARMOR_DYING_LAND_FRONT_FRAME_MOVE",
+      "sourceInstructionsSha256": "76ed57e1be18faaba165ad369217ec567a3f4e06b7fc863b3e825165d520d764",
+      "sourceLiteralPC": 65,
+      "particleKey": "Major/Wally_9th_Death_FadeOut",
+      "phase": "LUA_FRAME_MOVE_FUNC",
+      "sourceVectorArguments": [
+        [
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1
+        ]
+      ],
+      "observedHostRequestRequired": true,
+      "nativeCallbackExecutionClaimed": false,
+      "timerCandidates": [
+        {
+          "pc": 1,
+          "method": "AnimEventTimer_LUA",
+          "argument": 0.6
+        },
+        {
+          "pc": 18,
+          "method": "AnimEventTimer_LUA",
+          "argument": 2.2
+        },
+        {
+          "pc": 35,
+          "method": "AnimEventTimer_LUA",
+          "argument": 4
+        },
+        {
+          "pc": 52,
+          "method": "AnimEventTimer_LUA",
+          "argument": 2.6
+        }
+      ]
+    },
+    {
+      "id": "NUI_WALLY_9TH_ARMOR/WALLY_9TH_ARMOR_DYING_SKY/WALLY_9TH_ARMOR_DYING_LAND_FRONT_FRAME_MOVE/65",
+      "npc": "NUI_WALLY_9TH_ARMOR",
+      "state": "WALLY_9TH_ARMOR_DYING_SKY",
+      "sourceCallback": "WALLY_9TH_ARMOR_DYING_LAND_FRONT_FRAME_MOVE",
+      "sourceInstructionsSha256": "76ed57e1be18faaba165ad369217ec567a3f4e06b7fc863b3e825165d520d764",
+      "sourceLiteralPC": 65,
+      "particleKey": "Major/Wally_9th_Death_FadeOut",
+      "phase": "LUA_FRAME_MOVE_FUNC",
+      "sourceVectorArguments": [
+        [
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1
+        ]
+      ],
+      "observedHostRequestRequired": true,
+      "nativeCallbackExecutionClaimed": false,
+      "timerCandidates": [
+        {
+          "pc": 1,
+          "method": "AnimEventTimer_LUA",
+          "argument": 0.6
+        },
+        {
+          "pc": 18,
+          "method": "AnimEventTimer_LUA",
+          "argument": 2.2
+        },
+        {
+          "pc": 35,
+          "method": "AnimEventTimer_LUA",
+          "argument": 4
+        },
+        {
+          "pc": 52,
+          "method": "AnimEventTimer_LUA",
+          "argument": 2.6
+        }
+      ]
+    },
+    {
+      "id": "NUI_WALLY_9TH_ARMOR/WALLY_9TH_ARMOR_ATTACK_C/CreateMissileAttackEffect/prototype8/36",
+      "npc": "NUI_WALLY_9TH_ARMOR",
+      "state": "WALLY_9TH_ARMOR_ATTACK_C",
+      "sourceCallback": "CreateMissileAttackEffect/prototype8",
+      "sourceInstructionsSha256": "e74c424f013a1ee5561b53a4d88cc383e64f49e09c5c197a6043e820342af414",
+      "sourceLiteralPC": 36,
+      "particleKey": "Minor/Wally9th_MissileAttack02",
+      "phase": "LUA_FRAME_MOVE_FUNC",
+      "sourceVectorArguments": [
+        [
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1
+        ]
+      ],
+      "observedHostRequestRequired": true,
+      "nativeCallbackExecutionClaimed": false,
+      "timerCandidates": []
+    }
+  ],
+  "criticalCallbackBindings": [
+    {
+      "particleKey": "Minor/Wally9th_MissileAttack02",
+      "npc": "NUI_WALLY_9TH_ARMOR",
+      "state": "WALLY_9TH_ARMOR_ATTACK_C",
+      "at": 2.1,
+      "instances": 6,
+      "origin": "same actual spawned missile source skirt point +facing10nativeX, -50nativeZ",
+      "owner": "new source effect each lane",
+      "sourceClosurePrototype": 8
+    },
+    {
+      "particleKey": "Minor/LED_Wally9th_Armor_MissileAttack_EyeLed01",
+      "npc": "NUI_WALLY_9TH_ARMOR",
+      "state": "WALLY_9TH_ARMOR_ATTACK_C",
+      "at": 2.1,
+      "instances": 1,
+      "origin": "actual owner Dummy1_Eye plus -10nativeZ",
+      "owner": "Wally actor"
+    },
+    {
+      "particleKey": "Major/Wally9th_Armor_ChargeBall02",
+      "npc": "NUI_WALLY_9TH_ARMOR",
+      "state": "WALLY_9TH_ARMOR_SPECIAL_ATTACK_A",
+      "at": 0.01,
+      "instances": 2,
+      "origin": "actual source land+50nativeY, x±700native",
+      "owner": "two stationary source SpecialAttackA effects",
+      "sourceTrace": true,
+      "authoredTraceAdapter": "sample committed stationary source owner origin at births; no child TraceParticleList, native Trace ABI not claimed"
+    }
+  ],
+  "sourceDefinitionIdentities": [
+    {
+      "effect": "DamageEffect_BEE_NASOD_ATTACK_A",
+      "sourceDefinitionSha256": "c256d91100cb08a224fe935608f88d66fb5c113c819b99ce4bef4726f1efb987",
+      "sourceTemplateSha256": "5f78fbc040145fad28d182636da6a3dc78f604abdae40aaf58bb5e8e41b52dd7"
+    },
+    {
+      "effect": "DamageEffect_NASOD_MINER_FAT_B_ATTACK_A",
+      "sourceDefinitionSha256": "3fef87c01e8976fad20167ee92d451c07b72591aaf451ba5f6c5b2acec58b5c2",
+      "sourceTemplateSha256": "8e45bf56acb81a2c387a52840276487983b933859ad92ccc724ac79694954bc2"
+    },
+    {
+      "effect": "DamageEffect_NASOD_MINER_FAT_C_ATTACK_A",
+      "sourceDefinitionSha256": "2d0357f7d7924e35849b0e3f44de769f3cabef2c2051347b143a0b69bae38d69",
+      "sourceTemplateSha256": "d011d73fa892d2e0598c0a4944beeb40a4c9945c87ddb03c00ddeba933a26e76"
+    },
+    {
+      "effect": "DamageEffect_NASOD_MINER_FAT_C_ATTACK_A2",
+      "sourceDefinitionSha256": "fac0abe21363df2d85ddf23b721facf3aa9c374cf0494dd848e5a73019509558",
+      "sourceTemplateSha256": "5face251e91ffad142f2de8f0b7e63921fec5c211104cd64730f65ae9de5e501"
+    },
+    {
+      "effect": "DamageEffect_NASOD_MINER_FAT_C_ATTACK_B",
+      "sourceDefinitionSha256": "79daa864482f761ec048e80aafff94532e71df1c599bbbdee147b211c1beb2f1",
+      "sourceTemplateSha256": "43863edd01b820f8daacd65f83d8ce4d77c02b5ae5a7ecd1e49238b5566ad62a"
+    },
+    {
+      "effect": "DamageEffect_WALLY_9TH_ARMOR_ATTACK_A",
+      "sourceDefinitionSha256": "f45408c9691ce3991ed11ab92abc8c8d10bd8cfc08df816013693a6517c78ba1",
+      "sourceTemplateSha256": "a0b4b81a2640775cec190cd619d449e3e22c4a3949ca463bcf661ccd24111e24"
+    },
+    {
+      "effect": "DamageEffect_WALLY_9TH_ARMOR_ATTACK_B",
+      "sourceDefinitionSha256": "011c4a7ae349e9d970ec939a8618a1bbe500e4689737a4558cdeeb4967091a18",
+      "sourceTemplateSha256": "312c1f01187bd5e7781d221af4581c22b7f459e5854b2c7e37962c3d72beed44"
+    },
+    {
+      "effect": "DamageEffect_WALLY_9TH_ARMOR_ATTACK_C",
+      "sourceDefinitionSha256": "72dacea582f8c820de1ab3a31dc47dfe081df34850795a481962abdb77c46051",
+      "sourceTemplateSha256": "c289a632a78a0005d953bc19a13ca73a83c17f18babdd2b17c98af5663b6b850"
+    },
+    {
+      "effect": "DamageEffect_WALLY_9TH_ARMOR_ATTACK_C_EXPLOSION",
+      "sourceDefinitionSha256": "f577f041220039ac7dfff75658aa91af7e31eb7049c8aa723895469443ef3bbf",
+      "sourceTemplateSha256": "0bb4f121a0357329cbe347b08f516e8ef7967e1538053cf49fa6a9aff17368b9"
+    },
+    {
+      "effect": "DamageEffect_WALLY_9TH_ARMOR_SPECIAL_ATTACK_A",
+      "sourceDefinitionSha256": "653f92dcc192a92aa33a9b68ae2f6ac08a733de6a05fc2e510d4d3b471d222a5",
+      "sourceTemplateSha256": "8410ad58ac725eb660c6ab1e72a584d56f9637a3d95e4e94c297bd9bf5a874e5"
+    }
+  ]
+}

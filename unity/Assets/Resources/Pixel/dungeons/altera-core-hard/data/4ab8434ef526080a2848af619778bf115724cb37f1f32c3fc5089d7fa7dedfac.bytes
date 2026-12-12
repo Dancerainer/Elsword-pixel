@@ -1,0 +1,187 @@
+{
+  "schema": "core-Alarm-four-ID-standard-whole-library-index-v21-r1",
+  "producer": "/root/core_alarm_paint",
+  "sourceNPCs": [
+    "NUI_ALARM_SYSTEM_A",
+    "NUI_ALARM_SYSTEM_B",
+    "NUI_ALARM_SYSTEM_C",
+    "NUI_ALARM_SYSTEM_C_MOVE"
+  ],
+  "sourceStates": 31,
+  "displayClips": 11,
+  "storedFrameRecords": 11,
+  "uniqueWholePNGAssets": 1,
+  "newWholeDrawings": 1,
+  "staticArtApproval": {
+    "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-core-alarm-independent-root-v21\\review-r2.json",
+    "sha256": "98f9f8ace0ec9afcb5e5e3c109374a3fa7a6fff3d05163e007d51b23c61d710d"
+  },
+  "sourceRules": {
+    "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-core-hard-mechanisms-v21\\rules.json",
+    "sha256": "863c195c11bd11aef5c7a57bddbf0e05a27590369b7fbcf5e7b9d72675f5ae72"
+  },
+  "sourceReuseProposal": {
+    "path": "D:\\elsword_pixel\\tools\\runtime-drafts\\core-entry-v21\\alarm-reuse-proposal-r3\\proposal.json",
+    "sha256": "bbdc6a160eb7fafbe573825d2b989a6b778a09635e4212818bbf180310e941f9"
+  },
+  "stateClips": {
+    "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-core-alarm-art-v21\\library-r1\\state-clips.json",
+    "sha256": "88ae3ab3efff6a7b28022956ac6c1b1de7b9a2a11c25e128d9946ffd8dd3d6f5"
+  },
+  "mechanismBoundary": {
+    "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-core-alarm-art-v21\\library-r1\\mechanism-boundary.json",
+    "sha256": "aa664901f7756e4068f7ea4e2a1b828c84d61cb56e206b36e8feebea7287b2f0"
+  },
+  "sharedAtlas": {
+    "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-core-alarm-art-v21\\library-r1\\shared\\atlas.png",
+    "sha256": "f68d04acc95e170a01307194a5240dd1b1943a1715522e64648577ff8d37c7a6"
+  },
+  "wholeRGBAsha256": "84a28021884128128946b3f5602c0300b956201d65177f92590afef736e242f1",
+  "sprites": [
+    {
+      "id": "alarm-system-a",
+      "sourceNPC": "NUI_ALARM_SYSTEM_A",
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-core-alarm-art-v21\\library-r1\\actors\\alarm-system-a\\animations.json",
+        "sha256": "c1cb75f4f7e28445e426030c9e8cae95026bc16c3529b2c9d58f74595f7e2d4f"
+      },
+      "atlas": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-core-alarm-art-v21\\library-r1\\shared\\atlas.png",
+        "sha256": "f68d04acc95e170a01307194a5240dd1b1943a1715522e64648577ff8d37c7a6"
+      },
+      "relativeAnimations": "actors/alarm-system-a/animations.json",
+      "sharedPaintedPoseAssetId": "alarm-neutral-whole-v21-r2",
+      "newDrawingContribution": 1,
+      "sourceStates": 4,
+      "displayClips": 2,
+      "sourceOriginEvidence": {
+        "npc": "NUI_ALARM_SYSTEM_A",
+        "sourceIdentity": {
+          "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\remaining-art-v21\\geometry\\NUI_ALARM_SYSTEM_A\\identity.json",
+          "sha256": "473624df08952ccfd0ccbd89806a2300f5d7e5c62c7ca5f0a068050b0756ef5b"
+        },
+        "sourceReferenceManifest": {
+          "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\remaining-art-v21\\reference-boards\\NUI_ALARM_SYSTEM_A\\reference-manifest.json",
+          "sha256": "1d636f8a8975e3efb63939b5ed2853ae8071c594fc78c2798fa9ba18445f06de"
+        },
+        "sourceNativeUnitScale": 1,
+        "sourceRootOnCanvas": [
+          256.0,
+          448
+        ],
+        "sourceWaitFloorLogical": 16.149402465820312
+      }
+    },
+    {
+      "id": "alarm-system-b",
+      "sourceNPC": "NUI_ALARM_SYSTEM_B",
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-core-alarm-art-v21\\library-r1\\actors\\alarm-system-b\\animations.json",
+        "sha256": "17d3fdb7474a005029e86380d98b15c8957d0790dd6249cf4ed1dd6984e837f7"
+      },
+      "atlas": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-core-alarm-art-v21\\library-r1\\shared\\atlas.png",
+        "sha256": "f68d04acc95e170a01307194a5240dd1b1943a1715522e64648577ff8d37c7a6"
+      },
+      "relativeAnimations": "actors/alarm-system-b/animations.json",
+      "sharedPaintedPoseAssetId": "alarm-neutral-whole-v21-r2",
+      "newDrawingContribution": 0,
+      "sourceStates": 9,
+      "displayClips": 3,
+      "sourceOriginEvidence": {
+        "npc": "NUI_ALARM_SYSTEM_B",
+        "sourceIdentity": {
+          "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\remaining-art-v21\\geometry\\NUI_ALARM_SYSTEM_B\\identity.json",
+          "sha256": "6267f8e4199a8932b82b7f6d000a737fe43e881ac023afc584d1b6b1366c4dcc"
+        },
+        "sourceReferenceManifest": {
+          "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\remaining-art-v21\\reference-boards\\NUI_ALARM_SYSTEM_B\\reference-manifest.json",
+          "sha256": "62a2b32ae692d4d9a32facebc3ae2afe8a3e427737b5350466babbcfe2ee3c4d"
+        },
+        "sourceNativeUnitScale": 1,
+        "sourceRootOnCanvas": [
+          256.0,
+          448
+        ],
+        "sourceWaitFloorLogical": 71.90535307221116
+      }
+    },
+    {
+      "id": "alarm-system-c",
+      "sourceNPC": "NUI_ALARM_SYSTEM_C",
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-core-alarm-art-v21\\library-r1\\actors\\alarm-system-c\\animations.json",
+        "sha256": "6a6315db452b8defb39c0ebab3356f97e60c3aac19bf7868f05e27b10df60f64"
+      },
+      "atlas": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-core-alarm-art-v21\\library-r1\\shared\\atlas.png",
+        "sha256": "f68d04acc95e170a01307194a5240dd1b1943a1715522e64648577ff8d37c7a6"
+      },
+      "relativeAnimations": "actors/alarm-system-c/animations.json",
+      "sharedPaintedPoseAssetId": "alarm-neutral-whole-v21-r2",
+      "newDrawingContribution": 0,
+      "sourceStates": 9,
+      "displayClips": 3,
+      "sourceOriginEvidence": {
+        "npc": "NUI_ALARM_SYSTEM_C",
+        "sourceIdentity": {
+          "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\remaining-art-v21\\geometry\\NUI_ALARM_SYSTEM_C\\identity.json",
+          "sha256": "ec4e0380c625b2975f304a833ce1bda9fc6378e4d5f4308a38efcf4d7f719b2d"
+        },
+        "sourceReferenceManifest": {
+          "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\remaining-art-v21\\reference-boards\\NUI_ALARM_SYSTEM_C\\reference-manifest.json",
+          "sha256": "e61cf4faa77f75f4b3e9b0c78f39e68cbb6f0c49d4d61b4b4ec78434a3f5368e"
+        },
+        "sourceNativeUnitScale": 1,
+        "sourceRootOnCanvas": [
+          256.0,
+          448
+        ],
+        "sourceWaitFloorLogical": 29.946018355414274
+      }
+    },
+    {
+      "id": "alarm-system-c-move",
+      "sourceNPC": "NUI_ALARM_SYSTEM_C_MOVE",
+      "animations": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-core-alarm-art-v21\\library-r1\\actors\\alarm-system-c-move\\animations.json",
+        "sha256": "edb884e24a6c0c38df2c89ba8e61e0976b4584819c985272f47201caa003c9b2"
+      },
+      "atlas": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-core-alarm-art-v21\\library-r1\\shared\\atlas.png",
+        "sha256": "f68d04acc95e170a01307194a5240dd1b1943a1715522e64648577ff8d37c7a6"
+      },
+      "relativeAnimations": "actors/alarm-system-c-move/animations.json",
+      "sharedPaintedPoseAssetId": "alarm-neutral-whole-v21-r2",
+      "newDrawingContribution": 0,
+      "sourceStates": 9,
+      "displayClips": 3,
+      "sourceOriginEvidence": {
+        "npc": "NUI_ALARM_SYSTEM_C_MOVE",
+        "sourceIdentity": {
+          "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\remaining-art-v21\\geometry\\NUI_ALARM_SYSTEM_C_MOVE\\identity.json",
+          "sha256": "366687ffdc6948ac6ee45a1209abc6716542b80feba97c539c5ed6d5a399febc"
+        },
+        "sourceReferenceManifest": {
+          "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\remaining-art-v21\\reference-boards\\NUI_ALARM_SYSTEM_C_MOVE\\reference-manifest.json",
+          "sha256": "3a309b533bc8a592eb699d8660bd7f6385576196d5e3132b47baf873a3128095"
+        },
+        "sourceNativeUnitScale": 1,
+        "sourceRootOnCanvas": [
+          256.0,
+          448
+        ],
+        "sourceWaitFloorLogical": 29.946018355414274
+      }
+    }
+  ],
+  "requiresStateMapConsumer": true,
+  "requiresFixedSourceFacing": true,
+  "requiresOriginalVisibilityColorAndFxOwners": true,
+  "hostMustNotDoubleApplyBOffset": true,
+  "consumerIntegrationImplementedHere": false,
+  "animationLibraryComplete": true,
+  "animationLibraryApproved": false,
+  "actualUnityExecuted": false,
+  "runtimeAdmitted": false
+}

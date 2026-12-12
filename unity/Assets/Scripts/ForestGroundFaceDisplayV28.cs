@@ -43,9 +43,6 @@ namespace ElswordPixel {
    material.shader=shader;material.mainTexture=texture;material.mainTextureScale=scale;material.mainTextureOffset=offset;material.SetColor("_Color",color);material.SetColor("_FogColor",fog);material.SetColor("_FlatFarColor",flat);for(int i=0;i<values.Length;i++)material.SetFloat(floats[i],values[i]);
    material.SetVectorArray("_ForestSourceLines",sourceLines);material.SetFloat("_ForestGroundLowUpper",754);material.SetFloat("_ForestGroundLowLower",478);material.SetFloat("_ForestGroundContactInner",24);material.SetFloat("_ForestGroundContactOuter",48);material.SetFloat("_ForestGroundNearestEndpoint",index==306?0:1);material.SetColor("_ForestGroundColor",new Color32(9,24,49,255));
   }
-#if UNITY_EDITOR
-  [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
-#endif
-  static void ResetReview(){Shader.SetGlobalFloat("_ForestGroundReviewOriginal",0);}
+  [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]static void ResetReview(){Shader.SetGlobalFloat("_ForestGroundReviewOriginal",0);}
  }
 }

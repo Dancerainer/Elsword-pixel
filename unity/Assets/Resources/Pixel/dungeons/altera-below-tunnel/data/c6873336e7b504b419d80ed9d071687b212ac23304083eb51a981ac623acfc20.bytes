@@ -1,0 +1,4093 @@
+{
+  "id": "WI_ALTERA_BELOW_TUNNEL_STAGE4",
+  "referenceOnly": true,
+  "pixelSceneryApproved": false,
+  "sourceWorldSha256": "e223a0f700228e1f2e62ed6c54a89f07d669d43b84b91a7f6db08fa0ec211d8f",
+  "sourceScene": "Altera_Below_Tunnel_Stage4.lua",
+  "sourceLineMap": "Altera_Below_Tunnel_Stage4_LineMap.lua",
+  "binary": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Below-original-ground-material-recovery-data-r1479-r1\\WI_ALTERA_BELOW_TUNNEL_STAGE4\\geometry.bin",
+  "binarySha256": "49a666ae153407298858ca03e4bcc15ee4c40002781a8039cd78fdcabf3aaab6",
+  "parts": [
+    {
+      "name": "Altera_Below_Tunnel_bs_AP_Spider.Y",
+      "sourceObject": "object-9",
+      "sourceMeshSha256": "77db4e43a823c1c0d9759e5b006e894d7cef3b4cb1890be55bb7b26fddbf91c0",
+      "offset": 0,
+      "count": 129,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\field_Peita_stage0_spiderline.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {
+        "bAlphaBlend": true,
+        "srcBlend": {
+          "symbol": "D3DBLEND.D3DBLEND_SRCALPHA",
+          "resolved": false
+        },
+        "destBlend": {
+          "symbol": "D3DBLEND.D3DBLEND_DESTALPHA",
+          "resolved": false
+        }
+      },
+      "fogNear": 3400,
+      "fogFar": 15400,
+      "fogHeightStart": -10000,
+      "fogHeightEnd": 10000,
+      "fogColor": [
+        0.109804,
+        0.27451,
+        0.556863,
+        1
+      ],
+      "fogBias": 0.27
+    },
+    {
+      "name": "Altera_Below_Tunnel_bs_background.Y",
+      "sourceObject": "object-25",
+      "sourceMeshSha256": "8b729596c653f2f8191c905d41cc7ab77439c95186ae1d6a043bcdd80e51a213",
+      "offset": 2580,
+      "count": 57,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\besma_besma_mine_top2.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 3400,
+      "fogFar": 15400,
+      "fogHeightStart": -10000,
+      "fogHeightEnd": 10000,
+      "fogColor": [
+        0.109804,
+        0.27451,
+        0.556863,
+        1
+      ],
+      "fogBias": 0.27
+    },
+    {
+      "name": "Altera_Below_Tunnel_bs_Column.Y",
+      "sourceObject": "object-40",
+      "sourceMeshSha256": "0d29c5dda446c07fde46b3993f981ae8024ab71e5e5f81fc6251e47f47d37477",
+      "offset": 3720,
+      "count": 189,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Base_Pillar04_ABT.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 3400,
+      "fogFar": 15400,
+      "fogHeightStart": -10000,
+      "fogHeightEnd": 10000,
+      "fogColor": [
+        0.109804,
+        0.27451,
+        0.556863,
+        1
+      ],
+      "fogBias": 0.27
+    },
+    {
+      "name": "Altera_Below_Tunnel_bs_Column.Y",
+      "sourceObject": "object-40",
+      "sourceMeshSha256": "0d29c5dda446c07fde46b3993f981ae8024ab71e5e5f81fc6251e47f47d37477",
+      "offset": 7500,
+      "count": 12,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Besma_besma_mine_columnlight1.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 3400,
+      "fogFar": 15400,
+      "fogHeightStart": -10000,
+      "fogHeightEnd": 10000,
+      "fogColor": [
+        0.109804,
+        0.27451,
+        0.556863,
+        1
+      ],
+      "fogBias": 0.27
+    },
+    {
+      "name": "Altera_Below_Tunnel_bs_Column.Y",
+      "sourceObject": "object-40",
+      "sourceMeshSha256": "0d29c5dda446c07fde46b3993f981ae8024ab71e5e5f81fc6251e47f47d37477",
+      "offset": 7740,
+      "count": 513,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Field_Altera_mine_bottom1_ABT.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 3400,
+      "fogFar": 15400,
+      "fogHeightStart": -10000,
+      "fogHeightEnd": 10000,
+      "fogColor": [
+        0.109804,
+        0.27451,
+        0.556863,
+        1
+      ],
+      "fogBias": 0.27
+    },
+    {
+      "name": "Altera_Below_Tunnel_bs_Column.Y",
+      "sourceObject": "object-40",
+      "sourceMeshSha256": "0d29c5dda446c07fde46b3993f981ae8024ab71e5e5f81fc6251e47f47d37477",
+      "offset": 18000,
+      "count": 141,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Base_Pillar02_ABT.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 3400,
+      "fogFar": 15400,
+      "fogHeightStart": -10000,
+      "fogHeightEnd": 10000,
+      "fogColor": [
+        0.109804,
+        0.27451,
+        0.556863,
+        1
+      ],
+      "fogBias": 0.27
+    },
+    {
+      "name": "Altera_Below_Tunnel_bs_Column.Y",
+      "sourceObject": "object-40",
+      "sourceMeshSha256": "0d29c5dda446c07fde46b3993f981ae8024ab71e5e5f81fc6251e47f47d37477",
+      "offset": 20820,
+      "count": 171,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Base_Pillar03_ABT.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 3400,
+      "fogFar": 15400,
+      "fogHeightStart": -10000,
+      "fogHeightEnd": 10000,
+      "fogColor": [
+        0.109804,
+        0.27451,
+        0.556863,
+        1
+      ],
+      "fogBias": 0.27
+    },
+    {
+      "name": "Altera_Below_Tunnel_bs_Column.Y",
+      "sourceObject": "object-40",
+      "sourceMeshSha256": "0d29c5dda446c07fde46b3993f981ae8024ab71e5e5f81fc6251e47f47d37477",
+      "offset": 24240,
+      "count": 165,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Base_Pillar02_ABT.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 3400,
+      "fogFar": 15400,
+      "fogHeightStart": -10000,
+      "fogHeightEnd": 10000,
+      "fogColor": [
+        0.109804,
+        0.27451,
+        0.556863,
+        1
+      ],
+      "fogBias": 0.27
+    },
+    {
+      "name": "Altera_Below_Tunnel_bs_Column.Y",
+      "sourceObject": "object-40",
+      "sourceMeshSha256": "0d29c5dda446c07fde46b3993f981ae8024ab71e5e5f81fc6251e47f47d37477",
+      "offset": 27540,
+      "count": 180,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Base_Pillar03_ABT.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 3400,
+      "fogFar": 15400,
+      "fogHeightStart": -10000,
+      "fogHeightEnd": 10000,
+      "fogColor": [
+        0.109804,
+        0.27451,
+        0.556863,
+        1
+      ],
+      "fogBias": 0.27
+    },
+    {
+      "name": "Altera_Below_Tunnel_bs_Column2.Y",
+      "sourceObject": "object-55",
+      "sourceMeshSha256": "8886fe96af85fa2a140973976e62c785e13b332cac35f558741d1e8a731316d3",
+      "offset": 31140,
+      "count": 255,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Base_Pillar01_ABT.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 3400,
+      "fogFar": 15400,
+      "fogHeightStart": -10000,
+      "fogHeightEnd": 10000,
+      "fogColor": [
+        0.109804,
+        0.27451,
+        0.556863,
+        1
+      ],
+      "fogBias": 0.27
+    },
+    {
+      "name": "Altera_Below_Tunnel_bs_Column2.Y",
+      "sourceObject": "object-55",
+      "sourceMeshSha256": "8886fe96af85fa2a140973976e62c785e13b332cac35f558741d1e8a731316d3",
+      "offset": 36240,
+      "count": 108,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Bottom_Cylinder01_ABT.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 3400,
+      "fogFar": 15400,
+      "fogHeightStart": -10000,
+      "fogHeightEnd": 10000,
+      "fogColor": [
+        0.109804,
+        0.27451,
+        0.556863,
+        1
+      ],
+      "fogBias": 0.27
+    },
+    {
+      "name": "Altera_Below_Tunnel_bs_Column2.Y",
+      "sourceObject": "object-55",
+      "sourceMeshSha256": "8886fe96af85fa2a140973976e62c785e13b332cac35f558741d1e8a731316d3",
+      "offset": 38400,
+      "count": 186,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Long_Pipe01_ABT.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 3400,
+      "fogFar": 15400,
+      "fogHeightStart": -10000,
+      "fogHeightEnd": 10000,
+      "fogColor": [
+        0.109804,
+        0.27451,
+        0.556863,
+        1
+      ],
+      "fogBias": 0.27
+    },
+    {
+      "name": "Altera_Below_Tunnel_bs_Column2.Y",
+      "sourceObject": "object-55",
+      "sourceMeshSha256": "8886fe96af85fa2a140973976e62c785e13b332cac35f558741d1e8a731316d3",
+      "offset": 42120,
+      "count": 186,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Long_Pipe01_ABT.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 3400,
+      "fogFar": 15400,
+      "fogHeightStart": -10000,
+      "fogHeightEnd": 10000,
+      "fogColor": [
+        0.109804,
+        0.27451,
+        0.556863,
+        1
+      ],
+      "fogBias": 0.27
+    },
+    {
+      "name": "Altera_Below_Tunnel_bs_Column2.Y",
+      "sourceObject": "object-55",
+      "sourceMeshSha256": "8886fe96af85fa2a140973976e62c785e13b332cac35f558741d1e8a731316d3",
+      "offset": 45840,
+      "count": 378,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Light_Pipe01_ABT.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 3400,
+      "fogFar": 15400,
+      "fogHeightStart": -10000,
+      "fogHeightEnd": 10000,
+      "fogColor": [
+        0.109804,
+        0.27451,
+        0.556863,
+        1
+      ],
+      "fogBias": 0.27
+    },
+    {
+      "name": "Altera_Below_Tunnel_bs_Column2.Y",
+      "sourceObject": "object-55",
+      "sourceMeshSha256": "8886fe96af85fa2a140973976e62c785e13b332cac35f558741d1e8a731316d3",
+      "offset": 53400,
+      "count": 366,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Field_Altera_mine_bottom1A_ABT.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 3400,
+      "fogFar": 15400,
+      "fogHeightStart": -10000,
+      "fogHeightEnd": 10000,
+      "fogColor": [
+        0.109804,
+        0.27451,
+        0.556863,
+        1
+      ],
+      "fogBias": 0.27
+    },
+    {
+      "name": "Altera_Below_Tunnel_bs_Column2.Y",
+      "sourceObject": "object-55",
+      "sourceMeshSha256": "8886fe96af85fa2a140973976e62c785e13b332cac35f558741d1e8a731316d3",
+      "offset": 60720,
+      "count": 498,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Field_Altera_mine_bottom1A_ABT.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 3400,
+      "fogFar": 15400,
+      "fogHeightStart": -10000,
+      "fogHeightEnd": 10000,
+      "fogColor": [
+        0.109804,
+        0.27451,
+        0.556863,
+        1
+      ],
+      "fogBias": 0.27
+    },
+    {
+      "name": "Altera_Below_Tunnel_bs_Ground2.Y",
+      "sourceObject": "object-85",
+      "sourceMeshSha256": "4edea88e77cddbd01d5f5d4cb9839913e5683c04653bf4e4aebc708fbf82fb9b",
+      "offset": 70680,
+      "count": 180,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Field_Altera_mine_bottom1A_ABT.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 3400,
+      "fogFar": 15400,
+      "fogHeightStart": -10000,
+      "fogHeightEnd": 10000,
+      "fogColor": [
+        0.109804,
+        0.27451,
+        0.556863,
+        1
+      ],
+      "fogBias": 0.27
+    },
+    {
+      "name": "Altera_Below_Tunnel_bs_Loft.Y",
+      "sourceObject": "object-100",
+      "sourceMeshSha256": "49e8faee7601939c74c9b964bfee5755c63bd17ca5611fb1bf9c4b3d67a2ef5e",
+      "offset": 74280,
+      "count": 84,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Small_Pipe01_ABT.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 3400,
+      "fogFar": 15400,
+      "fogHeightStart": -10000,
+      "fogHeightEnd": 10000,
+      "fogColor": [
+        0.109804,
+        0.27451,
+        0.556863,
+        1
+      ],
+      "fogBias": 0.27
+    },
+    {
+      "name": "Altera_Below_Tunnel_bs_Loft.Y",
+      "sourceObject": "object-100",
+      "sourceMeshSha256": "49e8faee7601939c74c9b964bfee5755c63bd17ca5611fb1bf9c4b3d67a2ef5e",
+      "offset": 75960,
+      "count": 84,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Small_Pipe01_ABT.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 3400,
+      "fogFar": 15400,
+      "fogHeightStart": -10000,
+      "fogHeightEnd": 10000,
+      "fogColor": [
+        0.109804,
+        0.27451,
+        0.556863,
+        1
+      ],
+      "fogBias": 0.27
+    },
+    {
+      "name": "Altera_Below_Tunnel_bs_Loft.Y",
+      "sourceObject": "object-100",
+      "sourceMeshSha256": "49e8faee7601939c74c9b964bfee5755c63bd17ca5611fb1bf9c4b3d67a2ef5e",
+      "offset": 77640,
+      "count": 84,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Small_Pipe01_ABT.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 3400,
+      "fogFar": 15400,
+      "fogHeightStart": -10000,
+      "fogHeightEnd": 10000,
+      "fogColor": [
+        0.109804,
+        0.27451,
+        0.556863,
+        1
+      ],
+      "fogBias": 0.27
+    },
+    {
+      "name": "Altera_Below_Tunnel_bs_Ground1.Y",
+      "sourceObject": "object-70",
+      "sourceMeshSha256": "f3c088f1fadef7282f4929d11165ed601d78bdc754147d73fdb3b95fb14d11e6",
+      "offset": 79320,
+      "count": 120,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Field_Altera_mine_bottom1_ABT.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 3400,
+      "fogFar": 15400,
+      "fogHeightStart": -10000,
+      "fogHeightEnd": 10000,
+      "fogColor": [
+        0.109804,
+        0.27451,
+        0.556863,
+        1
+      ],
+      "fogBias": 0.27,
+      "sourceMaterialR1479": {
+        "meshNumber": 0,
+        "materialIndex": 1,
+        "sourceTexture": "Field_Altera_mine_bottom1_ABT.dds",
+        "sourceFaceCount": 40
+      }
+    },
+    {
+      "name": "Altera_Below_Tunnel_bs_Ground1.Y",
+      "sourceObject": "object-70",
+      "sourceMeshSha256": "f3c088f1fadef7282f4929d11165ed601d78bdc754147d73fdb3b95fb14d11e6",
+      "offset": 81720,
+      "count": 120,
+      "texture": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Below-original-ground-material-recovery-data-r1479-r1\\textures\\Besma_besma_mine_gate.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 3400,
+      "fogFar": 15400,
+      "fogHeightStart": -10000,
+      "fogHeightEnd": 10000,
+      "fogColor": [
+        0.109804,
+        0.27451,
+        0.556863,
+        1
+      ],
+      "fogBias": 0.27,
+      "sourceMaterialR1479": {
+        "meshNumber": 1,
+        "materialIndex": 0,
+        "sourceTexture": "Besma_besma_mine_gate.dds",
+        "sourceFaceCount": 40
+      }
+    },
+    {
+      "name": "Altera_Below_Tunnel_bs_Ground1.Y",
+      "sourceObject": "object-70",
+      "sourceMeshSha256": "f3c088f1fadef7282f4929d11165ed601d78bdc754147d73fdb3b95fb14d11e6",
+      "offset": 84120,
+      "count": 12,
+      "texture": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Below-original-ground-material-recovery-data-r1479-r1\\textures\\Besma_besma_mine_bottom4.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 3400,
+      "fogFar": 15400,
+      "fogHeightStart": -10000,
+      "fogHeightEnd": 10000,
+      "fogColor": [
+        0.109804,
+        0.27451,
+        0.556863,
+        1
+      ],
+      "fogBias": 0.27,
+      "sourceMaterialR1479": {
+        "meshNumber": 2,
+        "materialIndex": 0,
+        "sourceTexture": "Besma_besma_mine_bottom4.dds",
+        "sourceFaceCount": 4
+      }
+    },
+    {
+      "name": "Altera_Below_Tunnel_bs_Ground1.Y",
+      "sourceObject": "object-70",
+      "sourceMeshSha256": "f3c088f1fadef7282f4929d11165ed601d78bdc754147d73fdb3b95fb14d11e6",
+      "offset": 84360,
+      "count": 234,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Field_Altera_mine_bottom1_ABT.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 3400,
+      "fogFar": 15400,
+      "fogHeightStart": -10000,
+      "fogHeightEnd": 10000,
+      "fogColor": [
+        0.109804,
+        0.27451,
+        0.556863,
+        1
+      ],
+      "fogBias": 0.27,
+      "sourceMaterialR1479": {
+        "meshNumber": 3,
+        "materialIndex": 1,
+        "sourceTexture": "Field_Altera_mine_bottom1_ABT.dds",
+        "sourceFaceCount": 78
+      }
+    },
+    {
+      "name": "Altera_Below_Tunnel_bs_Ground1.Y",
+      "sourceObject": "object-70",
+      "sourceMeshSha256": "f3c088f1fadef7282f4929d11165ed601d78bdc754147d73fdb3b95fb14d11e6",
+      "offset": 89040,
+      "count": 120,
+      "texture": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Below-original-ground-material-recovery-data-r1479-r1\\textures\\Besma_besma_mine_gate.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 3400,
+      "fogFar": 15400,
+      "fogHeightStart": -10000,
+      "fogHeightEnd": 10000,
+      "fogColor": [
+        0.109804,
+        0.27451,
+        0.556863,
+        1
+      ],
+      "fogBias": 0.27,
+      "sourceMaterialR1479": {
+        "meshNumber": 4,
+        "materialIndex": 0,
+        "sourceTexture": "Besma_besma_mine_gate.dds",
+        "sourceFaceCount": 40
+      }
+    },
+    {
+      "name": "Altera_Below_Tunnel_bs_Ground1.Y",
+      "sourceObject": "object-70",
+      "sourceMeshSha256": "f3c088f1fadef7282f4929d11165ed601d78bdc754147d73fdb3b95fb14d11e6",
+      "offset": 91440,
+      "count": 48,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Field_Altera_Ruin_Of_Elf_of_Road3.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 3400,
+      "fogFar": 15400,
+      "fogHeightStart": -10000,
+      "fogHeightEnd": 10000,
+      "fogColor": [
+        0.109804,
+        0.27451,
+        0.556863,
+        1
+      ],
+      "fogBias": 0.27,
+      "sourceMaterialR1479": {
+        "meshNumber": 5,
+        "materialIndex": 0,
+        "sourceTexture": "Field_Altera_Ruin_Of_Elf_of_Road3.dds",
+        "sourceFaceCount": 16
+      }
+    },
+    {
+      "name": "Altera_Below_Tunnel_bs_Ground1.Y",
+      "sourceObject": "object-70",
+      "sourceMeshSha256": "f3c088f1fadef7282f4929d11165ed601d78bdc754147d73fdb3b95fb14d11e6",
+      "offset": 92400,
+      "count": 51,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Field_Altera_mine_bottom1_ABT.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 3400,
+      "fogFar": 15400,
+      "fogHeightStart": -10000,
+      "fogHeightEnd": 10000,
+      "fogColor": [
+        0.109804,
+        0.27451,
+        0.556863,
+        1
+      ],
+      "fogBias": 0.27,
+      "sourceMaterialR1479": {
+        "meshNumber": 5,
+        "materialIndex": 1,
+        "sourceTexture": "Field_Altera_mine_bottom1_ABT.dds",
+        "sourceFaceCount": 17
+      }
+    },
+    {
+      "name": "Altera_Below_Tunnel_bs_Ground1.Y",
+      "sourceObject": "object-70",
+      "sourceMeshSha256": "f3c088f1fadef7282f4929d11165ed601d78bdc754147d73fdb3b95fb14d11e6",
+      "offset": 93420,
+      "count": 24,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Field_Altera_Ruin_Of_Elf_of_Road5.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 3400,
+      "fogFar": 15400,
+      "fogHeightStart": -10000,
+      "fogHeightEnd": 10000,
+      "fogColor": [
+        0.109804,
+        0.27451,
+        0.556863,
+        1
+      ],
+      "fogBias": 0.27,
+      "sourceMaterialR1479": {
+        "meshNumber": 5,
+        "materialIndex": 3,
+        "sourceTexture": "Field_Altera_Ruin_Of_Elf_of_Road5.dds",
+        "sourceFaceCount": 8
+      }
+    },
+    {
+      "name": "Altera_Below_Tunnel_bs_Ground1.Y",
+      "sourceObject": "object-70",
+      "sourceMeshSha256": "f3c088f1fadef7282f4929d11165ed601d78bdc754147d73fdb3b95fb14d11e6",
+      "offset": 93900,
+      "count": 12,
+      "texture": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Below-original-ground-material-recovery-data-r1479-r1\\textures\\Besma_besma_mine_bottom4.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 3400,
+      "fogFar": 15400,
+      "fogHeightStart": -10000,
+      "fogHeightEnd": 10000,
+      "fogColor": [
+        0.109804,
+        0.27451,
+        0.556863,
+        1
+      ],
+      "fogBias": 0.27,
+      "sourceMaterialR1479": {
+        "meshNumber": 6,
+        "materialIndex": 0,
+        "sourceTexture": "Besma_besma_mine_bottom4.dds",
+        "sourceFaceCount": 4
+      }
+    },
+    {
+      "name": "Altera_Below_Tunnel_bs_Ground1.Y",
+      "sourceObject": "object-70",
+      "sourceMeshSha256": "f3c088f1fadef7282f4929d11165ed601d78bdc754147d73fdb3b95fb14d11e6",
+      "offset": 94140,
+      "count": 312,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Field_Altera_mine_bottom3_ABT.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 3400,
+      "fogFar": 15400,
+      "fogHeightStart": -10000,
+      "fogHeightEnd": 10000,
+      "fogColor": [
+        0.109804,
+        0.27451,
+        0.556863,
+        1
+      ],
+      "fogBias": 0.27,
+      "sourceMaterialR1479": {
+        "meshNumber": 7,
+        "materialIndex": 0,
+        "sourceTexture": "Field_Altera_mine_bottom3_ABT.dds",
+        "sourceFaceCount": 104
+      }
+    },
+    {
+      "name": "Altera_Below_Tunnel_bs_Ground1.Y",
+      "sourceObject": "object-70",
+      "sourceMeshSha256": "f3c088f1fadef7282f4929d11165ed601d78bdc754147d73fdb3b95fb14d11e6",
+      "offset": 100380,
+      "count": 120,
+      "texture": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Below-original-ground-material-recovery-data-r1479-r1\\textures\\Field_Altera_mine_bottom2C_ABT_B.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 3400,
+      "fogFar": 15400,
+      "fogHeightStart": -10000,
+      "fogHeightEnd": 10000,
+      "fogColor": [
+        0.109804,
+        0.27451,
+        0.556863,
+        1
+      ],
+      "fogBias": 0.27,
+      "sourceMaterialR1479": {
+        "meshNumber": 7,
+        "materialIndex": 1,
+        "sourceTexture": "Field_Altera_mine_bottom2C_ABT_B.dds",
+        "sourceFaceCount": 40
+      }
+    },
+    {
+      "name": "Altera_Below_Tunnel_bs_Ground1.Y",
+      "sourceObject": "object-70",
+      "sourceMeshSha256": "f3c088f1fadef7282f4929d11165ed601d78bdc754147d73fdb3b95fb14d11e6",
+      "offset": 102780,
+      "count": 228,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Field_Altera_mine_bottom1_ABT.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 3400,
+      "fogFar": 15400,
+      "fogHeightStart": -10000,
+      "fogHeightEnd": 10000,
+      "fogColor": [
+        0.109804,
+        0.27451,
+        0.556863,
+        1
+      ],
+      "fogBias": 0.27,
+      "sourceMaterialR1479": {
+        "meshNumber": 8,
+        "materialIndex": 0,
+        "sourceTexture": "Field_Altera_mine_bottom1_ABT.dds",
+        "sourceFaceCount": 76
+      }
+    },
+    {
+      "name": "Altera_Below_Tunnel_bs_Ground1.Y",
+      "sourceObject": "object-70",
+      "sourceMeshSha256": "f3c088f1fadef7282f4929d11165ed601d78bdc754147d73fdb3b95fb14d11e6",
+      "offset": 107340,
+      "count": 66,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Field_Altera_mine_bottom1_ABT.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 3400,
+      "fogFar": 15400,
+      "fogHeightStart": -10000,
+      "fogHeightEnd": 10000,
+      "fogColor": [
+        0.109804,
+        0.27451,
+        0.556863,
+        1
+      ],
+      "fogBias": 0.27,
+      "sourceMaterialR1479": {
+        "meshNumber": 9,
+        "materialIndex": 1,
+        "sourceTexture": "Field_Altera_mine_bottom1_ABT.dds",
+        "sourceFaceCount": 22
+      }
+    },
+    {
+      "name": "Altera_Below_Tunnel_bs_Ground1.Y",
+      "sourceObject": "object-70",
+      "sourceMeshSha256": "f3c088f1fadef7282f4929d11165ed601d78bdc754147d73fdb3b95fb14d11e6",
+      "offset": 108660,
+      "count": 357,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Field_Altera_mine_footing.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 3400,
+      "fogFar": 15400,
+      "fogHeightStart": -10000,
+      "fogHeightEnd": 10000,
+      "fogColor": [
+        0.109804,
+        0.27451,
+        0.556863,
+        1
+      ],
+      "fogBias": 0.27,
+      "sourceMaterialR1479": {
+        "meshNumber": 10,
+        "materialIndex": 0,
+        "sourceTexture": "Field_Altera_mine_footing.dds",
+        "sourceFaceCount": 119
+      }
+    },
+    {
+      "name": "Altera_Below_Tunnel_bs_Ground1.Y",
+      "sourceObject": "object-70",
+      "sourceMeshSha256": "f3c088f1fadef7282f4929d11165ed601d78bdc754147d73fdb3b95fb14d11e6",
+      "offset": 115800,
+      "count": 66,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Field_Altera_mine_bottom1_ABT.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 3400,
+      "fogFar": 15400,
+      "fogHeightStart": -10000,
+      "fogHeightEnd": 10000,
+      "fogColor": [
+        0.109804,
+        0.27451,
+        0.556863,
+        1
+      ],
+      "fogBias": 0.27,
+      "sourceMaterialR1479": {
+        "meshNumber": 11,
+        "materialIndex": 1,
+        "sourceTexture": "Field_Altera_mine_bottom1_ABT.dds",
+        "sourceFaceCount": 22
+      }
+    },
+    {
+      "name": "Altera_Below_Tunnel_bs_Ground1.Y",
+      "sourceObject": "object-70",
+      "sourceMeshSha256": "f3c088f1fadef7282f4929d11165ed601d78bdc754147d73fdb3b95fb14d11e6",
+      "offset": 117120,
+      "count": 354,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Field_Altera_mine_footing.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 3400,
+      "fogFar": 15400,
+      "fogHeightStart": -10000,
+      "fogHeightEnd": 10000,
+      "fogColor": [
+        0.109804,
+        0.27451,
+        0.556863,
+        1
+      ],
+      "fogBias": 0.27,
+      "sourceMaterialR1479": {
+        "meshNumber": 12,
+        "materialIndex": 0,
+        "sourceTexture": "Field_Altera_mine_footing.dds",
+        "sourceFaceCount": 118
+      }
+    },
+    {
+      "name": "Altera_Below_Tunnel_bs_Ground1.Y",
+      "sourceObject": "object-70",
+      "sourceMeshSha256": "f3c088f1fadef7282f4929d11165ed601d78bdc754147d73fdb3b95fb14d11e6",
+      "offset": 124200,
+      "count": 273,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Field_Altera_mine_footing.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 3400,
+      "fogFar": 15400,
+      "fogHeightStart": -10000,
+      "fogHeightEnd": 10000,
+      "fogColor": [
+        0.109804,
+        0.27451,
+        0.556863,
+        1
+      ],
+      "fogBias": 0.27,
+      "sourceMaterialR1479": {
+        "meshNumber": 13,
+        "materialIndex": 0,
+        "sourceTexture": "Field_Altera_mine_footing.dds",
+        "sourceFaceCount": 91
+      }
+    },
+    {
+      "name": "Altera_Below_Tunnel_bs_Ground1.Y",
+      "sourceObject": "object-70",
+      "sourceMeshSha256": "f3c088f1fadef7282f4929d11165ed601d78bdc754147d73fdb3b95fb14d11e6",
+      "offset": 129660,
+      "count": 354,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Field_Altera_mine_footing.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 3400,
+      "fogFar": 15400,
+      "fogHeightStart": -10000,
+      "fogHeightEnd": 10000,
+      "fogColor": [
+        0.109804,
+        0.27451,
+        0.556863,
+        1
+      ],
+      "fogBias": 0.27,
+      "sourceMaterialR1479": {
+        "meshNumber": 14,
+        "materialIndex": 0,
+        "sourceTexture": "Field_Altera_mine_footing.dds",
+        "sourceFaceCount": 118
+      }
+    },
+    {
+      "name": "Altera_Below_Tunnel_bs_Ground1.Y",
+      "sourceObject": "object-70",
+      "sourceMeshSha256": "f3c088f1fadef7282f4929d11165ed601d78bdc754147d73fdb3b95fb14d11e6",
+      "offset": 136740,
+      "count": 261,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Field_Altera_mine_footing.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 3400,
+      "fogFar": 15400,
+      "fogHeightStart": -10000,
+      "fogHeightEnd": 10000,
+      "fogColor": [
+        0.109804,
+        0.27451,
+        0.556863,
+        1
+      ],
+      "fogBias": 0.27,
+      "sourceMaterialR1479": {
+        "meshNumber": 15,
+        "materialIndex": 0,
+        "sourceTexture": "Field_Altera_mine_footing.dds",
+        "sourceFaceCount": 87
+      }
+    },
+    {
+      "name": "Altera_Below_Tunnel_bs_Ground1.Y",
+      "sourceObject": "object-70",
+      "sourceMeshSha256": "f3c088f1fadef7282f4929d11165ed601d78bdc754147d73fdb3b95fb14d11e6",
+      "offset": 141960,
+      "count": 924,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Front_Pipe01_ABT.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 3400,
+      "fogFar": 15400,
+      "fogHeightStart": -10000,
+      "fogHeightEnd": 10000,
+      "fogColor": [
+        0.109804,
+        0.27451,
+        0.556863,
+        1
+      ],
+      "fogBias": 0.27,
+      "sourceMaterialR1479": {
+        "meshNumber": 16,
+        "materialIndex": 0,
+        "sourceTexture": "Front_Pipe01_ABT.dds",
+        "sourceFaceCount": 308
+      }
+    },
+    {
+      "name": "Altera_Below_Tunnel_bs_Ground1.Y",
+      "sourceObject": "object-70",
+      "sourceMeshSha256": "f3c088f1fadef7282f4929d11165ed601d78bdc754147d73fdb3b95fb14d11e6",
+      "offset": 160440,
+      "count": 1674,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Field_Altera_mine_bottom1A_ABT.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 3400,
+      "fogFar": 15400,
+      "fogHeightStart": -10000,
+      "fogHeightEnd": 10000,
+      "fogColor": [
+        0.109804,
+        0.27451,
+        0.556863,
+        1
+      ],
+      "fogBias": 0.27,
+      "sourceMaterialR1479": {
+        "meshNumber": 17,
+        "materialIndex": 0,
+        "sourceTexture": "Field_Altera_mine_bottom1A_ABT.dds",
+        "sourceFaceCount": 558
+      }
+    },
+    {
+      "name": "Altera_Below_Tunnel_bs_Ground1.Y",
+      "sourceObject": "object-70",
+      "sourceMeshSha256": "f3c088f1fadef7282f4929d11165ed601d78bdc754147d73fdb3b95fb14d11e6",
+      "offset": 193920,
+      "count": 1674,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-v17\\native\\textures\\Field_Altera_mine_bottom1A_ABT.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 3400,
+      "fogFar": 15400,
+      "fogHeightStart": -10000,
+      "fogHeightEnd": 10000,
+      "fogColor": [
+        0.109804,
+        0.27451,
+        0.556863,
+        1
+      ],
+      "fogBias": 0.27,
+      "sourceMaterialR1479": {
+        "meshNumber": 18,
+        "materialIndex": 0,
+        "sourceTexture": "Field_Altera_mine_bottom1A_ABT.dds",
+        "sourceFaceCount": 558
+      }
+    }
+  ],
+  "collision": {
+    "schemaVersion": 1,
+    "sceneId": "WI_ALTERA_BELOW_TUNNEL_STAGE4",
+    "coordinateSystem": "nativeXYZ",
+    "source": {
+      "name": "Altera_Below_Tunnel_Stage4_LineMap.lua"
+    },
+    "lines": [
+      {
+        "lineId": 0,
+        "start": [
+          1600,
+          520,
+          0
+        ],
+        "end": [
+          2200,
+          520,
+          0
+        ],
+        "type": "LINE_TYPE.LT_NORMAL",
+        "beforeLine": -1,
+        "nextLine": -2,
+        "lineSet": 0,
+        "nativeFields": {
+          "POTAL_GROUP": 0,
+          "BEFORE_LINE": -1,
+          "NEXT_LINE": -2,
+          "LINE_SET": 0,
+          "LINE_NUM": 0,
+          "LINE_TYPE": {
+            "symbol": "LINE_TYPE.LT_NORMAL",
+            "resolved": false
+          },
+          "START_POS": [
+            1600,
+            520,
+            0
+          ],
+          "END_POS": [
+            2200,
+            520,
+            0
+          ]
+        },
+        "sourcePc": 336
+      },
+      {
+        "lineId": 1,
+        "start": [
+          1800,
+          300,
+          0
+        ],
+        "end": [
+          2200,
+          300,
+          0
+        ],
+        "type": "LINE_TYPE.LT_NORMAL",
+        "beforeLine": -1,
+        "nextLine": -2,
+        "lineSet": 0,
+        "nativeFields": {
+          "POTAL_GROUP": 0,
+          "BEFORE_LINE": -1,
+          "NEXT_LINE": -2,
+          "LINE_SET": 0,
+          "LINE_NUM": 1,
+          "LINE_TYPE": {
+            "symbol": "LINE_TYPE.LT_NORMAL",
+            "resolved": false
+          },
+          "START_POS": [
+            1800,
+            300,
+            0
+          ],
+          "END_POS": [
+            2200,
+            300,
+            0
+          ]
+        },
+        "sourcePc": 356
+      },
+      {
+        "lineId": 2,
+        "start": [
+          500,
+          620,
+          0
+        ],
+        "end": [
+          900,
+          620,
+          0
+        ],
+        "type": "LINE_TYPE.LT_NORMAL",
+        "beforeLine": -1,
+        "nextLine": 3,
+        "lineSet": 0,
+        "nativeFields": {
+          "POTAL_GROUP": 0,
+          "BEFORE_LINE": -1,
+          "NEXT_LINE": 3,
+          "LINE_SET": 0,
+          "LINE_NUM": 2,
+          "LINE_TYPE": {
+            "symbol": "LINE_TYPE.LT_NORMAL",
+            "resolved": false
+          },
+          "START_POS": [
+            500,
+            620,
+            0
+          ],
+          "END_POS": [
+            900,
+            620,
+            0
+          ]
+        },
+        "sourcePc": 376
+      },
+      {
+        "lineId": 3,
+        "start": [
+          900,
+          620,
+          0
+        ],
+        "end": [
+          1400,
+          760,
+          0
+        ],
+        "type": "LINE_TYPE.LT_NORMAL",
+        "beforeLine": 2,
+        "nextLine": 4,
+        "lineSet": 0,
+        "nativeFields": {
+          "POTAL_GROUP": 0,
+          "BEFORE_LINE": 2,
+          "NEXT_LINE": 4,
+          "LINE_SET": 0,
+          "LINE_NUM": 3,
+          "LINE_TYPE": {
+            "symbol": "LINE_TYPE.LT_NORMAL",
+            "resolved": false
+          },
+          "START_POS": [
+            900,
+            620,
+            0
+          ],
+          "END_POS": [
+            1400,
+            760,
+            0
+          ]
+        },
+        "sourcePc": 396
+      },
+      {
+        "lineId": 4,
+        "start": [
+          1400,
+          760,
+          0
+        ],
+        "end": [
+          1800,
+          760,
+          0
+        ],
+        "type": "LINE_TYPE.LT_NORMAL",
+        "beforeLine": 3,
+        "nextLine": -1,
+        "lineSet": 0,
+        "nativeFields": {
+          "POTAL_GROUP": 0,
+          "BEFORE_LINE": 3,
+          "NEXT_LINE": -1,
+          "LINE_SET": 0,
+          "LINE_NUM": 4,
+          "LINE_TYPE": {
+            "symbol": "LINE_TYPE.LT_NORMAL",
+            "resolved": false
+          },
+          "START_POS": [
+            1400,
+            760,
+            0
+          ],
+          "END_POS": [
+            1800,
+            760,
+            0
+          ]
+        },
+        "sourcePc": 416
+      },
+      {
+        "lineId": 5,
+        "start": [
+          500,
+          140,
+          0
+        ],
+        "end": [
+          900,
+          140,
+          0
+        ],
+        "type": "LINE_TYPE.LT_NORMAL",
+        "beforeLine": -1,
+        "nextLine": 6,
+        "lineSet": 0,
+        "nativeFields": {
+          "POTAL_GROUP": 0,
+          "BEFORE_LINE": -1,
+          "NEXT_LINE": 6,
+          "LINE_SET": 0,
+          "LINE_NUM": 5,
+          "LINE_TYPE": {
+            "symbol": "LINE_TYPE.LT_NORMAL",
+            "resolved": false
+          },
+          "START_POS": [
+            500,
+            140,
+            0
+          ],
+          "END_POS": [
+            900,
+            140,
+            0
+          ]
+        },
+        "sourcePc": 436
+      },
+      {
+        "lineId": 6,
+        "start": [
+          900,
+          140,
+          0
+        ],
+        "end": [
+          1400,
+          0,
+          0
+        ],
+        "type": "LINE_TYPE.LT_NORMAL",
+        "beforeLine": 5,
+        "nextLine": 7,
+        "lineSet": 0,
+        "nativeFields": {
+          "POTAL_GROUP": 0,
+          "BEFORE_LINE": 5,
+          "NEXT_LINE": 7,
+          "LINE_SET": 0,
+          "LINE_NUM": 6,
+          "LINE_TYPE": {
+            "symbol": "LINE_TYPE.LT_NORMAL",
+            "resolved": false
+          },
+          "START_POS": [
+            900,
+            140,
+            0
+          ],
+          "END_POS": [
+            1400,
+            0,
+            0
+          ]
+        },
+        "sourcePc": 456
+      },
+      {
+        "lineId": 7,
+        "start": [
+          1400,
+          0,
+          0
+        ],
+        "end": [
+          2600,
+          0,
+          0
+        ],
+        "type": "LINE_TYPE.LT_NORMAL",
+        "beforeLine": 6,
+        "nextLine": -2,
+        "lineSet": 0,
+        "nativeFields": {
+          "POTAL_GROUP": 0,
+          "BEFORE_LINE": 6,
+          "NEXT_LINE": -2,
+          "LINE_SET": 0,
+          "LINE_NUM": 7,
+          "LINE_TYPE": {
+            "symbol": "LINE_TYPE.LT_NORMAL",
+            "resolved": false
+          },
+          "START_POS": [
+            1400,
+            0,
+            0
+          ],
+          "END_POS": [
+            2600,
+            0,
+            0
+          ]
+        },
+        "sourcePc": 476
+      },
+      {
+        "lineId": 8,
+        "start": [
+          1750,
+          900,
+          0
+        ],
+        "end": [
+          2200,
+          900,
+          0
+        ],
+        "type": "LINE_TYPE.LT_NORMAL",
+        "beforeLine": -1,
+        "nextLine": -2,
+        "lineSet": 0,
+        "nativeFields": {
+          "POTAL_GROUP": 0,
+          "BEFORE_LINE": -1,
+          "NEXT_LINE": -2,
+          "LINE_SET": 0,
+          "LINE_NUM": 8,
+          "LINE_TYPE": {
+            "symbol": "LINE_TYPE.LT_NORMAL",
+            "resolved": false
+          },
+          "START_POS": [
+            1750,
+            900,
+            0
+          ],
+          "END_POS": [
+            2200,
+            900,
+            0
+          ]
+        },
+        "sourcePc": 496
+      },
+      {
+        "lineId": 9,
+        "start": [
+          -200,
+          380,
+          0
+        ],
+        "end": [
+          500,
+          380,
+          0
+        ],
+        "type": "LINE_TYPE.LT_NORMAL",
+        "beforeLine": -1,
+        "nextLine": -1,
+        "lineSet": 0,
+        "nativeFields": {
+          "POTAL_GROUP": 0,
+          "BEFORE_LINE": -1,
+          "NEXT_LINE": -1,
+          "LINE_SET": 0,
+          "LINE_NUM": 9,
+          "LINE_TYPE": {
+            "symbol": "LINE_TYPE.LT_NORMAL",
+            "resolved": false
+          },
+          "START_POS": [
+            -200,
+            380,
+            0
+          ],
+          "END_POS": [
+            500,
+            380,
+            0
+          ]
+        },
+        "sourcePc": 516
+      },
+      {
+        "lineId": 10,
+        "start": [
+          0,
+          860,
+          0
+        ],
+        "end": [
+          500,
+          860,
+          0
+        ],
+        "type": "LINE_TYPE.LT_NORMAL",
+        "beforeLine": -1,
+        "nextLine": -1,
+        "lineSet": 0,
+        "nativeFields": {
+          "POTAL_GROUP": 0,
+          "BEFORE_LINE": -1,
+          "NEXT_LINE": -1,
+          "LINE_SET": 0,
+          "LINE_NUM": 10,
+          "LINE_TYPE": {
+            "symbol": "LINE_TYPE.LT_NORMAL",
+            "resolved": false
+          },
+          "START_POS": [
+            0,
+            860,
+            0
+          ],
+          "END_POS": [
+            500,
+            860,
+            0
+          ]
+        },
+        "sourcePc": 536
+      },
+      {
+        "lineId": 11,
+        "start": [
+          2201,
+          1500,
+          0
+        ],
+        "end": [
+          2201,
+          40,
+          0
+        ],
+        "type": "LINE_TYPE.LT_WALL",
+        "beforeLine": -1,
+        "nextLine": -1,
+        "lineSet": 0,
+        "nativeFields": {
+          "POTAL_GROUP": 0,
+          "BEFORE_LINE": -1,
+          "NEXT_LINE": -1,
+          "LINE_SET": 0,
+          "LINE_NUM": 11,
+          "LINE_TYPE": {
+            "symbol": "LINE_TYPE.LT_WALL",
+            "resolved": false
+          },
+          "START_POS": [
+            2201,
+            1500,
+            0
+          ],
+          "END_POS": [
+            2201,
+            40,
+            0
+          ]
+        },
+        "sourcePc": 556
+      }
+    ],
+    "starts": [
+      {
+        "kind": "SetTeamStartPos",
+        "index": 0,
+        "position": [
+          336.712,
+          380,
+          0
+        ],
+        "facingRight": true,
+        "lineId": 9,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": true,
+        "spawnNumber": null,
+        "arguments": [
+          true,
+          [
+            336.712,
+            380,
+            0
+          ],
+          true,
+          9
+        ],
+        "sourcePc": 16
+      },
+      {
+        "kind": "SetTeamStartPos",
+        "index": 1,
+        "position": [
+          37.6297,
+          380,
+          0
+        ],
+        "facingRight": true,
+        "lineId": 9,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": true,
+        "spawnNumber": null,
+        "arguments": [
+          true,
+          [
+            37.6297,
+            380,
+            0
+          ],
+          true,
+          9
+        ],
+        "sourcePc": 28
+      },
+      {
+        "kind": "SetTeamStartPos",
+        "index": 2,
+        "position": [
+          363.289,
+          860,
+          0
+        ],
+        "facingRight": true,
+        "lineId": 10,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": true,
+        "spawnNumber": null,
+        "arguments": [
+          true,
+          [
+            363.289,
+            860,
+            0
+          ],
+          true,
+          10
+        ],
+        "sourcePc": 40
+      },
+      {
+        "kind": "SetTeamStartPos",
+        "index": 3,
+        "position": [
+          147.281,
+          860,
+          0
+        ],
+        "facingRight": true,
+        "lineId": 10,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": true,
+        "spawnNumber": null,
+        "arguments": [
+          true,
+          [
+            147.281,
+            860,
+            0
+          ],
+          true,
+          10
+        ],
+        "sourcePc": 52
+      },
+      {
+        "kind": "AddStartPos",
+        "index": 4,
+        "position": [
+          2600,
+          0,
+          0
+        ],
+        "facingRight": false,
+        "lineId": 7,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": null,
+        "spawnNumber": 1,
+        "arguments": [
+          1,
+          [
+            2600,
+            0,
+            0
+          ],
+          false,
+          7
+        ],
+        "sourcePc": 64
+      },
+      {
+        "kind": "AddStartPos",
+        "index": 5,
+        "position": [
+          700.009,
+          140,
+          0
+        ],
+        "facingRight": false,
+        "lineId": 5,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": null,
+        "spawnNumber": 2,
+        "arguments": [
+          2,
+          [
+            700.009,
+            140,
+            0
+          ],
+          false,
+          5
+        ],
+        "sourcePc": 76
+      },
+      {
+        "kind": "AddStartPos",
+        "index": 6,
+        "position": [
+          965.976,
+          121.527,
+          0
+        ],
+        "facingRight": false,
+        "lineId": 6,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": null,
+        "spawnNumber": 3,
+        "arguments": [
+          3,
+          [
+            965.976,
+            121.527,
+            0
+          ],
+          false,
+          6
+        ],
+        "sourcePc": 88
+      },
+      {
+        "kind": "AddStartPos",
+        "index": 7,
+        "position": [
+          1228.26,
+          48.0872,
+          0
+        ],
+        "facingRight": false,
+        "lineId": 6,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": null,
+        "spawnNumber": 4,
+        "arguments": [
+          4,
+          [
+            1228.26,
+            48.0872,
+            0
+          ],
+          false,
+          6
+        ],
+        "sourcePc": 100
+      },
+      {
+        "kind": "AddStartPos",
+        "index": 8,
+        "position": [
+          1469.06,
+          0,
+          0
+        ],
+        "facingRight": false,
+        "lineId": 7,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": null,
+        "spawnNumber": 5,
+        "arguments": [
+          5,
+          [
+            1469.06,
+            0,
+            0
+          ],
+          false,
+          7
+        ],
+        "sourcePc": 112
+      },
+      {
+        "kind": "AddStartPos",
+        "index": 9,
+        "position": [
+          1683.19,
+          0,
+          0
+        ],
+        "facingRight": false,
+        "lineId": 7,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": null,
+        "spawnNumber": 6,
+        "arguments": [
+          6,
+          [
+            1683.19,
+            0,
+            0
+          ],
+          false,
+          7
+        ],
+        "sourcePc": 124
+      },
+      {
+        "kind": "AddStartPos",
+        "index": 10,
+        "position": [
+          1978.75,
+          0,
+          0
+        ],
+        "facingRight": false,
+        "lineId": 7,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": null,
+        "spawnNumber": 7,
+        "arguments": [
+          7,
+          [
+            1978.75,
+            0,
+            0
+          ],
+          false,
+          7
+        ],
+        "sourcePc": 136
+      },
+      {
+        "kind": "AddStartPos",
+        "index": 11,
+        "position": [
+          1930.49,
+          300,
+          0
+        ],
+        "facingRight": false,
+        "lineId": 1,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": null,
+        "spawnNumber": 8,
+        "arguments": [
+          8,
+          [
+            1930.49,
+            300,
+            0
+          ],
+          false,
+          1
+        ],
+        "sourcePc": 148
+      },
+      {
+        "kind": "AddStartPos",
+        "index": 12,
+        "position": [
+          2099.38,
+          300,
+          0
+        ],
+        "facingRight": false,
+        "lineId": 1,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": null,
+        "spawnNumber": 9,
+        "arguments": [
+          9,
+          [
+            2099.38,
+            300,
+            0
+          ],
+          false,
+          1
+        ],
+        "sourcePc": 160
+      },
+      {
+        "kind": "AddStartPos",
+        "index": 13,
+        "position": [
+          1722.4,
+          520,
+          0
+        ],
+        "facingRight": false,
+        "lineId": 0,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": null,
+        "spawnNumber": 10,
+        "arguments": [
+          10,
+          [
+            1722.4,
+            520,
+            0
+          ],
+          false,
+          0
+        ],
+        "sourcePc": 172
+      },
+      {
+        "kind": "AddStartPos",
+        "index": 14,
+        "position": [
+          1882.24,
+          520,
+          0
+        ],
+        "facingRight": false,
+        "lineId": 0,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": null,
+        "spawnNumber": 11,
+        "arguments": [
+          11,
+          [
+            1882.24,
+            520,
+            0
+          ],
+          false,
+          0
+        ],
+        "sourcePc": 184
+      },
+      {
+        "kind": "AddStartPos",
+        "index": 15,
+        "position": [
+          774.436,
+          620,
+          0
+        ],
+        "facingRight": false,
+        "lineId": 2,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": null,
+        "spawnNumber": 12,
+        "arguments": [
+          12,
+          [
+            774.436,
+            620,
+            0
+          ],
+          false,
+          2
+        ],
+        "sourcePc": 196
+      },
+      {
+        "kind": "AddStartPos",
+        "index": 16,
+        "position": [
+          916.578,
+          624.642,
+          0
+        ],
+        "facingRight": false,
+        "lineId": 3,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": null,
+        "spawnNumber": 13,
+        "arguments": [
+          13,
+          [
+            916.578,
+            624.642,
+            0
+          ],
+          false,
+          3
+        ],
+        "sourcePc": 208
+      },
+      {
+        "kind": "AddStartPos",
+        "index": 17,
+        "position": [
+          1172.37,
+          696.264,
+          0
+        ],
+        "facingRight": false,
+        "lineId": 3,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": null,
+        "spawnNumber": 14,
+        "arguments": [
+          14,
+          [
+            1172.37,
+            696.264,
+            0
+          ],
+          false,
+          3
+        ],
+        "sourcePc": 220
+      },
+      {
+        "kind": "AddStartPos",
+        "index": 18,
+        "position": [
+          1400,
+          760,
+          0
+        ],
+        "facingRight": false,
+        "lineId": 3,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": null,
+        "spawnNumber": 15,
+        "arguments": [
+          15,
+          [
+            1400,
+            760,
+            0
+          ],
+          false,
+          3
+        ],
+        "sourcePc": 232
+      },
+      {
+        "kind": "AddStartPos",
+        "index": 19,
+        "position": [
+          1647.06,
+          760,
+          0
+        ],
+        "facingRight": false,
+        "lineId": 4,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": null,
+        "spawnNumber": 16,
+        "arguments": [
+          16,
+          [
+            1647.06,
+            760,
+            0
+          ],
+          false,
+          4
+        ],
+        "sourcePc": 244
+      },
+      {
+        "kind": "AddStartPos",
+        "index": 20,
+        "position": [
+          1841.44,
+          900,
+          0
+        ],
+        "facingRight": false,
+        "lineId": 8,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": null,
+        "spawnNumber": 17,
+        "arguments": [
+          17,
+          [
+            1841.44,
+            900,
+            0
+          ],
+          false,
+          8
+        ],
+        "sourcePc": 256
+      },
+      {
+        "kind": "AddStartPos",
+        "index": 21,
+        "position": [
+          2029.21,
+          900,
+          0
+        ],
+        "facingRight": false,
+        "lineId": 8,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": null,
+        "spawnNumber": 18,
+        "arguments": [
+          18,
+          [
+            2029.21,
+            900,
+            0
+          ],
+          false,
+          8
+        ],
+        "sourcePc": 268
+      },
+      {
+        "kind": "AddStartPos",
+        "index": 22,
+        "position": [
+          2200,
+          900,
+          0
+        ],
+        "facingRight": false,
+        "lineId": 8,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": null,
+        "spawnNumber": 19,
+        "arguments": [
+          19,
+          [
+            2200,
+            900,
+            0
+          ],
+          false,
+          8
+        ],
+        "sourcePc": 280
+      },
+      {
+        "kind": "AddStartPos",
+        "index": 23,
+        "position": [
+          260.333,
+          860,
+          0
+        ],
+        "facingRight": true,
+        "lineId": 10,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": null,
+        "spawnNumber": 20,
+        "arguments": [
+          20,
+          [
+            260.333,
+            860,
+            0
+          ],
+          true,
+          10
+        ],
+        "sourcePc": 292
+      },
+      {
+        "kind": "AddStartPos",
+        "index": 24,
+        "position": [
+          1504.17,
+          760,
+          0
+        ],
+        "facingRight": true,
+        "lineId": 4,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": null,
+        "spawnNumber": 21,
+        "arguments": [
+          21,
+          [
+            1504.17,
+            760,
+            0
+          ],
+          true,
+          4
+        ],
+        "sourcePc": 304
+      },
+      {
+        "kind": "AddStartPos",
+        "index": 25,
+        "position": [
+          2251.92,
+          0,
+          0
+        ],
+        "facingRight": false,
+        "lineId": 7,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": null,
+        "spawnNumber": 22,
+        "arguments": [
+          22,
+          [
+            2251.92,
+            0,
+            0
+          ],
+          false,
+          7
+        ],
+        "sourcePc": 316
+      }
+    ],
+    "spawns": [
+      {
+        "kind": "SetTeamStartPos",
+        "index": 0,
+        "position": [
+          336.712,
+          380,
+          0
+        ],
+        "facingRight": true,
+        "lineId": 9,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": true,
+        "spawnNumber": null,
+        "arguments": [
+          true,
+          [
+            336.712,
+            380,
+            0
+          ],
+          true,
+          9
+        ],
+        "sourcePc": 16
+      },
+      {
+        "kind": "SetTeamStartPos",
+        "index": 1,
+        "position": [
+          37.6297,
+          380,
+          0
+        ],
+        "facingRight": true,
+        "lineId": 9,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": true,
+        "spawnNumber": null,
+        "arguments": [
+          true,
+          [
+            37.6297,
+            380,
+            0
+          ],
+          true,
+          9
+        ],
+        "sourcePc": 28
+      },
+      {
+        "kind": "SetTeamStartPos",
+        "index": 2,
+        "position": [
+          363.289,
+          860,
+          0
+        ],
+        "facingRight": true,
+        "lineId": 10,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": true,
+        "spawnNumber": null,
+        "arguments": [
+          true,
+          [
+            363.289,
+            860,
+            0
+          ],
+          true,
+          10
+        ],
+        "sourcePc": 40
+      },
+      {
+        "kind": "SetTeamStartPos",
+        "index": 3,
+        "position": [
+          147.281,
+          860,
+          0
+        ],
+        "facingRight": true,
+        "lineId": 10,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": true,
+        "spawnNumber": null,
+        "arguments": [
+          true,
+          [
+            147.281,
+            860,
+            0
+          ],
+          true,
+          10
+        ],
+        "sourcePc": 52
+      },
+      {
+        "kind": "AddStartPos",
+        "index": 4,
+        "position": [
+          2600,
+          0,
+          0
+        ],
+        "facingRight": false,
+        "lineId": 7,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": null,
+        "spawnNumber": 1,
+        "arguments": [
+          1,
+          [
+            2600,
+            0,
+            0
+          ],
+          false,
+          7
+        ],
+        "sourcePc": 64
+      },
+      {
+        "kind": "AddStartPos",
+        "index": 5,
+        "position": [
+          700.009,
+          140,
+          0
+        ],
+        "facingRight": false,
+        "lineId": 5,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": null,
+        "spawnNumber": 2,
+        "arguments": [
+          2,
+          [
+            700.009,
+            140,
+            0
+          ],
+          false,
+          5
+        ],
+        "sourcePc": 76
+      },
+      {
+        "kind": "AddStartPos",
+        "index": 6,
+        "position": [
+          965.976,
+          121.527,
+          0
+        ],
+        "facingRight": false,
+        "lineId": 6,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": null,
+        "spawnNumber": 3,
+        "arguments": [
+          3,
+          [
+            965.976,
+            121.527,
+            0
+          ],
+          false,
+          6
+        ],
+        "sourcePc": 88
+      },
+      {
+        "kind": "AddStartPos",
+        "index": 7,
+        "position": [
+          1228.26,
+          48.0872,
+          0
+        ],
+        "facingRight": false,
+        "lineId": 6,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": null,
+        "spawnNumber": 4,
+        "arguments": [
+          4,
+          [
+            1228.26,
+            48.0872,
+            0
+          ],
+          false,
+          6
+        ],
+        "sourcePc": 100
+      },
+      {
+        "kind": "AddStartPos",
+        "index": 8,
+        "position": [
+          1469.06,
+          0,
+          0
+        ],
+        "facingRight": false,
+        "lineId": 7,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": null,
+        "spawnNumber": 5,
+        "arguments": [
+          5,
+          [
+            1469.06,
+            0,
+            0
+          ],
+          false,
+          7
+        ],
+        "sourcePc": 112
+      },
+      {
+        "kind": "AddStartPos",
+        "index": 9,
+        "position": [
+          1683.19,
+          0,
+          0
+        ],
+        "facingRight": false,
+        "lineId": 7,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": null,
+        "spawnNumber": 6,
+        "arguments": [
+          6,
+          [
+            1683.19,
+            0,
+            0
+          ],
+          false,
+          7
+        ],
+        "sourcePc": 124
+      },
+      {
+        "kind": "AddStartPos",
+        "index": 10,
+        "position": [
+          1978.75,
+          0,
+          0
+        ],
+        "facingRight": false,
+        "lineId": 7,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": null,
+        "spawnNumber": 7,
+        "arguments": [
+          7,
+          [
+            1978.75,
+            0,
+            0
+          ],
+          false,
+          7
+        ],
+        "sourcePc": 136
+      },
+      {
+        "kind": "AddStartPos",
+        "index": 11,
+        "position": [
+          1930.49,
+          300,
+          0
+        ],
+        "facingRight": false,
+        "lineId": 1,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": null,
+        "spawnNumber": 8,
+        "arguments": [
+          8,
+          [
+            1930.49,
+            300,
+            0
+          ],
+          false,
+          1
+        ],
+        "sourcePc": 148
+      },
+      {
+        "kind": "AddStartPos",
+        "index": 12,
+        "position": [
+          2099.38,
+          300,
+          0
+        ],
+        "facingRight": false,
+        "lineId": 1,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": null,
+        "spawnNumber": 9,
+        "arguments": [
+          9,
+          [
+            2099.38,
+            300,
+            0
+          ],
+          false,
+          1
+        ],
+        "sourcePc": 160
+      },
+      {
+        "kind": "AddStartPos",
+        "index": 13,
+        "position": [
+          1722.4,
+          520,
+          0
+        ],
+        "facingRight": false,
+        "lineId": 0,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": null,
+        "spawnNumber": 10,
+        "arguments": [
+          10,
+          [
+            1722.4,
+            520,
+            0
+          ],
+          false,
+          0
+        ],
+        "sourcePc": 172
+      },
+      {
+        "kind": "AddStartPos",
+        "index": 14,
+        "position": [
+          1882.24,
+          520,
+          0
+        ],
+        "facingRight": false,
+        "lineId": 0,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": null,
+        "spawnNumber": 11,
+        "arguments": [
+          11,
+          [
+            1882.24,
+            520,
+            0
+          ],
+          false,
+          0
+        ],
+        "sourcePc": 184
+      },
+      {
+        "kind": "AddStartPos",
+        "index": 15,
+        "position": [
+          774.436,
+          620,
+          0
+        ],
+        "facingRight": false,
+        "lineId": 2,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": null,
+        "spawnNumber": 12,
+        "arguments": [
+          12,
+          [
+            774.436,
+            620,
+            0
+          ],
+          false,
+          2
+        ],
+        "sourcePc": 196
+      },
+      {
+        "kind": "AddStartPos",
+        "index": 16,
+        "position": [
+          916.578,
+          624.642,
+          0
+        ],
+        "facingRight": false,
+        "lineId": 3,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": null,
+        "spawnNumber": 13,
+        "arguments": [
+          13,
+          [
+            916.578,
+            624.642,
+            0
+          ],
+          false,
+          3
+        ],
+        "sourcePc": 208
+      },
+      {
+        "kind": "AddStartPos",
+        "index": 17,
+        "position": [
+          1172.37,
+          696.264,
+          0
+        ],
+        "facingRight": false,
+        "lineId": 3,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": null,
+        "spawnNumber": 14,
+        "arguments": [
+          14,
+          [
+            1172.37,
+            696.264,
+            0
+          ],
+          false,
+          3
+        ],
+        "sourcePc": 220
+      },
+      {
+        "kind": "AddStartPos",
+        "index": 18,
+        "position": [
+          1400,
+          760,
+          0
+        ],
+        "facingRight": false,
+        "lineId": 3,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": null,
+        "spawnNumber": 15,
+        "arguments": [
+          15,
+          [
+            1400,
+            760,
+            0
+          ],
+          false,
+          3
+        ],
+        "sourcePc": 232
+      },
+      {
+        "kind": "AddStartPos",
+        "index": 19,
+        "position": [
+          1647.06,
+          760,
+          0
+        ],
+        "facingRight": false,
+        "lineId": 4,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": null,
+        "spawnNumber": 16,
+        "arguments": [
+          16,
+          [
+            1647.06,
+            760,
+            0
+          ],
+          false,
+          4
+        ],
+        "sourcePc": 244
+      },
+      {
+        "kind": "AddStartPos",
+        "index": 20,
+        "position": [
+          1841.44,
+          900,
+          0
+        ],
+        "facingRight": false,
+        "lineId": 8,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": null,
+        "spawnNumber": 17,
+        "arguments": [
+          17,
+          [
+            1841.44,
+            900,
+            0
+          ],
+          false,
+          8
+        ],
+        "sourcePc": 256
+      },
+      {
+        "kind": "AddStartPos",
+        "index": 21,
+        "position": [
+          2029.21,
+          900,
+          0
+        ],
+        "facingRight": false,
+        "lineId": 8,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": null,
+        "spawnNumber": 18,
+        "arguments": [
+          18,
+          [
+            2029.21,
+            900,
+            0
+          ],
+          false,
+          8
+        ],
+        "sourcePc": 268
+      },
+      {
+        "kind": "AddStartPos",
+        "index": 22,
+        "position": [
+          2200,
+          900,
+          0
+        ],
+        "facingRight": false,
+        "lineId": 8,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": null,
+        "spawnNumber": 19,
+        "arguments": [
+          19,
+          [
+            2200,
+            900,
+            0
+          ],
+          false,
+          8
+        ],
+        "sourcePc": 280
+      },
+      {
+        "kind": "AddStartPos",
+        "index": 23,
+        "position": [
+          260.333,
+          860,
+          0
+        ],
+        "facingRight": true,
+        "lineId": 10,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": null,
+        "spawnNumber": 20,
+        "arguments": [
+          20,
+          [
+            260.333,
+            860,
+            0
+          ],
+          true,
+          10
+        ],
+        "sourcePc": 292
+      },
+      {
+        "kind": "AddStartPos",
+        "index": 24,
+        "position": [
+          1504.17,
+          760,
+          0
+        ],
+        "facingRight": true,
+        "lineId": 4,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": null,
+        "spawnNumber": 21,
+        "arguments": [
+          21,
+          [
+            1504.17,
+            760,
+            0
+          ],
+          true,
+          4
+        ],
+        "sourcePc": 304
+      },
+      {
+        "kind": "AddStartPos",
+        "index": 25,
+        "position": [
+          2251.92,
+          0,
+          0
+        ],
+        "facingRight": false,
+        "lineId": 7,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": null,
+        "spawnNumber": 22,
+        "arguments": [
+          22,
+          [
+            2251.92,
+            0,
+            0
+          ],
+          false,
+          7
+        ],
+        "sourcePc": 316
+      }
+    ],
+    "cameraSlots": [],
+    "worldSettings": [
+      {
+        "callee": "SetLandHeight",
+        "arguments": [
+          -100
+        ],
+        "sourcePc": 4
+      }
+    ],
+    "bounds": {
+      "min": [
+        -200,
+        0,
+        0
+      ],
+      "max": [
+        2600,
+        1500,
+        0
+      ]
+    },
+    "unknownSemantics": [
+      "2016 native platform collision algorithm and tolerances",
+      "LT_JUMP_UP_REL activation/velocity/input semantics",
+      "native defaults for omitted line fields",
+      "teamFlag false/true mapping to red/blue names"
+    ],
+    "evidence": "original KL82 declaration recovery; client unmeasured",
+    "nativeExecuted": false
+  },
+  "encounters": [
+    {
+      "dungeonFile": "Dungeon_Altera_Below_Tunnel_Normal.lua",
+      "stage": "STAGE2",
+      "substage": "SUB_STAGE0",
+      "declaration": {
+        "MAIN_LINE_SET": 0,
+        "START_LINE_SET": -1,
+        "END_LINE_SET": -1,
+        "GO_TYPE": {
+          "$symbol": "GO_TYPE.GT_RIGHT",
+          "$unsupported": "native/global value not resolved"
+        },
+        "CLEAR_COND0": {
+          "1": {
+            "$symbol": "CLEAR_CONDITION.CC_KILL_KEYCODE_NPC",
+            "$unsupported": "native/global value not resolved"
+          },
+          "NPC_KEYCODE": {
+            "1": 6
+          },
+          "NEXT_STAGE0": {
+            "2": 0,
+            "3": 0,
+            "4": 100,
+            "1": {
+              "$symbol": "CLEAR_TYPE.CT_GAME",
+              "$unsupported": "native/global value not resolved"
+            }
+          }
+        },
+        "NPC_GROUP": {
+          "1": {
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_CANNON_FORT_PARASITE_BODY_SHELL",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 1
+            },
+            "ACTIVE": {
+              "$symbol": "FALSE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "NO_DROP": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "GAGE_BAR": {
+              "$symbol": "FALSE",
+              "$unsupported": "native/global value not resolved"
+            }
+          },
+          "2": {
+            "MONSTER_GRADE": 1,
+            "BOSS_GAUGE_HP_LINES": 4,
+            "KEY_CODE": 6,
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_CANNON_FORT_PARASITE_BODY",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 1
+            },
+            "ACTIVE": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "GAGE_BAR": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "HAVE_BOSS_GAGE": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "FOCUS_CAMERA": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "STOP_AT_START_STATE": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "SHOW_BOSS_NAME": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            }
+          },
+          "3": {
+            "KEY_CODE": 5,
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_CANNON_FORT_PARASITE_BODY_ARMOR",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 1
+            },
+            "ACTIVE": {
+              "$symbol": "FALSE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "NO_DROP": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "GAGE_BAR": {
+              "$symbol": "FALSE",
+              "$unsupported": "native/global value not resolved"
+            }
+          },
+          "4": {
+            "KEY_CODE": 1,
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_CANNON_FORT_PARASITE_TOP_EYE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 1
+            },
+            "ACTIVE": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "GAGE_BAR": {
+              "$symbol": "FALSE",
+              "$unsupported": "native/global value not resolved"
+            }
+          },
+          "5": {
+            "KEY_CODE": 2,
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_CANNON_FORT_PARASITE_TOP_CANNON",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 1
+            },
+            "ACTIVE": {
+              "$symbol": "FALSE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "NO_DROP": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "GAGE_BAR": {
+              "$symbol": "FALSE",
+              "$unsupported": "native/global value not resolved"
+            }
+          },
+          "6": {
+            "KEY_CODE": 3,
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_CANNON_FORT_PARASITE_BOTTOM_EYE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 1
+            },
+            "ACTIVE": {
+              "$symbol": "FALSE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "NO_DROP": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "GAGE_BAR": {
+              "$symbol": "FALSE",
+              "$unsupported": "native/global value not resolved"
+            }
+          },
+          "7": {
+            "KEY_CODE": 4,
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_CANNON_FORT_PARASITE_BOTTOM_CANNON",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 1
+            },
+            "ACTIVE": {
+              "$symbol": "FALSE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "NO_DROP": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "GAGE_BAR": {
+              "$symbol": "FALSE",
+              "$unsupported": "native/global value not resolved"
+            }
+          }
+        },
+        "TRIGGER_LIST": {}
+      },
+      "spawns": [
+        {
+          "sourceOrder": "1",
+          "npc": "NPC_UNIT_ID.NUI_CANNON_FORT_PARASITE_BODY_SHELL",
+          "declaration": {
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_CANNON_FORT_PARASITE_BODY_SHELL",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 1
+            },
+            "ACTIVE": {
+              "$symbol": "FALSE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "NO_DROP": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "GAGE_BAR": {
+              "$symbol": "FALSE",
+              "$unsupported": "native/global value not resolved"
+            }
+          },
+          "positions": [
+            {
+              "choice": "1",
+              "kind": "AddStartPos",
+              "index": 4,
+              "position": [
+                2600,
+                0,
+                0
+              ],
+              "facingRight": false,
+              "lineId": 7,
+              "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+              "teamFlag": null,
+              "spawnNumber": 1,
+              "arguments": [
+                1,
+                [
+                  2600,
+                  0,
+                  0
+                ],
+                false,
+                7
+              ],
+              "sourcePc": 64
+            }
+          ]
+        },
+        {
+          "sourceOrder": "2",
+          "npc": "NPC_UNIT_ID.NUI_CANNON_FORT_PARASITE_BODY",
+          "declaration": {
+            "MONSTER_GRADE": 1,
+            "BOSS_GAUGE_HP_LINES": 4,
+            "KEY_CODE": 6,
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_CANNON_FORT_PARASITE_BODY",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 1
+            },
+            "ACTIVE": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "GAGE_BAR": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "HAVE_BOSS_GAGE": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "FOCUS_CAMERA": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "STOP_AT_START_STATE": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "SHOW_BOSS_NAME": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            }
+          },
+          "positions": [
+            {
+              "choice": "1",
+              "kind": "AddStartPos",
+              "index": 4,
+              "position": [
+                2600,
+                0,
+                0
+              ],
+              "facingRight": false,
+              "lineId": 7,
+              "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+              "teamFlag": null,
+              "spawnNumber": 1,
+              "arguments": [
+                1,
+                [
+                  2600,
+                  0,
+                  0
+                ],
+                false,
+                7
+              ],
+              "sourcePc": 64
+            }
+          ]
+        },
+        {
+          "sourceOrder": "3",
+          "npc": "NPC_UNIT_ID.NUI_CANNON_FORT_PARASITE_BODY_ARMOR",
+          "declaration": {
+            "KEY_CODE": 5,
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_CANNON_FORT_PARASITE_BODY_ARMOR",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 1
+            },
+            "ACTIVE": {
+              "$symbol": "FALSE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "NO_DROP": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "GAGE_BAR": {
+              "$symbol": "FALSE",
+              "$unsupported": "native/global value not resolved"
+            }
+          },
+          "positions": [
+            {
+              "choice": "1",
+              "kind": "AddStartPos",
+              "index": 4,
+              "position": [
+                2600,
+                0,
+                0
+              ],
+              "facingRight": false,
+              "lineId": 7,
+              "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+              "teamFlag": null,
+              "spawnNumber": 1,
+              "arguments": [
+                1,
+                [
+                  2600,
+                  0,
+                  0
+                ],
+                false,
+                7
+              ],
+              "sourcePc": 64
+            }
+          ]
+        },
+        {
+          "sourceOrder": "4",
+          "npc": "NPC_UNIT_ID.NUI_CANNON_FORT_PARASITE_TOP_EYE",
+          "declaration": {
+            "KEY_CODE": 1,
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_CANNON_FORT_PARASITE_TOP_EYE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 1
+            },
+            "ACTIVE": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "GAGE_BAR": {
+              "$symbol": "FALSE",
+              "$unsupported": "native/global value not resolved"
+            }
+          },
+          "positions": [
+            {
+              "choice": "1",
+              "kind": "AddStartPos",
+              "index": 4,
+              "position": [
+                2600,
+                0,
+                0
+              ],
+              "facingRight": false,
+              "lineId": 7,
+              "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+              "teamFlag": null,
+              "spawnNumber": 1,
+              "arguments": [
+                1,
+                [
+                  2600,
+                  0,
+                  0
+                ],
+                false,
+                7
+              ],
+              "sourcePc": 64
+            }
+          ]
+        },
+        {
+          "sourceOrder": "5",
+          "npc": "NPC_UNIT_ID.NUI_CANNON_FORT_PARASITE_TOP_CANNON",
+          "declaration": {
+            "KEY_CODE": 2,
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_CANNON_FORT_PARASITE_TOP_CANNON",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 1
+            },
+            "ACTIVE": {
+              "$symbol": "FALSE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "NO_DROP": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "GAGE_BAR": {
+              "$symbol": "FALSE",
+              "$unsupported": "native/global value not resolved"
+            }
+          },
+          "positions": [
+            {
+              "choice": "1",
+              "kind": "AddStartPos",
+              "index": 4,
+              "position": [
+                2600,
+                0,
+                0
+              ],
+              "facingRight": false,
+              "lineId": 7,
+              "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+              "teamFlag": null,
+              "spawnNumber": 1,
+              "arguments": [
+                1,
+                [
+                  2600,
+                  0,
+                  0
+                ],
+                false,
+                7
+              ],
+              "sourcePc": 64
+            }
+          ]
+        },
+        {
+          "sourceOrder": "6",
+          "npc": "NPC_UNIT_ID.NUI_CANNON_FORT_PARASITE_BOTTOM_EYE",
+          "declaration": {
+            "KEY_CODE": 3,
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_CANNON_FORT_PARASITE_BOTTOM_EYE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 1
+            },
+            "ACTIVE": {
+              "$symbol": "FALSE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "NO_DROP": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "GAGE_BAR": {
+              "$symbol": "FALSE",
+              "$unsupported": "native/global value not resolved"
+            }
+          },
+          "positions": [
+            {
+              "choice": "1",
+              "kind": "AddStartPos",
+              "index": 4,
+              "position": [
+                2600,
+                0,
+                0
+              ],
+              "facingRight": false,
+              "lineId": 7,
+              "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+              "teamFlag": null,
+              "spawnNumber": 1,
+              "arguments": [
+                1,
+                [
+                  2600,
+                  0,
+                  0
+                ],
+                false,
+                7
+              ],
+              "sourcePc": 64
+            }
+          ]
+        },
+        {
+          "sourceOrder": "7",
+          "npc": "NPC_UNIT_ID.NUI_CANNON_FORT_PARASITE_BOTTOM_CANNON",
+          "declaration": {
+            "KEY_CODE": 4,
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_CANNON_FORT_PARASITE_BOTTOM_CANNON",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 1
+            },
+            "ACTIVE": {
+              "$symbol": "FALSE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "NO_DROP": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "GAGE_BAR": {
+              "$symbol": "FALSE",
+              "$unsupported": "native/global value not resolved"
+            }
+          },
+          "positions": [
+            {
+              "choice": "1",
+              "kind": "AddStartPos",
+              "index": 4,
+              "position": [
+                2600,
+                0,
+                0
+              ],
+              "facingRight": false,
+              "lineId": 7,
+              "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+              "teamFlag": null,
+              "spawnNumber": 1,
+              "arguments": [
+                1,
+                [
+                  2600,
+                  0,
+                  0
+                ],
+                false,
+                7
+              ],
+              "sourcePc": 64
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "cameraSamples": [
+    {
+      "id": "entry",
+      "position": [
+        336.712,
+        380,
+        0
+      ],
+      "lineId": 9,
+      "lineSet": 0,
+      "tangent": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "line-0",
+      "position": [
+        1900.0,
+        520.0,
+        0.0
+      ],
+      "lineId": 0,
+      "lineSet": 0,
+      "tangent": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "line-1",
+      "position": [
+        2000.0,
+        300.0,
+        0.0
+      ],
+      "lineId": 1,
+      "lineSet": 0,
+      "tangent": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "line-2",
+      "position": [
+        700.0,
+        620.0,
+        0.0
+      ],
+      "lineId": 2,
+      "lineSet": 0,
+      "tangent": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "line-3",
+      "position": [
+        1150.0,
+        690.0,
+        0.0
+      ],
+      "lineId": 3,
+      "lineSet": 0,
+      "tangent": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "line-4",
+      "position": [
+        1600.0,
+        760.0,
+        0.0
+      ],
+      "lineId": 4,
+      "lineSet": 0,
+      "tangent": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "line-5",
+      "position": [
+        700.0,
+        140.0,
+        0.0
+      ],
+      "lineId": 5,
+      "lineSet": 0,
+      "tangent": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "line-6",
+      "position": [
+        1150.0,
+        70.0,
+        0.0
+      ],
+      "lineId": 6,
+      "lineSet": 0,
+      "tangent": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "line-7",
+      "position": [
+        2000.0,
+        0.0,
+        0.0
+      ],
+      "lineId": 7,
+      "lineSet": 0,
+      "tangent": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "line-8",
+      "position": [
+        1975.0,
+        900.0,
+        0.0
+      ],
+      "lineId": 8,
+      "lineSet": 0,
+      "tangent": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "line-9",
+      "position": [
+        150.0,
+        380.0,
+        0.0
+      ],
+      "lineId": 9,
+      "lineSet": 0,
+      "tangent": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "line-10",
+      "position": [
+        250.0,
+        860.0,
+        0.0
+      ],
+      "lineId": 10,
+      "lineSet": 0,
+      "tangent": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "music": [
+    "Music015_Boss.ogg"
+  ],
+  "ambience": [
+    "Amb_Altera_BelowTunnel.ogg"
+  ],
+  "unrenderedObjects": [],
+  "meshGaps": [
+    {
+      "world": "WI_ALTERA_BELOW_TUNNEL_STAGE4",
+      "object": "object-70",
+      "mesh": "Altera_Below_Tunnel_bs_Ground1.Y",
+      "error": "Missing or ambiguous original dependency: Field_Altera_Ruin_Of_Elf_of_Road4.dds"
+    }
+  ],
+  "renderEvidence": "Original static geometry. Camera samples use source ground tangents; original client camera and world-layer composition are not verified.",
+  "sourceV16Scene": {
+    "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\native-altera-v16\\WI_ALTERA_BELOW_TUNNEL_STAGE4\\scene.json",
+    "sha256": "a2c3a94e0ce914ef44e8e0b637bb96ea5cd879ec1b73176212c681f5139dacae"
+  },
+  "sourceRepairBoundary": "Original KSM world-object declared animation at t=0; no source collision/spawn/mesh edit, pixel repaint, or animated playback admission.",
+  "materialRecoveryR1479": {
+    "schema": "EXACT_ORIGINAL_ASSIGNED_MATERIAL_GROUP_RECOVERY_R1479",
+    "previousScene": {
+      "path": "D:\\elsword_pixel\\unity\\Assets\\Resources\\Pixel\\dungeons\\altera-below-tunnel\\data\\028744139a4604d15b9e1422528dd151b1a9623e7ad3a51f40f9c29ba39c6ff9.bytes",
+      "bytes": 77228,
+      "sha256": "028744139a4604d15b9e1422528dd151b1a9623e7ad3a51f40f9c29ba39c6ff9"
+    },
+    "previousGeometry": {
+      "path": "D:\\elsword_pixel\\unity\\Assets\\Resources\\Pixel\\dungeons\\altera-below-tunnel\\data\\3ce41a3ec9dcd7f28cca7aac5943cd06215a53cc3811112cf062fcf34867bd13.bytes",
+      "bytes": 79320,
+      "sha256": "3ce41a3ec9dcd7f28cca7aac5943cd06215a53cc3811112cf062fcf34867bd13"
+    },
+    "sourceWorld": {
+      "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\source\\altera-v16\\worlds\\WI_ALTERA_BELOW_TUNNEL_STAGE4.json",
+      "bytes": 90579,
+      "sha256": "e223a0f700228e1f2e62ed6c54a89f07d669d43b84b91a7f6db08fa0ec211d8f"
+    },
+    "historicalMeshGapsRetained": true,
+    "recoveredObjects": [
+      {
+        "name": "Altera_Below_Tunnel_bs_Ground1.Y",
+        "sourceObject": "object-70",
+        "sourceMesh": {
+          "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\core-user-playtest-corrections-r1417\\Below-floor-readonly-diagnosis-r1479-r1\\original-members\\Altera_Below_Tunnel_bs_Ground1.Y",
+          "bytes": 60795,
+          "sha256": "f3c088f1fadef7282f4929d11165ed601d78bdc754147d73fdb3b95fb14d11e6"
+        },
+        "parts": 22,
+        "sourceFacesRecovered": 2468,
+        "trianglesRecovered": 2468,
+        "sourceFacesStillMissing": 0,
+        "completeAssignedMaterialGeometry": true,
+        "unusedTextureDeclarationsIgnored": true,
+        "sourceObjectDeclaration": {
+          "id": "object-70",
+          "kind": "CreateObjectMesh",
+          "sourcePc": 405,
+          "declarations": [
+            {
+              "callee": "SetXMesh",
+              "arguments": [
+                "Altera_Below_Tunnel_bs_Ground1.Y"
+              ],
+              "pc": 411
+            },
+            {
+              "callee": "SetXMeshLOD",
+              "arguments": [
+                "Altera_Below_Tunnel_bs_Ground1.Y"
+              ],
+              "pc": 416
+            },
+            {
+              "callee": "SetLayer",
+              "arguments": [
+                {
+                  "symbol": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+                  "resolved": false
+                }
+              ],
+              "pc": 422
+            },
+            {
+              "callee": "SetPos",
+              "arguments": [
+                [
+                  0,
+                  0,
+                  0
+                ]
+              ],
+              "pc": 431
+            },
+            {
+              "callee": "SetOriginalColorFactor",
+              "arguments": [
+                [
+                  1,
+                  1,
+                  1,
+                  1
+                ]
+              ],
+              "pc": 441
+            },
+            {
+              "callee": "SetColorFactor",
+              "arguments": [
+                [
+                  1,
+                  1,
+                  1,
+                  1
+                ]
+              ],
+              "pc": 451
+            },
+            {
+              "callee": "SetCanHide",
+              "arguments": [
+                false,
+                false
+              ],
+              "pc": 457
+            },
+            {
+              "callee": "SetNotRenderWhenHidden",
+              "arguments": [
+                false
+              ],
+              "pc": 462
+            },
+            {
+              "callee": "GetRenderParam",
+              "arguments": [],
+              "pc": 466
+            },
+            {
+              "callee": "SetFog",
+              "arguments": [
+                3400,
+                15400,
+                -10000,
+                10000,
+                [
+                  0.109804,
+                  0.27451,
+                  0.556863,
+                  1
+                ],
+                0.27
+              ],
+              "pc": 482
+            }
+          ],
+          "renderParameters": {},
+          "nativePosition": [
+            0,
+            0,
+            0
+          ],
+          "nativeScale": null,
+          "rotation": null,
+          "useWorldColor": true,
+          "useWorldColorEvidence": "fixedV5 CX2WorldObject constructor m_bUseWorldColor(true); blob 56ecae457beed4c973f4d393187dcfb1a604d0b8; target client unmeasured",
+          "mesh": "Altera_Below_Tunnel_bs_Ground1.Y",
+          "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+          "colorFactor": [
+            1,
+            1,
+            1,
+            1
+          ]
+        }
+      }
+    ],
+    "remainingAssignedMaterialGroups": [],
+    "sourceBoundary": "Original DirectX authored triangles, frame transforms, UVs and object tint/fog/layer retained; unused missing texture declarations cannot discard used groups; missing used Road4 groups remain explicitly unresolved. No substitute texture or synthetic terrain."
+  }
+}

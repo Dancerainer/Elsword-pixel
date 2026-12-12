@@ -67,6 +67,10 @@ namespace ElswordPixel {
                 case "NUI_WATERWAY_GATE":
                     return ImpactTone.DenseMetal;
                 case "NUI_ALTERA_MINE":
+                case "NUI_ALARM_SYSTEM_A":
+                case "NUI_ALARM_SYSTEM_B":
+                case "NUI_ALARM_SYSTEM_C":
+                case "NUI_ALARM_SYSTEM_C_MOVE":
                 case "NUI_BARRIERMACHINE_FIRE":
                 case "NUI_BARRIERMACHINE_ICE":
                 case "NUI_BEE_NASOD":
@@ -113,6 +117,10 @@ namespace ElswordPixel {
                 case "NUI_NASOD_MINER_FAT_C_AIR":
                 case "NUI_NASOD_MINER_THIN":
                 case "NUI_NASOD_MINER_THIN_AIR":
+                case "NUI_NASOD_MINER_FAT_C_DEFECT":
+                case "NUI_NASOD_MINER_FAT_C_DEFECT_DIE":
+                case "NUI_NASOD_MINER_THIN_DEFECT":
+                case "NUI_NASOD_MINER_THIN_DEFECT_DIE":
                 case "NUI_NASOD_MOUSE":
                 case "NUI_NASOD_MOUSE_HOUSE":
                 case "NUI_NASOD_RAIL":

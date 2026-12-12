@@ -12,12 +12,12 @@ namespace ElswordPixel {
             switch(action) {
                 case "pause": case "result": case "touch": case "sound": case "loadout":
                 case "guide": case "settings": case "dungeons": case "equip-selected":
-                case "skill-prev": case "skill-next": return true;
+                case "skill-prev": case "skill-next": case "profession-open": case "profession-close": return true;
             }
-            return action.StartsWith("settings-",System.StringComparison.Ordinal) || action.StartsWith("dungeon-",System.StringComparison.Ordinal) ||
+            return action.StartsWith("update-",System.StringComparison.Ordinal) || action.StartsWith("settings-",System.StringComparison.Ordinal) || action.StartsWith("dungeon-",System.StringComparison.Ordinal) ||
                 action.StartsWith("menu-",System.StringComparison.Ordinal) || action.StartsWith("region:",System.StringComparison.Ordinal) ||
                 action.StartsWith("filter:",System.StringComparison.Ordinal) || action.StartsWith("slot:",System.StringComparison.Ordinal) ||
-                action.StartsWith("choose:",System.StringComparison.Ordinal);
+                action.StartsWith("choose:",System.StringComparison.Ordinal) || action.StartsWith("profession-select:",System.StringComparison.Ordinal);
         }
 
         // Content stays inside the phone's safe area. Its background and pointer
@@ -51,6 +51,7 @@ namespace ElswordPixel {
         }
 
         void PrepareMenuLayout() {
+            PrepareProfessionMenu();
             foreach (string name in new[]{"Menu Root", "Dungeon Root"}) {
                 var face = safeRoot.Find(name).GetComponent<Image>();
                 var background = face.color;
@@ -126,7 +127,7 @@ namespace ElswordPixel {
         static readonly string[] coveredDuringClear={
             "Pause Button","Progress Track","Progress Fill","Dungeon Panel","Dungeon Accent","Zone","Title","Mission",
             "Touch Toggle","Sound Button","Loadout Button","Guide Button","Dungeon Button","Command Input","Link Window","Skill Phase",
-            "Keyboard battle controls","Potion rack"
+            "Keyboard battle controls","Potion rack","Battle effects"
         };
         readonly List<GameObject> restoreAfterClear=new List<GameObject>();
         RectTransform clearCard,rankStamp;
@@ -223,7 +224,8 @@ namespace ElswordPixel {
             float age=Time.unscaledTime-clearStart;
             if(shownClear!=score){
                 foreach(string name in coveredDuringClear)HideDuringClear(safeRoot.Find(name));
-                foreach(Transform control in touchHUD)if(control!=battleStick.transform)HideDuringClear(control);
+                // Movement and jumping remain available while the score is revealed.
+                foreach(Transform control in touchHUD)if(control!=battleStick.transform&&control!=touchJump)HideDuringClear(control);
                 shownClear=score;clearSettled=false;
                 clearReturnLabel.text=KeyboardMode?"MAP [ENTER]":"MAP  >";
                 clearReturnLabel.fontSize=KeyboardMode?10:12;

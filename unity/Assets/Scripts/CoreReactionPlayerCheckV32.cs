@@ -37,13 +37,10 @@ namespace ElswordPixel {
   static readonly int[] Rooms={0,0,0,0,0,2,2,2,2},Encounters={0,0,0,1,1,0,0,1,2},Indices={0,2,14,25,32,5,7,30,41};
   readonly Dictionary<Enemy,DrawSeen> draws=new Dictionary<Enemy,DrawSeen>();readonly HashSet<string> captureKeys=new HashSet<string>();
   int[] selectedSlots;double nextWaitLog;DemoScene scene;GameModel game;Enemy target;CaseRow current;Report report=new Report();string output;bool finished,pairRender,backgroundBefore;double started;int worldFrame=-1;RenderTexture observationTarget;
-#if UNITY_EDITOR
-  [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)]
-#endif
-  static void Attach(){
+  [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)] static void Attach(){
    var args=Environment.GetCommandLineArgs();int flags=0,outputs=0,subsets=0;string path=null,slots=null;for(int i=0;i<args.Length;i++){if(args[i]==Flag)flags++;if(args[i]==OutFlag){outputs++;if(i+1<args.Length)path=args[++i];}if(args[i]==SlotsFlag){subsets++;if(i+1<args.Length)slots=args[++i];}}
    if(flags==0)return;
-   try{Need(flags==1&&outputs==1&&subsets<=1&&(subsets==0||!string.IsNullOrEmpty(slots))&&!string.IsNullOrEmpty(path),"Exactly one explicit check/output flag required");Need(!Application.isEditor&&SystemInfo.graphicsDeviceType!=UnityEngine.Rendering.GraphicsDeviceType.Null,"Standalone GPU required; batchmode allowed, nographics forbidden");string full=Path.GetFullPath(path);Need(full.StartsWith(System.Environment.GetFolderPath(System.Environment.SpecialFolder.UserProfile) + @"\.codex\runtime-drafts\",StringComparison.OrdinalIgnoreCase),"Output must be an owned C runtime-drafts child");Need(!Directory.Exists(full)&&!File.Exists(full),"Fresh output required");var chosen=ParseSlots(slots);Directory.CreateDirectory(full);var check=new GameObject("Explicit controlled Core physical-body check V32").AddComponent<CoreReactionPlayerCheckV32>();check.output=full;check.selectedSlots=chosen;}
+   try{Need(flags==1&&outputs==1&&subsets<=1&&(subsets==0||!string.IsNullOrEmpty(slots))&&!string.IsNullOrEmpty(path),"Exactly one explicit check/output flag required");Need(!Application.isEditor&&SystemInfo.graphicsDeviceType!=UnityEngine.Rendering.GraphicsDeviceType.Null,"Standalone GPU required; batchmode allowed, nographics forbidden");string full=Path.GetFullPath(path);Need(full.StartsWith(@"ProjectInputs/runtime-drafts\",StringComparison.OrdinalIgnoreCase),"Output must be an owned C runtime-drafts child");Need(!Directory.Exists(full)&&!File.Exists(full),"Fresh output required");var chosen=ParseSlots(slots);Directory.CreateDirectory(full);var check=new GameObject("Explicit controlled Core physical-body check V32").AddComponent<CoreReactionPlayerCheckV32>();check.output=full;check.selectedSlots=chosen;}
    catch(Exception e){Debug.LogException(e);Application.Quit(2);}
   }
   static int[] ParseSlots(string value){

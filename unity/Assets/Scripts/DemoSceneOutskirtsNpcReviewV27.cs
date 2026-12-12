@@ -36,10 +36,7 @@ namespace ElswordPixel {
   }
   OutskirtsNpcReviewPlanV27 outskirtsNpcPlanV27;OutskirtsNpcPlayerReportV27 outskirtsNpcReportV27;string outskirtsNpcReportPathV27;
   readonly List<OutskirtsNpcObservationV27> outskirtsNpcRowsV27=new List<OutskirtsNpcObservationV27>();
-#if UNITY_EDITOR
-  [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)]
-#endif
-  static void StartOutskirtsNpcReviewV27(){
+  [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)] static void StartOutskirtsNpcReviewV27(){
    var args=Environment.GetCommandLineArgs();if(Array.IndexOf(args,"--feedback-v27-outskirts-npc-review")<0)return;
    if(Array.IndexOf(args,"--feedback-v25-npc-review")>=0||Array.IndexOf(args,"--feedback-v25-npc-combat-review")>=0||Array.IndexOf(args,"--feedback-review")>=0||Array.IndexOf(args,"--smoke")>=0||Array.IndexOf(args,"--feedback-v26-waterway-npc-review")>=0)throw new InvalidOperationException("Independent Outskirts review cannot share another fixture");
    var scene=FindObjectOfType<DemoScene>();if(!scene)throw new InvalidOperationException("Outskirts review needs real DemoScene");scene.StartCoroutine(scene.GuardOutskirtsNpcReviewV27());

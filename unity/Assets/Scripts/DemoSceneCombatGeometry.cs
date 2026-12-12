@@ -3,7 +3,7 @@ using System.Collections.Generic;
 using UnityEngine;
 namespace ElswordPixel {
     public sealed partial class DemoScene {
-        const float SwordRibbonLifetime=.14f;
+        const float SwordRibbonLifetime=.155f;
         const float SwordRibbonEdgeFrames=2;
         bool showCollisionReview;
         Material combatLineMaterial;
@@ -24,6 +24,38 @@ namespace ElswordPixel {
         int swordRibbonFacing,swordRibbonRoom=-1,swordRibbonStrip,swordRibbonWindow=-1;
         bool swordRibbonObserved;
         RoomDefinition swordRibbonRoomData;
+        GameModel lastTrailGame;
+        float trailPresentationTime,trailFrameDelta;
+        void AdvanceTrailClock(){
+            // Both blade layers share the interpolated simulation clock. A slow
+            // display frame or a second draw of the same pose must not erase a cut.
+            float now=game.elapsed+(previousRoom==game.room?(RenderAlpha-1)/60f:0);
+            trailFrameDelta=lastTrailGame==game&&!game.paused&&game.hitstop<=0?
+                Mathf.Clamp(now-trailPresentationTime,0,.1f):0;
+            lastTrailGame=game;trailPresentationTime=now;
+        }
+        float ActiveSwordRibbonLifetime {get{return game!=null&&game.IsBladeMaster?.18f:SwordRibbonLifetime;}}
+        bool BmSkillSwordTrail(string id){
+            if(!game.IsBladeMaster)return false;
+            switch(id){
+                case "bm-flame-sword":case "bm-fatal-wound":case "bm-cut-tendon":case "bm-shadow-step-thrust":
+                case "bm-berserker-blade":case "bm-shockwave-divider":case "bm-shockwave-cutter":
+                case "bm-finishing-slash":case "bm-hypersonic-stab":case "bm-sonic-slash":
+                case "bm-wolf-hit":case "bm-giga-drive":case "bm-bloody-accel":
+                case "bm-extreme-attack":case "bm-extreme-finish":return true;
+                default:return false;
+            }
+        }
+        int SwordWindowCount(AnimationData clip){if(BmSkillSwordTrail(clip.id))return 1;var t=game.IsBladeMaster?game.GetActionTiming(clip.id):null;return t!=null?t.hitWindows.Count:clip.hits==null?0:clip.hits.Length;}
+        void SwordWindowData(AnimationData clip,int index,out float start,out float end,out bool sword){
+            // Special actives deal damage through independent source emitters.
+            // Their blade history is visual only and never adds a melee hit box.
+            if(BmSkillSwordTrail(clip.id)){start=0;end=clip.duration;sword=true;return;}
+            var t=game.IsBladeMaster?game.GetActionTiming(clip.id):null;string[] boxes;bool damage;
+            if(t!=null){var h=t.hitWindows[index];start=h.start;end=h.end;damage=h.damageDefined;boxes=h.enabledAttackBoxes;}
+            else{var h=clip.hits[index];start=h.start;end=h.end;damage=h.damageDefined;boxes=h.enabledAttackBoxes;}
+            sword=damage&&(boxes==null||boxes.Length==0);if(damage&&boxes!=null)foreach(var box in boxes)if(string.Equals(box,"Sword",StringComparison.OrdinalIgnoreCase))sword=true;
+        }
 
         Material CombatMaterial(){
             if(!combatLineMaterial){combatLineMaterial=new Material(Shader.Find("Sprites/Default"));combatLineMaterial.name="Combat ribbon / vertex fade";combatLineMaterial.mainTexture=Texture2D.whiteTexture;}
@@ -46,15 +78,25 @@ namespace ElswordPixel {
         // just as it does in the model. Foot-only and effect-only windows are excluded.
         float SwordWindowPadding(AnimationData clip){
             // Command animation follows through outside its damage frames.
-            return clip.command!=null && clip.fps>0 ? SwordRibbonEdgeFrames/clip.fps : 0;
+            var timing=game.IsBladeMaster?game.GetActionTiming(clip.id):null;
+            return (timing!=null?timing.command!=null:clip.command!=null) && clip.fps>0 ? SwordRibbonEdgeFrames/clip.fps : 0;
         }
         int SwordWindow(AnimationData clip,float clock){
+            // The aerial XZ release has an active sword box but no source
+            // SLASH_TRACE. Its visible stroke is the detached ShockWave.
+            if(clip.id=="bm-dash-air-xz")return -1;
+            if(BmSkillSwordTrail(clip.id)){
+                if(clock<0||clock>clip.duration)return -1;
+                float step=clip.fps>0?1/clip.fps:1f/60;
+                if(!BladeGeometry(clip,Mathf.Max(0,clock-step),out var a,out var b)||!BladeGeometry(clip,Mathf.Min(clip.duration,clock+step),out var c,out var d))return -1;
+                // Suppress idle/charge jitter while retaining a thrust travelling
+                // with the actor and real wrist or blade rotation during a cut.
+                return (d-b).sqrMagnitude>=4||(c-a).sqrMagnitude>=4||Vector2.Angle(b-a,d-c)>=6||Mathf.Abs(game.player.vx)>120?0:-1;
+            }
             float padding=SwordWindowPadding(clip);
-            if(clip.hits==null)return -1;
-            for(int i=0;i<clip.hits.Length;i++){
-                var hit=clip.hits[i];if(!hit.damageDefined||clock<hit.start-padding-.000001f||clock>hit.end+padding+.000001f)continue;
-                if(hit.enabledAttackBoxes==null||hit.enabledAttackBoxes.Length==0)return i;
-                foreach(string box in hit.enabledAttackBoxes)if(string.Equals(box,"Sword",StringComparison.OrdinalIgnoreCase))return i;
+            for(int i=0;i<SwordWindowCount(clip);i++){
+                SwordWindowData(clip,i,out float start,out float end,out bool sword);
+                if(sword&&clock>=start-padding-.000001f&&clock<=end+padding+.000001f)return i;
             }
             return -1;
         }
@@ -108,27 +150,27 @@ namespace ElswordPixel {
             swordRibbonTimes.Add(to);
         }
         void UpdateSwordRibbon(){
-            EnsureSwordRibbon();if(!game.paused&&game.hitstop<=0)swordRibbonAge+=Time.unscaledDeltaTime;
+            EnsureSwordRibbon();swordRibbonAge+=trailFrameDelta;
             float clock=RenderPlayerClock;Vector2 actor=RenderPlayerPosition;int facing=game.player.facing;
             bool reset=swordRibbonRoom!=game.room||game.CurrentRoom!=swordRibbonRoomData||game.elapsed+.0001f<swordRibbonModelTime
                 ||(swordRibbonObserved&&(actor-swordRibbonActor).sqrMagnitude>160*160);
             if(reset){swordRibbonSamples.Clear();swordRibbonObserved=false;swordRibbonWindow=-1;swordRibbonStrip++;}
-            for(int i=swordRibbonSamples.Count-1;i>=0;i--)if(swordRibbonAge-swordRibbonSamples[i].born>=SwordRibbonLifetime)swordRibbonSamples.RemoveAt(i);
+            for(int i=swordRibbonSamples.Count-1;i>=0;i--)if(swordRibbonAge-swordRibbonSamples[i].born>=ActiveSwordRibbonLifetime)swordRibbonSamples.RemoveAt(i);
             Library library;AnimationData clip=null;
-            bool hasClip=libraries.TryGetValue(catalog.hero.id,out library)&&library.clips.TryGetValue(game.player.clip,out clip);
+            bool hasClip=libraries.TryGetValue(ActiveHeroArt.id,out library)&&library.clips.TryGetValue(game.player.clip,out clip);
             bool discontinuity=!swordRibbonObserved||game.player.clip!=swordRibbonClip||facing!=swordRibbonFacing||clock+.00001f<swordRibbonClock;
             if(discontinuity){swordRibbonWindow=-1;swordRibbonStrip++;}
-            if(!game.paused&&hasClip&&clip.hits!=null&&clip.hits.Length>0){
+            if(!game.paused&&hasClip&&SwordWindowCount(clip)>0){
                 // Frozen animation clocks generate no samples, even at 120 Hz rendering.
                 if(discontinuity)AppendSwordSample(clip,clock,actor,facing,swordRibbonAge);
                 else if(clock>swordRibbonClock+.000001f){
-                    swordRibbonTimes.Clear();float from=Mathf.Max(swordRibbonClock,clock-SwordRibbonLifetime);
+                    swordRibbonTimes.Clear();float from=Mathf.Max(swordRibbonClock,clock-ActiveSwordRibbonLifetime);
                     CollectBladeSubsteps(clip,from,clock);
                     // Retain exact contact edges; a short source window must not
                     // vanish merely because its endpoints fall between 60 Hz ticks.
                     float padding=SwordWindowPadding(clip);
-                    if(clip.hits!=null)foreach(var hit in clip.hits){
-                        float start=hit.start-padding,end=hit.end+padding;
+                    for(int h=0;h<SwordWindowCount(clip);h++){
+                        SwordWindowData(clip,h,out float start,out float end,out bool sword);if(!sword)continue;start-=padding;end+=padding;
                         if(start>from&&start<clock)swordRibbonTimes.Add(start);
                         if(end>from&&end<clock)swordRibbonTimes.Add(end);
                     }
@@ -142,18 +184,25 @@ namespace ElswordPixel {
         void BuildSwordRibbonMesh(){
             swordRibbonVertices.Clear();swordRibbonColors.Clear();swordRibbonUV.Clear();swordRibbonTriangles.Clear();
             for(int i=0;i<swordRibbonSamples.Count;i++){
-                var sample=swordRibbonSamples[i];float fade=1-Mathf.Clamp01((swordRibbonAge-sample.born)/SwordRibbonLifetime);fade*=fade;
+                var sample=swordRibbonSamples[i];float fade=1-Mathf.Clamp01((swordRibbonAge-sample.born)/ActiveSwordRibbonLifetime);fade*=fade;
                 // Leave the fingers clear and keep a thin rim of light along the cutting tip.
                 Vector3 hilt=swordRibbonObject.transform.InverseTransformPoint(ProjectNativePoint(sample.bladeBase));
                 Vector3 tip=swordRibbonObject.transform.InverseTransformPoint(ProjectNativePoint(sample.bladeTip));
-                swordRibbonVertices.Add(Vector3.Lerp(hilt,tip,.25f));swordRibbonVertices.Add(Vector3.Lerp(hilt,tip,.9f));swordRibbonVertices.Add(tip);
-                swordRibbonColors.Add(C(0xffbd79,.025f*fade));swordRibbonColors.Add(C(0xffda9e,.39f*fade));swordRibbonColors.Add(C(0xfff4d3,.8f*fade));
-                swordRibbonUV.Add(Vector2.zero);swordRibbonUV.Add(Vector2.right*.9f);swordRibbonUV.Add(Vector2.right);
+                const int stride=4;
+                if(game.IsBladeMaster){
+                    swordRibbonVertices.Add(Vector3.Lerp(hilt,tip,.18f));swordRibbonVertices.Add(Vector3.Lerp(hilt,tip,.68f));swordRibbonVertices.Add(Vector3.Lerp(hilt,tip,.88f));swordRibbonVertices.Add(tip);
+                    swordRibbonColors.Add(C(0x274e78,.06f*fade));swordRibbonColors.Add(C(0x65bce1,.48f*fade));swordRibbonColors.Add(C(0xc2f5ff,.88f*fade));swordRibbonColors.Add(C(0xffffff,fade));
+                    swordRibbonUV.Add(Vector2.zero);swordRibbonUV.Add(Vector2.right*.68f);swordRibbonUV.Add(Vector2.right*.88f);swordRibbonUV.Add(Vector2.right);
+                }else{
+                    swordRibbonVertices.Add(Vector3.Lerp(hilt,tip,.23f));swordRibbonVertices.Add(Vector3.Lerp(hilt,tip,.67f));swordRibbonVertices.Add(Vector3.Lerp(hilt,tip,.89f));swordRibbonVertices.Add(tip);
+                    swordRibbonColors.Add(C(0xc4552c,.04f*fade));swordRibbonColors.Add(C(0xffad52,.44f*fade));swordRibbonColors.Add(C(0xffe8a4,.84f*fade));swordRibbonColors.Add(C(0xfffbe5,fade));
+                    swordRibbonUV.Add(Vector2.zero);swordRibbonUV.Add(Vector2.right*.67f);swordRibbonUV.Add(Vector2.right*.89f);swordRibbonUV.Add(Vector2.right);
+                }
                 if(i>0&&sample.strip==swordRibbonSamples[i-1].strip){
-                    int p=(i-1)*3;
-                    for(int band=0;band<2;band++,p++){
-                        swordRibbonTriangles.Add(p);swordRibbonTriangles.Add(p+1);swordRibbonTriangles.Add(p+3);
-                        swordRibbonTriangles.Add(p+3);swordRibbonTriangles.Add(p+1);swordRibbonTriangles.Add(p+4);
+                    int p=(i-1)*stride;
+                    for(int band=0;band<stride-1;band++,p++){
+                        swordRibbonTriangles.Add(p);swordRibbonTriangles.Add(p+1);swordRibbonTriangles.Add(p+stride);
+                        swordRibbonTriangles.Add(p+stride);swordRibbonTriangles.Add(p+1);swordRibbonTriangles.Add(p+stride+1);
                     }
                 }
             }
@@ -169,7 +218,7 @@ namespace ElswordPixel {
                 line.SetPosition(0,ProjectNativePoint(new Vector3(box.left,box.bottom,0)));line.SetPosition(1,ProjectNativePoint(new Vector3(box.right,box.bottom,0)));line.SetPosition(2,ProjectNativePoint(new Vector3(box.right,box.top,0)));line.SetPosition(3,ProjectNativePoint(new Vector3(box.left,box.top,0)));line.SetPosition(4,ProjectNativePoint(new Vector3(box.left,box.bottom,0)));
             }
         }
-        void OnDestroy(){DisposeContactClips();DisposeGlassCurtain();DisposeMonsterPixelViewsV53();DisposeCombatFeedback();CancelMobileRoomWarmup();DisposeBendersViewsV36();DisposeBattleControls();DisposeBeastsV45();DisposeSourceReactionInkV45();DisposeBatBPaintV41();DisposeRubenForestPaintV40();try{if(plainProductSessionR1320)DisposePlainProductR1320(false);}finally{
+        void OnDestroy(){DisposeHeroExpressions();DisposeTrapArt();DisposeContactClips();DisposeGlassCurtain();DisposeMonsterPixelViewsV53();DisposeCombatFeedback();CancelMobileRoomWarmup();DisposeBendersViewsV36();DisposeBattleControls();DisposeBeastsV45();DisposeSourceReactionInkV45();DisposeBatBPaintV41();DisposeRubenForestPaintV40();try{if(plainProductSessionR1320)DisposePlainProductR1320(false);}finally{
             try{if(battleProductSessionR1325)DisposeBattleProductR1325(false);}
             finally{
             try{if(cargoProductSessionR1288)DisposeCargoProductR1288(false);}

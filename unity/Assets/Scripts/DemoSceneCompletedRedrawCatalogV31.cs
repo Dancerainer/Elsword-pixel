@@ -6,14 +6,12 @@ using UnityEngine;
 
 namespace ElswordPixel {
  public sealed partial class DemoScene {
-  // The delta records its original authoring catalog. This edition pins a scoped copy.
+  // Keep Pixel/runtime-catalog unchanged. Optional product routes continue to
   // inspect its original bytes and the Mine2 capture keeps its original DTO.
   const string CompletedRedrawCatalogResourceV31="Pixel/feedback-v29/completed-started7/catalog-delta";
   const string CompletedRedrawCatalogBaseHashV31="05a8b62aaa462f4e57de18c6bbeee89a62190dab7caf79e6d2f62203877b97b3";
   const string CompletedRedrawCatalogDeltaHashV31="5a29824d85b8dff23d629af511596f1d89ca41da3f747ac84e11806e9f0eef0c";
   const int CompletedRedrawCatalogBaseBytesV31=41191929;
-  const string ReleaseCatalogHash="8be5db6ffc7de940412fda359ee7c9bb0b0fa32768d6210e037ff8850cdf839e";
-  const int ReleaseCatalogBytes=22291357;
   const int CompletedRedrawCatalogDeltaBytesV31=6075678;
   bool completedRedrawCatalogAppliedV31;
 
@@ -49,13 +47,13 @@ namespace ElswordPixel {
    CompletedRedrawNeedV31(!string.IsNullOrEmpty(npc)&&!string.IsNullOrEmpty(state),"complete NPC/state key");return npc+"\n"+state;
   }
   static void CompletedRedrawBaseShapeV31(ArtCatalog value){
-   CompletedRedrawNeedV31(value!=null&&value.dungeons!=null&&value.dungeons.Length==ReleaseDungeonIds.Length&&value.stages!=null&&value.stages.Length==ReleaseRoomCount&&value.monsters!=null&&value.monsters.Length==60&&value.effects!=null&&value.effects.Length==75&&value.npcContentSets!=null&&value.npcContentSets.Length==ReleaseContentSetCount,"release route, library and content-set counts");
+   CompletedRedrawNeedV31(value!=null&&value.dungeons!=null&&value.dungeons.Length==12&&value.stages!=null&&value.stages.Length==35&&value.monsters!=null&&value.monsters.Length==92&&value.effects!=null&&value.effects.Length==75&&value.npcContentSets!=null&&value.npcContentSets.Length==8,"original Main route/library/content-set counts");
   }
-  // Apply the original reviewed delta before creating frames or running the content validators.
+  // Called after the product baselines and before frame creation or rule admission.
   ArtCatalog ApplyCompletedRedrawCatalogV31(CatalogDigest digest,string baseText,ArtCatalog original){
    completedRedrawCatalogAppliedV31=false;fairySourceSoundAppliedV34=false;CompletedRedrawBaseShapeV31(original);
-   CompletedRedrawNeedV31(baseText!=null,"release catalog resource");
-   CompletedRedrawNeedV31(digest.Matches(ReleaseCatalogBytes,ReleaseCatalogHash),"Ruben and Elder catalog identity");
+   CompletedRedrawNeedV31(baseText!=null,"original Main catalog resource");
+   CompletedRedrawNeedV31(digest.Matches(CompletedRedrawCatalogBaseBytesV31,CompletedRedrawCatalogBaseHashV31),"original Main raw catalog identity");
    var asset=Resources.Load<TextAsset>(CompletedRedrawCatalogResourceV31);CompletedRedrawNeedV31(asset,"completed art delta resource");var bytes=asset.bytes;
    CompletedRedrawNeedV31(bytes.Length==CompletedRedrawCatalogDeltaBytesV31&&CompletedRedrawHashV31(bytes)==CompletedRedrawCatalogDeltaHashV31,"completed art delta identity");
    var delta=JsonUtility.FromJson<CompletedRedrawDeltaV31>(Encoding.UTF8.GetString(bytes));

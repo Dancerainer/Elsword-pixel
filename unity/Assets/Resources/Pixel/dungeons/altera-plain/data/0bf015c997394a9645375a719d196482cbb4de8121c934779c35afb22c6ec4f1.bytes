@@ -1,0 +1,66 @@
+{
+  "schema": "plain-three-actual-original-callback-points-r1315",
+  "points": [
+    {
+      "npc": "NUI_NASOD_WATCH",
+      "state": "NASOD_WATCH_ATTACK",
+      "animation": "AttackA_Fire",
+      "callback": "NASOD_WATCH_ATTACK_FRAME_MOVE",
+      "bone": "Dummy1_Eye",
+      "motionSha256": "7fdf655ac83a38104a2aa93bbc3cd42c6c05489ff3435a0d1f1d4b3c72f0b758",
+      "luaSha256": "ff045cd8cfd9d0c022d2abbf85d3ca3d6c38f5cd7e7bf2e241a65f7f4e2b31db",
+      "callbackWordsSha256": "76992415bccd68861b683a6b54a7d43aeae6b573704d621c22a5495119af700d",
+      "projection": "Author2D original event bone: source world minus animated root plus original reference root minus original textured/skinned render floor, times .28*UNIT_SCALE; existing owner facing/visualScale",
+      "actualOriginalPointProofSha256": "4b89ef2dc47057faacf29d19fb24ad02cbe4af5efc7af87964321bfd0c68a81b",
+      "at": 0.001,
+      "animationSpeed": 1,
+      "unitScale": 1,
+      "x": 9.213827938757357,
+      "y": 32.69967195155445,
+      "z": 0.05488582390753629
+    },
+    {
+      "npc": "NUI_NASOD_WATCH",
+      "state": "NASOD_WATCH_THUNDERBALL_ATTACK",
+      "animation": "AttackA_Fire",
+      "callback": "NASOD_WATCH_THUNDERBALL_ATTACK_FRAME_MOVE",
+      "bone": "Dummy1_Eye",
+      "motionSha256": "7fdf655ac83a38104a2aa93bbc3cd42c6c05489ff3435a0d1f1d4b3c72f0b758",
+      "luaSha256": "ff045cd8cfd9d0c022d2abbf85d3ca3d6c38f5cd7e7bf2e241a65f7f4e2b31db",
+      "callbackWordsSha256": "76992415bccd68861b683a6b54a7d43aeae6b573704d621c22a5495119af700d",
+      "projection": "Author2D original event bone: source world minus animated root plus original reference root minus original textured/skinned render floor, times .28*UNIT_SCALE; existing owner facing/visualScale",
+      "actualOriginalPointProofSha256": "4b89ef2dc47057faacf29d19fb24ad02cbe4af5efc7af87964321bfd0c68a81b",
+      "at": 0.001,
+      "animationSpeed": 1,
+      "unitScale": 1,
+      "x": 9.213827938757357,
+      "y": 32.69967195155445,
+      "z": 0.05488582390753629
+    },
+    {
+      "npc": "NUI_NASOD_DRILLER_CANNON",
+      "state": "NASOD_DRILLER_CANNON_ATTACK_C",
+      "animation": "AttackC_Fire",
+      "callback": "NASOD_DRILLER_CANNON_ATTACK_C_FRAME_MOVE",
+      "bone": "Dummy2_Cannon",
+      "motionSha256": "e6497edaea43dffe6bdd9a90eedd565df2ae2f71f23e01fe6db1dfb9f6d1feaa",
+      "luaSha256": "fc1cae6e7f7390c7d7af52dbf8b576e52c6e703924b3efdabac5649588e8879a",
+      "callbackWordsSha256": "76992415bccd68861b683a6b54a7d43aeae6b573704d621c22a5495119af700d",
+      "projection": "Author2D original event bone: source world minus animated root plus original reference root minus original textured/skinned render floor, times .28*UNIT_SCALE; existing owner facing/visualScale",
+      "actualOriginalPointProofSha256": "4b89ef2dc47057faacf29d19fb24ad02cbe4af5efc7af87964321bfd0c68a81b",
+      "at": 0.05,
+      "animationSpeed": 1,
+      "unitScale": 1.45,
+      "x": 50.45202537883252,
+      "y": 133.47707210776892,
+      "z": 3.1658458927331394
+    }
+  ],
+  "actualOriginalPointProof": {
+    "path": "C:/Users/shiry/.codex/runtime-drafts/plain-watch-driller-ksm-complete-bounded-parse-root-r1315-a1/actual-two-original-ksm-complete-bone-point-parse-r1315.json",
+    "sha256": "4b89ef2dc47057faacf29d19fb24ad02cbe4af5efc7af87964321bfd0c68a81b",
+    "bytes": 146950
+  },
+  "nativeParityProven": false,
+  "runtimeAdmitted": false
+}

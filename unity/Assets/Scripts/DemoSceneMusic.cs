@@ -78,9 +78,7 @@ namespace ElswordPixel {
             string uri=new Uri(Path.GetFullPath(path)).AbsoluteUri;
 #endif
             using(var request=UnityWebRequestMultimedia.GetAudioClip(uri,AudioType.OGGVORBIS)){
-#if !UNITY_ANDROID || UNITY_EDITOR
                 ((DownloadHandlerAudioClip)request.downloadHandler).compressed=compressed;
-#endif
                 yield return request.SendWebRequest();
                 if(request.result!=UnityWebRequest.Result.Success){
                     Debug.LogWarning("Unable to load interface audio "+name+": "+request.error);
@@ -103,9 +101,7 @@ namespace ElswordPixel {
                 host.transform.SetParent(transform,false);
                 interfaceAudio=host.AddComponent<AudioSource>();
                 interfaceAudio.playOnAwake=false;
-#if !UNITY_ANDROID || UNITY_EDITOR
                 interfaceAudio.ignoreListenerPause=true;
-#endif
                 interfaceAudio.spatialBlend=0;
                 interfaceAudio.priority=30;
             }

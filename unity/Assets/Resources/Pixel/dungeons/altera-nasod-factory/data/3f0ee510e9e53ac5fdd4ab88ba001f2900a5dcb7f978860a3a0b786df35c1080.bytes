@@ -1,0 +1,421 @@
+{
+  "id": "WI_ALTERA_NASOD_FACTORY_BOSS",
+  "unit": 0.28,
+  "offsetX": 32,
+  "offsetY": 54.0,
+  "width": 905,
+  "height": 1134,
+  "path": [
+    {
+      "lineId": 2,
+      "s": 0,
+      "length": 500.0,
+      "start": [
+        0,
+        140,
+        0
+      ],
+      "end": [
+        500,
+        140,
+        0
+      ],
+      "lineSet": 0
+    },
+    {
+      "lineId": 3,
+      "s": 500.0,
+      "length": 500.0,
+      "start": [
+        500,
+        140,
+        0
+      ],
+      "end": [
+        1000,
+        0,
+        0
+      ],
+      "lineSet": 0
+    },
+    {
+      "lineId": 4,
+      "s": 1000.0,
+      "length": 1000.0,
+      "start": [
+        1000,
+        0,
+        0
+      ],
+      "end": [
+        2000,
+        0,
+        0
+      ],
+      "lineSet": 0
+    },
+    {
+      "lineId": 5,
+      "s": 2000.0,
+      "length": 500.0,
+      "start": [
+        2000,
+        0,
+        0
+      ],
+      "end": [
+        2500,
+        140,
+        0
+      ],
+      "lineSet": 0
+    },
+    {
+      "lineId": 6,
+      "s": 2500.0,
+      "length": 500.0,
+      "start": [
+        2500,
+        140,
+        0
+      ],
+      "end": [
+        3000,
+        140,
+        0
+      ],
+      "lineSet": 0
+    }
+  ],
+  "surfaces": [
+    {
+      "id": 0,
+      "lineSet": 0,
+      "x1": 592.0,
+      "y1": 160.4,
+      "x2": 732.0000000000001,
+      "y2": 160.4,
+      "sourceStartX": 592.0,
+      "sourceEndX": 732.0000000000001,
+      "platform": true
+    },
+    {
+      "id": 1,
+      "lineSet": 0,
+      "x1": 172.0,
+      "y1": 160.4,
+      "x2": 312.0,
+      "y2": 160.4,
+      "sourceStartX": 172.0,
+      "sourceEndX": 312.0,
+      "platform": true
+    },
+    {
+      "id": 2,
+      "lineSet": 0,
+      "x1": 32.0,
+      "y1": 93.2,
+      "x2": 172.0,
+      "y2": 93.2,
+      "sourceStartX": 32.0,
+      "sourceEndX": 172.0,
+      "platform": false
+    },
+    {
+      "id": 3,
+      "lineSet": 0,
+      "x1": 172.0,
+      "y1": 93.2,
+      "x2": 312.0,
+      "y2": 54.0,
+      "sourceStartX": 172.0,
+      "sourceEndX": 312.0,
+      "platform": false
+    },
+    {
+      "id": 4,
+      "lineSet": 0,
+      "x1": 312.0,
+      "y1": 54.0,
+      "x2": 592.0,
+      "y2": 54.0,
+      "sourceStartX": 312.0,
+      "sourceEndX": 592.0,
+      "platform": false
+    },
+    {
+      "id": 5,
+      "lineSet": 0,
+      "x1": 592.0,
+      "y1": 54.0,
+      "x2": 732.0000000000001,
+      "y2": 93.2,
+      "sourceStartX": 592.0,
+      "sourceEndX": 732.0000000000001,
+      "platform": false
+    },
+    {
+      "id": 6,
+      "lineSet": 0,
+      "x1": 732.0000000000001,
+      "y1": 93.2,
+      "x2": 872.0000000000001,
+      "y2": 93.2,
+      "sourceStartX": 732.0000000000001,
+      "sourceEndX": 872.0000000000001,
+      "platform": false
+    },
+    {
+      "id": 7,
+      "lineSet": 0,
+      "x1": 312.0,
+      "y1": 894.0000000000001,
+      "x2": 592.0,
+      "y2": 894.0000000000001,
+      "sourceStartX": 312.0,
+      "sourceEndX": 592.0,
+      "platform": true
+    }
+  ],
+  "groundNodes": [
+    {
+      "x": 32.0,
+      "y": 93.2
+    },
+    {
+      "x": 172.0,
+      "y": 93.2
+    },
+    {
+      "x": 172.0,
+      "y": 93.2
+    },
+    {
+      "x": 312.0,
+      "y": 54.0
+    },
+    {
+      "x": 312.0,
+      "y": 54.0
+    },
+    {
+      "x": 592.0,
+      "y": 54.0
+    },
+    {
+      "x": 592.0,
+      "y": 54.0
+    },
+    {
+      "x": 732.0000000000001,
+      "y": 93.2
+    },
+    {
+      "x": 732.0000000000001,
+      "y": 93.2
+    },
+    {
+      "x": 872.0000000000001,
+      "y": 93.2
+    }
+  ],
+  "spawnX": 124.13764,
+  "spawnY": 93.2,
+  "spawnLineId": 2,
+  "hasSpawnY": true,
+  "encounters": [
+    {
+      "dungeonFile": "Dungeon_Altera_Nasod_Factory_Hard.lua",
+      "stage": "STAGE2",
+      "substage": "SUB_STAGE0",
+      "declaration": {
+        "MAIN_LINE_SET": 0,
+        "START_LINE_SET": -1,
+        "END_LINE_SET": -1,
+        "GO_TYPE": {
+          "$symbol": "GO_TYPE.GT_RIGHT",
+          "$unsupported": "native/global value not resolved"
+        },
+        "CLEAR_COND0": {
+          "1": {
+            "$symbol": "CLEAR_CONDITION.CC_KILL_ALL_ACTIVE_NPC",
+            "$unsupported": "native/global value not resolved"
+          },
+          "NEXT_STAGE0": {
+            "2": 0,
+            "3": 0,
+            "4": 100,
+            "1": {
+              "$symbol": "CLEAR_TYPE.CT_GAME",
+              "$unsupported": "native/global value not resolved"
+            }
+          }
+        },
+        "NPC_GROUP": {
+          "1": {
+            "MONSTER_GRADE": 1,
+            "BOSS_GAUGE_HP_LINES": 5,
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_RAVEN_CLONE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 1
+            },
+            "HAVE_BOSS_GAGE": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "FOCUS_CAMERA": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "STOP_AT_START_STATE": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "SHOW_BOSS_NAME": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            }
+          }
+        },
+        "TRIGGER_LIST": {}
+      },
+      "spawns": [
+        {
+          "sourceOrder": "1",
+          "npc": "NPC_UNIT_ID.NUI_RAVEN_CLONE",
+          "declaration": {
+            "MONSTER_GRADE": 1,
+            "BOSS_GAUGE_HP_LINES": 5,
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_RAVEN_CLONE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 1
+            },
+            "HAVE_BOSS_GAGE": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "FOCUS_CAMERA": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "STOP_AT_START_STATE": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "SHOW_BOSS_NAME": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            }
+          },
+          "positions": [
+            {
+              "choice": "1",
+              "kind": "AddStartPos",
+              "index": 4,
+              "position": [
+                1496.71,
+                0,
+                0
+              ],
+              "facingRight": false,
+              "lineId": 4,
+              "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+              "teamFlag": null,
+              "spawnNumber": 1,
+              "arguments": [
+                1,
+                [
+                  1496.71,
+                  0,
+                  0
+                ],
+                false,
+                4
+              ],
+              "sourcePc": 64,
+              "x": 451.07880000000006,
+              "y": 54.0,
+              "nativeDepth": 0.0,
+              "railDistance": 0.0
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "cameraConnectors": [],
+  "projectionDeviations": [
+    {
+      "lineId": 0,
+      "nativeXZLength": 500.0,
+      "projectedNativeLength": 500.0,
+      "relativeLengthError": 0.0,
+      "maxNativeRailDistance": 0.0
+    },
+    {
+      "lineId": 1,
+      "nativeXZLength": 500.0,
+      "projectedNativeLength": 500.0,
+      "relativeLengthError": 0.0,
+      "maxNativeRailDistance": 0.0
+    },
+    {
+      "lineId": 2,
+      "nativeXZLength": 500.0,
+      "projectedNativeLength": 500.0,
+      "relativeLengthError": 0.0,
+      "maxNativeRailDistance": 0.0
+    },
+    {
+      "lineId": 3,
+      "nativeXZLength": 500.0,
+      "projectedNativeLength": 500.0,
+      "relativeLengthError": 0.0,
+      "maxNativeRailDistance": 0.0
+    },
+    {
+      "lineId": 4,
+      "nativeXZLength": 1000.0,
+      "projectedNativeLength": 1000.0,
+      "relativeLengthError": 0.0,
+      "maxNativeRailDistance": 0.0
+    },
+    {
+      "lineId": 5,
+      "nativeXZLength": 500.0,
+      "projectedNativeLength": 500.0,
+      "relativeLengthError": 0.0,
+      "maxNativeRailDistance": 0.0
+    },
+    {
+      "lineId": 6,
+      "nativeXZLength": 500.0,
+      "projectedNativeLength": 500.0,
+      "relativeLengthError": 0.0,
+      "maxNativeRailDistance": 0.0
+    },
+    {
+      "lineId": 7,
+      "nativeXZLength": 1000.0,
+      "projectedNativeLength": 1000.0,
+      "relativeLengthError": 0.0,
+      "maxNativeRailDistance": 0.0
+    }
+  ],
+  "policy": "Authored line-set primary rails, extended only in camera XZ where disconnected supports reach beyond them. Only original supports are collision surfaces. Lowest support defines the base-floor/upper-one-way adaptation; original native line type is retained in the source scene.",
+  "sourceScene": "C:\\Users\\shiry\\.codex\\runtime-drafts\\factory-native-scene-lookup-r676\\factory-world-resources-r676\\WI_ALTERA_NASOD_FACTORY_BOSS\\scene.json",
+  "runtimeAdmitted": false,
+  "projectionSourceTool": {
+    "path": "D:\\elsword_pixel\\tools\\art\\build_region_projection_v08.py",
+    "sha256": "0394328bf5c9509fdfdeaea743023bce0fb3b444432a2137c7f79c3f34a7d847",
+    "bytes": 11330
+  },
+  "referenceOnly": true,
+  "nativeCameraOrPhysicsEquivalenceProven": false
+}

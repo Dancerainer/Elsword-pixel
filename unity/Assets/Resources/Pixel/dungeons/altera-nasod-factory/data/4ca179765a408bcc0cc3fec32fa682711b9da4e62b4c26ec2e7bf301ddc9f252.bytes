@@ -1,0 +1,4171 @@
+{
+  "schema": "source-phase-whole-library-candidate-v21-r1",
+  "id": "nasod-healer-blader",
+  "sourceNPC": "NUI_NASOD_HEALER_BLADER",
+  "sourceRulesSha256": "863c195c11bd11aef5c7a57bddbf0e05a27590369b7fbcf5e7b9d72675f5ae72",
+  "fixedSourceFacing": "+X",
+  "logicalScale": 1,
+  "expectedModelVisualScale": 1,
+  "sourceVisualSampleEpsilon": 1e-06,
+  "paintedWholeKeys": 52,
+  "sourceMotionCount": 14,
+  "sourceStateCount": 26,
+  "sourcePoseSamples": 85,
+  "automaticSpawnFacingMirror": false,
+  "sourceOriginAlreadyRegistered": true,
+  "sourceClockChanged": false,
+  "artApproved": true,
+  "sampledPhaseSequenceApproved": true,
+  "animationLibraryComplete": true,
+  "animationLibraryApproved": false,
+  "nativeEquivalent": false,
+  "runtimeAdmitted": false,
+  "artAndSampledPhaseReview": {
+    "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\remaining-banks-r1\\independent-root-final-static-family-review.json",
+    "sha256": "1fa6aea64a552126559d1fecc1cf917c9b04d44f26b4ba4fc3b659a1dd43ba1e"
+  },
+  "keys": [
+    {
+      "key": "frozen-neutral",
+      "file": "whole/frozen-neutral.png",
+      "png": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\runtime-standard-r1\\library\\whole\\frozen-neutral.png",
+        "sha256": "29f4547149b05041f9a0a4e6298f407653bc4e53ecec0ef44d6a7e58f2242f6d"
+      },
+      "rgbaSha256": "76ff78587e6cb7ac5ee703d19dcf402b26732614f84ef6fd3ed350e57c1c4911",
+      "width": 26,
+      "height": 34,
+      "anchor": [
+        13.0,
+        73.02549029848853
+      ],
+      "nativeSignedPivot": [
+        0.5,
+        -1.1478085381908394
+      ],
+      "immutableSourceNative": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\neutral-r1-native34\\neutral-native.png",
+        "sha256": "29f4547149b05041f9a0a4e6298f407653bc4e53ecec0ef44d6a7e58f2242f6d"
+      },
+      "sourceArtScope": "PREVIOUS_ROOT_NEUTRAL_FREEZE"
+    },
+    {
+      "key": "frozen-walk-01",
+      "file": "whole/frozen-walk-01.png",
+      "png": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\runtime-standard-r1\\library\\whole\\frozen-walk-01.png",
+        "sha256": "7ee06298871d03c7a65bfc451a1dfd5cf6bc088c24a9ddf51c4a5e6073633b37"
+      },
+      "rgbaSha256": "2ef36da809b47e69426b31b0eca92865725f0903fbe8f5992c77e30726f8667e",
+      "width": 34,
+      "height": 52,
+      "anchor": [
+        18.0,
+        84.02549029848853
+      ],
+      "nativeSignedPivot": [
+        0.5294117647058824,
+        -0.6158748134324719
+      ],
+      "immutableSourceNative": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\walk8-r1\\frames\\walk-01-whole-native.png",
+        "sha256": "7ee06298871d03c7a65bfc451a1dfd5cf6bc088c24a9ddf51c4a5e6073633b37"
+      },
+      "sourceArtScope": "PREVIOUS_ROOT_WALK_FREEZE"
+    },
+    {
+      "key": "frozen-walk-02",
+      "file": "whole/frozen-walk-02.png",
+      "png": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\runtime-standard-r1\\library\\whole\\frozen-walk-02.png",
+        "sha256": "d49be2bd0b92d4466f5ef757fc9dd10665e09f3f35ab12110def8f45c672e22a"
+      },
+      "rgbaSha256": "310955696bd7c3185113380834359b4ba3923505bd5733680608f3c4c3f2921e",
+      "width": 33,
+      "height": 51,
+      "anchor": [
+        18.5,
+        83.02549029848853
+      ],
+      "nativeSignedPivot": [
+        0.5606060606060606,
+        -0.6279507901664418
+      ],
+      "immutableSourceNative": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\walk8-r1\\frames\\walk-02-whole-native.png",
+        "sha256": "d49be2bd0b92d4466f5ef757fc9dd10665e09f3f35ab12110def8f45c672e22a"
+      },
+      "sourceArtScope": "PREVIOUS_ROOT_WALK_FREEZE"
+    },
+    {
+      "key": "frozen-walk-03",
+      "file": "whole/frozen-walk-03.png",
+      "png": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\runtime-standard-r1\\library\\whole\\frozen-walk-03.png",
+        "sha256": "4775e8f369517115ba5f83649568005ef8dfeb6c84ba56051679fb32581e3fdd"
+      },
+      "rgbaSha256": "7de83000c50729ec3ee5483846bb2556f5eed98f5f3078577dd259e719b1e02f",
+      "width": 34,
+      "height": 52,
+      "anchor": [
+        18.0,
+        84.02549029848853
+      ],
+      "nativeSignedPivot": [
+        0.5294117647058824,
+        -0.6158748134324719
+      ],
+      "immutableSourceNative": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\walk8-r1\\frames\\walk-03-whole-native.png",
+        "sha256": "4775e8f369517115ba5f83649568005ef8dfeb6c84ba56051679fb32581e3fdd"
+      },
+      "sourceArtScope": "PREVIOUS_ROOT_WALK_FREEZE"
+    },
+    {
+      "key": "frozen-walk-04",
+      "file": "whole/frozen-walk-04.png",
+      "png": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\runtime-standard-r1\\library\\whole\\frozen-walk-04.png",
+        "sha256": "d27327c82aa5ecfc4ca35b9db1d549f4fe7fd80789ac8b56f561a13f375fce67"
+      },
+      "rgbaSha256": "b65c01a33409dd021888d8125410acf31b6454dadc741c8147319682ea4a6f1f",
+      "width": 35,
+      "height": 53,
+      "anchor": [
+        18.0,
+        84.02549029848853
+      ],
+      "nativeSignedPivot": [
+        0.5142857142857142,
+        -0.5853866094054441
+      ],
+      "immutableSourceNative": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\walk8-r1\\frames\\walk-04-whole-native.png",
+        "sha256": "d27327c82aa5ecfc4ca35b9db1d549f4fe7fd80789ac8b56f561a13f375fce67"
+      },
+      "sourceArtScope": "PREVIOUS_ROOT_WALK_FREEZE"
+    },
+    {
+      "key": "frozen-walk-05",
+      "file": "whole/frozen-walk-05.png",
+      "png": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\runtime-standard-r1\\library\\whole\\frozen-walk-05.png",
+        "sha256": "2fb450a640c9b9bbc4cfec131061851242fab8accc52e10f5686a506e695db45"
+      },
+      "rgbaSha256": "10d6e6153974642bdd139c4bf8b968f6b899c441e7d0752c71b963c21519bcb0",
+      "width": 35,
+      "height": 53,
+      "anchor": [
+        18.5,
+        80.02549029848853
+      ],
+      "nativeSignedPivot": [
+        0.5285714285714286,
+        -0.5099149112922365
+      ],
+      "immutableSourceNative": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\walk8-r1\\frames\\walk-05-whole-native.png",
+        "sha256": "2fb450a640c9b9bbc4cfec131061851242fab8accc52e10f5686a506e695db45"
+      },
+      "sourceArtScope": "PREVIOUS_ROOT_WALK_FREEZE"
+    },
+    {
+      "key": "frozen-walk-06",
+      "file": "whole/frozen-walk-06.png",
+      "png": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\runtime-standard-r1\\library\\whole\\frozen-walk-06.png",
+        "sha256": "a0b690efa1b7f3f2db8a6302cef94bc97e74cfe36245a57b3ab453640648412d"
+      },
+      "rgbaSha256": "fb561da579a0e6564ad77050427d8009eadf99f28904b02e45785417f875c9da",
+      "width": 36,
+      "height": 56,
+      "anchor": [
+        19.5,
+        82.02549029848853
+      ],
+      "nativeSignedPivot": [
+        0.5416666666666666,
+        -0.46474089818729536
+      ],
+      "immutableSourceNative": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\walk8-r1\\frames\\walk-06-whole-native.png",
+        "sha256": "a0b690efa1b7f3f2db8a6302cef94bc97e74cfe36245a57b3ab453640648412d"
+      },
+      "sourceArtScope": "PREVIOUS_ROOT_WALK_FREEZE"
+    },
+    {
+      "key": "frozen-walk-07",
+      "file": "whole/frozen-walk-07.png",
+      "png": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\runtime-standard-r1\\library\\whole\\frozen-walk-07.png",
+        "sha256": "412cc6a2b90b8d9574b7f7d9606ee3aa696ecaba4b1d35e26bd6fecf430ecce6"
+      },
+      "rgbaSha256": "8d9cdd3c8c72899cf64bca1e392c50b2b034e37e28f2ba54139ba30582338daf",
+      "width": 35,
+      "height": 54,
+      "anchor": [
+        19.0,
+        82.02549029848853
+      ],
+      "nativeSignedPivot": [
+        0.5428571428571428,
+        -0.5189905610831209
+      ],
+      "immutableSourceNative": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\walk8-r1\\frames\\walk-07-whole-native.png",
+        "sha256": "412cc6a2b90b8d9574b7f7d9606ee3aa696ecaba4b1d35e26bd6fecf430ecce6"
+      },
+      "sourceArtScope": "PREVIOUS_ROOT_WALK_FREEZE"
+    },
+    {
+      "key": "frozen-ready-pose-055",
+      "file": "whole/frozen-ready-pose-055.png",
+      "png": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\runtime-standard-r1\\library\\whole\\frozen-ready-pose-055.png",
+        "sha256": "4c9f4bc10414d67f98b11fc35eb2cf958f602a24d94f6a773a99dd5d38a1d827"
+      },
+      "rgbaSha256": "b471f6edd76d9561db881149cc0e36d1ee4d4bd9a47fc86f562884c71ca5f5a2",
+      "width": 63,
+      "height": 67,
+      "anchor": [
+        33.5,
+        92.02549029848853
+      ],
+      "nativeSignedPivot": [
+        0.5317460317460317,
+        -0.37351478057445564
+      ],
+      "immutableSourceNative": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\dash-continuity-r1\\ready8-r1\\frames\\pose-055-whole-native.png",
+        "sha256": "4c9f4bc10414d67f98b11fc35eb2cf958f602a24d94f6a773a99dd5d38a1d827"
+      },
+      "sourceArtScope": "PREVIOUS_ROOT_DASH_FREEZE"
+    },
+    {
+      "key": "frozen-ready-pose-056",
+      "file": "whole/frozen-ready-pose-056.png",
+      "png": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\runtime-standard-r1\\library\\whole\\frozen-ready-pose-056.png",
+        "sha256": "55bd8c729e3a35319d096d547bd04320b7fcd89b34dd13a144170b8cf604cd9e"
+      },
+      "rgbaSha256": "c9749cd7a5310bfe78c2a1bb15a5e4198b58436c7071b752adac1fe55bb035d1",
+      "width": 57,
+      "height": 67,
+      "anchor": [
+        29.5,
+        92.02549029848853
+      ],
+      "nativeSignedPivot": [
+        0.5175438596491229,
+        -0.37351478057445564
+      ],
+      "immutableSourceNative": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\dash-continuity-r1\\ready8-r1\\frames\\pose-056-whole-native.png",
+        "sha256": "55bd8c729e3a35319d096d547bd04320b7fcd89b34dd13a144170b8cf604cd9e"
+      },
+      "sourceArtScope": "PREVIOUS_ROOT_DASH_FREEZE"
+    },
+    {
+      "key": "frozen-ready-pose-057",
+      "file": "whole/frozen-ready-pose-057.png",
+      "png": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\runtime-standard-r1\\library\\whole\\frozen-ready-pose-057.png",
+        "sha256": "7c06cba282ec098f101ddf644843c889a5c733ed75fd88feaff2850eb40aafd0"
+      },
+      "rgbaSha256": "226e9721942a956f2bd09ac897209e6e16455e8bce5a9c0d5f897178cf75b36a",
+      "width": 64,
+      "height": 73,
+      "anchor": [
+        30.0,
+        88.02549029848853
+      ],
+      "nativeSignedPivot": [
+        0.46875,
+        -0.2058286342258704
+      ],
+      "immutableSourceNative": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\dash-continuity-r1\\ready8-r1\\frames\\pose-057-whole-native.png",
+        "sha256": "7c06cba282ec098f101ddf644843c889a5c733ed75fd88feaff2850eb40aafd0"
+      },
+      "sourceArtScope": "PREVIOUS_ROOT_DASH_FREEZE"
+    },
+    {
+      "key": "frozen-ready-pose-058",
+      "file": "whole/frozen-ready-pose-058.png",
+      "png": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\runtime-standard-r1\\library\\whole\\frozen-ready-pose-058.png",
+        "sha256": "95229db3af8b891e1c97068467782d0493ce01cdb82c4755d1d2f47f07201623"
+      },
+      "rgbaSha256": "71624dad4c463d37cf7a519a212a287d29a9ebbadbc6d56b7fe16fd4b1421e90",
+      "width": 69,
+      "height": 75,
+      "anchor": [
+        32.5,
+        86.02549029848853
+      ],
+      "nativeSignedPivot": [
+        0.47101449275362317,
+        -0.14700653731318036
+      ],
+      "immutableSourceNative": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\dash-continuity-r1\\ready8-r1\\frames\\pose-058-whole-native.png",
+        "sha256": "95229db3af8b891e1c97068467782d0493ce01cdb82c4755d1d2f47f07201623"
+      },
+      "sourceArtScope": "PREVIOUS_ROOT_DASH_FREEZE"
+    },
+    {
+      "key": "frozen-ready-pose-059",
+      "file": "whole/frozen-ready-pose-059.png",
+      "png": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\runtime-standard-r1\\library\\whole\\frozen-ready-pose-059.png",
+        "sha256": "0290b988cfc34daba5832d464967f9f88a0f3c55172c67c6afe7bfcc7a3b1c48"
+      },
+      "rgbaSha256": "b537044df7ad2db84cb8d02cdbb643b8c723fc7c4c50bd0c6cdc1940e6c21e37",
+      "width": 79,
+      "height": 65,
+      "anchor": [
+        40.0,
+        74.02549029848853
+      ],
+      "nativeSignedPivot": [
+        0.5063291139240507,
+        -0.13885369689982352
+      ],
+      "immutableSourceNative": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\dash-continuity-r1\\ready8-r1\\frames\\pose-059-whole-native.png",
+        "sha256": "0290b988cfc34daba5832d464967f9f88a0f3c55172c67c6afe7bfcc7a3b1c48"
+      },
+      "sourceArtScope": "PREVIOUS_ROOT_DASH_FREEZE"
+    },
+    {
+      "key": "frozen-ready-pose-060",
+      "file": "whole/frozen-ready-pose-060.png",
+      "png": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\runtime-standard-r1\\library\\whole\\frozen-ready-pose-060.png",
+        "sha256": "5c3dd7c6b28044a0ecb7ea35f0506f61125b0c58ce0ae7f4725cdbe0e9e797cc"
+      },
+      "rgbaSha256": "8488f202a12fe1d88592bb4983486fcb5d1a352ffbfbd77ffb57b48bb71f7ad3",
+      "width": 74,
+      "height": 66,
+      "anchor": [
+        39.5,
+        67.02549029848853
+      ],
+      "nativeSignedPivot": [
+        0.5337837837837838,
+        -0.01553773179528073
+      ],
+      "immutableSourceNative": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\dash-continuity-r1\\ready8-r1\\frames\\pose-060-whole-native.png",
+        "sha256": "5c3dd7c6b28044a0ecb7ea35f0506f61125b0c58ce0ae7f4725cdbe0e9e797cc"
+      },
+      "sourceArtScope": "PREVIOUS_ROOT_DASH_FREEZE"
+    },
+    {
+      "key": "frozen-ready-pose-061",
+      "file": "whole/frozen-ready-pose-061.png",
+      "png": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\runtime-standard-r1\\library\\whole\\frozen-ready-pose-061.png",
+        "sha256": "c768efcdc61b4c41a29c7c017f2f53488c35bc3831336fd4efe24a309061fb5f"
+      },
+      "rgbaSha256": "dc14d85a16703300b822d97b3861dd54263b2e3472506b47e81b47a21378c55a",
+      "width": 66,
+      "height": 62,
+      "anchor": [
+        34.0,
+        61.025490298488535
+      ],
+      "nativeSignedPivot": [
+        0.5151515151515151,
+        0.015717898411475195
+      ],
+      "immutableSourceNative": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\dash-continuity-r1\\ready8-r1\\frames\\pose-061-whole-native.png",
+        "sha256": "c768efcdc61b4c41a29c7c017f2f53488c35bc3831336fd4efe24a309061fb5f"
+      },
+      "sourceArtScope": "PREVIOUS_ROOT_DASH_FREEZE"
+    },
+    {
+      "key": "frozen-ready-pose-062",
+      "file": "whole/frozen-ready-pose-062.png",
+      "png": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\runtime-standard-r1\\library\\whole\\frozen-ready-pose-062.png",
+        "sha256": "d1251c07b9afb90b9f40274a2aa137acd80563f9c8b0407cfdbb22de2bca03b5"
+      },
+      "rgbaSha256": "41d15f88cf0bdcc026d7250917ff86e8f430336b057b069f06d936ac07869d34",
+      "width": 72,
+      "height": 65,
+      "anchor": [
+        35.0,
+        61.025490298488535
+      ],
+      "nativeSignedPivot": [
+        0.4861111111111111,
+        0.061146303100176436
+      ],
+      "immutableSourceNative": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\dash-continuity-r1\\ready8-r1\\frames\\pose-062-whole-native.png",
+        "sha256": "d1251c07b9afb90b9f40274a2aa137acd80563f9c8b0407cfdbb22de2bca03b5"
+      },
+      "sourceArtScope": "PREVIOUS_ROOT_DASH_FREEZE"
+    },
+    {
+      "key": "frozen-attack-pose-031",
+      "file": "whole/frozen-attack-pose-031.png",
+      "png": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\runtime-standard-r1\\library\\whole\\frozen-attack-pose-031.png",
+        "sha256": "b54e2391a5d440865c25e012a2a747123a2837535ad8958811c3f16c42418cf7"
+      },
+      "rgbaSha256": "93b6d1680bd8be0aaa2d6838665b23e8c86328405efcd94e6ba9747157d491a1",
+      "width": 83,
+      "height": 72,
+      "anchor": [
+        41.0,
+        72.02549029848853
+      ],
+      "nativeSignedPivot": [
+        0.4939759036144578,
+        -0.0003540319234518474
+      ],
+      "immutableSourceNative": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\dash-continuity-r1\\attack11-r1\\frames\\pose-031-whole-native.png",
+        "sha256": "b54e2391a5d440865c25e012a2a747123a2837535ad8958811c3f16c42418cf7"
+      },
+      "sourceArtScope": "PREVIOUS_ROOT_DASH_FREEZE"
+    },
+    {
+      "key": "frozen-attack-pose-032",
+      "file": "whole/frozen-attack-pose-032.png",
+      "png": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\runtime-standard-r1\\library\\whole\\frozen-attack-pose-032.png",
+        "sha256": "ba4e6ef85c8669ffb74aef598207699a2eb2a634943db1783ef4c16b2844c7db"
+      },
+      "rgbaSha256": "1f1bf48f0f9a1898859c8cf22b2215ec07de17e0cb268490b5071a53d270e1c4",
+      "width": 80,
+      "height": 79,
+      "anchor": [
+        41.0,
+        77.02549029848853
+      ],
+      "nativeSignedPivot": [
+        0.5125,
+        0.02499379369001853
+      ],
+      "immutableSourceNative": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\dash-continuity-r1\\attack11-r1\\frames\\pose-032-whole-native.png",
+        "sha256": "ba4e6ef85c8669ffb74aef598207699a2eb2a634943db1783ef4c16b2844c7db"
+      },
+      "sourceArtScope": "PREVIOUS_ROOT_DASH_FREEZE"
+    },
+    {
+      "key": "frozen-attack-pose-033",
+      "file": "whole/frozen-attack-pose-033.png",
+      "png": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\runtime-standard-r1\\library\\whole\\frozen-attack-pose-033.png",
+        "sha256": "1a7afa24e9d6cd16ee230a583beecb0d28a0da7da0820b38aebb878f7794714a"
+      },
+      "rgbaSha256": "424ec77305889ca751b568786af6acc710219237d2cf47432dc2e569181322a8",
+      "width": 87,
+      "height": 73,
+      "anchor": [
+        42.5,
+        73.02549029848853
+      ],
+      "nativeSignedPivot": [
+        0.4885057471264368,
+        -0.0003491821710757126
+      ],
+      "immutableSourceNative": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\dash-continuity-r1\\attack11-r1\\frames\\pose-033-whole-native.png",
+        "sha256": "1a7afa24e9d6cd16ee230a583beecb0d28a0da7da0820b38aebb878f7794714a"
+      },
+      "sourceArtScope": "PREVIOUS_ROOT_DASH_FREEZE"
+    },
+    {
+      "key": "frozen-attack-pose-034",
+      "file": "whole/frozen-attack-pose-034.png",
+      "png": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\runtime-standard-r1\\library\\whole\\frozen-attack-pose-034.png",
+        "sha256": "c9138208c8ebeec71632bec32204a2c29e90b54829fbf0edd47505db999a8d91"
+      },
+      "rgbaSha256": "20827639497958daa9edc6838d7d97c94b1cb33d9a2d2b21b9f1689321568283",
+      "width": 76,
+      "height": 76,
+      "anchor": [
+        36.5,
+        75.02549029848853
+      ],
+      "nativeSignedPivot": [
+        0.48026315789473684,
+        0.012822496072519285
+      ],
+      "immutableSourceNative": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\dash-continuity-r1\\attack11-r1\\frames\\pose-034-whole-native.png",
+        "sha256": "c9138208c8ebeec71632bec32204a2c29e90b54829fbf0edd47505db999a8d91"
+      },
+      "sourceArtScope": "PREVIOUS_ROOT_DASH_FREEZE"
+    },
+    {
+      "key": "frozen-attack-pose-035",
+      "file": "whole/frozen-attack-pose-035.png",
+      "png": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\runtime-standard-r1\\library\\whole\\frozen-attack-pose-035.png",
+        "sha256": "ce01ec25c3c56ddb020c5d77a26d232dae460dc34d08de55da8ddf1133fb21aa"
+      },
+      "rgbaSha256": "4138ce6f216f466f7ab1538adb9f7abf5581338c5cd66bf9ee7d9e54fa759fbf",
+      "width": 92,
+      "height": 63,
+      "anchor": [
+        46.0,
+        62.025490298488535
+      ],
+      "nativeSignedPivot": [
+        0.5,
+        0.01546840796049942
+      ],
+      "immutableSourceNative": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\dash-continuity-r1\\attack11-r1\\frames\\pose-035-whole-native.png",
+        "sha256": "ce01ec25c3c56ddb020c5d77a26d232dae460dc34d08de55da8ddf1133fb21aa"
+      },
+      "sourceArtScope": "PREVIOUS_ROOT_DASH_FREEZE"
+    },
+    {
+      "key": "frozen-attack-pose-036",
+      "file": "whole/frozen-attack-pose-036.png",
+      "png": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\runtime-standard-r1\\library\\whole\\frozen-attack-pose-036.png",
+        "sha256": "3354863bafeb07e73a7b101ddf91fd3535c3c02ee92a265eb26ea861b4ad4fcb"
+      },
+      "rgbaSha256": "b1bf92b66e19dc93698833a39a633c0f15030c6d8889b05f44661049949a5a42",
+      "width": 79,
+      "height": 64,
+      "anchor": [
+        39.0,
+        62.025490298488535
+      ],
+      "nativeSignedPivot": [
+        0.4936708860759494,
+        0.030851714086116644
+      ],
+      "immutableSourceNative": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\dash-continuity-r1\\attack11-r1\\frames\\pose-036-whole-native.png",
+        "sha256": "3354863bafeb07e73a7b101ddf91fd3535c3c02ee92a265eb26ea861b4ad4fcb"
+      },
+      "sourceArtScope": "PREVIOUS_ROOT_DASH_FREEZE"
+    },
+    {
+      "key": "frozen-attack-pose-037",
+      "file": "whole/frozen-attack-pose-037.png",
+      "png": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\runtime-standard-r1\\library\\whole\\frozen-attack-pose-037.png",
+        "sha256": "cba07fa7e10b22dd3843e9ee491e3ef4c00284add726821107a21bc04efaa628"
+      },
+      "rgbaSha256": "240ad49fd48866c5b254b22d23c4ec2be2692a8a1e6b0077d23ff23cb1392e3a",
+      "width": 92,
+      "height": 63,
+      "anchor": [
+        46.0,
+        62.025490298488535
+      ],
+      "nativeSignedPivot": [
+        0.5,
+        0.01546840796049942
+      ],
+      "immutableSourceNative": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\dash-continuity-r1\\attack11-r1\\frames\\pose-037-whole-native.png",
+        "sha256": "cba07fa7e10b22dd3843e9ee491e3ef4c00284add726821107a21bc04efaa628"
+      },
+      "sourceArtScope": "PREVIOUS_ROOT_DASH_FREEZE"
+    },
+    {
+      "key": "frozen-attack-pose-038",
+      "file": "whole/frozen-attack-pose-038.png",
+      "png": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\runtime-standard-r1\\library\\whole\\frozen-attack-pose-038.png",
+        "sha256": "a2a47429082e4e739fde815c156c75cd06439bbc2587fa5923c1466b5fb21779"
+      },
+      "rgbaSha256": "2cae7cbdd81db6ce24a12f883688699afb856a98a0503086b6f303401b1fc600",
+      "width": 81,
+      "height": 64,
+      "anchor": [
+        40.0,
+        62.025490298488535
+      ],
+      "nativeSignedPivot": [
+        0.49382716049382713,
+        0.030851714086116644
+      ],
+      "immutableSourceNative": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\dash-continuity-r1\\attack11-r1\\frames\\pose-038-whole-native.png",
+        "sha256": "a2a47429082e4e739fde815c156c75cd06439bbc2587fa5923c1466b5fb21779"
+      },
+      "sourceArtScope": "PREVIOUS_ROOT_DASH_FREEZE"
+    },
+    {
+      "key": "frozen-attack-pose-039",
+      "file": "whole/frozen-attack-pose-039.png",
+      "png": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\runtime-standard-r1\\library\\whole\\frozen-attack-pose-039.png",
+        "sha256": "b50c83bf81bfed6edc3f2fa8cbf95c9f33c353518d17b1436202993f9f148128"
+      },
+      "rgbaSha256": "464db790830ab34383fab725e4e65482bf8a2be65b6c6502f7ab5eaa48ae5ce8",
+      "width": 91,
+      "height": 69,
+      "anchor": [
+        46.0,
+        66.02549029848853
+      ],
+      "nativeSignedPivot": [
+        0.5054945054945055,
+        0.04310883625378936
+      ],
+      "immutableSourceNative": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\dash-continuity-r1\\attack11-r1\\frames\\pose-039-whole-native.png",
+        "sha256": "b50c83bf81bfed6edc3f2fa8cbf95c9f33c353518d17b1436202993f9f148128"
+      },
+      "sourceArtScope": "PREVIOUS_ROOT_DASH_FREEZE"
+    },
+    {
+      "key": "frozen-attack-pose-040",
+      "file": "whole/frozen-attack-pose-040.png",
+      "png": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\runtime-standard-r1\\library\\whole\\frozen-attack-pose-040.png",
+        "sha256": "a12f9d8f72f143a63b4e9ad3022dd6e3f517aeb6ac92c79c42d4ccadacbc11d1"
+      },
+      "rgbaSha256": "4ecc61387ef63105472e5ff6c99bba775d37f302fa60d209b02d3d8510af7539",
+      "width": 80,
+      "height": 65,
+      "anchor": [
+        39.5,
+        63.025490298488535
+      ],
+      "nativeSignedPivot": [
+        0.49375,
+        0.030377072330945665
+      ],
+      "immutableSourceNative": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\dash-continuity-r1\\attack11-r1\\frames\\pose-040-whole-native.png",
+        "sha256": "a12f9d8f72f143a63b4e9ad3022dd6e3f517aeb6ac92c79c42d4ccadacbc11d1"
+      },
+      "sourceArtScope": "PREVIOUS_ROOT_DASH_FREEZE"
+    },
+    {
+      "key": "frozen-attack-pose-041",
+      "file": "whole/frozen-attack-pose-041.png",
+      "png": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\runtime-standard-r1\\library\\whole\\frozen-attack-pose-041.png",
+        "sha256": "ab0cea5605291e09171a2686789483d14d53e7fba6a5bcd0187c820ed67224d0"
+      },
+      "rgbaSha256": "056892971953dbcb64d8fe4bc767cdbf99ad632e97825eceaed64b89c0c67036",
+      "width": 162,
+      "height": 68,
+      "anchor": [
+        42.0,
+        65.02549029848853
+      ],
+      "nativeSignedPivot": [
+        0.25925925925925924,
+        0.04374278972810974
+      ],
+      "immutableSourceNative": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\dash-continuity-r1\\attack11-r1\\frames\\pose-041-whole-native.png",
+        "sha256": "ab0cea5605291e09171a2686789483d14d53e7fba6a5bcd0187c820ed67224d0"
+      },
+      "sourceArtScope": "PREVIOUS_ROOT_DASH_FREEZE"
+    },
+    {
+      "key": "frozen-end-pose-044",
+      "file": "whole/frozen-end-pose-044.png",
+      "png": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\runtime-standard-r1\\library\\whole\\frozen-end-pose-044.png",
+        "sha256": "9c1bf79d6ce07f38fd1879204136c1e460526ae8090621f0330d4dbd7c85f2e5"
+      },
+      "rgbaSha256": "d7a90b729f6afb593fb04ee25e02b2d57e31d202821a9295215325968ff7746e",
+      "width": 101,
+      "height": 81,
+      "anchor": [
+        37.5,
+        82.02549029848853
+      ],
+      "nativeSignedPivot": [
+        0.3712871287128713,
+        -0.012660374055414092
+      ],
+      "immutableSourceNative": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\dash-continuity-r1\\end10-r1\\frames\\pose-044-whole-native.png",
+        "sha256": "9c1bf79d6ce07f38fd1879204136c1e460526ae8090621f0330d4dbd7c85f2e5"
+      },
+      "sourceArtScope": "PREVIOUS_ROOT_DASH_FREEZE"
+    },
+    {
+      "key": "frozen-end-pose-045",
+      "file": "whole/frozen-end-pose-045.png",
+      "png": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\runtime-standard-r1\\library\\whole\\frozen-end-pose-045.png",
+        "sha256": "bb8fdf936485858ab58c1e9dfaef4985dadc17432dff9a854cac76dabbbfd064"
+      },
+      "rgbaSha256": "53a18e1584de724b629f3bf36f13086ab377be61f0828ccdfef5a91c2ad17bf0",
+      "width": 72,
+      "height": 69,
+      "anchor": [
+        10.5,
+        78.02549029848853
+      ],
+      "nativeSignedPivot": [
+        0.14583333333333334,
+        -0.1308042072244715
+      ],
+      "immutableSourceNative": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\dash-continuity-r1\\end10-r1\\frames\\pose-045-whole-native.png",
+        "sha256": "bb8fdf936485858ab58c1e9dfaef4985dadc17432dff9a854cac76dabbbfd064"
+      },
+      "sourceArtScope": "PREVIOUS_ROOT_DASH_FREEZE"
+    },
+    {
+      "key": "frozen-end-pose-046",
+      "file": "whole/frozen-end-pose-046.png",
+      "png": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\runtime-standard-r1\\library\\whole\\frozen-end-pose-046.png",
+        "sha256": "78d6998922d1312050e35515b99aa62e57ee06e4f1fb55ba3bb8d0cada429bff"
+      },
+      "rgbaSha256": "bc088dbb133cf819b13557a6a3cb155f368e3db0dd47800baa21257f07b4e12c",
+      "width": 86,
+      "height": 74,
+      "anchor": [
+        15.0,
+        83.02549029848853
+      ],
+      "nativeSignedPivot": [
+        0.1744186046511628,
+        -0.12196608511470997
+      ],
+      "immutableSourceNative": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\dash-continuity-r1\\end10-r1\\frames\\pose-046-whole-native.png",
+        "sha256": "78d6998922d1312050e35515b99aa62e57ee06e4f1fb55ba3bb8d0cada429bff"
+      },
+      "sourceArtScope": "PREVIOUS_ROOT_DASH_FREEZE"
+    },
+    {
+      "key": "frozen-end-pose-047",
+      "file": "whole/frozen-end-pose-047.png",
+      "png": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\runtime-standard-r1\\library\\whole\\frozen-end-pose-047.png",
+        "sha256": "34dcf7bc200b4f9f92eaebed391a41f65740428d82aae7864d316df46592d9b8"
+      },
+      "rgbaSha256": "c255aca528480c3d3af85e0daf07e327ec690acb7eb4bc62ca4f463c9ef984c8",
+      "width": 89,
+      "height": 80,
+      "anchor": [
+        11.0,
+        89.02549029848853
+      ],
+      "nativeSignedPivot": [
+        0.12359550561797752,
+        -0.1128186287311066
+      ],
+      "immutableSourceNative": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\dash-continuity-r1\\end10-r1\\frames\\pose-047-whole-native.png",
+        "sha256": "34dcf7bc200b4f9f92eaebed391a41f65740428d82aae7864d316df46592d9b8"
+      },
+      "sourceArtScope": "PREVIOUS_ROOT_DASH_FREEZE"
+    },
+    {
+      "key": "frozen-end-pose-048",
+      "file": "whole/frozen-end-pose-048.png",
+      "png": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\runtime-standard-r1\\library\\whole\\frozen-end-pose-048.png",
+        "sha256": "9b64570c0342f8f5e8bb8cd530719db43c7cd30555a24e39fca2f9d5cdaea5d6"
+      },
+      "rgbaSha256": "80674ec640000c046a8c7b69251a039e26fa8c14e1f735da71a6afc8e7133bb4",
+      "width": 94,
+      "height": 66,
+      "anchor": [
+        18.5,
+        78.02549029848853
+      ],
+      "nativeSignedPivot": [
+        0.19680851063829788,
+        -0.18220439846194747
+      ],
+      "immutableSourceNative": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\dash-continuity-r1\\end10-r1\\frames\\pose-048-whole-native.png",
+        "sha256": "9b64570c0342f8f5e8bb8cd530719db43c7cd30555a24e39fca2f9d5cdaea5d6"
+      },
+      "sourceArtScope": "PREVIOUS_ROOT_DASH_FREEZE"
+    },
+    {
+      "key": "frozen-end-pose-049",
+      "file": "whole/frozen-end-pose-049.png",
+      "png": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\runtime-standard-r1\\library\\whole\\frozen-end-pose-049.png",
+        "sha256": "cd76ecf127fb541ecd1ed4c7f3398c1a71cdf2ec6b4e00cbce5fd561f46cd4e8"
+      },
+      "rgbaSha256": "e9c544485f7583457836f6b605ad73cd2233564e11de8a2f6c8d3ddee8fcd36e",
+      "width": 90,
+      "height": 69,
+      "anchor": [
+        15.0,
+        80.02549029848853
+      ],
+      "nativeSignedPivot": [
+        0.16666666666666666,
+        -0.15978971447084822
+      ],
+      "immutableSourceNative": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\dash-continuity-r1\\end10-r1\\frames\\pose-049-whole-native.png",
+        "sha256": "cd76ecf127fb541ecd1ed4c7f3398c1a71cdf2ec6b4e00cbce5fd561f46cd4e8"
+      },
+      "sourceArtScope": "PREVIOUS_ROOT_DASH_FREEZE"
+    },
+    {
+      "key": "frozen-end-pose-050",
+      "file": "whole/frozen-end-pose-050.png",
+      "png": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\runtime-standard-r1\\library\\whole\\frozen-end-pose-050.png",
+        "sha256": "9d9498a6d40ed0e68a25c87c83a9d91f8fdfdd22ed98bd7f3f9cd7ef1e926a3c"
+      },
+      "rgbaSha256": "8b7833497dec696f9eef2017a86dd2d68a877731b7cdb184febac9578b2217ef",
+      "width": 90,
+      "height": 63,
+      "anchor": [
+        14.0,
+        82.02549029848853
+      ],
+      "nativeSignedPivot": [
+        0.15555555555555556,
+        -0.301991909499818
+      ],
+      "immutableSourceNative": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\dash-continuity-r1\\end10-r1\\frames\\pose-050-whole-native.png",
+        "sha256": "9d9498a6d40ed0e68a25c87c83a9d91f8fdfdd22ed98bd7f3f9cd7ef1e926a3c"
+      },
+      "sourceArtScope": "PREVIOUS_ROOT_DASH_FREEZE"
+    },
+    {
+      "key": "frozen-end-pose-051",
+      "file": "whole/frozen-end-pose-051.png",
+      "png": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\runtime-standard-r1\\library\\whole\\frozen-end-pose-051.png",
+        "sha256": "f59488ab5d1ec932048efae6fa8bf8426990cfa11cf453566ddb00a45d19cc73"
+      },
+      "rgbaSha256": "63a84dc6e7568081ed1bbd12b2bb5fa6b0cf7367e243ab19ebab6b66d73958c7",
+      "width": 62,
+      "height": 62,
+      "anchor": [
+        9.0,
+        90.02549029848853
+      ],
+      "nativeSignedPivot": [
+        0.14516129032258066,
+        -0.4520240370723958
+      ],
+      "immutableSourceNative": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\dash-continuity-r1\\end10-r1\\frames\\pose-051-whole-native.png",
+        "sha256": "f59488ab5d1ec932048efae6fa8bf8426990cfa11cf453566ddb00a45d19cc73"
+      },
+      "sourceArtScope": "PREVIOUS_ROOT_DASH_FREEZE"
+    },
+    {
+      "key": "frozen-end-pose-052",
+      "file": "whole/frozen-end-pose-052.png",
+      "png": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\runtime-standard-r1\\library\\whole\\frozen-end-pose-052.png",
+        "sha256": "817038b4561373f9d9d052f756c363049265081daf821edfca04491b1fa65854"
+      },
+      "rgbaSha256": "f5ea7391cecc0fb25757ab8271dc30eacebbaacd36a53fd6e4931b3cb5e1bb1b",
+      "width": 84,
+      "height": 62,
+      "anchor": [
+        38.5,
+        87.02549029848853
+      ],
+      "nativeSignedPivot": [
+        0.4583333333333333,
+        -0.4036369402982021
+      ],
+      "immutableSourceNative": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\dash-continuity-r1\\end10-r1\\frames\\pose-052-whole-native.png",
+        "sha256": "817038b4561373f9d9d052f756c363049265081daf821edfca04491b1fa65854"
+      },
+      "sourceArtScope": "PREVIOUS_ROOT_DASH_FREEZE"
+    },
+    {
+      "key": "frozen-end-pose-053",
+      "file": "whole/frozen-end-pose-053.png",
+      "png": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\runtime-standard-r1\\library\\whole\\frozen-end-pose-053.png",
+        "sha256": "adb87979c2a26083a6da278012eb485af77e0da420b41fa0f14dfd0c030d2e8c"
+      },
+      "rgbaSha256": "b6f4d17a37e4347a030dc4430cd914f4ace8d81f497efd4f26bc341b5b4c57bd",
+      "width": 199,
+      "height": 57,
+      "anchor": [
+        32.0,
+        85.02549029848853
+      ],
+      "nativeSignedPivot": [
+        0.16080402010050251,
+        -0.4916752683945358
+      ],
+      "immutableSourceNative": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\dash-continuity-r1\\end10-r1\\frames\\pose-053-whole-native.png",
+        "sha256": "adb87979c2a26083a6da278012eb485af77e0da420b41fa0f14dfd0c030d2e8c"
+      },
+      "sourceArtScope": "PREVIOUS_ROOT_DASH_FREEZE"
+    },
+    {
+      "key": "getup-00",
+      "file": "whole/getup-00.png",
+      "png": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\runtime-standard-r1\\library\\whole\\getup-00.png",
+        "sha256": "d8c5c1266daca56b558f560f88f4a37c8bbbcb1cc8002584e46d0be0457f2161"
+      },
+      "rgbaSha256": "b2f0388a7c11b3789363668bf17e8f8c652c74a8cfe6081d977fe3b05d6acba7",
+      "width": 52,
+      "height": 72,
+      "anchor": [
+        28.0,
+        58.025490298488535
+      ],
+      "nativeSignedPivot": [
+        0.5384615384615384,
+        0.19409041252099257
+      ],
+      "immutableSourceNative": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\remaining-banks-r1\\recovery-healing7-r1\\frames\\getup-00-whole-native.png",
+        "sha256": "d8c5c1266daca56b558f560f88f4a37c8bbbcb1cc8002584e46d0be0457f2161"
+      },
+      "sourceArtScope": "NEW_PENDING_ROOT_FINITE_REVIEW"
+    },
+    {
+      "key": "getup-01",
+      "file": "whole/getup-01.png",
+      "png": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\runtime-standard-r1\\library\\whole\\getup-01.png",
+        "sha256": "f6ea66a7a95524c7a0413fab3c05968ddf599d9eab084e9bb61d6a7dfbbb480e"
+      },
+      "rgbaSha256": "f02d7b105c0ea2266077b453de1e0fe2e378d9ee5e6c37819a8bb9bc8ba7428f",
+      "width": 54,
+      "height": 74,
+      "anchor": [
+        27.0,
+        59.025490298488535
+      ],
+      "nativeSignedPivot": [
+        0.5,
+        0.20235823920961438
+      ],
+      "immutableSourceNative": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\remaining-banks-r1\\recovery-healing7-r1\\frames\\getup-01-whole-native.png",
+        "sha256": "f6ea66a7a95524c7a0413fab3c05968ddf599d9eab084e9bb61d6a7dfbbb480e"
+      },
+      "sourceArtScope": "NEW_PENDING_ROOT_FINITE_REVIEW"
+    },
+    {
+      "key": "getup-02",
+      "file": "whole/getup-02.png",
+      "png": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\runtime-standard-r1\\library\\whole\\getup-02.png",
+        "sha256": "855f1084989762ad233b98849979b5171015a58c8157216bb6eee4b721892699"
+      },
+      "rgbaSha256": "1ea54c60e4f0afd122baf7103c63d0ade50a56e01538c87ec95d8f93ce730eff",
+      "width": 45,
+      "height": 62,
+      "anchor": [
+        24.0,
+        64.02549029848853
+      ],
+      "nativeSignedPivot": [
+        0.5333333333333333,
+        -0.03266919836271831
+      ],
+      "immutableSourceNative": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\remaining-banks-r1\\recovery-healing7-r1\\frames\\getup-02-whole-native.png",
+        "sha256": "855f1084989762ad233b98849979b5171015a58c8157216bb6eee4b721892699"
+      },
+      "sourceArtScope": "NEW_PENDING_ROOT_FINITE_REVIEW"
+    },
+    {
+      "key": "getup-03",
+      "file": "whole/getup-03.png",
+      "png": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\runtime-standard-r1\\library\\whole\\getup-03.png",
+        "sha256": "711fd543115903092d65ef94fb2949e60112bd33a68d1056077b7a58cb36383e"
+      },
+      "rgbaSha256": "b5bf6e38af3199e5baeb1692fe0f7077646833392381eac8dfbebf4bb1d638d4",
+      "width": 42,
+      "height": 58,
+      "anchor": [
+        22.0,
+        85.02549029848853
+      ],
+      "nativeSignedPivot": [
+        0.5238095238095238,
+        -0.465956729284285
+      ],
+      "immutableSourceNative": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\remaining-banks-r1\\recovery-healing7-r1\\frames\\getup-03-whole-native.png",
+        "sha256": "711fd543115903092d65ef94fb2949e60112bd33a68d1056077b7a58cb36383e"
+      },
+      "sourceArtScope": "NEW_PENDING_ROOT_FINITE_REVIEW"
+    },
+    {
+      "key": "healing-open",
+      "file": "whole/healing-open.png",
+      "png": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\runtime-standard-r1\\library\\whole\\healing-open.png",
+        "sha256": "3f605c4ec1c1d1707e0e3befd8580aca48fde4f6e6cc16cf8e7513646e4040ef"
+      },
+      "rgbaSha256": "cfe7c984dda6f17cfcecbe51594a293bd295bd623503ee646488666e420c61e4",
+      "width": 54,
+      "height": 74,
+      "anchor": [
+        33.0,
+        90.02549029848853
+      ],
+      "nativeSignedPivot": [
+        0.6111111111111112,
+        -0.21656067970930448
+      ],
+      "immutableSourceNative": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\remaining-banks-r1\\recovery-healing7-r1\\frames\\healing-open-whole-native.png",
+        "sha256": "3f605c4ec1c1d1707e0e3befd8580aca48fde4f6e6cc16cf8e7513646e4040ef"
+      },
+      "sourceArtScope": "NEW_PENDING_ROOT_FINITE_REVIEW"
+    },
+    {
+      "key": "healing-cast",
+      "file": "whole/healing-cast.png",
+      "png": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\runtime-standard-r1\\library\\whole\\healing-cast.png",
+        "sha256": "28c87af69d5b0f050b8238ebc5f79c7fecd3bbe8a422f85920424ee5a6a439b6"
+      },
+      "rgbaSha256": "23b2c42277502a4e0662c81f78e863e5dc2a01b14e312e38b8d2b0057c95da9b",
+      "width": 53,
+      "height": 74,
+      "anchor": [
+        32.0,
+        89.02549029848853
+      ],
+      "nativeSignedPivot": [
+        0.6037735849056604,
+        -0.2030471661957911
+      ],
+      "immutableSourceNative": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\remaining-banks-r1\\recovery-healing7-r1\\frames\\healing-cast-whole-native.png",
+        "sha256": "28c87af69d5b0f050b8238ebc5f79c7fecd3bbe8a422f85920424ee5a6a439b6"
+      },
+      "sourceArtScope": "NEW_PENDING_ROOT_FINITE_REVIEW"
+    },
+    {
+      "key": "healing-close",
+      "file": "whole/healing-close.png",
+      "png": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\runtime-standard-r1\\library\\whole\\healing-close.png",
+        "sha256": "8363ebea8413ba1456884687b391394ffe00f041e7e2cecac0773e16fd3d550f"
+      },
+      "rgbaSha256": "5f86343e67d60a64882be3ae0e2fa3213ad30c27b95efa4a3c391c3e098805db",
+      "width": 58,
+      "height": 80,
+      "anchor": [
+        36.0,
+        94.02549029848853
+      ],
+      "nativeSignedPivot": [
+        0.6206896551724138,
+        -0.1753186287311066
+      ],
+      "immutableSourceNative": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\remaining-banks-r1\\recovery-healing7-r1\\frames\\healing-close-whole-native.png",
+        "sha256": "8363ebea8413ba1456884687b391394ffe00f041e7e2cecac0773e16fd3d550f"
+      },
+      "sourceArtScope": "NEW_PENDING_ROOT_FINITE_REVIEW"
+    },
+    {
+      "key": "hit-recoil",
+      "file": "whole/hit-recoil.png",
+      "png": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\runtime-standard-r1\\library\\whole\\hit-recoil.png",
+        "sha256": "61e2cd6b94178d4ae1b6ffe1086803e15e63b4af3e7d8daf99f733f3faf4b0b0"
+      },
+      "rgbaSha256": "e202427791e521c0e9fde666aac78c94a092be94e5613a21a0ac1868a6319d10",
+      "width": 43,
+      "height": 59,
+      "anchor": [
+        26.0,
+        91.02549029848853
+      ],
+      "nativeSignedPivot": [
+        0.6046511627906976,
+        -0.5428049203133649
+      ],
+      "immutableSourceNative": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\remaining-banks-r1\\reactions-landing8-r1\\frames\\hit-recoil-whole-native.png",
+        "sha256": "61e2cd6b94178d4ae1b6ffe1086803e15e63b4af3e7d8daf99f733f3faf4b0b0"
+      },
+      "sourceArtScope": "NEW_PENDING_ROOT_FINITE_REVIEW"
+    },
+    {
+      "key": "airdown-turn",
+      "file": "whole/airdown-turn.png",
+      "png": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\runtime-standard-r1\\library\\whole\\airdown-turn.png",
+        "sha256": "5b638c1c9d4367e368c4769c50205dc374b20229cbe3d54048138cc4628af400"
+      },
+      "rgbaSha256": "f6d8afc85c3089df6dc44c147740a712033c3dd53451400f7f939cca76105fbe",
+      "width": 38,
+      "height": 51,
+      "anchor": [
+        20.0,
+        47.025490298488535
+      ],
+      "nativeSignedPivot": [
+        0.5263157894736842,
+        0.07793156277473456
+      ],
+      "immutableSourceNative": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\remaining-banks-r1\\reactions-landing8-r1\\frames\\airdown-turn-whole-native.png",
+        "sha256": "5b638c1c9d4367e368c4769c50205dc374b20229cbe3d54048138cc4628af400"
+      },
+      "sourceArtScope": "NEW_PENDING_ROOT_FINITE_REVIEW"
+    },
+    {
+      "key": "airdown-invert",
+      "file": "whole/airdown-invert.png",
+      "png": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\runtime-standard-r1\\library\\whole\\airdown-invert.png",
+        "sha256": "d1845e3e8e2440c3a71c3b04d9a085fcaa1950682a6458bf49185207803e42ab"
+      },
+      "rgbaSha256": "52db461e1044fbb834670712a6e1069db12b50b558ed52fc03307f1c9c35ac0c",
+      "width": 45,
+      "height": 62,
+      "anchor": [
+        22.5,
+        55.025490298488535
+      ],
+      "nativeSignedPivot": [
+        0.5,
+        0.11249209195986232
+      ],
+      "immutableSourceNative": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\remaining-banks-r1\\reactions-landing8-r1\\frames\\airdown-invert-whole-native.png",
+        "sha256": "d1845e3e8e2440c3a71c3b04d9a085fcaa1950682a6458bf49185207803e42ab"
+      },
+      "sourceArtScope": "NEW_PENDING_ROOT_FINITE_REVIEW"
+    },
+    {
+      "key": "landing-01",
+      "file": "whole/landing-01.png",
+      "png": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\runtime-standard-r1\\library\\whole\\landing-01.png",
+        "sha256": "cc78eb1b6a25994f158607d6688150ae0d93bf67e29c96aaf8a84608c3ca2532"
+      },
+      "rgbaSha256": "321cc65318a6fea586fb99295599c7e18ab589221a570b2d0387413778abf062",
+      "width": 44,
+      "height": 60,
+      "anchor": [
+        23.5,
+        81.02549029848853
+      ],
+      "nativeSignedPivot": [
+        0.5340909090909091,
+        -0.3504248383081423
+      ],
+      "immutableSourceNative": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\remaining-banks-r1\\reactions-landing8-r1\\frames\\landing-01-whole-native.png",
+        "sha256": "cc78eb1b6a25994f158607d6688150ae0d93bf67e29c96aaf8a84608c3ca2532"
+      },
+      "sourceArtScope": "NEW_PENDING_ROOT_FINITE_REVIEW"
+    },
+    {
+      "key": "landing-02",
+      "file": "whole/landing-02.png",
+      "png": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\runtime-standard-r1\\library\\whole\\landing-02.png",
+        "sha256": "ba6a2929c6d2cda32a08f392f791c95230cc8afdc4da524436de0bb4c11e3b95"
+      },
+      "rgbaSha256": "8b48bf98af637061ea5884237bb6b273b33fa5f3e85fe8901556232b66372577",
+      "width": 46,
+      "height": 64,
+      "anchor": [
+        25.5,
+        47.025490298488535
+      ],
+      "nativeSignedPivot": [
+        0.5543478260869565,
+        0.26522671408611664
+      ],
+      "immutableSourceNative": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\remaining-banks-r1\\reactions-landing8-r1\\frames\\landing-02-whole-native.png",
+        "sha256": "ba6a2929c6d2cda32a08f392f791c95230cc8afdc4da524436de0bb4c11e3b95"
+      },
+      "sourceArtScope": "NEW_PENDING_ROOT_FINITE_REVIEW"
+    },
+    {
+      "key": "landing-03",
+      "file": "whole/landing-03.png",
+      "png": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\runtime-standard-r1\\library\\whole\\landing-03.png",
+        "sha256": "6c3eb248797f09faf64550190153be66205907db487308d704b5d392c6579bd5"
+      },
+      "rgbaSha256": "38f2f166fc40ac89b2e86fc71d5011659caab6f796bbe0115b5f06431d93e802",
+      "width": 45,
+      "height": 62,
+      "anchor": [
+        24.0,
+        44.025490298488535
+      ],
+      "nativeSignedPivot": [
+        0.5333333333333333,
+        0.28991144679857206
+      ],
+      "immutableSourceNative": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\remaining-banks-r1\\reactions-landing8-r1\\frames\\landing-03-whole-native.png",
+        "sha256": "6c3eb248797f09faf64550190153be66205907db487308d704b5d392c6579bd5"
+      },
+      "sourceArtScope": "NEW_PENDING_ROOT_FINITE_REVIEW"
+    },
+    {
+      "key": "landing-04",
+      "file": "whole/landing-04.png",
+      "png": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\runtime-standard-r1\\library\\whole\\landing-04.png",
+        "sha256": "34dff147f26c1988be7af2e30312c92fdf0975ea86c04388d7ddf9bea60b0a05"
+      },
+      "rgbaSha256": "53c3e5fefd140c537a7a8a6559ad0aa965e528a56a297b4ea2293451799796a7",
+      "width": 41,
+      "height": 57,
+      "anchor": [
+        22.0,
+        39.025490298488535
+      ],
+      "nativeSignedPivot": [
+        0.5365853658536586,
+        0.3153422754651134
+      ],
+      "immutableSourceNative": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\remaining-banks-r1\\reactions-landing8-r1\\frames\\landing-04-whole-native.png",
+        "sha256": "34dff147f26c1988be7af2e30312c92fdf0975ea86c04388d7ddf9bea60b0a05"
+      },
+      "sourceArtScope": "NEW_PENDING_ROOT_FINITE_REVIEW"
+    },
+    {
+      "key": "landing-05",
+      "file": "whole/landing-05.png",
+      "png": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\runtime-standard-r1\\library\\whole\\landing-05.png",
+        "sha256": "03fefa8c0663efdf09b96aadd47b840279eab6635d58a1240db3e29061815138"
+      },
+      "rgbaSha256": "c1ddf64fba4c84745b6e88ad21c75c5888d5899d5d9a8176735cd6ea9278ba5e",
+      "width": 46,
+      "height": 63,
+      "anchor": [
+        24.0,
+        41.025490298488535
+      ],
+      "nativeSignedPivot": [
+        0.5217391304347826,
+        0.3488017412938328
+      ],
+      "immutableSourceNative": {
+        "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\remaining-banks-r1\\reactions-landing8-r1\\frames\\landing-05-whole-native.png",
+        "sha256": "03fefa8c0663efdf09b96aadd47b840279eab6635d58a1240db3e29061815138"
+      },
+      "sourceArtScope": "NEW_PENDING_ROOT_FINITE_REVIEW"
+    }
+  ],
+  "motions": [
+    {
+      "id": "Wait",
+      "sourceMotionDuration": 0.699999988079071,
+      "sourceMotionDurationOriginal": 0.7,
+      "phases": [
+        {
+          "sourcePose": "pose-000",
+          "paintedWholeKey": "frozen-neutral",
+          "reuseBasis": "PREVIOUS_FROZEN_WAIT; causal-frozen-wait; geometrySample=0; nominalVisualCut=0",
+          "sourceTimeOriginal": 0,
+          "sourcePhaseClock": 0.0,
+          "anchor": [
+            13.0,
+            73.02549029848853
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "actualGeometrySampleTimeOriginal": 0,
+          "sourceSet": "original79",
+          "sourceGeometryRaster": {
+            "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-core-remaining-bodies-art-v21\\source-packet-r1\\NUI_NASOD_HEALER_BLADER\\source-neutral-reference-canvas.png",
+            "sha256": "b3332186c143650cd7fdcc6bfc25a8672e7683e209f392eec5d5d922b3fc7851"
+          },
+          "sourceReusePolicy": "PREVIOUS_FROZEN_WAIT",
+          "sourceRGBAExactClaim": false,
+          "approvedExposureEndOriginal": 0.7,
+          "zeroPositiveExposureEndpoint": false,
+          "finiteVisualHold": false
+        }
+      ],
+      "approvedSelectionPolicy": "causal-frozen-wait",
+      "sourceTimeOriginalMeaning": "The frozen nominal visual cut expressed in the unchanged original motion-clock domain. Actual geometry sample time is separately retained; midpoint selection is an explicit finite approximation.",
+      "sourceGameplayDurationOrEventsChanged": false
+    },
+    {
+      "id": "Walk",
+      "sourceMotionDuration": 0.699999988079071,
+      "sourceMotionDurationOriginal": 0.7,
+      "phases": [
+        {
+          "sourcePose": "pose-071",
+          "paintedWholeKey": "frozen-neutral",
+          "reuseBasis": "PREVIOUS_FROZEN_WALK; previous-root-frozen-midpoint; geometrySample=0.0; nominalVisualCut=0",
+          "sourceTimeOriginal": 0,
+          "sourcePhaseClock": 0.0,
+          "anchor": [
+            13.0,
+            73.02549029848853
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "actualGeometrySampleTimeOriginal": 0.0,
+          "sourceSet": "original79",
+          "sourceGeometryRaster": {
+            "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\motion-source-r1-complete-r2\\reference512\\pose-071.png",
+            "sha256": "b3332186c143650cd7fdcc6bfc25a8672e7683e209f392eec5d5d922b3fc7851"
+          },
+          "sourceReusePolicy": "PREVIOUS_FROZEN_WALK",
+          "sourceRGBAExactClaim": false,
+          "approvedExposureEndOriginal": 0.05,
+          "zeroPositiveExposureEndpoint": false,
+          "finiteVisualHold": false
+        },
+        {
+          "sourcePose": "pose-072",
+          "paintedWholeKey": "frozen-walk-01",
+          "reuseBasis": "PREVIOUS_FROZEN_WALK; previous-root-frozen-midpoint; geometrySample=0.09999999999999999; nominalVisualCut=0.05",
+          "sourceTimeOriginal": 0.05,
+          "sourcePhaseClock": 0.05000000074505806,
+          "anchor": [
+            18.0,
+            84.02549029848853
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "actualGeometrySampleTimeOriginal": 0.09999999999999999,
+          "sourceSet": "original79",
+          "sourceGeometryRaster": {
+            "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\motion-source-r1-complete-r2\\reference512\\pose-072.png",
+            "sha256": "d6f90277b67a553ab6f62c7ab2415e2d910a12529bbd0517131089490768d11e"
+          },
+          "sourceReusePolicy": "PREVIOUS_FROZEN_WALK",
+          "sourceRGBAExactClaim": false,
+          "approvedExposureEndOriginal": 0.15,
+          "zeroPositiveExposureEndpoint": false,
+          "finiteVisualHold": false
+        },
+        {
+          "sourcePose": "pose-073",
+          "paintedWholeKey": "frozen-walk-02",
+          "reuseBasis": "PREVIOUS_FROZEN_WALK; previous-root-frozen-midpoint; geometrySample=0.19999999999999998; nominalVisualCut=0.15",
+          "sourceTimeOriginal": 0.15,
+          "sourcePhaseClock": 0.15000000596046448,
+          "anchor": [
+            18.5,
+            83.02549029848853
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "actualGeometrySampleTimeOriginal": 0.19999999999999998,
+          "sourceSet": "original79",
+          "sourceGeometryRaster": {
+            "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\motion-source-r1-complete-r2\\reference512\\pose-073.png",
+            "sha256": "5978ddd5370eafd5bbc1e664857713c0c8262c4d38282604dd0caf7813724a7b"
+          },
+          "sourceReusePolicy": "PREVIOUS_FROZEN_WALK",
+          "sourceRGBAExactClaim": false,
+          "approvedExposureEndOriginal": 0.25,
+          "zeroPositiveExposureEndpoint": false,
+          "finiteVisualHold": false
+        },
+        {
+          "sourcePose": "pose-074",
+          "paintedWholeKey": "frozen-walk-03",
+          "reuseBasis": "PREVIOUS_FROZEN_WALK; previous-root-frozen-midpoint; geometrySample=0.3; nominalVisualCut=0.25",
+          "sourceTimeOriginal": 0.25,
+          "sourcePhaseClock": 0.25,
+          "anchor": [
+            18.0,
+            84.02549029848853
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "actualGeometrySampleTimeOriginal": 0.3,
+          "sourceSet": "original79",
+          "sourceGeometryRaster": {
+            "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\motion-source-r1-complete-r2\\reference512\\pose-074.png",
+            "sha256": "214b3ff9038549bde87873d1d29009796bb42c685ba7ddfbc4cbd985a31d7f5b"
+          },
+          "sourceReusePolicy": "PREVIOUS_FROZEN_WALK",
+          "sourceRGBAExactClaim": false,
+          "approvedExposureEndOriginal": 0.35,
+          "zeroPositiveExposureEndpoint": false,
+          "finiteVisualHold": false
+        },
+        {
+          "sourcePose": "pose-075",
+          "paintedWholeKey": "frozen-walk-04",
+          "reuseBasis": "PREVIOUS_FROZEN_WALK; previous-root-frozen-midpoint; geometrySample=0.39999999999999997; nominalVisualCut=0.35",
+          "sourceTimeOriginal": 0.35,
+          "sourcePhaseClock": 0.3499999940395355,
+          "anchor": [
+            18.0,
+            84.02549029848853
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "actualGeometrySampleTimeOriginal": 0.39999999999999997,
+          "sourceSet": "original79",
+          "sourceGeometryRaster": {
+            "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\motion-source-r1-complete-r2\\reference512\\pose-075.png",
+            "sha256": "984454d8d7d5874f7e0cba84e74b7ac89a08c7c9a030b139a0c7c0a88a43113a"
+          },
+          "sourceReusePolicy": "PREVIOUS_FROZEN_WALK",
+          "sourceRGBAExactClaim": false,
+          "approvedExposureEndOriginal": 0.45,
+          "zeroPositiveExposureEndpoint": false,
+          "finiteVisualHold": false
+        },
+        {
+          "sourcePose": "pose-076",
+          "paintedWholeKey": "frozen-walk-05",
+          "reuseBasis": "PREVIOUS_FROZEN_WALK; previous-root-frozen-midpoint; geometrySample=0.5; nominalVisualCut=0.45",
+          "sourceTimeOriginal": 0.45,
+          "sourcePhaseClock": 0.44999998807907104,
+          "anchor": [
+            18.5,
+            80.02549029848853
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "actualGeometrySampleTimeOriginal": 0.5,
+          "sourceSet": "original79",
+          "sourceGeometryRaster": {
+            "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\motion-source-r1-complete-r2\\reference512\\pose-076.png",
+            "sha256": "582613088862b9d20941fc3227f1b48516ec9ff3ca7b7191c1232cf1163dcd3c"
+          },
+          "sourceReusePolicy": "PREVIOUS_FROZEN_WALK",
+          "sourceRGBAExactClaim": false,
+          "approvedExposureEndOriginal": 0.55,
+          "zeroPositiveExposureEndpoint": false,
+          "finiteVisualHold": false
+        },
+        {
+          "sourcePose": "pose-077",
+          "paintedWholeKey": "frozen-walk-06",
+          "reuseBasis": "PREVIOUS_FROZEN_WALK; previous-root-frozen-midpoint; geometrySample=0.6; nominalVisualCut=0.55",
+          "sourceTimeOriginal": 0.55,
+          "sourcePhaseClock": 0.550000011920929,
+          "anchor": [
+            19.5,
+            82.02549029848853
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "actualGeometrySampleTimeOriginal": 0.6,
+          "sourceSet": "original79",
+          "sourceGeometryRaster": {
+            "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\motion-source-r1-complete-r2\\reference512\\pose-077.png",
+            "sha256": "1af3d416a1270193a2ca6e2c9fb026250aec34c612985f749974c8056378cfa7"
+          },
+          "sourceReusePolicy": "PREVIOUS_FROZEN_WALK",
+          "sourceRGBAExactClaim": false,
+          "approvedExposureEndOriginal": 0.65,
+          "zeroPositiveExposureEndpoint": false,
+          "finiteVisualHold": false
+        },
+        {
+          "sourcePose": "pose-078",
+          "paintedWholeKey": "frozen-walk-07",
+          "reuseBasis": "PREVIOUS_FROZEN_WALK; previous-root-frozen-midpoint; geometrySample=0.7; nominalVisualCut=0.65",
+          "sourceTimeOriginal": 0.65,
+          "sourcePhaseClock": 0.6499999761581421,
+          "anchor": [
+            19.0,
+            82.02549029848853
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "actualGeometrySampleTimeOriginal": 0.7,
+          "sourceSet": "original79",
+          "sourceGeometryRaster": {
+            "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\motion-source-r1-complete-r2\\reference512\\pose-078.png",
+            "sha256": "f6ac3f5e3f073df4ce45bfd56b046b2729b30167e5b472ca867386ee22ee2a76"
+          },
+          "sourceReusePolicy": "PREVIOUS_FROZEN_WALK",
+          "sourceRGBAExactClaim": false,
+          "approvedExposureEndOriginal": 0.7,
+          "zeroPositiveExposureEndpoint": false,
+          "finiteVisualHold": false
+        }
+      ],
+      "approvedSelectionPolicy": "previous-root-frozen-midpoint",
+      "sourceTimeOriginalMeaning": "The frozen nominal visual cut expressed in the unchanged original motion-clock domain. Actual geometry sample time is separately retained; midpoint selection is an explicit finite approximation.",
+      "sourceGameplayDurationOrEventsChanged": false
+    },
+    {
+      "id": "DashAttackReady",
+      "sourceMotionDuration": 1.5,
+      "sourceMotionDurationOriginal": 1.5,
+      "phases": [
+        {
+          "sourcePose": "pose-055",
+          "paintedWholeKey": "frozen-ready-pose-055",
+          "reuseBasis": "PREVIOUS_FROZEN_DASH_SOURCE_REUSE; previous-root-frozen-midpoint; geometrySample=0.0; nominalVisualCut=0",
+          "sourceTimeOriginal": 0,
+          "sourcePhaseClock": 0.0,
+          "anchor": [
+            33.5,
+            92.02549029848853
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "actualGeometrySampleTimeOriginal": 0.0,
+          "sourceSet": "original79",
+          "sourceGeometryRaster": {
+            "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\motion-source-r1-complete-r2\\reference512\\pose-055.png",
+            "sha256": "9ba408e0a190fc77983fefa0bcdca521d40fc238af589ff2a90e6f3a182394d8"
+          },
+          "sourceReusePolicy": "PREVIOUS_FROZEN_DASH_SOURCE_REUSE",
+          "sourceRGBAExactClaim": false,
+          "approvedExposureEndOriginal": 0.10714285714285714,
+          "zeroPositiveExposureEndpoint": false,
+          "finiteVisualHold": false
+        },
+        {
+          "sourcePose": "pose-056",
+          "paintedWholeKey": "frozen-ready-pose-056",
+          "reuseBasis": "PREVIOUS_FROZEN_DASH_SOURCE_REUSE; previous-root-frozen-midpoint; geometrySample=0.21428571428571427; nominalVisualCut=0.10714285714285714",
+          "sourceTimeOriginal": 0.10714285714285714,
+          "sourcePhaseClock": 0.1071428582072258,
+          "anchor": [
+            29.5,
+            92.02549029848853
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "actualGeometrySampleTimeOriginal": 0.21428571428571427,
+          "sourceSet": "original79",
+          "sourceGeometryRaster": {
+            "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\motion-source-r1-complete-r2\\reference512\\pose-056.png",
+            "sha256": "d37e222c99aac1bb1ce83c32060c7a3f1e4f59301848f7231d9dfd9384c30cc2"
+          },
+          "sourceReusePolicy": "PREVIOUS_FROZEN_DASH_SOURCE_REUSE",
+          "sourceRGBAExactClaim": false,
+          "approvedExposureEndOriginal": 0.3214285714285714,
+          "zeroPositiveExposureEndpoint": false,
+          "finiteVisualHold": false
+        },
+        {
+          "sourcePose": "pose-057",
+          "paintedWholeKey": "frozen-ready-pose-057",
+          "reuseBasis": "PREVIOUS_FROZEN_DASH_SOURCE_REUSE; previous-root-frozen-midpoint; geometrySample=0.42857142857142855; nominalVisualCut=0.3214285714285714",
+          "sourceTimeOriginal": 0.3214285714285714,
+          "sourcePhaseClock": 0.3214285671710968,
+          "anchor": [
+            30.0,
+            88.02549029848853
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "actualGeometrySampleTimeOriginal": 0.42857142857142855,
+          "sourceSet": "original79",
+          "sourceGeometryRaster": {
+            "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\motion-source-r1-complete-r2\\reference512\\pose-057.png",
+            "sha256": "0dbe46ae19e58491ebb4b3e4bad6b2e75700456ddc66d5ca700eaa30a05f4335"
+          },
+          "sourceReusePolicy": "PREVIOUS_FROZEN_DASH_SOURCE_REUSE",
+          "sourceRGBAExactClaim": false,
+          "approvedExposureEndOriginal": 0.5357142857142857,
+          "zeroPositiveExposureEndpoint": false,
+          "finiteVisualHold": false
+        },
+        {
+          "sourcePose": "pose-058",
+          "paintedWholeKey": "frozen-ready-pose-058",
+          "reuseBasis": "PREVIOUS_FROZEN_DASH_SOURCE_REUSE; previous-root-frozen-midpoint; geometrySample=0.6428571428571428; nominalVisualCut=0.5357142857142857",
+          "sourceTimeOriginal": 0.5357142857142857,
+          "sourcePhaseClock": 0.5357142686843872,
+          "anchor": [
+            32.5,
+            86.02549029848853
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "actualGeometrySampleTimeOriginal": 0.6428571428571428,
+          "sourceSet": "original79",
+          "sourceGeometryRaster": {
+            "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\motion-source-r1-complete-r2\\reference512\\pose-058.png",
+            "sha256": "7a097dbd6e96d7d2e4b875ec8383704106b786ce8de3787a0eff5a9fc8e9f328"
+          },
+          "sourceReusePolicy": "PREVIOUS_FROZEN_DASH_SOURCE_REUSE",
+          "sourceRGBAExactClaim": false,
+          "approvedExposureEndOriginal": 0.75,
+          "zeroPositiveExposureEndpoint": false,
+          "finiteVisualHold": false
+        },
+        {
+          "sourcePose": "pose-059",
+          "paintedWholeKey": "frozen-ready-pose-059",
+          "reuseBasis": "PREVIOUS_FROZEN_DASH_SOURCE_REUSE; previous-root-frozen-midpoint; geometrySample=0.8571428571428571; nominalVisualCut=0.75",
+          "sourceTimeOriginal": 0.75,
+          "sourcePhaseClock": 0.75,
+          "anchor": [
+            40.0,
+            74.02549029848853
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "actualGeometrySampleTimeOriginal": 0.8571428571428571,
+          "sourceSet": "original79",
+          "sourceGeometryRaster": {
+            "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\motion-source-r1-complete-r2\\reference512\\pose-059.png",
+            "sha256": "00ed2c974da5f18446b7c0baa9a7f6cdf05f1e590c3ba02f90979f3292f11f4c"
+          },
+          "sourceReusePolicy": "PREVIOUS_FROZEN_DASH_SOURCE_REUSE",
+          "sourceRGBAExactClaim": false,
+          "approvedExposureEndOriginal": 0.9642857142857142,
+          "zeroPositiveExposureEndpoint": false,
+          "finiteVisualHold": false
+        },
+        {
+          "sourcePose": "pose-060",
+          "paintedWholeKey": "frozen-ready-pose-060",
+          "reuseBasis": "PREVIOUS_FROZEN_DASH_SOURCE_REUSE; previous-root-frozen-midpoint; geometrySample=1.0714285714285714; nominalVisualCut=0.9642857142857142",
+          "sourceTimeOriginal": 0.9642857142857142,
+          "sourcePhaseClock": 0.9642857313156128,
+          "anchor": [
+            39.5,
+            67.02549029848853
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "actualGeometrySampleTimeOriginal": 1.0714285714285714,
+          "sourceSet": "original79",
+          "sourceGeometryRaster": {
+            "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\motion-source-r1-complete-r2\\reference512\\pose-060.png",
+            "sha256": "bbcf4a833ffedcdbe3c4149f6d10fd73ce944370db166da2c09498e3b6c968f7"
+          },
+          "sourceReusePolicy": "PREVIOUS_FROZEN_DASH_SOURCE_REUSE",
+          "sourceRGBAExactClaim": false,
+          "approvedExposureEndOriginal": 1.1785714285714284,
+          "zeroPositiveExposureEndpoint": false,
+          "finiteVisualHold": false
+        },
+        {
+          "sourcePose": "pose-061",
+          "paintedWholeKey": "frozen-ready-pose-061",
+          "reuseBasis": "PREVIOUS_FROZEN_DASH_SOURCE_REUSE; previous-root-frozen-midpoint; geometrySample=1.2857142857142856; nominalVisualCut=1.1785714285714284",
+          "sourceTimeOriginal": 1.1785714285714284,
+          "sourcePhaseClock": 1.1785714626312256,
+          "anchor": [
+            34.0,
+            61.025490298488535
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "actualGeometrySampleTimeOriginal": 1.2857142857142856,
+          "sourceSet": "original79",
+          "sourceGeometryRaster": {
+            "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\motion-source-r1-complete-r2\\reference512\\pose-061.png",
+            "sha256": "85fff76a73ab173c3fccfaacad4ec58b644bdfb57037a34890cb4362b6e09a0e"
+          },
+          "sourceReusePolicy": "PREVIOUS_FROZEN_DASH_SOURCE_REUSE",
+          "sourceRGBAExactClaim": false,
+          "approvedExposureEndOriginal": 1.3928571428571428,
+          "zeroPositiveExposureEndpoint": false,
+          "finiteVisualHold": false
+        },
+        {
+          "sourcePose": "pose-062",
+          "paintedWholeKey": "frozen-ready-pose-062",
+          "reuseBasis": "PREVIOUS_FROZEN_DASH_SOURCE_REUSE; previous-root-frozen-midpoint; geometrySample=1.5; nominalVisualCut=1.3928571428571428",
+          "sourceTimeOriginal": 1.3928571428571428,
+          "sourcePhaseClock": 1.3928571939468384,
+          "anchor": [
+            35.0,
+            61.025490298488535
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "actualGeometrySampleTimeOriginal": 1.5,
+          "sourceSet": "original79",
+          "sourceGeometryRaster": {
+            "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\motion-source-r1-complete-r2\\reference512\\pose-062.png",
+            "sha256": "dfc495dbd7301bb214dea5cbcfd7b873ddf2d94c4492dac17de8ffc37d67d6f0"
+          },
+          "sourceReusePolicy": "PREVIOUS_FROZEN_DASH_SOURCE_REUSE",
+          "sourceRGBAExactClaim": false,
+          "approvedExposureEndOriginal": 1.5,
+          "zeroPositiveExposureEndpoint": false,
+          "finiteVisualHold": false
+        }
+      ],
+      "approvedSelectionPolicy": "previous-root-frozen-midpoint",
+      "sourceTimeOriginalMeaning": "The frozen nominal visual cut expressed in the unchanged original motion-clock domain. Actual geometry sample time is separately retained; midpoint selection is an explicit finite approximation.",
+      "sourceGameplayDurationOrEventsChanged": false
+    },
+    {
+      "id": "DashAttack",
+      "sourceMotionDuration": 0.3333333432674408,
+      "sourceMotionDurationOriginal": 0.3333333333333333,
+      "phases": [
+        {
+          "sourcePose": "pose-031",
+          "paintedWholeKey": "frozen-attack-pose-031",
+          "reuseBasis": "PREVIOUS_FROZEN_DASH_SOURCE_REUSE; previous-root-frozen-midpoint; geometrySample=0.0; nominalVisualCut=0",
+          "sourceTimeOriginal": 0,
+          "sourcePhaseClock": 0.0,
+          "anchor": [
+            41.0,
+            72.02549029848853
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "actualGeometrySampleTimeOriginal": 0.0,
+          "sourceSet": "original79",
+          "sourceGeometryRaster": {
+            "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\motion-source-r1-complete-r2\\reference512\\pose-031.png",
+            "sha256": "14d2da838628550fa86ed60c9a7ffb1e908a657c362525d1c950bfcc8470c1da"
+          },
+          "sourceReusePolicy": "PREVIOUS_FROZEN_DASH_SOURCE_REUSE",
+          "sourceRGBAExactClaim": false,
+          "approvedExposureEndOriginal": 0.015151515151515152,
+          "zeroPositiveExposureEndpoint": false,
+          "finiteVisualHold": false
+        },
+        {
+          "sourcePose": "pose-032",
+          "paintedWholeKey": "frozen-attack-pose-032",
+          "reuseBasis": "PREVIOUS_FROZEN_DASH_SOURCE_REUSE; previous-root-frozen-midpoint; geometrySample=0.030303030303030304; nominalVisualCut=0.015151515151515152",
+          "sourceTimeOriginal": 0.015151515151515152,
+          "sourcePhaseClock": 0.01515151560306549,
+          "anchor": [
+            41.0,
+            77.02549029848853
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "actualGeometrySampleTimeOriginal": 0.030303030303030304,
+          "sourceSet": "original79",
+          "sourceGeometryRaster": {
+            "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\motion-source-r1-complete-r2\\reference512\\pose-032.png",
+            "sha256": "03470bf6e1150418d52ce67b0de27cff37fbf73241ef69bbe8fc98d2e0c2a256"
+          },
+          "sourceReusePolicy": "PREVIOUS_FROZEN_DASH_SOURCE_REUSE",
+          "sourceRGBAExactClaim": false,
+          "approvedExposureEndOriginal": 0.045454545454545456,
+          "zeroPositiveExposureEndpoint": false,
+          "finiteVisualHold": false
+        },
+        {
+          "sourcePose": "pose-033",
+          "paintedWholeKey": "frozen-attack-pose-033",
+          "reuseBasis": "PREVIOUS_FROZEN_DASH_SOURCE_REUSE; previous-root-frozen-midpoint; geometrySample=0.06060606060606061; nominalVisualCut=0.045454545454545456",
+          "sourceTimeOriginal": 0.045454545454545456,
+          "sourcePhaseClock": 0.04545454680919647,
+          "anchor": [
+            42.5,
+            73.02549029848853
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "actualGeometrySampleTimeOriginal": 0.06060606060606061,
+          "sourceSet": "original79",
+          "sourceGeometryRaster": {
+            "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\motion-source-r1-complete-r2\\reference512\\pose-033.png",
+            "sha256": "834ac73783a1d94fb3229e35709d53940445ef768b238abc69349e26e1071035"
+          },
+          "sourceReusePolicy": "PREVIOUS_FROZEN_DASH_SOURCE_REUSE",
+          "sourceRGBAExactClaim": false,
+          "approvedExposureEndOriginal": 0.07575757575757575,
+          "zeroPositiveExposureEndpoint": false,
+          "finiteVisualHold": false
+        },
+        {
+          "sourcePose": "pose-034",
+          "paintedWholeKey": "frozen-attack-pose-034",
+          "reuseBasis": "PREVIOUS_FROZEN_DASH_SOURCE_REUSE; previous-root-frozen-midpoint; geometrySample=0.0909090909090909; nominalVisualCut=0.07575757575757575",
+          "sourceTimeOriginal": 0.07575757575757575,
+          "sourcePhaseClock": 0.07575757801532745,
+          "anchor": [
+            36.5,
+            75.02549029848853
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "actualGeometrySampleTimeOriginal": 0.0909090909090909,
+          "sourceSet": "original79",
+          "sourceGeometryRaster": {
+            "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\motion-source-r1-complete-r2\\reference512\\pose-034.png",
+            "sha256": "2f848c0bca4218dc72ade0e0de8d0ec23203f4387bc561ff53179eaa3c25291b"
+          },
+          "sourceReusePolicy": "PREVIOUS_FROZEN_DASH_SOURCE_REUSE",
+          "sourceRGBAExactClaim": false,
+          "approvedExposureEndOriginal": 0.10606060606060605,
+          "zeroPositiveExposureEndpoint": false,
+          "finiteVisualHold": false
+        },
+        {
+          "sourcePose": "pose-035",
+          "paintedWholeKey": "frozen-attack-pose-035",
+          "reuseBasis": "PREVIOUS_FROZEN_DASH_SOURCE_REUSE; previous-root-frozen-midpoint; geometrySample=0.12121212121212122; nominalVisualCut=0.10606060606060605",
+          "sourceTimeOriginal": 0.10606060606060605,
+          "sourcePhaseClock": 0.10606060922145844,
+          "anchor": [
+            46.0,
+            62.025490298488535
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "actualGeometrySampleTimeOriginal": 0.12121212121212122,
+          "sourceSet": "original79",
+          "sourceGeometryRaster": {
+            "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\motion-source-r1-complete-r2\\reference512\\pose-035.png",
+            "sha256": "3026f1ad8373196c7b4dc1607dc4d65fc9734ad2df79608b534991c8332f6759"
+          },
+          "sourceReusePolicy": "PREVIOUS_FROZEN_DASH_SOURCE_REUSE",
+          "sourceRGBAExactClaim": false,
+          "approvedExposureEndOriginal": 0.13636363636363635,
+          "zeroPositiveExposureEndpoint": false,
+          "finiteVisualHold": false
+        },
+        {
+          "sourcePose": "pose-036",
+          "paintedWholeKey": "frozen-attack-pose-036",
+          "reuseBasis": "PREVIOUS_FROZEN_DASH_SOURCE_REUSE; previous-root-frozen-midpoint; geometrySample=0.1515151515151515; nominalVisualCut=0.13636363636363635",
+          "sourceTimeOriginal": 0.13636363636363635,
+          "sourcePhaseClock": 0.13636364042758942,
+          "anchor": [
+            39.0,
+            62.025490298488535
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "actualGeometrySampleTimeOriginal": 0.1515151515151515,
+          "sourceSet": "original79",
+          "sourceGeometryRaster": {
+            "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\motion-source-r1-complete-r2\\reference512\\pose-036.png",
+            "sha256": "e3d799ea7e49add2516f0907a6437c8cc8494ac367147735c449652af7e40453"
+          },
+          "sourceReusePolicy": "PREVIOUS_FROZEN_DASH_SOURCE_REUSE",
+          "sourceRGBAExactClaim": false,
+          "approvedExposureEndOriginal": 0.16666666666666663,
+          "zeroPositiveExposureEndpoint": false,
+          "finiteVisualHold": false
+        },
+        {
+          "sourcePose": "pose-037",
+          "paintedWholeKey": "frozen-attack-pose-037",
+          "reuseBasis": "PREVIOUS_FROZEN_DASH_SOURCE_REUSE; previous-root-frozen-midpoint; geometrySample=0.1818181818181818; nominalVisualCut=0.16666666666666663",
+          "sourceTimeOriginal": 0.16666666666666663,
+          "sourcePhaseClock": 0.1666666716337204,
+          "anchor": [
+            46.0,
+            62.025490298488535
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "actualGeometrySampleTimeOriginal": 0.1818181818181818,
+          "sourceSet": "original79",
+          "sourceGeometryRaster": {
+            "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\motion-source-r1-complete-r2\\reference512\\pose-037.png",
+            "sha256": "bbf0983632eaa2889483e4dbca33c197ed284d85ef2e9b5300ac4e17864b2c41"
+          },
+          "sourceReusePolicy": "PREVIOUS_FROZEN_DASH_SOURCE_REUSE",
+          "sourceRGBAExactClaim": false,
+          "approvedExposureEndOriginal": 0.19696969696969696,
+          "zeroPositiveExposureEndpoint": false,
+          "finiteVisualHold": false
+        },
+        {
+          "sourcePose": "pose-038",
+          "paintedWholeKey": "frozen-attack-pose-038",
+          "reuseBasis": "PREVIOUS_FROZEN_DASH_SOURCE_REUSE; previous-root-frozen-midpoint; geometrySample=0.2121212121212121; nominalVisualCut=0.19696969696969696",
+          "sourceTimeOriginal": 0.19696969696969696,
+          "sourcePhaseClock": 0.19696970283985138,
+          "anchor": [
+            40.0,
+            62.025490298488535
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "actualGeometrySampleTimeOriginal": 0.2121212121212121,
+          "sourceSet": "original79",
+          "sourceGeometryRaster": {
+            "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\motion-source-r1-complete-r2\\reference512\\pose-038.png",
+            "sha256": "e4ffd28e44cbf09630f4b414c22829cc3aa6d759a73794f9c2e15f455d51f8b0"
+          },
+          "sourceReusePolicy": "PREVIOUS_FROZEN_DASH_SOURCE_REUSE",
+          "sourceRGBAExactClaim": false,
+          "approvedExposureEndOriginal": 0.22727272727272727,
+          "zeroPositiveExposureEndpoint": false,
+          "finiteVisualHold": false
+        },
+        {
+          "sourcePose": "pose-039",
+          "paintedWholeKey": "frozen-attack-pose-039",
+          "reuseBasis": "PREVIOUS_FROZEN_DASH_SOURCE_REUSE; previous-root-frozen-midpoint; geometrySample=0.24242424242424243; nominalVisualCut=0.22727272727272727",
+          "sourceTimeOriginal": 0.22727272727272727,
+          "sourcePhaseClock": 0.22727273404598236,
+          "anchor": [
+            46.0,
+            66.02549029848853
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "actualGeometrySampleTimeOriginal": 0.24242424242424243,
+          "sourceSet": "original79",
+          "sourceGeometryRaster": {
+            "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\motion-source-r1-complete-r2\\reference512\\pose-039.png",
+            "sha256": "1ff3965c52c5e6800c8b74fbdee03e59ef6cf6410092b5b84ab293ec70f9db44"
+          },
+          "sourceReusePolicy": "PREVIOUS_FROZEN_DASH_SOURCE_REUSE",
+          "sourceRGBAExactClaim": false,
+          "approvedExposureEndOriginal": 0.25757575757575757,
+          "zeroPositiveExposureEndpoint": false,
+          "finiteVisualHold": false
+        },
+        {
+          "sourcePose": "pose-040",
+          "paintedWholeKey": "frozen-attack-pose-040",
+          "reuseBasis": "PREVIOUS_FROZEN_DASH_SOURCE_REUSE; previous-root-frozen-midpoint; geometrySample=0.2727272727272727; nominalVisualCut=0.25757575757575757",
+          "sourceTimeOriginal": 0.25757575757575757,
+          "sourcePhaseClock": 0.25757575035095215,
+          "anchor": [
+            39.5,
+            63.025490298488535
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "actualGeometrySampleTimeOriginal": 0.2727272727272727,
+          "sourceSet": "original79",
+          "sourceGeometryRaster": {
+            "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\motion-source-r1-complete-r2\\reference512\\pose-040.png",
+            "sha256": "a131e47f0625e8c7d2b0439d4b3f95b8b8682cf40c1d5b68bebdecb90803efca"
+          },
+          "sourceReusePolicy": "PREVIOUS_FROZEN_DASH_SOURCE_REUSE",
+          "sourceRGBAExactClaim": false,
+          "approvedExposureEndOriginal": 0.28787878787878785,
+          "zeroPositiveExposureEndpoint": false,
+          "finiteVisualHold": false
+        },
+        {
+          "sourcePose": "pose-041",
+          "paintedWholeKey": "frozen-attack-pose-041",
+          "reuseBasis": "PREVIOUS_FROZEN_DASH_SOURCE_REUSE; previous-root-frozen-midpoint; geometrySample=0.303030303030303; nominalVisualCut=0.28787878787878785",
+          "sourceTimeOriginal": 0.28787878787878785,
+          "sourcePhaseClock": 0.28787878155708313,
+          "anchor": [
+            42.0,
+            65.02549029848853
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "actualGeometrySampleTimeOriginal": 0.303030303030303,
+          "sourceSet": "original79",
+          "sourceGeometryRaster": {
+            "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\motion-source-r1-complete-r2\\reference512\\pose-041.png",
+            "sha256": "03fccf221fb6b8c8e60dd5b020e19ce40693479912222366df71c92cbe9e56ba"
+          },
+          "sourceReusePolicy": "PREVIOUS_FROZEN_DASH_SOURCE_REUSE",
+          "sourceRGBAExactClaim": false,
+          "approvedExposureEndOriginal": 0.3181818181818181,
+          "zeroPositiveExposureEndpoint": false,
+          "finiteVisualHold": false
+        },
+        {
+          "sourcePose": "pose-042",
+          "paintedWholeKey": "frozen-attack-pose-031",
+          "reuseBasis": "PREVIOUS_FROZEN_DASH_SOURCE_REUSE; previous-root-frozen-midpoint; geometrySample=0.3333333333333333; nominalVisualCut=0.3181818181818181",
+          "sourceTimeOriginal": 0.3181818181818181,
+          "sourcePhaseClock": 0.3181818127632141,
+          "anchor": [
+            41.0,
+            72.02549029848853
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "actualGeometrySampleTimeOriginal": 0.3333333333333333,
+          "sourceSet": "original79",
+          "sourceGeometryRaster": {
+            "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\motion-source-r1-complete-r2\\reference512\\pose-042.png",
+            "sha256": "14d2da838628550fa86ed60c9a7ffb1e908a657c362525d1c950bfcc8470c1da"
+          },
+          "sourceReusePolicy": "PREVIOUS_FROZEN_DASH_SOURCE_REUSE",
+          "sourceRGBAExactClaim": true,
+          "approvedExposureEndOriginal": 0.3333333333333333,
+          "zeroPositiveExposureEndpoint": false,
+          "finiteVisualHold": false
+        }
+      ],
+      "approvedSelectionPolicy": "previous-root-frozen-midpoint",
+      "sourceTimeOriginalMeaning": "The frozen nominal visual cut expressed in the unchanged original motion-clock domain. Actual geometry sample time is separately retained; midpoint selection is an explicit finite approximation.",
+      "sourceGameplayDurationOrEventsChanged": false
+    },
+    {
+      "id": "DashAttackEnd",
+      "sourceMotionDuration": 1.1333333253860474,
+      "sourceMotionDurationOriginal": 1.1333333333333333,
+      "phases": [
+        {
+          "sourcePose": "pose-043",
+          "paintedWholeKey": "frozen-attack-pose-031",
+          "reuseBasis": "PREVIOUS_FROZEN_DASH_SOURCE_REUSE; previous-root-frozen-midpoint; geometrySample=0.0; nominalVisualCut=0",
+          "sourceTimeOriginal": 0,
+          "sourcePhaseClock": 0.0,
+          "anchor": [
+            41.0,
+            72.02549029848853
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "actualGeometrySampleTimeOriginal": 0.0,
+          "sourceSet": "original79",
+          "sourceGeometryRaster": {
+            "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\motion-source-r1-complete-r2\\reference512\\pose-043.png",
+            "sha256": "14d2da838628550fa86ed60c9a7ffb1e908a657c362525d1c950bfcc8470c1da"
+          },
+          "sourceReusePolicy": "PREVIOUS_FROZEN_DASH_SOURCE_REUSE",
+          "sourceRGBAExactClaim": true,
+          "approvedExposureEndOriginal": 0.051515151515151514,
+          "zeroPositiveExposureEndpoint": false,
+          "finiteVisualHold": false
+        },
+        {
+          "sourcePose": "pose-044",
+          "paintedWholeKey": "frozen-end-pose-044",
+          "reuseBasis": "PREVIOUS_FROZEN_DASH_SOURCE_REUSE; previous-root-frozen-midpoint; geometrySample=0.10303030303030303; nominalVisualCut=0.051515151515151514",
+          "sourceTimeOriginal": 0.051515151515151514,
+          "sourcePhaseClock": 0.05151515081524849,
+          "anchor": [
+            37.5,
+            82.02549029848853
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "actualGeometrySampleTimeOriginal": 0.10303030303030303,
+          "sourceSet": "original79",
+          "sourceGeometryRaster": {
+            "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\motion-source-r1-complete-r2\\reference512\\pose-044.png",
+            "sha256": "0735a923f29af4b5d83e6c7e95fbc39b1ff56bd844075d4e0d89ee664a53962b"
+          },
+          "sourceReusePolicy": "PREVIOUS_FROZEN_DASH_SOURCE_REUSE",
+          "sourceRGBAExactClaim": false,
+          "approvedExposureEndOriginal": 0.15454545454545454,
+          "zeroPositiveExposureEndpoint": false,
+          "finiteVisualHold": false
+        },
+        {
+          "sourcePose": "pose-045",
+          "paintedWholeKey": "frozen-end-pose-045",
+          "reuseBasis": "PREVIOUS_FROZEN_DASH_SOURCE_REUSE; previous-root-frozen-midpoint; geometrySample=0.20606060606060606; nominalVisualCut=0.15454545454545454",
+          "sourceTimeOriginal": 0.15454545454545454,
+          "sourcePhaseClock": 0.15454545617103577,
+          "anchor": [
+            10.5,
+            78.02549029848853
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "actualGeometrySampleTimeOriginal": 0.20606060606060606,
+          "sourceSet": "original79",
+          "sourceGeometryRaster": {
+            "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\motion-source-r1-complete-r2\\reference512\\pose-045.png",
+            "sha256": "060b8f2e6965d9656e57c5ecebee6c5f3e4619a0f2969355893aacc33a565c65"
+          },
+          "sourceReusePolicy": "PREVIOUS_FROZEN_DASH_SOURCE_REUSE",
+          "sourceRGBAExactClaim": false,
+          "approvedExposureEndOriginal": 0.25757575757575757,
+          "zeroPositiveExposureEndpoint": false,
+          "finiteVisualHold": false
+        },
+        {
+          "sourcePose": "pose-046",
+          "paintedWholeKey": "frozen-end-pose-046",
+          "reuseBasis": "PREVIOUS_FROZEN_DASH_SOURCE_REUSE; previous-root-frozen-midpoint; geometrySample=0.3090909090909091; nominalVisualCut=0.25757575757575757",
+          "sourceTimeOriginal": 0.25757575757575757,
+          "sourcePhaseClock": 0.25757575035095215,
+          "anchor": [
+            15.0,
+            83.02549029848853
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "actualGeometrySampleTimeOriginal": 0.3090909090909091,
+          "sourceSet": "original79",
+          "sourceGeometryRaster": {
+            "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\motion-source-r1-complete-r2\\reference512\\pose-046.png",
+            "sha256": "8074a6e5a6841aa60019a9f9030a7ab3e44b74400678322792a9e779b6f130b5"
+          },
+          "sourceReusePolicy": "PREVIOUS_FROZEN_DASH_SOURCE_REUSE",
+          "sourceRGBAExactClaim": false,
+          "approvedExposureEndOriginal": 0.3606060606060606,
+          "zeroPositiveExposureEndpoint": false,
+          "finiteVisualHold": false
+        },
+        {
+          "sourcePose": "pose-047",
+          "paintedWholeKey": "frozen-end-pose-047",
+          "reuseBasis": "PREVIOUS_FROZEN_DASH_SOURCE_REUSE; previous-root-frozen-midpoint; geometrySample=0.4121212121212121; nominalVisualCut=0.3606060606060606",
+          "sourceTimeOriginal": 0.3606060606060606,
+          "sourcePhaseClock": 0.3606060743331909,
+          "anchor": [
+            11.0,
+            89.02549029848853
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "actualGeometrySampleTimeOriginal": 0.4121212121212121,
+          "sourceSet": "original79",
+          "sourceGeometryRaster": {
+            "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\motion-source-r1-complete-r2\\reference512\\pose-047.png",
+            "sha256": "5260d4beebb4928d62a58b7dcd5b140b078ceff455172bff4af7f1bfad68a40c"
+          },
+          "sourceReusePolicy": "PREVIOUS_FROZEN_DASH_SOURCE_REUSE",
+          "sourceRGBAExactClaim": false,
+          "approvedExposureEndOriginal": 0.4636363636363636,
+          "zeroPositiveExposureEndpoint": false,
+          "finiteVisualHold": false
+        },
+        {
+          "sourcePose": "pose-048",
+          "paintedWholeKey": "frozen-end-pose-048",
+          "reuseBasis": "PREVIOUS_FROZEN_DASH_SOURCE_REUSE; previous-root-frozen-midpoint; geometrySample=0.5151515151515151; nominalVisualCut=0.4636363636363636",
+          "sourceTimeOriginal": 0.4636363636363636,
+          "sourcePhaseClock": 0.4636363685131073,
+          "anchor": [
+            18.5,
+            78.02549029848853
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "actualGeometrySampleTimeOriginal": 0.5151515151515151,
+          "sourceSet": "original79",
+          "sourceGeometryRaster": {
+            "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\motion-source-r1-complete-r2\\reference512\\pose-048.png",
+            "sha256": "69740cac78168e7c16d6ec32c79c38207eaebd51b77ae345a13e35288a9e8f0c"
+          },
+          "sourceReusePolicy": "PREVIOUS_FROZEN_DASH_SOURCE_REUSE",
+          "sourceRGBAExactClaim": false,
+          "approvedExposureEndOriginal": 0.5666666666666667,
+          "zeroPositiveExposureEndpoint": false,
+          "finiteVisualHold": false
+        },
+        {
+          "sourcePose": "pose-049",
+          "paintedWholeKey": "frozen-end-pose-049",
+          "reuseBasis": "PREVIOUS_FROZEN_DASH_SOURCE_REUSE; previous-root-frozen-midpoint; geometrySample=0.6181818181818182; nominalVisualCut=0.5666666666666667",
+          "sourceTimeOriginal": 0.5666666666666667,
+          "sourcePhaseClock": 0.5666666626930237,
+          "anchor": [
+            15.0,
+            80.02549029848853
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "actualGeometrySampleTimeOriginal": 0.6181818181818182,
+          "sourceSet": "original79",
+          "sourceGeometryRaster": {
+            "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\motion-source-r1-complete-r2\\reference512\\pose-049.png",
+            "sha256": "b0c4d442d3d3bd059fadaf5f494bc14d9f43db3134a01785e2f2bd4d2aef9779"
+          },
+          "sourceReusePolicy": "PREVIOUS_FROZEN_DASH_SOURCE_REUSE",
+          "sourceRGBAExactClaim": false,
+          "approvedExposureEndOriginal": 0.6696969696969697,
+          "zeroPositiveExposureEndpoint": false,
+          "finiteVisualHold": false
+        },
+        {
+          "sourcePose": "pose-050",
+          "paintedWholeKey": "frozen-end-pose-050",
+          "reuseBasis": "PREVIOUS_FROZEN_DASH_SOURCE_REUSE; previous-root-frozen-midpoint; geometrySample=0.7212121212121212; nominalVisualCut=0.6696969696969697",
+          "sourceTimeOriginal": 0.6696969696969697,
+          "sourcePhaseClock": 0.6696969866752625,
+          "anchor": [
+            14.0,
+            82.02549029848853
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "actualGeometrySampleTimeOriginal": 0.7212121212121212,
+          "sourceSet": "original79",
+          "sourceGeometryRaster": {
+            "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\motion-source-r1-complete-r2\\reference512\\pose-050.png",
+            "sha256": "f435439831895759aafdf6c2df46839a8b3ffde8ec9f2d6c8d87e754d015bbc4"
+          },
+          "sourceReusePolicy": "PREVIOUS_FROZEN_DASH_SOURCE_REUSE",
+          "sourceRGBAExactClaim": false,
+          "approvedExposureEndOriginal": 0.7727272727272727,
+          "zeroPositiveExposureEndpoint": false,
+          "finiteVisualHold": false
+        },
+        {
+          "sourcePose": "pose-051",
+          "paintedWholeKey": "frozen-end-pose-051",
+          "reuseBasis": "PREVIOUS_FROZEN_DASH_SOURCE_REUSE; previous-root-frozen-midpoint; geometrySample=0.8242424242424242; nominalVisualCut=0.7727272727272727",
+          "sourceTimeOriginal": 0.7727272727272727,
+          "sourcePhaseClock": 0.7727272510528564,
+          "anchor": [
+            9.0,
+            90.02549029848853
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "actualGeometrySampleTimeOriginal": 0.8242424242424242,
+          "sourceSet": "original79",
+          "sourceGeometryRaster": {
+            "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\motion-source-r1-complete-r2\\reference512\\pose-051.png",
+            "sha256": "d001beeb5b65e623837f48f95ae6a3bc461deb5e0e046c8d5e62c428840eff04"
+          },
+          "sourceReusePolicy": "PREVIOUS_FROZEN_DASH_SOURCE_REUSE",
+          "sourceRGBAExactClaim": false,
+          "approvedExposureEndOriginal": 0.8757575757575757,
+          "zeroPositiveExposureEndpoint": false,
+          "finiteVisualHold": false
+        },
+        {
+          "sourcePose": "pose-052",
+          "paintedWholeKey": "frozen-end-pose-052",
+          "reuseBasis": "PREVIOUS_FROZEN_DASH_SOURCE_REUSE; previous-root-frozen-midpoint; geometrySample=0.9272727272727274; nominalVisualCut=0.8757575757575757",
+          "sourceTimeOriginal": 0.8757575757575757,
+          "sourcePhaseClock": 0.8757575750350952,
+          "anchor": [
+            38.5,
+            87.02549029848853
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "actualGeometrySampleTimeOriginal": 0.9272727272727274,
+          "sourceSet": "original79",
+          "sourceGeometryRaster": {
+            "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\motion-source-r1-complete-r2\\reference512\\pose-052.png",
+            "sha256": "994cf8afc8cdd0143a26693b9d54263eb165df6c03b1fa6ca211c6fe322bccf3"
+          },
+          "sourceReusePolicy": "PREVIOUS_FROZEN_DASH_SOURCE_REUSE",
+          "sourceRGBAExactClaim": false,
+          "approvedExposureEndOriginal": 0.9787878787878788,
+          "zeroPositiveExposureEndpoint": false,
+          "finiteVisualHold": false
+        },
+        {
+          "sourcePose": "pose-053",
+          "paintedWholeKey": "frozen-end-pose-053",
+          "reuseBasis": "PREVIOUS_FROZEN_DASH_SOURCE_REUSE; previous-root-frozen-midpoint; geometrySample=1.0303030303030303; nominalVisualCut=0.9787878787878788",
+          "sourceTimeOriginal": 0.9787878787878788,
+          "sourcePhaseClock": 0.978787899017334,
+          "anchor": [
+            32.0,
+            85.02549029848853
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "actualGeometrySampleTimeOriginal": 1.0303030303030303,
+          "sourceSet": "original79",
+          "sourceGeometryRaster": {
+            "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\motion-source-r1-complete-r2\\reference512\\pose-053.png",
+            "sha256": "47dcc7b337a91fa982764f98371e0f5669dbe94c3719db87fa01082029685ddc"
+          },
+          "sourceReusePolicy": "PREVIOUS_FROZEN_DASH_SOURCE_REUSE",
+          "sourceRGBAExactClaim": false,
+          "approvedExposureEndOriginal": 1.0818181818181818,
+          "zeroPositiveExposureEndpoint": false,
+          "finiteVisualHold": false
+        },
+        {
+          "sourcePose": "pose-054",
+          "paintedWholeKey": "frozen-end-pose-053",
+          "reuseBasis": "PREVIOUS_FROZEN_DASH_SOURCE_REUSE; previous-root-frozen-midpoint; geometrySample=1.1333333333333333; nominalVisualCut=1.0818181818181818",
+          "sourceTimeOriginal": 1.0818181818181818,
+          "sourcePhaseClock": 1.0818182229995728,
+          "anchor": [
+            32.0,
+            85.02549029848853
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "actualGeometrySampleTimeOriginal": 1.1333333333333333,
+          "sourceSet": "original79",
+          "sourceGeometryRaster": {
+            "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\motion-source-r1-complete-r2\\reference512\\pose-054.png",
+            "sha256": "47dcc7b337a91fa982764f98371e0f5669dbe94c3719db87fa01082029685ddc"
+          },
+          "sourceReusePolicy": "PREVIOUS_FROZEN_DASH_SOURCE_REUSE",
+          "sourceRGBAExactClaim": true,
+          "approvedExposureEndOriginal": 1.1333333333333333,
+          "zeroPositiveExposureEndpoint": false,
+          "finiteVisualHold": false
+        }
+      ],
+      "approvedSelectionPolicy": "previous-root-frozen-midpoint",
+      "sourceTimeOriginalMeaning": "The frozen nominal visual cut expressed in the unchanged original motion-clock domain. Actual geometry sample time is separately retained; midpoint selection is an explicit finite approximation.",
+      "sourceGameplayDurationOrEventsChanged": false
+    },
+    {
+      "id": "DamageStandUp",
+      "sourceMotionDuration": 1.2666666507720947,
+      "sourceMotionDurationOriginal": 1.2666666666666666,
+      "phases": [
+        {
+          "sourcePose": "pose-025",
+          "paintedWholeKey": "getup-00",
+          "reuseBasis": "NEW_SOURCE_WHOLE; nearest-midpoint; geometrySample=0.0; nominalVisualCut=0",
+          "sourceTimeOriginal": 0,
+          "sourcePhaseClock": 0.0,
+          "anchor": [
+            28.0,
+            58.025490298488535
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "actualGeometrySampleTimeOriginal": 0.0,
+          "sourceSet": "original79",
+          "sourceGeometryRaster": {
+            "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\remaining-source-r1\\reference512\\pose-025.png",
+            "sha256": "5b136eac1a45a7a1fca08e0b0d26c6cbcf483d47c0e9b22bed3f9db9691c026f"
+          },
+          "sourceReusePolicy": "NEW_SOURCE_WHOLE",
+          "sourceRGBAExactClaim": false,
+          "approvedExposureEndOriginal": 0.12666666666666668,
+          "zeroPositiveExposureEndpoint": false,
+          "finiteVisualHold": false
+        },
+        {
+          "sourcePose": "pose-026",
+          "paintedWholeKey": "getup-01",
+          "reuseBasis": "NEW_SOURCE_WHOLE; nearest-midpoint; geometrySample=0.25333333333333335; nominalVisualCut=0.12666666666666668",
+          "sourceTimeOriginal": 0.12666666666666668,
+          "sourcePhaseClock": 0.12666666507720947,
+          "anchor": [
+            27.0,
+            59.025490298488535
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "actualGeometrySampleTimeOriginal": 0.25333333333333335,
+          "sourceSet": "original79",
+          "sourceGeometryRaster": {
+            "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\remaining-source-r1\\reference512\\pose-026.png",
+            "sha256": "7d25b6714c5e929edde64f3c367bafdffd74dde0486594cdf8a8c26b842031a9"
+          },
+          "sourceReusePolicy": "NEW_SOURCE_WHOLE",
+          "sourceRGBAExactClaim": false,
+          "approvedExposureEndOriginal": 0.38,
+          "zeroPositiveExposureEndpoint": false,
+          "finiteVisualHold": false
+        },
+        {
+          "sourcePose": "pose-027",
+          "paintedWholeKey": "getup-02",
+          "reuseBasis": "NEW_SOURCE_WHOLE; nearest-midpoint; geometrySample=0.5066666666666667; nominalVisualCut=0.38",
+          "sourceTimeOriginal": 0.38,
+          "sourcePhaseClock": 0.3799999952316284,
+          "anchor": [
+            24.0,
+            64.02549029848853
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "actualGeometrySampleTimeOriginal": 0.5066666666666667,
+          "sourceSet": "original79",
+          "sourceGeometryRaster": {
+            "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\remaining-source-r1\\reference512\\pose-027.png",
+            "sha256": "ebf2b740b0955879d45f04a6e5d190885cd5e26bff96f77de3b49e244da17ae3"
+          },
+          "sourceReusePolicy": "NEW_SOURCE_WHOLE",
+          "sourceRGBAExactClaim": false,
+          "approvedExposureEndOriginal": 0.6333333333333333,
+          "zeroPositiveExposureEndpoint": false,
+          "finiteVisualHold": false
+        },
+        {
+          "sourcePose": "pose-028",
+          "paintedWholeKey": "getup-03",
+          "reuseBasis": "NEW_SOURCE_WHOLE; nearest-midpoint; geometrySample=0.7599999999999999; nominalVisualCut=0.6333333333333333",
+          "sourceTimeOriginal": 0.6333333333333333,
+          "sourcePhaseClock": 0.6333333253860474,
+          "anchor": [
+            22.0,
+            85.02549029848853
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "actualGeometrySampleTimeOriginal": 0.7599999999999999,
+          "sourceSet": "original79",
+          "sourceGeometryRaster": {
+            "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\remaining-source-r1\\reference512\\pose-028.png",
+            "sha256": "871744eba7fedddd9f188cedb2c0097fee2807aad8e1450b0b0032ce85a1b94d"
+          },
+          "sourceReusePolicy": "NEW_SOURCE_WHOLE",
+          "sourceRGBAExactClaim": false,
+          "approvedExposureEndOriginal": 0.8866666666666667,
+          "zeroPositiveExposureEndpoint": false,
+          "finiteVisualHold": false
+        },
+        {
+          "sourcePose": "pose-029",
+          "paintedWholeKey": "frozen-walk-01",
+          "reuseBasis": "FINITE_VISUAL_HOLD; nearest-midpoint; geometrySample=1.0133333333333334; nominalVisualCut=0.8866666666666667",
+          "sourceTimeOriginal": 0.8866666666666667,
+          "sourcePhaseClock": 0.8866666555404663,
+          "anchor": [
+            18.0,
+            84.02549029848853
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "actualGeometrySampleTimeOriginal": 1.0133333333333334,
+          "sourceSet": "original79",
+          "sourceGeometryRaster": {
+            "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\remaining-source-r1\\reference512\\pose-029.png",
+            "sha256": "8ba00ddd8a329db91d8d280fa0be0805111874f05f5789b39614d9d6d25b1fdf"
+          },
+          "sourceReusePolicy": "FINITE_VISUAL_HOLD",
+          "sourceRGBAExactClaim": false,
+          "approvedExposureEndOriginal": 1.1400000000000001,
+          "zeroPositiveExposureEndpoint": false,
+          "finiteVisualHold": true
+        },
+        {
+          "sourcePose": "pose-030",
+          "paintedWholeKey": "frozen-neutral",
+          "reuseBasis": "FINITE_VISUAL_HOLD; nearest-midpoint; geometrySample=1.2666666666666666; nominalVisualCut=1.1400000000000001",
+          "sourceTimeOriginal": 1.1400000000000001,
+          "sourcePhaseClock": 1.1399999856948853,
+          "anchor": [
+            13.0,
+            73.02549029848853
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "actualGeometrySampleTimeOriginal": 1.2666666666666666,
+          "sourceSet": "original79",
+          "sourceGeometryRaster": {
+            "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\remaining-source-r1\\reference512\\pose-030.png",
+            "sha256": "a98d04f71cb14746c45cbd383a4df09639c2649df93bd93fc5657294946974fb"
+          },
+          "sourceReusePolicy": "FINITE_VISUAL_HOLD",
+          "sourceRGBAExactClaim": false,
+          "approvedExposureEndOriginal": 1.2666666666666666,
+          "zeroPositiveExposureEndpoint": false,
+          "finiteVisualHold": true
+        }
+      ],
+      "approvedSelectionPolicy": "nearest-midpoint",
+      "sourceTimeOriginalMeaning": "The frozen nominal visual cut expressed in the unchanged original motion-clock domain. Actual geometry sample time is separately retained; midpoint selection is an explicit finite approximation.",
+      "sourceGameplayDurationOrEventsChanged": false
+    },
+    {
+      "id": "Healing",
+      "sourceMotionDuration": 1.1666666269302368,
+      "sourceMotionDurationOriginal": 1.1666666666666667,
+      "phases": [
+        {
+          "sourcePose": "pose-001",
+          "paintedWholeKey": "frozen-neutral",
+          "reuseBasis": "FINITE_VISUAL_HOLD; causal-source-key-times-critical-callbacks; geometrySample=0.0; nominalVisualCut=0.0",
+          "sourceTimeOriginal": 0.0,
+          "sourcePhaseClock": 0.0,
+          "anchor": [
+            13.0,
+            73.02549029848853
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "actualGeometrySampleTimeOriginal": 0.0,
+          "sourceSet": "healing-supplement",
+          "sourceGeometryRaster": {
+            "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\healing-source-supplement-r1\\reference512\\pose-001.png",
+            "sha256": "4153b60a51df49039124a6a012819db7fa983c95ce2750f436d54d474c6736fc"
+          },
+          "sourceReusePolicy": "FINITE_VISUAL_HOLD",
+          "sourceRGBAExactClaim": false,
+          "approvedExposureEndOriginal": 0.38500000000000006,
+          "zeroPositiveExposureEndpoint": false,
+          "finiteVisualHold": true
+        },
+        {
+          "sourcePose": "pose-002",
+          "paintedWholeKey": "frozen-walk-05",
+          "reuseBasis": "FINITE_VISUAL_HOLD; causal-source-key-times-critical-callbacks; geometrySample=0.38500000000000006; nominalVisualCut=0.38500000000000006",
+          "sourceTimeOriginal": 0.38500000000000006,
+          "sourcePhaseClock": 0.38499999046325684,
+          "anchor": [
+            18.5,
+            81.02549029848853
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            1.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "actualGeometrySampleTimeOriginal": 0.38500000000000006,
+          "sourceSet": "healing-supplement",
+          "sourceGeometryRaster": {
+            "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\healing-source-supplement-r1\\reference512\\pose-002.png",
+            "sha256": "7575dd2edc2062df98448db78acfef119efcf7dd539e7d3ef0fb1f09b125bc49"
+          },
+          "sourceReusePolicy": "FINITE_VISUAL_HOLD",
+          "sourceRGBAExactClaim": false,
+          "approvedExposureEndOriginal": 0.43,
+          "zeroPositiveExposureEndpoint": false,
+          "finiteVisualHold": true
+        },
+        {
+          "sourcePose": "pose-003",
+          "paintedWholeKey": "healing-open",
+          "reuseBasis": "NEW_SOURCE_WHOLE; causal-source-key-times-critical-callbacks; geometrySample=0.43; nominalVisualCut=0.43",
+          "sourceTimeOriginal": 0.43,
+          "sourcePhaseClock": 0.4300000071525574,
+          "anchor": [
+            33.0,
+            90.02549029848853
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "actualGeometrySampleTimeOriginal": 0.43,
+          "sourceSet": "healing-supplement",
+          "sourceGeometryRaster": {
+            "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\healing-source-supplement-r1\\reference512\\pose-003.png",
+            "sha256": "4593dd747aeeb80dcdb5f9dc03dbd38655a4f493c07383ecc85271a9eddf69a9"
+          },
+          "sourceReusePolicy": "NEW_SOURCE_WHOLE",
+          "sourceRGBAExactClaim": false,
+          "approvedExposureEndOriginal": 0.63,
+          "zeroPositiveExposureEndpoint": false,
+          "finiteVisualHold": false
+        },
+        {
+          "sourcePose": "pose-004",
+          "paintedWholeKey": "healing-cast",
+          "reuseBasis": "NEW_SOURCE_WHOLE; causal-source-key-times-critical-callbacks; geometrySample=0.63; nominalVisualCut=0.63",
+          "sourceTimeOriginal": 0.63,
+          "sourcePhaseClock": 0.6299999952316284,
+          "anchor": [
+            32.0,
+            89.02549029848853
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "actualGeometrySampleTimeOriginal": 0.63,
+          "sourceSet": "healing-supplement",
+          "sourceGeometryRaster": {
+            "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\healing-source-supplement-r1\\reference512\\pose-004.png",
+            "sha256": "e3bdb3aa77fd9cd32911ca0841f3b9073d072dee3e36329ed15d97ced58e39a1"
+          },
+          "sourceReusePolicy": "NEW_SOURCE_WHOLE",
+          "sourceRGBAExactClaim": false,
+          "approvedExposureEndOriginal": 0.7700000000000001,
+          "zeroPositiveExposureEndpoint": false,
+          "finiteVisualHold": false
+        },
+        {
+          "sourcePose": "pose-005",
+          "paintedWholeKey": "healing-cast",
+          "reuseBasis": "FINITE_VISUAL_HOLD; causal-source-key-times-critical-callbacks; geometrySample=0.7700000000000001; nominalVisualCut=0.7700000000000001",
+          "sourceTimeOriginal": 0.7700000000000001,
+          "sourcePhaseClock": 0.7699999809265137,
+          "anchor": [
+            32.0,
+            89.52549029848853
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.5
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "actualGeometrySampleTimeOriginal": 0.7700000000000001,
+          "sourceSet": "healing-supplement",
+          "sourceGeometryRaster": {
+            "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\healing-source-supplement-r1\\reference512\\pose-005.png",
+            "sha256": "3df050cfbb7b51abf3b8a2a4ccdf4fad661325b0c2dcdd24c3c8c1c17ba025dd"
+          },
+          "sourceReusePolicy": "FINITE_VISUAL_HOLD",
+          "sourceRGBAExactClaim": false,
+          "approvedExposureEndOriginal": 0.95,
+          "zeroPositiveExposureEndpoint": false,
+          "finiteVisualHold": true
+        },
+        {
+          "sourcePose": "pose-006",
+          "paintedWholeKey": "healing-close",
+          "reuseBasis": "NEW_SOURCE_WHOLE; causal-source-key-times-critical-callbacks; geometrySample=0.95; nominalVisualCut=0.95",
+          "sourceTimeOriginal": 0.95,
+          "sourcePhaseClock": 0.949999988079071,
+          "anchor": [
+            36.0,
+            94.02549029848853
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "actualGeometrySampleTimeOriginal": 0.95,
+          "sourceSet": "healing-supplement",
+          "sourceGeometryRaster": {
+            "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\healing-source-supplement-r1\\reference512\\pose-006.png",
+            "sha256": "a8603ac6b7fe8ed5209334d09f6f82d95e5f98eaa5e3b2b2a1773782a4a8cb6a"
+          },
+          "sourceReusePolicy": "NEW_SOURCE_WHOLE",
+          "sourceRGBAExactClaim": false,
+          "approvedExposureEndOriginal": 1.05,
+          "zeroPositiveExposureEndpoint": false,
+          "finiteVisualHold": false
+        },
+        {
+          "sourcePose": "pose-007",
+          "paintedWholeKey": "frozen-walk-02",
+          "reuseBasis": "FINITE_VISUAL_HOLD; causal-source-key-times-critical-callbacks; geometrySample=1.05; nominalVisualCut=1.05",
+          "sourceTimeOriginal": 1.05,
+          "sourcePhaseClock": 1.0499999523162842,
+          "anchor": [
+            18.5,
+            84.02549029848853
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            1.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "actualGeometrySampleTimeOriginal": 1.05,
+          "sourceSet": "healing-supplement",
+          "sourceGeometryRaster": {
+            "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\healing-source-supplement-r1\\reference512\\pose-007.png",
+            "sha256": "4153b60a51df49039124a6a012819db7fa983c95ce2750f436d54d474c6736fc"
+          },
+          "sourceReusePolicy": "FINITE_VISUAL_HOLD",
+          "sourceRGBAExactClaim": false,
+          "approvedExposureEndOriginal": 1.1666666666666667,
+          "zeroPositiveExposureEndpoint": false,
+          "finiteVisualHold": true
+        },
+        {
+          "sourcePose": "pose-008",
+          "paintedWholeKey": "frozen-neutral",
+          "reuseBasis": "FINITE_VISUAL_HOLD; causal-source-key-times-critical-callbacks; geometrySample=1.1666666666666667; nominalVisualCut=1.1666666666666667",
+          "sourceTimeOriginal": 1.1666666666666667,
+          "sourcePhaseClock": 1.1666666269302368,
+          "anchor": [
+            13.0,
+            73.02549029848853
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "actualGeometrySampleTimeOriginal": 1.1666666666666667,
+          "sourceSet": "healing-supplement",
+          "sourceGeometryRaster": {
+            "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\healing-source-supplement-r1\\reference512\\pose-008.png",
+            "sha256": "4153b60a51df49039124a6a012819db7fa983c95ce2750f436d54d474c6736fc"
+          },
+          "sourceReusePolicy": "FINITE_VISUAL_HOLD",
+          "sourceRGBAExactClaim": false,
+          "approvedExposureEndOriginal": 1.1666666666666667,
+          "zeroPositiveExposureEndpoint": true,
+          "finiteVisualHold": true
+        }
+      ],
+      "approvedSelectionPolicy": "causal-source-key-times-critical-callbacks",
+      "sourceTimeOriginalMeaning": "The frozen nominal visual cut expressed in the unchanged original motion-clock domain. Actual geometry sample time is separately retained; midpoint selection is an explicit finite approximation.",
+      "sourceGameplayDurationOrEventsChanged": false
+    },
+    {
+      "id": "Damage",
+      "sourceMotionDuration": 0.5666666626930237,
+      "sourceMotionDurationOriginal": 0.5666666666666667,
+      "phases": [
+        {
+          "sourcePose": "pose-001",
+          "paintedWholeKey": "frozen-neutral",
+          "reuseBasis": "FINITE_VISUAL_HOLD; nearest-midpoint; geometrySample=0.0; nominalVisualCut=0",
+          "sourceTimeOriginal": 0,
+          "sourcePhaseClock": 0.0,
+          "anchor": [
+            13.0,
+            73.02549029848853
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "actualGeometrySampleTimeOriginal": 0.0,
+          "sourceSet": "original79",
+          "sourceGeometryRaster": {
+            "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\remaining-source-r1\\reference512\\pose-001.png",
+            "sha256": "4153b60a51df49039124a6a012819db7fa983c95ce2750f436d54d474c6736fc"
+          },
+          "sourceReusePolicy": "FINITE_VISUAL_HOLD",
+          "sourceRGBAExactClaim": false,
+          "approvedExposureEndOriginal": 0.0935,
+          "zeroPositiveExposureEndpoint": false,
+          "finiteVisualHold": true
+        },
+        {
+          "sourcePose": "pose-002",
+          "paintedWholeKey": "hit-recoil",
+          "reuseBasis": "NEW_SOURCE_WHOLE; nearest-midpoint; geometrySample=0.187; nominalVisualCut=0.0935",
+          "sourceTimeOriginal": 0.0935,
+          "sourcePhaseClock": 0.09350000321865082,
+          "anchor": [
+            26.0,
+            91.02549029848853
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "actualGeometrySampleTimeOriginal": 0.187,
+          "sourceSet": "original79",
+          "sourceGeometryRaster": {
+            "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\remaining-source-r1\\reference512\\pose-002.png",
+            "sha256": "e63af320ff94f156dffab6fc39a17f4a6f557d8af5e82198ede248edf51febc3"
+          },
+          "sourceReusePolicy": "NEW_SOURCE_WHOLE",
+          "sourceRGBAExactClaim": false,
+          "approvedExposureEndOriginal": 0.28049999999999997,
+          "zeroPositiveExposureEndpoint": false,
+          "finiteVisualHold": false
+        },
+        {
+          "sourcePose": "pose-003",
+          "paintedWholeKey": "frozen-walk-02",
+          "reuseBasis": "FINITE_VISUAL_HOLD; nearest-midpoint; geometrySample=0.374; nominalVisualCut=0.28049999999999997",
+          "sourceTimeOriginal": 0.28049999999999997,
+          "sourcePhaseClock": 0.28049999475479126,
+          "anchor": [
+            18.5,
+            84.02549029848853
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            1.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "actualGeometrySampleTimeOriginal": 0.374,
+          "sourceSet": "original79",
+          "sourceGeometryRaster": {
+            "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\remaining-source-r1\\reference512\\pose-003.png",
+            "sha256": "74b056932c37533277803e12b0909d50fd9636f6730be0c71f266b9238286c2d"
+          },
+          "sourceReusePolicy": "FINITE_VISUAL_HOLD",
+          "sourceRGBAExactClaim": false,
+          "approvedExposureEndOriginal": 0.4703333333333333,
+          "zeroPositiveExposureEndpoint": false,
+          "finiteVisualHold": true
+        },
+        {
+          "sourcePose": "pose-004",
+          "paintedWholeKey": "frozen-neutral",
+          "reuseBasis": "FINITE_VISUAL_HOLD; nearest-midpoint; geometrySample=0.5666666666666667; nominalVisualCut=0.4703333333333333",
+          "sourceTimeOriginal": 0.4703333333333333,
+          "sourcePhaseClock": 0.4703333377838135,
+          "anchor": [
+            13.0,
+            73.02549029848853
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "actualGeometrySampleTimeOriginal": 0.5666666666666667,
+          "sourceSet": "original79",
+          "sourceGeometryRaster": {
+            "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\remaining-source-r1\\reference512\\pose-004.png",
+            "sha256": "4153b60a51df49039124a6a012819db7fa983c95ce2750f436d54d474c6736fc"
+          },
+          "sourceReusePolicy": "FINITE_VISUAL_HOLD",
+          "sourceRGBAExactClaim": false,
+          "approvedExposureEndOriginal": 0.5666666666666667,
+          "zeroPositiveExposureEndpoint": false,
+          "finiteVisualHold": true
+        }
+      ],
+      "approvedSelectionPolicy": "nearest-midpoint",
+      "sourceTimeOriginalMeaning": "The frozen nominal visual cut expressed in the unchanged original motion-clock domain. Actual geometry sample time is separately retained; midpoint selection is an explicit finite approximation.",
+      "sourceGameplayDurationOrEventsChanged": false
+    },
+    {
+      "id": "DamageDown",
+      "sourceMotionDuration": 2.2666666507720947,
+      "sourceMotionDurationOriginal": 2.2666666666666666,
+      "phases": [
+        {
+          "sourcePose": "pose-021",
+          "paintedWholeKey": "frozen-neutral",
+          "reuseBasis": "FINITE_VISUAL_HOLD; nearest-midpoint; geometrySample=0.0; nominalVisualCut=0",
+          "sourceTimeOriginal": 0,
+          "sourcePhaseClock": 0.0,
+          "anchor": [
+            13.0,
+            73.02549029848853
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "actualGeometrySampleTimeOriginal": 0.0,
+          "sourceSet": "original79",
+          "sourceGeometryRaster": {
+            "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\remaining-source-r1\\reference512\\pose-021.png",
+            "sha256": "4153b60a51df49039124a6a012819db7fa983c95ce2750f436d54d474c6736fc"
+          },
+          "sourceReusePolicy": "FINITE_VISUAL_HOLD",
+          "sourceRGBAExactClaim": false,
+          "approvedExposureEndOriginal": 0.374,
+          "zeroPositiveExposureEndpoint": false,
+          "finiteVisualHold": true
+        },
+        {
+          "sourcePose": "pose-022",
+          "paintedWholeKey": "frozen-ready-pose-056",
+          "reuseBasis": "FINITE_VISUAL_HOLD; nearest-midpoint; geometrySample=0.748; nominalVisualCut=0.374",
+          "sourceTimeOriginal": 0.374,
+          "sourcePhaseClock": 0.37400001287460327,
+          "anchor": [
+            29.5,
+            59.525490298488535
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            -32.5
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "actualGeometrySampleTimeOriginal": 0.748,
+          "sourceSet": "original79",
+          "sourceGeometryRaster": {
+            "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\remaining-source-r1\\reference512\\pose-022.png",
+            "sha256": "499907833144e23f3e77546813354932a2023449131bd71d11a369a383e62fd0"
+          },
+          "sourceReusePolicy": "FINITE_VISUAL_HOLD",
+          "sourceRGBAExactClaim": false,
+          "approvedExposureEndOriginal": 1.1219999999999999,
+          "zeroPositiveExposureEndpoint": false,
+          "finiteVisualHold": true
+        },
+        {
+          "sourcePose": "pose-023",
+          "paintedWholeKey": "getup-00",
+          "reuseBasis": "FINITE_VISUAL_HOLD; nearest-midpoint; geometrySample=1.496; nominalVisualCut=1.1219999999999999",
+          "sourceTimeOriginal": 1.1219999999999999,
+          "sourcePhaseClock": 1.121999979019165,
+          "anchor": [
+            28.0,
+            58.025490298488535
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "actualGeometrySampleTimeOriginal": 1.496,
+          "sourceSet": "original79",
+          "sourceGeometryRaster": {
+            "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\remaining-source-r1\\reference512\\pose-023.png",
+            "sha256": "5dfedfcc9e9fc812b70317bfbf079dd0847cff3d5fdcd4e271d152aaab35ccbd"
+          },
+          "sourceReusePolicy": "FINITE_VISUAL_HOLD",
+          "sourceRGBAExactClaim": false,
+          "approvedExposureEndOriginal": 1.8813333333333333,
+          "zeroPositiveExposureEndpoint": false,
+          "finiteVisualHold": true
+        },
+        {
+          "sourcePose": "pose-024",
+          "paintedWholeKey": "getup-00",
+          "reuseBasis": "EXACT_SOURCE_RGBA_REUSE; nearest-midpoint; geometrySample=2.2666666666666666; nominalVisualCut=1.8813333333333333",
+          "sourceTimeOriginal": 1.8813333333333333,
+          "sourcePhaseClock": 1.881333351135254,
+          "anchor": [
+            28.0,
+            58.025490298488535
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "actualGeometrySampleTimeOriginal": 2.2666666666666666,
+          "sourceSet": "original79",
+          "sourceGeometryRaster": {
+            "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\remaining-source-r1\\reference512\\pose-024.png",
+            "sha256": "5b136eac1a45a7a1fca08e0b0d26c6cbcf483d47c0e9b22bed3f9db9691c026f"
+          },
+          "sourceReusePolicy": "EXACT_SOURCE_RGBA_REUSE",
+          "sourceRGBAExactClaim": true,
+          "approvedExposureEndOriginal": 2.2666666666666666,
+          "zeroPositiveExposureEndpoint": false,
+          "finiteVisualHold": false
+        }
+      ],
+      "approvedSelectionPolicy": "nearest-midpoint",
+      "sourceTimeOriginalMeaning": "The frozen nominal visual cut expressed in the unchanged original motion-clock domain. Actual geometry sample time is separately retained; midpoint selection is an explicit finite approximation.",
+      "sourceGameplayDurationOrEventsChanged": false
+    },
+    {
+      "id": "DamageAirUp",
+      "sourceMotionDuration": 1.0,
+      "sourceMotionDurationOriginal": 1.0,
+      "phases": [
+        {
+          "sourcePose": "pose-017",
+          "paintedWholeKey": "frozen-ready-pose-056",
+          "reuseBasis": "FINITE_VISUAL_HOLD; nearest-midpoint; geometrySample=0.0; nominalVisualCut=0",
+          "sourceTimeOriginal": 0,
+          "sourcePhaseClock": 0.0,
+          "anchor": [
+            29.5,
+            52.525490298488535
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            -39.5
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "actualGeometrySampleTimeOriginal": 0.0,
+          "sourceSet": "original79",
+          "sourceGeometryRaster": {
+            "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\remaining-source-r1\\reference512\\pose-017.png",
+            "sha256": "1b7e3149777b280a09b4d7e917ddcc88a0b66a7107995bbe1fb229f6019ff933"
+          },
+          "sourceReusePolicy": "FINITE_VISUAL_HOLD",
+          "sourceRGBAExactClaim": false,
+          "approvedExposureEndOriginal": 0.165,
+          "zeroPositiveExposureEndpoint": false,
+          "finiteVisualHold": true
+        },
+        {
+          "sourcePose": "pose-018",
+          "paintedWholeKey": "frozen-ready-pose-056",
+          "reuseBasis": "FINITE_VISUAL_HOLD; nearest-midpoint; geometrySample=0.33; nominalVisualCut=0.165",
+          "sourceTimeOriginal": 0.165,
+          "sourcePhaseClock": 0.16500000655651093,
+          "anchor": [
+            29.5,
+            52.525490298488535
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            -39.5
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "actualGeometrySampleTimeOriginal": 0.33,
+          "sourceSet": "original79",
+          "sourceGeometryRaster": {
+            "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\remaining-source-r1\\reference512\\pose-018.png",
+            "sha256": "1b7e3149777b280a09b4d7e917ddcc88a0b66a7107995bbe1fb229f6019ff933"
+          },
+          "sourceReusePolicy": "FINITE_VISUAL_HOLD",
+          "sourceRGBAExactClaim": false,
+          "approvedExposureEndOriginal": 0.495,
+          "zeroPositiveExposureEndpoint": false,
+          "finiteVisualHold": true
+        },
+        {
+          "sourcePose": "pose-019",
+          "paintedWholeKey": "frozen-ready-pose-056",
+          "reuseBasis": "FINITE_VISUAL_HOLD; nearest-midpoint; geometrySample=0.66; nominalVisualCut=0.495",
+          "sourceTimeOriginal": 0.495,
+          "sourcePhaseClock": 0.4950000047683716,
+          "anchor": [
+            29.5,
+            52.525490298488535
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            -39.5
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "actualGeometrySampleTimeOriginal": 0.66,
+          "sourceSet": "original79",
+          "sourceGeometryRaster": {
+            "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\remaining-source-r1\\reference512\\pose-019.png",
+            "sha256": "1b7e3149777b280a09b4d7e917ddcc88a0b66a7107995bbe1fb229f6019ff933"
+          },
+          "sourceReusePolicy": "FINITE_VISUAL_HOLD",
+          "sourceRGBAExactClaim": false,
+          "approvedExposureEndOriginal": 0.8300000000000001,
+          "zeroPositiveExposureEndpoint": false,
+          "finiteVisualHold": true
+        },
+        {
+          "sourcePose": "pose-020",
+          "paintedWholeKey": "frozen-ready-pose-056",
+          "reuseBasis": "FINITE_VISUAL_HOLD; nearest-midpoint; geometrySample=1.0; nominalVisualCut=0.8300000000000001",
+          "sourceTimeOriginal": 0.8300000000000001,
+          "sourcePhaseClock": 0.8299999833106995,
+          "anchor": [
+            29.5,
+            52.525490298488535
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            -39.5
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "actualGeometrySampleTimeOriginal": 1.0,
+          "sourceSet": "original79",
+          "sourceGeometryRaster": {
+            "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\remaining-source-r1\\reference512\\pose-020.png",
+            "sha256": "1b7e3149777b280a09b4d7e917ddcc88a0b66a7107995bbe1fb229f6019ff933"
+          },
+          "sourceReusePolicy": "FINITE_VISUAL_HOLD",
+          "sourceRGBAExactClaim": false,
+          "approvedExposureEndOriginal": 1.0,
+          "zeroPositiveExposureEndpoint": false,
+          "finiteVisualHold": true
+        }
+      ],
+      "approvedSelectionPolicy": "nearest-midpoint",
+      "sourceTimeOriginalMeaning": "The frozen nominal visual cut expressed in the unchanged original motion-clock domain. Actual geometry sample time is separately retained; midpoint selection is an explicit finite approximation.",
+      "sourceGameplayDurationOrEventsChanged": false
+    },
+    {
+      "id": "DamageAirFall",
+      "sourceMotionDuration": 1.0,
+      "sourceMotionDurationOriginal": 1.0,
+      "phases": [
+        {
+          "sourcePose": "pose-013",
+          "paintedWholeKey": "hit-recoil",
+          "reuseBasis": "FINITE_VISUAL_HOLD; nearest-midpoint; geometrySample=0.0; nominalVisualCut=0",
+          "sourceTimeOriginal": 0,
+          "sourcePhaseClock": 0.0,
+          "anchor": [
+            24.0,
+            51.525490298488535
+          ],
+          "wholeDisplayOffsetXY": [
+            -2.0,
+            -39.5
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "actualGeometrySampleTimeOriginal": 0.0,
+          "sourceSet": "original79",
+          "sourceGeometryRaster": {
+            "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\remaining-source-r1\\reference512\\pose-013.png",
+            "sha256": "ed0956da28bbd4fe1569f8989b385ab80a181803ed62a837ac5ac48b99805fee"
+          },
+          "sourceReusePolicy": "FINITE_VISUAL_HOLD",
+          "sourceRGBAExactClaim": false,
+          "approvedExposureEndOriginal": 0.165,
+          "zeroPositiveExposureEndpoint": false,
+          "finiteVisualHold": true
+        },
+        {
+          "sourcePose": "pose-014",
+          "paintedWholeKey": "hit-recoil",
+          "reuseBasis": "FINITE_VISUAL_HOLD; nearest-midpoint; geometrySample=0.33; nominalVisualCut=0.165",
+          "sourceTimeOriginal": 0.165,
+          "sourcePhaseClock": 0.16500000655651093,
+          "anchor": [
+            24.0,
+            51.525490298488535
+          ],
+          "wholeDisplayOffsetXY": [
+            -2.0,
+            -39.5
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "actualGeometrySampleTimeOriginal": 0.33,
+          "sourceSet": "original79",
+          "sourceGeometryRaster": {
+            "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\remaining-source-r1\\reference512\\pose-014.png",
+            "sha256": "ed0956da28bbd4fe1569f8989b385ab80a181803ed62a837ac5ac48b99805fee"
+          },
+          "sourceReusePolicy": "FINITE_VISUAL_HOLD",
+          "sourceRGBAExactClaim": false,
+          "approvedExposureEndOriginal": 0.495,
+          "zeroPositiveExposureEndpoint": false,
+          "finiteVisualHold": true
+        },
+        {
+          "sourcePose": "pose-015",
+          "paintedWholeKey": "hit-recoil",
+          "reuseBasis": "FINITE_VISUAL_HOLD; nearest-midpoint; geometrySample=0.66; nominalVisualCut=0.495",
+          "sourceTimeOriginal": 0.495,
+          "sourcePhaseClock": 0.4950000047683716,
+          "anchor": [
+            24.0,
+            51.525490298488535
+          ],
+          "wholeDisplayOffsetXY": [
+            -2.0,
+            -39.5
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "actualGeometrySampleTimeOriginal": 0.66,
+          "sourceSet": "original79",
+          "sourceGeometryRaster": {
+            "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\remaining-source-r1\\reference512\\pose-015.png",
+            "sha256": "ed0956da28bbd4fe1569f8989b385ab80a181803ed62a837ac5ac48b99805fee"
+          },
+          "sourceReusePolicy": "FINITE_VISUAL_HOLD",
+          "sourceRGBAExactClaim": false,
+          "approvedExposureEndOriginal": 0.8300000000000001,
+          "zeroPositiveExposureEndpoint": false,
+          "finiteVisualHold": true
+        },
+        {
+          "sourcePose": "pose-016",
+          "paintedWholeKey": "hit-recoil",
+          "reuseBasis": "FINITE_VISUAL_HOLD; nearest-midpoint; geometrySample=1.0; nominalVisualCut=0.8300000000000001",
+          "sourceTimeOriginal": 0.8300000000000001,
+          "sourcePhaseClock": 0.8299999833106995,
+          "anchor": [
+            24.0,
+            51.525490298488535
+          ],
+          "wholeDisplayOffsetXY": [
+            -2.0,
+            -39.5
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "actualGeometrySampleTimeOriginal": 1.0,
+          "sourceSet": "original79",
+          "sourceGeometryRaster": {
+            "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\remaining-source-r1\\reference512\\pose-016.png",
+            "sha256": "ed0956da28bbd4fe1569f8989b385ab80a181803ed62a837ac5ac48b99805fee"
+          },
+          "sourceReusePolicy": "FINITE_VISUAL_HOLD",
+          "sourceRGBAExactClaim": false,
+          "approvedExposureEndOriginal": 1.0,
+          "zeroPositiveExposureEndpoint": false,
+          "finiteVisualHold": true
+        }
+      ],
+      "approvedSelectionPolicy": "nearest-midpoint",
+      "sourceTimeOriginalMeaning": "The frozen nominal visual cut expressed in the unchanged original motion-clock domain. Actual geometry sample time is separately retained; midpoint selection is an explicit finite approximation.",
+      "sourceGameplayDurationOrEventsChanged": false
+    },
+    {
+      "id": "DamageAirDown",
+      "sourceMotionDuration": 0.4333333373069763,
+      "sourceMotionDurationOriginal": 0.43333333333333335,
+      "phases": [
+        {
+          "sourcePose": "pose-005",
+          "paintedWholeKey": "frozen-ready-pose-055",
+          "reuseBasis": "FINITE_VISUAL_HOLD; nearest-midpoint; geometrySample=0.0; nominalVisualCut=0",
+          "sourceTimeOriginal": 0,
+          "sourcePhaseClock": 0.0,
+          "anchor": [
+            33.5,
+            52.525490298488535
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            -39.5
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "actualGeometrySampleTimeOriginal": 0.0,
+          "sourceSet": "original79",
+          "sourceGeometryRaster": {
+            "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\remaining-source-r1\\reference512\\pose-005.png",
+            "sha256": "7d9edfff1bf4e2e2e369c1bb445c4ba2e8fa7b2ceaadb828456c4b8d5486dc4e"
+          },
+          "sourceReusePolicy": "FINITE_VISUAL_HOLD",
+          "sourceRGBAExactClaim": false,
+          "approvedExposureEndOriginal": 0.07150000000000001,
+          "zeroPositiveExposureEndpoint": false,
+          "finiteVisualHold": true
+        },
+        {
+          "sourcePose": "pose-006",
+          "paintedWholeKey": "airdown-turn",
+          "reuseBasis": "NEW_SOURCE_WHOLE; nearest-midpoint; geometrySample=0.14300000000000002; nominalVisualCut=0.07150000000000001",
+          "sourceTimeOriginal": 0.07150000000000001,
+          "sourcePhaseClock": 0.07150000333786011,
+          "anchor": [
+            20.0,
+            47.025490298488535
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "actualGeometrySampleTimeOriginal": 0.14300000000000002,
+          "sourceSet": "original79",
+          "sourceGeometryRaster": {
+            "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\remaining-source-r1\\reference512\\pose-006.png",
+            "sha256": "5d1f3444d00332dfddae8b4c32fc655d8ac42624703495da4e631cf1aba35c40"
+          },
+          "sourceReusePolicy": "NEW_SOURCE_WHOLE",
+          "sourceRGBAExactClaim": false,
+          "approvedExposureEndOriginal": 0.21450000000000002,
+          "zeroPositiveExposureEndpoint": false,
+          "finiteVisualHold": false
+        },
+        {
+          "sourcePose": "pose-007",
+          "paintedWholeKey": "airdown-invert",
+          "reuseBasis": "NEW_SOURCE_WHOLE; nearest-midpoint; geometrySample=0.28600000000000003; nominalVisualCut=0.21450000000000002",
+          "sourceTimeOriginal": 0.21450000000000002,
+          "sourcePhaseClock": 0.21449999511241913,
+          "anchor": [
+            22.5,
+            55.025490298488535
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "actualGeometrySampleTimeOriginal": 0.28600000000000003,
+          "sourceSet": "original79",
+          "sourceGeometryRaster": {
+            "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\remaining-source-r1\\reference512\\pose-007.png",
+            "sha256": "2016ec489a1257625767172d95667526f0299146e69b06475ad4a60e5d49b185"
+          },
+          "sourceReusePolicy": "NEW_SOURCE_WHOLE",
+          "sourceRGBAExactClaim": false,
+          "approvedExposureEndOriginal": 0.3596666666666667,
+          "zeroPositiveExposureEndpoint": false,
+          "finiteVisualHold": false
+        },
+        {
+          "sourcePose": "pose-008",
+          "paintedWholeKey": "airdown-invert",
+          "reuseBasis": "EXACT_SOURCE_RGBA_REUSE; nearest-midpoint; geometrySample=0.43333333333333335; nominalVisualCut=0.3596666666666667",
+          "sourceTimeOriginal": 0.3596666666666667,
+          "sourcePhaseClock": 0.3596666753292084,
+          "anchor": [
+            22.5,
+            55.025490298488535
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "actualGeometrySampleTimeOriginal": 0.43333333333333335,
+          "sourceSet": "original79",
+          "sourceGeometryRaster": {
+            "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\remaining-source-r1\\reference512\\pose-008.png",
+            "sha256": "2016ec489a1257625767172d95667526f0299146e69b06475ad4a60e5d49b185"
+          },
+          "sourceReusePolicy": "EXACT_SOURCE_RGBA_REUSE",
+          "sourceRGBAExactClaim": true,
+          "approvedExposureEndOriginal": 0.43333333333333335,
+          "zeroPositiveExposureEndpoint": false,
+          "finiteVisualHold": false
+        }
+      ],
+      "approvedSelectionPolicy": "nearest-midpoint",
+      "sourceTimeOriginalMeaning": "The frozen nominal visual cut expressed in the unchanged original motion-clock domain. Actual geometry sample time is separately retained; midpoint selection is an explicit finite approximation.",
+      "sourceGameplayDurationOrEventsChanged": false
+    },
+    {
+      "id": "DamageAirDownLanding",
+      "sourceMotionDuration": 1.7333333492279053,
+      "sourceMotionDurationOriginal": 1.7333333333333334,
+      "phases": [
+        {
+          "sourcePose": "pose-001",
+          "paintedWholeKey": "airdown-invert",
+          "reuseBasis": "EXACT_SOURCE_RGBA_REUSE; nearest-midpoint; geometrySample=0.0; nominalVisualCut=0",
+          "sourceTimeOriginal": 0,
+          "sourcePhaseClock": 0.0,
+          "anchor": [
+            22.5,
+            55.025490298488535
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "actualGeometrySampleTimeOriginal": 0.0,
+          "sourceSet": "landing-supplement",
+          "sourceGeometryRaster": {
+            "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\landing-source-supplement-r1\\reference512\\pose-001.png",
+            "sha256": "2016ec489a1257625767172d95667526f0299146e69b06475ad4a60e5d49b185"
+          },
+          "sourceReusePolicy": "EXACT_SOURCE_RGBA_REUSE",
+          "sourceRGBAExactClaim": true,
+          "approvedExposureEndOriginal": 0.14,
+          "zeroPositiveExposureEndpoint": false,
+          "finiteVisualHold": false
+        },
+        {
+          "sourcePose": "pose-002",
+          "paintedWholeKey": "landing-01",
+          "reuseBasis": "NEW_SOURCE_WHOLE; nearest-midpoint; geometrySample=0.28; nominalVisualCut=0.14",
+          "sourceTimeOriginal": 0.14,
+          "sourcePhaseClock": 0.14000000059604645,
+          "anchor": [
+            23.5,
+            81.02549029848853
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "actualGeometrySampleTimeOriginal": 0.28,
+          "sourceSet": "landing-supplement",
+          "sourceGeometryRaster": {
+            "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\landing-source-supplement-r1\\reference512\\pose-002.png",
+            "sha256": "7d78a2f8371520e510e98fb538c83d2bc3db890dd47dc51aee6505b70085b96d"
+          },
+          "sourceReusePolicy": "NEW_SOURCE_WHOLE",
+          "sourceRGBAExactClaim": false,
+          "approvedExposureEndOriginal": 0.42000000000000004,
+          "zeroPositiveExposureEndpoint": false,
+          "finiteVisualHold": false
+        },
+        {
+          "sourcePose": "pose-003",
+          "paintedWholeKey": "landing-02",
+          "reuseBasis": "NEW_SOURCE_WHOLE; nearest-midpoint; geometrySample=0.56; nominalVisualCut=0.42000000000000004",
+          "sourceTimeOriginal": 0.42000000000000004,
+          "sourcePhaseClock": 0.41999998688697815,
+          "anchor": [
+            25.5,
+            47.025490298488535
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "actualGeometrySampleTimeOriginal": 0.56,
+          "sourceSet": "landing-supplement",
+          "sourceGeometryRaster": {
+            "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\landing-source-supplement-r1\\reference512\\pose-003.png",
+            "sha256": "e5936cdc426485160ae30552d11ed11343dfd60cf0b90fcec61a3fac2e5d2d4d"
+          },
+          "sourceReusePolicy": "NEW_SOURCE_WHOLE",
+          "sourceRGBAExactClaim": false,
+          "approvedExposureEndOriginal": 0.7300000000000001,
+          "zeroPositiveExposureEndpoint": false,
+          "finiteVisualHold": false
+        },
+        {
+          "sourcePose": "pose-005",
+          "paintedWholeKey": "landing-03",
+          "reuseBasis": "NEW_SOURCE_WHOLE; nearest-midpoint; geometrySample=0.9000000000000001; nominalVisualCut=0.7300000000000001",
+          "sourceTimeOriginal": 0.7300000000000001,
+          "sourcePhaseClock": 0.7300000190734863,
+          "anchor": [
+            24.0,
+            44.025490298488535
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "actualGeometrySampleTimeOriginal": 0.9000000000000001,
+          "sourceSet": "landing-supplement",
+          "sourceGeometryRaster": {
+            "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\landing-source-supplement-r1\\reference512\\pose-005.png",
+            "sha256": "86bd24eba5a010b950ddaea14279e08041389b8c8d34d57989eda861616fbe47"
+          },
+          "sourceReusePolicy": "NEW_SOURCE_WHOLE",
+          "sourceRGBAExactClaim": false,
+          "approvedExposureEndOriginal": 1.05,
+          "zeroPositiveExposureEndpoint": false,
+          "finiteVisualHold": false
+        },
+        {
+          "sourcePose": "pose-007",
+          "paintedWholeKey": "landing-04",
+          "reuseBasis": "NEW_SOURCE_WHOLE; nearest-midpoint; geometrySample=1.2; nominalVisualCut=1.05",
+          "sourceTimeOriginal": 1.05,
+          "sourcePhaseClock": 1.0499999523162842,
+          "anchor": [
+            22.0,
+            39.025490298488535
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "actualGeometrySampleTimeOriginal": 1.2,
+          "sourceSet": "landing-supplement",
+          "sourceGeometryRaster": {
+            "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\landing-source-supplement-r1\\reference512\\pose-007.png",
+            "sha256": "496bddf1947ed56c45ad0bc417155455f0b38a0735b5d64511a96a827a331726"
+          },
+          "sourceReusePolicy": "NEW_SOURCE_WHOLE",
+          "sourceRGBAExactClaim": false,
+          "approvedExposureEndOriginal": 1.4666666666666668,
+          "zeroPositiveExposureEndpoint": false,
+          "finiteVisualHold": false
+        },
+        {
+          "sourcePose": "pose-008",
+          "paintedWholeKey": "landing-05",
+          "reuseBasis": "NEW_SOURCE_WHOLE; nearest-midpoint; geometrySample=1.7333333333333334; nominalVisualCut=1.4666666666666668",
+          "sourceTimeOriginal": 1.4666666666666668,
+          "sourcePhaseClock": 1.4666666984558105,
+          "anchor": [
+            24.0,
+            41.025490298488535
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "actualGeometrySampleTimeOriginal": 1.7333333333333334,
+          "sourceSet": "landing-supplement",
+          "sourceGeometryRaster": {
+            "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\landing-source-supplement-r1\\reference512\\pose-008.png",
+            "sha256": "95655fb9c5a8fb6b23ebe6549721b3c4992ac2de2a91718a38a2ffb7e7c26399"
+          },
+          "sourceReusePolicy": "NEW_SOURCE_WHOLE",
+          "sourceRGBAExactClaim": false,
+          "approvedExposureEndOriginal": 1.7333333333333334,
+          "zeroPositiveExposureEndpoint": false,
+          "finiteVisualHold": false
+        }
+      ],
+      "approvedSelectionPolicy": "nearest-midpoint",
+      "sourceTimeOriginalMeaning": "The frozen nominal visual cut expressed in the unchanged original motion-clock domain. Actual geometry sample time is separately retained; midpoint selection is an explicit finite approximation.",
+      "sourceGameplayDurationOrEventsChanged": false
+    },
+    {
+      "id": "JumpLanding",
+      "sourceMotionDuration": 1.0333333015441895,
+      "sourceMotionDurationOriginal": 1.0333333333333334,
+      "phases": [
+        {
+          "sourcePose": "pose-067",
+          "paintedWholeKey": "frozen-neutral",
+          "reuseBasis": "FINITE_VISUAL_HOLD; nearest-midpoint; geometrySample=0.0; nominalVisualCut=0",
+          "sourceTimeOriginal": 0,
+          "sourcePhaseClock": 0.0,
+          "anchor": [
+            13.0,
+            73.02549029848853
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "actualGeometrySampleTimeOriginal": 0.0,
+          "sourceSet": "original79",
+          "sourceGeometryRaster": {
+            "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\remaining-source-r1\\reference512\\pose-067.png",
+            "sha256": "4153b60a51df49039124a6a012819db7fa983c95ce2750f436d54d474c6736fc"
+          },
+          "sourceReusePolicy": "FINITE_VISUAL_HOLD",
+          "sourceRGBAExactClaim": false,
+          "approvedExposureEndOriginal": 0.1705,
+          "zeroPositiveExposureEndpoint": false,
+          "finiteVisualHold": true
+        },
+        {
+          "sourcePose": "pose-068",
+          "paintedWholeKey": "frozen-walk-01",
+          "reuseBasis": "FINITE_VISUAL_HOLD; nearest-midpoint; geometrySample=0.341; nominalVisualCut=0.1705",
+          "sourceTimeOriginal": 0.1705,
+          "sourcePhaseClock": 0.1704999953508377,
+          "anchor": [
+            18.0,
+            85.02549029848853
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            1.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "actualGeometrySampleTimeOriginal": 0.341,
+          "sourceSet": "original79",
+          "sourceGeometryRaster": {
+            "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\remaining-source-r1\\reference512\\pose-068.png",
+            "sha256": "61f4b3967a156492762dfa6adcdad933f41f63270e5e7eab70955765aae21259"
+          },
+          "sourceReusePolicy": "FINITE_VISUAL_HOLD",
+          "sourceRGBAExactClaim": false,
+          "approvedExposureEndOriginal": 0.5115000000000001,
+          "zeroPositiveExposureEndpoint": false,
+          "finiteVisualHold": true
+        },
+        {
+          "sourcePose": "pose-069",
+          "paintedWholeKey": "frozen-walk-02",
+          "reuseBasis": "FINITE_VISUAL_HOLD; nearest-midpoint; geometrySample=0.682; nominalVisualCut=0.5115000000000001",
+          "sourceTimeOriginal": 0.5115000000000001,
+          "sourcePhaseClock": 0.5115000009536743,
+          "anchor": [
+            18.5,
+            85.02549029848853
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            2.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "actualGeometrySampleTimeOriginal": 0.682,
+          "sourceSet": "original79",
+          "sourceGeometryRaster": {
+            "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\remaining-source-r1\\reference512\\pose-069.png",
+            "sha256": "a40aa9ef8ce37520b75671d1cc2007f669798241c5489dcaa2b1c9d5bb7c6790"
+          },
+          "sourceReusePolicy": "FINITE_VISUAL_HOLD",
+          "sourceRGBAExactClaim": false,
+          "approvedExposureEndOriginal": 0.8576666666666668,
+          "zeroPositiveExposureEndpoint": false,
+          "finiteVisualHold": true
+        },
+        {
+          "sourcePose": "pose-070",
+          "paintedWholeKey": "frozen-neutral",
+          "reuseBasis": "FINITE_VISUAL_HOLD; nearest-midpoint; geometrySample=1.0333333333333334; nominalVisualCut=0.8576666666666668",
+          "sourceTimeOriginal": 0.8576666666666668,
+          "sourcePhaseClock": 0.8576666712760925,
+          "anchor": [
+            13.0,
+            73.02549029848853
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true,
+          "actualGeometrySampleTimeOriginal": 1.0333333333333334,
+          "sourceSet": "original79",
+          "sourceGeometryRaster": {
+            "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\remaining-source-r1\\reference512\\pose-070.png",
+            "sha256": "d3ec289139650b088af68cef9f20c57c45fe30334728e2f7d6e13db2e3ae0127"
+          },
+          "sourceReusePolicy": "FINITE_VISUAL_HOLD",
+          "sourceRGBAExactClaim": false,
+          "approvedExposureEndOriginal": 1.0333333333333334,
+          "zeroPositiveExposureEndpoint": false,
+          "finiteVisualHold": true
+        }
+      ],
+      "approvedSelectionPolicy": "nearest-midpoint",
+      "sourceTimeOriginalMeaning": "The frozen nominal visual cut expressed in the unchanged original motion-clock domain. Actual geometry sample time is separately retained; midpoint selection is an explicit finite approximation.",
+      "sourceGameplayDurationOrEventsChanged": false
+    }
+  ],
+  "states": [
+    {
+      "state": "NASOD_HEALER_BLADER_WAIT",
+      "modelClip": "idle",
+      "sourceAnimation": "Wait",
+      "nextState": "NASOD_HEALER_BLADER_WAIT",
+      "sourceStateDuration": 0.699999988079071,
+      "sourceStateDurationOriginal": 0.7,
+      "sourceMotionDuration": 0.699999988079071,
+      "sourceAnimSpeed": 1.0,
+      "sourceLoop": true,
+      "hasSourceShow": false,
+      "sourceShow": false
+    },
+    {
+      "state": "NASOD_HEALER_BLADER_WALK",
+      "modelClip": "walk",
+      "sourceAnimation": "Walk",
+      "nextState": "NASOD_HEALER_BLADER_WAIT",
+      "sourceStateDuration": 0.699999988079071,
+      "sourceStateDurationOriginal": 0.7,
+      "sourceMotionDuration": 0.699999988079071,
+      "sourceAnimSpeed": 1.0,
+      "sourceLoop": true,
+      "hasSourceShow": false,
+      "sourceShow": false
+    },
+    {
+      "state": "NASOD_HEALER_BLADER_HEAL",
+      "modelClip": "source-healing",
+      "sourceAnimation": "Healing",
+      "nextState": "NASOD_HEALER_BLADER_WAIT",
+      "sourceStateDuration": 1.1666666269302368,
+      "sourceStateDurationOriginal": 1.1666666666666667,
+      "sourceMotionDuration": 1.1666666269302368,
+      "sourceAnimSpeed": 1.0,
+      "sourceLoop": false,
+      "hasSourceShow": false,
+      "sourceShow": false
+    },
+    {
+      "state": "NASOD_HEALER_BLADER_DASH_ATTACK_READY",
+      "modelClip": "source-dash-attack-ready",
+      "sourceAnimation": "DashAttackReady",
+      "nextState": "NASOD_HEALER_BLADER_DASH_ATTACK",
+      "sourceStateDuration": 1.5,
+      "sourceStateDurationOriginal": 1.5,
+      "sourceMotionDuration": 1.5,
+      "sourceAnimSpeed": 1.0,
+      "sourceLoop": false,
+      "hasSourceShow": false,
+      "sourceShow": false
+    },
+    {
+      "state": "NASOD_HEALER_BLADER_DASH_ATTACK",
+      "modelClip": "attack-b",
+      "sourceAnimation": "DashAttack",
+      "nextState": "NASOD_HEALER_BLADER_DASH_ATTACK_END",
+      "sourceStateDuration": 0.3333333432674408,
+      "sourceStateDurationOriginal": 0.3333333333333333,
+      "sourceMotionDuration": 0.3333333432674408,
+      "sourceAnimSpeed": 1.0,
+      "sourceLoop": false,
+      "hasSourceShow": false,
+      "sourceShow": false
+    },
+    {
+      "state": "NASOD_HEALER_BLADER_DASH_ATTACK_END",
+      "modelClip": "source-dash-attack-end",
+      "sourceAnimation": "DashAttackEnd",
+      "nextState": "NASOD_HEALER_BLADER_WAIT",
+      "sourceStateDuration": 1.1333333253860474,
+      "sourceStateDurationOriginal": 1.1333333333333333,
+      "sourceMotionDuration": 1.1333333253860474,
+      "sourceAnimSpeed": 1.0,
+      "sourceLoop": false,
+      "hasSourceShow": false,
+      "sourceShow": false
+    },
+    {
+      "state": "NASOD_HEALER_BLADER_JUMP_UP",
+      "modelClip": "idle",
+      "sourceAnimation": "Wait",
+      "nextState": "NASOD_HEALER_BLADER_WAIT",
+      "sourceStateDuration": 0.699999988079071,
+      "sourceStateDurationOriginal": 0.7,
+      "sourceMotionDuration": 0.699999988079071,
+      "sourceAnimSpeed": 1.0,
+      "sourceLoop": true,
+      "hasSourceShow": false,
+      "sourceShow": false
+    },
+    {
+      "state": "NASOD_HEALER_BLADER_JUMP_DOWN",
+      "modelClip": "idle",
+      "sourceAnimation": "Wait",
+      "nextState": "NASOD_HEALER_BLADER_WAIT",
+      "sourceStateDuration": 0.699999988079071,
+      "sourceStateDurationOriginal": 0.7,
+      "sourceMotionDuration": 0.699999988079071,
+      "sourceAnimSpeed": 1.0,
+      "sourceLoop": true,
+      "hasSourceShow": false,
+      "sourceShow": false
+    },
+    {
+      "state": "NASOD_HEALER_BLADER_JUMP_UP_DIR",
+      "modelClip": "idle",
+      "sourceAnimation": "Wait",
+      "nextState": "NASOD_HEALER_BLADER_WAIT",
+      "sourceStateDuration": 0.699999988079071,
+      "sourceStateDurationOriginal": 0.7,
+      "sourceMotionDuration": 0.699999988079071,
+      "sourceAnimSpeed": 1.0,
+      "sourceLoop": true,
+      "hasSourceShow": false,
+      "sourceShow": false
+    },
+    {
+      "state": "NASOD_HEALER_BLADER_JUMP_DOWN_DIR",
+      "modelClip": "idle",
+      "sourceAnimation": "Wait",
+      "nextState": "NASOD_HEALER_BLADER_WAIT",
+      "sourceStateDuration": 0.699999988079071,
+      "sourceStateDurationOriginal": 0.7,
+      "sourceMotionDuration": 0.699999988079071,
+      "sourceAnimSpeed": 1.0,
+      "sourceLoop": true,
+      "hasSourceShow": false,
+      "sourceShow": false
+    },
+    {
+      "state": "NASOD_HEALER_BLADER_JUMP_LANDING",
+      "modelClip": "jump-landing",
+      "sourceAnimation": "JumpLanding",
+      "nextState": "NASOD_HEALER_BLADER_WAIT",
+      "sourceStateDuration": 1.0333333015441895,
+      "sourceStateDurationOriginal": 1.0333333333333334,
+      "sourceMotionDuration": 1.0333333015441895,
+      "sourceAnimSpeed": 1.0,
+      "sourceLoop": false,
+      "hasSourceShow": false,
+      "sourceShow": false
+    },
+    {
+      "state": "NASOD_HEALER_BLADER_DAMAGE",
+      "modelClip": "hurt",
+      "sourceAnimation": "Damage",
+      "nextState": "NASOD_HEALER_BLADER_WAIT",
+      "sourceStateDuration": 0.5666666626930237,
+      "sourceStateDurationOriginal": 0.5666666666666667,
+      "sourceMotionDuration": 0.5666666626930237,
+      "sourceAnimSpeed": 1.0,
+      "sourceLoop": false,
+      "hasSourceShow": false,
+      "sourceShow": false
+    },
+    {
+      "state": "NASOD_HEALER_BLADER_DAMAGE_DOWN_FRONT",
+      "modelClip": "source-damage-down",
+      "sourceAnimation": "DamageDown",
+      "nextState": "NASOD_HEALER_BLADER_STAND_UP_FRONT",
+      "sourceStateDuration": 2.2666666507720947,
+      "sourceStateDurationOriginal": 2.2666666666666666,
+      "sourceMotionDuration": 2.2666666507720947,
+      "sourceAnimSpeed": 1.0,
+      "sourceLoop": false,
+      "hasSourceShow": false,
+      "sourceShow": false
+    },
+    {
+      "state": "NASOD_HEALER_BLADER_DAMAGE_DOWN_BACK",
+      "modelClip": "source-damage-down",
+      "sourceAnimation": "DamageDown",
+      "nextState": "NASOD_HEALER_BLADER_STAND_UP_BACK",
+      "sourceStateDuration": 2.2666666507720947,
+      "sourceStateDurationOriginal": 2.2666666666666666,
+      "sourceMotionDuration": 2.2666666507720947,
+      "sourceAnimSpeed": 1.0,
+      "sourceLoop": false,
+      "hasSourceShow": false,
+      "sourceShow": false
+    },
+    {
+      "state": "NASOD_HEALER_BLADER_DAMAGE_AIR",
+      "modelClip": "hurt",
+      "sourceAnimation": "Damage",
+      "nextState": "NASOD_HEALER_BLADER_WAIT",
+      "sourceStateDuration": 0.5666666626930237,
+      "sourceStateDurationOriginal": 0.5666666666666667,
+      "sourceMotionDuration": 0.5666666626930237,
+      "sourceAnimSpeed": 1.0,
+      "sourceLoop": false,
+      "hasSourceShow": false,
+      "sourceShow": false
+    },
+    {
+      "state": "NASOD_HEALER_BLADER_DAMAGE_AIR_DOWN",
+      "modelClip": "air-down",
+      "sourceAnimation": "DamageAirDown",
+      "nextState": "NASOD_HEALER_BLADER_WAIT",
+      "sourceStateDuration": 0.4333333373069763,
+      "sourceStateDurationOriginal": 0.43333333333333335,
+      "sourceMotionDuration": 0.4333333373069763,
+      "sourceAnimSpeed": 1.0,
+      "sourceLoop": false,
+      "hasSourceShow": false,
+      "sourceShow": false
+    },
+    {
+      "state": "NASOD_HEALER_BLADER_DAMAGE_AIR_UP",
+      "modelClip": "air-up",
+      "sourceAnimation": "DamageAirUp",
+      "nextState": "NASOD_HEALER_BLADER_WAIT",
+      "sourceStateDuration": 1.0,
+      "sourceStateDurationOriginal": 1.0,
+      "sourceMotionDuration": 1.0,
+      "sourceAnimSpeed": 1.0,
+      "sourceLoop": false,
+      "hasSourceShow": false,
+      "sourceShow": false
+    },
+    {
+      "state": "NASOD_HEALER_BLADER_DAMAGE_AIR_FALL",
+      "modelClip": "fall",
+      "sourceAnimation": "DamageAirFall",
+      "nextState": "NASOD_HEALER_BLADER_WAIT",
+      "sourceStateDuration": 1.0,
+      "sourceStateDurationOriginal": 1.0,
+      "sourceMotionDuration": 1.0,
+      "sourceAnimSpeed": 1.0,
+      "sourceLoop": false,
+      "hasSourceShow": false,
+      "sourceShow": false
+    },
+    {
+      "state": "NASOD_HEALER_BLADER_DAMAGE_AIR_DOWN_LANDING",
+      "modelClip": "air-landing",
+      "sourceAnimation": "DamageAirDownLanding",
+      "nextState": "NASOD_HEALER_BLADER_STAND_UP_FRONT",
+      "sourceStateDuration": 1.7333333492279053,
+      "sourceStateDurationOriginal": 1.7333333333333334,
+      "sourceMotionDuration": 1.7333333492279053,
+      "sourceAnimSpeed": 1.0,
+      "sourceLoop": false,
+      "hasSourceShow": false,
+      "sourceShow": false
+    },
+    {
+      "state": "NASOD_HEALER_BLADER_DAMAGE_FLY_FRONT",
+      "modelClip": "fall",
+      "sourceAnimation": "DamageAirFall",
+      "nextState": "NASOD_HEALER_BLADER_WAIT",
+      "sourceStateDuration": 1.0,
+      "sourceStateDurationOriginal": 1.0,
+      "sourceMotionDuration": 1.0,
+      "sourceAnimSpeed": 1.0,
+      "sourceLoop": false,
+      "hasSourceShow": false,
+      "sourceShow": false
+    },
+    {
+      "state": "NASOD_HEALER_BLADER_DAMAGE_FLY_BACK",
+      "modelClip": "air-up",
+      "sourceAnimation": "DamageAirUp",
+      "nextState": "NASOD_HEALER_BLADER_WAIT",
+      "sourceStateDuration": 1.0,
+      "sourceStateDurationOriginal": 1.0,
+      "sourceMotionDuration": 1.0,
+      "sourceAnimSpeed": 1.0,
+      "sourceLoop": false,
+      "hasSourceShow": false,
+      "sourceShow": false
+    },
+    {
+      "state": "NASOD_HEALER_BLADER_STAND_UP_FRONT",
+      "modelClip": "source-damage-stand-up",
+      "sourceAnimation": "DamageStandUp",
+      "nextState": "NASOD_HEALER_BLADER_WAIT",
+      "sourceStateDuration": 1.2666666507720947,
+      "sourceStateDurationOriginal": 1.2666666666666666,
+      "sourceMotionDuration": 1.2666666507720947,
+      "sourceAnimSpeed": 1.0,
+      "sourceLoop": false,
+      "hasSourceShow": false,
+      "sourceShow": false
+    },
+    {
+      "state": "NASOD_HEALER_BLADER_STAND_UP_BACK",
+      "modelClip": "source-damage-stand-up",
+      "sourceAnimation": "DamageStandUp",
+      "nextState": "NASOD_HEALER_BLADER_WAIT",
+      "sourceStateDuration": 1.2666666507720947,
+      "sourceStateDurationOriginal": 1.2666666666666666,
+      "sourceMotionDuration": 1.2666666507720947,
+      "sourceAnimSpeed": 1.0,
+      "sourceLoop": false,
+      "hasSourceShow": false,
+      "sourceShow": false
+    },
+    {
+      "state": "NASOD_HEALER_BLADER_DYING_LAND_FRONT",
+      "modelClip": "source-damage-down",
+      "sourceAnimation": "DamageDown",
+      "nextState": "NASOD_HEALER_BLADER_WAIT",
+      "sourceStateDuration": 2.2666666507720947,
+      "sourceStateDurationOriginal": 2.2666666666666666,
+      "sourceMotionDuration": 2.2666666507720947,
+      "sourceAnimSpeed": 1.0,
+      "sourceLoop": false,
+      "hasSourceShow": false,
+      "sourceShow": false
+    },
+    {
+      "state": "NASOD_HEALER_BLADER_DYING_LAND_BACK",
+      "modelClip": "source-damage-down",
+      "sourceAnimation": "DamageDown",
+      "nextState": "NASOD_HEALER_BLADER_WAIT",
+      "sourceStateDuration": 2.2666666507720947,
+      "sourceStateDurationOriginal": 2.2666666666666666,
+      "sourceMotionDuration": 2.2666666507720947,
+      "sourceAnimSpeed": 1.0,
+      "sourceLoop": false,
+      "hasSourceShow": false,
+      "sourceShow": false
+    },
+    {
+      "state": "NASOD_HEALER_BLADER_DYING_SKY",
+      "modelClip": "air-landing",
+      "sourceAnimation": "DamageAirDownLanding",
+      "nextState": "NASOD_HEALER_BLADER_WAIT",
+      "sourceStateDuration": 1.7333333492279053,
+      "sourceStateDurationOriginal": 1.7333333333333334,
+      "sourceMotionDuration": 1.7333333492279053,
+      "sourceAnimSpeed": 1.0,
+      "sourceLoop": false,
+      "hasSourceShow": false,
+      "sourceShow": false
+    }
+  ],
+  "externalRootArtAndSequenceDecision": "PASS_WITH_NOTES_STATIC_FAMILY_RUNTIME_PENDING",
+  "sourceOriginalGeometrySampleCount": 79,
+  "sourceGeometrySupplements": [
+    {
+      "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\healing-source-supplement-r1\\provenance.json",
+      "sha256": "d7017760520d44ba95cf6eed841dc1ad20803a5e46bb6519c93171c6c35b268d"
+    },
+    {
+      "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\landing-source-supplement-r1\\provenance.json",
+      "sha256": "7d4097d4b42ed0730891ac5ff3ab5f9983b01f6333e60657bd92ee99bbfc40db"
+    }
+  ],
+  "finiteHoldMetadata": {
+    "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\runtime-standard-r1\\library\\finite-hold-metadata.json",
+    "sha256": "5c378ee114f89954a8b27f8bea718ccbd29bacf74cf11f663d0ee94942ed788d"
+  },
+  "atlasStateRootCheck": {
+    "path": "D:\\elsword_pixel\\tools\\art-drafts\\core-healer-neutral-recovery-v21-r1\\remaining-banks-r1\\independent-root-atlas-state-check.json",
+    "sha256": "8b7875b34e7fa9a513ccaadeca63066236ac4e7bb4a277f4be836eebb435d4d5"
+  },
+  "healingNominalCriticalVisualCuts": [
+    0.43,
+    0.63
+  ],
+  "existingVisualEpsilonLimitSeconds": 1e-06,
+  "callbackOwnership": "The source mechanism consumer remains authoritative; whole display emits no healing, HP, sound, effects or gameplay callbacks.",
+  "nativePNGCanvasMaximum": [
+    199,
+    81
+  ],
+  "spriteRectIsWholePNGNotAtlasCell": true,
+  "boundary": "Static identity/style/finite sequence externally approved. SourceWholeDocument remains a runtime-unadmitted candidate. R12 GPU execution composition is not prepared yet."
+}

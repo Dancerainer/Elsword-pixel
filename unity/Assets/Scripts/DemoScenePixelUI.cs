@@ -56,7 +56,7 @@ namespace ElswordPixel {
    // its menu before binding input, then restore runtime-created frame sprites.
    var oldMap=safeRoot.Find("Dungeon Root");
    var oldMenus=safeRoot.Find("Menu Root");
-   if(!oldMap||!oldMap.Find("Dungeon List")||!oldMap.Find("Region Tab 6")||
+   if(!oldMap||!oldMap.Find("Dungeon List")||!oldMap.Find("Region Tab 3")||oldMap.Find("Region Tab 4")||
       !oldMenus||!oldMenus.Find("Guide Content/Commands GROUND")){
     foreach(string name in new[]{"Dungeon Root","Menu Root"}){
      var old=safeRoot.Find(name);

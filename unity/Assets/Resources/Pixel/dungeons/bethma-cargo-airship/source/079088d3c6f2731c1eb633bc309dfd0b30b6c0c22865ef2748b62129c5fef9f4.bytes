@@ -1,0 +1,5027 @@
+{
+  "id": "WI_BESMA_AIRSHIP_STAGE5",
+  "referenceOnly": true,
+  "pixelSceneryApproved": false,
+  "sourceWorldSha256": "e72e23502bd5a0985821e83df0afe4004ccb39f9c3ba7f6b4b8e325a857caa06",
+  "sourceScene": "Besma_Air_Ship_Stage5.lua",
+  "sourceLineMap": "Besma_Air_Ship_stage5_LineMap.lua",
+  "binary": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\WI_BESMA_AIRSHIP_STAGE5\\geometry.bin",
+  "binarySha256": "f1d39fab2abd93bb8fa36d1cc7964f24a33a617d4c90adba7e9017603dbb72a9",
+  "parts": [
+    {
+      "name": "Besma_Air_Ship_s5_cloud1.Y",
+      "sourceObject": "object-7",
+      "sourceMeshSha256": "6f1cf5bcd1de96cecc0e378b8acc36527f271fd875c1ade7a64231fa687a262a",
+      "offset": 0,
+      "count": 6,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_Air_cloud1.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_OBJECT_0",
+      "textureAliases": [],
+      "renderParameters": {
+        "bAlphaBlend": true
+      },
+      "fogNear": 1000000000.0,
+      "fogFar": 1000000001.0,
+      "fogHeightStart": 100000,
+      "fogHeightEnd": -100000,
+      "fogColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "fogBias": 0
+    },
+    {
+      "name": "Besma_Air_Ship_s5_cloud2.Y",
+      "sourceObject": "object-19",
+      "sourceMeshSha256": "ea2a3321c3dc2d00102949b901392d52127085479349205cd722003eec5a809d",
+      "offset": 120,
+      "count": 6,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_Air_cloud1.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_1",
+      "textureAliases": [],
+      "renderParameters": {
+        "bAlphaBlend": true
+      },
+      "fogNear": 1000000000.0,
+      "fogFar": 1000000001.0,
+      "fogHeightStart": 100000,
+      "fogHeightEnd": -100000,
+      "fogColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "fogBias": 0
+    },
+    {
+      "name": "Besma_Air_Ship_s5_cloud3.Y",
+      "sourceObject": "object-31",
+      "sourceMeshSha256": "70b62f47e7a6ae8b310794e0ea596fe3f316e16416c057cfff82f2b734034abc",
+      "offset": 240,
+      "count": 6,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_Air_cloud1.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_1",
+      "textureAliases": [],
+      "renderParameters": {
+        "bAlphaBlend": true
+      },
+      "fogNear": 1000000000.0,
+      "fogFar": 1000000001.0,
+      "fogHeightStart": 100000,
+      "fogHeightEnd": -100000,
+      "fogColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "fogBias": 0
+    },
+    {
+      "name": "Besma_Air_Ship_s5_cloud4.Y",
+      "sourceObject": "object-43",
+      "sourceMeshSha256": "39de346244e5c5bea61220f923007462bb951cf2d6aed6c0494d4b114268d4e0",
+      "offset": 360,
+      "count": 6,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_Air_cloud1.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_1",
+      "textureAliases": [],
+      "renderParameters": {
+        "bAlphaBlend": true
+      },
+      "fogNear": 1000000000.0,
+      "fogFar": 1000000001.0,
+      "fogHeightStart": 100000,
+      "fogHeightEnd": -100000,
+      "fogColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "fogBias": 0
+    },
+    {
+      "name": "Besma_Air_Ship_s5_cloud5.Y",
+      "sourceObject": "object-55",
+      "sourceMeshSha256": "4af12ffd670c3afc7bd00d8aa50cc241fd9beb44ea9ce1cb1d30c0558dd054c1",
+      "offset": 480,
+      "count": 6,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_Air_cloud1.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_1",
+      "textureAliases": [],
+      "renderParameters": {
+        "bAlphaBlend": true
+      },
+      "fogNear": 1000000000.0,
+      "fogFar": 1000000001.0,
+      "fogHeightStart": 100000,
+      "fogHeightEnd": -100000,
+      "fogColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "fogBias": 0
+    },
+    {
+      "name": "Besma_Air_Ship_s5_cloud6.Y",
+      "sourceObject": "object-67",
+      "sourceMeshSha256": "449561e6bcf9aae63d1be215fb412079fc0310a5e904b22e13bb48d0c4cbc11c",
+      "offset": 600,
+      "count": 6,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_Air_cloud1.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_1",
+      "textureAliases": [],
+      "renderParameters": {
+        "bAlphaBlend": true
+      },
+      "fogNear": 1000000000.0,
+      "fogFar": 1000000001.0,
+      "fogHeightStart": 100000,
+      "fogHeightEnd": -100000,
+      "fogColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "fogBias": 0
+    },
+    {
+      "name": "Besma_Air_Ship_s5_cloud7.Y",
+      "sourceObject": "object-79",
+      "sourceMeshSha256": "e9578b334599fabde6e9f26e6ae6362e8e21a92c9245113aa607af166849c43f",
+      "offset": 720,
+      "count": 6,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_Air_cloud1.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_1",
+      "textureAliases": [],
+      "renderParameters": {
+        "bAlphaBlend": true
+      },
+      "fogNear": 1000000000.0,
+      "fogFar": 1000000001.0,
+      "fogHeightStart": 100000,
+      "fogHeightEnd": -100000,
+      "fogColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "fogBias": 0
+    },
+    {
+      "name": "Besma_Air_Ship_s5_cloud8.Y",
+      "sourceObject": "object-91",
+      "sourceMeshSha256": "df96a01800ddeda15e886f05e7d5825e61c0c5f95c8d253441072f73d12a2768",
+      "offset": 840,
+      "count": 6,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_Air_cloud1.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_1",
+      "textureAliases": [],
+      "renderParameters": {
+        "bAlphaBlend": true
+      },
+      "fogNear": 1000000000.0,
+      "fogFar": 1000000001.0,
+      "fogHeightStart": 100000,
+      "fogHeightEnd": -100000,
+      "fogColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "fogBias": 0
+    },
+    {
+      "name": "Besma_Air_Ship_s5_cloudstay.Y",
+      "sourceObject": "object-103",
+      "sourceMeshSha256": "e7d38e0ce368affda2f8f27249d072772f8523a689150cf77cc29df25c933cc8",
+      "offset": 960,
+      "count": 18,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_Air_cloud1.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_1",
+      "textureAliases": [],
+      "renderParameters": {
+        "bAlphaBlend": true
+      },
+      "fogNear": 1000000000.0,
+      "fogFar": 1000000001.0,
+      "fogHeightStart": 100000,
+      "fogHeightEnd": -100000,
+      "fogColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "fogBias": 0
+    },
+    {
+      "name": "Besma_Air_Ship_s5_cloudstay.Y",
+      "sourceObject": "object-103",
+      "sourceMeshSha256": "e7d38e0ce368affda2f8f27249d072772f8523a689150cf77cc29df25c933cc8",
+      "offset": 1320,
+      "count": 18,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_Air_cloud1.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_1",
+      "textureAliases": [],
+      "renderParameters": {
+        "bAlphaBlend": true
+      },
+      "fogNear": 1000000000.0,
+      "fogFar": 1000000001.0,
+      "fogHeightStart": 100000,
+      "fogHeightEnd": -100000,
+      "fogColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "fogBias": 0
+    },
+    {
+      "name": "Besma_Air_Ship_s5_fence1.Y",
+      "sourceObject": "object-115",
+      "sourceMeshSha256": "26cd1662f5eff70a9fe956a7c5004a7264d4346ed047ce36a727f1aa500b730e",
+      "offset": 1680,
+      "count": 144,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_Air_Ship_Maindeck01.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 1000000000.0,
+      "fogFar": 1000000001.0,
+      "fogHeightStart": 100000,
+      "fogHeightEnd": -100000,
+      "fogColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "fogBias": 0
+    },
+    {
+      "name": "Besma_Air_Ship_s5_fence2.Y",
+      "sourceObject": "object-125",
+      "sourceMeshSha256": "ac28afb89fb0d5ce3e0f85dbf64445cdc7445b3d32e06adea9e84376c2f0f210",
+      "offset": 4560,
+      "count": 108,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_Air_Ship_Maindeck01.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 1000000000.0,
+      "fogFar": 1000000001.0,
+      "fogHeightStart": 100000,
+      "fogHeightEnd": -100000,
+      "fogColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "fogBias": 0
+    },
+    {
+      "name": "Besma_Air_Ship_s5_fence3.Y",
+      "sourceObject": "object-135",
+      "sourceMeshSha256": "3420b6acb724a6c2ff99dd29ca5cae3704b735560cfe269a6756f161db4bc51b",
+      "offset": 6720,
+      "count": 144,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_Air_Ship_Maindeck01.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 1000000000.0,
+      "fogFar": 1000000001.0,
+      "fogHeightStart": 100000,
+      "fogHeightEnd": -100000,
+      "fogColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "fogBias": 0
+    },
+    {
+      "name": "Besma_Air_Ship_s5_floor1.Y",
+      "sourceObject": "object-145",
+      "sourceMeshSha256": "f87bee8154bbf255dd9bfbda92dd4597410151ccff39d36766855087a66bcb4e",
+      "offset": 9600,
+      "count": 108,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_Air_Ship_Maindeck01.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 1000000000.0,
+      "fogFar": 1000000001.0,
+      "fogHeightStart": 100000,
+      "fogHeightEnd": -100000,
+      "fogColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "fogBias": 0
+    },
+    {
+      "name": "Besma_Air_Ship_s5_floor1.Y",
+      "sourceObject": "object-145",
+      "sourceMeshSha256": "f87bee8154bbf255dd9bfbda92dd4597410151ccff39d36766855087a66bcb4e",
+      "offset": 11760,
+      "count": 57,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_Air_Ship_Maindeck01.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 1000000000.0,
+      "fogFar": 1000000001.0,
+      "fogHeightStart": 100000,
+      "fogHeightEnd": -100000,
+      "fogColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "fogBias": 0
+    },
+    {
+      "name": "Besma_Air_Ship_s5_floor1.Y",
+      "sourceObject": "object-145",
+      "sourceMeshSha256": "f87bee8154bbf255dd9bfbda92dd4597410151ccff39d36766855087a66bcb4e",
+      "offset": 12900,
+      "count": 36,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_Air_Ship_Sidedeck03.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 1000000000.0,
+      "fogFar": 1000000001.0,
+      "fogHeightStart": 100000,
+      "fogHeightEnd": -100000,
+      "fogColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "fogBias": 0
+    },
+    {
+      "name": "Besma_Air_Ship_s5_floor1.Y",
+      "sourceObject": "object-145",
+      "sourceMeshSha256": "f87bee8154bbf255dd9bfbda92dd4597410151ccff39d36766855087a66bcb4e",
+      "offset": 13620,
+      "count": 6,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_Air_Ship_Innerframe01.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 1000000000.0,
+      "fogFar": 1000000001.0,
+      "fogHeightStart": 100000,
+      "fogHeightEnd": -100000,
+      "fogColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "fogBias": 0
+    },
+    {
+      "name": "Besma_Air_Ship_s5_floor2.Y",
+      "sourceObject": "object-155",
+      "sourceMeshSha256": "5ca01699a022abccdf8bf422912a5cd0bec3fe1dc62cf1f4e08f4a21d4686f1f",
+      "offset": 13740,
+      "count": 57,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_Air_Ship_Maindeck01.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 1000000000.0,
+      "fogFar": 1000000001.0,
+      "fogHeightStart": 100000,
+      "fogHeightEnd": -100000,
+      "fogColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "fogBias": 0
+    },
+    {
+      "name": "Besma_Air_Ship_s5_floor2.Y",
+      "sourceObject": "object-155",
+      "sourceMeshSha256": "5ca01699a022abccdf8bf422912a5cd0bec3fe1dc62cf1f4e08f4a21d4686f1f",
+      "offset": 14880,
+      "count": 36,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_Air_Ship_Sidedeck03.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 1000000000.0,
+      "fogFar": 1000000001.0,
+      "fogHeightStart": 100000,
+      "fogHeightEnd": -100000,
+      "fogColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "fogBias": 0
+    },
+    {
+      "name": "Besma_Air_Ship_s5_floor2.Y",
+      "sourceObject": "object-155",
+      "sourceMeshSha256": "5ca01699a022abccdf8bf422912a5cd0bec3fe1dc62cf1f4e08f4a21d4686f1f",
+      "offset": 15600,
+      "count": 6,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_Air_Ship_Innerframe01.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 1000000000.0,
+      "fogFar": 1000000001.0,
+      "fogHeightStart": 100000,
+      "fogHeightEnd": -100000,
+      "fogColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "fogBias": 0
+    },
+    {
+      "name": "Besma_Air_Ship_s5_floor2.Y",
+      "sourceObject": "object-155",
+      "sourceMeshSha256": "5ca01699a022abccdf8bf422912a5cd0bec3fe1dc62cf1f4e08f4a21d4686f1f",
+      "offset": 15720,
+      "count": 108,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_Air_Ship_Maindeck01.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 1000000000.0,
+      "fogFar": 1000000001.0,
+      "fogHeightStart": 100000,
+      "fogHeightEnd": -100000,
+      "fogColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "fogBias": 0
+    },
+    {
+      "name": "Besma_Air_Ship_s5_floorL.Y",
+      "sourceObject": "object-165",
+      "sourceMeshSha256": "93c3184ba069ca1355a7fc88b26cc846201de2932b450ef980bc044c5096619a",
+      "offset": 17880,
+      "count": 18,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Battle_Air_Ship_deck02.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 1000000000.0,
+      "fogFar": 1000000001.0,
+      "fogHeightStart": 100000,
+      "fogHeightEnd": -100000,
+      "fogColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "fogBias": 0
+    },
+    {
+      "name": "Besma_Air_Ship_s5_floorL.Y",
+      "sourceObject": "object-165",
+      "sourceMeshSha256": "93c3184ba069ca1355a7fc88b26cc846201de2932b450ef980bc044c5096619a",
+      "offset": 18240,
+      "count": 540,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_Air_Ship_Maindeck01.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 1000000000.0,
+      "fogFar": 1000000001.0,
+      "fogHeightStart": 100000,
+      "fogHeightEnd": -100000,
+      "fogColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "fogBias": 0
+    },
+    {
+      "name": "Besma_Air_Ship_s5_floorL.Y",
+      "sourceObject": "object-165",
+      "sourceMeshSha256": "93c3184ba069ca1355a7fc88b26cc846201de2932b450ef980bc044c5096619a",
+      "offset": 29040,
+      "count": 84,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_Air_Ship_core.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 1000000000.0,
+      "fogFar": 1000000001.0,
+      "fogHeightStart": 100000,
+      "fogHeightEnd": -100000,
+      "fogColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "fogBias": 0
+    },
+    {
+      "name": "Besma_Air_Ship_s5_floorL.Y",
+      "sourceObject": "object-165",
+      "sourceMeshSha256": "93c3184ba069ca1355a7fc88b26cc846201de2932b450ef980bc044c5096619a",
+      "offset": 30720,
+      "count": 288,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_Air_Ship_core2.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 1000000000.0,
+      "fogFar": 1000000001.0,
+      "fogHeightStart": 100000,
+      "fogHeightEnd": -100000,
+      "fogColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "fogBias": 0
+    },
+    {
+      "name": "Besma_Air_Ship_s5_floorL.Y",
+      "sourceObject": "object-165",
+      "sourceMeshSha256": "93c3184ba069ca1355a7fc88b26cc846201de2932b450ef980bc044c5096619a",
+      "offset": 36480,
+      "count": 126,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_Air_Ship_Sidedeck02.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 1000000000.0,
+      "fogFar": 1000000001.0,
+      "fogHeightStart": 100000,
+      "fogHeightEnd": -100000,
+      "fogColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "fogBias": 0
+    },
+    {
+      "name": "Besma_Air_Ship_s5_floormiddle.Y",
+      "sourceObject": "object-175",
+      "sourceMeshSha256": "b88121e2afc3fe7f5922ae8eeee04c40c124a214bf2fc8c27b49878e4295b9ad",
+      "offset": 39000,
+      "count": 312,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_Air_Ship_Maindeck01.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 1000000000.0,
+      "fogFar": 1000000001.0,
+      "fogHeightStart": 100000,
+      "fogHeightEnd": -100000,
+      "fogColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "fogBias": 0
+    },
+    {
+      "name": "Besma_Air_Ship_s5_floormiddle.Y",
+      "sourceObject": "object-175",
+      "sourceMeshSha256": "b88121e2afc3fe7f5922ae8eeee04c40c124a214bf2fc8c27b49878e4295b9ad",
+      "offset": 45240,
+      "count": 66,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Battle_Air_Ship_deck02.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 1000000000.0,
+      "fogFar": 1000000001.0,
+      "fogHeightStart": 100000,
+      "fogHeightEnd": -100000,
+      "fogColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "fogBias": 0
+    },
+    {
+      "name": "Besma_Air_Ship_s5_floormiddle.Y",
+      "sourceObject": "object-175",
+      "sourceMeshSha256": "b88121e2afc3fe7f5922ae8eeee04c40c124a214bf2fc8c27b49878e4295b9ad",
+      "offset": 46560,
+      "count": 144,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Battle_Air_Ship_deck02.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 1000000000.0,
+      "fogFar": 1000000001.0,
+      "fogHeightStart": 100000,
+      "fogHeightEnd": -100000,
+      "fogColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "fogBias": 0
+    },
+    {
+      "name": "Besma_Air_Ship_s5_floormiddle.Y",
+      "sourceObject": "object-175",
+      "sourceMeshSha256": "b88121e2afc3fe7f5922ae8eeee04c40c124a214bf2fc8c27b49878e4295b9ad",
+      "offset": 49440,
+      "count": 48,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Battle_Air_Ship_deck02.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 1000000000.0,
+      "fogFar": 1000000001.0,
+      "fogHeightStart": 100000,
+      "fogHeightEnd": -100000,
+      "fogColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "fogBias": 0
+    },
+    {
+      "name": "Besma_Air_Ship_s5_floormiddle.Y",
+      "sourceObject": "object-175",
+      "sourceMeshSha256": "b88121e2afc3fe7f5922ae8eeee04c40c124a214bf2fc8c27b49878e4295b9ad",
+      "offset": 50400,
+      "count": 66,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Battle_Air_Ship_deck02.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 1000000000.0,
+      "fogFar": 1000000001.0,
+      "fogHeightStart": 100000,
+      "fogHeightEnd": -100000,
+      "fogColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "fogBias": 0
+    },
+    {
+      "name": "Besma_Air_Ship_s5_floormiddle.Y",
+      "sourceObject": "object-175",
+      "sourceMeshSha256": "b88121e2afc3fe7f5922ae8eeee04c40c124a214bf2fc8c27b49878e4295b9ad",
+      "offset": 51720,
+      "count": 144,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Battle_Air_Ship_deck02.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 1000000000.0,
+      "fogFar": 1000000001.0,
+      "fogHeightStart": 100000,
+      "fogHeightEnd": -100000,
+      "fogColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "fogBias": 0
+    },
+    {
+      "name": "Besma_Air_Ship_s5_floormiddle.Y",
+      "sourceObject": "object-175",
+      "sourceMeshSha256": "b88121e2afc3fe7f5922ae8eeee04c40c124a214bf2fc8c27b49878e4295b9ad",
+      "offset": 54600,
+      "count": 12,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Battle_Air_Ship_deck02.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 1000000000.0,
+      "fogFar": 1000000001.0,
+      "fogHeightStart": 100000,
+      "fogHeightEnd": -100000,
+      "fogColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "fogBias": 0
+    },
+    {
+      "name": "Besma_Air_Ship_s5_floormiddle.Y",
+      "sourceObject": "object-175",
+      "sourceMeshSha256": "b88121e2afc3fe7f5922ae8eeee04c40c124a214bf2fc8c27b49878e4295b9ad",
+      "offset": 54840,
+      "count": 72,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_Air_Ship_Maindeck01.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 1000000000.0,
+      "fogFar": 1000000001.0,
+      "fogHeightStart": 100000,
+      "fogHeightEnd": -100000,
+      "fogColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "fogBias": 0
+    },
+    {
+      "name": "Besma_Air_Ship_s5_floorR.Y",
+      "sourceObject": "object-185",
+      "sourceMeshSha256": "3f266863789d81dccb920bf402ea9216544e9a6de2097bf9ec48fdf9b1504c2f",
+      "offset": 56280,
+      "count": 12,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Battle_Air_Ship_deck02.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 1000000000.0,
+      "fogFar": 1000000001.0,
+      "fogHeightStart": 100000,
+      "fogHeightEnd": -100000,
+      "fogColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "fogBias": 0
+    },
+    {
+      "name": "Besma_Air_Ship_s5_floorR.Y",
+      "sourceObject": "object-185",
+      "sourceMeshSha256": "3f266863789d81dccb920bf402ea9216544e9a6de2097bf9ec48fdf9b1504c2f",
+      "offset": 56520,
+      "count": 540,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_Air_Ship_Maindeck01.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 1000000000.0,
+      "fogFar": 1000000001.0,
+      "fogHeightStart": 100000,
+      "fogHeightEnd": -100000,
+      "fogColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "fogBias": 0
+    },
+    {
+      "name": "Besma_Air_Ship_s5_floorR.Y",
+      "sourceObject": "object-185",
+      "sourceMeshSha256": "3f266863789d81dccb920bf402ea9216544e9a6de2097bf9ec48fdf9b1504c2f",
+      "offset": 67320,
+      "count": 84,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_Air_Ship_core.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 1000000000.0,
+      "fogFar": 1000000001.0,
+      "fogHeightStart": 100000,
+      "fogHeightEnd": -100000,
+      "fogColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "fogBias": 0
+    },
+    {
+      "name": "Besma_Air_Ship_s5_floorR.Y",
+      "sourceObject": "object-185",
+      "sourceMeshSha256": "3f266863789d81dccb920bf402ea9216544e9a6de2097bf9ec48fdf9b1504c2f",
+      "offset": 69000,
+      "count": 288,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_Air_Ship_core2.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 1000000000.0,
+      "fogFar": 1000000001.0,
+      "fogHeightStart": 100000,
+      "fogHeightEnd": -100000,
+      "fogColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "fogBias": 0
+    },
+    {
+      "name": "Besma_Air_Ship_s5_floorR.Y",
+      "sourceObject": "object-185",
+      "sourceMeshSha256": "3f266863789d81dccb920bf402ea9216544e9a6de2097bf9ec48fdf9b1504c2f",
+      "offset": 74760,
+      "count": 126,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_Air_Ship_Sidedeck02.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 1000000000.0,
+      "fogFar": 1000000001.0,
+      "fogHeightStart": 100000,
+      "fogHeightEnd": -100000,
+      "fogColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "fogBias": 0
+    },
+    {
+      "name": "Besma_Air_Ship_s5_ground.Y",
+      "sourceObject": "object-195",
+      "sourceMeshSha256": "018ac56a968d10199b9313e7ce10f6d3cb6f594dfcc2052bbda29c8daf5ce09b",
+      "offset": 77280,
+      "count": 72,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_Air_Ship_Maindeck01.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 1000000000.0,
+      "fogFar": 1000000001.0,
+      "fogHeightStart": 100000,
+      "fogHeightEnd": -100000,
+      "fogColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "fogBias": 0
+    },
+    {
+      "name": "Besma_Air_Ship_s5_lightL.Y",
+      "sourceObject": "object-205",
+      "sourceMeshSha256": "a8e11416923377c5a4d17537f608d3dd46782a6dc5d48298d69cb5f8b7a231ec",
+      "offset": 78720,
+      "count": 390,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_Air_Ship_Sidedeck02.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 1000000000.0,
+      "fogFar": 1000000001.0,
+      "fogHeightStart": 100000,
+      "fogHeightEnd": -100000,
+      "fogColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "fogBias": 0
+    },
+    {
+      "name": "Besma_Air_Ship_s5_lightL.Y",
+      "sourceObject": "object-205",
+      "sourceMeshSha256": "a8e11416923377c5a4d17537f608d3dd46782a6dc5d48298d69cb5f8b7a231ec",
+      "offset": 86520,
+      "count": 90,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_Air_Ship_grainpipe.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 1000000000.0,
+      "fogFar": 1000000001.0,
+      "fogHeightStart": 100000,
+      "fogHeightEnd": -100000,
+      "fogColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "fogBias": 0
+    },
+    {
+      "name": "Besma_Air_Ship_s5_lightL.Y",
+      "sourceObject": "object-205",
+      "sourceMeshSha256": "a8e11416923377c5a4d17537f608d3dd46782a6dc5d48298d69cb5f8b7a231ec",
+      "offset": 88320,
+      "count": 48,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_Air_Ship_Sidedeck02.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 1000000000.0,
+      "fogFar": 1000000001.0,
+      "fogHeightStart": 100000,
+      "fogHeightEnd": -100000,
+      "fogColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "fogBias": 0
+    },
+    {
+      "name": "Besma_Air_Ship_s5_lightR.Y",
+      "sourceObject": "object-215",
+      "sourceMeshSha256": "a7ebfa2393d2117038f55e933de520eb62cec8115fc4326321861c09ce628971",
+      "offset": 89280,
+      "count": 390,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_Air_Ship_Sidedeck02.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 1000000000.0,
+      "fogFar": 1000000001.0,
+      "fogHeightStart": 100000,
+      "fogHeightEnd": -100000,
+      "fogColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "fogBias": 0
+    },
+    {
+      "name": "Besma_Air_Ship_s5_lightR.Y",
+      "sourceObject": "object-215",
+      "sourceMeshSha256": "a7ebfa2393d2117038f55e933de520eb62cec8115fc4326321861c09ce628971",
+      "offset": 97080,
+      "count": 90,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_Air_Ship_grainpipe.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 1000000000.0,
+      "fogFar": 1000000001.0,
+      "fogHeightStart": 100000,
+      "fogHeightEnd": -100000,
+      "fogColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "fogBias": 0
+    },
+    {
+      "name": "Besma_Air_Ship_s5_lightR.Y",
+      "sourceObject": "object-215",
+      "sourceMeshSha256": "a7ebfa2393d2117038f55e933de520eb62cec8115fc4326321861c09ce628971",
+      "offset": 98880,
+      "count": 48,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_Air_Ship_Sidedeck02.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 1000000000.0,
+      "fogFar": 1000000001.0,
+      "fogHeightStart": 100000,
+      "fogHeightEnd": -100000,
+      "fogColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "fogBias": 0
+    },
+    {
+      "name": "Besma_Air_Ship_s5_miniship.Y",
+      "sourceObject": "object-225",
+      "sourceMeshSha256": "d8061acb18fde674a1d39e1cd0d2c09a30f942f7d6444d14b9d94cd03ec6f254",
+      "offset": 99840,
+      "count": 1320,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_Air_Ship_topwertile.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 1000000000.0,
+      "fogFar": 1000000001.0,
+      "fogHeightStart": 100000,
+      "fogHeightEnd": -100000,
+      "fogColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "fogBias": 0
+    },
+    {
+      "name": "Besma_Air_Ship_s5_miniship.Y",
+      "sourceObject": "object-225",
+      "sourceMeshSha256": "d8061acb18fde674a1d39e1cd0d2c09a30f942f7d6444d14b9d94cd03ec6f254",
+      "offset": 126240,
+      "count": 12,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_Air_Ship_back_top.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 1000000000.0,
+      "fogFar": 1000000001.0,
+      "fogHeightStart": 100000,
+      "fogHeightEnd": -100000,
+      "fogColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "fogBias": 0
+    },
+    {
+      "name": "Besma_Air_Ship_s5_miniship.Y",
+      "sourceObject": "object-225",
+      "sourceMeshSha256": "d8061acb18fde674a1d39e1cd0d2c09a30f942f7d6444d14b9d94cd03ec6f254",
+      "offset": 126480,
+      "count": 27,
+      "texture": "",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 1000000000.0,
+      "fogFar": 1000000001.0,
+      "fogHeightStart": 100000,
+      "fogHeightEnd": -100000,
+      "fogColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "fogBias": 0
+    },
+    {
+      "name": "Besma_Air_Ship_s5_miniship.Y",
+      "sourceObject": "object-225",
+      "sourceMeshSha256": "d8061acb18fde674a1d39e1cd0d2c09a30f942f7d6444d14b9d94cd03ec6f254",
+      "offset": 127020,
+      "count": 8430,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_Air_ship_lowpol.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 1000000000.0,
+      "fogFar": 1000000001.0,
+      "fogHeightStart": 100000,
+      "fogHeightEnd": -100000,
+      "fogColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "fogBias": 0
+    },
+    {
+      "name": "Besma_Air_Ship_s5_miniship.Y",
+      "sourceObject": "object-225",
+      "sourceMeshSha256": "d8061acb18fde674a1d39e1cd0d2c09a30f942f7d6444d14b9d94cd03ec6f254",
+      "offset": 295620,
+      "count": 426,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_Air_ship_lowpol.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 1000000000.0,
+      "fogFar": 1000000001.0,
+      "fogHeightStart": 100000,
+      "fogHeightEnd": -100000,
+      "fogColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "fogBias": 0
+    },
+    {
+      "name": "Besma_Air_Ship_s5_miniship.Y",
+      "sourceObject": "object-225",
+      "sourceMeshSha256": "d8061acb18fde674a1d39e1cd0d2c09a30f942f7d6444d14b9d94cd03ec6f254",
+      "offset": 304140,
+      "count": 426,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_Air_ship_lowpol.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 1000000000.0,
+      "fogFar": 1000000001.0,
+      "fogHeightStart": 100000,
+      "fogHeightEnd": -100000,
+      "fogColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "fogBias": 0
+    },
+    {
+      "name": "Besma_Air_Ship_s5_miniship.Y",
+      "sourceObject": "object-225",
+      "sourceMeshSha256": "d8061acb18fde674a1d39e1cd0d2c09a30f942f7d6444d14b9d94cd03ec6f254",
+      "offset": 312660,
+      "count": 426,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_Air_ship_lowpol.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 1000000000.0,
+      "fogFar": 1000000001.0,
+      "fogHeightStart": 100000,
+      "fogHeightEnd": -100000,
+      "fogColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "fogBias": 0
+    },
+    {
+      "name": "Besma_Air_Ship_s5_miniship.Y",
+      "sourceObject": "object-225",
+      "sourceMeshSha256": "d8061acb18fde674a1d39e1cd0d2c09a30f942f7d6444d14b9d94cd03ec6f254",
+      "offset": 321180,
+      "count": 309,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_Air_ship_lowpol.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 1000000000.0,
+      "fogFar": 1000000001.0,
+      "fogHeightStart": 100000,
+      "fogHeightEnd": -100000,
+      "fogColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "fogBias": 0
+    },
+    {
+      "name": "Besma_Air_Ship_s5_miniship.Y",
+      "sourceObject": "object-225",
+      "sourceMeshSha256": "d8061acb18fde674a1d39e1cd0d2c09a30f942f7d6444d14b9d94cd03ec6f254",
+      "offset": 327360,
+      "count": 300,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_Air_ship_lowpol.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 1000000000.0,
+      "fogFar": 1000000001.0,
+      "fogHeightStart": 100000,
+      "fogHeightEnd": -100000,
+      "fogColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "fogBias": 0
+    },
+    {
+      "name": "Besma_Air_Ship_s5_miniship.Y",
+      "sourceObject": "object-225",
+      "sourceMeshSha256": "d8061acb18fde674a1d39e1cd0d2c09a30f942f7d6444d14b9d94cd03ec6f254",
+      "offset": 333360,
+      "count": 36,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_Air_Ship_topwertile.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 1000000000.0,
+      "fogFar": 1000000001.0,
+      "fogHeightStart": 100000,
+      "fogHeightEnd": -100000,
+      "fogColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "fogBias": 0
+    },
+    {
+      "name": "Besma_Air_Ship_s5_miniship.Y",
+      "sourceObject": "object-225",
+      "sourceMeshSha256": "d8061acb18fde674a1d39e1cd0d2c09a30f942f7d6444d14b9d94cd03ec6f254",
+      "offset": 334080,
+      "count": 252,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_Air_ship_lowpol.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 1000000000.0,
+      "fogFar": 1000000001.0,
+      "fogHeightStart": 100000,
+      "fogHeightEnd": -100000,
+      "fogColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "fogBias": 0
+    },
+    {
+      "name": "Besma_Air_Ship_s5_pancaseL.Y",
+      "sourceObject": "object-235",
+      "sourceMeshSha256": "678cdea82277a9d397f9815166f951973110fda13137f2327e3d17965683b49e",
+      "offset": 339120,
+      "count": 210,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_Air_pen.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 1000000000.0,
+      "fogFar": 1000000001.0,
+      "fogHeightStart": 100000,
+      "fogHeightEnd": -100000,
+      "fogColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "fogBias": 0
+    },
+    {
+      "name": "Besma_Air_Ship_s5_pancaseL.Y",
+      "sourceObject": "object-235",
+      "sourceMeshSha256": "678cdea82277a9d397f9815166f951973110fda13137f2327e3d17965683b49e",
+      "offset": 343320,
+      "count": 144,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Battle_Air_Ship_deck02.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 1000000000.0,
+      "fogFar": 1000000001.0,
+      "fogHeightStart": 100000,
+      "fogHeightEnd": -100000,
+      "fogColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "fogBias": 0
+    },
+    {
+      "name": "Besma_Air_Ship_s5_pancaseL.Y",
+      "sourceObject": "object-235",
+      "sourceMeshSha256": "678cdea82277a9d397f9815166f951973110fda13137f2327e3d17965683b49e",
+      "offset": 346200,
+      "count": 48,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_Air_Ship_Sidedeck03.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 1000000000.0,
+      "fogFar": 1000000001.0,
+      "fogHeightStart": 100000,
+      "fogHeightEnd": -100000,
+      "fogColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "fogBias": 0
+    },
+    {
+      "name": "Besma_Air_Ship_s5_pancaseL.Y",
+      "sourceObject": "object-235",
+      "sourceMeshSha256": "678cdea82277a9d397f9815166f951973110fda13137f2327e3d17965683b49e",
+      "offset": 347160,
+      "count": 162,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_Air_Ship_Innerframe01.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 1000000000.0,
+      "fogFar": 1000000001.0,
+      "fogHeightStart": 100000,
+      "fogHeightEnd": -100000,
+      "fogColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "fogBias": 0
+    },
+    {
+      "name": "Besma_Air_Ship_s5_pancaseR.Y",
+      "sourceObject": "object-245",
+      "sourceMeshSha256": "b85fa8f050efa28b7e104101fdf247ab39d46465ce4b368ee1007b57dace5448",
+      "offset": 350400,
+      "count": 210,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_Air_pen.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 1000000000.0,
+      "fogFar": 1000000001.0,
+      "fogHeightStart": 100000,
+      "fogHeightEnd": -100000,
+      "fogColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "fogBias": 0
+    },
+    {
+      "name": "Besma_Air_Ship_s5_pancaseR.Y",
+      "sourceObject": "object-245",
+      "sourceMeshSha256": "b85fa8f050efa28b7e104101fdf247ab39d46465ce4b368ee1007b57dace5448",
+      "offset": 354600,
+      "count": 144,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Battle_Air_Ship_deck02.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 1000000000.0,
+      "fogFar": 1000000001.0,
+      "fogHeightStart": 100000,
+      "fogHeightEnd": -100000,
+      "fogColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "fogBias": 0
+    },
+    {
+      "name": "Besma_Air_Ship_s5_pancaseR.Y",
+      "sourceObject": "object-245",
+      "sourceMeshSha256": "b85fa8f050efa28b7e104101fdf247ab39d46465ce4b368ee1007b57dace5448",
+      "offset": 357480,
+      "count": 48,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_Air_Ship_Sidedeck03.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 1000000000.0,
+      "fogFar": 1000000001.0,
+      "fogHeightStart": 100000,
+      "fogHeightEnd": -100000,
+      "fogColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "fogBias": 0
+    },
+    {
+      "name": "Besma_Air_Ship_s5_pancaseR.Y",
+      "sourceObject": "object-245",
+      "sourceMeshSha256": "b85fa8f050efa28b7e104101fdf247ab39d46465ce4b368ee1007b57dace5448",
+      "offset": 358440,
+      "count": 162,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_Air_Ship_Innerframe01.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 1000000000.0,
+      "fogFar": 1000000001.0,
+      "fogHeightStart": 100000,
+      "fogHeightEnd": -100000,
+      "fogColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "fogBias": 0
+    },
+    {
+      "name": "Besma_Air_Ship_s5_pipeL.Y",
+      "sourceObject": "object-255",
+      "sourceMeshSha256": "cc47fec81332ed822ec7b8041ff8452d54569259a8c36df49e135d7d2366e0b1",
+      "offset": 361680,
+      "count": 288,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Battle_Air_Ship_deck02.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 1000000000.0,
+      "fogFar": 1000000001.0,
+      "fogHeightStart": 100000,
+      "fogHeightEnd": -100000,
+      "fogColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "fogBias": 0
+    },
+    {
+      "name": "Besma_Air_Ship_s5_pipeR.Y",
+      "sourceObject": "object-265",
+      "sourceMeshSha256": "f4bbea63df2ab081f0de29ab8c4259272a62524cf851c389d56ec99da7439996",
+      "offset": 367440,
+      "count": 192,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Battle_Air_Ship_deck02.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 1000000000.0,
+      "fogFar": 1000000001.0,
+      "fogHeightStart": 100000,
+      "fogHeightEnd": -100000,
+      "fogColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "fogBias": 0
+    },
+    {
+      "name": "Besma_Air_Ship_s5_sideL.Y",
+      "sourceObject": "object-275",
+      "sourceMeshSha256": "5960bf5a3c013102d37760eb38455d085df4a4cb1e4d95a1f02516b50a7520c2",
+      "offset": 371280,
+      "count": 282,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_Air_Ship_Maindeck01.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 1000000000.0,
+      "fogFar": 1000000001.0,
+      "fogHeightStart": 100000,
+      "fogHeightEnd": -100000,
+      "fogColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "fogBias": 0
+    },
+    {
+      "name": "Besma_Air_Ship_s5_sideR.Y",
+      "sourceObject": "object-285",
+      "sourceMeshSha256": "2496a906631ea224940065ccbeaf02931e6d5eb9f1f7d331ca673bc5c4f75572",
+      "offset": 376920,
+      "count": 282,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_Air_Ship_Maindeck01.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 1000000000.0,
+      "fogFar": 1000000001.0,
+      "fogHeightStart": 100000,
+      "fogHeightEnd": -100000,
+      "fogColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "fogBias": 0
+    },
+    {
+      "name": "Besma_Air_Ship_s5_sky.Y",
+      "sourceObject": "object-295",
+      "sourceMeshSha256": "8820912f9a58a42236c2f9485612ae385396642339c09dec195ad1e9b61f69de",
+      "offset": 382560,
+      "count": 90,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_Air_Sky01.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 1000000000.0,
+      "fogFar": 1000000001.0,
+      "fogHeightStart": 100000,
+      "fogHeightEnd": -100000,
+      "fogColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "fogBias": 0
+    },
+    {
+      "name": "Besma_Air_Ship_s5_stand.Y",
+      "sourceObject": "object-305",
+      "sourceMeshSha256": "26b2a386ba4f58cb9022eb6e652ff8080bc4619918fe3868097428daef0f839e",
+      "offset": 384360,
+      "count": 138,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_Air_Ship_Maindeck01.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 1000000000.0,
+      "fogFar": 1000000001.0,
+      "fogHeightStart": 100000,
+      "fogHeightEnd": -100000,
+      "fogColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "fogBias": 0
+    },
+    {
+      "name": "Besma_Air_Ship_s5_stand.Y",
+      "sourceObject": "object-305",
+      "sourceMeshSha256": "26b2a386ba4f58cb9022eb6e652ff8080bc4619918fe3868097428daef0f839e",
+      "offset": 387120,
+      "count": 54,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_Air_Ship_Sidedeck03.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 1000000000.0,
+      "fogFar": 1000000001.0,
+      "fogHeightStart": 100000,
+      "fogHeightEnd": -100000,
+      "fogColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "fogBias": 0
+    },
+    {
+      "name": "Besma_Air_Ship_s5_stand.Y",
+      "sourceObject": "object-305",
+      "sourceMeshSha256": "26b2a386ba4f58cb9022eb6e652ff8080bc4619918fe3868097428daef0f839e",
+      "offset": 388200,
+      "count": 138,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_Air_Ship_Maindeck01.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 1000000000.0,
+      "fogFar": 1000000001.0,
+      "fogHeightStart": 100000,
+      "fogHeightEnd": -100000,
+      "fogColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "fogBias": 0
+    },
+    {
+      "name": "Besma_Air_Ship_s5_stand.Y",
+      "sourceObject": "object-305",
+      "sourceMeshSha256": "26b2a386ba4f58cb9022eb6e652ff8080bc4619918fe3868097428daef0f839e",
+      "offset": 390960,
+      "count": 54,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_Air_Ship_Sidedeck03.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 1000000000.0,
+      "fogFar": 1000000001.0,
+      "fogHeightStart": 100000,
+      "fogHeightEnd": -100000,
+      "fogColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "fogBias": 0
+    },
+    {
+      "name": "BESMA_AIR_SHIP_S5_OBSERV1.Y",
+      "sourceObject": "object-315",
+      "sourceMeshSha256": "4b115aec9edff11069e8ce831903c822bdedc45b239acb5570992bc573acf71e",
+      "offset": 392040,
+      "count": 114,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_Air_Ship_columndark.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 1000000000.0,
+      "fogFar": 1000000001.0,
+      "fogHeightStart": 100000,
+      "fogHeightEnd": -100000,
+      "fogColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "fogBias": 0
+    },
+    {
+      "name": "BESMA_AIR_SHIP_S5_OBSERV1.Y",
+      "sourceObject": "object-315",
+      "sourceMeshSha256": "4b115aec9edff11069e8ce831903c822bdedc45b239acb5570992bc573acf71e",
+      "offset": 394320,
+      "count": 228,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_Air_Ship_Innerframe01.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 1000000000.0,
+      "fogFar": 1000000001.0,
+      "fogHeightStart": 100000,
+      "fogHeightEnd": -100000,
+      "fogColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "fogBias": 0
+    },
+    {
+      "name": "BESMA_AIR_SHIP_S5_OBSERV1.Y",
+      "sourceObject": "object-315",
+      "sourceMeshSha256": "4b115aec9edff11069e8ce831903c822bdedc45b239acb5570992bc573acf71e",
+      "offset": 398880,
+      "count": 96,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_Air_Ship_front01.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 1000000000.0,
+      "fogFar": 1000000001.0,
+      "fogHeightStart": 100000,
+      "fogHeightEnd": -100000,
+      "fogColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "fogBias": 0
+    },
+    {
+      "name": "BESMA_AIR_SHIP_S5_OBSERV1.Y",
+      "sourceObject": "object-315",
+      "sourceMeshSha256": "4b115aec9edff11069e8ce831903c822bdedc45b239acb5570992bc573acf71e",
+      "offset": 400800,
+      "count": 306,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_Air_Ship_back_top.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_0",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 1000000000.0,
+      "fogFar": 1000000001.0,
+      "fogHeightStart": 100000,
+      "fogHeightEnd": -100000,
+      "fogColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "fogBias": 0
+    },
+    {
+      "name": "BESMA_AIR_SHIP_S5_BIGPANL.X",
+      "sourceObject": "object-325",
+      "sourceMeshSha256": "ba3d17b38c32e27b4ca87f2454fcadee6dbb00a3cdc2bb21948e8e11a149c0fb",
+      "offset": 406920,
+      "count": 450,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_Air_Ship_grainpipe.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_1",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 1000000000.0,
+      "fogFar": 1000000001.0,
+      "fogHeightStart": 100000,
+      "fogHeightEnd": -100000,
+      "fogColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "fogBias": 0
+    },
+    {
+      "name": "BESMA_AIR_SHIP_S5_BIGPANR.X",
+      "sourceObject": "object-337",
+      "sourceMeshSha256": "b9858658b128b4b11255d35436e3a5a5562f091c13ec2534c19bfa11f03008e4",
+      "offset": 415920,
+      "count": 450,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_Air_Ship_grainpipe.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_1",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 1000000000.0,
+      "fogFar": 1000000001.0,
+      "fogHeightStart": 100000,
+      "fogHeightEnd": -100000,
+      "fogColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "fogBias": 0
+    },
+    {
+      "name": "BESMA_AIR_SHIP_S5_MINIELL.X",
+      "sourceObject": "object-349",
+      "sourceMeshSha256": "8e18f46c9dadbd59f5e2b58f3e3d39c4a28d791acffd377d37de973dbb72cf85",
+      "offset": 424920,
+      "count": 288,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_Air_ship_lowpol.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_1",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 1000000000.0,
+      "fogFar": 1000000001.0,
+      "fogHeightStart": 100000,
+      "fogHeightEnd": -100000,
+      "fogColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "fogBias": 0
+    },
+    {
+      "name": "BESMA_AIR_SHIP_S5_MINIELL.X",
+      "sourceObject": "object-349",
+      "sourceMeshSha256": "8e18f46c9dadbd59f5e2b58f3e3d39c4a28d791acffd377d37de973dbb72cf85",
+      "offset": 430680,
+      "count": 288,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_Air_ship_lowpol.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_1",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 1000000000.0,
+      "fogFar": 1000000001.0,
+      "fogHeightStart": 100000,
+      "fogHeightEnd": -100000,
+      "fogColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "fogBias": 0
+    },
+    {
+      "name": "BESMA_AIR_SHIP_S5_MINIELL.X",
+      "sourceObject": "object-349",
+      "sourceMeshSha256": "8e18f46c9dadbd59f5e2b58f3e3d39c4a28d791acffd377d37de973dbb72cf85",
+      "offset": 436440,
+      "count": 288,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_Air_ship_lowpol.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_1",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 1000000000.0,
+      "fogFar": 1000000001.0,
+      "fogHeightStart": 100000,
+      "fogHeightEnd": -100000,
+      "fogColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "fogBias": 0
+    },
+    {
+      "name": "BESMA_AIR_SHIP_S5_MINIELL.X",
+      "sourceObject": "object-349",
+      "sourceMeshSha256": "8e18f46c9dadbd59f5e2b58f3e3d39c4a28d791acffd377d37de973dbb72cf85",
+      "offset": 442200,
+      "count": 288,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_Air_ship_lowpol.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_1",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 1000000000.0,
+      "fogFar": 1000000001.0,
+      "fogHeightStart": 100000,
+      "fogHeightEnd": -100000,
+      "fogColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "fogBias": 0
+    },
+    {
+      "name": "BESMA_AIR_SHIP_S5_MINIELL.X",
+      "sourceObject": "object-349",
+      "sourceMeshSha256": "8e18f46c9dadbd59f5e2b58f3e3d39c4a28d791acffd377d37de973dbb72cf85",
+      "offset": 447960,
+      "count": 288,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_Air_ship_lowpol.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_1",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 1000000000.0,
+      "fogFar": 1000000001.0,
+      "fogHeightStart": 100000,
+      "fogHeightEnd": -100000,
+      "fogColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "fogBias": 0
+    },
+    {
+      "name": "BESMA_AIR_SHIP_S5_MINIELL.X",
+      "sourceObject": "object-349",
+      "sourceMeshSha256": "8e18f46c9dadbd59f5e2b58f3e3d39c4a28d791acffd377d37de973dbb72cf85",
+      "offset": 453720,
+      "count": 288,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_Air_ship_lowpol.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_1",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 1000000000.0,
+      "fogFar": 1000000001.0,
+      "fogHeightStart": 100000,
+      "fogHeightEnd": -100000,
+      "fogColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "fogBias": 0
+    },
+    {
+      "name": "BESMA_AIR_SHIP_S5_MINIELL.X",
+      "sourceObject": "object-349",
+      "sourceMeshSha256": "8e18f46c9dadbd59f5e2b58f3e3d39c4a28d791acffd377d37de973dbb72cf85",
+      "offset": 459480,
+      "count": 288,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_Air_ship_lowpol.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_1",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 1000000000.0,
+      "fogFar": 1000000001.0,
+      "fogHeightStart": 100000,
+      "fogHeightEnd": -100000,
+      "fogColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "fogBias": 0
+    },
+    {
+      "name": "BESMA_AIR_SHIP_S5_MINIELL.X",
+      "sourceObject": "object-349",
+      "sourceMeshSha256": "8e18f46c9dadbd59f5e2b58f3e3d39c4a28d791acffd377d37de973dbb72cf85",
+      "offset": 465240,
+      "count": 288,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_Air_ship_lowpol.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_1",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 1000000000.0,
+      "fogFar": 1000000001.0,
+      "fogHeightStart": 100000,
+      "fogHeightEnd": -100000,
+      "fogColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "fogBias": 0
+    },
+    {
+      "name": "BESMA_AIR_SHIP_S5_MINIPAN.X",
+      "sourceObject": "object-361",
+      "sourceMeshSha256": "1a54539912062f312baba2438b328abb28559ba57822fd065edb43e15f6ed3e9",
+      "offset": 471000,
+      "count": 174,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_Air_Ship_topwertile.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_1",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 1000000000.0,
+      "fogFar": 1000000001.0,
+      "fogHeightStart": 100000,
+      "fogHeightEnd": -100000,
+      "fogColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "fogBias": 0
+    },
+    {
+      "name": "BESMA_AIR_SHIP_S5_MINIPAN.X",
+      "sourceObject": "object-361",
+      "sourceMeshSha256": "1a54539912062f312baba2438b328abb28559ba57822fd065edb43e15f6ed3e9",
+      "offset": 474480,
+      "count": 174,
+      "texture": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\native-regions-v08\\textures\\Besma_Air_Ship_topwertile.png",
+      "color": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "layer": "X2_LAYER.XL_SKY_WORLD_BASE_1",
+      "textureAliases": [],
+      "renderParameters": {},
+      "fogNear": 1000000000.0,
+      "fogFar": 1000000001.0,
+      "fogHeightStart": 100000,
+      "fogHeightEnd": -100000,
+      "fogColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "fogBias": 0
+    }
+  ],
+  "collision": {
+    "schemaVersion": 1,
+    "sceneId": "WI_BESMA_AIRSHIP_STAGE5",
+    "coordinateSystem": "nativeXYZ",
+    "source": {
+      "name": "Besma_Air_Ship_stage5_LineMap.lua"
+    },
+    "lines": [
+      {
+        "lineId": 0,
+        "start": [
+          998,
+          513,
+          0
+        ],
+        "end": [
+          1498,
+          513,
+          0
+        ],
+        "type": "LINE_TYPE.LT_NORMAL",
+        "beforeLine": -1,
+        "nextLine": -1,
+        "lineSet": 0,
+        "nativeFields": {
+          "STOP_FACTOR": 1,
+          "FOOT_DUST_NAME": "",
+          "NEXT_LINE": -1,
+          "LINE_SET": 0,
+          "LINE_NUM": 0,
+          "BEFORE_LINE": -1,
+          "POTAL_GROUP": 0,
+          "ENABLE": {
+            "symbol": "TRUE",
+            "resolved": false
+          },
+          "LINE_TYPE": {
+            "symbol": "LINE_TYPE.LT_NORMAL",
+            "resolved": false
+          },
+          "START_POS": [
+            998,
+            513,
+            0
+          ],
+          "END_POS": [
+            1498,
+            513,
+            0
+          ]
+        },
+        "sourcePc": 266
+      },
+      {
+        "lineId": 1,
+        "start": [
+          498,
+          273,
+          0
+        ],
+        "end": [
+          998,
+          273,
+          0
+        ],
+        "type": "LINE_TYPE.LT_NORMAL",
+        "beforeLine": -1,
+        "nextLine": -1,
+        "lineSet": 0,
+        "nativeFields": {
+          "STOP_FACTOR": 1,
+          "FOOT_DUST_NAME": "",
+          "NEXT_LINE": -1,
+          "LINE_SET": 0,
+          "LINE_NUM": 1,
+          "BEFORE_LINE": -1,
+          "POTAL_GROUP": 0,
+          "ENABLE": {
+            "symbol": "TRUE",
+            "resolved": false
+          },
+          "LINE_TYPE": {
+            "symbol": "LINE_TYPE.LT_NORMAL",
+            "resolved": false
+          },
+          "START_POS": [
+            498,
+            273,
+            0
+          ],
+          "END_POS": [
+            998,
+            273,
+            0
+          ]
+        },
+        "sourcePc": 288
+      },
+      {
+        "lineId": 2,
+        "start": [
+          998,
+          33,
+          0
+        ],
+        "end": [
+          1898,
+          33,
+          0
+        ],
+        "type": "LINE_TYPE.LT_NORMAL",
+        "beforeLine": -1,
+        "nextLine": 3,
+        "lineSet": 0,
+        "nativeFields": {
+          "STOP_FACTOR": 1,
+          "FOOT_DUST_NAME": "",
+          "NEXT_LINE": 3,
+          "LINE_SET": 0,
+          "LINE_NUM": 2,
+          "BEFORE_LINE": -1,
+          "POTAL_GROUP": 0,
+          "ENABLE": {
+            "symbol": "TRUE",
+            "resolved": false
+          },
+          "LINE_TYPE": {
+            "symbol": "LINE_TYPE.LT_NORMAL",
+            "resolved": false
+          },
+          "START_POS": [
+            998,
+            33,
+            0
+          ],
+          "END_POS": [
+            1898,
+            33,
+            0
+          ]
+        },
+        "sourcePc": 310
+      },
+      {
+        "lineId": 3,
+        "start": [
+          1898,
+          33,
+          0
+        ],
+        "end": [
+          2098,
+          133,
+          0
+        ],
+        "type": "LINE_TYPE.LT_NORMAL",
+        "beforeLine": 2,
+        "nextLine": 4,
+        "lineSet": 0,
+        "nativeFields": {
+          "STOP_FACTOR": 1,
+          "FOOT_DUST_NAME": "",
+          "NEXT_LINE": 4,
+          "LINE_SET": 0,
+          "LINE_NUM": 3,
+          "BEFORE_LINE": 2,
+          "POTAL_GROUP": 0,
+          "ENABLE": {
+            "symbol": "TRUE",
+            "resolved": false
+          },
+          "LINE_TYPE": {
+            "symbol": "LINE_TYPE.LT_NORMAL",
+            "resolved": false
+          },
+          "START_POS": [
+            1898,
+            33,
+            0
+          ],
+          "END_POS": [
+            2098,
+            133,
+            0
+          ]
+        },
+        "sourcePc": 332
+      },
+      {
+        "lineId": 4,
+        "start": [
+          2098,
+          133,
+          0
+        ],
+        "end": [
+          2898,
+          133,
+          0
+        ],
+        "type": "LINE_TYPE.LT_NORMAL",
+        "beforeLine": 3,
+        "nextLine": 5,
+        "lineSet": 0,
+        "nativeFields": {
+          "STOP_FACTOR": 1,
+          "FOOT_DUST_NAME": "",
+          "NEXT_LINE": 5,
+          "LINE_SET": 0,
+          "LINE_NUM": 4,
+          "BEFORE_LINE": 3,
+          "POTAL_GROUP": 0,
+          "ENABLE": {
+            "symbol": "TRUE",
+            "resolved": false
+          },
+          "LINE_TYPE": {
+            "symbol": "LINE_TYPE.LT_NORMAL",
+            "resolved": false
+          },
+          "START_POS": [
+            2098,
+            133,
+            0
+          ],
+          "END_POS": [
+            2898,
+            133,
+            0
+          ]
+        },
+        "sourcePc": 354
+      },
+      {
+        "lineId": 5,
+        "start": [
+          2898,
+          133,
+          0
+        ],
+        "end": [
+          3098,
+          33,
+          0
+        ],
+        "type": "LINE_TYPE.LT_NORMAL",
+        "beforeLine": 4,
+        "nextLine": 6,
+        "lineSet": 0,
+        "nativeFields": {
+          "STOP_FACTOR": 1,
+          "FOOT_DUST_NAME": "",
+          "NEXT_LINE": 6,
+          "LINE_SET": 0,
+          "LINE_NUM": 5,
+          "BEFORE_LINE": 4,
+          "POTAL_GROUP": 0,
+          "ENABLE": {
+            "symbol": "TRUE",
+            "resolved": false
+          },
+          "LINE_TYPE": {
+            "symbol": "LINE_TYPE.LT_NORMAL",
+            "resolved": false
+          },
+          "START_POS": [
+            2898,
+            133,
+            0
+          ],
+          "END_POS": [
+            3098,
+            33,
+            0
+          ]
+        },
+        "sourcePc": 376
+      },
+      {
+        "lineId": 6,
+        "start": [
+          3098,
+          33,
+          0
+        ],
+        "end": [
+          3998,
+          33,
+          0
+        ],
+        "type": "LINE_TYPE.LT_NORMAL",
+        "beforeLine": 5,
+        "nextLine": -1,
+        "lineSet": 0,
+        "nativeFields": {
+          "STOP_FACTOR": 1,
+          "FOOT_DUST_NAME": "",
+          "NEXT_LINE": -1,
+          "LINE_SET": 0,
+          "LINE_NUM": 6,
+          "BEFORE_LINE": 5,
+          "POTAL_GROUP": 0,
+          "ENABLE": {
+            "symbol": "TRUE",
+            "resolved": false
+          },
+          "LINE_TYPE": {
+            "symbol": "LINE_TYPE.LT_NORMAL",
+            "resolved": false
+          },
+          "START_POS": [
+            3098,
+            33,
+            0
+          ],
+          "END_POS": [
+            3998,
+            33,
+            0
+          ]
+        },
+        "sourcePc": 398
+      },
+      {
+        "lineId": 7,
+        "start": [
+          3998,
+          273,
+          0
+        ],
+        "end": [
+          4498,
+          273,
+          0
+        ],
+        "type": "LINE_TYPE.LT_NORMAL",
+        "beforeLine": -1,
+        "nextLine": -1,
+        "lineSet": 0,
+        "nativeFields": {
+          "STOP_FACTOR": 1,
+          "FOOT_DUST_NAME": "",
+          "NEXT_LINE": -1,
+          "LINE_SET": 0,
+          "LINE_NUM": 7,
+          "BEFORE_LINE": -1,
+          "POTAL_GROUP": 0,
+          "ENABLE": {
+            "symbol": "TRUE",
+            "resolved": false
+          },
+          "LINE_TYPE": {
+            "symbol": "LINE_TYPE.LT_NORMAL",
+            "resolved": false
+          },
+          "START_POS": [
+            3998,
+            273,
+            0
+          ],
+          "END_POS": [
+            4498,
+            273,
+            0
+          ]
+        },
+        "sourcePc": 420
+      },
+      {
+        "lineId": 8,
+        "start": [
+          3498,
+          513,
+          0
+        ],
+        "end": [
+          3998,
+          513,
+          0
+        ],
+        "type": "LINE_TYPE.LT_NORMAL",
+        "beforeLine": -1,
+        "nextLine": -1,
+        "lineSet": 0,
+        "nativeFields": {
+          "STOP_FACTOR": 1,
+          "FOOT_DUST_NAME": "",
+          "NEXT_LINE": -1,
+          "LINE_SET": 0,
+          "LINE_NUM": 8,
+          "BEFORE_LINE": -1,
+          "POTAL_GROUP": 0,
+          "ENABLE": {
+            "symbol": "TRUE",
+            "resolved": false
+          },
+          "LINE_TYPE": {
+            "symbol": "LINE_TYPE.LT_NORMAL",
+            "resolved": false
+          },
+          "START_POS": [
+            3498,
+            513,
+            0
+          ],
+          "END_POS": [
+            3998,
+            513,
+            0
+          ]
+        },
+        "sourcePc": 442
+      }
+    ],
+    "starts": [
+      {
+        "kind": "SetTeamStartPos",
+        "index": 0,
+        "position": [
+          722.76,
+          273,
+          0
+        ],
+        "facingRight": true,
+        "lineId": 1,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": true,
+        "spawnNumber": null,
+        "arguments": [
+          true,
+          [
+            722.76,
+            273,
+            0
+          ],
+          true,
+          1
+        ],
+        "sourcePc": 16
+      },
+      {
+        "kind": "SetTeamStartPos",
+        "index": 1,
+        "position": [
+          4188.11,
+          273,
+          0
+        ],
+        "facingRight": false,
+        "lineId": 7,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": true,
+        "spawnNumber": null,
+        "arguments": [
+          true,
+          [
+            4188.11,
+            273,
+            0
+          ],
+          false,
+          7
+        ],
+        "sourcePc": 28
+      },
+      {
+        "kind": "SetTeamStartPos",
+        "index": 2,
+        "position": [
+          521.066,
+          273,
+          0
+        ],
+        "facingRight": true,
+        "lineId": 1,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": true,
+        "spawnNumber": null,
+        "arguments": [
+          true,
+          [
+            521.066,
+            273,
+            0
+          ],
+          true,
+          1
+        ],
+        "sourcePc": 40
+      },
+      {
+        "kind": "SetTeamStartPos",
+        "index": 3,
+        "position": [
+          4482.97,
+          273,
+          0
+        ],
+        "facingRight": false,
+        "lineId": 7,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": true,
+        "spawnNumber": null,
+        "arguments": [
+          true,
+          [
+            4482.97,
+            273,
+            0
+          ],
+          false,
+          7
+        ],
+        "sourcePc": 52
+      },
+      {
+        "kind": "SetTeamStartPos",
+        "index": 4,
+        "position": [
+          624.495,
+          273,
+          0
+        ],
+        "facingRight": true,
+        "lineId": 1,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": true,
+        "spawnNumber": null,
+        "arguments": [
+          true,
+          [
+            624.495,
+            273,
+            0
+          ],
+          true,
+          1
+        ],
+        "sourcePc": 64
+      },
+      {
+        "kind": "SetTeamStartPos",
+        "index": 5,
+        "position": [
+          810.672,
+          273,
+          0
+        ],
+        "facingRight": true,
+        "lineId": 1,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": true,
+        "spawnNumber": null,
+        "arguments": [
+          true,
+          [
+            810.672,
+            273,
+            0
+          ],
+          true,
+          1
+        ],
+        "sourcePc": 76
+      },
+      {
+        "kind": "SetTeamStartPos",
+        "index": 6,
+        "position": [
+          4120.86,
+          273,
+          0
+        ],
+        "facingRight": false,
+        "lineId": 7,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": true,
+        "spawnNumber": null,
+        "arguments": [
+          true,
+          [
+            4120.86,
+            273,
+            0
+          ],
+          false,
+          7
+        ],
+        "sourcePc": 88
+      },
+      {
+        "kind": "SetTeamStartPos",
+        "index": 7,
+        "position": [
+          4363.99,
+          273,
+          0
+        ],
+        "facingRight": false,
+        "lineId": 7,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": true,
+        "spawnNumber": null,
+        "arguments": [
+          true,
+          [
+            4363.99,
+            273,
+            0
+          ],
+          false,
+          7
+        ],
+        "sourcePc": 100
+      },
+      {
+        "kind": "AddStartPos",
+        "index": 8,
+        "position": [
+          1193.36,
+          513,
+          0
+        ],
+        "facingRight": false,
+        "lineId": 0,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": null,
+        "spawnNumber": 1,
+        "arguments": [
+          1,
+          [
+            1193.36,
+            513,
+            0
+          ],
+          false,
+          0
+        ],
+        "sourcePc": 112
+      },
+      {
+        "kind": "AddStartPos",
+        "index": 9,
+        "position": [
+          1157.17,
+          33,
+          0
+        ],
+        "facingRight": false,
+        "lineId": 2,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": null,
+        "spawnNumber": 2,
+        "arguments": [
+          2,
+          [
+            1157.17,
+            33,
+            0
+          ],
+          false,
+          2
+        ],
+        "sourcePc": 124
+      },
+      {
+        "kind": "AddStartPos",
+        "index": 10,
+        "position": [
+          1519.19,
+          33,
+          0
+        ],
+        "facingRight": false,
+        "lineId": 2,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": null,
+        "spawnNumber": 3,
+        "arguments": [
+          3,
+          [
+            1519.19,
+            33,
+            0
+          ],
+          false,
+          2
+        ],
+        "sourcePc": 136
+      },
+      {
+        "kind": "AddStartPos",
+        "index": 11,
+        "position": [
+          1870.87,
+          33,
+          0
+        ],
+        "facingRight": false,
+        "lineId": 2,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": null,
+        "spawnNumber": 4,
+        "arguments": [
+          4,
+          [
+            1870.87,
+            33,
+            0
+          ],
+          false,
+          2
+        ],
+        "sourcePc": 148
+      },
+      {
+        "kind": "AddStartPos",
+        "index": 12,
+        "position": [
+          2176.02,
+          133,
+          0
+        ],
+        "facingRight": false,
+        "lineId": 4,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": null,
+        "spawnNumber": 5,
+        "arguments": [
+          5,
+          [
+            2176.02,
+            133,
+            0
+          ],
+          false,
+          4
+        ],
+        "sourcePc": 160
+      },
+      {
+        "kind": "AddStartPos",
+        "index": 13,
+        "position": [
+          2476,
+          133,
+          0
+        ],
+        "facingRight": false,
+        "lineId": 4,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": null,
+        "spawnNumber": 6,
+        "arguments": [
+          6,
+          [
+            2476,
+            133,
+            0
+          ],
+          false,
+          4
+        ],
+        "sourcePc": 172
+      },
+      {
+        "kind": "AddStartPos",
+        "index": 14,
+        "position": [
+          2589.79,
+          133,
+          0
+        ],
+        "facingRight": true,
+        "lineId": 4,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": null,
+        "spawnNumber": 7,
+        "arguments": [
+          7,
+          [
+            2589.79,
+            133,
+            0
+          ],
+          true,
+          4
+        ],
+        "sourcePc": 184
+      },
+      {
+        "kind": "AddStartPos",
+        "index": 15,
+        "position": [
+          2832.88,
+          133,
+          0
+        ],
+        "facingRight": true,
+        "lineId": 4,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": null,
+        "spawnNumber": 8,
+        "arguments": [
+          8,
+          [
+            2832.88,
+            133,
+            0
+          ],
+          true,
+          4
+        ],
+        "sourcePc": 196
+      },
+      {
+        "kind": "AddStartPos",
+        "index": 16,
+        "position": [
+          3163.91,
+          33,
+          0
+        ],
+        "facingRight": true,
+        "lineId": 6,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": null,
+        "spawnNumber": 9,
+        "arguments": [
+          9,
+          [
+            3163.91,
+            33,
+            0
+          ],
+          true,
+          6
+        ],
+        "sourcePc": 208
+      },
+      {
+        "kind": "AddStartPos",
+        "index": 17,
+        "position": [
+          3536.34,
+          33,
+          0
+        ],
+        "facingRight": true,
+        "lineId": 6,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": null,
+        "spawnNumber": 10,
+        "arguments": [
+          10,
+          [
+            3536.34,
+            33,
+            0
+          ],
+          true,
+          6
+        ],
+        "sourcePc": 220
+      },
+      {
+        "kind": "AddStartPos",
+        "index": 18,
+        "position": [
+          3841.52,
+          33,
+          0
+        ],
+        "facingRight": true,
+        "lineId": 6,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": null,
+        "spawnNumber": 11,
+        "arguments": [
+          11,
+          [
+            3841.52,
+            33,
+            0
+          ],
+          true,
+          6
+        ],
+        "sourcePc": 232
+      },
+      {
+        "kind": "AddStartPos",
+        "index": 19,
+        "position": [
+          3743.26,
+          513,
+          0
+        ],
+        "facingRight": true,
+        "lineId": 8,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": null,
+        "spawnNumber": 12,
+        "arguments": [
+          12,
+          [
+            3743.26,
+            513,
+            0
+          ],
+          true,
+          8
+        ],
+        "sourcePc": 244
+      }
+    ],
+    "spawns": [
+      {
+        "kind": "SetTeamStartPos",
+        "index": 0,
+        "position": [
+          722.76,
+          273,
+          0
+        ],
+        "facingRight": true,
+        "lineId": 1,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": true,
+        "spawnNumber": null,
+        "arguments": [
+          true,
+          [
+            722.76,
+            273,
+            0
+          ],
+          true,
+          1
+        ],
+        "sourcePc": 16
+      },
+      {
+        "kind": "SetTeamStartPos",
+        "index": 1,
+        "position": [
+          4188.11,
+          273,
+          0
+        ],
+        "facingRight": false,
+        "lineId": 7,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": true,
+        "spawnNumber": null,
+        "arguments": [
+          true,
+          [
+            4188.11,
+            273,
+            0
+          ],
+          false,
+          7
+        ],
+        "sourcePc": 28
+      },
+      {
+        "kind": "SetTeamStartPos",
+        "index": 2,
+        "position": [
+          521.066,
+          273,
+          0
+        ],
+        "facingRight": true,
+        "lineId": 1,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": true,
+        "spawnNumber": null,
+        "arguments": [
+          true,
+          [
+            521.066,
+            273,
+            0
+          ],
+          true,
+          1
+        ],
+        "sourcePc": 40
+      },
+      {
+        "kind": "SetTeamStartPos",
+        "index": 3,
+        "position": [
+          4482.97,
+          273,
+          0
+        ],
+        "facingRight": false,
+        "lineId": 7,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": true,
+        "spawnNumber": null,
+        "arguments": [
+          true,
+          [
+            4482.97,
+            273,
+            0
+          ],
+          false,
+          7
+        ],
+        "sourcePc": 52
+      },
+      {
+        "kind": "SetTeamStartPos",
+        "index": 4,
+        "position": [
+          624.495,
+          273,
+          0
+        ],
+        "facingRight": true,
+        "lineId": 1,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": true,
+        "spawnNumber": null,
+        "arguments": [
+          true,
+          [
+            624.495,
+            273,
+            0
+          ],
+          true,
+          1
+        ],
+        "sourcePc": 64
+      },
+      {
+        "kind": "SetTeamStartPos",
+        "index": 5,
+        "position": [
+          810.672,
+          273,
+          0
+        ],
+        "facingRight": true,
+        "lineId": 1,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": true,
+        "spawnNumber": null,
+        "arguments": [
+          true,
+          [
+            810.672,
+            273,
+            0
+          ],
+          true,
+          1
+        ],
+        "sourcePc": 76
+      },
+      {
+        "kind": "SetTeamStartPos",
+        "index": 6,
+        "position": [
+          4120.86,
+          273,
+          0
+        ],
+        "facingRight": false,
+        "lineId": 7,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": true,
+        "spawnNumber": null,
+        "arguments": [
+          true,
+          [
+            4120.86,
+            273,
+            0
+          ],
+          false,
+          7
+        ],
+        "sourcePc": 88
+      },
+      {
+        "kind": "SetTeamStartPos",
+        "index": 7,
+        "position": [
+          4363.99,
+          273,
+          0
+        ],
+        "facingRight": false,
+        "lineId": 7,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": true,
+        "spawnNumber": null,
+        "arguments": [
+          true,
+          [
+            4363.99,
+            273,
+            0
+          ],
+          false,
+          7
+        ],
+        "sourcePc": 100
+      },
+      {
+        "kind": "AddStartPos",
+        "index": 8,
+        "position": [
+          1193.36,
+          513,
+          0
+        ],
+        "facingRight": false,
+        "lineId": 0,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": null,
+        "spawnNumber": 1,
+        "arguments": [
+          1,
+          [
+            1193.36,
+            513,
+            0
+          ],
+          false,
+          0
+        ],
+        "sourcePc": 112
+      },
+      {
+        "kind": "AddStartPos",
+        "index": 9,
+        "position": [
+          1157.17,
+          33,
+          0
+        ],
+        "facingRight": false,
+        "lineId": 2,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": null,
+        "spawnNumber": 2,
+        "arguments": [
+          2,
+          [
+            1157.17,
+            33,
+            0
+          ],
+          false,
+          2
+        ],
+        "sourcePc": 124
+      },
+      {
+        "kind": "AddStartPos",
+        "index": 10,
+        "position": [
+          1519.19,
+          33,
+          0
+        ],
+        "facingRight": false,
+        "lineId": 2,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": null,
+        "spawnNumber": 3,
+        "arguments": [
+          3,
+          [
+            1519.19,
+            33,
+            0
+          ],
+          false,
+          2
+        ],
+        "sourcePc": 136
+      },
+      {
+        "kind": "AddStartPos",
+        "index": 11,
+        "position": [
+          1870.87,
+          33,
+          0
+        ],
+        "facingRight": false,
+        "lineId": 2,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": null,
+        "spawnNumber": 4,
+        "arguments": [
+          4,
+          [
+            1870.87,
+            33,
+            0
+          ],
+          false,
+          2
+        ],
+        "sourcePc": 148
+      },
+      {
+        "kind": "AddStartPos",
+        "index": 12,
+        "position": [
+          2176.02,
+          133,
+          0
+        ],
+        "facingRight": false,
+        "lineId": 4,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": null,
+        "spawnNumber": 5,
+        "arguments": [
+          5,
+          [
+            2176.02,
+            133,
+            0
+          ],
+          false,
+          4
+        ],
+        "sourcePc": 160
+      },
+      {
+        "kind": "AddStartPos",
+        "index": 13,
+        "position": [
+          2476,
+          133,
+          0
+        ],
+        "facingRight": false,
+        "lineId": 4,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": null,
+        "spawnNumber": 6,
+        "arguments": [
+          6,
+          [
+            2476,
+            133,
+            0
+          ],
+          false,
+          4
+        ],
+        "sourcePc": 172
+      },
+      {
+        "kind": "AddStartPos",
+        "index": 14,
+        "position": [
+          2589.79,
+          133,
+          0
+        ],
+        "facingRight": true,
+        "lineId": 4,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": null,
+        "spawnNumber": 7,
+        "arguments": [
+          7,
+          [
+            2589.79,
+            133,
+            0
+          ],
+          true,
+          4
+        ],
+        "sourcePc": 184
+      },
+      {
+        "kind": "AddStartPos",
+        "index": 15,
+        "position": [
+          2832.88,
+          133,
+          0
+        ],
+        "facingRight": true,
+        "lineId": 4,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": null,
+        "spawnNumber": 8,
+        "arguments": [
+          8,
+          [
+            2832.88,
+            133,
+            0
+          ],
+          true,
+          4
+        ],
+        "sourcePc": 196
+      },
+      {
+        "kind": "AddStartPos",
+        "index": 16,
+        "position": [
+          3163.91,
+          33,
+          0
+        ],
+        "facingRight": true,
+        "lineId": 6,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": null,
+        "spawnNumber": 9,
+        "arguments": [
+          9,
+          [
+            3163.91,
+            33,
+            0
+          ],
+          true,
+          6
+        ],
+        "sourcePc": 208
+      },
+      {
+        "kind": "AddStartPos",
+        "index": 17,
+        "position": [
+          3536.34,
+          33,
+          0
+        ],
+        "facingRight": true,
+        "lineId": 6,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": null,
+        "spawnNumber": 10,
+        "arguments": [
+          10,
+          [
+            3536.34,
+            33,
+            0
+          ],
+          true,
+          6
+        ],
+        "sourcePc": 220
+      },
+      {
+        "kind": "AddStartPos",
+        "index": 18,
+        "position": [
+          3841.52,
+          33,
+          0
+        ],
+        "facingRight": true,
+        "lineId": 6,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": null,
+        "spawnNumber": 11,
+        "arguments": [
+          11,
+          [
+            3841.52,
+            33,
+            0
+          ],
+          true,
+          6
+        ],
+        "sourcePc": 232
+      },
+      {
+        "kind": "AddStartPos",
+        "index": 19,
+        "position": [
+          3743.26,
+          513,
+          0
+        ],
+        "facingRight": true,
+        "lineId": 8,
+        "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+        "teamFlag": null,
+        "spawnNumber": 12,
+        "arguments": [
+          12,
+          [
+            3743.26,
+            513,
+            0
+          ],
+          true,
+          8
+        ],
+        "sourcePc": 244
+      }
+    ],
+    "cameraSlots": [],
+    "worldSettings": [
+      {
+        "callee": "SetLandHeight",
+        "arguments": [
+          -70
+        ],
+        "sourcePc": 4
+      }
+    ],
+    "bounds": {
+      "min": [
+        498,
+        33,
+        0
+      ],
+      "max": [
+        4498,
+        513,
+        0
+      ]
+    },
+    "unknownSemantics": [
+      "2016 native platform collision algorithm and tolerances",
+      "LT_JUMP_UP_REL activation/velocity/input semantics",
+      "native defaults for omitted line fields",
+      "teamFlag false/true mapping to red/blue names"
+    ],
+    "evidence": "original KL82 declaration recovery; client unmeasured",
+    "nativeExecuted": false
+  },
+  "encounters": [
+    {
+      "dungeonFile": "Dungeon_Besma_Air_Ship_Expert.lua",
+      "stage": "STAGE2",
+      "substage": "SUB_STAGE0",
+      "declaration": {
+        "MAIN_LINE_SET": 0,
+        "START_LINE_SET": -1,
+        "END_LINE_SET": -1,
+        "GO_TYPE": {
+          "$symbol": "GO_TYPE.GT_NONE",
+          "$unsupported": "native/global value not resolved"
+        },
+        "CLEAR_COND0": {
+          "1": {
+            "$symbol": "CLEAR_CONDITION.CC_KILL_NPC_TYPE",
+            "$unsupported": "native/global value not resolved"
+          },
+          "NPC_ID": {
+            "1": {
+              "$symbol": "NPC_UNIT_ID.NUI_WALLY_9TH",
+              "$unsupported": "native/global value not resolved"
+            }
+          },
+          "NEXT_STAGE0": {
+            "2": 0,
+            "3": 0,
+            "4": 100,
+            "1": {
+              "$symbol": "CLEAR_TYPE.CT_GAME",
+              "$unsupported": "native/global value not resolved"
+            }
+          }
+        },
+        "NPC_GROUP": {
+          "1": {
+            "MONSTER_GRADE": 1,
+            "BOSS_GAUGE_HP_LINES": 3,
+            "SHOW_BOSS_NAME_DELAY_TIME": 11,
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_WALLY_9TH_ARMOR",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 6,
+              "2": 7
+            },
+            "HAVE_BOSS_GAGE": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "STOP_AT_START_STATE": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "SHOW_BOSS_NAME": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            }
+          },
+          "2": {
+            "BOSS_GAUGE_HP_LINES": 2,
+            "MONSTER_GRADE": 1,
+            "KEY_CODE": 1,
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_WALLY_9TH",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 1
+            },
+            "HAVE_BOSS_GAGE": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            }
+          },
+          "3": {
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_EVENT_NPC_WALLY_9TH_ARMOR",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 1
+            },
+            "ACTIVE": {
+              "$symbol": "FALSE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "GAGE_BAR": {
+              "$symbol": "FALSE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "NO_DROP": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            }
+          }
+        },
+        "TRIGGER_LIST": {
+          "TRIGGER0": {
+            "INTERVAL": 0,
+            "CONDITION_FUNC": "CF_STAGE4_SUB0_TRIGGER0",
+            "REACT_FUNG": "RF_STAGE4_SUB0_TRIGGER0",
+            "HOST": {
+              "$symbol": "FALSE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "ONE_TIME": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            }
+          },
+          "TRIGGER1": {
+            "INTERVAL": 0,
+            "CONDITION_FUNC": "CF_STAGE4_SUB0_TRIGGER1",
+            "REACT_FUNG": "RF_STAGE4_SUB0_TRIGGER1",
+            "HOST": {
+              "$symbol": "FALSE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "ONE_TIME": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            }
+          }
+        }
+      },
+      "spawns": [
+        {
+          "sourceOrder": "1",
+          "npc": "NPC_UNIT_ID.NUI_WALLY_9TH_ARMOR",
+          "declaration": {
+            "MONSTER_GRADE": 1,
+            "BOSS_GAUGE_HP_LINES": 3,
+            "SHOW_BOSS_NAME_DELAY_TIME": 11,
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_WALLY_9TH_ARMOR",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 6,
+              "2": 7
+            },
+            "HAVE_BOSS_GAGE": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "STOP_AT_START_STATE": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "SHOW_BOSS_NAME": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            }
+          },
+          "positions": [
+            {
+              "choice": "1",
+              "kind": "AddStartPos",
+              "index": 13,
+              "position": [
+                2476,
+                133,
+                0
+              ],
+              "facingRight": false,
+              "lineId": 4,
+              "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+              "teamFlag": null,
+              "spawnNumber": 6,
+              "arguments": [
+                6,
+                [
+                  2476,
+                  133,
+                  0
+                ],
+                false,
+                4
+              ],
+              "sourcePc": 172
+            },
+            {
+              "choice": "2",
+              "kind": "AddStartPos",
+              "index": 14,
+              "position": [
+                2589.79,
+                133,
+                0
+              ],
+              "facingRight": true,
+              "lineId": 4,
+              "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+              "teamFlag": null,
+              "spawnNumber": 7,
+              "arguments": [
+                7,
+                [
+                  2589.79,
+                  133,
+                  0
+                ],
+                true,
+                4
+              ],
+              "sourcePc": 184
+            }
+          ]
+        },
+        {
+          "sourceOrder": "2",
+          "npc": "NPC_UNIT_ID.NUI_WALLY_9TH",
+          "declaration": {
+            "BOSS_GAUGE_HP_LINES": 2,
+            "MONSTER_GRADE": 1,
+            "KEY_CODE": 1,
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_WALLY_9TH",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 1
+            },
+            "HAVE_BOSS_GAGE": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            }
+          },
+          "positions": [
+            {
+              "choice": "1",
+              "kind": "AddStartPos",
+              "index": 8,
+              "position": [
+                1193.36,
+                513,
+                0
+              ],
+              "facingRight": false,
+              "lineId": 0,
+              "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+              "teamFlag": null,
+              "spawnNumber": 1,
+              "arguments": [
+                1,
+                [
+                  1193.36,
+                  513,
+                  0
+                ],
+                false,
+                0
+              ],
+              "sourcePc": 112
+            }
+          ]
+        },
+        {
+          "sourceOrder": "3",
+          "npc": "NPC_UNIT_ID.NUI_EVENT_NPC_WALLY_9TH_ARMOR",
+          "declaration": {
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_EVENT_NPC_WALLY_9TH_ARMOR",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 1
+            },
+            "ACTIVE": {
+              "$symbol": "FALSE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "GAGE_BAR": {
+              "$symbol": "FALSE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "NO_DROP": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            }
+          },
+          "positions": [
+            {
+              "choice": "1",
+              "kind": "AddStartPos",
+              "index": 8,
+              "position": [
+                1193.36,
+                513,
+                0
+              ],
+              "facingRight": false,
+              "lineId": 0,
+              "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+              "teamFlag": null,
+              "spawnNumber": 1,
+              "arguments": [
+                1,
+                [
+                  1193.36,
+                  513,
+                  0
+                ],
+                false,
+                0
+              ],
+              "sourcePc": 112
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "dungeonFile": "Dungeon_Besma_Air_Ship_Hard.lua",
+      "stage": "STAGE2",
+      "substage": "SUB_STAGE0",
+      "declaration": {
+        "MAIN_LINE_SET": 0,
+        "START_LINE_SET": -1,
+        "END_LINE_SET": -1,
+        "GO_TYPE": {
+          "$symbol": "GO_TYPE.GT_NONE",
+          "$unsupported": "native/global value not resolved"
+        },
+        "CLEAR_COND0": {
+          "1": {
+            "$symbol": "CLEAR_CONDITION.CC_KILL_NPC_TYPE",
+            "$unsupported": "native/global value not resolved"
+          },
+          "NPC_ID": {
+            "1": {
+              "$symbol": "NPC_UNIT_ID.NUI_WALLY_9TH",
+              "$unsupported": "native/global value not resolved"
+            }
+          },
+          "NEXT_STAGE0": {
+            "2": 0,
+            "3": 0,
+            "4": 100,
+            "1": {
+              "$symbol": "CLEAR_TYPE.CT_GAME",
+              "$unsupported": "native/global value not resolved"
+            }
+          }
+        },
+        "NPC_GROUP": {
+          "1": {
+            "MONSTER_GRADE": 1,
+            "BOSS_GAUGE_HP_LINES": 3,
+            "SHOW_BOSS_NAME_DELAY_TIME": 11,
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_WALLY_9TH_ARMOR",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 6,
+              "2": 7
+            },
+            "HAVE_BOSS_GAGE": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "STOP_AT_START_STATE": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "SHOW_BOSS_NAME": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            }
+          },
+          "2": {
+            "BOSS_GAUGE_HP_LINES": 2,
+            "MONSTER_GRADE": 1,
+            "KEY_CODE": 1,
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_WALLY_9TH",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 1
+            },
+            "HAVE_BOSS_GAGE": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            }
+          },
+          "3": {
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_EVENT_NPC_WALLY_9TH_ARMOR",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 1
+            },
+            "ACTIVE": {
+              "$symbol": "FALSE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "GAGE_BAR": {
+              "$symbol": "FALSE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "NO_DROP": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            }
+          }
+        },
+        "TRIGGER_LIST": {
+          "TRIGGER0": {
+            "INTERVAL": 0,
+            "CONDITION_FUNC": "CF_STAGE4_SUB0_TRIGGER0",
+            "REACT_FUNG": "RF_STAGE4_SUB0_TRIGGER0",
+            "HOST": {
+              "$symbol": "FALSE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "ONE_TIME": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            }
+          },
+          "TRIGGER1": {
+            "INTERVAL": 0,
+            "CONDITION_FUNC": "CF_STAGE4_SUB0_TRIGGER1",
+            "REACT_FUNG": "RF_STAGE4_SUB0_TRIGGER1",
+            "HOST": {
+              "$symbol": "FALSE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "ONE_TIME": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            }
+          }
+        }
+      },
+      "spawns": [
+        {
+          "sourceOrder": "1",
+          "npc": "NPC_UNIT_ID.NUI_WALLY_9TH_ARMOR",
+          "declaration": {
+            "MONSTER_GRADE": 1,
+            "BOSS_GAUGE_HP_LINES": 3,
+            "SHOW_BOSS_NAME_DELAY_TIME": 11,
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_WALLY_9TH_ARMOR",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 6,
+              "2": 7
+            },
+            "HAVE_BOSS_GAGE": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "STOP_AT_START_STATE": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "SHOW_BOSS_NAME": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            }
+          },
+          "positions": [
+            {
+              "choice": "1",
+              "kind": "AddStartPos",
+              "index": 13,
+              "position": [
+                2476,
+                133,
+                0
+              ],
+              "facingRight": false,
+              "lineId": 4,
+              "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+              "teamFlag": null,
+              "spawnNumber": 6,
+              "arguments": [
+                6,
+                [
+                  2476,
+                  133,
+                  0
+                ],
+                false,
+                4
+              ],
+              "sourcePc": 172
+            },
+            {
+              "choice": "2",
+              "kind": "AddStartPos",
+              "index": 14,
+              "position": [
+                2589.79,
+                133,
+                0
+              ],
+              "facingRight": true,
+              "lineId": 4,
+              "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+              "teamFlag": null,
+              "spawnNumber": 7,
+              "arguments": [
+                7,
+                [
+                  2589.79,
+                  133,
+                  0
+                ],
+                true,
+                4
+              ],
+              "sourcePc": 184
+            }
+          ]
+        },
+        {
+          "sourceOrder": "2",
+          "npc": "NPC_UNIT_ID.NUI_WALLY_9TH",
+          "declaration": {
+            "BOSS_GAUGE_HP_LINES": 2,
+            "MONSTER_GRADE": 1,
+            "KEY_CODE": 1,
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_WALLY_9TH",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 1
+            },
+            "HAVE_BOSS_GAGE": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            }
+          },
+          "positions": [
+            {
+              "choice": "1",
+              "kind": "AddStartPos",
+              "index": 8,
+              "position": [
+                1193.36,
+                513,
+                0
+              ],
+              "facingRight": false,
+              "lineId": 0,
+              "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+              "teamFlag": null,
+              "spawnNumber": 1,
+              "arguments": [
+                1,
+                [
+                  1193.36,
+                  513,
+                  0
+                ],
+                false,
+                0
+              ],
+              "sourcePc": 112
+            }
+          ]
+        },
+        {
+          "sourceOrder": "3",
+          "npc": "NPC_UNIT_ID.NUI_EVENT_NPC_WALLY_9TH_ARMOR",
+          "declaration": {
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_EVENT_NPC_WALLY_9TH_ARMOR",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 1
+            },
+            "ACTIVE": {
+              "$symbol": "FALSE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "GAGE_BAR": {
+              "$symbol": "FALSE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "NO_DROP": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            }
+          },
+          "positions": [
+            {
+              "choice": "1",
+              "kind": "AddStartPos",
+              "index": 8,
+              "position": [
+                1193.36,
+                513,
+                0
+              ],
+              "facingRight": false,
+              "lineId": 0,
+              "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+              "teamFlag": null,
+              "spawnNumber": 1,
+              "arguments": [
+                1,
+                [
+                  1193.36,
+                  513,
+                  0
+                ],
+                false,
+                0
+              ],
+              "sourcePc": 112
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "dungeonFile": "Dungeon_Besma_Air_Ship_Normal.lua",
+      "stage": "STAGE2",
+      "substage": "SUB_STAGE0",
+      "declaration": {
+        "MAIN_LINE_SET": 0,
+        "START_LINE_SET": -1,
+        "END_LINE_SET": -1,
+        "GO_TYPE": {
+          "$symbol": "GO_TYPE.GT_NONE",
+          "$unsupported": "native/global value not resolved"
+        },
+        "CLEAR_COND0": {
+          "1": {
+            "$symbol": "CLEAR_CONDITION.CC_KILL_NPC_TYPE",
+            "$unsupported": "native/global value not resolved"
+          },
+          "NPC_ID": {
+            "1": {
+              "$symbol": "NPC_UNIT_ID.NUI_WALLY_9TH_ARMOR",
+              "$unsupported": "native/global value not resolved"
+            }
+          },
+          "NEXT_STAGE0": {
+            "2": 0,
+            "3": 0,
+            "4": 100,
+            "1": {
+              "$symbol": "CLEAR_TYPE.CT_GAME",
+              "$unsupported": "native/global value not resolved"
+            }
+          }
+        },
+        "NPC_GROUP": {
+          "1": {
+            "MONSTER_GRADE": 1,
+            "BOSS_GAUGE_HP_LINES": 3,
+            "SHOW_BOSS_NAME_DELAY_TIME": 11,
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_WALLY_9TH_ARMOR",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 6,
+              "2": 7
+            },
+            "HAVE_BOSS_GAGE": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "STOP_AT_START_STATE": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "SHOW_BOSS_NAME": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            }
+          },
+          "2": {
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_EVENT_NPC_WALLY_9TH_ARMOR",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 1
+            },
+            "ACTIVE": {
+              "$symbol": "FALSE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "GAGE_BAR": {
+              "$symbol": "FALSE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "NO_DROP": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            }
+          }
+        },
+        "TRIGGER_LIST": {
+          "TRIGGER0": {
+            "INTERVAL": 0,
+            "CONDITION_FUNC": "CF_STAGE4_SUB0_TRIGGER0",
+            "REACT_FUNG": "RF_STAGE4_SUB0_TRIGGER0",
+            "HOST": {
+              "$symbol": "FALSE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "ONE_TIME": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            }
+          }
+        }
+      },
+      "spawns": [
+        {
+          "sourceOrder": "1",
+          "npc": "NPC_UNIT_ID.NUI_WALLY_9TH_ARMOR",
+          "declaration": {
+            "MONSTER_GRADE": 1,
+            "BOSS_GAUGE_HP_LINES": 3,
+            "SHOW_BOSS_NAME_DELAY_TIME": 11,
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_WALLY_9TH_ARMOR",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 6,
+              "2": 7
+            },
+            "HAVE_BOSS_GAGE": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "STOP_AT_START_STATE": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "SHOW_BOSS_NAME": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            }
+          },
+          "positions": [
+            {
+              "choice": "1",
+              "kind": "AddStartPos",
+              "index": 13,
+              "position": [
+                2476,
+                133,
+                0
+              ],
+              "facingRight": false,
+              "lineId": 4,
+              "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+              "teamFlag": null,
+              "spawnNumber": 6,
+              "arguments": [
+                6,
+                [
+                  2476,
+                  133,
+                  0
+                ],
+                false,
+                4
+              ],
+              "sourcePc": 172
+            },
+            {
+              "choice": "2",
+              "kind": "AddStartPos",
+              "index": 14,
+              "position": [
+                2589.79,
+                133,
+                0
+              ],
+              "facingRight": true,
+              "lineId": 4,
+              "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+              "teamFlag": null,
+              "spawnNumber": 7,
+              "arguments": [
+                7,
+                [
+                  2589.79,
+                  133,
+                  0
+                ],
+                true,
+                4
+              ],
+              "sourcePc": 184
+            }
+          ]
+        },
+        {
+          "sourceOrder": "2",
+          "npc": "NPC_UNIT_ID.NUI_EVENT_NPC_WALLY_9TH_ARMOR",
+          "declaration": {
+            "NPC_ID": {
+              "$symbol": "NPC_UNIT_ID.NUI_EVENT_NPC_WALLY_9TH_ARMOR",
+              "$unsupported": "native/global value not resolved"
+            },
+            "START_POS": {
+              "1": 1
+            },
+            "ACTIVE": {
+              "$symbol": "FALSE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "GAGE_BAR": {
+              "$symbol": "FALSE",
+              "$unsupported": "native/global value not resolved"
+            },
+            "NO_DROP": {
+              "$symbol": "TRUE",
+              "$unsupported": "native/global value not resolved"
+            }
+          },
+          "positions": [
+            {
+              "choice": "1",
+              "kind": "AddStartPos",
+              "index": 8,
+              "position": [
+                1193.36,
+                513,
+                0
+              ],
+              "facingRight": false,
+              "lineId": 0,
+              "parameterNameEvidence": "V5 KTDGLineMap.h bRight; 2016 client unmeasured",
+              "teamFlag": null,
+              "spawnNumber": 1,
+              "arguments": [
+                1,
+                [
+                  1193.36,
+                  513,
+                  0
+                ],
+                false,
+                0
+              ],
+              "sourcePc": 112
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "cameraSamples": [
+    {
+      "id": "entry",
+      "position": [
+        722.76,
+        273,
+        0
+      ],
+      "lineId": 1,
+      "lineSet": 0,
+      "tangent": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "line-0",
+      "position": [
+        1248.0,
+        513.0,
+        0.0
+      ],
+      "lineId": 0,
+      "lineSet": 0,
+      "tangent": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "line-1",
+      "position": [
+        748.0,
+        273.0,
+        0.0
+      ],
+      "lineId": 1,
+      "lineSet": 0,
+      "tangent": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "line-2",
+      "position": [
+        1448.0,
+        33.0,
+        0.0
+      ],
+      "lineId": 2,
+      "lineSet": 0,
+      "tangent": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "line-3",
+      "position": [
+        1998.0,
+        83.0,
+        0.0
+      ],
+      "lineId": 3,
+      "lineSet": 0,
+      "tangent": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "line-4",
+      "position": [
+        2498.0,
+        133.0,
+        0.0
+      ],
+      "lineId": 4,
+      "lineSet": 0,
+      "tangent": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "line-5",
+      "position": [
+        2998.0,
+        83.0,
+        0.0
+      ],
+      "lineId": 5,
+      "lineSet": 0,
+      "tangent": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "line-6",
+      "position": [
+        3548.0,
+        33.0,
+        0.0
+      ],
+      "lineId": 6,
+      "lineSet": 0,
+      "tangent": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "line-7",
+      "position": [
+        4248.0,
+        273.0,
+        0.0
+      ],
+      "lineId": 7,
+      "lineSet": 0,
+      "tangent": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "line-8",
+      "position": [
+        3748.0,
+        513.0,
+        0.0
+      ],
+      "lineId": 8,
+      "lineSet": 0,
+      "tangent": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "music": [
+    "Music011_Boss.ogg"
+  ],
+  "ambience": [
+    "Amb_BesmaAirShip_Outside.ogg",
+    "Amb_AirShip_Wind_Strong.ogg"
+  ],
+  "unrenderedObjects": [],
+  "meshGaps": [],
+  "renderEvidence": "Original static geometry. Camera samples use source ground tangents; original client camera and world-layer composition are not verified."
+}

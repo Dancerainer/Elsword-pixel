@@ -1,0 +1,1404 @@
+{
+  "schema": "altera-airship-original-pcm-audio-binding-v20",
+  "sourceRulesSha256": "04415c253e02fd9916e3b1656f4908cdf4c81709a9590b728108f548ce798f07",
+  "sourceSoundsSha256": "91a96daa54341d705de0e153df478c7ac7d27ffccaeeaf52a0aa494d40832ad4",
+  "sourceSoundMap": {
+    "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\sound-map.json",
+    "sha256": "b17930c9197be1458c779f44247c0ef38c32f0d626c131ddb2783a57f99eb16b"
+  },
+  "rows": [
+    {
+      "id": "npc-airship_swordman_slash1",
+      "sourceNames": [
+        "AirShip_SwordMan_Slash1.ogg"
+      ],
+      "original": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\original\\npc-airship_swordman_slash1.ogg",
+        "sha256": "19f4b8e90481456ce8365a0b8c7d3c9dc3562c22d264671f91b72f01f7c470e0"
+      },
+      "pcm": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\pcm\\npc-airship_swordman_slash1.wav",
+        "sha256": "d296a4d70f73ec8f4e99057cdc185064bbdefd7278b9d10322a268112cbba81d"
+      },
+      "sourcePcmFrames": 8725,
+      "channels": 1,
+      "sampleRate": 22050,
+      "durationSeconds": 0.3956916099773243,
+      "decodedPcm16Sha256": "2ef609c28b1a81b72edc8bbb8089d5377432af99026c2036e53bbfd0f8d524a1",
+      "reusePublishedClip": false,
+      "previewOwnsClip": true,
+      "publishedResource": ""
+    },
+    {
+      "id": "npc-airship_swordman_stabdown",
+      "sourceNames": [
+        "AirShip_SwordMan_StabDown.ogg"
+      ],
+      "original": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\original\\npc-airship_swordman_stabdown.ogg",
+        "sha256": "1ceafe05cd05247b25829c7464335a7b0c8025a0d8dc01f3a568b0ae70155019"
+      },
+      "pcm": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\pcm\\npc-airship_swordman_stabdown.wav",
+        "sha256": "8476e866303af279aeb744ecb9ab128708827342d2a9c2a8f8d9e92b51bed768"
+      },
+      "sourcePcmFrames": 7397,
+      "channels": 1,
+      "sampleRate": 22050,
+      "durationSeconds": 0.33546485260770975,
+      "decodedPcm16Sha256": "ed512a3c1b7ad687d823c373455bfab965e7ed527f62a089daae57dbff5b9516",
+      "reusePublishedClip": false,
+      "previewOwnsClip": true,
+      "publishedResource": ""
+    },
+    {
+      "id": "npc-airship_swordman_stabup",
+      "sourceNames": [
+        "AirShip_SwordMan_StabUp.ogg"
+      ],
+      "original": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\original\\npc-airship_swordman_stabup.ogg",
+        "sha256": "e109b57f64f0cc94d2d89bd99a5244e8913df81c3ab75f4428ea04d02d220c4f"
+      },
+      "pcm": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\pcm\\npc-airship_swordman_stabup.wav",
+        "sha256": "eb80a6a6389ebf831aa56ab2a77c4bb630152939b29ee7c187b934f084650afa"
+      },
+      "sourcePcmFrames": 10336,
+      "channels": 1,
+      "sampleRate": 22050,
+      "durationSeconds": 0.4687528344671202,
+      "decodedPcm16Sha256": "dafd0e57078f464d4cdd331c9e7a176077dc90cac2874012b2a12641bed03d82",
+      "reusePublishedClip": false,
+      "previewOwnsClip": true,
+      "publishedResource": ""
+    },
+    {
+      "id": "npc-airship_gunner_gunshot",
+      "sourceNames": [
+        "Airship_Gunner_GunShot.ogg"
+      ],
+      "original": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\original\\npc-airship_gunner_gunshot.ogg",
+        "sha256": "97ad4a23e0ef838ade3ecdab5738ba3eff2bb90d9296a3dbef79536404474666"
+      },
+      "pcm": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\pcm\\npc-airship_gunner_gunshot.wav",
+        "sha256": "2228197f325934c149ce15e7ebdf58fe10a56f1924b566d6c36f72916ed20403"
+      },
+      "sourcePcmFrames": 23413,
+      "channels": 1,
+      "sampleRate": 22050,
+      "durationSeconds": 1.061814058956916,
+      "decodedPcm16Sha256": "7c136608e8e45de4194fff663b891fff8402b0614f7b92ad5d198be8bfd7928c",
+      "reusePublishedClip": false,
+      "previewOwnsClip": true,
+      "publishedResource": ""
+    },
+    {
+      "id": "npc-airship_gunner_rollingstandup",
+      "sourceNames": [
+        "Airship_Gunner_RollingStandUp.ogg"
+      ],
+      "original": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\original\\npc-airship_gunner_rollingstandup.ogg",
+        "sha256": "8f2545024d6a94f3be2eab987fbcc748814d0b2133eb6e99e5c732b21b0c2876"
+      },
+      "pcm": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\pcm\\npc-airship_gunner_rollingstandup.wav",
+        "sha256": "c7ea200ae540f4cc8e8c2c680666dd9f3ea08e9937796386862bfa2809b68f54"
+      },
+      "sourcePcmFrames": 11883,
+      "channels": 1,
+      "sampleRate": 22050,
+      "durationSeconds": 0.5389115646258503,
+      "decodedPcm16Sha256": "9317694a047e6d5c936a6525a5776b825536717ca1b5bbbcf08797e687e633e8",
+      "reusePublishedClip": false,
+      "previewOwnsClip": true,
+      "publishedResource": ""
+    },
+    {
+      "id": "npc-airship_high_kick",
+      "sourceNames": [
+        "Airship_High_Kick.ogg"
+      ],
+      "original": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\original\\npc-airship_high_kick.ogg",
+        "sha256": "9c9a915caab9e7e3ed6026245cf7c5738bd2d95ccb36d2a477a47c5766f3a806"
+      },
+      "pcm": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\pcm\\npc-airship_high_kick.wav",
+        "sha256": "b587ed64bbe21244aed2f256546f60a83c5bbed4fe653f9d9c315c0569c69e08"
+      },
+      "sourcePcmFrames": 7829,
+      "channels": 1,
+      "sampleRate": 22050,
+      "durationSeconds": 0.35505668934240364,
+      "decodedPcm16Sha256": "c56127bc5b4b2ae6e5683d6a72c390eee6d236ac0abeac60ddff7329b16ca3bb",
+      "reusePublishedClip": false,
+      "previewOwnsClip": true,
+      "publishedResource": ""
+    },
+    {
+      "id": "npc-airship_high_slash1",
+      "sourceNames": [
+        "Airship_High_Slash1.ogg"
+      ],
+      "original": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\original\\npc-airship_high_slash1.ogg",
+        "sha256": "2cb7e50d41f87e4718377a832ff5ffdb35032b2b407758d319c42b27821a7411"
+      },
+      "pcm": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\pcm\\npc-airship_high_slash1.wav",
+        "sha256": "69a6554a590f7a6cffa58c0f554d2d3e53246e45694dc433f3d4c42827c39809"
+      },
+      "sourcePcmFrames": 10227,
+      "channels": 1,
+      "sampleRate": 22050,
+      "durationSeconds": 0.4638095238095238,
+      "decodedPcm16Sha256": "ea2b44e0b810704f50c07dd068ed98eb355fbe37d96c9caf41e8d82cec6589e0",
+      "reusePublishedClip": false,
+      "previewOwnsClip": true,
+      "publishedResource": ""
+    },
+    {
+      "id": "npc-airship_high_waitzero1",
+      "sourceNames": [
+        "Airship_High_WaitZero1.ogg"
+      ],
+      "original": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\original\\npc-airship_high_waitzero1.ogg",
+        "sha256": "37df23dd2a398582c63a0668800ad8d610016d4a86c8e2ba927296f2f32ac5cb"
+      },
+      "pcm": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\pcm\\npc-airship_high_waitzero1.wav",
+        "sha256": "8a931d196e3e85497ce5ce70c5aa715dc8688e5c50b52512b25db973247bdbab"
+      },
+      "sourcePcmFrames": 6493,
+      "channels": 1,
+      "sampleRate": 22050,
+      "durationSeconds": 0.2944671201814059,
+      "decodedPcm16Sha256": "c1016bc035dc7ebd0905a6c9cb8fc3c9f237fa9ffd295a4309edb54dbac0b176",
+      "reusePublishedClip": false,
+      "previewOwnsClip": true,
+      "publishedResource": ""
+    },
+    {
+      "id": "npc-airship_high_waitzero2",
+      "sourceNames": [
+        "Airship_High_WaitZero2.ogg"
+      ],
+      "original": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\original\\npc-airship_high_waitzero2.ogg",
+        "sha256": "3006f578c5967df5bf512b7ddaa091143bf7db8445f4332853197594da57de07"
+      },
+      "pcm": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\pcm\\npc-airship_high_waitzero2.wav",
+        "sha256": "034e310c13cf146ba2edef9198e1fb2a6ca114a2dfd41d67704651926301245c"
+      },
+      "sourcePcmFrames": 11605,
+      "channels": 1,
+      "sampleRate": 22050,
+      "durationSeconds": 0.5263038548752834,
+      "decodedPcm16Sha256": "e9325e6831fbf0be8fb24130d0f9b779acebeb04b79275866175d5d2b27a3236",
+      "reusePublishedClip": false,
+      "previewOwnsClip": true,
+      "publishedResource": ""
+    },
+    {
+      "id": "npc-airship_repairman_attack1",
+      "sourceNames": [
+        "Airship_RepairMan_Attack1.ogg"
+      ],
+      "original": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\original\\npc-airship_repairman_attack1.ogg",
+        "sha256": "90ce4cda7632796121cf991d7d0c4c040e889a64b0dbce975c8c61ed040b142f"
+      },
+      "pcm": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\pcm\\npc-airship_repairman_attack1.wav",
+        "sha256": "67386e361f2e6bba8517f77111dfdd294d4cdb3aece54b4126071e4dd71e97aa"
+      },
+      "sourcePcmFrames": 8037,
+      "channels": 1,
+      "sampleRate": 22050,
+      "durationSeconds": 0.36448979591836733,
+      "decodedPcm16Sha256": "4d3846c29d8c0d14064e988034f21b5c723131dc35ad65645730a0ce7249ee46",
+      "reusePublishedClip": false,
+      "previewOwnsClip": true,
+      "publishedResource": ""
+    },
+    {
+      "id": "npc-airship_repairman_attack2",
+      "sourceNames": [
+        "Airship_RepairMan_Attack2.ogg"
+      ],
+      "original": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\original\\npc-airship_repairman_attack2.ogg",
+        "sha256": "3a77021933a444e94095f740649ba5a2c38955db25923ceb66da41bc56e7d04c"
+      },
+      "pcm": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\pcm\\npc-airship_repairman_attack2.wav",
+        "sha256": "402753b12f14616b62f2a9e51df9fc76246b9306d38a0fa78c672fca669c5490"
+      },
+      "sourcePcmFrames": 4509,
+      "channels": 1,
+      "sampleRate": 22050,
+      "durationSeconds": 0.20448979591836736,
+      "decodedPcm16Sha256": "ec526bceb76fd79b1773d51bd1bbf0b65bfa77c0c104ecb2766b60c5c5302c73",
+      "reusePublishedClip": false,
+      "previewOwnsClip": true,
+      "publishedResource": ""
+    },
+    {
+      "id": "npc-airship_repairman_repair",
+      "sourceNames": [
+        "Airship_RepairMan_Repair.ogg"
+      ],
+      "original": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\original\\npc-airship_repairman_repair.ogg",
+        "sha256": "1b1a512d99f589dc67c9c07809a2ed825b30b04b7e57ba1102c0c90b2246bc85"
+      },
+      "pcm": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\pcm\\npc-airship_repairman_repair.wav",
+        "sha256": "aafb9e8288efbdac05a0803ea527ff552b385f53b92a040dec57284f5255fdf2"
+      },
+      "sourcePcmFrames": 15906,
+      "channels": 1,
+      "sampleRate": 22050,
+      "durationSeconds": 0.721360544217687,
+      "decodedPcm16Sha256": "a941054eb747d5a5b92b53b0eff8873432dd3d45ed4071e38cc642952774af74",
+      "reusePublishedClip": false,
+      "previewOwnsClip": true,
+      "publishedResource": ""
+    },
+    {
+      "id": "npc-alteracutscene_armourrattle",
+      "sourceNames": [
+        "AlteraCutScene_ArmourRattle.ogg"
+      ],
+      "original": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\original\\npc-alteracutscene_armourrattle.ogg",
+        "sha256": "6a4b752242b1901240d568edd725c02f1a7c8988bcba631469bcb84d12f7ca63"
+      },
+      "pcm": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\pcm\\npc-alteracutscene_armourrattle.wav",
+        "sha256": "1bfe68309aa85bfa658b23494b6e153da39a10872cbffdeb585bfb1a6c1340d2"
+      },
+      "sourcePcmFrames": 49152,
+      "channels": 2,
+      "sampleRate": 44100,
+      "durationSeconds": 1.1145578231292517,
+      "decodedPcm16Sha256": "7ace94a4a3417ccae25888cdead5d166a32a6f021b9484637ff59fd9c0366209",
+      "reusePublishedClip": false,
+      "previewOwnsClip": true,
+      "publishedResource": ""
+    },
+    {
+      "id": "npc-alteracutscene_bigjump",
+      "sourceNames": [
+        "AlteraCutScene_BigJump.ogg"
+      ],
+      "original": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\original\\npc-alteracutscene_bigjump.ogg",
+        "sha256": "571b574413995d9fc8a1c254e3e31bdf3f6fad478cc64d9e23486741a10b4b3a"
+      },
+      "pcm": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\pcm\\npc-alteracutscene_bigjump.wav",
+        "sha256": "c8dabaed44390a46bb6483cd1ef1bf76bcd0f5b1af21360e21a811c6a4856089"
+      },
+      "sourcePcmFrames": 90202,
+      "channels": 2,
+      "sampleRate": 44100,
+      "durationSeconds": 2.0453968253968253,
+      "decodedPcm16Sha256": "2e5cc5c12349a4a8765f1640de996ad3733e5a86b8e6a23ea182c18f7dc8ae2b",
+      "reusePublishedClip": false,
+      "previewOwnsClip": true,
+      "publishedResource": ""
+    },
+    {
+      "id": "npc-alteracutscene_grab",
+      "sourceNames": [
+        "AlteraCutScene_Grab.ogg"
+      ],
+      "original": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\original\\npc-alteracutscene_grab.ogg",
+        "sha256": "c3c7fff246108be7e824192613679f6f9eecf910c55531e8d42806dda3e93b06"
+      },
+      "pcm": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\pcm\\npc-alteracutscene_grab.wav",
+        "sha256": "076202b0623bf6faae1aeb7d3dd5b912b8979636af85d96cb47e40600b90f595"
+      },
+      "sourcePcmFrames": 77651,
+      "channels": 2,
+      "sampleRate": 44100,
+      "durationSeconds": 1.7607936507936508,
+      "decodedPcm16Sha256": "f43d50525318a4e620a56afbdc34a05b5949424bb09035df9c2d10593090fa03",
+      "reusePublishedClip": false,
+      "previewOwnsClip": true,
+      "publishedResource": ""
+    },
+    {
+      "id": "npc-alteracutscene_jumpland",
+      "sourceNames": [
+        "AlteraCutScene_JumpLand.ogg"
+      ],
+      "original": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\original\\npc-alteracutscene_jumpland.ogg",
+        "sha256": "4297ed9ad1b5e2aa2cc9df3792d5bc7fe9cdb66a582e57a343bacc1ccbb20fb4"
+      },
+      "pcm": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\pcm\\npc-alteracutscene_jumpland.wav",
+        "sha256": "17e054f5ee974a0c1b7c43197692c6b75f74923c5e4c198d14796d7b1748f76a"
+      },
+      "sourcePcmFrames": 274733,
+      "channels": 2,
+      "sampleRate": 44100,
+      "durationSeconds": 6.229773242630386,
+      "decodedPcm16Sha256": "55a794a3ce9890bfb60dd949a0a6e75e2efa2dde777a6d9613803c37560a3b23",
+      "reusePublishedClip": false,
+      "previewOwnsClip": true,
+      "publishedResource": ""
+    },
+    {
+      "id": "npc-alteracutscene_whoosh",
+      "sourceNames": [
+        "AlteraCutScene_Whoosh.ogg"
+      ],
+      "original": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\original\\npc-alteracutscene_whoosh.ogg",
+        "sha256": "fae0de26eaaf23c581a6e0b965a0df4ea062e2826452f74c2dfe46e205302a0e"
+      },
+      "pcm": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\pcm\\npc-alteracutscene_whoosh.wav",
+        "sha256": "14203c3cf3864688f96c4b7085fe7cbb52b0ff760138810680e6f6385791bdf7"
+      },
+      "sourcePcmFrames": 297546,
+      "channels": 2,
+      "sampleRate": 44100,
+      "durationSeconds": 6.7470748299319725,
+      "decodedPcm16Sha256": "84efad2be5646dda541f15f78914e9a5813fdacfb56915f1efd5497a33cceea0",
+      "reusePublishedClip": false,
+      "previewOwnsClip": true,
+      "publishedResource": ""
+    },
+    {
+      "id": "npc-broken_metal",
+      "sourceNames": [
+        "Broken_Metal.ogg"
+      ],
+      "original": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\original\\npc-broken_metal.ogg",
+        "sha256": "c58a66adb47f53fe43b6f66b76e0d47d23f0398da9629cb5d60ac2529a0a20c1"
+      },
+      "pcm": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\pcm\\npc-broken_metal.wav",
+        "sha256": "4fb88c5659bf78e75ad1d45f6d1d11784373eec2547fa423f35fb4c90c657815"
+      },
+      "sourcePcmFrames": 54884,
+      "channels": 1,
+      "sampleRate": 44100,
+      "durationSeconds": 1.2445351473922903,
+      "decodedPcm16Sha256": "f69b7e8ab5ecd9ec65e7aac355eb41e14b273702c0591abbff75463e03619bc5",
+      "reusePublishedClip": false,
+      "previewOwnsClip": true,
+      "publishedResource": ""
+    },
+    {
+      "id": "npc-bunkercannon_attack1",
+      "sourceNames": [
+        "BunkerCannon_Attack1.ogg"
+      ],
+      "original": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\original\\npc-bunkercannon_attack1.ogg",
+        "sha256": "729be02be0f149a5eeb51e8f1133780e87d0a69cabbc7eb7b989abaf76eb2f81"
+      },
+      "pcm": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\pcm\\npc-bunkercannon_attack1.wav",
+        "sha256": "bb992bdd52d556b2319eab8e05389ad0ba2af3430ed54d0e3e74c0f5d5f4476a"
+      },
+      "sourcePcmFrames": 5517,
+      "channels": 1,
+      "sampleRate": 22050,
+      "durationSeconds": 0.25020408163265306,
+      "decodedPcm16Sha256": "72dd323e71aa26bab1305cd47021fd4c3fa9ec13f13913bc27ea03217c3849c5",
+      "reusePublishedClip": false,
+      "previewOwnsClip": true,
+      "publishedResource": ""
+    },
+    {
+      "id": "npc-bunkercannon_attack1_2",
+      "sourceNames": [
+        "BunkerCannon_Attack1_2.ogg"
+      ],
+      "original": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\original\\npc-bunkercannon_attack1_2.ogg",
+        "sha256": "91596dbdf9c58195bc1c8cd430b0ef9895e392501d8c036a8986915990fa00fc"
+      },
+      "pcm": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\pcm\\npc-bunkercannon_attack1_2.wav",
+        "sha256": "67349465d9c1d143f4187d9a7176c78ad570fb4aad6dc6420ca339527135bd03"
+      },
+      "sourcePcmFrames": 6565,
+      "channels": 1,
+      "sampleRate": 22050,
+      "durationSeconds": 0.2977324263038549,
+      "decodedPcm16Sha256": "a56ea0f676ec8679ab2d033ca14942d7d7a9b22b0dae3002403fea91c4aecfbf",
+      "reusePublishedClip": false,
+      "previewOwnsClip": true,
+      "publishedResource": ""
+    },
+    {
+      "id": "npc-bunkercannon_attack3_movedown",
+      "sourceNames": [
+        "BunkerCannon_Attack3_MoveDown.ogg"
+      ],
+      "original": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\original\\npc-bunkercannon_attack3_movedown.ogg",
+        "sha256": "ab393500ff05bc91c45fe9fda9ddbceedc2657c06da93550142be73251498eed"
+      },
+      "pcm": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\pcm\\npc-bunkercannon_attack3_movedown.wav",
+        "sha256": "8d5cccef47e49827c80dc218299a00dfd161b6983dab86719236e0b5f0da6eb5"
+      },
+      "sourcePcmFrames": 12747,
+      "channels": 1,
+      "sampleRate": 22050,
+      "durationSeconds": 0.5780952380952381,
+      "decodedPcm16Sha256": "96ca7147df38b5c341e2786a720cbfbacd504853e62ae098a08febf21641c373",
+      "reusePublishedClip": false,
+      "previewOwnsClip": true,
+      "publishedResource": ""
+    },
+    {
+      "id": "npc-bunkercannon_attack3_moveup",
+      "sourceNames": [
+        "BunkerCannon_Attack3_MoveUp.ogg"
+      ],
+      "original": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\original\\npc-bunkercannon_attack3_moveup.ogg",
+        "sha256": "6285bfda0628081f77608e0515e578277dca1ecf1f97bc5040cf1189608db7e7"
+      },
+      "pcm": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\pcm\\npc-bunkercannon_attack3_moveup.wav",
+        "sha256": "9f157ea7e3a8c64c5e1136b2507df3deb248e5aee4ea53a797c16f9641a84eff"
+      },
+      "sourcePcmFrames": 12547,
+      "channels": 1,
+      "sampleRate": 22050,
+      "durationSeconds": 0.5690249433106576,
+      "decodedPcm16Sha256": "1170a7036753307a15faafb4217319e54b1b7f5fdedc7be27898a92248933059",
+      "reusePublishedClip": false,
+      "previewOwnsClip": true,
+      "publishedResource": ""
+    },
+    {
+      "id": "npc-bunkercannon_broken",
+      "sourceNames": [
+        "BunkerCannon_Broken.ogg"
+      ],
+      "original": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\original\\npc-bunkercannon_broken.ogg",
+        "sha256": "838084d27a6bbcacbcc06e7be5f4c32178c94400a5242317ec53a6590228aae4"
+      },
+      "pcm": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\pcm\\npc-bunkercannon_broken.wav",
+        "sha256": "e4064acfd888def3fd93ec5a6dd641f0a422f2200aa848d20d573dbc2642ba81"
+      },
+      "sourcePcmFrames": 76277,
+      "channels": 1,
+      "sampleRate": 22050,
+      "durationSeconds": 3.4592743764172336,
+      "decodedPcm16Sha256": "c15924defd3c5520f77d18abae52b9fc911d1c338783fec02bd647546c10b9f8",
+      "reusePublishedClip": false,
+      "previewOwnsClip": true,
+      "publishedResource": ""
+    },
+    {
+      "id": "npc-cannonbig_attackcylinder1",
+      "sourceNames": [
+        "CannonBig_AttackCylinder1.ogg"
+      ],
+      "original": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\original\\npc-cannonbig_attackcylinder1.ogg",
+        "sha256": "8a40789fb7735a39a2175a323e39b353fe76e01834b66e85a848ed016fbd08a9"
+      },
+      "pcm": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\pcm\\npc-cannonbig_attackcylinder1.wav",
+        "sha256": "66b72ae20b018d9f3cd2370a38e22a2b66ad5b82e64e0bc0d8b7dc20ca9d5ba1"
+      },
+      "sourcePcmFrames": 17077,
+      "channels": 1,
+      "sampleRate": 22050,
+      "durationSeconds": 0.7744671201814058,
+      "decodedPcm16Sha256": "9adf873a3f29daa78b85a71d55720c3ca319128dfc9c530eb9b6f76f4b1e0011",
+      "reusePublishedClip": false,
+      "previewOwnsClip": true,
+      "publishedResource": ""
+    },
+    {
+      "id": "npc-cannonbig_attackcylinder2",
+      "sourceNames": [
+        "CannonBig_AttackCylinder2.ogg"
+      ],
+      "original": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\original\\npc-cannonbig_attackcylinder2.ogg",
+        "sha256": "cc2f8f8587a6330b5a1576fce1d16780edd13682f56ffb290db56144f064faaa"
+      },
+      "pcm": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\pcm\\npc-cannonbig_attackcylinder2.wav",
+        "sha256": "cca5995cdaf83f20d9e5167618c2d4c902e7d1e1c3ea35c9861a1d34ff4b2953"
+      },
+      "sourcePcmFrames": 17525,
+      "channels": 1,
+      "sampleRate": 22050,
+      "durationSeconds": 0.7947845804988662,
+      "decodedPcm16Sha256": "6032c8d6990246b6d9a1ccfe9b27676505603cde6de9c7ca82fec3c8733599ed",
+      "reusePublishedClip": false,
+      "previewOwnsClip": true,
+      "publishedResource": ""
+    },
+    {
+      "id": "npc-cannonbig_attackcylinder3",
+      "sourceNames": [
+        "CannonBig_AttackCylinder3.ogg"
+      ],
+      "original": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\original\\npc-cannonbig_attackcylinder3.ogg",
+        "sha256": "26a97c19829fe0f5ffd6b169e0bcd2b9a9778acbcbc3892c521f41ba467aa137"
+      },
+      "pcm": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\pcm\\npc-cannonbig_attackcylinder3.wav",
+        "sha256": "2d8c089e20dd00441b2541e9ab8693474acde3ff6b31ab9ac3ab99e9678a0ed9"
+      },
+      "sourcePcmFrames": 16997,
+      "channels": 1,
+      "sampleRate": 22050,
+      "durationSeconds": 0.7708390022675737,
+      "decodedPcm16Sha256": "3c9c2b6cc9e682c58e2eebcabd8e18088188fd4411bb4d395d9b3edbfffe3a01",
+      "reusePublishedClip": false,
+      "previewOwnsClip": true,
+      "publishedResource": ""
+    },
+    {
+      "id": "npc-cannonbig_attackspin1",
+      "sourceNames": [
+        "CannonBig_AttackSpin1.ogg"
+      ],
+      "original": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\original\\npc-cannonbig_attackspin1.ogg",
+        "sha256": "3aba5565e35ad4bbfbbc1263e98e4766b35aeebff498da3cf6647f03449c9736"
+      },
+      "pcm": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\pcm\\npc-cannonbig_attackspin1.wav",
+        "sha256": "f19ddc2569a0d66d295fafc7a160dd63da44fbe636416464bfc9695a6b39eafa"
+      },
+      "sourcePcmFrames": 30389,
+      "channels": 1,
+      "sampleRate": 22050,
+      "durationSeconds": 1.378185941043084,
+      "decodedPcm16Sha256": "e6c0fe8c5b53fcabd4b87b8c9d979f8e1d688e4e48eda20b862fb434a8252ff9",
+      "reusePublishedClip": false,
+      "previewOwnsClip": true,
+      "publishedResource": ""
+    },
+    {
+      "id": "npc-cannonbig_attackspin2",
+      "sourceNames": [
+        "CannonBig_AttackSpin2.ogg"
+      ],
+      "original": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\original\\npc-cannonbig_attackspin2.ogg",
+        "sha256": "55dad99c885f416b0a4a8c741480e6f06134f13fc309959784507acd1464a2d2"
+      },
+      "pcm": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\pcm\\npc-cannonbig_attackspin2.wav",
+        "sha256": "056c78935140792e02b2b0c4f2277e3b43f42e883d2d691636c716404aad3e5d"
+      },
+      "sourcePcmFrames": 47541,
+      "channels": 1,
+      "sampleRate": 22050,
+      "durationSeconds": 2.1560544217687077,
+      "decodedPcm16Sha256": "eef327f670bfda4abb571c7f637d2d4ab4d1bf7ff364502a328df2a39db66205",
+      "reusePublishedClip": false,
+      "previewOwnsClip": true,
+      "publishedResource": ""
+    },
+    {
+      "id": "npc-cannonbig_attackspin3",
+      "sourceNames": [
+        "CannonBig_AttackSpin3.ogg"
+      ],
+      "original": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\original\\npc-cannonbig_attackspin3.ogg",
+        "sha256": "ba6cfe66b554c7fe11b7dc385fd9d6a226f550717b83573bb867039a7cbd80e1"
+      },
+      "pcm": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\pcm\\npc-cannonbig_attackspin3.wav",
+        "sha256": "45049a7d80439a477ff8dc746261592a6aac748e9ada2de7a879eb25eb35afbc"
+      },
+      "sourcePcmFrames": 7224,
+      "channels": 1,
+      "sampleRate": 22050,
+      "durationSeconds": 0.32761904761904764,
+      "decodedPcm16Sha256": "1b8df1876f890518539758fe4153f98a999c5d5cf6690a9191d096c4e08ef345",
+      "reusePublishedClip": false,
+      "previewOwnsClip": true,
+      "publishedResource": ""
+    },
+    {
+      "id": "npc-cannonbig_bullet",
+      "sourceNames": [
+        "CannonBig_Bullet.ogg"
+      ],
+      "original": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\original\\npc-cannonbig_bullet.ogg",
+        "sha256": "046fed2d4a950454a6586afa19f5d3b8a4aa660db72a4f7fb6c831b65b1d5886"
+      },
+      "pcm": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\pcm\\npc-cannonbig_bullet.wav",
+        "sha256": "dfebee55aef40d502782e1460921367fd475a7158e962ff4f07ce1dc8a3d127f"
+      },
+      "sourcePcmFrames": 31093,
+      "channels": 1,
+      "sampleRate": 22050,
+      "durationSeconds": 1.4101133786848072,
+      "decodedPcm16Sha256": "066aeea9953a5b03f8bb7b4d14c54c52f7cf50b6bb4bcc73498dd249b5e73d7f",
+      "reusePublishedClip": false,
+      "previewOwnsClip": true,
+      "publishedResource": ""
+    },
+    {
+      "id": "npc-cannonbig_cartridge",
+      "sourceNames": [
+        "CannonBig_Cartridge.ogg"
+      ],
+      "original": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\original\\npc-cannonbig_cartridge.ogg",
+        "sha256": "9dbc77cf2f7c0ad0c8980b89d9cf53fdf45136c03b73e1f33fe64e9e9e87ae5e"
+      },
+      "pcm": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\pcm\\npc-cannonbig_cartridge.wav",
+        "sha256": "ada244a01c46c5930b43de5770ed80e84d7ed597f1ec99fc1449d95b2b00d2bc"
+      },
+      "sourcePcmFrames": 51704,
+      "channels": 1,
+      "sampleRate": 22050,
+      "durationSeconds": 2.3448526077097505,
+      "decodedPcm16Sha256": "ceb582681f8c50e6706a47964d16e117ce3517816f4b69c5b1ecefac13b323b0",
+      "reusePublishedClip": false,
+      "previewOwnsClip": true,
+      "publishedResource": ""
+    },
+    {
+      "id": "npc-cannonbig_flame",
+      "sourceNames": [
+        "CannonBig_Flame.ogg"
+      ],
+      "original": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\original\\npc-cannonbig_flame.ogg",
+        "sha256": "b7f0423766e9e87ddf79b40488f8726d74074d746c660ff7650cd08ba3974d7d"
+      },
+      "pcm": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\pcm\\npc-cannonbig_flame.wav",
+        "sha256": "767ed59dc194d415c1400b1b8d26056ba201d14f8dba9a20c6b1beac98b36801"
+      },
+      "sourcePcmFrames": 61429,
+      "channels": 1,
+      "sampleRate": 22050,
+      "durationSeconds": 2.7858956916099773,
+      "decodedPcm16Sha256": "5d0fec34ed53eaaa0243bd8098a2f20e962fbf33b35fb5d22f993aa4118b42df",
+      "reusePublishedClip": false,
+      "previewOwnsClip": true,
+      "publishedResource": ""
+    },
+    {
+      "id": "npc-cannonbig_movedown",
+      "sourceNames": [
+        "CannonBig_MoveDown.ogg"
+      ],
+      "original": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\original\\npc-cannonbig_movedown.ogg",
+        "sha256": "0da73b1ffc8c150267be679f3d8a269fc3748d95a5b8beb00095f1c6b1c5feed"
+      },
+      "pcm": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\pcm\\npc-cannonbig_movedown.wav",
+        "sha256": "80d8619757851e7581a8ca52ad956025278c503f2eb78d8ee4b41a47935d955e"
+      },
+      "sourcePcmFrames": 17269,
+      "channels": 1,
+      "sampleRate": 22050,
+      "durationSeconds": 0.7831746031746032,
+      "decodedPcm16Sha256": "fceafab96441c5eaa92c352bb2f297da82f3e1da1e4b78409df9b138dcce6a2f",
+      "reusePublishedClip": false,
+      "previewOwnsClip": true,
+      "publishedResource": ""
+    },
+    {
+      "id": "npc-cannonbig_moveup",
+      "sourceNames": [
+        "CannonBig_MoveUp.ogg"
+      ],
+      "original": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\original\\npc-cannonbig_moveup.ogg",
+        "sha256": "f7da9d5bb3b8231470e51343415129187a1b131a6f82c25ab737d729daa037f9"
+      },
+      "pcm": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\pcm\\npc-cannonbig_moveup.wav",
+        "sha256": "436b6309cb63d2386f25a9636f18cbbf1ccf618f7c11cb76bb8d95720a104647"
+      },
+      "sourcePcmFrames": 13309,
+      "channels": 1,
+      "sampleRate": 22050,
+      "durationSeconds": 0.6035827664399093,
+      "decodedPcm16Sha256": "e23ef0cecfde185559e45e9b4b8a2cb42002152b8b12060e5cc097b1031da626",
+      "reusePublishedClip": false,
+      "previewOwnsClip": true,
+      "publishedResource": ""
+    },
+    {
+      "id": "npc-cannonbig_smoke",
+      "sourceNames": [
+        "CannonBig_Smoke.ogg"
+      ],
+      "original": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\original\\npc-cannonbig_smoke.ogg",
+        "sha256": "3db08fb569658ed6d941e60dc3c73fc5f33c1d7329087bb7bcfaf5a47501459e"
+      },
+      "pcm": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\pcm\\npc-cannonbig_smoke.wav",
+        "sha256": "85b70451670c553208d11857d3eaea2daf8e17c4ffbc94d200d1661fc9eedd13"
+      },
+      "sourcePcmFrames": 75186,
+      "channels": 1,
+      "sampleRate": 22050,
+      "durationSeconds": 3.409795918367347,
+      "decodedPcm16Sha256": "fa03b5eadd5c35f6c563cde25ae65ce1c4539e6ee2f0008379930e660293a086",
+      "reusePublishedClip": false,
+      "previewOwnsClip": true,
+      "publishedResource": ""
+    },
+    {
+      "id": "npc-explosion",
+      "sourceNames": [
+        "Explosion.ogg"
+      ],
+      "original": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\original\\npc-explosion.ogg",
+        "sha256": "26a63c0fc7d25484500f32a383b0fe167d4eb5d561345d07470c51361620a200"
+      },
+      "pcm": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\pcm\\npc-explosion.wav",
+        "sha256": "9f691504e9d55e0408bdb8287ec969ffb7110da69c06393d0fd3c6fbac2985bb"
+      },
+      "sourcePcmFrames": 80896,
+      "channels": 1,
+      "sampleRate": 44100,
+      "durationSeconds": 1.8343764172335602,
+      "decodedPcm16Sha256": "ca8a6091115cec85c3eba515766f1077f2be3c3e8a853ead989be7b6deafcc0e",
+      "reusePublishedClip": true,
+      "previewOwnsClip": false,
+      "publishedResource": "Pixel/npc-audio/castle-center/26a63c0fc7d25484500f32a383b0fe167d4eb5d561345d07470c51361620a200"
+    },
+    {
+      "id": "npc-jumpland",
+      "sourceNames": [
+        "JumpLand.ogg"
+      ],
+      "original": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\original\\npc-jumpland.ogg",
+        "sha256": "cfefffe69cf11ed81efa6af418fdee51876a429ae1ea05165ee4e98e226741af"
+      },
+      "pcm": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\pcm\\npc-jumpland.wav",
+        "sha256": "038ce01cb939c57dbce8fdae8ed7aa85406498f695274b7d7f3d890d7b7015a2"
+      },
+      "sourcePcmFrames": 10096,
+      "channels": 1,
+      "sampleRate": 44100,
+      "durationSeconds": 0.2289342403628118,
+      "decodedPcm16Sha256": "08590f3725806b6ef3bdb273bab3dc8e5f900bb95237fd6f2702771814c7ba62",
+      "reusePublishedClip": true,
+      "previewOwnsClip": false,
+      "publishedResource": "Pixel/npc-audio/dragon-road/cfefffe69cf11ed81efa6af418fdee51876a429ae1ea05165ee4e98e226741af"
+    },
+    {
+      "id": "npc-machinegun_bullet",
+      "sourceNames": [
+        "MachineGun_Bullet.ogg"
+      ],
+      "original": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\original\\npc-machinegun_bullet.ogg",
+        "sha256": "c011dfad63395dc7d891151f36d8435dcfe226e79b86893d85e2ebafd568d820"
+      },
+      "pcm": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\pcm\\npc-machinegun_bullet.wav",
+        "sha256": "049192c689b7ff8baa69219c73ddcf809d79d4542ad575412ad00e7de7505e14"
+      },
+      "sourcePcmFrames": 16469,
+      "channels": 1,
+      "sampleRate": 22050,
+      "durationSeconds": 0.7468934240362812,
+      "decodedPcm16Sha256": "6dd0d2ab9563bbd17889596a87b1c10515f533055fa2a27e1ab0a5bbf36a8474",
+      "reusePublishedClip": false,
+      "previewOwnsClip": true,
+      "publishedResource": ""
+    },
+    {
+      "id": "npc-minicannonball_shot",
+      "sourceNames": [
+        "MiniCannonBall_Shot.ogg"
+      ],
+      "original": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\original\\npc-minicannonball_shot.ogg",
+        "sha256": "ec1949611e94026dcaeac71b90c1210c5c8fa7b870a9482af3043f1c8039daea"
+      },
+      "pcm": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\pcm\\npc-minicannonball_shot.wav",
+        "sha256": "05356cfadb91e8225d64cecd798edfcd28f67dac9a47108d20a32f5e2b2544ff"
+      },
+      "sourcePcmFrames": 34037,
+      "channels": 1,
+      "sampleRate": 22050,
+      "durationSeconds": 1.5436281179138323,
+      "decodedPcm16Sha256": "2fb448fe92fc93b90d23992e8fd4f92e4c9f8b0200d1633a1014e2cd1e2e2727",
+      "reusePublishedClip": false,
+      "previewOwnsClip": true,
+      "publishedResource": ""
+    },
+    {
+      "id": "npc-minicannon_attackfire",
+      "sourceNames": [
+        "MiniCannon_AttackFire.ogg"
+      ],
+      "original": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\original\\npc-minicannon_attackfire.ogg",
+        "sha256": "4b3ec21f68a568b8bf9295346eb3a8138e46bd85a3a5e6c97e8bc8b80e8b4527"
+      },
+      "pcm": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\pcm\\npc-minicannon_attackfire.wav",
+        "sha256": "20eaf2a0d687e18b17f2dcf56a2a2891faf441523c9edd5d76250a87d269a65d"
+      },
+      "sourcePcmFrames": 62069,
+      "channels": 1,
+      "sampleRate": 22050,
+      "durationSeconds": 2.814920634920635,
+      "decodedPcm16Sha256": "93726ea762bf8eb02f583207e33bb106c0f757888cebf6ad31bb297d1c3ba19c",
+      "reusePublishedClip": false,
+      "previewOwnsClip": true,
+      "publishedResource": ""
+    },
+    {
+      "id": "npc-minicannon_attackmoving",
+      "sourceNames": [
+        "MiniCannon_AttackMoving.ogg"
+      ],
+      "original": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\original\\npc-minicannon_attackmoving.ogg",
+        "sha256": "087dd6360730c3415a57859d1e71002690f93a4b5b004dc1f494da7d00be8e1f"
+      },
+      "pcm": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\pcm\\npc-minicannon_attackmoving.wav",
+        "sha256": "dde94d651b1125a4585cde0f9e6a98cedef7408e80b8f9b87186ac5939eb9f8a"
+      },
+      "sourcePcmFrames": 27031,
+      "channels": 1,
+      "sampleRate": 22050,
+      "durationSeconds": 1.2258956916099772,
+      "decodedPcm16Sha256": "c64a0fb7d7e066d3fe9a702a03c82dbd959700510dce88ff84a5ebdbb2636f93",
+      "reusePublishedClip": false,
+      "previewOwnsClip": true,
+      "publishedResource": ""
+    },
+    {
+      "id": "npc-minicannon_attacksmoke",
+      "sourceNames": [
+        "MiniCannon_AttackSmoke.ogg"
+      ],
+      "original": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\original\\npc-minicannon_attacksmoke.ogg",
+        "sha256": "31d3b70cf3ab3bba988eb2db3b35fab0e71f95ac64737f396542a9e7269dc647"
+      },
+      "pcm": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\pcm\\npc-minicannon_attacksmoke.wav",
+        "sha256": "37c5a3f2b2ec5f3fade9944571d69f89814d4ca4dcf979a4274ca188e6042db0"
+      },
+      "sourcePcmFrames": 27797,
+      "channels": 1,
+      "sampleRate": 22050,
+      "durationSeconds": 1.2606349206349206,
+      "decodedPcm16Sha256": "afcf1c7925a94d4c9efb53711608a51426fcbdb71034ef9f18dcce5cce4371d8",
+      "reusePublishedClip": false,
+      "previewOwnsClip": true,
+      "publishedResource": ""
+    },
+    {
+      "id": "npc-minicannon_waitstart1",
+      "sourceNames": [
+        "MiniCannon_WaitStart1.ogg"
+      ],
+      "original": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\original\\npc-minicannon_waitstart1.ogg",
+        "sha256": "1fefe7df520efcde38874098c06bc1981e8a1eb3f470851f9e04d012f49e54ee"
+      },
+      "pcm": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\pcm\\npc-minicannon_waitstart1.wav",
+        "sha256": "ec094553bafdc38da840a45b6001a9f1797f18156858763f7c722367d39e013a"
+      },
+      "sourcePcmFrames": 15285,
+      "channels": 1,
+      "sampleRate": 22050,
+      "durationSeconds": 0.6931972789115646,
+      "decodedPcm16Sha256": "39424ba2126e8ab06d939d64080adbf0addfc40888f1b82a316eaa1983f82576",
+      "reusePublishedClip": false,
+      "previewOwnsClip": true,
+      "publishedResource": ""
+    },
+    {
+      "id": "npc-minicannon_waitstart2",
+      "sourceNames": [
+        "MiniCannon_WaitStart2.ogg"
+      ],
+      "original": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\original\\npc-minicannon_waitstart2.ogg",
+        "sha256": "662f88a4e5bcfaaa3ec1e741d6313ed75d844e044a812b29410c16d3116c7b5d"
+      },
+      "pcm": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\pcm\\npc-minicannon_waitstart2.wav",
+        "sha256": "d4bae130f2936983c5991dcc1c6e505a459236a70cee695486d6fefb3686e529"
+      },
+      "sourcePcmFrames": 22837,
+      "channels": 1,
+      "sampleRate": 22050,
+      "durationSeconds": 1.0356916099773243,
+      "decodedPcm16Sha256": "78b39d59c9c901648eb17c0328fbe7cf4121fcd2324e1a6736874785a3ef4629",
+      "reusePublishedClip": false,
+      "previewOwnsClip": true,
+      "publishedResource": ""
+    },
+    {
+      "id": "npc-minicannon_waitstart3",
+      "sourceNames": [
+        "MiniCannon_WaitStart3.ogg"
+      ],
+      "original": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\original\\npc-minicannon_waitstart3.ogg",
+        "sha256": "39255a5d7786a40c782f684ccb9802e19f236284e809818a95562f42a187b0f8"
+      },
+      "pcm": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\pcm\\npc-minicannon_waitstart3.wav",
+        "sha256": "1094e0068c328feb6f8924aafcbb2a39ff1d3ce69b395cc13ceb0941a145f2c6"
+      },
+      "sourcePcmFrames": 16629,
+      "channels": 1,
+      "sampleRate": 22050,
+      "durationSeconds": 0.7541496598639456,
+      "decodedPcm16Sha256": "f143321004f845a2981c078fc20e042cb9d87df545351c9384e8a25ef6a70e47",
+      "reusePublishedClip": false,
+      "previewOwnsClip": true,
+      "publishedResource": ""
+    },
+    {
+      "id": "npc-npcraven_slash1",
+      "sourceNames": [
+        "NPCRaven_Slash1.ogg"
+      ],
+      "original": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\original\\npc-npcraven_slash1.ogg",
+        "sha256": "69a6ba28872514f873b9da6fff43618270eac70b6ea1cb3074bd46c7ca64466c"
+      },
+      "pcm": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\pcm\\npc-npcraven_slash1.wav",
+        "sha256": "07d71bdb99f8b1e2f0c152d6faf31ae02d19b7a3fb7fa6cb940244d79a36f626"
+      },
+      "sourcePcmFrames": 29184,
+      "channels": 1,
+      "sampleRate": 44100,
+      "durationSeconds": 0.6617687074829932,
+      "decodedPcm16Sha256": "d136c69e1e1ef677f1f8182d64bd1ab4c69ad41ff8a83adeaa61d558b098a5ee",
+      "reusePublishedClip": false,
+      "previewOwnsClip": true,
+      "publishedResource": ""
+    },
+    {
+      "id": "npc-npcraven_slash2",
+      "sourceNames": [
+        "NPCRaven_Slash2.ogg"
+      ],
+      "original": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\original\\npc-npcraven_slash2.ogg",
+        "sha256": "a0b7ca0d55810f66c4000ea96fcec4edca654aec400f0a571414a8f897faa1ca"
+      },
+      "pcm": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\pcm\\npc-npcraven_slash2.wav",
+        "sha256": "e3b75678a3b593855c0dc754b3e753fa1a418f4d826580d2de9af455b54241a8"
+      },
+      "sourcePcmFrames": 26467,
+      "channels": 1,
+      "sampleRate": 44100,
+      "durationSeconds": 0.6001587301587301,
+      "decodedPcm16Sha256": "24c6fc4679071f0dedcade8ab540ae9bdcc3b386a3d67d181fa8fdfe0416bae8",
+      "reusePublishedClip": false,
+      "previewOwnsClip": true,
+      "publishedResource": ""
+    },
+    {
+      "id": "npc-ravenvoice_canonblade",
+      "sourceNames": [
+        "RavenVoice_CanonBlade.ogg"
+      ],
+      "original": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\original\\npc-ravenvoice_canonblade.ogg",
+        "sha256": "2c6d6c11473ec7bf21a7e6ba1a26349513fc76576756b15e6484e7e3f253e0d9"
+      },
+      "pcm": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\pcm\\npc-ravenvoice_canonblade.wav",
+        "sha256": "53f7ace7d9a47d7ad3c0043840d95da65df50104c2c9f8dc90997e45dceb22da"
+      },
+      "sourcePcmFrames": 46398,
+      "channels": 1,
+      "sampleRate": 44100,
+      "durationSeconds": 1.052108843537415,
+      "decodedPcm16Sha256": "1d26340aaf4e4f0b559700d79932b7ca007149a3da69f832e0985474095e2477",
+      "reusePublishedClip": false,
+      "previewOwnsClip": true,
+      "publishedResource": ""
+    },
+    {
+      "id": "npc-ravenvoice_damagescream01",
+      "sourceNames": [
+        "RavenVoice_DamageScream01.ogg"
+      ],
+      "original": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\original\\npc-ravenvoice_damagescream01.ogg",
+        "sha256": "a7a9896a287fc0d6854b61810b1636f560914be6fe2959baf4db6367768bf813"
+      },
+      "pcm": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\pcm\\npc-ravenvoice_damagescream01.wav",
+        "sha256": "97fa88372206854e6cebb0d86e60d2601fa9d1fb6ee970bfe6eea1c4459b79f1"
+      },
+      "sourcePcmFrames": 23872,
+      "channels": 1,
+      "sampleRate": 44100,
+      "durationSeconds": 0.5413151927437642,
+      "decodedPcm16Sha256": "9c367eecf36e6f742d65161f7fa631210c8bb0142733c641f9798c091fefdb81",
+      "reusePublishedClip": false,
+      "previewOwnsClip": true,
+      "publishedResource": ""
+    },
+    {
+      "id": "npc-ravenvoice_damagescream02",
+      "sourceNames": [
+        "RavenVoice_DamageScream02.ogg"
+      ],
+      "original": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\original\\npc-ravenvoice_damagescream02.ogg",
+        "sha256": "def93ed96ad13733760bd4bf925d553e82735ad9d43911d4653d69424ef2089b"
+      },
+      "pcm": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\pcm\\npc-ravenvoice_damagescream02.wav",
+        "sha256": "2a39e0858020a80c037284bee88b0335aa24e5dbf204cf65966675843db966cb"
+      },
+      "sourcePcmFrames": 22402,
+      "channels": 1,
+      "sampleRate": 44100,
+      "durationSeconds": 0.5079818594104308,
+      "decodedPcm16Sha256": "da16006246ce814b883187bc20267db81ad7a0fb71fd5253ddac5f57771a0c2e",
+      "reusePublishedClip": false,
+      "previewOwnsClip": true,
+      "publishedResource": ""
+    },
+    {
+      "id": "npc-ravenvoice_damagescream03",
+      "sourceNames": [
+        "RavenVoice_DamageScream03.ogg"
+      ],
+      "original": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\original\\npc-ravenvoice_damagescream03.ogg",
+        "sha256": "f7a2849b54bd0c22dc295b496df54a5d2e9cb6aba1fb778c0821828a9ac1fbda"
+      },
+      "pcm": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\pcm\\npc-ravenvoice_damagescream03.wav",
+        "sha256": "aef83a24ae8b829a7c57e2017a950d8f6b8f469d8b2f7ba26f5966be11b744e0"
+      },
+      "sourcePcmFrames": 26214,
+      "channels": 1,
+      "sampleRate": 44100,
+      "durationSeconds": 0.594421768707483,
+      "decodedPcm16Sha256": "5cfa7b9e0e4ac2e855757648b90913f6be5695cd77c64b134d0628d8925fa54f",
+      "reusePublishedClip": false,
+      "previewOwnsClip": true,
+      "publishedResource": ""
+    },
+    {
+      "id": "npc-ravenvoice_damagescream04",
+      "sourceNames": [
+        "RavenVoice_DamageScream04.ogg"
+      ],
+      "original": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\original\\npc-ravenvoice_damagescream04.ogg",
+        "sha256": "354e8b8c6294f38d254f7dc07ba31320fcc57ba5fbfb67feb40374387513b278"
+      },
+      "pcm": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\pcm\\npc-ravenvoice_damagescream04.wav",
+        "sha256": "c2743292a4682f2a3e975abc70d377ed504b0095df06148875cb262b8879c01a"
+      },
+      "sourcePcmFrames": 29184,
+      "channels": 1,
+      "sampleRate": 44100,
+      "durationSeconds": 0.6617687074829932,
+      "decodedPcm16Sha256": "5a3b4ae01b05552cc9ae6cc03378293d7ca5c0f00fcd48e34dd66d2ca9ae01c5",
+      "reusePublishedClip": false,
+      "previewOwnsClip": true,
+      "publishedResource": ""
+    },
+    {
+      "id": "npc-ravenvoice_damagescream05",
+      "sourceNames": [
+        "RavenVoice_DamageScream05.ogg"
+      ],
+      "original": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\original\\npc-ravenvoice_damagescream05.ogg",
+        "sha256": "33d2da00b836a42a5278b956abeec82326bed90cedb69d32d928135c013b60cb"
+      },
+      "pcm": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\pcm\\npc-ravenvoice_damagescream05.wav",
+        "sha256": "68f74008c87ed7eb3aa89a773e50c9c0fe1368deedbec387b80cbec9adc42a52"
+      },
+      "sourcePcmFrames": 27171,
+      "channels": 1,
+      "sampleRate": 44100,
+      "durationSeconds": 0.6161224489795918,
+      "decodedPcm16Sha256": "ab743047b0f2c308cf46c67814f1e0dcaf8a753fe782df82913243022ecbaa62",
+      "reusePublishedClip": false,
+      "previewOwnsClip": true,
+      "publishedResource": ""
+    },
+    {
+      "id": "npc-ravenvoice_diescream1",
+      "sourceNames": [
+        "RavenVoice_DieScream1.ogg"
+      ],
+      "original": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\original\\npc-ravenvoice_diescream1.ogg",
+        "sha256": "07af74e611b6657f69ee56a588c7754dc61d44ad3e8172a738b68d192dd638c6"
+      },
+      "pcm": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\pcm\\npc-ravenvoice_diescream1.wav",
+        "sha256": "66f2f3c8cdf3b0e7768641d4438ec9c623dec816fe6104e74b96855c96d8caaa"
+      },
+      "sourcePcmFrames": 100515,
+      "channels": 1,
+      "sampleRate": 44100,
+      "durationSeconds": 2.279251700680272,
+      "decodedPcm16Sha256": "61e8d0465024aae922f0cabcca1650f395934c88709d7ccb75547642048e5a7a",
+      "reusePublishedClip": false,
+      "previewOwnsClip": true,
+      "publishedResource": ""
+    },
+    {
+      "id": "npc-ravenvoice_maximumcanon",
+      "sourceNames": [
+        "RavenVoice_MaximumCanon.ogg"
+      ],
+      "original": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\original\\npc-ravenvoice_maximumcanon.ogg",
+        "sha256": "026ea79be9b8113fb0687a4610c077364025d6db11fc70856b6a005c4529ac8f"
+      },
+      "pcm": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\pcm\\npc-ravenvoice_maximumcanon.wav",
+        "sha256": "10596db38d7356dee3854b5829d3e5b75384d9acc939a3902eb42d9321628b26"
+      },
+      "sourcePcmFrames": 56059,
+      "channels": 1,
+      "sampleRate": 44100,
+      "durationSeconds": 1.2711791383219955,
+      "decodedPcm16Sha256": "9209bcfc635c81993b3ce51bdc1c5d5db16e7af40c9767ef0fbf6b51036df09c",
+      "reusePublishedClip": false,
+      "previewOwnsClip": true,
+      "publishedResource": ""
+    },
+    {
+      "id": "npc-ravenvoice_shout01",
+      "sourceNames": [
+        "RavenVoice_Shout01.ogg"
+      ],
+      "original": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\original\\npc-ravenvoice_shout01.ogg",
+        "sha256": "487f6f33e763d64f51e92a278c69923e90017e5e24cf44e30d3e4219f0a742f5"
+      },
+      "pcm": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\pcm\\npc-ravenvoice_shout01.wav",
+        "sha256": "9fb06afa586540a0f7b67001bb8d7f006387a95b05d11c77e24af193a03ee758"
+      },
+      "sourcePcmFrames": 31427,
+      "channels": 1,
+      "sampleRate": 44100,
+      "durationSeconds": 0.7126303854875283,
+      "decodedPcm16Sha256": "16d56d3adfd9f64728126587a9051ca1fd46f19be555958e8e48b3c4838e1f63",
+      "reusePublishedClip": false,
+      "previewOwnsClip": true,
+      "publishedResource": ""
+    },
+    {
+      "id": "npc-raven_dashattack",
+      "sourceNames": [
+        "Raven_DashAttack.ogg"
+      ],
+      "original": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\original\\npc-raven_dashattack.ogg",
+        "sha256": "e9b090495bb4a9f85514f20c1b018db22cfec58404195c6366204f28276b2d5e"
+      },
+      "pcm": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\pcm\\npc-raven_dashattack.wav",
+        "sha256": "aed7606fe7c9258a83c35f700974041a2e9524cd4172941ab781346d06965b0c"
+      },
+      "sourcePcmFrames": 16119,
+      "channels": 1,
+      "sampleRate": 44100,
+      "durationSeconds": 0.36551020408163265,
+      "decodedPcm16Sha256": "b3303162f27903a78b037af76f6e0197a442527d4aa9e222babbc9a993519bb9",
+      "reusePublishedClip": false,
+      "previewOwnsClip": true,
+      "publishedResource": ""
+    },
+    {
+      "id": "npc-raven_punchattack1",
+      "sourceNames": [
+        "Raven_PunchAttack1.ogg"
+      ],
+      "original": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\original\\npc-raven_punchattack1.ogg",
+        "sha256": "5690bc271696fd8213d5ac0645c24358440dd5e7e0d734cab0538cdc0be3ac39"
+      },
+      "pcm": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\pcm\\npc-raven_punchattack1.wav",
+        "sha256": "8701fb2fbf44b2115c2ec3a9e8a2396ed9bc9ce8dbe8f018d30d14a744476834"
+      },
+      "sourcePcmFrames": 13248,
+      "channels": 1,
+      "sampleRate": 44100,
+      "durationSeconds": 0.3004081632653061,
+      "decodedPcm16Sha256": "907b11b408880ff9e41ec7ce8a389680552d249a77c1017606d84d6626137bcc",
+      "reusePublishedClip": false,
+      "previewOwnsClip": true,
+      "publishedResource": ""
+    },
+    {
+      "id": "npc-raven_sp_canonblade",
+      "sourceNames": [
+        "Raven_SP_CanonBlade.ogg"
+      ],
+      "original": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\original\\npc-raven_sp_canonblade.ogg",
+        "sha256": "8fdbd2e2236d907671efb5bf4d4b667203e7ef23ee8743c46e55c62c3dc7128f"
+      },
+      "pcm": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\pcm\\npc-raven_sp_canonblade.wav",
+        "sha256": "84ff62b5d339a17a2d74f5fbded9e35a8fb85d3dbfcaa2e77068b6d28b63781b"
+      },
+      "sourcePcmFrames": 116602,
+      "channels": 1,
+      "sampleRate": 44100,
+      "durationSeconds": 2.6440362811791385,
+      "decodedPcm16Sha256": "068cb8795ac2781aafb6564ff0bf66f2ab268ae9711351fabef1622a96a8b7d0",
+      "reusePublishedClip": false,
+      "previewOwnsClip": true,
+      "publishedResource": ""
+    },
+    {
+      "id": "npc-raven_sp_maximum_cannon",
+      "sourceNames": [
+        "Raven_SP_Maximum_Cannon.ogg"
+      ],
+      "original": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\original\\npc-raven_sp_maximum_cannon.ogg",
+        "sha256": "113d379d72a4c41d57a0a66073c5663abebe006dcc0a5f781e3e942a8d9c1f04"
+      },
+      "pcm": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\pcm\\npc-raven_sp_maximum_cannon.wav",
+        "sha256": "bdc5a676a8b6d409eba3a129cc5a5730a8024edef1362635f629e7e51feddb3f"
+      },
+      "sourcePcmFrames": 87332,
+      "channels": 1,
+      "sampleRate": 44100,
+      "durationSeconds": 1.9803174603174603,
+      "decodedPcm16Sha256": "1b72e6e42b89c7d42240b1db7b0d1ecc645182b3f2b2ab0424736471541dc7c4",
+      "reusePublishedClip": false,
+      "previewOwnsClip": true,
+      "publishedResource": ""
+    },
+    {
+      "id": "npc-raven_sp_specialattack",
+      "sourceNames": [
+        "Raven_SP_SpecialAttack.ogg"
+      ],
+      "original": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\original\\npc-raven_sp_specialattack.ogg",
+        "sha256": "09e052e5d4b8fce6c04f7d3c62f334cde7b4848a545940e2309fef821c93f783"
+      },
+      "pcm": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\pcm\\npc-raven_sp_specialattack.wav",
+        "sha256": "daf61284269ac3d2c6db3a3be8943389383ec12a64e1784c53c7d0a8f1717e4b"
+      },
+      "sourcePcmFrames": 122920,
+      "channels": 1,
+      "sampleRate": 44100,
+      "durationSeconds": 2.787301587301587,
+      "decodedPcm16Sha256": "5d09f3b74e0aa75e359df41cdb6bb72b795c0233f3a8fc79a7ae449044537961",
+      "reusePublishedClip": false,
+      "previewOwnsClip": true,
+      "publishedResource": ""
+    },
+    {
+      "id": "npc-raven_steplanding",
+      "sourceNames": [
+        "Raven_StepLanding.ogg"
+      ],
+      "original": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\original\\npc-raven_steplanding.ogg",
+        "sha256": "e655a70b34b52905a1676869b75cc7902ce782aae6d86763cfd51bb0045df53e"
+      },
+      "pcm": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\pcm\\npc-raven_steplanding.wav",
+        "sha256": "8e1c6f33f914d52449b091f9891fb360c6f9bc31438200c4fd5b503183dd4560"
+      },
+      "sourcePcmFrames": 23027,
+      "channels": 1,
+      "sampleRate": 44100,
+      "durationSeconds": 0.5221541950113379,
+      "decodedPcm16Sha256": "1d04bfdbf102264ecf1d1dd6b6d23fd64350ac01d2cfb251dcd8ff547efe7bae",
+      "reusePublishedClip": false,
+      "previewOwnsClip": true,
+      "publishedResource": ""
+    },
+    {
+      "id": "npc-step",
+      "sourceNames": [
+        "Step.ogg"
+      ],
+      "original": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\original\\npc-step.ogg",
+        "sha256": "03c9e62b4df83458ccda786be00bac995c71013a540fbffae2f577e7377bd836"
+      },
+      "pcm": {
+        "path": "D:\\elsword_pixel\\art\\production\\lk-native-v02\\dungeon\\altera-airship-audio-v19\\pcm\\npc-step.wav",
+        "sha256": "864b17573f40a14c77db4d621d8968789bb6101cec5cb87ac4acba764768a3fd"
+      },
+      "sourcePcmFrames": 12784,
+      "channels": 1,
+      "sampleRate": 44100,
+      "durationSeconds": 0.2898866213151927,
+      "decodedPcm16Sha256": "729e3badc98638b04332a8f5545e1872637db0b89fc515172b0f3600117bf19b",
+      "reusePublishedClip": false,
+      "previewOwnsClip": true,
+      "publishedResource": ""
+    }
+  ],
+  "sourceAssetCount": 63,
+  "previewOwnedClipCount": 61,
+  "reusePublishedClipCount": 2,
+  "resampled": false,
+  "normalized": false,
+  "trimmed": false,
+  "actualUnityPlaybackVerified": false
+}

@@ -19,10 +19,7 @@ namespace ElswordPixel {
         }
         readonly Audit audit=new Audit();string output;bool done,background;double started;
         DemoScene scene;GameModel game,main;Enemy actor;SpriteRenderer carrier;IDictionary frames,clips;
-#if UNITY_EDITOR
         [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)]
-#endif
-        
         static void Attach(){
             var args=Environment.GetCommandLineArgs();int f=Array.IndexOf(args,Flag);if(f<0)return;
             try{

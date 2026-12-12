@@ -1,12 +1,12 @@
-# Elsword Pixel 1.0.2
+# Elsword Pixel 1.1.0
 
-An independently developed, noncommercial fan project for a single-player pixel action RPG. This English-language build covers Ruben and Elder. Choose a dungeon from the map and fight through its rooms to the final boss.
+An independently developed, noncommercial fan project for a single-player pixel action RPG. This English-language build covers Ruben, Elder, Bethma and Altera. Select Lord Knight or Blade Master before entering. Choose a dungeon from the map and fight through its rooms to the final boss.
 
 ## Install the APK
 
-1. Copy the 1.0.2 APK to an Android 6.0 (API 23) or newer device.
+1. Copy the 1.1.0 APK to an Android 6.0 (API 23) or newer device.
 2. Open the APK in the device's file manager. If prompted, allow installation from that source and confirm **Install**.
-3. Open **Elsword Pixel Ruben and Elder** and choose a dungeon from the map.
+3. Open **Elsword Pixel** and choose a dungeon from the map.
 
 ## Dungeons
 
@@ -14,6 +14,8 @@ An independently developed, noncommercial fan project for a single-player pixel 
 | --- | --- |
 | Ruben | Tree of El, Forest Ruins, White Mist Swamp |
 | Elder | Dark Forest, Banthus Cave, Underground Waterway, Wally Castle Outskirts, Wally Castle Center |
+| Bethma | Dragon Road, Besma Lake, Besma Lake Night, Dragon Nest, Richie Mine, Cargo Airship |
+| Altera | Battle Airship, Below Tunnel, Altera Plain, Altera Plain Recycle, Nasod Factory, Altera Core (Hard) |
 
 Clear the current objective or break the exit gate to advance. After a dungeon clear, the results show your clear time, highest combo, hits taken, and rank. You can return to the map immediately or wait for the 30-second countdown. Best results, equipped skills, and settings save locally on the device.
 
@@ -22,7 +24,7 @@ Clear the current objective or break the exit gate to advance. After a dungeon c
 | Action | Touch | Hardware keyboard |
 | --- | --- | --- |
 | Move and sprint | Drag the stick left or right. Push it to the outer ring to sprint. | Left / Right arrows. Hold Shift or double-tap a direction to sprint. |
-| Jump or drop | Flick the stick up or down. | Up / Down arrows |
+| Jump or drop | Push up to jump or down to drop. Choose **Settings > Touch Jump > Right Button** to replace stick-up with a separate Jump button. | Up / Down arrows |
 | Attacks | **Light** and **Heavy** | `Z` and `X` |
 | Skills | Tap a slot on the skill wheel. | `Q W E R` and `A S D C` |
 | Awakening | **Awaken** | Left Ctrl |
@@ -30,6 +32,10 @@ Clear the current objective or break the exit gate to advance. After a dungeon c
 | Menus | Use the on-screen **Map**, **Skills**, and **Commands** buttons. | `Tab` for the map, `K` for skills, `F1` for commands, `F2` for settings. |
 
 Select **Commands** for combo instructions or **Skills** to change your loadout. You can switch input modes in Settings.
+
+## Updates
+
+The Android app checks for a newer stable GitHub release once on the first lobby visit per launch. Choose Open to visit the release page or dismiss the prompt to keep playing. Installation is manual.
 
 ## Build the Android APK
 

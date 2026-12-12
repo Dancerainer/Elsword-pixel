@@ -26,9 +26,9 @@ namespace ElswordPixel {
             0b11111_11000_11000_11110_11000_11000_11111UL  // E
         };
         const int DigitCellWidth=16,DigitCellHeight=14;
-        const float DigitWidth=136,DigitHeight=112,DigitAdvance=82,ComboDigitBudget=360;
+        // Reserve the entire pulse inside the readout, below the status line and left of cast notices.
+        const float DigitWidth=136,DigitHeight=104,DigitAdvance=82,ComboDigitBudget=320;
         const float ComboDigitPulseWidth=.14f;
-        const float AwakeningKeyClearance=60;
         static readonly ulong[] ComboDigitGlyphs={
             0b0111110_1111111_1100011_1100011_1100011_1100011_1100011_1111111_0111110UL, // 0
             0b0011100_0111100_1111100_0011100_0011100_0011100_0011100_0111110_1111111UL, // 1
@@ -52,7 +52,6 @@ namespace ElswordPixel {
         int shownCombo=-1,shownMaxHealth=-1;
         int shownRank=-1;
         float comboPulseAt,comboRankAt,comboDigitScale=1;
-        float comboDigitSpan,comboStatusEdge;
 
         void ConfigureCombatHud() {
             if(!healthEnamel){
@@ -93,17 +92,15 @@ namespace ElswordPixel {
                 float x=VitalsBarLeft+VitalsBarWidth*amount/GameModel.MaxMana;
                 StyleHudImage(vitals,"MP Divider "+(amount/ManaSegment),new Rect(x-1,mpRect.y,2,mpRect.height),Color.white,manaDivider);
             }
-            var portrait=StyleHudImage(vitals,"Portrait",new Rect(13,445,102,84),Color.white,Picture("Pixel/ui/portrait"));
+            var portrait=StyleHudImage(vitals,"Portrait",new Rect(13,445,102,84),Color.white,ProfessionPortrait(game.ProfessionId));
             portrait.preserveAspect=true;
-            StyleHudText(vitals,"Name",new Rect(112,502,200,27),"LORD KNIGHT",16,C(0xffe3a3));
+            StyleHudText(vitals,"Name",new Rect(112,502,200,27),game.ProfessionName.ToUpperInvariant(),16,C(0xffe3a3));
             StyleHudText(vitals,"HP",new Rect(183,483,107,19),null,11,C(0xffefd8),TextAnchor.MiddleRight);
             StyleHudText(vitals,"MP",new Rect(183,461,107,18),null,11,C(0xd8f5ff),TextAnchor.MiddleRight);
             for(int i=0;i<3;i++)StyleHudImage(vitals,"Awakening Orb "+i,new Rect(23+i*22,436,17,17),C(0x775e72),jewel);
             StyleHudImage(vitals,"Awakening Gauge Track",new Rect(VitalsBarLeft,450,VitalsBarWidth,4),C(0x4d2b40));
             StyleHudImage(vitals,"Awakening Gauge",new Rect(VitalsBarLeft,450,0,4),C(0xe15478));
             if(labels.TryGetValue("Combo",out var oldCombo))oldCombo.gameObject.SetActive(false);
-            comboStatusEdge=float.NaN;
-            FitStatusBesideCombo(false);
             shownMaxHealth=-1;
             if(!comboReadout||comboReadout.parent!=safeRoot)BuildComboReadout();
         }
@@ -199,7 +196,7 @@ namespace ElswordPixel {
                     return Color.clear;
                 });
             }
-            comboReadout=UIRect("Combo readout",safeRoot,new Rect(18,273,420,152));
+            comboReadout=UIRect("Combo readout",safeRoot,new Rect(18,271,366,154));
             var banner=safeRoot.Find("Banner Panel");
             if(banner)comboReadout.SetSiblingIndex(banner.GetSiblingIndex());
             comboSlash=ControlImage("Combo ink Accent",new Rect(0,0,200,39),comboSlashArt,comboReadout);
@@ -208,7 +205,7 @@ namespace ElswordPixel {
             comboRank.preserveAspect=false;
             comboSparks=ControlImage("Combo impact Accent",new Rect(0,0,218,53),comboSparksArt,comboReadout);
             comboSparks.preserveAspect=false;
-            comboDigits=UIRect("Combo Count",comboReadout,new Rect(0,44,ComboDigitBudget,DigitHeight));
+            comboDigits=UIRect("Combo Count",comboReadout,new Rect(0,40,ComboDigitBudget,DigitHeight));
             for(int i=0;i<comboDigitViews.Length;i++){
                 var digit=ControlImage("Combo Digit "+i,new Rect(i*DigitAdvance,0,DigitWidth,DigitHeight),comboDigitArt[0],comboDigits);
                 digit.preserveAspect=false;
@@ -267,36 +264,6 @@ namespace ElswordPixel {
             }
             float width=DigitWidth+DigitAdvance*(value.Length-1);
             comboDigitScale=Mathf.Min(1,ComboDigitBudget/width);
-            comboDigitSpan=width*comboDigitScale;
-        }
-
-        void FitStatusBesideCombo(bool showCombo) {
-            // Reserve space for the entire pulse. The nearby buffs and control
-            // hint then move only when the count gains or loses a digit.
-            float edge=showCombo?Mathf.Ceil(comboReadout.anchoredPosition.x+
-                comboDigitSpan*(1+ComboDigitPulseWidth)+6):0;
-            if(edge==comboStatusEdge)return;
-            comboStatusEdge=edge;
-            float badgeLeft=Mathf.Max(87,edge);
-            PlaceComboNeighbor("Awakened Buff Panel",badgeLeft);
-            PlaceComboNeighbor("Awakened Buff Icon",badgeLeft+4);
-            PlaceComboNeighbor("Awakened Buff",badgeLeft+28);
-            float bladeLeft=Mathf.Max(87,edge+AwakeningKeyClearance);
-            PlaceComboNeighbor("Blade Buff Panel",bladeLeft);
-            PlaceComboNeighbor("Blade Buff Icon",bladeLeft+4);
-            PlaceComboNeighbor("Blade Buff",bladeLeft+28);
-            Width("Blade Buff Panel",Mathf.Min(260,BattleNavigationLeft-bladeLeft-8));
-            PlaceComboNeighbor("Awakening Button",Mathf.Max(22,edge));
-        }
-
-        void PlaceComboNeighbor(string name,float left) {
-            if(images.TryGetValue(name,out var image)){
-                var rect=image.rectTransform;
-                rect.anchoredPosition=new Vector2(left,rect.anchoredPosition.y);
-            }else if(labels.TryGetValue(name,out var label)){
-                var rect=label.rectTransform;
-                rect.anchoredPosition=new Vector2(left,rect.anchoredPosition.y);
-            }
         }
 
         void RenderPlayerVitals() {
@@ -316,7 +283,7 @@ namespace ElswordPixel {
             bool visible=count>0&&adventureStarted&&!game.victory&&!game.paused&&game.player.hp>0&&
                 string.IsNullOrEmpty(openMenu)&&!settingsOpen&&!BossIntroductionActive;
             if(comboReadout.gameObject.activeSelf!=visible)comboReadout.gameObject.SetActive(visible);
-            if(!visible){shownCombo=-1;shownRank=-1;FitStatusBesideCombo(false);return;}
+            if(!visible){shownCombo=-1;shownRank=-1;return;}
             if(count!=shownCombo){
                 int rank=count<5?0:count<=20?1:2;
                 SetComboDigits(count,rank);
@@ -339,7 +306,6 @@ namespace ElswordPixel {
             Color sparks=ComboColors[shownRank];
             sparks.a=(shownRank==2?.74f:.54f)*impact;
             comboSparks.color=sparks;
-            FitStatusBesideCombo(true);
         }
 
         void DisposeCombatHudArt() {

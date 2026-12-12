@@ -13,8 +13,9 @@ namespace ElswordPixel
     public sealed class SkillDebuff
     {
         public float armorBreak,burn,stun,burnTick,knockdownGauge,accuracy,burnPower=.3f;
-        public int stunHits;
-        public string Label { get {return armorBreak>0?"ARMOR -40%":stun>0?"STUN":accuracy>0?"ACCURACY -30%":burn>0?"BURN":"";} }
+        public int stunHits,bleedStacks; public float bleed,bleedTick;
+        public float armorDefenceMultiplier=.6f,injury,injuryTick,injuryPower;
+        public string Label { get {return bleed>0?"BLEED":injury>0?"WOUND":armorBreak>0?"ARMOR -"+Math.Round((1-armorDefenceMultiplier)*100)+"%":stun>0?"STUN":accuracy>0?"ACCURACY -30%":burn>0?"BURN":"";} }
     }
     public sealed partial class GameModel
     {
@@ -29,8 +30,8 @@ namespace ElswordPixel
         public int SkillCastSerial {get;private set;}
         public string LastCastSkillId {get;private set;}
         public int HyperEssence=3;
-        public float CastScreenDim {get{return actionSkill!=null&&SkillGeometry2016.State(player.clip).dim?.65f:0;}}
-        public bool SkillCastInvulnerable {get{return actionSkill!=null&&SkillGeometry2016.State(player.clip).Invulnerable(skillPhaseTime);}}
+        public float CastScreenDim {get{return BmSkillActive?(actionSkill.category=="Active"?0:.55f):actionSkill!=null&&SkillGeometry2016.State(player.clip).dim?.65f:0;}}
+        public bool SkillCastInvulnerable {get{return BmSkillActive?BmSkillInvulnerable:actionSkill!=null&&SkillGeometry2016.State(player.clip).Invulnerable(skillPhaseTime);}}
         private bool skillAwakened, skillForwardBlocked;
         private uint skillRandom=20160420;
         private float SkillRandom(){skillRandom=1664525*skillRandom+1013904223;return(skillRandom>>8)/16777216f;}
@@ -74,7 +75,7 @@ namespace ElswordPixel
         public float SkillPhaseRemaining {get{return Math.Max(0,skillPhaseDuration-skillPhaseTime);}}
         public float SkillMoveMultiplier {get{return armor>0?1.625f:1;}}
         public string ActiveSkillId {get{return actionSkill==null?"":actionSkill.id;}}
-        public int ActiveSkillAreaCount {get{return skillAreas.Count;}}
+        public int ActiveSkillAreaCount {get{return skillAreas.Count+bmStrikes.Count;}}
         // Side-scroller comfort adaptation: retain Windmill's original bounded
         // Bip01 sway in presentation, so it cannot move the controller/camera
         // off a platform or accumulate displacement when the player turns.
@@ -84,15 +85,16 @@ namespace ElswordPixel
             if(skillPhase=="loop")return player.facing*SkillGeometry2016.Root("windmill-loop",clock,true);
             return skillPhase=="end"?skillPoseRootCarry*(1-Clamp(clock/.12f,0,1)):0;
         }
-        private bool SkillAllowsPass {get{return actionSkill!=null&&(actionSkill.id=="windmill"&&skillPhase=="loop"||actionSkill.id=="roll"||actionSkill.id=="gigantic-slash"&&skillPhaseTime>=1/1.15f&&skillPhaseTime<3/1.15f);}}
-        private bool SkillSuppressGravity {get{return actionSkill!=null&&actionSkill.id=="windmill"&&skillPhase=="start";}}
+        private bool SkillAllowsPass {get{return BmPass||actionSkill!=null&&(actionSkill.id=="windmill"&&skillPhase=="loop"||actionSkill.id=="roll"||actionSkill.id=="gigantic-slash"&&skillPhaseTime>=1/1.15f&&skillPhaseTime<3/1.15f);}}
+        private bool SkillSuppressGravity {get{return actionSkill!=null&&(actionSkill.id=="windmill"&&skillPhase=="start"||BmGravityHeld);}}
         public SkillDebuff GetEnemyDebuff(Enemy enemy){SkillDebuff d;return enemy!=null&&skillDebuffs.TryGetValue(enemy,out d)?d:null;}
+        public bool EnemyDashAllowed(Enemy enemy){var d=GetEnemyDebuff(enemy);return d==null||d.injury<=0;}
         private SkillDebuff Debuff(Enemy enemy){SkillDebuff d;if(!skillDebuffs.TryGetValue(enemy,out d)){d=new SkillDebuff();skillDebuffs.Add(enemy,d);}return d;}
         public float GetEnemyKnockdownGauge(Enemy enemy){var d=GetEnemyDebuff(enemy);return d==null?0:d.knockdownGauge;}
         public bool RegisterKnockdownGauge(Enemy enemy,float amount)
         {
-            if(enemy==null||enemy.passive||enemy.hp<=0||Mine2RailRejectDownV21(enemy)||CoreHardShieldGuardingR1417(enemy,player.x))return false;
-            var d=Debuff(enemy);d.knockdownGauge=Clamp(d.knockdownGauge+amount,0,100);
+            if(enemy==null||enemy.passive||enemy.hp<=0||Mine2RailRejectDownV21(enemy)||SourceDownReplacement(enemy).HasValue||CoreHardShieldGuardingR1417(enemy,player.x))return false;
+            var d=Debuff(enemy);d.knockdownGauge=Clamp(d.knockdownGauge+(IsBladeMaster&&GigaDriveRemaining>0?amount*.5f:amount),0,100);
             if(d.knockdownGauge<100)return false;d.knockdownGauge=0;return true;
         }
         private void Skill(string id,int sourceId,string name,string description,int mp,float cooldown,float coefficient,HitReaction reaction,bool air=false)
@@ -128,7 +130,7 @@ namespace ElswordPixel
         private bool CanPaySkill(int slot,SkillDefinition s)
         {return s!=null&&slot>=0&&slot<SkillSlotCount&&cooldowns[slot]<=0&&mana>=s.mpCost&&HyperEssence>=s.costItem&&!paused&&!victory&&player.hp>0;}
         private void PaySkill(int slot,SkillDefinition s)
-        {mana-=s.mpCost;HyperEssence-=s.costItem;PeitaImmuneSkill(s);skillCooldowns[s.id]=s.cooldown;SyncCooldowns();lastCommand=s.name;commandDisplay=1.5f;if(s.category!="Active"){SkillCastSerial++;LastCastSkillId=s.id;}}
+        {mana-=s.mpCost;HyperEssence-=s.costItem;PeitaImmuneSkill(s);skillCooldowns[s.id]=IsBladeMaster&&GigaDriveRemaining>0&&s.category=="Active"?1:s.cooldown;SyncCooldowns();lastCommand=s.name;commandDisplay=1.5f;if(s.category!="Active"){SkillCastSerial++;LastCastSkillId=s.id;}}
         private bool TryInstantSkill(int slot)
         {
             var s=GetEquippedSkill(slot);
@@ -141,15 +143,27 @@ namespace ElswordPixel
         }
         private bool StartSkill(int slot)
         {
+            if(RejectBladeMasterAirSkillInput(slot))return false;
             var s=GetEquippedSkill(slot);
             if(s!=null&&s.id=="iron-body")return TryInstantSkill(slot);
             if(!CanPaySkill(slot,s)||(!s.airborne&&!Grounded(player)))return false;
             PaySkill(slot,s);CancelAction(true);actionSkill=s;skillSlot=slot;
             BeginSkillAction(s);return true;
         }
+        private bool RejectBladeMasterAirSkillInput(int slot)
+        {
+            var s=GetEquippedSkill(slot);
+            // A shared Raven FLY motion is not permission to cast it. BM's
+            // skill24208 has ground-only source useCondition1. Reject the
+            // input before queueing; otherwise a late-air press can fire on land.
+            if(!IsBladeMaster||s==null||s.id!="bm-fatal-wound"||Grounded(player))return false;
+            if(skillBuffered==slot){skillBuffered=-1;skillBufferTime=0;}
+            return true;
+        }
         private void BeginSkillAction(SkillDefinition s)
         {
             ClearCounterFractionalBonusR901();
+            if(IsBladeMaster){BeginBladeMasterSkill(s);return;}
             var support=NativeTerrain?SurfaceBelow(player.x,player.y+.05f):null;
             skillCastGround=new SkillGroundPoint(player.x,support==null?player.y:support.Y(player.x),support);
             lastGeyserX=float.NaN;
@@ -187,6 +201,7 @@ namespace ElswordPixel
         {if(SkillEvent("world-stop-"+at,at)){RequestWorldStop(duration);SkillTrace("skill-world-stop",null,0);}}
         private void ApplySkillSourceState(float dt)
         {
+            if(BmSkillActive){if(BmSkillInvulnerable)player.invincible=Math.Max(player.invincible,dt+.001f);if(actionSkill.id=="bm-sonic-slash")player.superArmor=Math.Max(player.superArmor,dt+.001f);return;}
             var s=SkillGeometry2016.State(player.clip);
             if(s.Invulnerable(skillPhaseTime))player.invincible=Math.Max(player.invincible,dt+.001f);
             foreach(var w in s.armor)if(skillPhaseTime>=w[0]&&skillPhaseTime<w[1])player.superArmor=Math.Max(player.superArmor,dt+.001f);
@@ -206,6 +221,10 @@ namespace ElswordPixel
         // actions become cancelable only after their final strike has committed.
         private SkillExit SkillRecoveryWindows()
         {
+            if(BmSkillActive){
+                if(actionSkill.id=="bm-sonic-slash")return skillPhaseTime>=BmRecoveryTime?SkillExit.Recovery:skillPhaseTime>=BmSonicFinishStart+.6f/1.25f?SkillExit.Dash:0;
+                return BmSourceExitWindows();
+            }
             float time=skillPhaseTime;
             switch(player.clip){
                 case "counter-stance": return time>.60f ? SkillExit.Recovery : 0;
@@ -266,9 +285,9 @@ namespace ElswordPixel
             if(actionSkill!=null&&(actionSkill.id=="rolling-smash"||actionSkill.id=="windmill"))player.vx=0;
             skillForwardBlocked=false;skillPhase="";skillPhaseTime=skillPhaseDuration=skillStop=skillPoseRootCarry=0;skillSlot=-1;skillEvents.Clear();skillMeleeHits.Clear();
         }
-        private void ResetSkillState(){ClearCounterFractionalBonusR901();skillAreas.Clear();skillDebuffs.Clear();mortalGroupNext.Clear();skillMagic=false;ArmageddonRemaining=SkillWorldStopRemaining=0;HyperEssence=3;SkillCastSerial=0;LastCastSkillId="";skillRandom=20160420;}
+        private void ResetSkillState(){bmStrikes.Clear();bmDashTargets.Clear();BloodyAccelRemaining=GigaDriveRemaining=0;ClearCounterFractionalBonusR901();skillAreas.Clear();skillDebuffs.Clear();mortalGroupNext.Clear();skillMagic=false;ArmageddonRemaining=SkillWorldStopRemaining=0;HyperEssence=3;SkillCastSerial=0;LastCastSkillId="";skillRandom=20160420;}
         private void ClearRoomSkillEffects()
-        {ClearCounterFractionalBonusR901();skillAreas.Clear();skillDebuffs.Clear();mortalGroupNext.Clear();SkillWorldStopRemaining=0;for(int i=effects.Count-1;i>=0;i--)if(effects[i].type!="iron-body"&&effects[i].type!="armageddon-blade")effects.RemoveAt(i);}
+        {bmStrikes.Clear();bmDashTargets.Clear();ClearCounterFractionalBonusR901();skillAreas.Clear();skillDebuffs.Clear();mortalGroupNext.Clear();SkillWorldStopRemaining=0;for(int i=effects.Count-1;i>=0;i--)if(effects[i].type!="iron-body"&&effects[i].type!="armageddon-blade")effects.RemoveAt(i);}
         private int ApplyPlayerDefense(int damage)
         {
             float multiplier=armor>0?ArmorDamageMultiplier:1;
@@ -277,14 +296,15 @@ namespace ElswordPixel
         }
         private int ModifyEnemyDamage(Enemy enemy,int damage,out bool critical)
         {
+            if(IsBladeMaster)damage=(int)Math.Round(damage*(BloodyAccelRemaining>0?1.2f:1)*(GigaDriveRemaining>0?1.2f:1));
             damage=CriticalDamage(damage,CriticalChance,out critical);
             var d=GetEnemyDebuff(enemy);
             if(d!=null&&enemy.invincible<=0&&d.stun>0&&d.stunHits>0&&--d.stunHits==0){d.stun=0;enemy.stun=Math.Min(enemy.stun,.1f);}
-            // Existing damage values are after a normalized demo defense of100.
-            // Source Armor Break multiplies that physical defense by .6:
-            // before/after mitigation ratio = (100+100)/(100+60) =1.25.
-            int plainPairDamageR1258;if(TryPlainPairDefenceAuthor2DR1258(enemy,damage,skillMagic,d!=null&&d.armorBreak>0,out plainPairDamageR1258))return plainPairDamageR1258;
-            return d!=null&&d.armorBreak>0&&!skillMagic?Math.Max(1,(int)Math.Round(damage*1.25f)):damage;
+            // Damage is normalized against 100 defense. LK leaves 60 defense;
+            // BM Armor Crash leaves 46. Magic does not use physical defense.
+            float defence=d!=null&&d.armorBreak>0&&!skillMagic?d.armorDefenceMultiplier:1;
+            int plainPairDamageR1258;if(TryPlainPairDefenceAuthor2DR1258(enemy,damage,skillMagic,defence,out plainPairDamageR1258))return plainPairDamageR1258;
+            return defence<1?Math.Max(1,(int)Math.Round(damage*2/(1+defence))):damage;
         }
         private bool TryCounterPlayerHit(int damage,float fromX,HitReaction reaction)
         {
@@ -388,6 +408,79 @@ namespace ElswordPixel
             }
             return false;
         }
+        private bool WindmillCrossesFloor(Enemy enemy)
+        {
+            if (!NativeTerrain) return false;
+
+            if (Grounded(player) && Grounded(enemy))
+            {
+                var playerFloor = SurfaceBelow(player.x, player.y + .05f, player.dropThrough > 0);
+                var enemyFloor = SurfaceBelow(enemy.x, enemy.y + .05f, enemy.dropThrough > 0, UsesNpcRoad(enemy));
+                if (playerFloor == enemyFloor) return false;
+                if (playerFloor != null && enemyFloor != null && !enemyFloor.npcOnly)
+                {
+                    // Different authored lines can be one continuous slope or a shallow step.
+                    var floor = TraceSkillGround(new SkillGroundPoint(player.x, player.y, playerFloor), enemy.x);
+                    if (Math.Abs(floor.X - enemy.x) <= .05f && Math.Abs(floor.Y - enemy.y) <= .08f) return false;
+                    if (Math.Abs(enemy.y - player.y) > NativeWalkStepHeight) return true;
+                }
+            }
+
+            // Feet just clear their support. Trace between them to catch a deck
+            // separating grounded and airborne bodies, including one-way platforms.
+            const float clearance = .08f;
+            float dx = enemy.x - player.x;
+            float dy = enemy.y - player.y;
+            foreach (var surface in CurrentRoom.surfaces)
+            {
+                if (surface.hamelDisabled || surface.npcOnly) continue;
+                float start = 0, end = 1;
+                if (dx == 0)
+                {
+                    if (player.x < surface.x1 || player.x > surface.x2) continue;
+                }
+                else
+                {
+                    float edge1 = (surface.x1 - player.x) / dx;
+                    float edge2 = (surface.x2 - player.x) / dx;
+                    start = Math.Max(start, Math.Min(edge1, edge2));
+                    end = Math.Min(end, Math.Max(edge1, edge2));
+                    if (start > end) continue;
+                }
+
+                float startGap = player.y + dy * start + clearance - surface.Y(player.x + dx * start);
+                float endGap = player.y + dy * end + clearance - surface.Y(player.x + dx * end);
+                if ((startGap < 0) != (endGap < 0)) return true;
+            }
+            return false;
+        }
+
+        private void PullSkillTargets(SkillArea area, float dt)
+        {
+            var shapes = SkillGeometry2016.Sample(area.mesh, area.age);
+            if (shapes == null) return;
+            float bottom = float.PositiveInfinity, top = float.NegativeInfinity;
+            for (int i = 0; i + 2 < shapes.Length; i += 3)
+            {
+                bottom = Math.Min(bottom, area.y + shapes[i + 1] - shapes[i + 2]);
+                top = Math.Max(top, area.y + shapes[i + 1] + shapes[i + 2]);
+            }
+
+            IEnumerable<Enemy> targets = area.wind ? (IEnumerable<Enemy>)area.nextHit.Keys : enemies;
+            float reach = area.wind ? 750 * SkillUnit : area.pullRange;
+            float step = (area.wind ? 1500 * SkillUnit : area.pullSpeed) * dt;
+            foreach (var enemy in targets)
+            {
+                if (!enemy.active || enemy.dormant || enemy.hp <= 0 || enemy.passive ||
+                    Math.Abs(enemy.x - area.x) >= reach || EnemyHasSuperArmor(enemy)) continue;
+                var bounds = EnemyBounds(enemy);
+                if (bounds.top < bottom || bounds.bottom > top || (area.wind && WindmillCrossesFloor(enemy))) continue;
+
+                float pull = Clamp(area.x - enemy.x, -step, step);
+                MoveAlongGround(enemy, Clamp(enemy.x + pull, 22, RoomWidth - 26));
+            }
+        }
+
         private int DealSkillHit(Enemy e,float damage,HitReaction reaction,float backX,float backY,float stun,bool magic=false,float attackerStop=0,float defenderStop=0,float mpGain=0)
         {
             float beforeMana=mana;skillMagic=magic;
@@ -398,6 +491,10 @@ namespace ElswordPixel
                 return result;
             } finally {skillMagic=false;}
         }
+        // Anchor repeats to their scheduled contact rather than the rounded
+        // simulation frame. An enemy that leaves and returns accrues no backlog.
+        private static float NextSkillContact(float now,float previousDue,float repeat)
+        {return (previousDue>0 && now-previousDue<=.05001f?previousDue:now)+repeat;}
         private void EvaluateSkillArea(SkillArea a)
         {
             if(a.age<a.start||a.age>a.end)return;
@@ -405,18 +502,18 @@ namespace ElswordPixel
             {
                 if(!e.active||e.dormant||(e.passive&&!CoreHardBuffDeviceDamageableR1417(e)&&!IsPeitaCrossbow(e)&&!IsRegionHitFixture(e))||e.hp<=0)continue;
                 float next;if(a.nextHit.TryGetValue(e,out next)&&(a.repeat<=0||a.age+0.00001f<next))continue;
-                if(a.grouped&&mortalGroupNext.TryGetValue(e,out next)&&elapsed<next)continue;
-                if(!MeshIntersects(a,e))continue;
+                if(a.grouped&&mortalGroupNext.TryGetValue(e,out float groupDue)&&elapsed<groupDue)continue;
+                if(!MeshIntersects(a,e)||a.wind&&WindmillCrossesFloor(e))continue;
                 bool statusOnly=a.damage==0;if(statusOnly&&(e.invincible>0||EnemyInitialHurtboxHiddenV25(e)||EnemyHasNpcInvincibility(e)))continue;
                 float statusStun=a.stun>0&&!EnemyHasSuperArmor(e)&&!CoreHardShieldGuardingR1417(e,player.x)&&SkillRandom()<=a.stunChance?a.stun:0;
                 int dealt=statusOnly?0:DealSkillHit(e,a.damage,a.reaction,a.backX,a.backY,statusStun,a.magic,0,a.defenderStop,a.mpGain);if(!statusOnly&&dealt<=0)continue;
                 if(statusOnly&&statusStun>0&&e.state!=CombatState.Knockdown&&e.state!=CombatState.GettingUp){e.stun=Math.Max(e.stun,statusStun);e.state=CombatState.Hurt;e.clip="hurt";e.vx=0;e.hitPause=Math.Max(e.hitPause,a.defenderStop);}
                 SkillTrace((statusOnly?"skill-control:":"skill-hit:")+a.mesh,e,dealt);
                 if(a.skill=="double-slash" && dealt>0)DoubleSlashContact(a,e,next);
-                a.nextHit[e]=a.age+Math.Max(.001f,a.repeat);
+                a.nextHit[e]=NextSkillContact(a.age,next,Math.Max(.001f,a.repeat));
                 if(a.grouped)mortalGroupNext[e]=elapsed+a.repeat;
                 var d=Debuff(e);
-                if(a.burn>0){d.burn=a.burn;d.burnPower=a.burnPower;if(d.burnTick<=0)d.burnTick=1;}
+                if(a.burn>0)ApplySkillBurn(d,a.burn,a.burnPower);
                 if(statusStun>0){d.stun=statusStun;d.stunHits=a.stunHits;}
                 if(a.accuracy>0)d.accuracy=a.accuracy;
                 if(a.mortalTrail)d.knockdownGauge=Math.Max(0,d.knockdownGauge-10);
@@ -438,27 +535,47 @@ namespace ElswordPixel
                 (bounds.left+bounds.right)*.5f,(bounds.bottom+bounds.top)*.5f,1,1);
             effect.facing=area.facing;
         }
-        private void ApplyBurnTick(Enemy e)
+        private static void ApplySkillBurn(SkillDebuff status,float duration,float power)
+        {
+            // Repeated hits extend an active burn without delaying its next tick.
+            // Weak residual flames cannot downgrade the stronger direct hit.
+            if(status.burn<=0)status.burnTick=1;
+            else if(status.burnPower>power)return;
+            status.burn=duration;status.burnPower=power;
+        }
+        private void ApplyBurnTick(Enemy e){ApplyStatusResourceTick(e,Debuff(e).burnPower,"skill-burn");}
+        private void ApplyStatusResourceTick(Enemy e,float power,string trace)
         {
             // BBT_CHANGE_NOW_HP_PER_SECOND uses a resource delta, not the
             // attack pipeline: no combo, knockdown reduction, armor, stun-hit
             // finalizer or invincibility test is involved in this tick.
-            int delta=Math.Min((int)Math.Ceiling(e.hp),(int)Math.Round(Debuff(e).burnPower*SkillAttackPower));
-            if(delta<=0)return;e.hp=Math.Max(0,e.hp-delta);SpawnDamageNumber(e,delta,false);SkillTrace("skill-burn",e,delta);PlainPairAfterBurnResourceDeltaR1258(e,delta);
-            if(e.hp<=0){e.state=CombatState.Dead;e.clip="death";e.clock=0;e.stun=0;kills++;stageKills++;}
+            int delta=Math.Min((int)Math.Ceiling(e.hp),(int)Math.Round(power*SkillAttackPower));
+            if(delta<=0)return;e.hp=Math.Max(0,e.hp-delta);SpawnDamageNumber(e,delta,false);SkillTrace(trace,e,delta);PlainPairAfterBurnResourceDeltaR1258(e,delta);
+            if(e.hp<=0){
+                // A damage-over-time tick can land well after the hit that applied it.
+                // Choose the death pose from the victim's current support.
+                e.originalHitAirV45=!Grounded(e);
+                e.state=CombatState.Dead;e.clip="death";e.clock=0;e.stun=0;
+                fairyRearReactionsV34.Remove(e);
+                InterruptNpcAction(e);
+                kills++;stageKills++;
+            }
         }
         private void TickSkillEffects(float dt)
         {
+            if(actionSkill!=null||skillAreas.Count>0||bmStrikes.Count>0)activeHitBoxes.Clear();
+            TickBladeMasterEffects(dt);
             ArmageddonRemaining=Math.Max(0,ArmageddonRemaining-dt);SkillWorldStopRemaining=Math.Max(0,SkillWorldStopRemaining-dt);
             // Hitstop freezes the source action clock. Its invincibility and
             // armor windows must therefore remain in force during that pause.
             if(actionSkill!=null)ApplySkillSourceState(dt);
-            if(actionSkill!=null||skillAreas.Count>0)activeHitBoxes.Clear();
             foreach(var effect in effects)if(effect.followPlayer){effect.x=player.x+player.facing*effect.offsetX;effect.y=player.y+effect.offsetY;effect.facing=player.facing;if(effect.type=="iron-body"&&effect.phase==0&&effect.age>=.4f){effect.phase=1;effect.age=0;effect.lifetime=armor;}}
             foreach(var pair in skillDebuffs)
             {
                 var e=pair.Key;var d=pair.Value;if(e.hitPause>0)continue;d.armorBreak=Math.Max(0,d.armorBreak-dt);d.stun=Math.Max(0,d.stun-dt);d.accuracy=Math.Max(0,d.accuracy-dt);
                 if(d.stun>0&&e.hp>0&&!EnemyHasSuperArmor(e)&&!EnemyInitialHurtboxHiddenV25(e)&&!EnemyHasNpcInvincibility(e)&&e.state!=CombatState.Knockdown&&e.state!=CombatState.GettingUp){e.stun=Math.Max(e.stun,d.stun);e.state=CombatState.Hurt;e.clip="hurt";}
+                if(d.bleed>0&&e.hp>0){d.bleed=Math.Max(0,d.bleed-dt);d.bleedTick-=dt;if(d.bleedTick<=0){d.bleedTick+=1;ApplyStatusResourceTick(e,Math.Max(1,d.bleedStacks)*.5f,"skill-bleed");}if(d.bleed<=0)d.bleedStacks=0;}
+                if(d.injury>0&&e.hp>0){d.injury=Math.Max(0,d.injury-dt);d.injuryTick-=dt;if(d.injuryTick<=0){d.injuryTick+=1;ApplyStatusResourceTick(e,d.injuryPower,"skill-injury");}}
                 if(d.burn>0&&e.hp>0)
                 {
                     d.burn=Math.Max(0,d.burn-dt);d.burnTick-=dt;
@@ -467,8 +584,10 @@ namespace ElswordPixel
             }
             for(int i=skillAreas.Count-1;i>=0;i--)
             {
-                var a=skillAreas[i];a.age+=dt;
-                if(a.age>a.life){skillAreas.RemoveAt(i);continue;}
+                var a=skillAreas[i];
+                if(a.age>=a.life){skillAreas.RemoveAt(i);continue;}
+                float previousAge=a.age;
+                a.age=Math.Min(a.life,a.age+dt);
                 if(a.follow){a.x=player.x+a.offsetX*player.facing;a.y=player.y+a.offsetY;a.facing=player.facing;}
                 else{a.x=a.birthX+a.vx*Math.Min(a.age,a.moveUntil);a.y=a.birthY+a.vy*Math.Min(a.age,a.moveUntil);}
                 if(a.mesh=="triple-primary")a.y=a.birthY+(-1200*Math.Min(a.age,.1f)+1200*Clamp(a.age-.455f,0,.1f))*SkillUnit;
@@ -496,11 +615,17 @@ namespace ElswordPixel
                 }
                 if(a.age>=a.start&&a.age<=a.end)
                 {var shapes=SkillGeometry2016.Sample(a.mesh,a.age);if(shapes!=null)for(int h=0;h+2<shapes.Length;h+=3){float x=a.x+shapes[h]*a.facing,y=a.y+shapes[h+1],r=shapes[h+2];activeHitBoxes.Add(new AttackBox{left=x-r,right=x+r,bottom=y-r,top=y+r,shape="skill:"+a.mesh,windowIndex=-1});}}
-                EvaluateSkillArea(a);
-                if(a.wind)foreach(var e in a.nextHit.Keys)if(e.hp>0&&!e.passive&&Math.Abs(e.x-a.x)<750*SkillUnit&&!EnemyHasSuperArmor(e))
-                {float pull=Clamp(a.x-e.x,-1500*SkillUnit*dt,1500*SkillUnit*dt);MoveAlongGround(e,Clamp(e.x+pull,22,RoomWidth-26));}
-                if(a.pullSpeed>0)foreach(var e in enemies)if(e.active&&e.hp>0&&!e.passive&&Math.Abs(e.x-a.x)<a.pullRange&&!EnemyHasSuperArmor(e))
-                {float pull=Clamp(a.x-e.x,-a.pullSpeed*dt,a.pullSpeed*dt);MoveAlongGround(e,Clamp(e.x+pull,22,RoomWidth-26));}
+                // Static repeating meshes have one authored pose per 60 Hz sample.
+                // Visit each pose once, including both poses of a 30 Hz packet.
+                if(a.repeat>0&&!a.follow&&!a.grouped&&!a.sand&&a.vx==0&&a.vy==0&&a.mesh!="triple-primary"){
+                    float current=a.age;
+                    int last=(int)Math.Floor(current*60+.0001f);
+                    for(int frame=(int)Math.Floor(previousAge*60+.0001f)+1;frame<=last;frame++){
+                        a.age=frame/60f;EvaluateSkillArea(a);
+                    }
+                    a.age=current;
+                }else EvaluateSkillArea(a);
+                if(a.wind || a.pullSpeed>0)PullSkillTargets(a,dt);
             }
         }
         private void FollowArea(SkillArea a,float x,float y){a.follow=true;a.offsetX=x;a.offsetY=y;}
@@ -570,11 +695,11 @@ namespace ElswordPixel
             {
                 bool contact=false;float from=Math.Max(start,skillPreviousTime),to=Math.Min(end,skillPhaseTime);int samples=Math.Max(1,(int)Math.Ceiling((to-from)*actionTiming.fps*3));
                 for(int step=0;step<=samples&&!contact;step++){float sample=from+(to-from)*step/samples;if(player.clip=="rolling-loop")sample%=.266666667f/1.5f;foreach(var part in parts)if(SkillPartIntersects(e,sample,part)){contact=true;break;}}
-                float next;if(!e.active||e.dormant||e.hp<=0||(e.passive&&!IsRegionHitFixture(e))||(! (repeat>0)&&skillMeleeHits.Contains(e))||repeat>0&&skillMeleeNext.TryGetValue(e,out next)&&skillPhaseTime<next||!contact)continue;
+                float next=0;if(!e.active||e.dormant||e.hp<=0||(e.passive&&!IsRegionHitFixture(e))||(! (repeat>0)&&skillMeleeHits.Contains(e))||repeat>0&&skillMeleeNext.TryGetValue(e,out next)&&skillPhaseTime<next||!contact)continue;
                 int dealt=DealSkillHit(e,damage,reaction,bx*SkillUnit,by*SkillUnit,stun,false,attStop>0?attStop:actionSkill.id=="kick"?.1f:0,defStop>0?defStop:actionSkill.id=="kick"?.2f:actionSkill.id=="armor-break"?.1f:0,mpGain>=0?mpGain:actionSkill.id=="kick"?1.5f:actionSkill.id=="armor-break"?3:.25f);if(dealt<=0)continue;
                 SkillTrace("skill-hit:foot-or-sword",e,dealt);
                 skillMeleeHits.Add(e);
-                skillMeleeNext[e]=skillPhaseTime+repeat;
+                skillMeleeNext[e]=NextSkillContact(skillPhaseTime,next,repeat);
                 if(debuff=="armor"){
                     Debuff(e).armorBreak=7;
                     var body=EnemyBlockingBounds(e);
@@ -586,6 +711,7 @@ namespace ElswordPixel
         private void TickSkillAction(float dt,Input input)
         {
             if(actionSkill==null)return;
+            if(IsBladeMaster){TickBladeMasterSkill(dt,input);return;}
             if(skillStop>0){ApplySkillSourceState(dt);float frozen=Math.Min(dt,skillStop);skillStop=Math.Max(0,skillStop-frozen);dt-=frozen;player.clock=skillPhaseTime;if(dt<=.000001f)return;}
             skillPreviousTime=skillPhaseTime;skillPhaseTime+=dt;player.clock=skillPhaseTime;
             ApplySkillSourceState(dt);

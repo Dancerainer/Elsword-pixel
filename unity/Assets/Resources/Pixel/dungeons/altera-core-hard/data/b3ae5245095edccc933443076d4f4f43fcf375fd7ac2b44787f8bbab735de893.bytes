@@ -1,0 +1,15 @@
+{
+  "schema": "core-hard-source-protection-v21",
+  "sourceDifficulty": "Hard",
+  "dungeonId": "DI_ALTERA_CORE_HARD",
+  "enumValue": 1,
+  "npcLevel": 37,
+  "phase1RulesSha256": "863c195c11bd11aef5c7a57bddbf0e05a27590369b7fbcf5e7b9d72675f5ae72",
+  "phase1MechanismsSha256": "ef37ff6b1f5d03ab3e804dcf4502d1de856ceed72ac80974622edb5d6f2eabf0",
+  "phase1CoreAfterSha256": "128574a9b783993bd74e02a976d467c085c306bd7d468818a1d6144681999ec8",
+  "clockPolicy": "loop-source-pose-mod-duration;unwrapped-callback-clock-retained;native-ABI-unexecuted",
+  "aiPolicy": "retain-current-source-AI-flag-on-actual-hit-for-exact-Core-managed-actors",
+  "enabled": true,
+  "nativeExecuted": false,
+  "runtimeAdmitted": false
+}

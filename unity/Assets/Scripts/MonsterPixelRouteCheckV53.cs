@@ -37,10 +37,7 @@ namespace ElswordPixel {
         internal readonly Report report=new Report();internal string output;internal bool suppressDrawWitness;DemoScene scene;bool done;double started;RenderTexture reviewTarget;Texture2D reviewReadback;readonly Dictionary<string,DrawRow> draws=new Dictionary<string,DrawRow>();readonly HashSet<Enemy> originalBirths=new HashSet<Enemy>();
         readonly HashSet<Enemy> observedActors=new HashSet<Enemy>(),observedDynamic=new HashSet<Enemy>();internal RouteRow current;
         internal static readonly string[] Routes={"tree","ruins","swamp","dark-forest","banthus-cave","underground-waterway","wally-castle-outskirts","wally-castle-center","dragon-road","besma-lake","besma-lake-night","besma-dragon-nest","bethma-richie-mine","bethma-cargo-airship","altera-plain","altera-plain-recycle","altera-battle-airship","altera-below-tunnel","altera-nasod-factory","altera-core-hard"};
-#if UNITY_EDITOR
-        [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)]
-#endif
-        static void Attach(){
+        [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)]static void Attach(){
             var args=Environment.GetCommandLineArgs();int flag=Array.IndexOf(args,"--monster-pixel-route-review");if(flag<0)return;
             if(flag+1>=args.Length)throw new ArgumentException("--monster-pixel-route-review requires output");
             var run=new GameObject("Monster pixel actual route observer V53").AddComponent<MonsterPixelRouteCheckV53>();run.output=Path.GetFullPath(args[flag+1]);Directory.CreateDirectory(run.output);Application.runInBackground=true;

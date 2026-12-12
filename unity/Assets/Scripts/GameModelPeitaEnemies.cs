@@ -267,6 +267,33 @@ namespace ElswordPixel
             return true;
         }
 
+        bool CanDescendToward(Enemy e, float targetY)
+        {
+            var here=Surface(e.groundLine);
+            if (here==null || !here.platform || !Grounded(e)) return false;
+            var lower=SurfaceBelow(e.x,e.y-1,false,UsesNpcRoad(e));
+            if (lower==null || IsFallSurface(lower)) return false;
+            float height=lower.Y(e.x);
+            return height>=targetY-44 && e.y-height>=8;
+        }
+
+        bool TryPeitaPlatformDescent(Enemy e, PeitaBehaviorRow row, float dx)
+        {
+            if (!NativeTerrain || row.walkSpeed <= 0 || e.state != CombatState.Normal || player.hp <= 0 ||
+                e.y-player.y < (row.boss ? 70 : 44) || Math.Abs(dx) > row.reach ||
+                e.kind == "cuttysark" || e.kind == "gargoyle_stone" ||
+                e.kind == "fly_lantern" || e.kind == "fly_lantern_thunder") return false;
+            if (!Grounded(player)) return false;
+            // A launch may leave a ground attacker directly above the hero.
+            // Drop one platform only where there is a safe floor underneath.
+            var targetFloor=Surface(player.groundLine);
+            if (targetFloor==null || IsFallSurface(targetFloor) || !CanDescendToward(e,player.y)) return false;
+            BeginPlatformDrop(e);
+            e.vx=0;e.vy=-20;e.state=CombatState.Airborne;
+            PeitaPose(e,"idle");
+            return true;
+        }
+
         bool TickPeitaEnemy(Enemy e, float dt)
         {
             PeitaBehaviorRow row;
@@ -314,6 +341,7 @@ namespace ElswordPixel
             }
             e.cooldown -= dt;
             e.facing = dx >= 0 ? 1 : -1;
+            if (TryPeitaPlatformDescent(e,row,dx)) return true;
             if (Math.Abs(dx) <= row.reach && Math.Abs(player.y-e.y) < (row.boss ? 76 : 48) && e.cooldown <= 0) {
                 var choices=state.gardenRage ? row.enragedActions : row.actions;
                 var a = PickPeitaAttack(e,choices);

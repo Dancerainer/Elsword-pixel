@@ -1,0 +1,4041 @@
+{
+  "schema": "altera-airship-source-visual-v19",
+  "unit": 0.28,
+  "runtimeAdmitted": false,
+  "runtimeReady": false,
+  "particles": [
+    {
+      "id": "DamageImpactCoreRed",
+      "texture": "textures/Damage_Center-35030c8408.png",
+      "particleType": "PT_3D_PLANE",
+      "billboardType": "BT_ALL",
+      "lifetime": [
+        0.4,
+        0.4
+      ],
+      "rate": [
+        100.0,
+        100.0
+      ],
+      "capacity": 10,
+      "triggerTime": 0,
+      "triggerCount": 1,
+      "drawCount": 1,
+      "layer": 14,
+      "radius": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "gravity": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gravityRanges": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sourceBlend": "D3DBLEND_SRCALPHA",
+      "destinationBlend": "D3DBLEND_DESTALPHA",
+      "useLand": false,
+      "curves": [
+        {
+          "property": "Color",
+          "start": 0.0,
+          "end": 0.0,
+          "fade": false,
+          "ranges": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "property": "Size",
+          "start": 0.0,
+          "end": 0.0,
+          "fade": false,
+          "ranges": [
+            256.0,
+            256.0,
+            256.0,
+            256.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "property": "Size",
+          "start": 0.0,
+          "end": 0.4,
+          "fade": true,
+          "ranges": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            1.0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "DamageImpactRed",
+      "texture": "textures/Star-ad155d522e.png",
+      "particleType": "PT_3D_PLANE",
+      "billboardType": "BT_ALL",
+      "lifetime": [
+        0.2,
+        0.4
+      ],
+      "rate": [
+        100.0,
+        200.0
+      ],
+      "capacity": 20,
+      "triggerTime": 0,
+      "triggerCount": 1,
+      "drawCount": 1,
+      "layer": 14,
+      "radius": [
+        -10.0,
+        10.0,
+        -10.0,
+        10.0,
+        -10.0,
+        10.0
+      ],
+      "gravity": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gravityRanges": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sourceBlend": "D3DBLEND_SRCALPHA",
+      "destinationBlend": "D3DBLEND_DESTALPHA",
+      "useLand": false,
+      "curves": [
+        {
+          "property": "Color",
+          "start": 0.0,
+          "end": 0.0,
+          "fade": false,
+          "ranges": [
+            0.3,
+            1.0,
+            0.3,
+            1.0,
+            0.3,
+            1.0,
+            100.0,
+            100.0
+          ]
+        },
+        {
+          "property": "Color",
+          "start": 0.0,
+          "end": 0.4,
+          "fade": true,
+          "ranges": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "property": "Size",
+          "start": 0.0,
+          "end": 0.0,
+          "fade": false,
+          "ranges": [
+            128.0,
+            128.0,
+            128.0,
+            128.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "property": "Size",
+          "start": 0.0,
+          "end": 0.4,
+          "fade": true,
+          "ranges": [
+            32.0,
+            32.0,
+            32.0,
+            32.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "property": "Velocity",
+          "start": 0.0,
+          "end": 0.0,
+          "fade": false,
+          "ranges": [
+            -1500.0,
+            1500.0,
+            -1500.0,
+            1500.0,
+            -1500.0,
+            1500.0
+          ]
+        },
+        {
+          "property": "Velocity",
+          "start": 0.0,
+          "end": 0.4,
+          "fade": true,
+          "ranges": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "property": "Rotate",
+          "start": 0.0,
+          "end": 0.0,
+          "fade": false,
+          "ranges": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            360.0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "DamageImpactRingRed",
+      "texture": "textures/Damage_Ling-1480c4694a.png",
+      "particleType": "PT_3D_PLANE",
+      "billboardType": "BT_ALL",
+      "lifetime": [
+        0.4,
+        0.4
+      ],
+      "rate": [
+        100.0,
+        200.0
+      ],
+      "capacity": 10,
+      "triggerTime": 0,
+      "triggerCount": 1,
+      "drawCount": 1,
+      "layer": 14,
+      "radius": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "gravity": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gravityRanges": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sourceBlend": "D3DBLEND_SRCALPHA",
+      "destinationBlend": "D3DBLEND_DESTALPHA",
+      "useLand": false,
+      "curves": [
+        {
+          "property": "Color",
+          "start": 0.0,
+          "end": 0.0,
+          "fade": false,
+          "ranges": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "property": "Color",
+          "start": 0.0,
+          "end": 0.4,
+          "fade": true,
+          "ranges": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "property": "Size",
+          "start": 0.0,
+          "end": 0.0,
+          "fade": false,
+          "ranges": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "property": "Size",
+          "start": 0.0,
+          "end": 0.4,
+          "fade": true,
+          "ranges": [
+            384.0,
+            384.0,
+            384.0,
+            384.0,
+            1.0,
+            1.0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "DamageImpactSlashRed",
+      "texture": "textures/Damage_Line-8d328ee9dc.png",
+      "particleType": "PT_3D_PLANE",
+      "billboardType": "BT_ALL",
+      "lifetime": [
+        0.2,
+        0.2
+      ],
+      "rate": [
+        50.0,
+        50.0
+      ],
+      "capacity": 20,
+      "triggerTime": 0,
+      "triggerCount": 1,
+      "drawCount": 1,
+      "layer": 14,
+      "radius": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "gravity": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gravityRanges": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sourceBlend": "D3DBLEND_SRCALPHA",
+      "destinationBlend": "D3DBLEND_ONE",
+      "useLand": false,
+      "curves": [
+        {
+          "property": "Color",
+          "start": 0.0,
+          "end": 0.0,
+          "fade": false,
+          "ranges": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "property": "Color",
+          "start": 0.0,
+          "end": 0.2,
+          "fade": true,
+          "ranges": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            0.6,
+            0.6
+          ]
+        },
+        {
+          "property": "Size",
+          "start": 0.0,
+          "end": 0.0,
+          "fade": false,
+          "ranges": [
+            1024.0,
+            2048.0,
+            768.0,
+            1280.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "property": "Size",
+          "start": 0.0,
+          "end": 0.2,
+          "fade": true,
+          "ranges": [
+            512.0,
+            768.0,
+            0.0,
+            0.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "property": "Rotate",
+          "start": 0.0,
+          "end": 0.0,
+          "fade": false,
+          "ranges": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            120.0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "FireDamageImpact",
+      "texture": "textures/star1-c207645850.png",
+      "particleType": "PT_3D_PLANE",
+      "billboardType": "BT_ALL",
+      "lifetime": [
+        0.2,
+        0.4
+      ],
+      "rate": [
+        100.0,
+        200.0
+      ],
+      "capacity": 20,
+      "triggerTime": 0,
+      "triggerCount": 1,
+      "drawCount": 2,
+      "layer": 14,
+      "radius": [
+        -10.0,
+        10.0,
+        -10.0,
+        10.0,
+        -10.0,
+        10.0
+      ],
+      "gravity": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gravityRanges": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sourceBlend": "D3DBLEND_SRCALPHA",
+      "destinationBlend": "D3DBLEND_DESTALPHA",
+      "useLand": false,
+      "curves": [
+        {
+          "property": "Color",
+          "start": 0.0,
+          "end": 0.0,
+          "fade": false,
+          "ranges": [
+            0.3,
+            1.0,
+            0.3,
+            1.0,
+            0.3,
+            1.0,
+            100.0,
+            100.0
+          ]
+        },
+        {
+          "property": "Color",
+          "start": 0.0,
+          "end": 0.4,
+          "fade": true,
+          "ranges": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "property": "Size",
+          "start": 0.0,
+          "end": 0.0,
+          "fade": false,
+          "ranges": [
+            64.0,
+            64.0,
+            64.0,
+            64.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "property": "Size",
+          "start": 0.0,
+          "end": 0.4,
+          "fade": true,
+          "ranges": [
+            32.0,
+            32.0,
+            32.0,
+            32.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "property": "Velocity",
+          "start": 0.0,
+          "end": 0.0,
+          "fade": false,
+          "ranges": [
+            -1500.0,
+            1500.0,
+            -1500.0,
+            1500.0,
+            -1500.0,
+            1500.0
+          ]
+        },
+        {
+          "property": "Velocity",
+          "start": 0.0,
+          "end": 0.4,
+          "fade": true,
+          "ranges": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "property": "Rotate",
+          "start": 0.0,
+          "end": 0.0,
+          "fade": false,
+          "ranges": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            360.0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "FireDamageImpactCore",
+      "texture": "textures/Arme_Damage_Center-78207cabb8.png",
+      "particleType": "PT_3D_PLANE",
+      "billboardType": "BT_ALL",
+      "lifetime": [
+        0.4,
+        0.4
+      ],
+      "rate": [
+        100.0,
+        200.0
+      ],
+      "capacity": 20,
+      "triggerTime": 0,
+      "triggerCount": 1,
+      "drawCount": 2,
+      "layer": 14,
+      "radius": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "gravity": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gravityRanges": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sourceBlend": "D3DBLEND_SRCALPHA",
+      "destinationBlend": "D3DBLEND_DESTALPHA",
+      "useLand": false,
+      "curves": [
+        {
+          "property": "Color",
+          "start": 0.0,
+          "end": 0.0,
+          "fade": false,
+          "ranges": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            100.0,
+            100.0
+          ]
+        },
+        {
+          "property": "Color",
+          "start": 0.0,
+          "end": 0.4,
+          "fade": true,
+          "ranges": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "property": "Size",
+          "start": 0.0,
+          "end": 0.0,
+          "fade": false,
+          "ranges": [
+            512.0,
+            512.0,
+            512.0,
+            512.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "property": "Size",
+          "start": 0.0,
+          "end": 0.4,
+          "fade": true,
+          "ranges": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            1.0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "FireDamageImpactCoreRed",
+      "texture": "textures/Arme_Damage_Center-78207cabb8.png",
+      "particleType": "PT_3D_PLANE",
+      "billboardType": "BT_ALL",
+      "lifetime": [
+        0.4,
+        0.4
+      ],
+      "rate": [
+        100.0,
+        200.0
+      ],
+      "capacity": 10,
+      "triggerTime": 0,
+      "triggerCount": 1,
+      "drawCount": 1,
+      "layer": 14,
+      "radius": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "gravity": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gravityRanges": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sourceBlend": "D3DBLEND_SRCALPHA",
+      "destinationBlend": "D3DBLEND_DESTALPHA",
+      "useLand": false,
+      "curves": [
+        {
+          "property": "Color",
+          "start": 0.0,
+          "end": 0.0,
+          "fade": false,
+          "ranges": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "property": "Size",
+          "start": 0.0,
+          "end": 0.0,
+          "fade": false,
+          "ranges": [
+            512.0,
+            512.0,
+            512.0,
+            512.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "property": "Size",
+          "start": 0.0,
+          "end": 0.4,
+          "fade": true,
+          "ranges": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            1.0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "FireDamageImpactRed",
+      "texture": "textures/star2-bd6213b438.png",
+      "particleType": "PT_3D_PLANE",
+      "billboardType": "BT_ALL",
+      "lifetime": [
+        0.2,
+        0.4
+      ],
+      "rate": [
+        100.0,
+        200.0
+      ],
+      "capacity": 20,
+      "triggerTime": 0,
+      "triggerCount": 1,
+      "drawCount": 2,
+      "layer": 14,
+      "radius": [
+        -10.0,
+        10.0,
+        -10.0,
+        10.0,
+        -10.0,
+        10.0
+      ],
+      "gravity": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gravityRanges": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sourceBlend": "D3DBLEND_SRCALPHA",
+      "destinationBlend": "D3DBLEND_DESTALPHA",
+      "useLand": false,
+      "curves": [
+        {
+          "property": "Color",
+          "start": 0.0,
+          "end": 0.0,
+          "fade": false,
+          "ranges": [
+            0.3,
+            1.0,
+            0.3,
+            1.0,
+            0.3,
+            1.0,
+            100.0,
+            100.0
+          ]
+        },
+        {
+          "property": "Color",
+          "start": 0.0,
+          "end": 0.4,
+          "fade": true,
+          "ranges": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "property": "Size",
+          "start": 0.0,
+          "end": 0.0,
+          "fade": false,
+          "ranges": [
+            128.0,
+            128.0,
+            128.0,
+            128.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "property": "Size",
+          "start": 0.0,
+          "end": 0.4,
+          "fade": true,
+          "ranges": [
+            32.0,
+            32.0,
+            32.0,
+            32.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "property": "Velocity",
+          "start": 0.0,
+          "end": 0.0,
+          "fade": false,
+          "ranges": [
+            -1500.0,
+            1500.0,
+            -1500.0,
+            1500.0,
+            -1500.0,
+            1500.0
+          ]
+        },
+        {
+          "property": "Velocity",
+          "start": 0.0,
+          "end": 0.4,
+          "fade": true,
+          "ranges": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "property": "Rotate",
+          "start": 0.0,
+          "end": 0.0,
+          "fade": false,
+          "ranges": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            360.0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "FireDamageImpactRingRed",
+      "texture": "textures/Arme_Damage_Ring-38fda3a9ec.png",
+      "particleType": "PT_3D_PLANE",
+      "billboardType": "BT_ALL",
+      "lifetime": [
+        0.4,
+        0.4
+      ],
+      "rate": [
+        100.0,
+        200.0
+      ],
+      "capacity": 10,
+      "triggerTime": 0,
+      "triggerCount": 1,
+      "drawCount": 1,
+      "layer": 14,
+      "radius": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "gravity": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gravityRanges": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sourceBlend": "D3DBLEND_SRCALPHA",
+      "destinationBlend": "D3DBLEND_DESTALPHA",
+      "useLand": false,
+      "curves": [
+        {
+          "property": "Color",
+          "start": 0.0,
+          "end": 0.0,
+          "fade": false,
+          "ranges": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "property": "Color",
+          "start": 0.0,
+          "end": 0.4,
+          "fade": true,
+          "ranges": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "property": "Size",
+          "start": 0.0,
+          "end": 0.0,
+          "fade": false,
+          "ranges": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "property": "Size",
+          "start": 0.0,
+          "end": 0.4,
+          "fade": true,
+          "ranges": [
+            768.0,
+            768.0,
+            768.0,
+            768.0,
+            1.0,
+            1.0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "FireDamageImpactSlash",
+      "texture": "textures/Arme_Critical-ab54b7572e.png",
+      "particleType": "PT_3D_PLANE",
+      "billboardType": "BT_ALL",
+      "lifetime": [
+        0.2,
+        0.2
+      ],
+      "rate": [
+        100.0,
+        200.0
+      ],
+      "capacity": 20,
+      "triggerTime": 0,
+      "triggerCount": 1,
+      "drawCount": 2,
+      "layer": 14,
+      "radius": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "gravity": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gravityRanges": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sourceBlend": "D3DBLEND_SRCALPHA",
+      "destinationBlend": "D3DBLEND_ONE",
+      "useLand": false,
+      "curves": [
+        {
+          "property": "Color",
+          "start": 0.0,
+          "end": 0.0,
+          "fade": false,
+          "ranges": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "property": "Color",
+          "start": 0.0,
+          "end": 0.2,
+          "fade": true,
+          "ranges": [
+            0.7,
+            0.7,
+            0.7,
+            0.7,
+            1.0,
+            1.0,
+            0.3,
+            0.3
+          ]
+        },
+        {
+          "property": "Size",
+          "start": 0.0,
+          "end": 0.0,
+          "fade": false,
+          "ranges": [
+            256.0,
+            3328.0,
+            0.4,
+            0.4,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "property": "Size",
+          "start": 0.0,
+          "end": 0.2,
+          "fade": true,
+          "ranges": [
+            768.0,
+            1024.0,
+            0.0,
+            0.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "property": "Rotate",
+          "start": 0.0,
+          "end": 0.0,
+          "fade": false,
+          "ranges": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            120.0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "FireDamageImpactSlashRed",
+      "texture": "textures/Arme_Critical-ab54b7572e.png",
+      "particleType": "PT_3D_PLANE",
+      "billboardType": "BT_ALL",
+      "lifetime": [
+        0.2,
+        0.2
+      ],
+      "rate": [
+        50.0,
+        50.0
+      ],
+      "capacity": 20,
+      "triggerTime": 0,
+      "triggerCount": 1,
+      "drawCount": 2,
+      "layer": 14,
+      "radius": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "gravity": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gravityRanges": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sourceBlend": "D3DBLEND_SRCALPHA",
+      "destinationBlend": "D3DBLEND_ONE",
+      "useLand": false,
+      "curves": [
+        {
+          "property": "Color",
+          "start": 0.0,
+          "end": 0.0,
+          "fade": false,
+          "ranges": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "property": "Color",
+          "start": 0.01,
+          "end": 0.03,
+          "fade": true,
+          "ranges": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "property": "Color",
+          "start": 0.1,
+          "end": 0.2,
+          "fade": true,
+          "ranges": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            0.6,
+            0.6
+          ]
+        },
+        {
+          "property": "Size",
+          "start": 0.0,
+          "end": 0.0,
+          "fade": false,
+          "ranges": [
+            1300.0,
+            2000.0,
+            836.0,
+            1360.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "property": "Size",
+          "start": 0.0,
+          "end": 0.2,
+          "fade": true,
+          "ranges": [
+            600.0,
+            836.0,
+            0.0,
+            0.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "property": "Rotate",
+          "start": 0.0,
+          "end": 0.0,
+          "fade": false,
+          "ranges": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            120.0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "FireDamageSmoke",
+      "texture": "textures/Arme_smoke-d106bc56cc.png",
+      "particleType": "PT_3D_PLANE",
+      "billboardType": "BT_ALL",
+      "lifetime": [
+        0.2,
+        0.2
+      ],
+      "rate": [
+        50.0,
+        100.0
+      ],
+      "capacity": 20,
+      "triggerTime": 0,
+      "triggerCount": 1,
+      "drawCount": 1,
+      "layer": 14,
+      "radius": [
+        -50.0,
+        50.0,
+        -50.0,
+        50.0,
+        -50.0,
+        50.0
+      ],
+      "gravity": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gravityRanges": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sourceBlend": "D3DBLEND_SRCALPHA",
+      "destinationBlend": "D3DBLEND_INVSRCALPHA",
+      "useLand": false,
+      "curves": [
+        {
+          "property": "Color",
+          "start": 0.0,
+          "end": 0.2,
+          "fade": true,
+          "ranges": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            0.3,
+            0.3
+          ]
+        },
+        {
+          "property": "Size",
+          "start": 0.0,
+          "end": 0.0,
+          "fade": false,
+          "ranges": [
+            64.0,
+            64.0,
+            64.0,
+            64.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "property": "Size",
+          "start": 0.0,
+          "end": 0.2,
+          "fade": true,
+          "ranges": [
+            32.0,
+            32.0,
+            32.0,
+            32.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "property": "Rotate",
+          "start": 0.0,
+          "end": 0.0,
+          "fade": false,
+          "ranges": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            100.0
+          ]
+        },
+        {
+          "property": "Rotate",
+          "start": 0.0,
+          "end": 0.2,
+          "fade": true,
+          "ranges": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            220.0,
+            240.0
+          ]
+        },
+        {
+          "property": "Velocity",
+          "start": 0.0,
+          "end": 0.0,
+          "fade": false,
+          "ranges": [
+            -50.0,
+            50.0,
+            -50.0,
+            50.0,
+            -50.0,
+            50.0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Flare_Battle_Cannon_Big_Attack01",
+      "texture": "textures/smoke02-0497abcc20.png",
+      "particleType": "PT_3D_PLANE",
+      "billboardType": "BT_ALL",
+      "lifetime": [
+        1.0,
+        1.0
+      ],
+      "rate": [
+        200.0,
+        200.0
+      ],
+      "capacity": 200,
+      "triggerTime": 0.8,
+      "triggerCount": 1,
+      "drawCount": 2,
+      "layer": 14,
+      "radius": [
+        -100.0,
+        100.0,
+        -100.0,
+        100.0,
+        -100.0,
+        100.0
+      ],
+      "gravity": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gravityRanges": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sourceBlend": "D3DBLEND_SRCALPHA",
+      "destinationBlend": "D3DBLEND_DESTALPHA",
+      "useLand": true,
+      "curves": [
+        {
+          "property": "Color",
+          "start": 0.0,
+          "end": 0.0,
+          "fade": false,
+          "ranges": [
+            1.0,
+            1.0,
+            0.6,
+            0.6,
+            0.4,
+            0.4,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "property": "Color",
+          "start": 0.01,
+          "end": 0.2,
+          "fade": true,
+          "ranges": [
+            1.0,
+            1.0,
+            0.6,
+            0.6,
+            0.4,
+            0.4,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "property": "Color",
+          "start": 0.6,
+          "end": 1.0,
+          "fade": true,
+          "ranges": [
+            1.0,
+            1.0,
+            0.6,
+            0.6,
+            0.4,
+            0.4,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "property": "Size",
+          "start": 0.0,
+          "end": 0.0,
+          "fade": false,
+          "ranges": [
+            100.0,
+            100.0,
+            100.0,
+            100.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "property": "Size",
+          "start": 0.01,
+          "end": 0.5,
+          "fade": true,
+          "ranges": [
+            130.0,
+            130.0,
+            130.0,
+            130.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "property": "Size",
+          "start": 0.0,
+          "end": 1.0,
+          "fade": true,
+          "ranges": [
+            150.0,
+            160.0,
+            150.0,
+            160.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "property": "Rotate",
+          "start": 0.0,
+          "end": 0.0,
+          "fade": false,
+          "ranges": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            180.0
+          ]
+        },
+        {
+          "property": "Velocity",
+          "start": 0.0,
+          "end": 0.0,
+          "fade": false,
+          "ranges": [
+            -80.0,
+            80.0,
+            -80.0,
+            80.0,
+            -80.0,
+            80.0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Flare_FireWave03_Nasod_Element_Fire",
+      "texture": "textures/ColorBallFire-84381a3ea5.png",
+      "particleType": "PT_3D_PLANE",
+      "billboardType": "BT_ALL",
+      "lifetime": [
+        0.8,
+        0.8
+      ],
+      "rate": [
+        150.0,
+        150.0
+      ],
+      "capacity": 100,
+      "triggerTime": 3.0,
+      "triggerCount": 1,
+      "drawCount": 1,
+      "layer": 14,
+      "radius": [
+        50.0,
+        -20.0,
+        0.0,
+        50.0,
+        -50.0,
+        50.0
+      ],
+      "gravity": [
+        0.0,
+        -1500.0,
+        0.0
+      ],
+      "gravityRanges": [
+        0.0,
+        0.0,
+        -1500.0,
+        -1500.0,
+        0.0,
+        0.0
+      ],
+      "sourceBlend": "D3DBLEND_SRCALPHA",
+      "destinationBlend": "D3DBLEND_DESTALPHA",
+      "useLand": true,
+      "curves": [
+        {
+          "property": "Color",
+          "start": 0.0,
+          "end": 0.0,
+          "fade": false,
+          "ranges": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "property": "Color",
+          "start": 0.01,
+          "end": 0.066,
+          "fade": true,
+          "ranges": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            0.8,
+            0.8
+          ]
+        },
+        {
+          "property": "Color",
+          "start": 0.6,
+          "end": 0.8,
+          "fade": true,
+          "ranges": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "property": "Size",
+          "start": 0.0,
+          "end": 0.0,
+          "fade": false,
+          "ranges": [
+            20.0,
+            20.0,
+            20.0,
+            20.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "property": "Size",
+          "start": 0.3,
+          "end": 0.8,
+          "fade": true,
+          "ranges": [
+            10.0,
+            10.0,
+            10.0,
+            10.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "property": "Velocity",
+          "start": 0.0,
+          "end": 0.0,
+          "fade": false,
+          "ranges": [
+            -50.0,
+            150.0,
+            200.0,
+            1200.0,
+            0.0,
+            0.0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Flare_Nasod_Diriler_Cannon_CannonAttack03",
+      "texture": "textures/smoke02-0497abcc20.png",
+      "particleType": "PT_3D_PLANE",
+      "billboardType": "BT_ALL",
+      "lifetime": [
+        0.8,
+        0.8
+      ],
+      "rate": [
+        200.0,
+        200.0
+      ],
+      "capacity": 100,
+      "triggerTime": 0.15,
+      "triggerCount": 1,
+      "drawCount": 2,
+      "layer": 14,
+      "radius": [
+        -30.0,
+        30.0,
+        -30.0,
+        30.0,
+        -30.0,
+        30.0
+      ],
+      "gravity": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gravityRanges": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sourceBlend": "D3DBLEND_SRCALPHA",
+      "destinationBlend": "D3DBLEND_DESTALPHA",
+      "useLand": true,
+      "curves": [
+        {
+          "property": "Color",
+          "start": 0.0,
+          "end": 0.0,
+          "fade": false,
+          "ranges": [
+            1.0,
+            1.0,
+            0.6,
+            0.6,
+            0.4,
+            0.4,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "property": "Color",
+          "start": 0.01,
+          "end": 0.15,
+          "fade": true,
+          "ranges": [
+            1.0,
+            1.0,
+            0.6,
+            0.6,
+            0.4,
+            0.4,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "property": "Color",
+          "start": 0.4,
+          "end": 0.8,
+          "fade": true,
+          "ranges": [
+            1.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "property": "Size",
+          "start": 0.0,
+          "end": 0.0,
+          "fade": false,
+          "ranges": [
+            150.0,
+            150.0,
+            150.0,
+            150.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "property": "Size",
+          "start": 0.45,
+          "end": 0.8,
+          "fade": true,
+          "ranges": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "property": "Rotate",
+          "start": 0.0,
+          "end": 0.0,
+          "fade": false,
+          "ranges": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            360.0
+          ]
+        },
+        {
+          "property": "Velocity",
+          "start": 0.0,
+          "end": 0.0,
+          "fade": false,
+          "ranges": [
+            -250.0,
+            250.0,
+            -250.0,
+            250.0,
+            -250.0,
+            250.0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Flare_Raven_CanonBlade02",
+      "texture": "textures/ColorBallFire-84381a3ea5.png",
+      "particleType": "PT_3D_PLANE",
+      "billboardType": "BT_ALL",
+      "lifetime": [
+        0.3,
+        0.3
+      ],
+      "rate": [
+        300.0,
+        300.0
+      ],
+      "capacity": 300,
+      "triggerTime": 0.8,
+      "triggerCount": 1,
+      "drawCount": 1,
+      "layer": 14,
+      "radius": [
+        -120.0,
+        120.0,
+        -120.0,
+        120.0,
+        -120.0,
+        120.0
+      ],
+      "gravity": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gravityRanges": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sourceBlend": "D3DBLEND_SRCALPHA",
+      "destinationBlend": "D3DBLEND_DESTALPHA",
+      "useLand": true,
+      "curves": [
+        {
+          "property": "Color",
+          "start": 0.0,
+          "end": 0.0,
+          "fade": false,
+          "ranges": [
+            1.0,
+            1.0,
+            0.6,
+            0.6,
+            0.4,
+            0.4,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "property": "Color",
+          "start": 0.01,
+          "end": 0.15,
+          "fade": true,
+          "ranges": [
+            1.0,
+            1.0,
+            0.6,
+            0.6,
+            0.4,
+            0.4,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "property": "Color",
+          "start": 0.15,
+          "end": 0.35,
+          "fade": true,
+          "ranges": [
+            1.0,
+            1.0,
+            0.6,
+            0.6,
+            0.4,
+            0.4,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "property": "Size",
+          "start": 0.0,
+          "end": 0.0,
+          "fade": false,
+          "ranges": [
+            20.0,
+            20.0,
+            20.0,
+            20.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "property": "Size",
+          "start": 0.0,
+          "end": 0.3,
+          "fade": true,
+          "ranges": [
+            10.0,
+            13.0,
+            10.0,
+            13.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "property": "Rotate",
+          "start": 0.0,
+          "end": 0.0,
+          "fade": false,
+          "ranges": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            180.0
+          ]
+        },
+        {
+          "property": "Velocity",
+          "start": 0.0,
+          "end": 0.0,
+          "fade": false,
+          "ranges": [
+            -150.0,
+            150.0,
+            -250.0,
+            250.0,
+            -150.0,
+            150.0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Flare_Raven_CanonBlade03",
+      "texture": "textures/smoke02-0497abcc20.png",
+      "particleType": "PT_3D_PLANE",
+      "billboardType": "BT_ALL",
+      "lifetime": [
+        0.8,
+        0.8
+      ],
+      "rate": [
+        200.0,
+        200.0
+      ],
+      "capacity": 100,
+      "triggerTime": 0.15,
+      "triggerCount": 1,
+      "drawCount": 2,
+      "layer": 14,
+      "radius": [
+        -50.0,
+        50.0,
+        -50.0,
+        50.0,
+        -50.0,
+        50.0
+      ],
+      "gravity": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gravityRanges": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sourceBlend": "D3DBLEND_SRCALPHA",
+      "destinationBlend": "D3DBLEND_DESTALPHA",
+      "useLand": true,
+      "curves": [
+        {
+          "property": "Color",
+          "start": 0.0,
+          "end": 0.0,
+          "fade": false,
+          "ranges": [
+            1.0,
+            1.0,
+            0.6,
+            0.6,
+            0.4,
+            0.4,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "property": "Color",
+          "start": 0.01,
+          "end": 0.15,
+          "fade": true,
+          "ranges": [
+            1.0,
+            1.0,
+            0.6,
+            0.6,
+            0.4,
+            0.4,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "property": "Color",
+          "start": 0.4,
+          "end": 0.8,
+          "fade": true,
+          "ranges": [
+            1.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "property": "Size",
+          "start": 0.0,
+          "end": 0.0,
+          "fade": false,
+          "ranges": [
+            150.0,
+            150.0,
+            150.0,
+            150.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "property": "Size",
+          "start": 0.45,
+          "end": 0.8,
+          "fade": true,
+          "ranges": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "property": "Rotate",
+          "start": 0.0,
+          "end": 0.0,
+          "fade": false,
+          "ranges": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            360.0
+          ]
+        },
+        {
+          "property": "Velocity",
+          "start": 0.0,
+          "end": 0.0,
+          "fade": false,
+          "ranges": [
+            -400.0,
+            150.0,
+            -250.0,
+            250.0,
+            -250.0,
+            250.0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Flare_Raven_CanonBlade04",
+      "texture": "textures/smoke02-0497abcc20.png",
+      "particleType": "PT_3D_PLANE",
+      "billboardType": "BT_ALL",
+      "lifetime": [
+        0.3,
+        0.3
+      ],
+      "rate": [
+        300.0,
+        300.0
+      ],
+      "capacity": 300,
+      "triggerTime": 0.8,
+      "triggerCount": 1,
+      "drawCount": 1,
+      "layer": 14,
+      "radius": [
+        -100.0,
+        100.0,
+        -100.0,
+        100.0,
+        -100.0,
+        100.0
+      ],
+      "gravity": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gravityRanges": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sourceBlend": "D3DBLEND_SRCALPHA",
+      "destinationBlend": "D3DBLEND_DESTALPHA",
+      "useLand": true,
+      "curves": [
+        {
+          "property": "Color",
+          "start": 0.0,
+          "end": 0.0,
+          "fade": false,
+          "ranges": [
+            1.0,
+            1.0,
+            0.6,
+            0.6,
+            0.4,
+            0.4,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "property": "Color",
+          "start": 0.01,
+          "end": 0.15,
+          "fade": true,
+          "ranges": [
+            1.0,
+            1.0,
+            0.6,
+            0.6,
+            0.4,
+            0.4,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "property": "Color",
+          "start": 0.15,
+          "end": 0.35,
+          "fade": true,
+          "ranges": [
+            1.0,
+            1.0,
+            0.6,
+            0.6,
+            0.4,
+            0.4,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "property": "Size",
+          "start": 0.0,
+          "end": 0.0,
+          "fade": false,
+          "ranges": [
+            130.0,
+            130.0,
+            130.0,
+            130.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "property": "Size",
+          "start": 0.0,
+          "end": 0.3,
+          "fade": true,
+          "ranges": [
+            160.0,
+            180.0,
+            160.0,
+            180.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "property": "Rotate",
+          "start": 0.0,
+          "end": 0.0,
+          "fade": false,
+          "ranges": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            180.0
+          ]
+        },
+        {
+          "property": "Velocity",
+          "start": 0.0,
+          "end": 0.0,
+          "fade": false,
+          "ranges": [
+            -80.0,
+            80.0,
+            -80.0,
+            80.0,
+            -80.0,
+            80.0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Flare_Raven_CanonBlade05",
+      "texture": "textures/smoke02-0497abcc20.png",
+      "particleType": "PT_3D_PLANE",
+      "billboardType": "BT_ALL",
+      "lifetime": [
+        0.7,
+        0.7
+      ],
+      "rate": [
+        200.0,
+        200.0
+      ],
+      "capacity": 200,
+      "triggerTime": 1.2,
+      "triggerCount": 1,
+      "drawCount": 1,
+      "layer": 14,
+      "radius": [
+        -20.0,
+        20.0,
+        -20.0,
+        20.0,
+        -20.0,
+        20.0
+      ],
+      "gravity": [
+        0.0,
+        450.0,
+        0.0
+      ],
+      "gravityRanges": [
+        0.0,
+        0.0,
+        0.0,
+        900.0,
+        0.0,
+        0.0
+      ],
+      "sourceBlend": "D3DBLEND_SRCALPHA",
+      "destinationBlend": "D3DBLEND_DESTALPHA",
+      "useLand": false,
+      "curves": [
+        {
+          "property": "Color",
+          "start": 0.0,
+          "end": 0.0,
+          "fade": false,
+          "ranges": [
+            1.0,
+            1.0,
+            0.6,
+            0.6,
+            0.4,
+            0.4,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "property": "Color",
+          "start": 0.6,
+          "end": 0.7,
+          "fade": true,
+          "ranges": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "property": "Rotate",
+          "start": 0.0,
+          "end": 0.0,
+          "fade": false,
+          "ranges": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            360.0
+          ]
+        },
+        {
+          "property": "Size",
+          "start": 0.0,
+          "end": 0.0,
+          "fade": false,
+          "ranges": [
+            70.0,
+            100.0,
+            70.0,
+            100.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "property": "Size",
+          "start": 0.3,
+          "end": 0.7,
+          "fade": true,
+          "ranges": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "property": "Velocity",
+          "start": 0.0,
+          "end": 0.0,
+          "fade": false,
+          "ranges": [
+            0.0,
+            0.0,
+            0.0,
+            170.0,
+            0.0,
+            0.0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Frame_Raven_CanonBlade01",
+      "texture": "textures/Raven_CanonBlade01-7ef25058ca.png",
+      "particleType": "PT_3D_PLANE",
+      "billboardType": "BT_ALL",
+      "lifetime": [
+        0.35,
+        0.35
+      ],
+      "rate": [
+        100.0,
+        100.0
+      ],
+      "capacity": 200,
+      "triggerTime": 1.0,
+      "triggerCount": 1,
+      "drawCount": 1,
+      "layer": 14,
+      "radius": [
+        -10.0,
+        10.0,
+        -10.0,
+        10.0,
+        0.0,
+        0.0
+      ],
+      "gravity": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gravityRanges": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sourceBlend": "D3DBLEND_SRCALPHA",
+      "destinationBlend": "D3DBLEND_INVSRCALPHA",
+      "useLand": false,
+      "curves": [
+        {
+          "property": "Color",
+          "start": 0.0,
+          "end": 0.0,
+          "fade": false,
+          "ranges": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "property": "Color",
+          "start": 0.01,
+          "end": 0.1,
+          "fade": true,
+          "ranges": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "property": "Color",
+          "start": 0.1,
+          "end": 0.35,
+          "fade": true,
+          "ranges": [
+            0.3,
+            0.3,
+            0.3,
+            0.3,
+            0.3,
+            0.3,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "property": "Rotate",
+          "start": 0.0,
+          "end": 0.0,
+          "fade": false,
+          "ranges": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            -90.0,
+            90.0
+          ]
+        },
+        {
+          "property": "Size",
+          "start": 0.0,
+          "end": 0.0,
+          "fade": false,
+          "ranges": [
+            400.0,
+            400.0,
+            400.0,
+            400.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "property": "Size",
+          "start": 0.1,
+          "end": 0.35,
+          "fade": true,
+          "ranges": [
+            300.0,
+            300.0,
+            300.0,
+            300.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "property": "Velocity",
+          "start": 0.0,
+          "end": 0.0,
+          "fade": false,
+          "ranges": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Wally8thMissileExplosion",
+      "texture": "textures/Arme_smoke-d106bc56cc.png",
+      "particleType": "PT_3D_PLANE",
+      "billboardType": "BT_ALL",
+      "lifetime": [
+        0.8,
+        0.8
+      ],
+      "rate": [
+        60.0,
+        60.0
+      ],
+      "capacity": 100,
+      "triggerTime": 0.6,
+      "triggerCount": 1,
+      "drawCount": 1,
+      "layer": 14,
+      "radius": [
+        -125.0,
+        125.0,
+        10.0,
+        165.0,
+        0.0,
+        0.0
+      ],
+      "gravity": [
+        0.0,
+        -100.0,
+        0.0
+      ],
+      "gravityRanges": [
+        0.0,
+        0.0,
+        -100.0,
+        -100.0,
+        0.0,
+        0.0
+      ],
+      "sourceBlend": "D3DBLEND_SRCALPHA",
+      "destinationBlend": "D3DBLEND_INVSRCALPHA",
+      "useLand": true,
+      "curves": [
+        {
+          "property": "Color",
+          "start": 0.0,
+          "end": 0.0,
+          "fade": false,
+          "ranges": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "property": "Color",
+          "start": 0.01,
+          "end": 0.15,
+          "fade": true,
+          "ranges": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "property": "Color",
+          "start": 0.4,
+          "end": 0.6,
+          "fade": true,
+          "ranges": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "property": "Size",
+          "start": 0.0,
+          "end": 0.0,
+          "fade": false,
+          "ranges": [
+            160.0,
+            160.0,
+            160.0,
+            160.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "property": "Size",
+          "start": 0.25,
+          "end": 0.5,
+          "fade": true,
+          "ranges": [
+            80.0,
+            80.0,
+            80.0,
+            80.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "property": "Rotate",
+          "start": 0.0,
+          "end": 0.0,
+          "fade": false,
+          "ranges": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            -90.0,
+            90.0
+          ]
+        },
+        {
+          "property": "Rotate",
+          "start": 0.0,
+          "end": 0.8,
+          "fade": true,
+          "ranges": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            -180.0,
+            180.0
+          ]
+        },
+        {
+          "property": "Velocity",
+          "start": 0.0,
+          "end": 0.0,
+          "fade": false,
+          "ranges": [
+            -160.0,
+            160.0,
+            -40.0,
+            160.0,
+            -160.0,
+            160.0
+          ]
+        }
+      ]
+    }
+  ],
+  "effectParticles": [
+    {
+      "effect": "DamageEffect_AIRSHIP_SOLDIER_GUNNER_ATTACK_A",
+      "particle": "FireDamageImpact",
+      "positionType": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+      "sourceField": "HIT_PARTICLE0",
+      "sourceDeclaration": {
+        "TRIGGER_COUNT": 10,
+        "PARTICLE_NAME": "FireDamageImpact",
+        "POSITION_TYPE": {
+          "$symbol": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+          "$unsupported": "native/global value not resolved"
+        }
+      },
+      "eventType": "hit",
+      "count": 10
+    },
+    {
+      "effect": "DamageEffect_AIRSHIP_SOLDIER_GUNNER_ATTACK_A",
+      "particle": "FireDamageImpactCore",
+      "positionType": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+      "sourceField": "HIT_PARTICLE1",
+      "sourceDeclaration": {
+        "TRIGGER_COUNT": 10,
+        "PARTICLE_NAME": "FireDamageImpactCore",
+        "POSITION_TYPE": {
+          "$symbol": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+          "$unsupported": "native/global value not resolved"
+        }
+      },
+      "eventType": "hit",
+      "count": 10
+    },
+    {
+      "effect": "DamageEffect_AIRSHIP_SOLDIER_GUNNER_ATTACK_A",
+      "particle": "FireDamageImpactSlash",
+      "positionType": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+      "sourceField": "HIT_PARTICLE2",
+      "sourceDeclaration": {
+        "TRIGGER_COUNT": 2,
+        "PARTICLE_NAME": "FireDamageImpactSlash",
+        "POSITION_TYPE": {
+          "$symbol": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+          "$unsupported": "native/global value not resolved"
+        }
+      },
+      "eventType": "hit",
+      "count": 2
+    },
+    {
+      "effect": "DamageEffect_CANNON_BIG_ATTACK1",
+      "particle": "FireDamageImpact",
+      "positionType": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+      "sourceField": "HIT_PARTICLE0",
+      "sourceDeclaration": {
+        "TRIGGER_COUNT": 10,
+        "PARTICLE_NAME": "FireDamageImpact",
+        "POSITION_TYPE": {
+          "$symbol": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+          "$unsupported": "native/global value not resolved"
+        }
+      },
+      "eventType": "hit",
+      "count": 10
+    },
+    {
+      "effect": "DamageEffect_CANNON_BIG_ATTACK1",
+      "particle": "FireDamageImpactCore",
+      "positionType": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+      "sourceField": "HIT_PARTICLE1",
+      "sourceDeclaration": {
+        "TRIGGER_COUNT": 10,
+        "PARTICLE_NAME": "FireDamageImpactCore",
+        "POSITION_TYPE": {
+          "$symbol": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+          "$unsupported": "native/global value not resolved"
+        }
+      },
+      "eventType": "hit",
+      "count": 10
+    },
+    {
+      "effect": "DamageEffect_CANNON_BIG_ATTACK1",
+      "particle": "FireDamageImpactSlash",
+      "positionType": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+      "sourceField": "HIT_PARTICLE2",
+      "sourceDeclaration": {
+        "TRIGGER_COUNT": 2,
+        "PARTICLE_NAME": "FireDamageImpactSlash",
+        "POSITION_TYPE": {
+          "$symbol": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+          "$unsupported": "native/global value not resolved"
+        }
+      },
+      "eventType": "hit",
+      "count": 2
+    },
+    {
+      "effect": "DamageEffect_CANNON_BIG_ATTACK1_FLAME_CENTER",
+      "particle": "Flare_Nasod_Diriler_Cannon_CannonAttack03",
+      "positionType": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_POS",
+      "sourceField": "START_PARTICLE0",
+      "sourceDeclaration": {
+        "TRIGGER_COUNT": 50,
+        "PARTICLE_NAME": "Flare_Nasod_Diriler_Cannon_CannonAttack03",
+        "POSITION_TYPE": {
+          "$symbol": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_POS",
+          "$unsupported": "native/global value not resolved"
+        }
+      },
+      "eventType": "spawn",
+      "count": 50
+    },
+    {
+      "effect": "DamageEffect_CANNON_BIG_ATTACK1_FLAME_LEFT",
+      "particle": "FireDamageImpactRed",
+      "positionType": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+      "sourceField": "HIT_PARTICLE0",
+      "sourceDeclaration": {
+        "TRIGGER_COUNT": 10,
+        "PARTICLE_NAME": "FireDamageImpactRed",
+        "POSITION_TYPE": {
+          "$symbol": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+          "$unsupported": "native/global value not resolved"
+        }
+      },
+      "eventType": "hit",
+      "count": 10
+    },
+    {
+      "effect": "DamageEffect_CANNON_BIG_ATTACK1_FLAME_LEFT",
+      "particle": "FireDamageImpactRingRed",
+      "positionType": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+      "sourceField": "HIT_PARTICLE1",
+      "sourceDeclaration": {
+        "TRIGGER_COUNT": 1,
+        "PARTICLE_NAME": "FireDamageImpactRingRed",
+        "POSITION_TYPE": {
+          "$symbol": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+          "$unsupported": "native/global value not resolved"
+        }
+      },
+      "eventType": "hit",
+      "count": 1
+    },
+    {
+      "effect": "DamageEffect_CANNON_BIG_ATTACK1_FLAME_LEFT",
+      "particle": "FireDamageImpactCoreRed",
+      "positionType": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+      "sourceField": "HIT_PARTICLE2",
+      "sourceDeclaration": {
+        "TRIGGER_COUNT": 1,
+        "PARTICLE_NAME": "FireDamageImpactCoreRed",
+        "POSITION_TYPE": {
+          "$symbol": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+          "$unsupported": "native/global value not resolved"
+        }
+      },
+      "eventType": "hit",
+      "count": 1
+    },
+    {
+      "effect": "DamageEffect_CANNON_BIG_ATTACK1_FLAME_LEFT",
+      "particle": "FireDamageImpactSlashRed",
+      "positionType": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+      "sourceField": "HIT_PARTICLE3",
+      "sourceDeclaration": {
+        "TRIGGER_COUNT": 1,
+        "PARTICLE_NAME": "FireDamageImpactSlashRed",
+        "POSITION_TYPE": {
+          "$symbol": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+          "$unsupported": "native/global value not resolved"
+        }
+      },
+      "eventType": "hit",
+      "count": 1
+    },
+    {
+      "effect": "DamageEffect_CANNON_BIG_ATTACK1_FLAME_RIGHT",
+      "particle": "FireDamageImpactRed",
+      "positionType": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+      "sourceField": "HIT_PARTICLE0",
+      "sourceDeclaration": {
+        "TRIGGER_COUNT": 10,
+        "PARTICLE_NAME": "FireDamageImpactRed",
+        "POSITION_TYPE": {
+          "$symbol": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+          "$unsupported": "native/global value not resolved"
+        }
+      },
+      "eventType": "hit",
+      "count": 10
+    },
+    {
+      "effect": "DamageEffect_CANNON_BIG_ATTACK1_FLAME_RIGHT",
+      "particle": "FireDamageImpactRingRed",
+      "positionType": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+      "sourceField": "HIT_PARTICLE1",
+      "sourceDeclaration": {
+        "TRIGGER_COUNT": 1,
+        "PARTICLE_NAME": "FireDamageImpactRingRed",
+        "POSITION_TYPE": {
+          "$symbol": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+          "$unsupported": "native/global value not resolved"
+        }
+      },
+      "eventType": "hit",
+      "count": 1
+    },
+    {
+      "effect": "DamageEffect_CANNON_BIG_ATTACK1_FLAME_RIGHT",
+      "particle": "FireDamageImpactCoreRed",
+      "positionType": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+      "sourceField": "HIT_PARTICLE2",
+      "sourceDeclaration": {
+        "TRIGGER_COUNT": 1,
+        "PARTICLE_NAME": "FireDamageImpactCoreRed",
+        "POSITION_TYPE": {
+          "$symbol": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+          "$unsupported": "native/global value not resolved"
+        }
+      },
+      "eventType": "hit",
+      "count": 1
+    },
+    {
+      "effect": "DamageEffect_CANNON_BIG_ATTACK1_FLAME_RIGHT",
+      "particle": "FireDamageImpactSlashRed",
+      "positionType": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+      "sourceField": "HIT_PARTICLE3",
+      "sourceDeclaration": {
+        "TRIGGER_COUNT": 1,
+        "PARTICLE_NAME": "FireDamageImpactSlashRed",
+        "POSITION_TYPE": {
+          "$symbol": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+          "$unsupported": "native/global value not resolved"
+        }
+      },
+      "eventType": "hit",
+      "count": 1
+    },
+    {
+      "effect": "DamageEffect_CANNON_BIG_ATTACK2",
+      "particle": "FireDamageImpact",
+      "positionType": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+      "sourceField": "HIT_PARTICLE0",
+      "sourceDeclaration": {
+        "TRIGGER_COUNT": 10,
+        "PARTICLE_NAME": "FireDamageImpact",
+        "POSITION_TYPE": {
+          "$symbol": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+          "$unsupported": "native/global value not resolved"
+        }
+      },
+      "eventType": "hit",
+      "count": 10
+    },
+    {
+      "effect": "DamageEffect_CANNON_BIG_ATTACK2",
+      "particle": "FireDamageImpactCore",
+      "positionType": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+      "sourceField": "HIT_PARTICLE1",
+      "sourceDeclaration": {
+        "TRIGGER_COUNT": 10,
+        "PARTICLE_NAME": "FireDamageImpactCore",
+        "POSITION_TYPE": {
+          "$symbol": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+          "$unsupported": "native/global value not resolved"
+        }
+      },
+      "eventType": "hit",
+      "count": 10
+    },
+    {
+      "effect": "DamageEffect_CANNON_BIG_ATTACK2",
+      "particle": "FireDamageImpactSlash",
+      "positionType": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+      "sourceField": "HIT_PARTICLE2",
+      "sourceDeclaration": {
+        "TRIGGER_COUNT": 2,
+        "PARTICLE_NAME": "FireDamageImpactSlash",
+        "POSITION_TYPE": {
+          "$symbol": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+          "$unsupported": "native/global value not resolved"
+        }
+      },
+      "eventType": "hit",
+      "count": 2
+    },
+    {
+      "effect": "DamageEffect_CANNON_HEAVY_MACHINE_GUN",
+      "particle": "FireDamageImpact",
+      "positionType": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+      "sourceField": "HIT_PARTICLE0",
+      "sourceDeclaration": {
+        "TRIGGER_COUNT": 10,
+        "PARTICLE_NAME": "FireDamageImpact",
+        "POSITION_TYPE": {
+          "$symbol": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+          "$unsupported": "native/global value not resolved"
+        }
+      },
+      "eventType": "hit",
+      "count": 10
+    },
+    {
+      "effect": "DamageEffect_CANNON_HEAVY_MACHINE_GUN",
+      "particle": "FireDamageImpactCore",
+      "positionType": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+      "sourceField": "HIT_PARTICLE1",
+      "sourceDeclaration": {
+        "TRIGGER_COUNT": 10,
+        "PARTICLE_NAME": "FireDamageImpactCore",
+        "POSITION_TYPE": {
+          "$symbol": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+          "$unsupported": "native/global value not resolved"
+        }
+      },
+      "eventType": "hit",
+      "count": 10
+    },
+    {
+      "effect": "DamageEffect_CANNON_HEAVY_MACHINE_GUN",
+      "particle": "FireDamageImpactSlash",
+      "positionType": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+      "sourceField": "HIT_PARTICLE2",
+      "sourceDeclaration": {
+        "TRIGGER_COUNT": 2,
+        "PARTICLE_NAME": "FireDamageImpactSlash",
+        "POSITION_TYPE": {
+          "$symbol": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+          "$unsupported": "native/global value not resolved"
+        }
+      },
+      "eventType": "hit",
+      "count": 2
+    },
+    {
+      "effect": "DamageEffect_CANNON_MINI_ATTACK",
+      "particle": "FireDamageImpactRed",
+      "positionType": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+      "sourceField": "HIT_PARTICLE0",
+      "sourceDeclaration": {
+        "TRIGGER_COUNT": 10,
+        "PARTICLE_NAME": "FireDamageImpactRed",
+        "POSITION_TYPE": {
+          "$symbol": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+          "$unsupported": "native/global value not resolved"
+        }
+      },
+      "eventType": "hit",
+      "count": 10
+    },
+    {
+      "effect": "DamageEffect_CANNON_MINI_ATTACK",
+      "particle": "FireDamageImpactRingRed",
+      "positionType": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+      "sourceField": "HIT_PARTICLE1",
+      "sourceDeclaration": {
+        "TRIGGER_COUNT": 1,
+        "PARTICLE_NAME": "FireDamageImpactRingRed",
+        "POSITION_TYPE": {
+          "$symbol": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+          "$unsupported": "native/global value not resolved"
+        }
+      },
+      "eventType": "hit",
+      "count": 1
+    },
+    {
+      "effect": "DamageEffect_CANNON_MINI_ATTACK",
+      "particle": "FireDamageImpactCoreRed",
+      "positionType": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+      "sourceField": "HIT_PARTICLE2",
+      "sourceDeclaration": {
+        "TRIGGER_COUNT": 1,
+        "PARTICLE_NAME": "FireDamageImpactCoreRed",
+        "POSITION_TYPE": {
+          "$symbol": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+          "$unsupported": "native/global value not resolved"
+        }
+      },
+      "eventType": "hit",
+      "count": 1
+    },
+    {
+      "effect": "DamageEffect_CANNON_MINI_ATTACK",
+      "particle": "FireDamageImpactSlashRed",
+      "positionType": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+      "sourceField": "HIT_PARTICLE3",
+      "sourceDeclaration": {
+        "TRIGGER_COUNT": 1,
+        "PARTICLE_NAME": "FireDamageImpactSlashRed",
+        "POSITION_TYPE": {
+          "$symbol": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+          "$unsupported": "native/global value not resolved"
+        }
+      },
+      "eventType": "hit",
+      "count": 1
+    },
+    {
+      "effect": "DamageEffect_CANNON_MINI_ATTACK",
+      "particle": "FireDamageSmoke",
+      "positionType": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+      "sourceField": "HIT_PARTICLE4",
+      "sourceDeclaration": {
+        "TRIGGER_COUNT": 20,
+        "PARTICLE_NAME": "FireDamageSmoke",
+        "POSITION_TYPE": {
+          "$symbol": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+          "$unsupported": "native/global value not resolved"
+        }
+      },
+      "eventType": "hit",
+      "count": 20
+    },
+    {
+      "effect": "DamageEffect_CANNON_MINI_ATTACK_EXPLOSION",
+      "particle": "Wally8thMissileExplosion",
+      "positionType": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_POS",
+      "sourceField": "START_PARTICLE0",
+      "sourceDeclaration": {
+        "TRIGGER_COUNT": 40,
+        "PARTICLE_NAME": "Wally8thMissileExplosion",
+        "POSITION_TYPE": {
+          "$symbol": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_POS",
+          "$unsupported": "native/global value not resolved"
+        }
+      },
+      "eventType": "spawn",
+      "count": 40
+    },
+    {
+      "effect": "DamageEffect_CANNON_MINI_ATTACK_EXPLOSION",
+      "particle": "FireDamageImpactRed",
+      "positionType": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_POS",
+      "sourceField": "START_PARTICLE1",
+      "sourceDeclaration": {
+        "TRIGGER_COUNT": 10,
+        "PARTICLE_NAME": "FireDamageImpactRed",
+        "POSITION_TYPE": {
+          "$symbol": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_POS",
+          "$unsupported": "native/global value not resolved"
+        }
+      },
+      "eventType": "spawn",
+      "count": 10
+    },
+    {
+      "effect": "DamageEffect_CANNON_MINI_ATTACK_EXPLOSION",
+      "particle": "FireDamageImpactRingRed",
+      "positionType": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_POS",
+      "sourceField": "START_PARTICLE2",
+      "sourceDeclaration": {
+        "TRIGGER_COUNT": 1,
+        "PARTICLE_NAME": "FireDamageImpactRingRed",
+        "POSITION_TYPE": {
+          "$symbol": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_POS",
+          "$unsupported": "native/global value not resolved"
+        }
+      },
+      "eventType": "spawn",
+      "count": 1
+    },
+    {
+      "effect": "DamageEffect_CANNON_MINI_ATTACK_EXPLOSION",
+      "particle": "FireDamageImpactCoreRed",
+      "positionType": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_POS",
+      "sourceField": "START_PARTICLE3",
+      "sourceDeclaration": {
+        "TRIGGER_COUNT": 1,
+        "PARTICLE_NAME": "FireDamageImpactCoreRed",
+        "POSITION_TYPE": {
+          "$symbol": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_POS",
+          "$unsupported": "native/global value not resolved"
+        }
+      },
+      "eventType": "spawn",
+      "count": 1
+    },
+    {
+      "effect": "DamageEffect_CANNON_MINI_ATTACK_EXPLOSION",
+      "particle": "FireDamageImpactSlashRed",
+      "positionType": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_POS",
+      "sourceField": "START_PARTICLE4",
+      "sourceDeclaration": {
+        "TRIGGER_COUNT": 1,
+        "PARTICLE_NAME": "FireDamageImpactSlashRed",
+        "POSITION_TYPE": {
+          "$symbol": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_POS",
+          "$unsupported": "native/global value not resolved"
+        }
+      },
+      "eventType": "spawn",
+      "count": 1
+    },
+    {
+      "effect": "MONSTER_RAVEN_CANNON_BLADE",
+      "particle": "FireDamageImpactRed",
+      "positionType": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+      "sourceField": "HIT_PARTICLE0",
+      "sourceDeclaration": {
+        "TRIGGER_COUNT": 10,
+        "PARTICLE_NAME": "FireDamageImpactRed",
+        "POSITION_TYPE": {
+          "$symbol": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+          "$unsupported": "native/global value not resolved"
+        }
+      },
+      "eventType": "hit",
+      "count": 10
+    },
+    {
+      "effect": "MONSTER_RAVEN_CANNON_BLADE",
+      "particle": "FireDamageImpactRingRed",
+      "positionType": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+      "sourceField": "HIT_PARTICLE1",
+      "sourceDeclaration": {
+        "TRIGGER_COUNT": 1,
+        "PARTICLE_NAME": "FireDamageImpactRingRed",
+        "POSITION_TYPE": {
+          "$symbol": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+          "$unsupported": "native/global value not resolved"
+        }
+      },
+      "eventType": "hit",
+      "count": 1
+    },
+    {
+      "effect": "MONSTER_RAVEN_CANNON_BLADE",
+      "particle": "FireDamageImpactCoreRed",
+      "positionType": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+      "sourceField": "HIT_PARTICLE2",
+      "sourceDeclaration": {
+        "TRIGGER_COUNT": 1,
+        "PARTICLE_NAME": "FireDamageImpactCoreRed",
+        "POSITION_TYPE": {
+          "$symbol": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+          "$unsupported": "native/global value not resolved"
+        }
+      },
+      "eventType": "hit",
+      "count": 1
+    },
+    {
+      "effect": "MONSTER_RAVEN_CANNON_BLADE",
+      "particle": "FireDamageImpactSlashRed",
+      "positionType": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+      "sourceField": "HIT_PARTICLE3",
+      "sourceDeclaration": {
+        "TRIGGER_COUNT": 1,
+        "PARTICLE_NAME": "FireDamageImpactSlashRed",
+        "POSITION_TYPE": {
+          "$symbol": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+          "$unsupported": "native/global value not resolved"
+        }
+      },
+      "eventType": "hit",
+      "count": 1
+    },
+    {
+      "effect": "MONSTER_RAVEN_CANNON_BLADE",
+      "particle": "FireDamageSmoke",
+      "positionType": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+      "sourceField": "HIT_PARTICLE4",
+      "sourceDeclaration": {
+        "TRIGGER_COUNT": 20,
+        "PARTICLE_NAME": "FireDamageSmoke",
+        "POSITION_TYPE": {
+          "$symbol": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+          "$unsupported": "native/global value not resolved"
+        }
+      },
+      "eventType": "hit",
+      "count": 20
+    },
+    {
+      "effect": "MONSTER_RAVEN_MAXIMUM_CANNON",
+      "particle": "DamageImpactRed",
+      "positionType": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+      "sourceField": "HIT_PARTICLE0",
+      "sourceDeclaration": {
+        "TRIGGER_COUNT": 10,
+        "PARTICLE_NAME": "DamageImpactRed",
+        "POSITION_TYPE": {
+          "$symbol": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+          "$unsupported": "native/global value not resolved"
+        }
+      },
+      "eventType": "hit",
+      "count": 10
+    },
+    {
+      "effect": "MONSTER_RAVEN_MAXIMUM_CANNON",
+      "particle": "DamageImpactRingRed",
+      "positionType": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+      "sourceField": "HIT_PARTICLE1",
+      "sourceDeclaration": {
+        "TRIGGER_COUNT": 1,
+        "PARTICLE_NAME": "DamageImpactRingRed",
+        "POSITION_TYPE": {
+          "$symbol": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+          "$unsupported": "native/global value not resolved"
+        }
+      },
+      "eventType": "hit",
+      "count": 1
+    },
+    {
+      "effect": "MONSTER_RAVEN_MAXIMUM_CANNON",
+      "particle": "DamageImpactCoreRed",
+      "positionType": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+      "sourceField": "HIT_PARTICLE2",
+      "sourceDeclaration": {
+        "TRIGGER_COUNT": 1,
+        "PARTICLE_NAME": "DamageImpactCoreRed",
+        "POSITION_TYPE": {
+          "$symbol": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+          "$unsupported": "native/global value not resolved"
+        }
+      },
+      "eventType": "hit",
+      "count": 1
+    },
+    {
+      "effect": "MONSTER_RAVEN_MAXIMUM_CANNON",
+      "particle": "DamageImpactSlashRed",
+      "positionType": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+      "sourceField": "HIT_PARTICLE3",
+      "sourceDeclaration": {
+        "TRIGGER_COUNT": 1,
+        "PARTICLE_NAME": "DamageImpactSlashRed",
+        "POSITION_TYPE": {
+          "$symbol": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+          "$unsupported": "native/global value not resolved"
+        }
+      },
+      "eventType": "hit",
+      "count": 1
+    },
+    {
+      "effect": "MONSTER_RAVEN_MAXIMUM_CANNON_FLY",
+      "particle": "DamageImpactRed",
+      "positionType": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+      "sourceField": "HIT_PARTICLE0",
+      "sourceDeclaration": {
+        "TRIGGER_COUNT": 10,
+        "PARTICLE_NAME": "DamageImpactRed",
+        "POSITION_TYPE": {
+          "$symbol": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+          "$unsupported": "native/global value not resolved"
+        }
+      },
+      "eventType": "hit",
+      "count": 10
+    },
+    {
+      "effect": "MONSTER_RAVEN_MAXIMUM_CANNON_FLY",
+      "particle": "DamageImpactRingRed",
+      "positionType": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+      "sourceField": "HIT_PARTICLE1",
+      "sourceDeclaration": {
+        "TRIGGER_COUNT": 1,
+        "PARTICLE_NAME": "DamageImpactRingRed",
+        "POSITION_TYPE": {
+          "$symbol": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+          "$unsupported": "native/global value not resolved"
+        }
+      },
+      "eventType": "hit",
+      "count": 1
+    },
+    {
+      "effect": "MONSTER_RAVEN_MAXIMUM_CANNON_FLY",
+      "particle": "DamageImpactCoreRed",
+      "positionType": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+      "sourceField": "HIT_PARTICLE2",
+      "sourceDeclaration": {
+        "TRIGGER_COUNT": 1,
+        "PARTICLE_NAME": "DamageImpactCoreRed",
+        "POSITION_TYPE": {
+          "$symbol": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+          "$unsupported": "native/global value not resolved"
+        }
+      },
+      "eventType": "hit",
+      "count": 1
+    },
+    {
+      "effect": "MONSTER_RAVEN_MAXIMUM_CANNON_FLY",
+      "particle": "DamageImpactSlashRed",
+      "positionType": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+      "sourceField": "HIT_PARTICLE3",
+      "sourceDeclaration": {
+        "TRIGGER_COUNT": 1,
+        "PARTICLE_NAME": "DamageImpactSlashRed",
+        "POSITION_TYPE": {
+          "$symbol": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+          "$unsupported": "native/global value not resolved"
+        }
+      },
+      "eventType": "hit",
+      "count": 1
+    },
+    {
+      "effect": "RAVEN_SPECIAL_ATTACK_MISSILE_RAIN_WAVE_LEFT",
+      "particle": "FireDamageImpactRed",
+      "positionType": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+      "sourceField": "HIT_PARTICLE0",
+      "sourceDeclaration": {
+        "TRIGGER_COUNT": 10,
+        "PARTICLE_NAME": "FireDamageImpactRed",
+        "POSITION_TYPE": {
+          "$symbol": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+          "$unsupported": "native/global value not resolved"
+        }
+      },
+      "eventType": "hit",
+      "count": 10
+    },
+    {
+      "effect": "RAVEN_SPECIAL_ATTACK_MISSILE_RAIN_WAVE_LEFT",
+      "particle": "FireDamageImpactRingRed",
+      "positionType": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+      "sourceField": "HIT_PARTICLE1",
+      "sourceDeclaration": {
+        "TRIGGER_COUNT": 1,
+        "PARTICLE_NAME": "FireDamageImpactRingRed",
+        "POSITION_TYPE": {
+          "$symbol": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+          "$unsupported": "native/global value not resolved"
+        }
+      },
+      "eventType": "hit",
+      "count": 1
+    },
+    {
+      "effect": "RAVEN_SPECIAL_ATTACK_MISSILE_RAIN_WAVE_LEFT",
+      "particle": "FireDamageImpactCoreRed",
+      "positionType": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+      "sourceField": "HIT_PARTICLE2",
+      "sourceDeclaration": {
+        "TRIGGER_COUNT": 1,
+        "PARTICLE_NAME": "FireDamageImpactCoreRed",
+        "POSITION_TYPE": {
+          "$symbol": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+          "$unsupported": "native/global value not resolved"
+        }
+      },
+      "eventType": "hit",
+      "count": 1
+    },
+    {
+      "effect": "RAVEN_SPECIAL_ATTACK_MISSILE_RAIN_WAVE_LEFT",
+      "particle": "FireDamageImpactSlashRed",
+      "positionType": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+      "sourceField": "HIT_PARTICLE3",
+      "sourceDeclaration": {
+        "TRIGGER_COUNT": 1,
+        "PARTICLE_NAME": "FireDamageImpactSlashRed",
+        "POSITION_TYPE": {
+          "$symbol": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+          "$unsupported": "native/global value not resolved"
+        }
+      },
+      "eventType": "hit",
+      "count": 1
+    },
+    {
+      "effect": "RAVEN_SPECIAL_ATTACK_MISSILE_RAIN_WAVE_RIGHT",
+      "particle": "FireDamageImpactRed",
+      "positionType": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+      "sourceField": "HIT_PARTICLE0",
+      "sourceDeclaration": {
+        "TRIGGER_COUNT": 10,
+        "PARTICLE_NAME": "FireDamageImpactRed",
+        "POSITION_TYPE": {
+          "$symbol": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+          "$unsupported": "native/global value not resolved"
+        }
+      },
+      "eventType": "hit",
+      "count": 10
+    },
+    {
+      "effect": "RAVEN_SPECIAL_ATTACK_MISSILE_RAIN_WAVE_RIGHT",
+      "particle": "FireDamageImpactRingRed",
+      "positionType": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+      "sourceField": "HIT_PARTICLE1",
+      "sourceDeclaration": {
+        "TRIGGER_COUNT": 1,
+        "PARTICLE_NAME": "FireDamageImpactRingRed",
+        "POSITION_TYPE": {
+          "$symbol": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+          "$unsupported": "native/global value not resolved"
+        }
+      },
+      "eventType": "hit",
+      "count": 1
+    },
+    {
+      "effect": "RAVEN_SPECIAL_ATTACK_MISSILE_RAIN_WAVE_RIGHT",
+      "particle": "FireDamageImpactCoreRed",
+      "positionType": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+      "sourceField": "HIT_PARTICLE2",
+      "sourceDeclaration": {
+        "TRIGGER_COUNT": 1,
+        "PARTICLE_NAME": "FireDamageImpactCoreRed",
+        "POSITION_TYPE": {
+          "$symbol": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+          "$unsupported": "native/global value not resolved"
+        }
+      },
+      "eventType": "hit",
+      "count": 1
+    },
+    {
+      "effect": "RAVEN_SPECIAL_ATTACK_MISSILE_RAIN_WAVE_RIGHT",
+      "particle": "FireDamageImpactSlashRed",
+      "positionType": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+      "sourceField": "HIT_PARTICLE3",
+      "sourceDeclaration": {
+        "TRIGGER_COUNT": 1,
+        "PARTICLE_NAME": "FireDamageImpactSlashRed",
+        "POSITION_TYPE": {
+          "$symbol": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_IMPACT_POINT",
+          "$unsupported": "native/global value not resolved"
+        }
+      },
+      "eventType": "hit",
+      "count": 1
+    }
+  ],
+  "effectMeshes": [
+    {
+      "effect": "DamageEffect_AIRSHIP_SOLDIER_GUNNER_ATTACK_A",
+      "mesh": "gunner-bullet",
+      "bakedTemplateRotationZ": 0,
+      "compensateSourceAngle": false
+    },
+    {
+      "effect": "DamageEffect_CANNON_BIG_ATTACK1",
+      "mesh": "big-cannon-1",
+      "bakedTemplateRotationZ": 0,
+      "compensateSourceAngle": false
+    },
+    {
+      "effect": "DamageEffect_CANNON_BIG_ATTACK2",
+      "mesh": "big-cannon-2",
+      "bakedTemplateRotationZ": 0,
+      "compensateSourceAngle": false
+    },
+    {
+      "effect": "DamageEffect_CANNON_HEAVY_MACHINE_GUN",
+      "mesh": "machine-bullet",
+      "bakedTemplateRotationZ": 0,
+      "compensateSourceAngle": false
+    },
+    {
+      "effect": "DamageEffect_CANNON_MINI_ATTACK",
+      "mesh": "mini-cannonball",
+      "bakedTemplateRotationZ": 0,
+      "compensateSourceAngle": false
+    },
+    {
+      "effect": "MONSTER_RAVEN_MAXIMUM_CANNON",
+      "mesh": "raven-maximum",
+      "bakedTemplateRotationZ": 0,
+      "compensateSourceAngle": false
+    },
+    {
+      "effect": "RAVEN_SPECIAL_ATTACK_MISSILE_RAIN",
+      "mesh": "raven-rain-missile",
+      "bakedTemplateRotationZ": -90,
+      "compensateSourceAngle": true
+    }
+  ],
+  "effectPassiveParticles": [
+    {
+      "effect": "DamageEffect_CANNON_BIG_ATTACK1_FLAME_LEFT",
+      "particle": "Flare_Battle_Cannon_Big_Attack01",
+      "positionType": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_BONE",
+      "sourceField": "PASSIVE_PARTICLE0",
+      "sourceDeclaration": {
+        "OFFSET_Y": 70,
+        "BONE_NAME": "Dummy01",
+        "OFFSET_X": -100,
+        "PARTICLE_NAME": "Flare_Battle_Cannon_Big_Attack01",
+        "POSITION_TYPE": {
+          "$symbol": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_BONE",
+          "$unsupported": "native/global value not resolved"
+        }
+      },
+      "bone": "Dummy01",
+      "eventTime": 0,
+      "sourceOffset": [
+        -100,
+        70,
+        0
+      ],
+      "hasApplyRotate": false,
+      "applyRotate": false,
+      "hasForceDieHit": false,
+      "forceDieHit": false
+    },
+    {
+      "effect": "DamageEffect_CANNON_BIG_ATTACK1_FLAME_LEFT",
+      "particle": "Flare_FireWave03_Nasod_Element_Fire",
+      "positionType": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_BONE",
+      "sourceField": "PASSIVE_PARTICLE1",
+      "sourceDeclaration": {
+        "OFFSET_Y": 70,
+        "BONE_NAME": "Dummy01",
+        "OFFSET_X": -100,
+        "PARTICLE_NAME": "Flare_FireWave03_Nasod_Element_Fire",
+        "POSITION_TYPE": {
+          "$symbol": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_BONE",
+          "$unsupported": "native/global value not resolved"
+        }
+      },
+      "bone": "Dummy01",
+      "eventTime": 0,
+      "sourceOffset": [
+        -100,
+        70,
+        0
+      ],
+      "hasApplyRotate": false,
+      "applyRotate": false,
+      "hasForceDieHit": false,
+      "forceDieHit": false
+    },
+    {
+      "effect": "DamageEffect_CANNON_BIG_ATTACK1_FLAME_RIGHT",
+      "particle": "Flare_Battle_Cannon_Big_Attack01",
+      "positionType": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_BONE",
+      "sourceField": "PASSIVE_PARTICLE0",
+      "sourceDeclaration": {
+        "OFFSET_Y": 70,
+        "BONE_NAME": "Dummy01",
+        "OFFSET_X": 100,
+        "PARTICLE_NAME": "Flare_Battle_Cannon_Big_Attack01",
+        "POSITION_TYPE": {
+          "$symbol": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_BONE",
+          "$unsupported": "native/global value not resolved"
+        }
+      },
+      "bone": "Dummy01",
+      "eventTime": 0,
+      "sourceOffset": [
+        100,
+        70,
+        0
+      ],
+      "hasApplyRotate": false,
+      "applyRotate": false,
+      "hasForceDieHit": false,
+      "forceDieHit": false
+    },
+    {
+      "effect": "DamageEffect_CANNON_BIG_ATTACK1_FLAME_RIGHT",
+      "particle": "Flare_FireWave03_Nasod_Element_Fire",
+      "positionType": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_BONE",
+      "sourceField": "PASSIVE_PARTICLE1",
+      "sourceDeclaration": {
+        "OFFSET_Y": 70,
+        "BONE_NAME": "Dummy01",
+        "OFFSET_X": 100,
+        "PARTICLE_NAME": "Flare_FireWave03_Nasod_Element_Fire",
+        "POSITION_TYPE": {
+          "$symbol": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_BONE",
+          "$unsupported": "native/global value not resolved"
+        }
+      },
+      "bone": "Dummy01",
+      "eventTime": 0,
+      "sourceOffset": [
+        100,
+        70,
+        0
+      ],
+      "hasApplyRotate": false,
+      "applyRotate": false,
+      "hasForceDieHit": false,
+      "forceDieHit": false
+    },
+    {
+      "effect": "MONSTER_RAVEN_CANNON_BLADE",
+      "particle": "Frame_Raven_CanonBlade01",
+      "positionType": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_POS",
+      "sourceField": "PASSIVE_PARTICLE0",
+      "sourceDeclaration": {
+        "EVENT_TIME": 0.07,
+        "PARTICLE_NAME": "Frame_Raven_CanonBlade01",
+        "POSITION_TYPE": {
+          "$symbol": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_POS",
+          "$unsupported": "native/global value not resolved"
+        },
+        "APPLY_ROTATE": {
+          "$symbol": "FALSE",
+          "$unsupported": "native/global value not resolved"
+        }
+      },
+      "bone": "",
+      "eventTime": 0.07,
+      "sourceOffset": [
+        0,
+        0,
+        0
+      ],
+      "hasApplyRotate": true,
+      "applyRotate": false,
+      "hasForceDieHit": false,
+      "forceDieHit": false
+    },
+    {
+      "effect": "MONSTER_RAVEN_CANNON_BLADE",
+      "particle": "Flare_Raven_CanonBlade03",
+      "positionType": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_POS",
+      "sourceField": "PASSIVE_PARTICLE1",
+      "sourceDeclaration": {
+        "EVENT_TIME": 0.01,
+        "PARTICLE_NAME": "Flare_Raven_CanonBlade03",
+        "POSITION_TYPE": {
+          "$symbol": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_POS",
+          "$unsupported": "native/global value not resolved"
+        },
+        "APPLY_ROTATE": {
+          "$symbol": "FALSE",
+          "$unsupported": "native/global value not resolved"
+        }
+      },
+      "bone": "",
+      "eventTime": 0.01,
+      "sourceOffset": [
+        0,
+        0,
+        0
+      ],
+      "hasApplyRotate": true,
+      "applyRotate": false,
+      "hasForceDieHit": false,
+      "forceDieHit": false
+    },
+    {
+      "effect": "MONSTER_RAVEN_CANNON_BLADE",
+      "particle": "Flare_Raven_CanonBlade04",
+      "positionType": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_POS",
+      "sourceField": "PASSIVE_PARTICLE2",
+      "sourceDeclaration": {
+        "EVENT_TIME": 0.07,
+        "PARTICLE_NAME": "Flare_Raven_CanonBlade04",
+        "POSITION_TYPE": {
+          "$symbol": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_POS",
+          "$unsupported": "native/global value not resolved"
+        },
+        "APPLY_ROTATE": {
+          "$symbol": "FALSE",
+          "$unsupported": "native/global value not resolved"
+        }
+      },
+      "bone": "",
+      "eventTime": 0.07,
+      "sourceOffset": [
+        0,
+        0,
+        0
+      ],
+      "hasApplyRotate": true,
+      "applyRotate": false,
+      "hasForceDieHit": false,
+      "forceDieHit": false
+    },
+    {
+      "effect": "MONSTER_RAVEN_CANNON_BLADE",
+      "particle": "Flare_Raven_CanonBlade05",
+      "positionType": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_POS",
+      "sourceField": "PASSIVE_PARTICLE3",
+      "sourceDeclaration": {
+        "EVENT_TIME": 0.01,
+        "PARTICLE_NAME": "Flare_Raven_CanonBlade05",
+        "POSITION_TYPE": {
+          "$symbol": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_POS",
+          "$unsupported": "native/global value not resolved"
+        },
+        "APPLY_ROTATE": {
+          "$symbol": "FALSE",
+          "$unsupported": "native/global value not resolved"
+        }
+      },
+      "bone": "",
+      "eventTime": 0.01,
+      "sourceOffset": [
+        0,
+        0,
+        0
+      ],
+      "hasApplyRotate": true,
+      "applyRotate": false,
+      "hasForceDieHit": false,
+      "forceDieHit": false
+    },
+    {
+      "effect": "MONSTER_RAVEN_CANNON_BLADE",
+      "particle": "Flare_Raven_CanonBlade02",
+      "positionType": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_POS",
+      "sourceField": "PASSIVE_PARTICLE4",
+      "sourceDeclaration": {
+        "EVENT_TIME": 0.07,
+        "PARTICLE_NAME": "Flare_Raven_CanonBlade02",
+        "POSITION_TYPE": {
+          "$symbol": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_POS",
+          "$unsupported": "native/global value not resolved"
+        },
+        "APPLY_ROTATE": {
+          "$symbol": "FALSE",
+          "$unsupported": "native/global value not resolved"
+        }
+      },
+      "bone": "",
+      "eventTime": 0.07,
+      "sourceOffset": [
+        0,
+        0,
+        0
+      ],
+      "hasApplyRotate": true,
+      "applyRotate": false,
+      "hasForceDieHit": false,
+      "forceDieHit": false
+    },
+    {
+      "effect": "RAVEN_SPECIAL_ATTACK_MISSILE_RAIN_WAVE_LEFT",
+      "particle": "Flare_Battle_Cannon_Big_Attack01",
+      "positionType": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_BONE",
+      "sourceField": "PASSIVE_PARTICLE0",
+      "sourceDeclaration": {
+        "OFFSET_Y": -50,
+        "BONE_NAME": "Dummy01",
+        "OFFSET_X": -100,
+        "PARTICLE_NAME": "Flare_Battle_Cannon_Big_Attack01",
+        "POSITION_TYPE": {
+          "$symbol": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_BONE",
+          "$unsupported": "native/global value not resolved"
+        }
+      },
+      "bone": "Dummy01",
+      "eventTime": 0,
+      "sourceOffset": [
+        -100,
+        -50,
+        0
+      ],
+      "hasApplyRotate": false,
+      "applyRotate": false,
+      "hasForceDieHit": false,
+      "forceDieHit": false
+    },
+    {
+      "effect": "RAVEN_SPECIAL_ATTACK_MISSILE_RAIN_WAVE_LEFT",
+      "particle": "Flare_FireWave03_Nasod_Element_Fire",
+      "positionType": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_BONE",
+      "sourceField": "PASSIVE_PARTICLE1",
+      "sourceDeclaration": {
+        "OFFSET_Y": -50,
+        "BONE_NAME": "Dummy01",
+        "OFFSET_X": -100,
+        "PARTICLE_NAME": "Flare_FireWave03_Nasod_Element_Fire",
+        "POSITION_TYPE": {
+          "$symbol": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_BONE",
+          "$unsupported": "native/global value not resolved"
+        }
+      },
+      "bone": "Dummy01",
+      "eventTime": 0,
+      "sourceOffset": [
+        -100,
+        -50,
+        0
+      ],
+      "hasApplyRotate": false,
+      "applyRotate": false,
+      "hasForceDieHit": false,
+      "forceDieHit": false
+    },
+    {
+      "effect": "RAVEN_SPECIAL_ATTACK_MISSILE_RAIN_WAVE_RIGHT",
+      "particle": "Flare_Battle_Cannon_Big_Attack01",
+      "positionType": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_BONE",
+      "sourceField": "PASSIVE_PARTICLE0",
+      "sourceDeclaration": {
+        "OFFSET_Y": -50,
+        "BONE_NAME": "Dummy01",
+        "OFFSET_X": 100,
+        "PARTICLE_NAME": "Flare_Battle_Cannon_Big_Attack01",
+        "POSITION_TYPE": {
+          "$symbol": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_BONE",
+          "$unsupported": "native/global value not resolved"
+        }
+      },
+      "bone": "Dummy01",
+      "eventTime": 0,
+      "sourceOffset": [
+        100,
+        -50,
+        0
+      ],
+      "hasApplyRotate": false,
+      "applyRotate": false,
+      "hasForceDieHit": false,
+      "forceDieHit": false
+    },
+    {
+      "effect": "RAVEN_SPECIAL_ATTACK_MISSILE_RAIN_WAVE_RIGHT",
+      "particle": "Flare_FireWave03_Nasod_Element_Fire",
+      "positionType": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_BONE",
+      "sourceField": "PASSIVE_PARTICLE1",
+      "sourceDeclaration": {
+        "OFFSET_Y": -50,
+        "BONE_NAME": "Dummy01",
+        "OFFSET_X": 100,
+        "PARTICLE_NAME": "Flare_FireWave03_Nasod_Element_Fire",
+        "POSITION_TYPE": {
+          "$symbol": "DAMAGE_EFFECT_POSITION_TYPE.DEPT_BONE",
+          "$unsupported": "native/global value not resolved"
+        }
+      },
+      "bone": "Dummy01",
+      "eventTime": 0,
+      "sourceOffset": [
+        100,
+        -50,
+        0
+      ],
+      "hasApplyRotate": false,
+      "applyRotate": false,
+      "hasForceDieHit": false,
+      "forceDieHit": false
+    }
+  ],
+  "passiveBoneAtRoot": true,
+  "sourcePassiveBoneSha256": "18368b6b6f9bfe672b2b4109b6509b6a84e0e29aa0ec4cd561c18121dbdb50d0",
+  "passiveEventTimePolicy": "single-emitter-delay-display-adapter",
+  "passiveOffsetPolicy": "native-world-absolute-point28-display-adapter",
+  "stateVisuals": [],
+  "sourceRulesSha256": "04415c253e02fd9916e3b1656f4908cdf4c81709a9590b728108f548ce798f07",
+  "sourceEffectsSha256": "260efea5809572680aca8029d565c35cda01efd0a967b5c57a4dd8c0c738d875",
+  "pendingParticleConsumers": [],
+  "limitations": [
+    "Exact original mesh,UV,textures and template clocks; no AI repaint or independent painted-frame count.",
+    "15effect scope; real emitted effect owns world position,scale,rotation,life and damage.",
+    "Old X4800/s and entrywise raw-matrix interpolation remain explicit presentation adapters.",
+    "Passive EVENT_TIME is consumed as one emitter start delay; native-world absolute .28 offsets and one-emitter DrawCount handling are explicit display adapters, not measured native allocation or timing equivalence.",
+    "Airship runtime schema admission,live-instance particle/camera/audio playback and four-room scene run remain separate."
+  ]
+}

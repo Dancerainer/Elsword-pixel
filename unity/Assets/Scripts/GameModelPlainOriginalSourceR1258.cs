@@ -265,10 +265,10 @@ namespace ElswordPixel {
    // Native refresh/stack policy is not proved. Original Flag0 is NOT reset by
    // expiration: only the explicitly registered DEFENCE_DOWN does that.
   }
-  bool TryPlainPairDefenceAuthor2DR1258(Enemy e,int damage,bool magic,bool armorBreak,out int result){
+  bool TryPlainPairDefenceAuthor2DR1258(Enemy e,int damage,bool magic,float physicalDefenceMultiplier,out int result){
    result=damage;PlainPairStatusR1258 s;
    if(!PlainPairRoomScopeR1258()||e==null||!PlainPairElementIDR1258(e.sourceNPC)||!plainPairStatusesR1258.TryGetValue(e,out s)||(magic?s.magicRemaining:s.physicalRemaining)<=0)return false;
-   double normalizedDefence=100.0*(armorBreak&&!magic?.6:1.0)*PlainPairOriginalPercentR1258;
+   double normalizedDefence=100.0*(magic?1.0:physicalDefenceMultiplier)*PlainPairOriginalPercentR1258;
    result=Math.Max(1,(int)Math.Round(damage*200.0/(100.0+normalizedDefence)));return true;
   }
   static bool PlainPairFrameHasDamageClampR1258(PlainPairMachineR1258 m){

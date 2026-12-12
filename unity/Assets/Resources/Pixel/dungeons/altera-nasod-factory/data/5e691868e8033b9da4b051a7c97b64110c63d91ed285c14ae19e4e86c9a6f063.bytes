@@ -1,0 +1,421 @@
+{
+  "schema": "source-reference-diagnostic-library-r718-v1",
+  "id": "factory-press3-original-reference-r718",
+  "sourceNPC": "NUI_FACTORY_PRESS3",
+  "sourceRulesSha256": "087c43182d0eb4afc82eff88fcd41162e42c58aede057bbf6b635f54d80ea159",
+  "fixedSourceFacing": "reference-model-yaw0-fixed-no-spawn-mirror",
+  "logicalScale": 1,
+  "expectedModelVisualScale": 1,
+  "sourceVisualSampleEpsilon": 1e-06,
+  "paintedWholeKeys": 8,
+  "sourceMotionCount": 2,
+  "sourceStateCount": 3,
+  "sourcePoseSamples": 12,
+  "automaticSpawnFacingMirror": false,
+  "sourceOriginAlreadyRegistered": true,
+  "sourceClockChanged": false,
+  "artApproved": false,
+  "sampledPhaseSequenceApproved": false,
+  "animationLibraryComplete": false,
+  "animationLibraryApproved": false,
+  "nativeEquivalent": false,
+  "runtimeAdmitted": false,
+  "artAndSampledPhaseReview": null,
+  "originalSourceReferenceDiagnostic": true,
+  "sourceReferenceEvidence": {
+    "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\factory-nine-original-reference-library-r718\\banks\\NUI_FACTORY_PRESS3\\source-reference-evidence-r718.json",
+    "sha256": "84946ea65997ca01a905a5954554af3267e4578d51012f7f9bd2e815157bb667",
+    "bytes": 27575
+  },
+  "keys": [
+    {
+      "key": "ref-000",
+      "file": "whole/ref-000.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\factory-nine-original-reference-library-r718\\banks\\NUI_FACTORY_PRESS3\\whole\\ref-000.png",
+        "sha256": "3e78b9d6fb1c9951e81b0fe7f78cc6f932cdb837d7488ca22862c522d10bef81",
+        "bytes": 9790
+      },
+      "rgbaSha256": "587730913ad17461a93af1f9b519b71149c267c4fb0371b020bcbb4209a8bd31",
+      "width": 140,
+      "height": 175,
+      "anchor": [
+        71.0,
+        174.08876088288605
+      ]
+    },
+    {
+      "key": "ref-001",
+      "file": "whole/ref-001.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\factory-nine-original-reference-library-r718\\banks\\NUI_FACTORY_PRESS3\\whole\\ref-001.png",
+        "sha256": "716d686df6e54a64e446da877e72caa55920d9121ae00c3ef1115e85c8daa290",
+        "bytes": 12452
+      },
+      "rgbaSha256": "6f0ab7cc810832d95c16ae1ad94e8dba687cbf14889d7c6061fbefc9a0403657",
+      "width": 141,
+      "height": 200,
+      "anchor": [
+        71.0,
+        174.08876088288605
+      ]
+    },
+    {
+      "key": "ref-002",
+      "file": "whole/ref-002.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\factory-nine-original-reference-library-r718\\banks\\NUI_FACTORY_PRESS3\\whole\\ref-002.png",
+        "sha256": "8e7d5df33032e3ba5064f8be39406cb5afef4bd5f99753b684d7d653dc2ba7b6",
+        "bytes": 15284
+      },
+      "rgbaSha256": "44864d75f1d12dca77f70122591b0f2e181d7612531a7a733944ddb999287ab6",
+      "width": 145,
+      "height": 204,
+      "anchor": [
+        73.0,
+        174.08876088288605
+      ]
+    },
+    {
+      "key": "ref-003",
+      "file": "whole/ref-003.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\factory-nine-original-reference-library-r718\\banks\\NUI_FACTORY_PRESS3\\whole\\ref-003.png",
+        "sha256": "052e9f4b19fd08d3064256060a1fb9670b73a3f5c701a7f82eacaf2844a7db55",
+        "bytes": 25314
+      },
+      "rgbaSha256": "6906f93f4c81e9b36e6463b4a3b588a27837f827d48145c0f786cb9f607ffabd",
+      "width": 145,
+      "height": 330,
+      "anchor": [
+        73.0,
+        174.08876088288605
+      ]
+    },
+    {
+      "key": "ref-004",
+      "file": "whole/ref-004.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\factory-nine-original-reference-library-r718\\banks\\NUI_FACTORY_PRESS3\\whole\\ref-004.png",
+        "sha256": "2219d9d82f0e14d21e663bf8becd577842ed5ed00c5246799acf0bccb3f14732",
+        "bytes": 24972
+      },
+      "rgbaSha256": "a359d202bf8d6d86e27212e33fd04e836a918aca95d9902397a2afe7a182b6f4",
+      "width": 145,
+      "height": 330,
+      "anchor": [
+        73.0,
+        174.08876088288605
+      ]
+    },
+    {
+      "key": "ref-005",
+      "file": "whole/ref-005.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\factory-nine-original-reference-library-r718\\banks\\NUI_FACTORY_PRESS3\\whole\\ref-005.png",
+        "sha256": "4f444efebf5665cf0d6a878ee6ee6aca847977bf98a9558bd23b96e28e6ffbe0",
+        "bytes": 25438
+      },
+      "rgbaSha256": "024b8e950f9f9a7111e624593f719b523eb47ad9670f2440157e905d23b63e22",
+      "width": 145,
+      "height": 319,
+      "anchor": [
+        73.0,
+        174.08876088288605
+      ]
+    },
+    {
+      "key": "ref-006",
+      "file": "whole/ref-006.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\factory-nine-original-reference-library-r718\\banks\\NUI_FACTORY_PRESS3\\whole\\ref-006.png",
+        "sha256": "d3dac12d88f616c7651357a38fb6d3670a63945eb6b8313ad1e9b996123937ba",
+        "bytes": 24257
+      },
+      "rgbaSha256": "3a2ca7e809b4687b09c5429c8b8bf2df1c6a8d9fd7992ccfba6638d48002fc11",
+      "width": 145,
+      "height": 263,
+      "anchor": [
+        73.0,
+        174.08876088288605
+      ]
+    },
+    {
+      "key": "ref-007",
+      "file": "whole/ref-007.png",
+      "png": {
+        "path": "C:\\Users\\shiry\\.codex\\runtime-drafts\\factory-nine-original-reference-library-r718\\banks\\NUI_FACTORY_PRESS3\\whole\\ref-007.png",
+        "sha256": "c47cca651e4989f62e6a0c6dd415f169b3e5b67c02161ef8870b953984c3ead4",
+        "bytes": 11840
+      },
+      "rgbaSha256": "d8780a0e3b9a473dacae755980dcfca18c99966837d95758f9dbf9a288b631be",
+      "width": 140,
+      "height": 189,
+      "anchor": [
+        71.0,
+        174.08876088288605
+      ]
+    }
+  ],
+  "motions": [
+    {
+      "id": "Wait",
+      "sourceMotionDuration": 2.0,
+      "sourceMotionDurationOriginal": 2.0,
+      "phases": [
+        {
+          "sourcePose": "NUI_FACTORY_PRESS3/pose-000",
+          "paintedWholeKey": "ref-000",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 0.0,
+          "sourcePhaseClock": 0.0,
+          "anchor": [
+            71.0,
+            174.08876088288605
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        }
+      ]
+    },
+    {
+      "id": "Attack",
+      "sourceMotionDuration": 6.0333333015441895,
+      "sourceMotionDurationOriginal": 6.033333333333333,
+      "phases": [
+        {
+          "sourcePose": "NUI_FACTORY_PRESS3/pose-001",
+          "paintedWholeKey": "ref-000",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 0.0,
+          "sourcePhaseClock": 0.0,
+          "anchor": [
+            71.0,
+            174.08876088288605
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_FACTORY_PRESS3/pose-002",
+          "paintedWholeKey": "ref-000",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 0.8333333333333334,
+          "sourcePhaseClock": 0.8333333134651184,
+          "anchor": [
+            71.0,
+            174.08876088288605
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_FACTORY_PRESS3/pose-003",
+          "paintedWholeKey": "ref-001",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 1.2,
+          "sourcePhaseClock": 1.2000000476837158,
+          "anchor": [
+            71.0,
+            174.08876088288605
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_FACTORY_PRESS3/pose-004",
+          "paintedWholeKey": "ref-002",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 1.8,
+          "sourcePhaseClock": 1.7999999523162842,
+          "anchor": [
+            73.0,
+            174.08876088288605
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_FACTORY_PRESS3/pose-005",
+          "paintedWholeKey": "ref-003",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 2.4,
+          "sourcePhaseClock": 2.4000000953674316,
+          "anchor": [
+            73.0,
+            174.08876088288605
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_FACTORY_PRESS3/pose-006",
+          "paintedWholeKey": "ref-004",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 3.0,
+          "sourcePhaseClock": 3.0,
+          "anchor": [
+            73.0,
+            174.08876088288605
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_FACTORY_PRESS3/pose-007",
+          "paintedWholeKey": "ref-005",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 3.6333333333333333,
+          "sourcePhaseClock": 3.633333444595337,
+          "anchor": [
+            73.0,
+            174.08876088288605
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_FACTORY_PRESS3/pose-008",
+          "paintedWholeKey": "ref-006",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 4.233333333333333,
+          "sourcePhaseClock": 4.233333110809326,
+          "anchor": [
+            73.0,
+            174.08876088288605
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_FACTORY_PRESS3/pose-009",
+          "paintedWholeKey": "ref-007",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 4.833333333333333,
+          "sourcePhaseClock": 4.833333492279053,
+          "anchor": [
+            71.0,
+            174.08876088288605
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_FACTORY_PRESS3/pose-010",
+          "paintedWholeKey": "ref-000",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 5.433333333333334,
+          "sourcePhaseClock": 5.433333396911621,
+          "anchor": [
+            71.0,
+            174.08876088288605
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        },
+        {
+          "sourcePose": "NUI_FACTORY_PRESS3/pose-011",
+          "paintedWholeKey": "ref-000",
+          "reuseBasis": "Original CPU-rendered RGBA pixels at the exact retained source pose/time; identical-pixel reuse keeps independent phase and signed anchor.",
+          "sourceTimeOriginal": 6.033333333333333,
+          "sourcePhaseClock": 6.0333333015441895,
+          "anchor": [
+            71.0,
+            174.08876088288605
+          ],
+          "wholeDisplayOffsetXY": [
+            0.0,
+            0.0
+          ],
+          "offsetAlreadyInFrameAnchor": true,
+          "hostMustNotApplyOffsetAgain": true
+        }
+      ]
+    }
+  ],
+  "states": [
+    {
+      "state": "FACTORY_PRESSMACHINE3_START",
+      "modelClip": "idle",
+      "sourceAnimation": "Wait",
+      "nextState": "",
+      "sourceStateDuration": 4.0,
+      "sourceStateDurationOriginal": 4,
+      "sourceMotionDuration": 2.0,
+      "sourceAnimSpeed": 1.0,
+      "sourceLoop": true,
+      "hasSourceShow": false,
+      "sourceShow": false
+    },
+    {
+      "state": "FACTORY_PRESSMACHINE3_WAIT",
+      "modelClip": "idle",
+      "sourceAnimation": "Wait",
+      "nextState": "",
+      "sourceStateDuration": 3.0,
+      "sourceStateDurationOriginal": 3,
+      "sourceMotionDuration": 2.0,
+      "sourceAnimSpeed": 1.0,
+      "sourceLoop": true,
+      "hasSourceShow": false,
+      "sourceShow": false
+    },
+    {
+      "state": "FACTORY_PRESSMACHINE3_ATTACK",
+      "modelClip": "attack",
+      "sourceAnimation": "Attack",
+      "nextState": "",
+      "sourceStateDuration": 6.0333333015441895,
+      "sourceStateDurationOriginal": 6.033333333333333,
+      "sourceMotionDuration": 6.0333333015441895,
+      "sourceAnimSpeed": 1.0,
+      "sourceLoop": false,
+      "hasSourceShow": false,
+      "sourceShow": false
+    }
+  ]
+}

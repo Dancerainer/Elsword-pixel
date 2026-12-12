@@ -15,6 +15,8 @@ namespace ElswordPixel
         public string sourceState,evidence;
         public float animationSpeed=1,startAt,endAt,startX,startY,passiveX=-1,passiveY=-1;
         public bool hasStartX,hasStartY,forwardRunStart,forwardAirControl,waitForLand;
+        public float gravityStart=-1,gravityEnd=-1;
+        public bool passUnits;
         public float walkCancel=-1,backWalkCancel=-1,dashCancel=-1,attackCancel=-1,skillCancel=-1,chargeHoldSeconds;
         public MotionEvent[] motionEvents=new MotionEvent[0];
         public CommandTransition[] transitions=new CommandTransition[0];
@@ -28,6 +30,8 @@ namespace ElswordPixel
         public float weaponBaseX,weaponBaseY,weaponStartX,weaponStartY,weaponEndX,weaponEndY,radius=3;
         public float rightFootStartX,rightFootStartY,rightFootEndX,rightFootEndY;
         public float leftFootStartX,leftFootStartY,leftFootEndX,leftFootEndY;
+        public float leftHandStartX,leftHandStartY,leftHandEndX,leftHandEndY;
+        public float rightHandStartX,rightHandStartY,rightHandEndX,rightHandEndY;
     }
     [Serializable] public sealed class AttackBox
     { public float left,right,bottom,top;public int windowIndex;public string shape; }
@@ -46,6 +50,8 @@ namespace ElswordPixel
         private readonly HashSet<int> commandHitWindows=new HashSet<int>(),closedHitWindows=new HashSet<int>();
         private float commandPreviousClock,commandPreviousX,commandPreviousY,commandPassiveX=-1,commandPassiveY=-1;
         private int motionEventIndex;
+        private CommandDamageStage bladeMasterPreviousDamageStage;
+        private bool CommandSuppressGravity {get{return IsBladeMaster&&actionTiming!=null&&actionTiming.command!=null&&actionTiming.command.gravityStart>=0&&player.clock>=actionTiming.command.gravityStart&&player.clock<actionTiming.command.gravityEnd;}}
         private const float RecoveryInputLead=.10f;
         private int bufferedDashDirection;
         private float bufferedDashTime;
@@ -61,6 +67,8 @@ namespace ElswordPixel
             if(!Grounded(player)||!Finite(input.move)||input.move==0)return false;
             if(DashCancelRequested(input)&&command.dashCancel>=0)
                 return player.clock>command.dashCancel;
+            if(bmVortexHeldDirection!=0&&actionCommand!=null&&
+               (actionCommand.clip=="bm-zzzx"||actionCommand.clip=="bm-zzzxz"))return false;
             if(input.move*player.facing<0&&command.backWalkCancel>=0)
                 return player.clock>command.backWalkCancel;
             return command.walkCancel>=0&&player.clock>command.walkCancel;
@@ -74,12 +82,14 @@ namespace ElswordPixel
         private enum LaunchGesture { None, Up, Down, X, Z }
         private LaunchGesture launchGesture;
         private readonly List<Enemy> launchVictims=new List<Enemy>();
+        private Enemy dashXVictim;
 
         private readonly HashSet<Enemy> slammedVictims=new HashSet<Enemy>();
         private bool keepSlamWindow,standBuffered;
         private void ClearLaunchFollowup()
         {
             launchGesture=LaunchGesture.None;launchCarry=0;
+            dashXVictim=null;
             launchVictims.Clear();
             if(keepSlamWindow)return;
             foreach(var e in slammedVictims){
@@ -124,13 +134,19 @@ namespace ElswordPixel
             {
                 var victims=launchVictims.ToArray();
                 bool onFloor=Grounded(player);
+                // A crossing slash normally turns back toward the vortex at
+                // recovery. Keep that turn on a neutral Up cancel if the cut
+                // has already passed every victim, even on a long frame.
+                if(actionCommand.clip=="bm-zzzxz"&&Math.Abs(input.move)<.01f&&
+                   NearestLaunchVictim(victims)==null&&(bmVortexX-player.x)*player.facing<0)
+                    player.facing=-player.facing;
                 CancelAction(true);
                 launchVictims.AddRange(victims);
                 // Follow the launcher's outward momentum only as part of its short
-                // cancel hop. No facing change, position snap or distant target pull.
+                // cancel hop. No position snap or distant target pull.
                 launchCarryStartX=player.x;launchCarryStarted=elapsed;
                 var nearest=NearestLaunchVictim(victims);
-                if(nearest!=null)launchCarry=player.facing*Math.Min(MaxLaunchCarrySpeed,Math.Max(0,nearest.vx*player.facing));
+                if(nearest!=null){float closing=IsBladeMaster?Clamp((nearest.x-player.x)*player.facing-24,0,24)/.045f:0;launchCarry=player.facing*Math.Min(MaxLaunchCarrySpeed,Math.Max(0,nearest.vx*player.facing)+closing);}
                 launchFollowup=LaunchFollowup.Jump;
                 launchInputRemaining=JumpBufferDuration;
                 landing=0;landingTiming=null;jumpTakeoff=.1f;
@@ -170,7 +186,7 @@ namespace ElswordPixel
                     if(takeoff>0&&nearest!=null&&Math.Abs(nearest.x-player.x)<96)
                         takeoff=Math.Min(DashJumpSpeed,takeoff+Clamp(height-32,0,64)*3);
                     float lead=Clamp((height-32)/480f,0,first.start);
-                    player.clock=commandPreviousClock=Math.Min(first.end,first.start+.05f-lead);
+                    player.clock=commandPreviousClock=Math.Min(first.end,first.start+(IsBladeMaster?0:.05f)-lead);
                 }
                 player.vy=takeoff;launchCarry=carry;
                 launchVictims.AddRange(victims);launchFollowup=LaunchFollowup.Strike;
@@ -188,7 +204,7 @@ namespace ElswordPixel
                 }
             }
         }
-        private Enemy NearestLaunchVictim(Enemy[] victims)
+        private Enemy NearestLaunchVictim(IList<Enemy> victims)
         {
             Enemy nearest=null;float gap=float.PositiveInfinity;
             foreach(var e in victims){
@@ -294,9 +310,11 @@ namespace ElswordPixel
         }
         private void BeginCalibratedCommand(Press press)
         {
+            bmCommandEvents.Clear();
             bufferedDashTime=0;
             activeHitBoxes.Clear();sourceHitMemory.Clear();commandHitWindows.Clear();closedHitWindows.Clear();
             commandPreviousClock=0;commandPreviousX=player.x;commandPreviousY=player.y;motionEventIndex=0;
+            bladeMasterPreviousDamageStage=null;
             commandPassiveX=commandPassiveY=-1;
             var c=actionTiming.command;if(c==null)return;
             // Charge is its own state. The release state receives its velocity
@@ -306,13 +324,14 @@ namespace ElswordPixel
         }
         private void ApplyCommandStart(CommandCalibration c,bool forward)
         {
-            commandPassiveX=c.passiveX;commandPassiveY=c.passiveY;
-            if(c.hasStartX)player.vx=c.startX*player.facing;
+            commandPassiveX=c.passiveX*PlayerMotionTempo;commandPassiveY=c.passiveY;
+            if(c.hasStartX)player.vx=c.startX*player.facing*PlayerMotionTempo;
             if(c.hasStartY)player.vy=c.startY;
-            if(c.forwardRunStart&&forward)player.vx=207.2f*player.facing;
+            if(c.forwardRunStart&&forward)player.vx=207.2f*player.facing*PlayerMotionTempo;
         }
         private void QueueCalibratedPress(char button,Input input)
         {
+            if(QueueBladeMasterBranch(button,input))return;
             if(charging)return;
             var c=actionTiming.command;bool forward=input.move*player.facing>.1f;
             CommandTransition chosen=null;
@@ -352,7 +371,10 @@ namespace ElswordPixel
             if(next==null)foreach(var c in commands)if(c.clip==t.nextClip){next=c;break;}
             if(next==null){presses.Dequeue();return false;}
             if((next.context==CommandContext.Air||next.context==CommandContext.DashAir)&&Grounded(player)&&!next.landBeforeStart)return false;
-            presses.Dequeue();BeginCommand(next,p);return true;
+            // The second dash X must not run underneath the enemy raised by
+            // the first swing while waiting for the blade to reach it.
+            var launched=next.clip=="dash-xx"?NearestLaunchVictim(launchVictims):null;
+            presses.Dequeue();BeginCommand(next,p);dashXVictim=launched;return true;
         }
         private CommandDamageStage DamageStage(CommandCalibration c,float clock)
         {
@@ -364,6 +386,7 @@ namespace ElswordPixel
         {
             if(actionTiming==null||actionTiming.command==null)return;
             var damage=DamageStage(actionTiming.command,player.clock);if(damage==null||!damage.repeat)return;
+            if(IsBladeMaster)dt*=BladeMasterActionTempo;
             var hitTargets=new List<Enemy>(sourceHitMemory.Keys);
             foreach(var e in hitTargets){sourceHitMemory[e]-=dt;if(sourceHitMemory[e]<=.000001f)sourceHitMemory.Remove(e);}
         }
@@ -378,17 +401,64 @@ namespace ElswordPixel
                 else return;
             }
             if(c.applyAnimationMove&&c.motionRoot!=null&&c.motionRoot.Length>0)
-            {float root=SampleMotionRoot(c,player.clock);MovePlayerAlongGround(player.x+player.facing*(root-previousRoot));previousRoot=root;}
+            {float root=BladeMasterContinuousRoot(c,player.clock,SampleMotionRoot(c,player.clock));MovePlayerAlongGround(player.x+player.facing*(root-previousRoot));previousRoot=root;}
             if(c.forwardAirControl&&input.move*player.facing>.1f)player.vx=player.facing*140*SkillMoveMultiplier;
             while(motionEventIndex<c.motionEvents.Length&&player.clock>=c.motionEvents[motionEventIndex].time)
             {
                 var m=c.motionEvents[motionEventIndex++];
-                if(m.mode==1){player.vx+=m.x*player.facing;player.vy+=m.y;}
-                else if(m.mode==2){player.vx=m.x*player.facing;player.vy=m.y;}
-                else if(m.mode==3){commandPassiveX=m.x;commandPassiveY=m.y;}
+                if(m.mode==1){player.vx+=m.x*player.facing*PlayerMotionTempo;player.vy+=m.y;}
+                else if(m.mode==2){player.vx=m.x*player.facing*PlayerMotionTempo;player.vy=m.y;}
+                else if(m.mode==3){commandPassiveX=m.x*PlayerMotionTempo;commandPassiveY=m.y;}
                 else if(m.mode==4)player.vy=m.y;
             }
             var damage=DamageStage(c,player.clock);
+            // Native damage-data changes open a new strike in a multi-part BM
+            // command (notably 66X); an earlier part must not suppress it.
+            if(IsBladeMaster&&damage!=bladeMasterPreviousDamageStage){
+                if(bladeMasterPreviousDamageStage!=null)sourceHitMemory.Clear();
+                bladeMasterPreviousDamageStage=damage;
+            }
+            TickBladeMasterCommandEffects();
+            ResolveCalibratedContacts(t,damage);
+            commandPreviousClock=player.clock;commandPreviousX=player.x;commandPreviousY=player.y;
+            bool moveCancel=CanCancelCommandMove(c,input);
+            bool back=input.move*player.facing<0;
+            if(moveCancel&&back&&c.backWalkCancel>=0)presses.Clear();
+            // Raven's ZZZ, ZZX and XZZ callbacks process a fresh pure dash
+            // before the retained continuation flag. Do not let an earlier
+            // buffered attack swallow a new directional cancel.
+            if(IsBladeMaster&&moveCancel&&DashCancelRequested(input)&&
+               (actionCommand.clip=="bm-z3"||actionCommand.clip=="bm-zzx"||actionCommand.clip=="bm-xzz")){
+                CancelAction(true);player.vx=input.move*DashRunSpeed*SkillMoveMultiplier;player.clip=BladeMasterLocomotionPose(input);player.clock=0;return;
+            }
+            if(TickBladeMasterCommandBranch(input))return;
+            if(StartCalibratedContinuation())return;
+            if(skillBufferTime>0&&c.skillCancel>=0&&player.clock>c.skillCancel&&StartSkill(skillBuffered)){skillBufferTime=0;skillBuffered=-1;return;}
+            if(presses.Count>0&&presses.Peek().transition==null&&c.attackCancel>=0&&player.clock>c.attackCancel){
+                var press=presses.Peek();
+                CancelAction(true);player.clip=IsBladeMaster?BladeMasterLocomotionPose(input):Grounded(player)?"idle":"jump";player.clock=0;
+                presses.Enqueue(press);
+                if(IsBladeMaster)StartBufferedCommand(input,false);
+                return;
+            }
+            if(moveCancel)
+            {CancelAction(true);player.vx=0;player.clip=IsBladeMaster?BladeMasterLocomotionPose(input):"idle";player.clock=0;return;}
+            if(player.clock>=c.endAt&&!c.waitForLand){
+                // Only fresh inputs roll into neutral recovery. A combo edge
+                // still belongs to the command that recorded it.
+                var attack=presses.Count>0&&presses.Peek().transition==null?presses.Peek():null;
+                var jump=jumpBuffered>=JumpBufferDuration-RecoveryInputLead?jumpBuffered:0;
+                int skill=skillBufferTime>=InputBufferDuration-RecoveryInputLead?skillBuffered:-1;
+                float skillTime=skillBufferTime;
+                CancelAction(true);
+                if(attack!=null)presses.Enqueue(attack);
+                jumpBuffered=jump;
+                if(skill>=0){skillBuffered=skill;skillBufferTime=skillTime;}
+                player.clip=IsBladeMaster?BladeMasterLocomotionPose(input):Grounded(player)?"idle":"jump";player.clock=0;
+                if(IsBladeMaster&&attack!=null)StartBufferedCommand(input,false);
+            }
+        }
+        void ResolveCalibratedContacts(ClipTiming t,CommandDamageStage damage){
             float mpGain=CommandMpGain(actionCommand.clip,damage);
             for(int windex=0;windex<t.hitWindows.Count;windex++)
             {
@@ -420,33 +490,6 @@ namespace ElswordPixel
                 if(player.clock>w.end&&!closedHitWindows.Contains(windex))
                 {closedHitWindows.Add(windex);if(!commandHitWindows.Contains(windex))RecordCombat("miss",windex,null);}
             }
-            commandPreviousClock=player.clock;commandPreviousX=player.x;commandPreviousY=player.y;
-            bool moveCancel=CanCancelCommandMove(c,input);
-            bool back=input.move*player.facing<0;
-            if(moveCancel&&back&&c.backWalkCancel>=0)presses.Clear();
-            if(StartCalibratedContinuation())return;
-            if(skillBufferTime>0&&c.skillCancel>=0&&player.clock>c.skillCancel&&StartSkill(skillBuffered)){skillBufferTime=0;skillBuffered=-1;return;}
-            if(presses.Count>0&&presses.Peek().transition==null&&c.attackCancel>=0&&player.clock>c.attackCancel){
-                var press=presses.Peek();
-                CancelAction(true);player.clip=Grounded(player)?"idle":"jump";player.clock=0;
-                presses.Enqueue(press);
-                return;
-            }
-            if(moveCancel)
-            {CancelAction(true);player.vx=0;player.clip="idle";player.clock=0;return;}
-            if(player.clock>=c.endAt&&!c.waitForLand){
-                // Only fresh inputs roll into neutral recovery. A combo edge
-                // still belongs to the command that recorded it.
-                var attack=presses.Count>0&&presses.Peek().transition==null?presses.Peek():null;
-                var jump=jumpBuffered>=JumpBufferDuration-RecoveryInputLead?jumpBuffered:0;
-                int skill=skillBufferTime>=InputBufferDuration-RecoveryInputLead?skillBuffered:-1;
-                float skillTime=skillBufferTime;
-                CancelAction(true);
-                if(attack!=null)presses.Enqueue(attack);
-                jumpBuffered=jump;
-                if(skill>=0){skillBuffered=skill;skillBufferTime=skillTime;}
-                player.clip=Grounded(player)?"idle":"jump";player.clock=0;
-            }
         }
         private static readonly string[] defaultSwordBoxes={"Sword"};
         private readonly AttackGeometry playerGeometrySample = new AttackGeometry();
@@ -472,6 +515,14 @@ namespace ElswordPixel
             playerGeometrySample.leftFootStartY=a.leftFootStartY+(b.leftFootStartY-a.leftFootStartY)*f;
             playerGeometrySample.leftFootEndX=a.leftFootEndX+(b.leftFootEndX-a.leftFootEndX)*f;
             playerGeometrySample.leftFootEndY=a.leftFootEndY+(b.leftFootEndY-a.leftFootEndY)*f;
+            playerGeometrySample.leftHandStartX=a.leftHandStartX+(b.leftHandStartX-a.leftHandStartX)*f;
+            playerGeometrySample.leftHandStartY=a.leftHandStartY+(b.leftHandStartY-a.leftHandStartY)*f;
+            playerGeometrySample.leftHandEndX=a.leftHandEndX+(b.leftHandEndX-a.leftHandEndX)*f;
+            playerGeometrySample.leftHandEndY=a.leftHandEndY+(b.leftHandEndY-a.leftHandEndY)*f;
+            playerGeometrySample.rightHandStartX=a.rightHandStartX+(b.rightHandStartX-a.rightHandStartX)*f;
+            playerGeometrySample.rightHandStartY=a.rightHandStartY+(b.rightHandStartY-a.rightHandStartY)*f;
+            playerGeometrySample.rightHandEndX=a.rightHandEndX+(b.rightHandEndX-a.rightHandEndX)*f;
+            playerGeometrySample.rightHandEndY=a.rightHandEndY+(b.rightHandEndY-a.rightHandEndY)*f;
             return playerGeometrySample;
         }
         private float SampleMotionRoot(CommandCalibration c,float clock)
@@ -483,6 +534,8 @@ namespace ElswordPixel
         }
         private void Segment(AttackGeometry g,string shape,float x,float y,out float ax,out float ay,out float bx,out float by)
         {
+            bool lh=shape=="Lhand1"||shape=="Lhand2",rh=shape=="Rhand"||shape=="Rhand1";
+            if(lh||rh){ax=x+player.facing*(lh?g.leftHandStartX:g.rightHandStartX);ay=y+(lh?g.leftHandStartY:g.rightHandStartY);bx=x+player.facing*(lh?g.leftHandEndX:g.rightHandEndX);by=y+(lh?g.leftHandEndY:g.rightHandEndY);return;}
             bool r=shape=="Rfoot",l=shape=="Lfoot";
             ax=x+player.facing*(r?g.rightFootStartX:l?g.leftFootStartX:g.weaponStartX);ay=y+(r?g.rightFootStartY:l?g.leftFootStartY:g.weaponStartY);
             bx=x+player.facing*(r?g.rightFootEndX:l?g.leftFootEndX:g.weaponEndX);by=y+(r?g.rightFootEndY:l?g.leftFootEndY:g.weaponEndY);
@@ -498,7 +551,7 @@ namespace ElswordPixel
         {
             var g=GeometryAt(clock,timing);var box=new AttackBox{shape=shape,windowIndex=window};if(g==null)return box;
             float ax,ay,bx,by;Segment(g,shape,player.x,player.y,out ax,out ay,out bx,out by);
-            box.left=Math.Min(ax,bx)-g.radius;box.right=Math.Max(ax,bx)+g.radius;box.bottom=Math.Min(ay,by)-g.radius;box.top=Math.Max(ay,by)+g.radius;return box;
+            float radius=ContactRadius(g,shape);box.left=Math.Min(ax,bx)-radius;box.right=Math.Max(ax,bx)+radius;box.bottom=Math.Min(ay,by)-radius;box.top=Math.Max(ay,by)+radius;return box;
         }
         private AttackBox EnemyBounds(Enemy target)
         {
@@ -553,15 +606,18 @@ namespace ElswordPixel
                 if(!e.active||e.dormant||e.hp<=0||e.passive||EnemyInitialHurtboxHiddenV25(e)||CoreArenaBodyPassableV59(e)||IsRecoveryContainer(e))continue;
                 // ESSI_KNIGHT_DASH_COMBO_Z3 declares CAN_PASS_UNIT=1. Only the
                 // finisher crosses opposing actors; gates and level devices stay solid.
-                if(actionCommand!=null&&actionCommand.clip=="dash-z3"&&IsCombatMonster(e)&&
+                if(actionCommand!=null&&(actionCommand.clip=="dash-z3"||IsBladeMaster&&actionTiming!=null&&actionTiming.command!=null&&actionTiming.command.passUnits)&&IsCombatMonster(e)&&
                    !IsRegionHitFixture(e)&&string.IsNullOrEmpty(NpcProfile(e)?.environmentKind))continue;
                 // A hit can knock the target down before a skill's remaining
                 // root/velocity movement. Keep that living body solid for the
                 // rest of the cast; ordinary walking can still step past it.
-                if(e.state==CombatState.Knockdown&&actionSkill==null)continue;
+                // Preserve contact with this specific 82X victim until the
+                // follow-up Z reaches its low arc. Other prone actors stay passable.
+                if(e.state==CombatState.Knockdown&&actionSkill==null&&!CanStandFromSlam(e))continue;
                 if(PlainOriginalShockStickPassableR1475(e))continue;
                 bool pressCanPass;if(TryReadFactoryPressPassabilityV1469(e,out pressCanPass)&&pressCanPass)continue;
                 var b=EnemyBlockingBounds(e);
+                bool followDashX=e==dashXVictim&&AirborneLaunchVictim(e);
                 float center=(b.left+b.right)*.5f;
                 // For the forward Armor Break lunge, a turning monster's asymmetrical
                 // pose must not switch sides while the two actors already overlap.
@@ -571,13 +627,13 @@ namespace ElswordPixel
                 {
                     float boundary=b.left-9.8f;if(wanted<=boundary)continue;
                     float contact=Math.Max(oldX,boundary),u=Clamp((contact-oldX)/delta,0,1),atY=oldY+(wantedY-oldY)*u;
-                    if(atY<b.top&&atY+42>b.bottom)clipped=Math.Min(clipped,contact);
+                    if(followDashX||atY<b.top&&atY+42>b.bottom)clipped=Math.Min(clipped,contact);
                 }
                 else if(delta<0&&(oldX>center || armorLunge&&oldX==center))
                 {
                     float boundary=b.right+9.8f;if(wanted>=boundary)continue;
                     float contact=Math.Min(oldX,boundary),u=Clamp((contact-oldX)/delta,0,1),atY=oldY+(wantedY-oldY)*u;
-                    if(atY<b.top&&atY+42>b.bottom)clipped=Math.Max(clipped,contact);
+                    if(followDashX||atY<b.top&&atY+42>b.bottom)clipped=Math.Max(clipped,contact);
                 }
             }
             if(NativeTerrain&&Math.Abs(clipped-wanted)>.00001f)clipped=NativeBodyBlockedStop(oldX,oldY,wantedY,clipped);
@@ -597,8 +653,11 @@ namespace ElswordPixel
         {if(Math.Abs(p)<.000001f)return q>=0;float t=q/p;if(p<0){if(t>max)return false;if(t>min)min=t;}else{if(t<min)return false;if(t<max)max=t;}return true;}
         private bool WeaponIntersects(Enemy target,float clock,ClipTiming timing){return GeometryIntersects(target,clock,timing,"Sword");}
         private bool GeometryIntersects(Enemy target,float clock,ClipTiming timing,string shape)
-        {var g=GeometryAt(clock,timing);if(g==null)return false;float ax,ay,bx,by;Segment(g,shape,player.x,player.y,out ax,out ay,out bx,out by);return EnemySegmentIntersects(target,ax,ay,bx,by,g.radius);}
+        {var g=GeometryAt(clock,timing);if(g==null)return false;float ax,ay,bx,by;Segment(g,shape,player.x,player.y,out ax,out ay,out bx,out by);return EnemySegmentIntersects(target,ax,ay,bx,by,ContactRadius(g,shape));}
+        private static float ContactRadius(AttackGeometry geometry,string shape){return shape=="Lhand1"||shape=="Lhand2"||shape=="Rhand"||shape=="Rhand1"?Math.Max(4.5f,geometry.radius):geometry.radius;}
         private bool SweptGeometryIntersects(Enemy target,float from,float to,ClipTiming timing,string shape)
+        {return SweptGeometryIntersects(target,from,to,timing,shape,commandPreviousX,commandPreviousY);}
+        private bool SweptGeometryIntersects(Enemy target,float from,float to,ClipTiming timing,string shape,float previousX,float previousY)
         {
             if(timing.geometry==null||timing.geometry.Count==0)return false;
             // Sample the blade sweep within this physics packet, including the
@@ -608,8 +667,9 @@ namespace ElswordPixel
             for(int i=0;i<=samples;i++)
             {
                 float u=(float)i/samples,clock=from+(to-from)*u;var g=GeometryAt(clock,timing);float ax,ay,bx,by;
-                Segment(g,shape,commandPreviousX+(player.x-commandPreviousX)*u,commandPreviousY+(player.y-commandPreviousY)*u,out ax,out ay,out bx,out by);
-                if(EnemySegmentIntersects(target,ax,ay,bx,by,g.radius)||(i>0&&(EnemySegmentIntersects(target,pax,pay,ax,ay,g.radius)||EnemySegmentIntersects(target,pbx,pby,bx,by,g.radius))))return true;
+                Segment(g,shape,previousX+(player.x-previousX)*u,previousY+(player.y-previousY)*u,out ax,out ay,out bx,out by);
+                float radius=ContactRadius(g,shape);
+                if(EnemySegmentIntersects(target,ax,ay,bx,by,radius)||(i>0&&(EnemySegmentIntersects(target,pax,pay,ax,ay,radius)||EnemySegmentIntersects(target,pbx,pby,bx,by,radius))))return true;
                 pax=ax;pay=ay;pbx=bx;pby=by;
             }
             return false;

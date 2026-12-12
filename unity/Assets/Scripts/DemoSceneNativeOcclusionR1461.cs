@@ -11,18 +11,27 @@ namespace ElswordPixel {
   CommandBuffer nativeSceneDepthCommandsR1461;
   Shader nativeSceneDepthShaderR1461,nativeDefaultOcclusionShaderR1461,nativeTextOcclusionShaderR1461;
   bool nativeOcclusionFontEventRegisteredR1461;
-  // Registered scene parts own immutable meshes. Cutout properties, transforms
-  // and visibility can change: compare those before reusing a depth image.
+  // Animated Hamel triggers invalidate depth in UpdateHamelTriggers. Other meshes,
+  // cutout properties and transforms are checked before reusing a depth image.
   sealed class DepthPart {
    public MeshRenderer renderer;public Material source,draw;public Shader shader;public Texture texture;
    public Matrix4x4 transform;public Color color;public float cull,coverage;public uint textureRevision;public bool visible,solid;
    public Vector3[] triangles;public bool[] walkingFaces;public string group;public bool revealsActors;
+   public Matrix4x4 meshToClip;public Vector2Int rasterSize;
   }
   readonly List<DepthPart> nativeSceneOccludersR1461=new List<DepthPart>();
   // Native art splits each modeled building across several textures. Qualify the
   // original object by line of sight, then let each drawn fragment test its depth.
   readonly HashSet<string> blockingGroups=new HashSet<string>(StringComparer.Ordinal);
-  struct SightLine {public Ray ray; public float length;}
+  readonly HashSet<string> trackedRevealGroups=new HashSet<string>(StringComparer.Ordinal);
+  struct RevealContact {public int frame;public float seconds;}
+  readonly Dictionary<string,RevealContact> revealContacts=new Dictionary<string,RevealContact>(StringComparer.Ordinal);
+  readonly List<string> unconfirmedRevealGroups=new List<string>();
+  const int RevealSamplesPerAxis=4,RevealSampleCount=RevealSamplesPerAxis*RevealSamplesPerAxis;
+  const int RevealCoveragePercent=80;
+  const float RevealConfirmSeconds=.075f,RevealFadeSeconds=.125f;
+  struct SightLine {public Ray ray; public float length;public Vector2Int rasterSample;}
+  readonly bool[] coveredRevealSamples=new bool[RevealSampleCount];
   readonly List<SightLine> actorSightLines=new List<SightLine>();
   static readonly int RevealPart=Shader.PropertyToID("_NativePlayerRevealScenePartR1478");
   readonly Plane[] depthPlanes=new Plane[6];
@@ -41,7 +50,8 @@ namespace ElswordPixel {
   bool hasBillboardEye;
   Vector3 lastBillboardSource;
   float lastBillboardOffset,lastBillboardEye;
-  bool nativePlayerRevealCameraRegisteredR1478;float nativePlayerRevealStrengthR1478;int nativePlayerRevealFrameR1478=-1;
+  bool nativePlayerRevealCameraRegisteredR1478;float nativePlayerRevealHeldSeconds;int nativePlayerRevealFrameR1478=-1;
+  Vector2 lastRevealPlayerPosition;
 
   void ResetNativeSceneOcclusionBindingsR1461(){
    nativeSceneDepthReadyR1461=false;Shader.SetGlobalFloat("_NativeSceneDepthEnabledR1461",0);
@@ -65,19 +75,40 @@ namespace ElswordPixel {
   }
   // Only BuildNativeWorld original scene.parts register here. Native-root
   // Female geometry, directors and source FX retain their separate ownership.
-  void RegisterNativeSceneOccluderR1461(MeshRenderer renderer,Vector3[] triangles,bool[] preparedWalkingFaces=null){
+  static string NativeRevealGroup(NativeWorldPart part){
+   // The factory exports the metal doorposts with the floor meshes. Only
+   // the door material belongs to the adjacent foreground panel.
+   if(part.texture!=null&&part.texture.EndsWith("Nasod_Factory_door.png",StringComparison.OrdinalIgnoreCase)){
+    switch(part.name){
+     case "Altera_Nasod_Factory_S1_G01.Y":
+     case "Altera_Nasod_Factory_S1_G02.Y":return "Altera_Nasod_Factory_S1_CanHide1.Y";
+     case "Altera_Nasod_Factory_Stage2_G02.Y":return "Altera_Nasod_Factory_Stage2_Canhide.Y";
+    }
+   }
+   if(part.name=="Peita_Tower_Heart_Boss_back.X"&&part.texture!=null&&
+      part.texture.IndexOf("peita_heart_floor_frontwall",StringComparison.Ordinal)>=0)return "Peita_Tower_Heart_FrontPillar";
+   // Only the altar's entrance piers use the front stone material. Other
+   // sections of the same Land mesh form the walkway.
+   if(part.name.StartsWith("Peita_Offerings_Alter_Stage",StringComparison.Ordinal)&&
+      part.texture!=null&&part.texture.IndexOf("/peita_offerings_alter_front_",StringComparison.OrdinalIgnoreCase)>=0)
+    return "Peita_Offerings_Alter_FrontPillar";
+   // The two halves of this entrance wall meet across the hero's shoulders.
+   return part.name=="Velder_Gate_Stage1_Part06.Y"?"Velder_Gate_Stage1_Part05.Y":part.name;
+  }
+  void RegisterNativeSceneOccluderR1461(MeshRenderer renderer,string group,Vector3[] triangles,bool[] preparedWalkingFaces=null){
    if(!renderer)throw new ArgumentNullException("renderer");
    var filter=renderer.GetComponent<MeshFilter>();
    if(!filter||!filter.sharedMesh||filter.sharedMesh.subMeshCount!=1||renderer.sharedMaterials.Length!=1)throw new InvalidOperationException("Native scene single-part mesh contract changed.");
-   string group=renderer.gameObject.name;
-   // The two halves of this entrance wall meet across the hero's shoulders.
-   if(group=="Velder_Gate_Stage1_Part06.Y")group="Velder_Gate_Stage1_Part05.Y";
    var part=new DepthPart{renderer=renderer,triangles=triangles,group=group};
    nativeSceneOccludersR1461.Add(part);var material=renderer.sharedMaterial;
    if(material&&material.shader&&NativeSceneSolidOccluderShaderR1461(material.shader)){
     if(!material.HasProperty("_NativePlayerRevealScenePartR1478"))throw new InvalidOperationException("Owned solid scene part lacks local player-reveal shader binding.");
     material.SetFloat(RevealPart,0);
-    if(IsRevealArchitecture(part.group))part.walkingFaces=preparedWalkingFaces??ProtectWalkingFaces(filter.sharedMesh,triangles,nativeScene,game.CurrentRoom);
+    // Castle alpha pillars use cutout rail textures on a rectangular mesh.
+    bool castleRail=group.StartsWith("Wally_Castle_Center_",StringComparison.Ordinal)&&
+     group.IndexOf("_AlphaPillar",StringComparison.Ordinal)>=0;
+    if(!castleRail&&IsRevealArchitecture(part.group))
+     part.walkingFaces=preparedWalkingFaces??ProtectWalkingFaces(filter.sharedMesh,triangles,nativeScene,game.CurrentRoom);
    }
   }
   // Source names end in an object role (e.g. Stage3_House01.Y). A cave
@@ -86,7 +117,58 @@ namespace ElswordPixel {
   static bool IsRevealArchitecture(string name){
    if(IsHamelForegroundShell(name))return true;
    switch(name){
+    // Mixed meshes include vertical walls, pillars and gate returns. The
+    // walkable triangles within them are excluded by ProtectWalkingFaces.
+    case "Ruben_El_Tree_Stage2_Stem08.Y":
+    case "Ruben_Ruin_Of_Elf_S1_ground4.Y":
+    case "Ruben_Ruin_Of_Elf_S2_Gra3.Y":
+    case "Ruben_Ruin_Of_Elf_S2_tree7.Y":
+    case "Elder_Darkforest_Stage1_G03_Frap.Y":
+    case "Elder_Below_Passage_stage4_group3.Y":
+    case "Wally_Castle_Center_Stage4_Floor01.Y":
+    case "Wally_Castle_Center_Stage4_Floor03.Y":
+    case "Peita_Chapel_Stage2-1_Bottom3.Y":
+    case "PEITA_UNDER_GARDEN_CENTER_CHOKSU.X":
+    case "Peita_Spiral_Corridor_Stage2_Mesh01.Y":
+    case "Peita_Spiral_Corridor_Stage2_Mesh02.Y":
+    case "Peita_Chapel_Stage1_hid_g6.Y":
+    case "Peita_Chapel_Stage1_balpan4.Y":
+    case "Peita_Chapel_Stage2-1_Gate_Hid.Y":
+    case "Peita_Chapel_Stage2-1_StarBGate.Y":
+    case "Peita_Chapel_Stage2-3GateBig.Y":
+    case "Peita_Chapel_Stage2-3Rock_Hid.Y":
+    case "Peita_Chapel_Stage5_gidung_hidden.Y":
+    case "Peita_Tower_Heart_s2_gr3.Y":
+    case "Peita_Tower_Heart_s2_gr6.Y":
+    case "Peita_Tower_Heart_s2_gr8.Y":
+    case "Besma_Air_Ship_S2A_gatesub.Y":
+    case "Altera_Battle_Air_Ship_s1_ground1.Y":
+    case "Altera_Nasod_Factory_S1_CanHide1.Y":
+    case "Altera_Nasod_Factory_Stage2_Canhide.Y":
     case "velder_bridge_burning_Stage2-1_side_bridge01.Y":
+    case "Velder_Bridge_Hope_Stage1_Gate_Hide.Y":
+    case "velder_bridge_burning_Stage3_side_bridge03.Y":
+    case "Velder_Dwelling_Stage1_House01_Hide.Y":
+    case "Velder_Dwelling_Stage1_House06_Hide.Y":
+    case "Velder_Palace_Entrance_Stage1_Mesh02.Y":
+    case "Velder_Palace_Entrance_Stage2_Mesh_Front01.Y":
+    case "Velder_Palace_Entrance_Stage3_Statue_front01.Y":
+    case "Velder_Palace_Entrance_Stage3_Statue_front02.Y":
+    case "Velder_Market_Stage3_G05.Y":
+    case "Velder_Market_Stage3_G12.Y":
+    case "Velder_Market_Stage3_EGate.Y":
+    case "Velder_Gate_Stage1_Part04.Y":
+    case "Velder_Gate_Stage2_Part02_H.Y":
+    case "Velder_Gate_Stage2_Part03_H.Y":
+    case "Velder_Gate_Stage2_Part04.Y":
+    case "Velder_Gate_Stage2_Part06.Y":
+    case "Velder_Gate_Stage2_Part07.Y":
+    case "Velder_Gate_Stage2_Part09.Y":
+    case "Velder_Gate_Stage2_Part12_H.Y":
+    case "Velder_Gate_Stage2_Part13.Y":
+    case "Velder_Gate_Stage2_Part13_H.Y":
+    case "Velder_Gate_Stage_Boss_Part02_H.Y":
+    case "Velder_Gate_Stage_Boss_Part04_B.Y":
     case "Velder_Gate_Stage1_Part02.Y":
     case "Velder_Gate_Stage1_Part05.Y":
     case "Velder_Gate_Stage1_Part06.Y":return true;
@@ -115,6 +197,9 @@ namespace ElswordPixel {
    // The Southern Gate entrance has a straight road at z=200. Fallen masonry
    // in front of its near edge includes sloping faces at the height of its tread.
    bool gateRubble=mesh.name=="Velder_Gate_Stage1_Part02.Y"&&room.id=="velder-gate-1";
+   bool verticalFacade=mesh.name=="Velder_Gate_Stage1_Part05.Y"||mesh.name=="Velder_Gate_Stage1_Part04.Y"||
+    mesh.name=="Velder_Gate_Stage1_Part06.Y"||mesh.name=="Peita_Chapel_Stage1_balpan4.Y"||
+    mesh.name=="Hamel_Water_Temple_Entry_S4_Cavewall.Y"||mesh.name=="Hamel_Water_Temple_Entry_S4_Gate.Y";
    for(int i=0;i+2<triangles.Length;i+=3){
     Vector3 a=triangles[i],b=triangles[i+1],c=triangles[i+2],center=(a+b+c)/3;
     if(gateRubble&&Mathf.Max(a.z,Mathf.Max(b.z,c.z))<0)continue;
@@ -126,8 +211,14 @@ namespace ElswordPixel {
     float ta=RoadFraction(a,start,edge),tb=RoadFraction(b,start,edge),tc=RoadFraction(c,start,edge);
     float clearance=Mathf.Max(a.y-ta*edge.y,Mathf.Max(b.y-tb*edge.y,c.y-tc*edge.y))-start.y;
     bool horizontal=normal.y*normal.y>=.5f*normal.sqrMagnitude;
+    // A few curtain walls have decorative bands whose tops line up with
+    // the path beyond them. Only their top-facing ledges carry the hero.
+    if(verticalFacade&&!horizontal)continue;
     bool tread=horizontal&&Mathf.Abs(center.y-floor)<=64;
-    bool skirt=clearance>=-32 && clearance<=4;
+    // A wall can share the lip of the floor above it. Keep the tread
+    // and its shallow trim opaque without shielding a whole storey.
+    float low=Mathf.Min(a.y-ta*edge.y,Mathf.Min(b.y-tb*edge.y,c.y-tc*edge.y))-start.y;
+    bool skirt=clearance>=-32&&clearance<=4&&(clearance-low)*scene.unit<GameModel.PlayerHurtboxHeight;
     bool protectedFace=tread||skirt;
     // The camera path stores a single Y at each station. The collision
     // catalog also owns elevated, overlapping floors at that same station.
@@ -141,7 +232,7 @@ namespace ElswordPixel {
       float db=b.y*unit-surface.Y(Mathf.Clamp(xb,surface.x1,surface.x2));
       float dc=c.y*unit-surface.Y(Mathf.Clamp(xc,surface.x1,surface.x2));
       float high=scene.offsetY+Mathf.Max(da,Mathf.Max(db,dc));
-      if(high>=-32*unit&&high<=4*unit){protectedFace=true;break;}
+      if(high>=-32*unit&&high<=4*unit&&high-scene.offsetY-Mathf.Min(da,Mathf.Min(db,dc))<GameModel.PlayerHurtboxHeight){protectedFace=true;break;}
      }
     }
     if(protectedFace){walkingFaces[i/3]=true;protection[i]=protection[i+1]=protection[i+2]=Vector2.right;}
@@ -164,64 +255,121 @@ namespace ElswordPixel {
   }
   void AddSightLine(Vector3 sample,Vector4 area){
    var uv=nativeCamera.WorldToViewportPoint(sample);
-   if(uv.z<=nativeCamera.nearClipPlane)return;
+   if(uv.z<=nativeCamera.nearClipPlane||uv.x<0||uv.x>1||uv.y<0||uv.y>1)return;
    float x=(uv.x-area.x)/area.z,y=(uv.y-area.y)/area.w;
    if(x*x+y*y>=1)return;
+   // The actor shader reads point-filtered scene depth. Cast through that
+   // texel's center so the same side of a pillar edge determines coverage.
+   uv.x=(Mathf.Min(nativeTarget.width-1,Mathf.FloorToInt(uv.x*nativeTarget.width))+.5f)/nativeTarget.width;
+   uv.y=(Mathf.Min(nativeTarget.height-1,Mathf.FloorToInt(uv.y*nativeTarget.height))+.5f)/nativeTarget.height;
    var ray=nativeCamera.ViewportPointToRay(uv);
-   actorSightLines.Add(new SightLine{ray=ray,length=Vector3.Dot(sample-ray.origin,ray.direction)-.5f});
+   if(CastleCornerProjection){
+    // The color camera has a negative near plane to paint the courtyard.
+    // A reveal ray must start on the same physical near plane as actor depth.
+    var eye=nativeCamera.transform;
+    float startDepth=Vector3.Dot(ray.origin-eye.position,eye.forward);
+    float advance=(nativeCamera.nearClipPlane-startDepth)/Vector3.Dot(ray.direction,eye.forward);
+    if(advance>0)ray.origin=ray.GetPoint(advance);
+   }
+   actorSightLines.Add(new SightLine{ray=ray,length=Vector3.Dot(sample-ray.origin,ray.direction)-.5f,
+    rasterSample=new Vector2Int(Mathf.RoundToInt(uv.x*nativeTarget.width*256),Mathf.RoundToInt(uv.y*nativeTarget.height*256))});
   }
-  void AddActorSightLines(Vector3 feet,float height,Vector4 area){
-   AddSightLine(feet+Vector3.up*(height*.24f),area);
-   AddSightLine(feet+Vector3.up*(height*.6f),area);
-   AddSightLine(feet+Vector3.up*(height*.88f),area);
+  // A nearly tangent ray can lie on the wrong side of a single raster
+  // sample at large world coordinates. Resolve boundary hits in pixel space.
+  static Vector2Int RasterPoint(Vector4 clip,Vector2Int size){
+   return new Vector2Int(Mathf.RoundToInt((clip.x/clip.w+1)*size.x*128),Mathf.RoundToInt((clip.y/clip.w+1)*size.y*128));
   }
-  bool MeshBlocksSight(DepthPart part){
-   var renderer=part.renderer;
-   if(part.walkingFaces==null||!renderer.enabled||!renderer.gameObject.activeInHierarchy)return false;
-   var mat=renderer.sharedMaterial;
-   if(!mat.HasProperty(RevealPart)||mat.GetFloat(DepthCoverage)<=0)return false;
-   var bounds=renderer.bounds;
-   foreach(var sight in actorSightLines){
-    if(!bounds.IntersectRay(sight.ray,out float near)||near>sight.length)continue;
-    // Intersect in mesh space. Leave direction unnormalized so t is still
-    // measured in world distance under a scaled moving scene transform.
-    var inverse=renderer.worldToLocalMatrix;
-    var origin=inverse.MultiplyPoint3x4(sight.ray.origin);
-    var dir=inverse.MultiplyVector(sight.ray.direction);
-    var vertices=part.triangles;
-    int cull=(int)mat.GetFloat(DepthCull);
-    for(int i=0;i+2<vertices.Length;i+=3){
-     if(part.walkingFaces[i/3])continue;
-     Vector3 a=vertices[i],edge=vertices[i+1]-a,side=vertices[i+2]-a;
-     Vector3 p=Vector3.Cross(dir,side);float det=Vector3.Dot(edge,p);
-     if(Mathf.Abs(det)<.00001f||(cull==1&&det>0)||(cull==2&&det<0))continue;
-     var offset=origin-a;float u=Vector3.Dot(offset,p)/det;
-     if(u<0||u>1)continue;
-     var q=Vector3.Cross(offset,edge);float v=Vector3.Dot(dir,q)/det;
-     if(v<0||u+v>1)continue;
-     float t=Vector3.Dot(side,q)/det;
-     if(t>=0&&t<sight.length)return true;
-    }
+  static bool CoversBoundaryPixel(DepthPart part,Vector2Int pixel,Vector3 a,Vector3 b,Vector3 c,bool geometricHit){
+   var p0=part.meshToClip*new Vector4(a.x,a.y,a.z,1);
+   var p1=part.meshToClip*new Vector4(b.x,b.y,b.z,1);
+   var p2=part.meshToClip*new Vector4(c.x,c.y,c.z,1);
+   if(p0.z < -p0.w||p1.z < -p1.w||p2.z < -p2.w)return geometricHit;
+   var q0=RasterPoint(p0,part.rasterSize);var q1=RasterPoint(p1,part.rasterSize);var q2=RasterPoint(p2,part.rasterSize);
+   long area=RasterEdge(q0,q1,q2);
+   if(area==0)return false;
+   if(area<0){var swap=q1;q1=q2;q2=swap;}
+   return InsideRasterEdge(q0,q1,pixel)&&InsideRasterEdge(q1,q2,pixel)&&InsideRasterEdge(q2,q0,pixel);
+  }
+  static long RasterEdge(Vector2Int a,Vector2Int b,Vector2Int sample){
+   return (long)(b.x-a.x)*(sample.y-a.y)-(long)(b.y-a.y)*(sample.x-a.x);
+  }
+  static bool InsideRasterEdge(Vector2Int a,Vector2Int b,Vector2Int sample){
+   long edge=RasterEdge(a,b,sample);
+   return edge>0||(edge==0&&(b.y<a.y||(b.y==a.y&&b.x<a.x)));
+  }
+  static bool MeshBlocksSight(DepthPart part,SightLine sight,Bounds bounds,Matrix4x4 inverse,int cull){
+   if(!bounds.IntersectRay(sight.ray,out float near)||near>sight.length)return false;
+   // An unnormalized mesh-space direction keeps t measured in world distance.
+   var origin=inverse.MultiplyPoint3x4(sight.ray.origin);
+   var dir=inverse.MultiplyVector(sight.ray.direction);
+   var vertices=part.triangles;
+   for(int i=0;i+2<vertices.Length;i+=3){
+    if(part.walkingFaces[i/3])continue;
+    Vector3 a=vertices[i],edge=vertices[i+1]-a,side=vertices[i+2]-a;
+    Vector3 p=Vector3.Cross(dir,side);float det=Vector3.Dot(edge,p);
+    if(Mathf.Abs(det)<.00001f||(cull==1&&det>0)||(cull==2&&det<0))continue;
+    var offset=origin-a;float u=Vector3.Dot(offset,p)/det;
+    const float edgeBand=.001f;
+    if(u < -edgeBand||u>1+edgeBand)continue;
+    var q=Vector3.Cross(offset,edge);float v=Vector3.Dot(dir,q)/det;
+    float margin=Mathf.Min(u,Mathf.Min(v,1-u-v));
+    if(margin < -edgeBand)continue;
+    float t=Vector3.Dot(side,q)/det;
+    if(t<0||t>=sight.length)continue;
+    if(margin<edgeBand&&!CoversBoundaryPixel(part,sight.rasterSample,a,vertices[i+1],vertices[i+2],margin>=0))continue;
+    return true;
    }
    return false;
   }
   bool SelectBlockingScenery(Vector4 area){
    actorSightLines.Clear();blockingGroups.Clear();
-   AddActorSightLines(NativePlayerRevealSourcePointR1478(RenderPlayerPosition),54/nativeScene.unit,area);
-   for(int i=0;i<game.enemies.Count;i++){
-    var e=game.enemies[i];
-    if(!e.active||e.dormant||e.hp<=0||!GameModel.IsCombatMonster(e)||e.regionalAlly||
-       (game.HasEncounters&&e.encounterIndex!=game.EncounterIndex)||
-       i>=enemyViews.Count||!enemyViews[i].gameObject.activeInHierarchy)continue;
-    var pos=RenderEnemyPosition(e);
-    Vector3 feet=NativePlayerRevealSourcePointR1478(pos);
-    if(e.nativeDepth!=0)feet+=NativeNormal(pos.x)*e.nativeDepth;
-    float height=libraries.TryGetValue(e.kind,out var art)&&art.data.standingHeight>0?
-     art.data.standingHeight*art.data.logicalScale*e.visualScale:54;
-    AddActorSightLines(feet,height/nativeScene.unit,area);
+   var feet=NativePlayerRevealSourcePointR1478(RenderPlayerPosition);
+   var across=nativeCamera.transform.right*(GameModel.PlayerHurtboxHalfWidth*2/nativeScene.unit);
+   var up=Vector3.up*(GameModel.PlayerHurtboxHeight/nativeScene.unit);
+   for(int row=0;row<RevealSamplesPerAxis;row++)for(int column=0;column<RevealSamplesPerAxis;column++){
+    float x=(column+.5f)/RevealSamplesPerAxis-.5f,y=(row+.5f)/RevealSamplesPerAxis;
+    AddSightLine(feet+across*x+up*y,area);
    }
-   foreach(var part in nativeSceneOccludersR1461)
-    if(!blockingGroups.Contains(part.group)&&MeshBlocksSight(part))blockingGroups.Add(part.group);
+   Array.Clear(coveredRevealSamples,0,RevealSampleCount);
+   int coveredCount=0;
+   var worldToClip=nativeCamera.projectionMatrix*nativeCamera.worldToCameraMatrix;
+   var rasterSize=new Vector2Int(nativeTarget.width,nativeTarget.height);
+   foreach(var part in nativeSceneOccludersR1461){
+    var renderer=part.renderer;
+    if(part.walkingFaces==null||!renderer.enabled||!renderer.gameObject.activeInHierarchy)continue;
+    var material=renderer.sharedMaterial;
+    if(!material.HasProperty(RevealPart)||material.GetFloat(DepthCoverage)<=0||material.GetColor(DepthColor).a<.18f)continue;
+    var bounds=renderer.bounds;var inverse=renderer.worldToLocalMatrix;
+    part.meshToClip=worldToClip*renderer.localToWorldMatrix;part.rasterSize=rasterSize;
+    int cull=(int)material.GetFloat(DepthCull);
+    bool knownBlocker=blockingGroups.Contains(part.group);
+    for(int i=0;i<actorSightLines.Count;i++){
+     if(knownBlocker&&coveredRevealSamples[i])continue;
+     if(!MeshBlocksSight(part,actorSightLines[i],bounds,inverse,cull))continue;
+     if(!knownBlocker){blockingGroups.Add(part.group);knownBlocker=true;}
+     if(!coveredRevealSamples[i]){coveredRevealSamples[i]=true;coveredCount++;}
+    }
+   }
+   bool newFrame=nativePlayerRevealFrameR1478!=Time.frameCount;
+   Vector2 playerPosition=RenderPlayerPosition;
+   if(nativePlayerRevealFrameR1478<Time.frameCount-1||(playerPosition-lastRevealPlayerPosition).sqrMagnitude>80f*80f)
+    ClearRevealHistory();
+   lastRevealPlayerPosition=playerPosition;
+   float step=newFrame?Mathf.Min(Time.unscaledDeltaTime,1f/30):0;
+   // Confirm an opening at 80 percent. When walking back out, close only
+   // that opening over the same fade interval. An adjacent prop starts fresh.
+   if(coveredCount*100>=RevealSampleCount*RevealCoveragePercent){
+    ConfirmBlockingGroups(Time.frameCount,step);
+   }else{
+    revealContacts.Clear();
+    nativePlayerRevealHeldSeconds-=step;
+    blockingGroups.Clear();
+    if(nativePlayerRevealHeldSeconds>RevealConfirmSeconds){
+     foreach(var group in trackedRevealGroups)blockingGroups.Add(group);
+    }else{nativePlayerRevealHeldSeconds=0;trackedRevealGroups.Clear();}
+   }
+   nativePlayerRevealFrameR1478=Time.frameCount;
+   if(nativePlayerRevealHeldSeconds<=RevealConfirmSeconds)blockingGroups.Clear();
    foreach(var part in nativeSceneOccludersR1461){
     bool reveal=blockingGroups.Contains(part.group);
     if(part.revealsActors==reveal)continue;
@@ -232,6 +380,26 @@ namespace ElswordPixel {
     hasDepthImage=false;plateIsCurrent=false;
    }
    return blockingGroups.Count>0;
+  }
+  void ClearRevealHistory(){
+   nativePlayerRevealHeldSeconds=0;trackedRevealGroups.Clear();revealContacts.Clear();
+  }
+  void ConfirmBlockingGroups(int frame,float step){
+   // A post can share one sight line with the next wall. Sharing that post
+   // must not admit a newly encountered wall on its first frame.
+   float longest=0;unconfirmedRevealGroups.Clear();
+   foreach(var group in blockingGroups){
+    if(!revealContacts.TryGetValue(group,out var contact)||contact.frame<frame-1){
+     contact.frame=frame-1;
+     contact.seconds=trackedRevealGroups.Contains(group)?nativePlayerRevealHeldSeconds:0;
+    }
+    if(contact.frame!=frame)contact.seconds=Mathf.Min(RevealConfirmSeconds+RevealFadeSeconds,contact.seconds+step);
+    contact.frame=frame;revealContacts[group]=contact;longest=Mathf.Max(longest,contact.seconds);
+    if(contact.seconds<=RevealConfirmSeconds)unconfirmedRevealGroups.Add(group);
+   }
+   foreach(var group in unconfirmedRevealGroups)blockingGroups.Remove(group);
+   nativePlayerRevealHeldSeconds=longest;
+   trackedRevealGroups.Clear();foreach(var group in blockingGroups)trackedRevealGroups.Add(group);
   }
   public static bool NativeSceneSolidOccluderShaderR1461(Shader shader){
    if(!shader)throw new ArgumentNullException("shader");
@@ -352,7 +520,7 @@ namespace ElswordPixel {
   void RegisterNativePlayerRevealCameraR1478(){if(nativePlayerRevealCameraRegisteredR1478)return;Camera.onPreCull+=PrepareNativePlayerRevealCameraR1478;nativePlayerRevealCameraRegisteredR1478=true;}
   void ReleaseNativePlayerRevealCameraR1478(){
    if(nativePlayerRevealCameraRegisteredR1478){Camera.onPreCull-=PrepareNativePlayerRevealCameraR1478;nativePlayerRevealCameraRegisteredR1478=false;}
-   nativePlayerRevealStrengthR1478=0;nativePlayerRevealFrameR1478=-1;Shader.SetGlobalFloat("_NativePlayerRevealEnabledR1478",0);
+   ClearRevealHistory();nativePlayerRevealFrameR1478=-1;Shader.SetGlobalFloat("_NativePlayerRevealEnabledR1478",0);
   }
   Vector3 NativePlayerRevealSourcePointR1478(Vector3 world){var p=NativePathPoint(world.x);p.y=(world.y-nativeScene.offsetY)/nativeScene.unit;return p;}
   void PrepareNativePlayerRevealCameraR1478(Camera camera){
@@ -366,11 +534,16 @@ namespace ElswordPixel {
    var top=nativeCamera.WorldToViewportPoint(NativePlayerRevealSourcePointR1478(center+Vector3.up*108));
    float pixels=2f*Mathf.Clamp(Mathf.Abs(top.y-uv.y)*nativeTarget.height,1,Mathf.Min(nativeTarget.width,nativeTarget.height)*.38f);
    float rx=pixels/nativeTarget.width,ry=pixels/nativeTarget.height;
-   if(nativePlayerRevealFrameR1478!=Time.frameCount){nativePlayerRevealFrameR1478=Time.frameCount;nativePlayerRevealStrengthR1478=Mathf.MoveTowards(nativePlayerRevealStrengthR1478,1,Mathf.Min(Time.unscaledDeltaTime,.1f)*4f);}
    var area=new Vector4(uv.x,uv.y,rx,ry);
    if(!SelectBlockingScenery(area))return;
+   float revealStrength=Mathf.InverseLerp(RevealConfirmSeconds,RevealConfirmSeconds+RevealFadeSeconds,nativePlayerRevealHeldSeconds);
    Shader.SetGlobalVector("_NativePlayerRevealViewportR1478",area);
-   Shader.SetGlobalVector("_NativePlayerRevealEyeStrengthR1478",new Vector4(eye,nativePlayerRevealStrengthR1478,.5f,24));
+   // At Southern Gate the innermost panel sits one native unit in front of
+   // the lane. The normal 24-unit depth fade leaves it almost solid even
+   // when the entire hurtbox is hidden. Keep the same temporal fade.
+   bool closeWall=blockingGroups.Contains("Velder_Gate_Stage1_Part05.Y");
+   Shader.SetGlobalVector("_NativePlayerRevealEyeStrengthR1478",
+    closeWall?new Vector4(eye,revealStrength,0,1):new Vector4(eye,revealStrength,.5f,24));
    Shader.SetGlobalVector("_NativePlayerRevealPixelGridR1478",new Vector4(nativeTarget.width,nativeTarget.height,0,0));
    // Canonical CPU camera clip XY matches WorldToViewportPoint. No GPU RT
    // projection/Y flip or hardware-depth reconstruction is applied to this mask.
@@ -409,6 +582,9 @@ namespace ElswordPixel {
    hasBillboardEye=true;lastBillboardSource=sourceWorld;lastBillboardOffset=sourceDepth;lastBillboardEye=eye;
    if(float.IsNaN(eye)||float.IsInfinity(eye))throw new InvalidOperationException("Non-finite native billboard eye depth.");
    if(nativeSceneOcclusionPropertiesR1461==null)nativeSceneOcclusionPropertiesR1461=new MaterialPropertyBlock();renderer.GetPropertyBlock(nativeSceneOcclusionPropertiesR1461);
+   // The depth material is shared. The atlas belongs to this sprite and can
+   // change when a pooled combat effect switches from a slash to an impact.
+   if(renderer is SpriteRenderer sr&&sr.sprite)nativeSceneOcclusionPropertiesR1461.SetTexture(SkillMainTexture,sr.sprite.texture);
    nativeSceneOcclusionPropertiesR1461.SetFloat("_NativeActorEyeDepthR1461",eye);nativeSceneOcclusionPropertiesR1461.SetFloat("_NativeSceneClipR1461",1);renderer.SetPropertyBlock(nativeSceneOcclusionPropertiesR1461);
    nativeSceneOcclusionBindingsR1461.Add(new NativeSceneOcclusionBindingR1461{renderer=renderer,original=original,assigned=assigned});
   }

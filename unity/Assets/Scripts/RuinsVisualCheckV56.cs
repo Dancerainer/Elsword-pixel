@@ -12,10 +12,7 @@ namespace ElswordPixel {
         [Serializable] internal sealed class WilliamRow {public string motion,sprite,image;public int facing;public float clock;}
         [Serializable] internal sealed class Report {public string error="",schema="ruins-gate-william-actual-scene-v56";public bool passed,requireReveal;public List<GateRow> gates=new List<GateRow>();public List<WilliamRow> william=new List<WilliamRow>();}
         internal Report report=new Report();internal string output;DemoScene scene;RenderTexture target;Texture2D readback;
-#if UNITY_EDITOR
-        [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)]
-#endif
-        static void Attach(){var args=Environment.GetCommandLineArgs();int i=Array.IndexOf(args,"--ruins-visual-review-v56");if(i<0)return;var r=new GameObject("Ruins visual check V56").AddComponent<RuinsVisualCheckV56>();r.output=Path.GetFullPath(args[i+1]);Directory.CreateDirectory(r.output);r.report.requireReveal=Array.IndexOf(args,"--ruins-require-reveal-v56")>=0;Application.runInBackground=true;}
+        [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)]static void Attach(){var args=Environment.GetCommandLineArgs();int i=Array.IndexOf(args,"--ruins-visual-review-v56");if(i<0)return;var r=new GameObject("Ruins visual check V56").AddComponent<RuinsVisualCheckV56>();r.output=Path.GetFullPath(args[i+1]);Directory.CreateDirectory(r.output);r.report.requireReveal=Array.IndexOf(args,"--ruins-require-reveal-v56")>=0;Application.runInBackground=true;}
         IEnumerator Start(){
             while(!(scene=UnityEngine.Object.FindFirstObjectByType<DemoScene>()))yield return null;
             var work=scene.ReviewRuinsVisualV56(this);Exception error=null;while(true){bool more=false;object value=null;try{more=work.MoveNext();if(more)value=work.Current;}catch(Exception e){error=e;}if(error!=null||!more)break;yield return value;}

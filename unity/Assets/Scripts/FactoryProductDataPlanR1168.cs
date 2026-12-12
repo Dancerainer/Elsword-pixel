@@ -46,8 +46,8 @@ namespace ElswordPixel {
   }
   // The original constructor owns all setters/Reset/activation/NO_BRAIN/Press semantics.
   // Call only inside the eventual Host owned loading transaction; no manual Step or actor writes.
-  public FactoryPreparedComponentV21 CreateOriginalComponent(){
-   var component=FactoryPreparedComponentV21.CreateFullIndependentComponent(sourceModel,fullRules,fullMechanisms,populationPolicy,eventBinding,entryActivation,sourceController,pressPolicy);
+  public FactoryPreparedComponentV21 CreateOriginalComponent(string professionId="lk"){
+   var component=FactoryPreparedComponentV21.CreateFullIndependentComponent(sourceModel,fullRules,fullMechanisms,populationPolicy,eventBinding,entryActivation,sourceController,pressPolicy,professionId);
    for(int i=0;i<worlds.Length;i++){
     var world=worlds[i];
     foreach(var line in world.sourceLines){

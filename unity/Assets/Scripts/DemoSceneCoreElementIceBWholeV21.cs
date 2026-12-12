@@ -69,7 +69,7 @@ namespace ElswordPixel {public sealed partial class DemoScene {
   string displayState;float displayTime;
   if(!TryCoreReactionDisplayV32(e,out displayState,out displayTime)){renderer.enabled=false;renderer.sprite=null;CoreElementIceBWholeMissingStateHoldsV21++;return true;}
   PreviewRequire(e.kind=="nasod-element-ice-b"&&e.visualScale==1,"Core IceB original source actor identity/scale");var selected=coreElementIceBWholeLookupV21.Select(displayState,displayTime);var key=selected.Whole;
-  RecordMonsterPixelSourceV53(e,renderer,"Core/IceB",displayState,selected.State.Motion,(float)selected.SourceMotionClock,1);
+  RecordMonsterPixelSourceV53(e,renderer,"Core/IceB",displayState,selected.State.Motion,(float)selected.SourceMotionClock);
   renderer.enabled=true;renderer.sprite=coreElementIceBWholeSpritesV21[key.Key];renderer.flipX=renderer.flipY=false;renderer.transform.localScale=Vector3.one;renderer.transform.localRotation=Quaternion.identity;
   // Selected signed whole anchor includes the Root-approved finite source registration.
   // No SpriteOffset/floor/whole offset is added again; no actor/model field is mutated.

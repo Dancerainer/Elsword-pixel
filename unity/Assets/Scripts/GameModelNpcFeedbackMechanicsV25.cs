@@ -112,7 +112,7 @@ namespace ElswordPixel {
    return sourcePermanentPositionNpcsV25.Contains(enemy.sourceNPC);
   }
   bool HoldNpcFixedPhysicsV25(Enemy enemy){
-   if(!EnemyPositionFixedV25(enemy))return false;
+   if(!EnemyPositionFixedV25(enemy)&&!RegionFixtureAnchored(enemy))return false;
    enemy.vx=enemy.vy=enemy.npcVelocityX=0;enemy.knockdownOnLanding=false;
    if(enemy.hp>0&&enemy.state==CombatState.Airborne)enemy.state=CombatState.Normal;
    return true;
