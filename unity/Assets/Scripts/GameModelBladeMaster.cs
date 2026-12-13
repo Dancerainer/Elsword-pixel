@@ -135,7 +135,7 @@ namespace ElswordPixel
                 case "bm-shockwave-cutter":return "Launch a horizontal cutting wave; remains at the casting height.";
                 case "bm-hypersonic-stab":return "Piercing sword rush; awakening adds repeated blade contacts.";
                 case "bm-sonic-slash":return "Seven armored sword flurries followed by a finishing slash. Fixed 40 MP cost.";
-                case "bm-extreme-blade":return "Repeated space cuts, then a massive dark finisher. Uses 1 El Essence.";
+                case "bm-extreme-blade":return "Rush forward, gather enemies into a rift and cut them down with a final strike. Uses 1 El Essence.";
                 case "bm-wolf-fang":return "Leaping snatch followed by two slashes. A miss returns 40 MP.";
                 case "bm-seven-burst":return "Seven forward fire explosions with burn.";
                 case "bm-finishing-slash":return "Six quick blade contacts while passing through enemies.";
@@ -152,7 +152,10 @@ namespace ElswordPixel
             string clip=s.id=="bm-wolf-fang"?"bm-wolf-start":s.id=="bm-extreme-blade"?"bm-extreme-ready":s.id;
             BeginBmPhase("cast",clip);
             if(s.id=="bm-sonic-slash")skillPhaseDuration=bmDurations[s.id];
-            if(s.category!="Active")RequestWorldStop(.12f);
+            if(s.id=="bm-extreme-blade"){
+                RequestWorldStop(1.2f/1.5f/BladeMasterActionTempo);
+                SkillVisual(s.id,0,.87f/BladeMasterActionTempo,player.x,player.y+28,1,1,true,0,28);
+            }else if(s.category!="Active")RequestWorldStop(.12f);
             if(s.id=="bm-shadow-step"){player.vx=player.facing*330*BladeMasterActionTempo;SkillVisual(s.id,0,.45f,player.x,player.y+25,.75f,.55f,true,0,25);}
             if(s.id=="bm-power-assault")player.superArmor=0;
             if(s.id=="bm-sonic-slash")player.superArmor=Math.Max(player.superArmor,.02f);
@@ -171,6 +174,20 @@ namespace ElswordPixel
             var b=new AttackBox{left=a.x-a.width*.5f,right=a.x+a.width*.5f,bottom=a.y-a.height*.5f,top=a.y+a.height*.5f,shape=a.id,windowIndex=a.index};activeHitBoxes.Add(b);
             foreach(var e in enemies){float due;
                 if(a.target!=null&&a.target!=e||!e.active||e.dormant||e.hp<=0||e.passive&&!IsRegionHitFixture(e)||a.next.TryGetValue(e,out due)&&a.age<due||!AreaIntersects(e,b.left,b.bottom,b.right,b.top))continue;
+                if(a.id=="bm-extreme-blade"){
+                    bool final=a.index==2;
+                    int damage;
+                    bmSpecialDamage=true;
+                    try{
+                        damage=DealSkillHit(e,a.damage,HitReaction.Launch,0,(final?-2000:500)*NativeToLogical,.2f,
+                            false,final?.3f:0,final?1.3f:0,final?25:2.38f);
+                    }finally{bmSpecialDamage=false;}
+                    if(damage>0){
+                        a.next[e]=final?float.PositiveInfinity:a.age+a.repeat;
+                        SkillTrace("skill-hit:"+a.id,e,damage);
+                    }
+                    continue;
+                }
                 bool diveContact=a.id=="bm-command-dive-contact";
                 if(diveContact&&!EnemyCircleIntersects(e,a.x,a.y,a.width*.5f))continue;
                 int dealt;var sourceSkill=FindSkill(a.id);bmSpecialDamage=sourceSkill!=null&&sourceSkill.category!="Active";
@@ -210,6 +227,17 @@ namespace ElswordPixel
             for(int i=bmStrikes.Count-1;i>=0;i--){var a=bmStrikes[i];float previousAge=a.age;
                 if(previousAge>=a.life){if(a.sevenProjectile)SpawnBmSevenExplosions(a);bmStrikes.RemoveAt(i);continue;}
                 a.age=Math.Min(a.life,a.age+dt);if(a.age<0)continue;
+                if(a.id=="bm-extreme-blade"&&a.index==1){
+                    PullExtremeBladeTargets(a,a.age-previousAge);
+                    float now=a.age;
+                    while(a.nextPulse<=now+.00001f){
+                        a.age=a.nextPulse;
+                        EvaluateBmStrike(a);
+                        a.nextPulse+=a.repeat;
+                    }
+                    a.age=now;
+                    continue;
+                }
                 if(a.dashCut){
                     while(a.nextPulse<=a.age+.00001f&&a.nextPulse<=a.life){
                         EvaluateBmStrike(a);a.index++;a.nextPulse=a.index*a.repeat;
@@ -244,6 +272,43 @@ namespace ElswordPixel
                 if(a.visual==null)a.visual=SkillVisual(a.id,a.index,BmEffectLifetime(a.id,a.life),a.x,a.y,a.width/100f,a.height/100f);
                 a.visual.x=a.x;a.visual.y=a.y;
                 EvaluateBmStrike(a);
+            }
+        }
+        // The pre-lift root stays on the terrain. The invisible actor never
+        // switches support lines or moves the camera up with the singularity.
+        internal bool ExtremeBladeHidden {get{return BmSkillActive&&player.clip=="bm-extreme-attack"&&skillPhaseTime>=.01f;}}
+        internal const float ExtremeBladeInterval=.07f,ExtremeBladeLife=1.5f;
+        const float ExtremeBladeLift=350*NativeToLogical,ExtremeBladeSpan=50*10*NativeToLogical;
+        void StartExtremeBladeField(string id){
+            bmExtremeZoneX=player.x;bmExtremeZoneY=player.y+ExtremeBladeLift;
+            var field=new BmStrike{id=id,index=1,facing=player.facing,x=bmExtremeZoneX,y=bmExtremeZoneY,
+                width=ExtremeBladeSpan,height=ExtremeBladeSpan,damage=4.43f*SkillAttackPower*skillPower,
+                life=ExtremeBladeLife,repeat=ExtremeBladeInterval,nextPulse=ExtremeBladeInterval};
+            field.visual=SkillVisual(id,1,field.life,field.x,field.y,1,1);
+            bmStrikes.Add(field);
+        }
+        void PullExtremeBladeTargets(BmStrike field,float dt){
+            const float range=1000*NativeToLogical,speed=1000*NativeToLogical;
+            foreach(var e in enemies){
+                if(!e.active||e.dormant||e.hp<=0||e.passive||e.isGate||e.state==CombatState.Knockdown||
+                   e.state==CombatState.GettingUp||EnemyPositionFixedV25(e)||EnemyHasSuperArmor(e)||
+                   IsRegionHitFixture(e)||IsPeitaCrossbow(e)||PeitaTowerDragon(e)||e.invincible>0||
+                   EnemyInitialHurtboxHiddenV25(e)||EnemyHasNpcInvincibility(e))continue;
+                float dx=field.x-e.x,dy=field.y-e.y;
+                float d=(float)Math.Sqrt(dx*dx+dy*dy);
+                if(d>range)continue;
+                float rate=speed*Math.Min(1,1.5f-d/range);
+                MoveAlongGround(e,Clamp(e.x+dx*Math.Min(1,rate*dt/Math.Max(d,.001f)),22,RoomWidth-26));
+                // The startup helper is a 20x box at the pre-lift root, twice
+                // the cutting volume. It lifts without dealing damage.
+                bool caught=field.next.ContainsKey(e);
+                float startY=field.y-ExtremeBladeLift;
+                if(!caught&&!AreaIntersects(e,field.x-ExtremeBladeSpan,startY-ExtremeBladeSpan,field.x+ExtremeBladeSpan,startY+ExtremeBladeSpan))continue;
+                if(!caught&&e.y>field.y)continue;
+                e.vx=0;
+                e.vy=Clamp((dy-21)*10,-rate,caught?rate:2000*NativeToLogical);
+                e.state=CombatState.Airborne;e.clip="launched";e.knockdownOnLanding=false;
+                e.stun=Math.Max(e.stun,.12f);
             }
         }
         // EffectSet_RST_DashJump_XZ starts at 0.15 s with a -37.5 degree roll.
@@ -326,7 +391,9 @@ namespace ElswordPixel
         }
         void TickBladeMasterSkill(float dt,Input input)
         {
-            skillPreviousTime=skillPhaseTime;skillPhaseTime+=dt*BladeMasterActionTempo;player.clock=skillPhaseTime;
+            // The hyper's timed middle and finale effects are global-time events.
+            bool extremeTimed=actionSkill.id=="bm-extreme-blade"&&player.clip!="bm-extreme-ready";
+            skillPreviousTime=skillPhaseTime;skillPhaseTime+=dt*(extremeTimed?1:BladeMasterActionTempo);player.clock=skillPhaseTime;
             if(BmSkillInvulnerable)player.invincible=Math.Max(player.invincible,dt+.01f);
             string id=actionSkill.id;
             if(id!="bm-sonic-slash")ApplyBmSkillMotion(dt);
@@ -368,11 +435,17 @@ namespace ElswordPixel
                 if(SkillEvent("rush-visual",.25f/1.2f))SkillVisual(id,20,.45f,player.x,player.y+24,1,1);
             }else if(id=="bm-extreme-blade"){
                 if(player.clip=="bm-extreme-ready"){
-                    if(skillPhaseTime>=BmPhaseRecoveryTime){bmExtremeZoneX=player.x;bmExtremeZoneY=player.y;BeginBmPhase("space","bm-extreme-attack");return;}
+                    if(skillPhaseTime>=skillPhaseDuration){BeginBmPhase("space","bm-extreme-attack");return;}
                 }else if(player.clip=="bm-extreme-attack"){
-                    for(int i=0;i<12;i++)if(SkillEvent("space"+i,.01f+i*.07f))EmitBmStrike(id,i,(bmExtremeZoneX-player.x)*player.facing+90,bmExtremeZoneY-player.y+40,240,108,4.43f,.07f);
-                    if(skillPhaseTime>=1){BeginBmPhase("finish","bm-extreme-finish");return;}
-                }else if(SkillEvent("finish",.65f))EmitBmStrike(id,12,(bmExtremeZoneX-player.x)*player.facing+90,bmExtremeZoneY-player.y+40,280,120,46.5f,.2f,0,0,0,HitReaction.Launch);
+                    if(SkillEvent("rift",.01f))StartExtremeBladeField(id);
+                    if(skillPhaseTime>=1){
+                        BeginBmPhase("finish","bm-extreme-finish");
+                        SkillVisual(id,3,.66f,bmExtremeZoneX,bmExtremeZoneY,1,1);
+                        return;
+                    }
+                }else if(SkillEvent("finish",.66f))
+                    EmitBmStrike(id,2,(bmExtremeZoneX-player.x)*player.facing,bmExtremeZoneY-player.y-ExtremeBladeLift+62,
+                        ExtremeBladeSpan,ExtremeBladeSpan,46.5f,.5f,0,0,0,HitReaction.Launch);
             }else if(id=="bm-wolf-fang"){
                 if(player.clip=="bm-wolf-start"){
                     if(skillPhaseTime>=.01f&&!bmCastHit)foreach(var victim in enemies){

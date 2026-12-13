@@ -17,9 +17,14 @@ namespace ElswordPixel {
             return HitPlayer(damage,fromX,reaction,launchVelocity,critical);
         }
 
+        void DamageOrigin(Fighter target,out float x,out float y){
+            if(FortContact(target as Enemy,out x,out y)){y+=18;return;}
+            x=target.x;y=target.y+55;
+        }
         void SpawnDamageNumber(Fighter target,int amount,bool critical) {
             var foe=target as Enemy;
-            SpawnNumberAt(target.x,target.y+55,foe==null?-1:1,amount,
+            DamageOrigin(target,out var hitX,out var hitY);
+            SpawnNumberAt(hitX,hitY,foe==null?-1:1,amount,
                 critical?CombatNumberKind.Critical:CombatNumberKind.Damage,foe!=null?foe.nativeDepth:0);
         }
 
@@ -65,7 +70,7 @@ namespace ElswordPixel {
             if(!(amount>0))return;
             if(bmApplyingDashCut&&target is Enemy victim){
                 var kind=critical?CombatNumberKind.Critical:CombatNumberKind.Damage;
-                float x=victim.x,y=victim.y+55;
+                DamageOrigin(victim,out var x,out var y);
                 Effect number=null;
                 foreach(var current in bmDashNumbers){
                     if(current.numberKind==kind&&Math.Abs(current.x-x)<=18&&Math.Abs(current.y-y)<=16){number=current;break;}
@@ -81,7 +86,8 @@ namespace ElswordPixel {
             }
             if(amount==Math.Floor(amount)){SpawnDamageNumber(target,(int)amount,critical);return;}
             var foe=target as Enemy;
-            var fx=SpawnNumberAt(target.x,target.y+55,foe==null?-1:1,0,critical?CombatNumberKind.Critical:CombatNumberKind.Damage,foe!=null?foe.nativeDepth:0);
+            DamageOrigin(target,out var hitX,out var hitY);
+            var fx=SpawnNumberAt(hitX,hitY,foe==null?-1:1,0,critical?CombatNumberKind.Critical:CombatNumberKind.Damage,foe!=null?foe.nativeDepth:0);
             fx.hasFractionalAmountR901=true;fx.fractionalAmountR901=amount;
         }
 

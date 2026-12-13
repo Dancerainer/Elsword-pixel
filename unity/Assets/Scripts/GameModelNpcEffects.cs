@@ -254,6 +254,22 @@ namespace ElswordPixel {
         void NpcAttachment(Enemy owner,NpcEffectEmission emission,float at,out float x,out float y,out float z){
             x=owner.x;y=owner.y;z=0;var profile=NpcProfile(owner);var binding=EffectBinding(owner,owner.npcState);float clock=Math.Max(0,owner.npcTime-Math.Max(0,elapsed-at));
             if(elapsed>owner.npcEffectSnapshotAt&&at>=owner.npcEffectSnapshotAt-1e-6f){float u=Clamp((at-owner.npcEffectSnapshotAt)/(elapsed-owner.npcEffectSnapshotAt),0,1);x=owner.npcEffectPreviousX+(owner.x-owner.npcEffectPreviousX)*u;y=owner.npcEffectPreviousY+(owner.y-owner.npcEffectPreviousY)*u;if(owner.npcState==owner.npcEffectPreviousState)clock=owner.npcEffectPreviousTime+(owner.npcTime-owner.npcEffectPreviousTime)*u;}
+            if(FortFixedPart(owner)){
+                // Resolve the same muzzle for the initial emission and follow
+                // samples. The three laser lanes cross the hero on 54/306/199.6.
+                if(emission.effect=="CANNONFORT_PARASITE_LASER_BIG"){
+                    x+=owner.facing*121;y+=172;z=0;return;
+                }
+                if(emission.effect=="CANNONFORT_PARASITE_LASER"){
+                    bool upper=owner.sourceNPC==FortTopEye;
+                    x+=owner.facing*140;y+=upper?285:32;z=0;return;
+                }
+                if(emission.effect=="CANNONFORT_PARASITE_CANNON_MISSILE"){
+                    bool upper=owner.sourceNPC==FortTopGun;
+                    x+=owner.facing*(upper?FortUpperX+60:FortLowerX+60);
+                    y+=upper?FortUpperY:FortLowerY+17;z=0;return;
+                }
+            }
             if(UsesWaterwayNasodEye(owner,emission.effect)){
                 float eyeX,eyeY;
                 WaterwayNasodEye.FireOffset(clock,out eyeX,out eyeY);

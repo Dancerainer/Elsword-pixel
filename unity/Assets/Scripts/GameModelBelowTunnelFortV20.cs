@@ -32,7 +32,7 @@ namespace ElswordPixel {
  }
  public sealed partial class GameModel {
   BelowFortSourceDocumentV20 belowFortV20;
-  sealed class BelowFortActorV20 {internal float age,timer0At,int0At,nextPoll;internal bool initialized,issued,calledPart;}
+  sealed class BelowFortActorV20 {internal float age,timer0At,int0At,nextPoll;internal bool initialized,issued,calledPart,repairQueued,laserStarted;}
   readonly Dictionary<Enemy,BelowFortActorV20> belowFortActorsV20=new Dictionary<Enemy,BelowFortActorV20>();
   readonly List<BelowFortCreateRequestV20> belowFortRequestsV20=new List<BelowFortCreateRequestV20>();
   long belowFortCreateSerialV20;
@@ -69,9 +69,61 @@ namespace ElswordPixel {
   void FortEventV20(string type,Enemy owner,Enemy target,string source,float at,float amount=0){if(belowFortEventsV20.Count>=4096)belowFortEventsV20.RemoveAt(0);var p=target??owner;belowFortEventsV20.Add(new BelowTunnelSourceEventV20{type=type,npc=owner.sourceNPC,target=target==null?"":target.sourceNPC,source=source,at=at,amount=amount,room=room,ownerSerial=NpcSoundActorId(owner),targetSerial=NpcSoundActorId(target),x=p.x,y=p.y,depth=p.nativeDepth});}
   void OnBelowFortEnteredV20(Enemy owner,NpcStateDefinition state){
    if(!IsBelowFortBodyV20(owner))return;var a=BelowFortActorV20For(owner);if(SimpleDangerIntroductions&&!a.initialized&&state.id=="CANNONFORT_PARASITE_BODY_WAIT_GUARDED")a.timer0At=elapsed;a.initialized=true;a.age=0;a.nextPoll=0;a.issued=a.calledPart=false;FortEventV20("source-state-entry",owner,null,state.id,elapsed);
-   if(state.id=="CANNONFORT_PARASITE_BODY_SUMMON_NASOD"){a.int0At=elapsed;FortEventV20("source-Int0-GetGameTime",owner,null,"CANNONFORT_PARASITE_BODY_SUMMON_NASOD_STATE_START",elapsed,a.int0At);}
+   if(state.id=="CANNONFORT_PARASITE_BODY_SUMMON_NASOD"){a.repairQueued=a.laserStarted=false;a.int0At=elapsed;FortEventV20("source-Int0-GetGameTime",owner,null,"CANNONFORT_PARASITE_BODY_SUMMON_NASOD_STATE_START",elapsed,a.int0At);}
   }
   void OnBelowFortExitV20(Enemy owner,NpcStateDefinition state){if(!IsBelowFortBodyV20(owner)||state==null)return;if(state.id==belowFortV20.initialState){BelowFortActorV20For(owner).timer0At=elapsed;FortEventV20("source-SetTimerRestart0",owner,null,"CANNONFORT_PARASITE_BODY_START_STATE_END",elapsed);}}
+  // Seven actors share one floor origin. The two shutter assemblies are
+  // mounted on different tiers, not at the local floors of their animations.
+  internal const float FortUpperX=108, FortUpperY=339, FortLowerX=110, FortLowerY=65;
+  const string FortTopGun="NUI_CANNON_FORT_PARASITE_TOP_CANNON",FortBottomGun="NUI_CANNON_FORT_PARASITE_BOTTOM_CANNON";
+  const string FortTopEye="NUI_CANNON_FORT_PARASITE_TOP_EYE",FortBottomEye="NUI_CANNON_FORT_PARASITE_BOTTOM_EYE";
+  const string FortCover="NUI_CANNON_FORT_PARASITE_BODY_ARMOR",FortCore="NUI_CANNON_FORT_PARASITE_BODY";
+  static readonly float[] FortUpperHull={FortUpperX,FortUpperY-10,0,51, FortUpperX,FortUpperY+18,0,33};
+  static readonly float[] FortLowerHull={FortLowerX,FortLowerY-6,0,49};
+  static readonly float[] FortCoverHull={79,187,0,62, 0,187,0,62, -63,187,0,58};
+  static readonly float[] FortCoreHull={60,176,0,56, 0,176,0,58, -30,176,0,48};
+  internal bool FortFixedPart(Enemy e){
+   return belowFortV20!=null&&e!=null&&e.sourceNPC!=null&&e.sourceNPC.StartsWith("NUI_CANNON_FORT_PARASITE_",StringComparison.Ordinal);
+  }
+  internal bool FortGuardActive(){
+   return belowFortV20!=null&&(FortKeyV20(2)!=null||FortKeyV20(4)!=null);
+  }
+  bool FortSealed(Enemy e){
+   if(!FortFixedPart(e))return false;
+   switch(e.sourceNPC){
+    case FortCore:return FortKeyV20(belowFortV20.armorKey)!=null;
+    case FortTopEye:case FortBottomEye:
+     return FortKeyV20(e.sourceNPC==FortTopEye?2:4)!=null||!TryBelowTunnelPresentationV21(e,out var eye)||!eye.visible;
+    case FortCover:case FortTopGun:case FortBottomGun:return false;
+    default:return true;
+   }
+  }
+  float[] FortHitSpheres(Enemy e){
+   if(FortSealed(e))return Array.Empty<float>();
+   switch(e.sourceNPC){
+    case FortTopGun:case FortTopEye:return FortUpperHull;
+    case FortBottomGun:case FortBottomEye:return FortLowerHull;
+    case FortCover:return FortCoverHull;
+    case FortCore:return FortCoreHull;
+    default:return Array.Empty<float>();
+   }
+  }
+  // The shell blocks contact. Once uncovered, either active launcher
+  // limits each damage packet to one, including critical hits and DoT.
+  int FortDamage(Enemy e,int amount){
+   if(!FortFixedPart(e)||amount<=0)return amount;
+   if(FortSealed(e))return 0;
+   return IsBelowFortBodyV20(e)&&FortGuardActive()?1:amount;
+  }
+  internal bool FortContact(Enemy e,out float x,out float y){
+   x=y=0;
+   if(!FortFixedPart(e))return false;
+   var upper=e.sourceNPC==FortTopGun||e.sourceNPC==FortTopEye;
+   var lower=e.sourceNPC==FortBottomGun||e.sourceNPC==FortBottomEye;
+   x=e.x+e.facing*(upper?FortUpperX:lower?FortLowerX:93);
+   y=e.y+(upper?FortUpperY:lower?FortLowerY:182);
+   return true;
+  }
   int FortLiveV20(string npc){if(BelowFortLiveCountReplayV20!=null){int count=BelowFortLiveCountReplayV20(npc);if(count<0)throw new InvalidOperationException("Invalid explicit source population replay");return count;}int n=0;foreach(var e in enemies)if(e.sourceNPC==npc&&e.hp>0)n++;return n;}
   Enemy FortKeyV20(int key){foreach(var e in enemies)if(e.encounterIndex==currentEncounter&&e.sourceKeyCode==key&&e.hp>0)return e;return null;}
   void RequestFortPartV20(Enemy owner,int key,string npc,string state,float at){var target=FortKeyV20(key);if(target==null||target.hp<=0)return;if(target.sourceNPC!=npc){FortEventV20("HOLD-source-key-identity-mismatch",owner,target,"GetKeyCodeNPC/"+key,at);return;}
@@ -81,15 +133,24 @@ namespace ElswordPixel {
    if(a.calledPart||from>=.9f||to<.5f||from>.5f)return;float at=packetStart+Math.Max(0,.5f-from);
    if(state.id.StartsWith("CANNONFORT_PARASITE_BODY_MISSILE_ATTACK_2",StringComparison.Ordinal)){a.calledPart=true;RequestFortPartV20(owner,2,"NUI_CANNON_FORT_PARASITE_TOP_CANNON","CANNONFORT_PARASITE_TOP_CANNON_OPEN",at);RequestFortPartV20(owner,4,"NUI_CANNON_FORT_PARASITE_BOTTOM_CANNON","CANNONFORT_PARASITE_BOTTOM_CANNON_OPEN",at);}
    else if(state.id=="CANNONFORT_PARASITE_BODY_ATTACK_LASER_TOP"){a.calledPart=true;RequestFortPartV20(owner,1,"NUI_CANNON_FORT_PARASITE_TOP_EYE","CANNONFORT_PARASITE_TOP_EYE_OPEN_LASER",at);}
-   else if(state.id=="CANNONFORT_PARASITE_BODY_ATTACK_LASER_BOTTOM"){a.calledPart=true;RequestFortPartV20(owner,3,"NUI_CANNON_FORT_PARASITE_BOTTOM_EYE","CANNONFORT_PARASITE_BOTTOM_EYE_OPEN_LASER",at);FortEventV20("HOLD-source-SetNowMP0-NPC-mana-model",owner,null,"CANNONFORT_PARASITE_BODY_ATTACK_LASER_BOTTOM_FRAME_MOVE",at);}
+   else if(state.id=="CANNONFORT_PARASITE_BODY_ATTACK_LASER_BOTTOM"){a.calledPart=a.laserStarted=true;RequestFortPartV20(owner,3,"NUI_CANNON_FORT_PARASITE_BOTTOM_EYE","CANNONFORT_PARASITE_BOTTOM_EYE_OPEN_LASER",at);FortEventV20("HOLD-source-SetNowMP0-NPC-mana-model",owner,null,"CANNONFORT_PARASITE_BODY_ATTACK_LASER_BOTTOM_FRAME_MOVE",at);}
   }
   void RunBelowFortPatternV20(Enemy owner,BelowFortPatternV20 pattern,float at){
+   if(pattern.onlyMissingPerType)BelowFortActorV20For(owner).repairQueued=true;
    if(pattern.clearPriorMini)foreach(var old in enemies)if(old.hp>0&&(old.sourceNPC=="NUI_CANNON_MINI"||old.sourceNPC=="NUI_CANNON_MINI_UP")){old.hp=0;old.state=CombatState.Dead;InterruptNpcAction(old);FortEventV20("source-clear-prior-Mini-HP0",owner,old,pattern.callback,at);}
    foreach(var spawn in pattern.spawns){if(pattern.onlyMissingPerType&&FortLiveV20(spawn.npc)!=0)continue;if(!NpcMechanismIsHost){FortEventV20("source-native-PushCreate-host-rejected",owner,null,pattern.callback,at,spawn.startNumber);continue;}var request=new BelowFortCreateRequestV20{serial=++belowFortCreateSerialV20,owner=owner,npc=spawn.npc,sourceCallback=pattern.callback,room=room,encounter=owner.encounterIndex,startNumber=spawn.startNumber,line=spawn.groundLine,rawLastInteger=spawn.rawLastInteger,at=at,due=at+Math.Max(0,spawn.rawTailScalar),x=spawn.x,y=spawn.y,nativeDepth=spawn.nativeDepth,rawTailScalar=spawn.rawTailScalar,nativeXYZ=(float[])spawn.nativeXYZ.Clone()};int insert=belowFortRequestsV20.FindIndex(q=>q.due>request.due);if(insert<0)belowFortRequestsV20.Add(request);else belowFortRequestsV20.Insert(insert,request);FortEventV20("source-PushCreate-request",owner,null,pattern.callback,at,spawn.startNumber);}
    if(pattern.restartTimer0){BelowFortActorV20For(owner).timer0At=at;FortEventV20("source-SetTimerRestart0",owner,null,pattern.callback,at);}
   }
   void FlushBelowFortRequestsV20(){
-   for(int i=0;i<belowFortRequestsV20.Count;){var r=belowFortRequestsV20[i];if(r.room!=room||victory){belowFortRequestsV20.RemoveAt(i);continue;}if(r.due>elapsed){i++;continue;}belowFortRequestsV20.RemoveAt(i);
+   for(int i=0;i<belowFortRequestsV20.Count;){var r=belowFortRequestsV20[i];if(r.room!=room||victory||BossCompletionPendingV57||r.owner.hp<=0||!r.owner.active||r.encounter!=currentEncounter){
+     belowFortRequestsV20.RemoveAt(i);continue;
+    }
+    bool launcher=r.npc==FortTopGun||r.npc==FortBottomGun;
+    // The repair callback queues the launchers before the three beams.
+    // Keep the sockets free for the eyes until the final beam has fired.
+    if(r.due>elapsed||launcher&&r.owner.npcState!="CANNONFORT_PARASITE_BODY_WAIT"){i++;continue;}
+    belowFortRequestsV20.RemoveAt(i);
+    if(launcher&&FortLiveV20(r.npc)>0)continue;
     if(BelowFortCreateCandidateAdapterV20==null){FortEventV20("HOLD-CreateABI-policy-unverified",r.owner,null,r.sourceCallback,r.due,r.startNumber);continue;}
     if(string.IsNullOrEmpty(BelowFortCreateAdapterDescriptionV20))throw new InvalidOperationException("Candidate CreateABI policy must be named, never implicit native truth");var template=BelowFortCreateCandidateAdapterV20(r);if(template==null){FortEventV20("HOLD-explicit-CreateABI-policy",r.owner,null,r.sourceCallback,r.due);continue;}
     if(template.sourceNPC!=r.npc||!Finite(template.hp)||template.hp<=0||!Finite(template.visualScale)||template.visualScale<=0||template.facing!=1&&template.facing!=-1)throw new ArgumentException("CreateABI candidate substituted identity or invalid unproven stats/facing");
@@ -100,20 +161,43 @@ namespace ElswordPixel {
    if(e.type=="SCT_CONDITION_FUNCTION"){
     if(e.condition=="CF_CANNONFORT_PARASITE_BODY_WAIT_GUARD"){var armor=FortKeyV20(belowFortV20.armorKey);return armor==null||armor.hp<=0;}
     if(e.condition=="CF_CANNONFORT_PARASITE_BODY_SUMMON_NASOD")return FortLiveV20("NUI_CANNON_FORT_PARASITE_TOP_CANNON")==0&&FortLiveV20("NUI_CANNON_FORT_PARASITE_BOTTOM_CANNON")==0;
-    if(e.condition=="CF_CANNONFORT_PARASITE_BODY_WAIT")return elapsed-a.int0At>30;
-    if(e.condition=="CF_CANNONFORT_PARASITE_BODY_EXPLODE_NASOD")return elapsed-a.int0At>27;
-    if(e.condition=="CF_CANNONFORT_PARASITE_BODY_ATTACK_LASER_BOTTOM")return elapsed-a.int0At>29;
+    if(e.condition=="CF_CANNONFORT_PARASITE_BODY_WAIT"){
+     if(!a.laserStarted||elapsed-a.int0At<=30)return false;
+     // The last beam outlives its casting pose. Do not bring the guard
+     // and homing missiles back while it is still crossing the center.
+     foreach(var beam in npcEffects)if(beam.owner==owner&&beam.id=="CANNONFORT_PARASITE_LASER_BIG"&&beam.age<beam.lifetime)return false;
+     return true;
+    }
+    if(e.condition=="CF_CANNONFORT_PARASITE_BODY_EXPLODE_NASOD")return !a.repairQueued&&elapsed-a.int0At>27;
+    if(e.condition=="CF_CANNONFORT_PARASITE_BODY_ATTACK_LASER_BOTTOM")return a.repairQueued&&!a.laserStarted&&elapsed-a.int0At>29;
     FortEventV20("HOLD-source-condition-function",owner,null,e.condition,elapsed);return false;
    }
-   if(e.type!="SCT_CONDITION_TABLE")return false;
+   if(e.type!="SCT_CONDITION_TABLE"||a.repairQueued&&owner.npcState=="CANNONFORT_PARASITE_BODY_WAIT_NASOD_EXPLODE")return false;
    if(e.stateTimeOver>=0&&!(a.age>e.stateTimeOver+1e-5f))return false;
    if(e.timerElapsed0>=0&&elapsed-a.timer0At<e.timerElapsed0)return false;
    if(e.nearNative>=0&&Math.Abs(player.x-owner.x)>e.nearNative*.28f)return false;
    return e.rate>=100||NpcRoll()<e.rate;
   }
+  void TickFortEyes(Enemy owner){
+   // The eyes are independent helpers with a 30 second self-revival.
+   // A destroyed eye must not suppress the next cycle's beam.
+   foreach(var eye in enemies){
+    if(eye.hp>0||(eye.sourceNPC!=FortTopEye&&eye.sourceNPC!=FortBottomEye)||eye.encounterIndex!=owner.encounterIndex)continue;
+    var timer=BelowFortActorV20For(eye);
+    if(!timer.initialized){timer.initialized=true;timer.timer0At=elapsed;}
+    if(elapsed-timer.timer0At<30)continue;
+    timer.initialized=false;
+    eye.hp=eye.maxHp;eye.active=true;eye.dormant=false;eye.state=CombatState.Normal;
+    eye.deathTime=eye.invincible=eye.stun=eye.hitPause=eye.clock=0;
+    skillDebuffs.Remove(eye);belowVisibilityActorsV21.Remove(eye);
+    var wait=eye.sourceNPC==FortTopEye?"CANNONFORT_PARASITE_TOP_EYE_WAIT":"CANNONFORT_PARASITE_BOTTOM_EYE_WAIT";
+    EnterNpcState(eye,npcStates[eye.sourceNPC+"/"+wait]);
+   }
+  }
   bool TickBelowFortManagedV20(Enemy owner,float dt){
    if(!IsBelowFortBodyV20(owner)||!owner.active||owner.dormant||owner.hp<=0)return false;
    if(!owner.aiEnabled)return true; // Source inactive-part/native activation is not inferred.
+   TickFortEyes(owner);
    var a=BelowFortActorV20For(owner);if(!a.initialized){if(!TryEnterNpcState(owner,npcStates[owner.sourceNPC+"/"+belowFortV20.initialState]))return true;}
    if(owner.state!=CombatState.Normal||owner.stun>0)return false;var state=NpcState(owner);if(state==null)return true;var rule=Array.Find(belowFortV20.states,s=>s.id==state.id);if(rule==null)throw new InvalidOperationException("Unbound original Fort state");float from=a.age;float poseFrom=owner.npcTime,poseTo=Math.Min(state.duration,poseFrom+dt);AttachNpcEffectSets(owner,state,poseFrom,poseTo,elapsed-dt);DispatchFortPartV20(owner,state,a,from,from+dt,elapsed-dt);AdvancePassagePose(owner,state,dt,elapsed-dt);a.age+=dt;owner.vx=owner.vy=0;
    var pattern=Array.Find(belowFortV20.patterns,p=>p.state==state.id);if(pattern!=null&&!a.issued&&a.age+1e-6f>=pattern.animationAt/state.sourceAnimSpeed){a.issued=true;RunBelowFortPatternV20(owner,pattern,elapsed-dt+Math.Max(0,pattern.animationAt/state.sourceAnimSpeed-from));}

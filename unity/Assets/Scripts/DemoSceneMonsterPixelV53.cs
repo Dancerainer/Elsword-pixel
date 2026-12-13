@@ -250,8 +250,15 @@ namespace ElswordPixel {
                 if(coreProductSessionR1147&&IsCoreAlarmWholeIdV21(actor.sourceNPC))AlignAlarmSocketV59(actor,view.renderer);
                 int index=game.enemies.IndexOf(actor);
                 if(index>=0&&index<enemyBars.Count&&actor.hp>0&&enemyBars[index]&&enemyBars[index].enabled){
-                    float top=view.renderer.bounds.max.y;var p=enemyBars[index].transform.position;p.y=top+8;enemyBars[index].transform.position=p;
-                    if(index<enemyDebuffViews.Count&&enemyDebuffViews[index]){p=enemyDebuffViews[index].transform.position;p.y=top+20;enemyDebuffViews[index].transform.position=p;}
+                    float top=view.renderer.bounds.max.y;var p=enemyBars[index].transform.position;
+                    if(game.FortContact(actor,out float fx,out float fy)){
+                        var anchor=actorsRoot.TransformPoint(new Vector3(fx,fy,0));
+                        if(NativeWorldActive)anchor=ProjectNativePointWithEye(anchor,actor.nativeDepth,out _);
+                        top=anchor.y+(actor.sourceKeyCode==5?65:52);
+                        p.x=anchor.x-32*(1-actor.hp/actor.maxHp);
+                    }
+                    p.y=top+8;enemyBars[index].transform.position=p;
+                    if(index<enemyDebuffViews.Count&&enemyDebuffViews[index]){p=enemyDebuffViews[index].transform.position;if(game.FortFixedPart(actor))p.x=enemyBars[index].transform.position.x+32*(1-actor.hp/actor.maxHp);p.y=top+20;enemyDebuffViews[index].transform.position=p;}
                 }
                 ObserveMonsterPixelV53(actor,selection.provider,selection.alias,selection.motion,selection.clock,"rendered","",selection.frame,selection.page);
             }

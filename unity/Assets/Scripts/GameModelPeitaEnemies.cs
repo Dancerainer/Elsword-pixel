@@ -144,6 +144,7 @@ namespace ElswordPixel
         bool PeitaIgnoresSkillStop(Enemy e)
         {
             RegionActorMechanics region;
+            if(FortFixedPart(e))return true;
             if(e!=null&&regionActors.TryGetValue(e.kind,out region))return region.immuneStop;
             if (e == null || !peitaBehaviors.ContainsKey(e.kind)) return false;
             // INIT_COMPONENT.IMMUNITY_TIME_STOP is specific to the source NPC variant.

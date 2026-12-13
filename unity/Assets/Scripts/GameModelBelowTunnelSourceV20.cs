@@ -78,29 +78,61 @@ namespace ElswordPixel {
   int BelowLivePopulationV20(){int n=0;foreach(var e in enemies)if(e.sourceNPC==belowTunnelV20.house.spawnNpc&&e.hp>0)n++;return n;}
   // Later encounter births already occupy this room's array, but are absent
   // from the original live actor query until their encounter opens.
-  bool BelowTargetPresentV20(Enemy target){return target!=null&&target.active&&!target.dormant&&enemies.Contains(target);}
-  void BelowManualTargetV20(Enemy owner,BelowTunnelActorV20 a){
-   var p=belowTunnelV20.parasite;if(!BelowUserNearV20(owner,p.activeUserNativeRange))return;Enemy target=null;float nearest=p.corpseInitialNativeSearchRange*.28f;
-   foreach(var e in enemies)if(e.active&&!e.dormant&&BelowCorpseV20(e)!=null&&!BelowActorV20(e).flag1){float d=BelowDistanceV20(owner,e);if(d>nearest)continue;target=e;nearest=d;}
-   if(target==null){nearest=p.healNativeSearchRange*.28f;foreach(var e in enemies){if(!e.active||e.dormant||e.sourceNPC==p.npc||e.sourceNPC==belowTunnelV20.house.npc||e.hp>=e.maxHp*p.healTargetHpFraction)continue;float d=BelowDistanceV20(owner,e);if(d>nearest)continue;target=e;nearest=d;}}
-   if(target!=null&&(!BelowActorV20(target).flag1||target.hp<target.maxHp*p.healTargetHpFraction)){a.target=target;BelowEventV20("source-manual-target",owner,target,elapsed,nearest,"PARASITE_MANUAL_TARGET/SetInt0");}
+  enum SporeAction { None, Wake, Heal }
+  SporeAction SporeActionFor(Enemy owner,Enemy target){
+   if(target==null||target.hp<=0||!target.active||target.dormant||target.passive||target.isGate||target.encounterIndex!=owner.encounterIndex)return SporeAction.None;
+   var p=belowTunnelV20.parasite;
+   if(target.sourceNPC==p.npc||target.sourceNPC==belowTunnelV20.house.npc||BelowActorV20(owner).team!=BelowActorV20(target).team)return SporeAction.None;
+   var corpse=BelowCorpseV20(target);
+   if(corpse!=null&&!BelowActorV20(target).flag1){
+    // The flag changes on exit from REBIRTH. Do not restart it with a second spore.
+    return target.npcState==corpse.waitCorpseState?SporeAction.Wake:SporeAction.None;
+   }
+   // The validated threshold is strictly below 80%. Cross-multiply so that
+   // 800 / 1000 also stays ineligible on runtimes retaining extra precision.
+   return target.hp*5<target.maxHp*4?SporeAction.Heal:SporeAction.None;
   }
-  bool BelowWakePredicateV20(Enemy owner,Enemy target){return BelowTargetPresentV20(target)&&BelowCorpseV20(target)!=null&&!BelowActorV20(target).flag1&&BelowDistanceV20(owner,target)<=belowTunnelV20.parasite.wakeNativeRange*.28f+1e-6f;}
-  bool BelowHealPredicateV20(Enemy owner,Enemy target){var p=belowTunnelV20.parasite;return BelowTargetPresentV20(target)&&target.sourceNPC!=p.npc&&target.sourceNPC!=belowTunnelV20.house.npc&&BelowDistanceV20(owner,target)<=p.healConditionNativeRange*.28f+1e-6f&&target.hp<target.maxHp*p.healTargetHpFraction;}
+  Enemy BelowSporeTargetV20(Enemy owner){
+   var a=BelowActorV20(owner);var p=belowTunnelV20.parasite;
+   if(!a.initialized)return null;
+   if(a.target!=null&&(!enemies.Contains(a.target)||SporeActionFor(owner,a.target)==SporeAction.None)){
+    a.target=null;a.nextTargetAt=elapsed;
+   }
+   if(elapsed+1e-6f<a.nextTargetAt)return a.target;
+   a.nextTargetAt=elapsed+p.targetInterval;
+   if(!BelowUserNearV20(owner,p.activeUserNativeRange))return a.target;
+   Enemy wake=null,heal=null;
+   float wakeRange=p.corpseInitialNativeSearchRange*.28f,healRange=p.healNativeSearchRange*.28f;
+   foreach(var e in enemies){
+    var action=SporeActionFor(owner,e);
+    if(action==SporeAction.None)continue;
+    float d=BelowDistanceV20(owner,e);
+    if(action==SporeAction.Wake&&d<=wakeRange){wake=e;wakeRange=d;}
+    if(action==SporeAction.Heal&&d<=healRange){heal=e;healRange=d;}
+   }
+   a.target=wake??heal;
+   if(a.target!=null)BelowEventV20("source-manual-target",owner,a.target,elapsed,wake!=null?wakeRange:healRange,"PARASITE_MANUAL_TARGET/SetInt0");
+   return a.target;
+  }
+  bool BelowWakePredicateV20(Enemy owner,Enemy target){return SporeActionFor(owner,target)==SporeAction.Wake&&BelowDistanceV20(owner,target)<=belowTunnelV20.parasite.wakeNativeRange*.28f+1e-6f;}
+  bool BelowHealPredicateV20(Enemy owner,Enemy target){return SporeActionFor(owner,target)==SporeAction.Heal&&BelowDistanceV20(owner,target)<=belowTunnelV20.parasite.healConditionNativeRange*.28f+1e-6f;}
   void BelowConsumeV20(Enemy owner,string reason){owner.hp=0;owner.state=CombatState.Dead;owner.stun=0;InterruptNpcAction(owner);BelowEventV20("source-owner-SetNowHP0",owner,null,elapsed,0,reason);}
   void OnBelowTunnelStateEnteringV20(Enemy owner,NpcStateDefinition state){
    if(!BelowManagedV20(owner))return;var a=BelowActorV20(owner);a.initialized=true;a.state=state.id;a.stateAge=0;a.houseEmitted=false;var p=belowTunnelV20.parasite;var h=belowTunnelV20.house;var c=BelowCorpseV20(owner);
    if(c!=null&&state.id==c.initialState){a.flag1=a.flag2=false;BelowEventV20("source-flag-init",owner,null,elapsed,0,c.initialCallback.callback);}
    if(owner.sourceNPC==p.npc&&state.id==p.initialState){a.target=null;a.nextTargetAt=elapsed;}
    if(owner.sourceNPC==h.npc&&state.id==h.summonState)a.nextHouseAt=elapsed+h.sourceCooldown;
-   if(owner.sourceNPC!=p.npc)return;var target=a.target;if(target!=null&&!BelowTargetPresentV20(target))target=a.target=null;
+   if(owner.sourceNPC!=p.npc)return;var target=a.target;if(target!=null&&(!enemies.Contains(target)||SporeActionFor(owner,target)==SporeAction.None))target=a.target=null;
    if(state.id==p.wakeState&&BelowWakePredicateV20(owner,target)){
-    if(!(target.hp>0)){BelowEventV20("source-native-rebirth-zero-HP-false",owner,target,elapsed,0,"ChangeRebirthStateNPCUnit_LUA");return;}
     bool ok=BelowTunnelRebirthResultOverrideV20==null||BelowTunnelRebirthResultOverrideV20(target);if(!ok){BelowEventV20("source-rebirth-result-false",owner,target,elapsed,0,"ChangeRebirthStateNPCUnit_LUA");return;}
     var rule=BelowCorpseV20(target);bool accepted=TryRequestNpcState(target,rule.rebirthState,false)&&CommitNpcStateRequest(target);BelowEventV20(accepted?"source-rebirth-same-ID":"source-rebirth-request-rejected-but-primitive-true",owner,target,elapsed,target.hp,"INIT_STATE.REBIRTH_STATE/native-positiveHP-eligibility/independent-StateChange-result");BelowConsumeV20(owner,"PARASITE_WAKE_UP_STATE_START");
-   }else if(state.id==p.healState&&target!=null){
-    float outer=BelowDistanceV20(owner,target),inner=BelowDistanceV20(owner,target,p.healParticleNativeY);if(outer>p.healEntryNativeRange*.28f+1e-6f||target.hp>=target.maxHp*p.healTargetHpFraction||ReferenceEquals(owner,target)||BelowActorV20(owner).team!=BelowActorV20(target).team||target.hp<=0||inner>=p.healEntryNativeRange*.28f||target.hp>=target.maxHp)return;
-    float amount=Math.Min(target.maxHp-target.hp,target.maxHp*p.healMaxHpFraction);RecoverEnemyHealth(target,amount,p.healMaxHpFraction*100);BelowEventV20("source-heal60pct-max",owner,target,elapsed,amount,"PARASITE_HEAL_STATE_START");BelowConsumeV20(owner,"PARASITE_HEAL_STATE_START");
+   }else if(state.id==p.healState&&SporeActionFor(owner,target)==SporeAction.Heal){
+    float outer=BelowDistanceV20(owner,target),inner=BelowDistanceV20(owner,target,p.healParticleNativeY);
+    if(outer>p.healEntryNativeRange*.28f+1e-6f||inner>=p.healEntryNativeRange*.28f)return;
+    float amount=Math.Min(target.maxHp-target.hp,target.maxHp*p.healMaxHpFraction);
+    RecoverEnemyHealth(target,amount,100*amount/target.maxHp);
+    BelowEventV20("source-heal60pct-max",owner,target,elapsed,amount,"PARASITE_HEAL_STATE_START");
+    BelowConsumeV20(owner,"PARASITE_HEAL_STATE_START");
    }
   }
   void OnBelowTunnelStateExitV20(Enemy owner,NpcStateDefinition state){if(!BelowManagedV20(owner)||state==null)return;var c=BelowCorpseV20(owner);if(c!=null&&state.id==c.rebirthState){var a=BelowActorV20(owner);a.flag1=true;if(c.sourceShowsOnRebirthEnd)a.show=true;BelowEventV20("source-rebirth-end-flag1",owner,null,elapsed,1,c.rebirthEndCallback.callback);}}
@@ -122,7 +154,17 @@ namespace ElswordPixel {
    if(c!=null){if(state.id!=c.initialState&&state.id!=c.waitCorpseState&&state.id!=c.rebirthState)return false;AdvancePassagePose(owner,state,dt,elapsed-dt);a.stateAge+=dt;owner.vx=owner.vy=0;if(state.id==c.initialState&&a.stateAge+1e-6f>=state.duration)BelowEnterV20(owner,c.waitCorpseState);else if(state.id==c.rebirthState&&a.stateAge+1e-6f>=state.duration)BelowEnterV20(owner,c.awakeWaitState);return true;}
    if(owner.sourceNPC==h.npc){float from=a.stateAge;AdvancePassagePose(owner,state,dt,elapsed-dt);a.stateAge+=dt;owner.vx=owner.vy=0;if(state.id==h.waitState){if(elapsed+1e-6f>=a.nextHouseAt&&BelowUserNearV20(owner,h.sourceUserNativeRange)&&BelowLivePopulationV20()<=h.sourceMaxLivePopulationInclusive)BelowEnterV20(owner,h.summonState);}else if(state.id==h.summonState){float at=h.emitAnimationAt/state.sourceAnimSpeed;if(!a.houseEmitted&&from<at&&at<=a.stateAge+1e-6f){a.houseEmitted=true;EmitBelowHouseV20(owner,elapsed-dt+Math.Max(0,at-from));}if(owner.hp>0&&a.stateAge+1e-6f>=state.duration)BelowEnterV20(owner,h.waitState);}else if(a.stateAge+1e-6f>=state.duration)BelowEnterV20(owner,h.waitState);return true;}
    IntegrateBody(owner,dt,false);if(owner.hp<=0)return true;state=NpcState(owner);
-   if(state.id==p.waitState||state.id==p.walkState){if(a.target!=null&&!BelowTargetPresentV20(a.target)){a.target=null;a.nextTargetAt=elapsed;}if(elapsed+1e-6f>=a.nextTargetAt){a.nextTargetAt=elapsed+p.targetInterval;BelowManualTargetV20(owner,a);}if(BelowWakePredicateV20(owner,a.target)){BelowEnterV20(owner,p.wakeState);return true;}if(BelowHealPredicateV20(owner,a.target)){BelowEnterV20(owner,p.healState);return true;}if(a.target!=null){float dx=a.target.x-owner.x;owner.facing=dx>=0?1:-1;string desired=Math.Abs(dx)>p.wakeNativeRange*.28f?p.walkState:p.waitState;if(state.id!=desired){BelowEnterV20(owner,desired);state=NpcState(owner);}if(state.id==p.walkState)MoveAlongGround(owner,owner.x+owner.facing*state.walkSpeed*dt);}AdvancePassagePose(owner,state,dt,elapsed-dt);a.stateAge+=dt;return true;}
+   if(state.id==p.waitState||state.id==p.walkState){
+    var target=BelowSporeTargetV20(owner);
+    if(BelowWakePredicateV20(owner,target)){BelowEnterV20(owner,p.wakeState);return true;}
+    if(BelowHealPredicateV20(owner,target)){BelowEnterV20(owner,p.healState);return true;}
+    float dx=target==null?0:target.x-owner.x;
+    if(dx!=0)owner.facing=Math.Sign(dx);
+    string desired=Math.Abs(dx)>p.wakeNativeRange*.28f?p.walkState:p.waitState;
+    if(state.id!=desired){BelowEnterV20(owner,desired);state=NpcState(owner);}
+    if(state.id==p.walkState)MoveAlongGround(owner,owner.x+owner.facing*state.walkSpeed*dt);
+    AdvancePassagePose(owner,state,dt,elapsed-dt);a.stateAge+=dt;return true;
+   }
    AdvancePassagePose(owner,state,dt,elapsed-dt);a.stateAge+=dt;if(a.stateAge+1e-6f>=state.duration)BelowEnterV20(owner,state.nextState);return true;
   }
  }

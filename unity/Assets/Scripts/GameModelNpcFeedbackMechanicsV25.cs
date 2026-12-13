@@ -78,6 +78,7 @@ namespace ElswordPixel {
    return pose.phase==0?0:Clamp((pose.time-TreeKnightRevealStartV25)/(TreeKnightStartDurationV25-TreeKnightRevealStartV25),0,1);
   }
   public bool EnemyInitialHurtboxHiddenV25(Enemy enemy){
+   if(FortSealed(enemy))return true;
    if(SwampActorHiddenV39(enemy))return true;
    var pose=EnsureInitialNpcPoseV25(enemy);
    // No contact body exists while completely buried. This is not an
@@ -97,7 +98,7 @@ namespace ElswordPixel {
   }
   public bool EnemyPositionFixedV25(Enemy enemy){
    if(enemy==null)return false;
-   if(PreservePlainShockStickAiR1477(enemy))return true;
+   if(FortFixedPart(enemy)||PreservePlainShockStickAiR1477(enemy))return true;
    if(enemy.isGate||IsRecoveryContainer(enemy)||EnemyHangingV25(enemy))return true;
    InitialNpcPoseV25 pose;
    if(initialNpcPosesV25.TryGetValue(enemy,out pose)&&!pose.done&&pose.tree)return true;

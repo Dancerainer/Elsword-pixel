@@ -149,6 +149,13 @@ namespace ElswordPixel {
                 RenderArmorBreakIcon(i,enemy,debuff);
             }
             RenderAwakeningFlame();
+            // During Extreme Blade only the rift and cuts are visible. Retain
+            // the actual hero renderer as the camera and projection anchor.
+            if(game.ExtremeBladeHidden){
+                heroView.color=Color.clear;
+                if(heroExpression)heroExpression.enabled=false;
+                if(awakeningFlame)awakeningFlame.enabled=false;
+            }
             if(armageddonAttachment)armageddonAttachment.sortingOrder=HeroWeaponOrder;
             for(int i=0;i<3;i++)if(images.TryGetValue("Awakening Orb "+i,out var orb))orb.color=C(i<game.AwakeningOrbs?0xff6280u:0x80758cu);
             Width("Awakening Gauge",VitalsBarWidth*Mathf.Clamp01(game.AwakeningGauge/GameModel.AwakeningChargePerOrb));

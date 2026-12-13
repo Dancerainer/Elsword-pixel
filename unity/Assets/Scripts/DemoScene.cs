@@ -759,6 +759,11 @@ if(!kingWhole&&!sourceDiagnostic)ApplyMagicianSkinV38(e,s,enemyClip,enemyClock);
                 visibleTop=AirshipLocalTopV40(e,s,visibleTop);
                 visibleTop=BeastLocalTopV45(e,s,visibleTop);
                 if(CoreKingWholeActorV21(e))visibleTop=coreKingWholeLookupV21.document.standingHeight;float w=e.maxHp>400?64:30;var b=enemyBars[i];b.enabled=game.EnemyShowsHealthBar(e)&&sourceGauge&&!game.AlteraRepairmanGaugeHiddenV18(e)&&AlteraAirshipGaugeVisibleV20(e,true);b.color=C(0xe46260);b.transform.localPosition=new Vector3(e.x-w*(1-e.hp/e.maxHp)/2,e.y+visibleTop+8,0);b.transform.localScale=new Vector3(w*e.hp/e.maxHp/2,1.5f,1);
+                if(game.FortFixedPart(e)){
+                    // The core has its own boss bar. Show the remaining HP of
+                    // each damaged cover/launcher on its own tier.
+                    b.enabled=showBody&&e.hp>0&&e.hp<e.maxHp&&(e.sourceKeyCode==2||e.sourceKeyCode==4||e.sourceKeyCode==5);
+                }
                 if(showBody)ConsiderEnemyGuideTarget(e,visibleTop);
                 var warning=warnings[i];warning.enabled=e.active&&e.hp>0&&e.telegraph>0&&sourceVisible;warning.color=C(0xff6f56,.85f);warning.transform.localPosition=new Vector3(e.x+e.facing*25,game.GroundAt(e.x)+1,0);warning.transform.localScale=new Vector3(e.maxHp>400?1.1f:.6f,.16f,1);
                 var debuff=game.GetEnemyDebuff(e);var status=enemyDebuffViews[i];status.text=e.hp>0&&sourceVisible&&debuff!=null?debuff.Label:"";status.color=C(0xffd492);status.transform.localPosition=new Vector3(e.x,e.y+visibleTop+20,0);

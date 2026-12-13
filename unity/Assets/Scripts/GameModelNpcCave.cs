@@ -49,6 +49,8 @@ namespace ElswordPixel {
             }
         }
         public bool EnemyHasNpcInvincibility(Enemy enemy){
+            if(FortSealed(enemy))return true;
+            if(IsBelowFortBodyV20(enemy)&&enemy.npcState=="CANNONFORT_PARASITE_BODY_WAIT_GUARDED")return false;
             // The countdown commits on state entry, before the next animation sample.
             if(enemy!=null&&enemy.sourceNPC=="NUI_ALTERA_MINE"&&
                 (enemy.npcState=="ALTERA_MINE_READY_EXPLODE"||enemy.npcState=="ALTERA_MINE_EXPLODE"))return true;

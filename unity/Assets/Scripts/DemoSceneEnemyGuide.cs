@@ -66,7 +66,9 @@ namespace ElswordPixel {
             var status=game.GetEnemyDebuff(nearestGuideEnemy);
             float clearance=status!=null && status.Label.Length>0 ? 34 : 12;
             Vector3 head=RenderEnemyPosition(nearestGuideEnemy);
-            if(game.TryNephilimGuideBounds(nearestGuideEnemy,out var bounds)){
+            if(game.FortContact(nearestGuideEnemy,out float fx,out float fy)){
+                head.x=fx;head.y=fy+55+clearance;
+            }else if(game.TryNephilimGuideBounds(nearestGuideEnemy,out var bounds)){
                 // Its movement pivot is behind the head and the offset flips with its facing.
                 head.x+=(bounds.left+bounds.right)*.5f-nearestGuideEnemy.x;
                 head.y+=bounds.top-nearestGuideEnemy.y+clearance;
@@ -113,8 +115,19 @@ namespace ElswordPixel {
                 case "Dungeon_Altera_Below_Tunnel_Normal-2":
                     if(belowFortV20==null)return null;
                     var armor=FortKeyV20(belowFortV20.armorKey);
+                    var upper=FortKeyV20(2);var lower=FortKeyV20(4);
+                    if(upper!=null&&(player.y>250||armor==null&&(lower==null||player.y>178))){
+                        instruction="BREAK THE UPPER LAUNCHER";return upper;
+                    }
+                    if(lower!=null&&(player.y<135||armor==null)){
+                        instruction="BREAK THE LOWER LAUNCHER";return lower;
+                    }
+                    if(armor==null&&upper!=null){instruction="BREAK THE UPPER LAUNCHER";return upper;}
                     if(armor!=null){instruction="BREAK THE FORT ARMOR";return armor;}
-                    return AlteraBossById(belowFortV20.npc,"ATTACK THE FORT",out instruction);
+                    var core=AlteraBossById(belowFortV20.npc,"STRIKE THE EXPOSED CORE",out instruction);
+                    if(core!=null&&core.npcState.StartsWith("CANNONFORT_PARASITE_BODY_ATTACK_LASER",System.StringComparison.Ordinal))
+                        instruction="DODGE THE LASERS";
+                    return core;
                 case "Dungeon_Altera_Plain_Normal-2":
                     if(!PlainPairRoomScopeR1258())return null;
                     var machine=NearestAlteraTarget(AlteraTarget.Generator);

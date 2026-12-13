@@ -93,7 +93,7 @@ namespace ElswordPixel
         public float GetEnemyKnockdownGauge(Enemy enemy){var d=GetEnemyDebuff(enemy);return d==null?0:d.knockdownGauge;}
         public bool RegisterKnockdownGauge(Enemy enemy,float amount)
         {
-            if(enemy==null||enemy.passive||enemy.hp<=0||Mine2RailRejectDownV21(enemy)||SourceDownReplacement(enemy).HasValue||CoreHardShieldGuardingR1417(enemy,player.x))return false;
+            if(enemy==null||enemy.passive||enemy.hp<=0||FortFixedPart(enemy)||Mine2RailRejectDownV21(enemy)||SourceDownReplacement(enemy).HasValue||CoreHardShieldGuardingR1417(enemy,player.x))return false;
             var d=Debuff(enemy);d.knockdownGauge=Clamp(d.knockdownGauge+(IsBladeMaster&&GigaDriveRemaining>0?amount*.5f:amount),0,100);
             if(d.knockdownGauge<100)return false;d.knockdownGauge=0;return true;
         }
@@ -412,6 +412,7 @@ namespace ElswordPixel
         {
             if (!NativeTerrain) return false;
 
+            if (FortFixedPart(enemy)) return false; // Mounted hit volumes already select the correct tier.
             if (Grounded(player) && Grounded(enemy))
             {
                 var playerFloor = SurfaceBelow(player.x, player.y + .05f, player.dropThrough > 0);
@@ -550,6 +551,7 @@ namespace ElswordPixel
             // attack pipeline: no combo, knockdown reduction, armor, stun-hit
             // finalizer or invincibility test is involved in this tick.
             int delta=Math.Min((int)Math.Ceiling(e.hp),(int)Math.Round(power*SkillAttackPower));
+            delta=FortDamage(e,delta);
             if(delta<=0)return;e.hp=Math.Max(0,e.hp-delta);SpawnDamageNumber(e,delta,false);SkillTrace(trace,e,delta);PlainPairAfterBurnResourceDeltaR1258(e,delta);
             if(e.hp<=0){
                 // A damage-over-time tick can land well after the hit that applied it.
@@ -649,7 +651,7 @@ namespace ElswordPixel
             if(!armorBreak)return false;
             var impact=ArmorBreakImpactBounds(ax,ay,bx,by,part);
             if(AreaIntersects(e,impact.left,impact.bottom,impact.right,impact.top))return true;
-            if(!Grounded(player) || !Grounded(e))return false;
+            if(FortSealed(e)||!Grounded(player) || !Grounded(e))return false;
             // A grounded lunge stops at the front of the enemy's solid body.
             // Individual damage spheres can leave a gap there at ankle height.
             // Accept shoe contact with that same front face, including on slopes.

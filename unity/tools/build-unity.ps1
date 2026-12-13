@@ -13,7 +13,7 @@ $argsForUnity = @('-batchmode', '-quit', '-projectPath', "`"$project`"", '-build
 $unity = Start-Process -FilePath $editor -ArgumentList $argsForUnity -WindowStyle Hidden -PassThru
 while (!$unity.WaitForExit(30000)) { Write-Output "Building Android APK. Log: $log" }
 if ($unity.ExitCode -ne 0) { throw "Unity exited with code $($unity.ExitCode). See $log." }
-$apk = Join-Path $project 'Builds/Android/Elsword-Pixel-1.1.0.apk'
+$apk = Join-Path $project 'Builds/Android/Elsword-Pixel-1.1.1.apk'
 Add-Type -AssemblyName System.IO.Compression.FileSystem
 $zip = [System.IO.Compression.ZipFile]::OpenRead($apk)
 try {

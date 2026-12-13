@@ -89,16 +89,8 @@ namespace ElswordPixel {
                     }
                     return true;
                 }
-                case "bm-extreme-blade":{
-                    bool final=e.phase==12;
-                    // The twelve cuts traverse the persistent attack zone on
-                    // independent clocks before the wider finishing stroke.
-                    float t=age/e.lifetime;
-                    float angle=final?0:((e.phase%3)-1)*19*facing;
-                    float y=final?0:((e.phase*11)%19)-9;
-                    DrawBmSkillInk(view,0,final?BmSkillInk.Finale:BmSkillInk.Extreme,t,center+Vector2.up*y,facing,front+1,final?1.9f:1.40f,angle);
-                    return true;
-                }
+                case "bm-extreme-blade":
+                    DrawExtremeBlade(view,e,center,facing,front,age);return true;
                 case "bm-cut-tendon":
                     BmPart(view,0,"bm-swing-1",age,torso,facing,front,0,1.1f);BmPart(view,1,"bm-swing-2",age,torso,facing,front+1);return true;
                 case "bm-fatal-wound":
@@ -127,6 +119,50 @@ namespace ElswordPixel {
                     BmPart(view,0,"bm-sonic-finish",age,torso,facing,front);return true;
                 default:return false;
             }
+        }
+        void DrawExtremeBlade(EffectView view,Effect e,Vector2 center,int facing,int front,float age){
+            float t=Mathf.Clamp01(age/e.lifetime);
+            if(e.phase==0){
+                DrawBmSkillInk(view,0,BmSkillInk.Ready,t,center,facing,front,1.35f);
+                float charge=Mathf.Clamp01((t-.1f)*2)*(1-t);
+                MinorPart(view,1,bmRingInk,center,Vector2.one*(1.5f-t),C(0x7dbeff,charge),facing,0,front-3);
+                if(t>.7f)DrawBmSkillInk(view,2,BmSkillInk.Rush,(t-.7f)/.3f,center-Vector2.right*facing*38,facing,front,1.45f);
+                return;
+            }
+            if(e.phase==1){
+                // A single vortex persists underneath the staggered sword cuts.
+                // Sample all trails from one clock, independent of target count.
+                EnsureBladeMasterCommandEffects();
+                float growth=Mathf.Clamp01(Mathf.Min(age/.12f,(e.lifetime-age)/.14f));
+                float size=.27f+.73f*growth;
+                var spiral=bmCommandInk[(int)BmCommandInk.Vortex,Mathf.FloorToInt(age*20)%BmInkFrames];
+                // Keep the dark core above the scene dimmer but behind damage
+                // numbers and impact sparks, including during the cut-in.
+                MinorPart(view,0,bmCoreInk,center,Vector2.one*(size*1.55f),C(0x0b0824,.71f*growth),facing,0,40);
+                MinorPart(view,1,spiral,center,Vector2.one*(size*2.65f),C(0x97c8ff,.87f*growth),facing,0,41);
+                MinorPart(view,2,bmRingInk,center,new Vector2(1.9f,.53f)*size,C(0x6482f3,.78f*growth),facing,(-21+age*103)*facing,42);
+                int pulse=Mathf.FloorToInt(age/GameModel.ExtremeBladeInterval);
+                for(int i=0;i<3;i++){
+                    int n=pulse-i;
+                    if(n<0)break;
+                    float phase=(age-n*GameModel.ExtremeBladeInterval)/.21f;
+                    float angle=((n*71+18)%158-79)*facing;
+                    Vector2 pivot=center+new Vector2(((n*17)%27)-13,((n*23)%35)-17);
+                    DrawBmSkillInk(view,i+3,i==0?BmSkillInk.HyperCut:BmSkillInk.Cut,phase,pivot,facing,46,1.54f,angle,1-i*.22f);
+                }
+                return;
+            }
+            if(e.phase==3){
+                // The final wind-up overlaps the last half second of suction.
+                float scale=.8f*(1-t)+.12f;
+                MinorPart(view,0,bmBurstInk,center,Vector2.one*scale,C(0xc5f2ff,t),facing,45,front+2);
+                MinorPart(view,1,bmStreakInk,center,new Vector2(2.3f*t,.4f*t),C(0xddf6ff,t),facing,-63*facing,front+2);
+                return;
+            }
+            DrawBmSkillInk(view,0,BmSkillInk.Finale,t,center,facing,front+1,1.96f,-62*facing);
+            DrawBmSkillInk(view,1,BmSkillInk.Cross,t,center,facing,front+2,1.38f,24*facing);
+            var foot=center-Vector2.up*58;
+            MinorPart(view,2,bmRingInk,foot,new Vector2(.4f+2*t,.1f+.44f*t),C(0x88c7ff,1-t),facing,0,front-1);
         }
     }
 }

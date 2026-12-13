@@ -394,7 +394,8 @@ namespace ElswordPixel
             if(enemy==null||enemy.hp<=0||!enemy.active||enemy.dormant||(enemy.passive&&!CoreHardBuffDeviceDamageableR1417(enemy)&&!IsRegionCannon(enemy))||damage<=0||EnemyInitialHurtboxHiddenV25(enemy)||EnemyHasNpcInvincibility(enemy))return 0;enemy.alerted=true;if(!enemy.aiEnabled&&!enemy.isGate&&!IsRegionCannon(enemy)&&!FactoryOwnsBirthAiV58(enemy)&&!BelowVisibilityPreservePartAiV21(enemy)&&!CoreHardPreserveSourceAiV21(enemy)&&!CoreHardStopIntroPreserveAiV21(enemy)&&!IsPlainPairManagedMachineR1258(enemy)&&!PreserveOriginalDisabledTreeCombatAiV25(enemy)&&!PreservePlainShockStickAiR1477(enemy))enemy.aiEnabled=true;
             if(enemy.isGate)reaction=HitReaction.None;reaction=Mine2RailReactionV21(enemy,reaction);
             damage=ModifyEnemyDamage(enemy,ApplyAwakeningDamage(damage),out bool critical);damage=CoreHardIncomingEnemyDamageR1417(enemy,damage,ref reaction,attackerX);
-            bool shieldContact=false;
+            damage=FortDamage(enemy,damage);
+            bool shieldContact=IsBelowFortBodyV20(enemy)&&FortGuardActive();
             damage=GuardPeitaShield(enemy,damage,attackerX,ref reaction,ref shieldContact);
             damage=GuardDurahan(enemy,damage,attackerX,ref reaction,ref shieldContact);
             damage=GuardRegionActor(enemy,damage,attackerX,ref reaction,ref shieldContact);            damage=GuardVelderSwitch(enemy,damage,ref reaction);            string coreHardHitPriorStateV39=enemy.npcState;CoreHardHitWitnessR642 coreHardHitWitnessR642=CaptureCoreHardHitDisplayWitnessR642(enemy,coreHardHitPriorStateV39);int dealt=ApplyHit(enemy,damage,reaction,attackerX,launchVelocity,false,rawReaction,critical);
@@ -414,7 +415,10 @@ namespace ElswordPixel
             if(!isPlayer)OnDragonDamageFrameV20(f as Enemy);
             int direction=f.x>=fromX?1:-1;
             f.impactFlashDuration=reaction==HitReaction.Launch||reaction==HitReaction.Knockdown?.10f:.075f;f.impactFlash=f.impactFlashDuration;
-            SpawnResourceDamage(f,beforeHp-f.hp,critical);if(!bmApplyingDashCut)SpawnEffect(armored?"guard":"hit",f.x,f.y+25,direction);if(plainPairManagedPacketR1258)return actual;
+            SpawnResourceDamage(f,beforeHp-f.hp,critical);if(!bmApplyingDashCut){
+                bool atFort=FortContact(f as Enemy,out float x,out float y);
+                SpawnEffect(armored?"guard":"hit",atFort?x:f.x,atFort?y:f.y+25,direction);
+            }if(plainPairManagedPacketR1258)return actual;
             if(f is Enemy originalEnemy && (f.hp<=0 || (!down&&!armored&&reaction!=HitReaction.None))){
                 originalEnemy.hasOriginalHitV45=true;originalEnemy.originalHitBackV45=(fromX-f.x)*f.facing<0;
                 originalEnemy.originalHitAirV45=!Grounded(f);originalEnemy.originalHitCodeV45=rawReaction;
@@ -529,7 +533,10 @@ namespace ElswordPixel
         }
         private void HitNearby(int damage,float range,HitReaction reaction,bool around,float launch,float stop,int rawReaction=0)
         {
-            bool connected=false;foreach(var e in enemies){float dx=e.x-player.x;if(Math.Abs(dx)>range||(!around&&dx*player.facing< -16)||Math.Abs(player.y-e.y)>85)continue;bool catching=CanCatchLaunchedEnemy(e),standing=CanStandFromSlam(e);
+            bool connected=false;foreach(var e in enemies){float dx=e.x-player.x;
+                if(FortFixedPart(e)){
+                    if(!AreaIntersects(e,player.x-(around||player.facing<0?range:16),player.y-12,player.x+(around||player.facing>0?range:16),player.y+61))continue;
+                }else if(Math.Abs(dx)>range||(!around&&dx*player.facing< -16)||Math.Abs(player.y-e.y)>85)continue;bool catching=CanCatchLaunchedEnemy(e),standing=CanStandFromSlam(e);
                 if(ApplyHitToEnemyFromXR1417(e,damage,catching||standing?HitReaction.None:reaction,launch,player.x,rawReaction)>0){
                     connected=true;RememberCommandLaunch(e,reaction);if(catching)CatchLaunchedEnemy(e);else if(standing)StandFromSlam(e);
                 }}

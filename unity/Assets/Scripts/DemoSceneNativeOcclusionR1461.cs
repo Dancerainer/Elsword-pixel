@@ -16,7 +16,7 @@ namespace ElswordPixel {
   sealed class DepthPart {
    public MeshRenderer renderer;public Material source,draw;public Shader shader;public Texture texture;
    public Matrix4x4 transform;public Color color;public float cull,coverage;public uint textureRevision;public bool visible,solid;
-   public Vector3[] triangles;public bool[] walkingFaces;public string group;public bool revealsActors;
+   public Vector3[] triangles;public bool[] walkingFaces;public string group;public bool revealsActors,passThrough;
    public Matrix4x4 meshToClip;public Vector2Int rasterSize;
   }
   readonly List<DepthPart> nativeSceneOccludersR1461=new List<DepthPart>();
@@ -95,11 +95,11 @@ namespace ElswordPixel {
    // The two halves of this entrance wall meet across the hero's shoulders.
    return part.name=="Velder_Gate_Stage1_Part06.Y"?"Velder_Gate_Stage1_Part05.Y":part.name;
   }
-  void RegisterNativeSceneOccluderR1461(MeshRenderer renderer,string group,Vector3[] triangles,bool[] preparedWalkingFaces=null){
+  void RegisterNativeSceneOccluderR1461(MeshRenderer renderer,string group,Vector3[] triangles,bool[] preparedWalkingFaces=null,bool passThrough=false){
    if(!renderer)throw new ArgumentNullException("renderer");
    var filter=renderer.GetComponent<MeshFilter>();
    if(!filter||!filter.sharedMesh||filter.sharedMesh.subMeshCount!=1||renderer.sharedMaterials.Length!=1)throw new InvalidOperationException("Native scene single-part mesh contract changed.");
-   var part=new DepthPart{renderer=renderer,triangles=triangles,group=group};
+   var part=new DepthPart{renderer=renderer,triangles=triangles,group=group,passThrough=passThrough};
    nativeSceneOccludersR1461.Add(part);var material=renderer.sharedMaterial;
    if(material&&material.shader&&NativeSceneSolidOccluderShaderR1461(material.shader)){
     if(!material.HasProperty("_NativePlayerRevealScenePartR1478"))throw new InvalidOperationException("Owned solid scene part lacks local player-reveal shader binding.");
@@ -107,7 +107,7 @@ namespace ElswordPixel {
     // Castle alpha pillars use cutout rail textures on a rectangular mesh.
     bool castleRail=group.StartsWith("Wally_Castle_Center_",StringComparison.Ordinal)&&
      group.IndexOf("_AlphaPillar",StringComparison.Ordinal)>=0;
-    if(!castleRail&&IsRevealArchitecture(part.group))
+    if(!passThrough&&!castleRail&&IsRevealArchitecture(part.group))
      part.walkingFaces=preparedWalkingFaces??ProtectWalkingFaces(filter.sharedMesh,triangles,nativeScene,game.CurrentRoom);
    }
   }
@@ -408,6 +408,9 @@ namespace ElswordPixel {
    throw new InvalidOperationException("Unreviewed native occluder shader: "+shader.name);
   }
   bool UpdateDepthPart(DepthPart part){
+   // Keep the tread in the scenery pass, but draw actors in front while
+   // jumping through it. Retain the part index for the scenery cache.
+   if(part.passThrough)return false;
    var renderer=part.renderer;
    bool visible=renderer&&renderer.enabled&&renderer.gameObject.activeInHierarchy&&GeometryUtility.TestPlanesAABB(depthPlanes,renderer.bounds);
    bool changed=false;

@@ -66,19 +66,19 @@ namespace ElswordPixel {
             int next=goal.id;while(previous[next]!=start.id)next=previous[next];
             travel.destination=next;return Surface(next);
         }
-        bool ForestTraversalIntent(Enemy enemy,NpcDefinition profile,NpcTraversal travel,out float portal,out bool jump,out bool drop){
+        bool ForestTraversalIntent(Enemy enemy,NpcDefinition profile,NpcTraversal travel,Fighter target,out float portal,out bool jump,out bool drop){
             portal=enemy.x;jump=drop=false;
-            var start=SurfaceBelow(enemy.x,enemy.y+.1f);var goal=SurfaceBelow(player.x,player.y+.1f);
+            var start=SurfaceBelow(enemy.x,enemy.y+.1f);var goal=SurfaceBelow(target.x,target.y+.1f);
             if(start==null||goal==null)return false;
             // Let source attack decisions handle ordinary combat on the same
             // floor, including continuous ramps and already reachable bodies.
-            if(start.id==goal.id||Math.Abs(player.y-enemy.y)<=32&&travel.destination<0)return false;
+            if(start.id==goal.id||Math.Abs(target.y-enemy.y)<=32&&travel.destination<0)return false;
             var destination=NpcTraversalDestination(enemy,travel,start,goal);if(destination==null)return false;
             var origin=Surface(travel.origin)??start;
             float lo=Math.Max(origin.x1,destination.x1),hi=Math.Min(origin.x2,destination.x2);
             bool overlap=hi-lo>6;
             float margin=overlap?Math.Min(12,(hi-lo)*.25f):0;
-            portal=overlap?Clamp(player.x,lo+margin,hi-margin):destination.x1>=origin.x2?origin.x2-.04f:origin.x1+.04f;
+            portal=overlap?Clamp(target.x,lo+margin,hi-margin):destination.x1>=origin.x2?origin.x2-.04f:origin.x1+.04f;
             float landMargin=Math.Min(10,(destination.x2-destination.x1)*.25f);
             travel.landingX=overlap?portal:destination.x1>=origin.x2?destination.x1+landMargin:destination.x2-landMargin;
             float dy=destination.Y(Clamp(portal,destination.x1,destination.x2))-origin.Y(Clamp(portal,origin.x1,origin.x2));
@@ -110,11 +110,18 @@ namespace ElswordPixel {
                 }
                 TickEnemyCore(enemy,dt);return;
             }
-            float dx=player.x-enemy.x,dy=player.y-enemy.y,distance=(float)Math.Sqrt(dx*dx+dy*dy);
-            if(distance>profile.lostRange||!enemy.alerted&&distance>enemy.aggroRange){TickEnemyCore(enemy,dt);return;}
+            // A spore follows its selected miner, even when the player stays on the nest.
+            Fighter target=player;
+            if(belowTunnelV20!=null&&enemy.sourceNPC==belowTunnelV20.parasite.npc){
+                target=BelowSporeTargetV20(enemy);
+                if(target==null){TickEnemyCore(enemy,dt);return;}
+            }else{
+                float dx=player.x-enemy.x,dy=player.y-enemy.y,distance=(float)Math.Sqrt(dx*dx+dy*dy);
+                if(distance>profile.lostRange||!enemy.alerted&&distance>enemy.aggroRange){TickEnemyCore(enemy,dt);return;}
+            }
             if(travel==null){travel=new NpcTraversal();npcTraversal[enemy]=travel;}
             float portal;bool jump,drop;
-            if(!ForestTraversalIntent(enemy,profile,travel,out portal,out jump,out drop)){travel.destination=-1;TickEnemyCore(enemy,dt);return;}
+            if(!ForestTraversalIntent(enemy,profile,travel,target,out portal,out jump,out drop)){travel.destination=-1;TickEnemyCore(enemy,dt);return;}
             if(enemy.hitPause>0){float frozen=Math.Min(enemy.hitPause,dt);enemy.hitPause-=frozen;dt-=frozen;if(dt<=.000001f)return;}
             enemy.alerted=true;enemy.clock+=dt;IntegrateBody(enemy,dt,false);
             if(!Grounded(enemy)){SetNpcTraversalPhase(enemy,travel,2);return;}

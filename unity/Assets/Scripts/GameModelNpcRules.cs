@@ -137,6 +137,7 @@ namespace ElswordPixel {
         // Front/back dispatch and state lifetimes still follow the documented
         // demo adapter; unbound airborne subtypes keep their existing fallback.
         float[] NpcHurtSpheres(Enemy enemy){
+            if(FortFixedPart(enemy))return FortHitSpheres(enemy);
             RegionActorMechanics regional;
             if(enemy!=null&&regionActors.TryGetValue(enemy.kind,out regional)&&regional.body!=null&&regional.body.Length>0)
                 return regional.body;
@@ -229,6 +230,10 @@ namespace ElswordPixel {
         }
         bool EnemyCircleIntersects(Enemy enemy,float x,float y,float radius){return EnemySegmentIntersects(enemy,x,y,x,y,radius);}
         AttackBox EnemyBlockingBounds(Enemy enemy){
+            if(FortFixedPart(enemy)){
+                if(FortSealed(enemy))return new AttackBox{left=enemy.x,right=enemy.x,bottom=enemy.y,top=enemy.y};
+                return EnemyBounds(enemy);
+            }
             var profile=NpcProfile(enemy);if(profile==null)return EnemyBounds(enemy);if(EnemyHangingV25(enemy)){float hangingHalf=profile.bodyWidth*enemy.visualScale*.5f;return new AttackBox{left=enemy.x-hangingHalf,right=enemy.x+hangingHalf,bottom=enemy.y-HangingNpcBodyHeightV25(enemy),top=enemy.y};}
             float half=profile.bodyWidth*enemy.visualScale*.5f,height=profile.bodyHeight*enemy.visualScale,bottom=enemy.y;
             if(NativeHoverFloorV58(enemy.sourceNPC)>0&&SourceEnemyBounds(enemy,out var body)&&Finite(body.bottom)&&Finite(body.top))
@@ -240,7 +245,7 @@ namespace ElswordPixel {
             if(enemy==null||enemy.hp<=0)return false;
             var actor=enemy.regionActor;
             if(actor!=null&&actor.ActionArmored)return true;
-            if(enemy.superArmor>0||PeitaRootedBoss(enemy)||PeitaMoveArmored(enemy)||FairySourceGroundArmorV34(enemy)||
+            if(FortFixedPart(enemy)||enemy.superArmor>0||PeitaRootedBoss(enemy)||PeitaMoveArmored(enemy)||FairySourceGroundArmorV34(enemy)||
                EnemyInitialSuperArmorV25(enemy)||BelowBombArmorV20(enemy))return true;
             var state=NpcState(enemy);
             return state!=null&&SourceNpcArmorAtV17(state.superArmor,state.superArmorWindows,CoreHardProtectionClockV21(enemy,state));

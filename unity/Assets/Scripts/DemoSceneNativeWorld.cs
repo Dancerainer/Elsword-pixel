@@ -122,10 +122,44 @@ namespace ElswordPixel {
    Color tint=reflection?light:road?Color.Lerp(origin,light,.4082483f):origin;
    material.SetColor("_Color",NativeColor(part.color)*tint);
   }
+  // The mine footing atlas has intact RGB but its mask is almost entirely
+  // zero. The solid tread meshes use the full image, not cutout coverage.
+  // Share one room-owned copy without changing the texture used by other art.
+  Texture2D SolidTunnelFooting(Texture2D source){
+   var pixels=source.GetPixels32();
+   for(int i=0;i<pixels.Length;i++)pixels[i].a=255;
+   var solid=new Texture2D(source.width,source.height,TextureFormat.RGBA32,false){
+    name="Tunnel footing",filterMode=FilterMode.Point,wrapMode=TextureWrapMode.Repeat
+   };
+   nativeObjects.Add(solid);
+   solid.SetPixels32(pixels);solid.Apply(false,true);
+   return solid;
+  }
+  bool TunnelShaftLedge(NativeScene scene,NativeWorldPart part,Bounds bounds){
+   // Each floating rock has a cap and a tapered underside. The shaft walls
+   // reuse the same textures, but extend well outside the landing terrace.
+   if(scene.id!="WI_ALTERA_BELOW_TUNNEL_STAGE1"||
+      (part.name!="Altera_Below_Tunnel_S1_ground1.Y"&&part.name!="Altera_Below_Tunnel_S1_ground2.Y"))return false;
+   if(!part.texture.EndsWith("Field_Altera_mine_bottom1B_ABT_A.png",StringComparison.OrdinalIgnoreCase)&&
+      !part.texture.EndsWith("Field_Altera_mine_bottom2C_ABT.png",StringComparison.OrdinalIgnoreCase))return false;
+   float high=bounds.max.y*scene.unit+scene.offsetY;
+   foreach(var line in game.CurrentRoom.surfaces){
+    if(!line.platform||line.npcOnly||Mathf.Abs(line.y2-line.y1)>1)continue;
+    float x=(line.x1+line.x2)*.5f;
+    // The underside starts one cap thickness below the collision line.
+    float gap=line.Y(x)-high;
+    if(gap< -2||gap>Mathf.Abs(line.x2-line.x1)/3)continue;
+    var point=NativePathPoint(x);point.y=bounds.center.y;
+    if(bounds.Contains(point))return true;
+   }
+   return false;
+  }
   void BuildNativeWorld(NativeScene scene,byte[] bytes,Func<string,Texture2D> textureLoader,string id,MobileRoomWarmup warm=null){
    nativeScene=scene;var shader=Resources.Load<Shader>("Pixel/Shaders/NativeWorld");if(!shader)throw new InvalidOperationException("Missing NativeWorld shader");
    nativeRoot=new GameObject("2016 NA original world / "+id).transform;
    bool caveShells=scene.id!=null&&scene.id.StartsWith("WI_ELDER_BENDERS",StringComparison.Ordinal);
+   bool tunnel=BelowPresentationSessionV21&&BelowCameraViewportV21.InScope(true,game.CurrentRoom.id,scene.id);
+   Texture2D tunnelFooting=null;
    int nativePartIndex=0;
    foreach(var p in nativeScene.parts){
     Mesh mesh;Vector3[] v;
@@ -145,7 +179,17 @@ namespace ElswordPixel {
      sceneRenderer=CreateNativeRoomRenderer(scene,p,nativePartIndex,mesh,shader,texture,nativeRoot);
     }
     var go=sceneRenderer.gameObject;var mat=sceneRenderer.sharedMaterial;nativeObjects.Add(mat);
-    RegisterNativeSceneOccluderR1461(sceneRenderer,NativeRevealGroup(p),v,warm?.walkingFaces?[nativePartIndex]);nativePartIndex++;
+    bool passThrough=false;
+    if(tunnel&&!string.IsNullOrEmpty(p.texture)){
+     if(p.texture.EndsWith("Field_Altera_mine_footing.png",StringComparison.OrdinalIgnoreCase)){
+      if(!tunnelFooting)tunnelFooting=SolidTunnelFooting((Texture2D)mat.mainTexture);
+      mat.mainTexture=tunnelFooting;
+      // Lift the mossy rim out of the dark mine backdrop.
+      mat.SetColor("_Color",NativeColor(p.color)*new Color(1.48f,1.45f,1.3f,1));
+      passThrough=true;
+     }else passThrough=TunnelShaftLedge(scene,p,mesh.bounds);
+    }
+    RegisterNativeSceneOccluderR1461(sceneRenderer,NativeRevealGroup(p),v,warm?.walkingFaces?[nativePartIndex],passThrough);nativePartIndex++;
     // This closed tunnel shell surrounds the playable lane. Its exterior
     // face hides the actors and the interior walls at the boss-room bend.
     if(scene.id=="WI_ELDER_BELOW_PASSAGE_STAGE4" && p.name=="Elder_Below_Passage_stage4_group2.Y" &&

@@ -42,7 +42,7 @@ namespace ElswordPixel {
                 case "bm-berserker-blade":case "bm-shockwave-divider":case "bm-shockwave-cutter":
                 case "bm-finishing-slash":case "bm-hypersonic-stab":case "bm-sonic-slash":
                 case "bm-wolf-hit":case "bm-giga-drive":case "bm-bloody-accel":
-                case "bm-extreme-attack":case "bm-extreme-finish":return true;
+                case "bm-extreme-finish":return true;
                 default:return false;
             }
         }
