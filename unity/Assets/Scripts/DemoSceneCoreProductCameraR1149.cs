@@ -102,9 +102,7 @@ namespace ElswordPixel {
         public float CoreProductStableGameplayHeightR1417 {get{return CoreProductStableGameplayRoomR1417<0?0:coreProductCameraHeightR1149;}}
         partial void ApplyCoreProductCameraPolicyR1149(){
             coreProductCameraFrameR1149=-1;coreProductLocalActorIncludedR1149=coreProductLocalActorLimitedR1149=false;coreProductLocalActorR1149="";coreProductHudRectsR1149=0;coreProductSafePixelsR1149=new Rect();
-            // The final room is one stationary multi-part encounter. The arena
-            // owner has already framed this frame's King, hero and devices on
-            // the same projection that FinishNativeProjection is about to draw.
+            // Preserve a full-room projection only in the source inspection view.
             if(CoreArenaScopeV21()&&coreArenaPreparedFrameV21==Time.frameCount&&coreArenaSavedV21!=null){
                 coreProductCameraRoomR1149=null;
                 coreProductCameraReasonR1149="core-boss-arena";
@@ -120,7 +118,7 @@ namespace ElswordPixel {
             // platform is optional context, not a reason to reveal more foreground.
             float context=Mathf.Max(floor,CameraFramingPolicyV25.LowerContext(coreProductCameraSurfacesR1149,player.x,floor,game.RoomWidth));
             var pixel=worldCamera.pixelRect;
-            var input=new CoreProductCameraPolicyR1149.Input{aspect=displayWorldAspect,playerX=player.x,roomWidth=game.RoomWidth,heroBottom=player.y+coreProductStandingBottomR1417,heroTop=player.y+coreProductStandingTopR1417,lowerContext=context,pixelBottom=pixel.yMin,pixelHeight=pixel.height,hudLowerTop=lower,hudUpperBottom=upper,minimumHeight=coreProductCameraHeightR1149,hasLocalActor=false};
+            var input=new CoreProductCameraPolicyR1149.Input{aspect=displayWorldAspect,followToEnds=game.room==4,playerX=player.x,roomWidth=game.RoomWidth,heroBottom=player.y+coreProductStandingBottomR1417,heroTop=player.y+coreProductStandingTopR1417,lowerContext=context,pixelBottom=pixel.yMin,pixelHeight=pixel.height,hudLowerTop=lower,hudUpperBottom=upper,minimumHeight=coreProductCameraHeightR1149,hasLocalActor=false};
             CoreProductCameraPolicyR1149.Result result;string reason;if(!CoreProductCameraPolicyR1149.TryFit(input,out result,out reason)){coreProductCameraReasonR1149=reason;return;}
             // Only a bounded room-target transition changes zoom. Actual
             // support/player motion controls position; animation bounds and
@@ -130,6 +128,7 @@ namespace ElswordPixel {
             RestoreCoreArenaCameraV21();
             var frame=result.frame;coreProductCameraYvR1149=reset?frame.y:Mathf.Clamp(Mathf.SmoothDamp(coreProductCameraYvR1149,frame.y,ref coreProductCameraVelocityR1149,.12f,700,Time.unscaledDeltaTime),frame.safeMinY,frame.safeMaxY);
             float y=Mathf.Clamp(coreProductCameraYvR1149,frame.safeMinY,frame.safeMaxY);
+            if(game.room==4)y+=KingImpactOffset();
             worldCamera.orthographicSize=frame.height*.5f;worldCamera.transform.localPosition=new Vector3(frame.x,y,worldCamera.transform.localPosition.z);
             // Use the existing Main dark clear and V25 uncovered-geometry
             // backdrop, rather than leaving the source export's sky-blue clear.

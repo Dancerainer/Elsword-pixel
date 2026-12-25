@@ -25,7 +25,9 @@ namespace ElswordPixel {
    public int frame,fitFrames,restores,targetWidth,targetHeight,hudMeasuredRects,sourcePopulationCount,hiddenMovieBodiesNotApplicable;public float worldHalf,nativeHalf,nativeUnit,width,height,bottomFraction,topFraction,sideFraction,actualHeroLogicalHeight,referenceHeroLogicalStandingHeight=67;
    public Vector3 worldCameraPosition,nativeCameraPosition,screenScale;public Quaternion nativeCameraRotation;public Rect cameraPixelRect;public CoreArenaActorObservationV21[] actors;
   }
-  bool CoreArenaScopeV21(){return coreEntrySessionV21&&forestPreviewActive&&!calibrationRun&&game!=null&&game.room==4&&game.CurrentRoom.id=="Dungeon_Altera_Core_Hard-4"&&NativeWorldActive&&worldCamera&&nativeCamera&&nativeScreen&&nativeTarget&&worldCamera.orthographic&&nativeCamera.orthographic;}
+  // The whole-room view is for source inspection only. Product combat uses
+  // the same hero follow before, during and after a Powertrain opening.
+  bool CoreArenaScopeV21(){return !coreProductSessionR1147&&coreEntrySessionV21&&forestPreviewActive&&!calibrationRun&&game!=null&&game.room==4&&game.CurrentRoom.id=="Dungeon_Altera_Core_Hard-4"&&NativeWorldActive&&worldCamera&&nativeCamera&&nativeScreen&&nativeTarget&&worldCamera.orthographic&&nativeCamera.orthographic;}
   static bool CoreArenaBodyIdV21(string id){return id=="NUI_EVENT_NPC_ALTERA_CORE_BOSS"||id=="NUI_NASOD_KING"||id=="NUI_EL_POWER_PLANT"||id=="NUI_EL_EXTRACTOR_EARTH"||id=="NUI_EL_EXTRACTOR_FIRE"||id=="NUI_EL_EXTRACTOR_ICE"||id=="NUI_EL_EXTRACTOR_NOVA";}
   public sealed class CoreArenaPopulationV40 {public Enemy actor;public int rosterIndex,epoch,originalOrder=-1,replacementRequestIndex=-1;public bool collectWhole;public string lineage;}
   static void CoreArenaPopulationRequireV40(bool condition,string message){if(!condition)throw new InvalidOperationException("Core arena source population: "+message);}

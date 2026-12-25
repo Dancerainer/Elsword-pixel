@@ -13,7 +13,14 @@ namespace ElswordPixel {
    if(r.coldSpeed<1&&r.statusDuration>0){coreHardColdUntilV21=at+r.statusDuration;CoreClosureEventV21("source-cold-action-speed085",fx.owner,fx,0,"BBT_CHANGE_ANIM_SPEED",0,true,null,at);}
    if(r.stunDuration>0){coreHardStunUntilV21=at+r.stunDuration;coreHardStunSubsequentV21=0;coreHardStunInitialSerialV21=PlayerImpactSerial;CoreClosureEventV21("source-stun-two-seconds-or-two-later-hits",fx.owner,fx,0,"BBT_STUN",0,true,"Initial applying damage serial="+PlayerImpactSerial,at);}
   }
-  void TickCoreHardClosureStatusesV21(){if(!CoreHardClosureScopeV21())return;if(player.hp<=0){ClearCoreHardClosureStatusesV21();return;}
+  // A lethal hit can leave the Plant between states during hit pause.
+  // The destruction sequence itself lasts 5.5 s before normal boss cleanup.
+  bool CoreKingDefeated(){
+   if(!CoreHardClosureScopeV21())return false;
+   var plant=CoreHardNearV21("NUI_EL_POWER_PLANT",false);
+   return plant!=null&&plant.hp<=0;
+  }
+  void TickCoreHardClosureStatusesV21(){if(!CoreHardClosureScopeV21())return;if(player.hp<=0||CoreKingDefeated()){ClearCoreHardClosureStatusesV21();return;}
    for(int slot=0;slot<2;slot++){
     while(coreHardDotPowerV21[slot]>0&&coreHardDotNextV21[slot]<=elapsed+.000001&&coreHardDotNextV21[slot]<=coreHardDotUntilV21[slot]+.000001){float damage=Math.Min(player.hp,CoreHardOutgoingAttackPowerR1417(coreHardDotSupportOwnersR1417[slot],coreHardDotPowerV21[slot]));ApplyCombatHealth(player,Math.Max(0,player.hp-damage));SpawnResourceDamage(player,damage);CoreClosureEventV21(slot==0?"source-fire-resource-tick":"source-cold-resource-tick",null,null,0,"BBT_CHANGE_NOW_HP_PER_SECOND",0,damage>0,"Resource delta="+damage, (float)coreHardDotNextV21[slot]);coreHardDotNextV21[slot]+=1;if(player.hp<=0){player.state=CombatState.Dead;player.clip="death";player.clock=0;player.stun=0;CancelAction(true);ClearCoreHardClosureStatusesV21();return;}}
     if(elapsed>=coreHardDotUntilV21[slot]){coreHardDotUntilV21[slot]=coreHardDotNextV21[slot]=coreHardDotPowerV21[slot]=0;coreHardDotSupportOwnersR1417[slot]=null;}

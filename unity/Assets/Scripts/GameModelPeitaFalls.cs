@@ -136,6 +136,17 @@ namespace ElswordPixel {
                 ResetFallenFighter(enemy,x,GroundAt(CurrentRoom,x),-1);
                 return;
             }
+            // A hanging bat is supported by its head. Some rooms store the
+            // feet below that ledge, which would reject its own spawn here.
+            if (spawn != null && EnemyHangingV25(enemy)) {
+                var ceiling = Surface(EnemyHangingSupportV25(enemy));
+                if (ceiling != null && ceiling.platform && !ceiling.hamelDisabled && !IsFallSurface(ceiling) &&
+                    spawn.x >= left && spawn.x <= right && spawn.x >= ceiling.x1 && spawn.x <= ceiling.x2) {
+                    PlacePeitaFighter(enemy, ceiling, spawn.x);
+                    enemy.clip = "source-start";
+                    return;
+                }
+            }
             var origin = spawn == null ? null : Surface(spawn.groundLine);
             if (origin != null && !origin.hamelDisabled && (!origin.npcOnly || enemy.usesNpcRoad) && !IsFallSurface(origin) &&
                 spawn.x >= left && spawn.x <= right && spawn.x >= origin.x1 && spawn.x <= origin.x2 &&

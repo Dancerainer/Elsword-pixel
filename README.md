@@ -1,12 +1,14 @@
-# Elsword Pixel 1.1.1
+# Elsword Pixel 1.1.2
 
 An independently developed, noncommercial fan project for a single-player pixel action RPG. This English-language build covers Ruben, Elder, Bethma and Altera. Select Lord Knight or Blade Master before entering. Choose a dungeon from the map and fight through its rooms to the final boss.
 
 ## Install the APK
 
-1. Copy the 1.1.1 APK to an Android 6.0 (API 23) or newer device.
+1. Copy the 1.1.2 APK to an Android 6.0 (API 23) or newer device.
 2. Open the APK in the device's file manager. If prompted, allow installation from that source and confirm **Install**.
 3. Open **Elsword Pixel** and choose a dungeon from the map.
+
+Download the APK asset from the [latest release](https://github.com/Dancerainer/Elsword-pixel/releases/latest). To update an existing release, install it in place to keep local progress. Allow space for the download, the installed app and temporary installation files. If an installer reports a damaged package, compare the APK size and SHA-256 checksum with the release before retrying.
 
 ## Dungeons
 
@@ -20,6 +22,8 @@ An independently developed, noncommercial fan project for a single-player pixel 
 Clear the current objective or break the exit gate to advance. After a dungeon clear, the results show your clear time, highest combo, hits taken, and rank. You can return to the map immediately or wait for the 30-second countdown. Best results, equipped skills, and settings save locally on the device.
 
 In Below Tunnel, destroy the central cover and both missile launchers. The exposed core takes only one point of damage per hit while either launcher is active. Watch for lasers on the lower, upper and middle platforms before the launchers return.
+
+In Altera Core, destroy the four extractors to expose the power plant. Keep clear of falling fists and jump as they land to dodge the ground shock. Watch the chest light for the laser sweep. The edges of the arena and a jump from the upper center platform offer escape routes. Stop healers from repairing the exposed core.
 
 ## Controls
 

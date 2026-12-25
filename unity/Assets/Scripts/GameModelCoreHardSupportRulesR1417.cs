@@ -24,8 +24,7 @@ namespace ElswordPixel {
   bool CoreHardCombatMonsterR1417(Enemy e){
    if(!CoreHardSupportActorR1417(e)||e.passive||e.isGate||string.IsNullOrEmpty(e.sourceNPC))return false;
    // These are the actual combat families in the original 23-profile Core set.
-   // Alarm controllers, PD, event controllers, plants and extractors are not
-   // monsters receiving combat support or the product healer override.
+   // Controllers and installations do not receive combat support.
    return e.sourceNPC.StartsWith("NUI_NASOD_",StringComparison.Ordinal)||e.sourceNPC=="NUI_RAVEN_CLONE_B"||e.sourceNPC=="NUI_WALLY_9TH_TYPE2";
   }
   Enemy CoreHardLiveBuffDeviceR1417(string npc){
@@ -84,10 +83,10 @@ namespace ElswordPixel {
   }
   bool CoreHardHealerTargetEligibleR1417(Enemy owner,Enemy target){
    if(ReferenceEquals(owner,target)||!CoreHardCombatMonsterR1417(owner)||!CoreHardCombatMonsterR1417(target)||owner.encounterIndex!=target.encounterIndex)return false;
-   // The user explicitly includes nearby bosses. Original source JSON and its
-   // historical King exclusions stay unchanged; this is the product override.
-   return true;
+   // The King's backdrop has a NASOD_ id too. Apply the eight explicit
+   // Healer Blader exclusions before emitting particles or writing HP.
+   return coreHardLocalAddsV21!=null&&Array.IndexOf(coreHardLocalAddsV21.excludes,target.sourceNPC)<0;
   }
-  void CoreHardRecordProductHealR1417(Enemy owner,Enemy target,float before,float after){CoreHardSupportEventR1417("product-real-heal-same-encounter-monster-including-boss",owner,target,before,after,0,false,false,false,true);}
+  void CoreHardRecordProductHealR1417(Enemy owner,Enemy target,float before,float after){CoreHardSupportEventR1417("source-real-heal-same-encounter-monster",owner,target,before,after);}
  }
 }

@@ -242,8 +242,11 @@ namespace ElswordPixel {
                 if(actor.sourceNPC==AncientRigV35.Npc)lastAncientPose=selection;
                 // The throne stands far behind the playable plane. Keep its large
                 // silhouette behind the four devices and the central exposed Plant.
-                if(actor.sourceNPC=="NUI_NASOD_KING"&&game.CurrentRoom.id=="Dungeon_Altera_Core_Hard-4")
+                if(actor.sourceNPC=="NUI_NASOD_KING"&&game.CurrentRoom.id=="Dungeon_Altera_Core_Hard-4"){
                     view.renderer.sortingOrder=carrier.sortingOrder-1;
+                    if(coreProductSessionR1147&&game.SimpleDangerIntroductions&&NativeWorldActive)
+                        RenderCoreKingBackdrop(actor,view.renderer,world);
+                }
                 ApplyMonsterBurialV57(selection,view.renderer);
                 ApplyFortPixelSortingV54(selection,view.renderer);
                 if(NativeWorldActive)BindProjectedSceneOcclusion(view.renderer,world,actor.nativeDepth,eye);
@@ -265,6 +268,7 @@ namespace ElswordPixel {
             EndFortPixelSortingV54();
             if(regionalSession)SeatRegionalReactionBodies();
             RenderCoreAlarmLaserVisualR1417();
+            FinishCoreKingSignals();
             foreach(var actor in game.enemies)if(actor.active&&!actor.dormant&&!monsterPixelSourceHiddenV53.Contains(actor)&&!monsterPixelSelectionsV53.ContainsKey(actor)&&!FemalePixelOwnsV53(actor))ObserveMonsterPixelV53(actor,"final-owner",actor.clip,"",actor.clock,MonsterPixelRegisteredV53(actor,out _)?"pending":"unmigrated","no-exact-source-selection-this-frame");
             if(Time.frameCount%120==0)TrimMonsterPixelMemoryV53(false);
         }

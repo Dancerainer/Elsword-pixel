@@ -36,7 +36,7 @@ namespace ElswordPixel {
             if (grounded && input.jump) {
                 airborneDash = input.dash && move != 0;
                 if (airborneDash) takeoffGravity = DashGravityAtTakeoff(Math.Sign(move));
-                player.vy = airborneDash ? DashJumpSpeed : 420;
+                player.vy = FortLedgeTakeoff(airborneDash ? DashJumpSpeed : 420);
                 player.state = CombatState.Airborne;
                 fastFall = FastFallPhase.None;
                 landing = 0;

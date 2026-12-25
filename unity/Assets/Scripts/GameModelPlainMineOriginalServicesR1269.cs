@@ -30,6 +30,12 @@ namespace ElswordPixel {
    RequirePlainMineSourcePositionR1269(a);RequirePlainMineSourcePositionR1269(b);float x=b.x-a.x,y=b.y-a.y,z=b.z-a.z;float squared=(float)((double)x*x+(double)y*y+(double)z*z);
    if(!Finite(squared)||squared<0)throw new InvalidOperationException("Nonfinite original Mine source distance");return(float)Math.Sqrt(squared);
   }
+  // Once the countdown starts, the mine owns its death. Previously applied
+  // status ticks must respect this transition as well as incoming strikes.
+  static bool ArmedPlainMine(Enemy e){
+   return e!=null&&e.sourceNPC==PlainMineR1258&&
+    (e.npcState=="ALTERA_MINE_READY_EXPLODE"||e.npcState=="ALTERA_MINE_EXPLODE");
+  }
   bool PlainMineOriginalReadyConditionR1269(Enemy e){
    var mine=plainMineSourcePositionR1269(e);var user=plainMineSourcePositionR1269(player);float landY=plainMineSourceLandYR1269(e);if(!Finite(landY))throw new InvalidOperationException("Nonfinite original Mine land Y");
    return PlainMineOriginalDistanceR1269(mine,user)<=100&&user.y<=landY+3;

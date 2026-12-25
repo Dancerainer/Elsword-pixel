@@ -85,6 +85,12 @@ namespace ElswordPixel {
   public bool DispatchCoreHardDirectorDyingV21(string originalCallback){if(coreHardV21==null||originalCallback!="EVENT_NPC_ALTERA_CORE_BOSS_DYING_START_START"||!CoreHardDirectorPermitDispatchV21())return false;var director=CoreHardNearV21("NUI_EVENT_NPC_ALTERA_CORE_BOSS");if(director==null||director.npcState!="EVENT_NPC_ALTERA_CORE_BOSS_START")return false;CoreHardEnterV21(director,"EVENT_NPC_ALTERA_CORE_BOSS_DYING",originalCallback);var king=CoreHardNearV21("NUI_NASOD_KING");if(king!=null)CoreHardEnterV21(king,"NASOD_KING_START",originalCallback);CoreHardActorRuntimeV21(director).shown=false;CoreHardEventV21("HOLD-source-SetPositionForce",director,originalCallback,elapsed,0,-5000,null,null,"Original XYZ(0,-5000,0) retained; no projected teleport without native director coordinate binding");return true;}
   bool TickCoreHardManagedV21(Enemy e,float dt){var rule=CoreHardActorRuleV21(e);if(rule==null||!e.active||e.encounterIndex!=EncounterIndex)return false;var runtime=CoreHardActorRuntimeV21(e);
    if(SimpleDangerIntroductions&&e.sourceNPC=="NUI_EVENT_NPC_ALTERA_CORE_BOSS"){runtime.shown=false;e.dormant=true;coreHardDirectorPlayingV21=false;coreHardDirectorCompletedV21=true;return true;}
+   // The short DANGER banner skips the director that releases START_READY.
+   // Only the Plant counts for clear, so the usual boss opener skips the King.
+   // Enter its combat decision loop once, keeping the full director path intact.
+   if(SimpleDangerIntroductions&&e.sourceNPC=="NUI_NASOD_KING"&&e.hp>0&&
+      (!runtime.initialized||e.npcState=="NASOD_KING_START_READY"))
+    CoreHardEnterV21(e,"NASOD_KING_WAIT","short-king-introduction");
    if(!runtime.initialized||string.IsNullOrEmpty(e.npcState)){string next=e.hp<=0?rule.dyingState:!runtime.initialized?rule.startState:rule.damageState;if(string.IsNullOrEmpty(next)){CoreHardEventV21("HOLD-empty-source-damage-state",e,"original-INIT_STATE",elapsed,0,0,null,null,"No original damage transition chosen; no fake restart/WAIT");return true;}CoreHardEnterV21(e,next,"original-initial-reaction-or-physical-death");}
    if(e.hp<=0&&e.npcState!=rule.dyingState)CoreHardEnterV21(e,rule.dyingState,"original-physical-death");
    if(e.sourceNPC=="NUI_NASOD_KING"&&e.hp>0){var plant=CoreHardNearV21("NUI_EL_POWER_PLANT");if(plant!=null&&plant.hp>0&&e.hp<e.maxHp){e.hp=e.maxHp;CoreHardEventV21("source-SetNowHP-GetMaxHP",e,"NASOD_COMMON_FRAMEMOVE",elapsed,0,e.maxHp,null,plant);}}
@@ -102,6 +108,11 @@ namespace ElswordPixel {
     if(state.id=="EL_POWER_PLANT_WAIT_DOWN"&&CoreHardConditionV21("CF_EL_POWER_PLANT_UP")){CoreHardEnterV21(e,"EL_POWER_PLANT_UP","CF_EL_POWER_PLANT_UP");return true;}
     if(state.id=="EL_POWER_PLANT_WAIT_UP"&&CoreHardConditionV21("CF_EL_POWER_PLANT_DOWN")){CoreHardEnterV21(e,"EL_POWER_PLANT_DOWN","CF_EL_POWER_PLANT_DOWN");return true;}
     if(state.id=="EL_POWER_PLANT_DOWN"&&coreHardCreateRequestsV21.Count>0&&!coreHardV21.respawnNativeArgsProven&&!CoreHardLocalReplacementRequestsSettledV21()){if(CoreHardOnceV21(e,"respawn-closure-hold"))CoreHardEventV21("HOLD-await-original-replacement-births",e,"EL_POWER_PLANT_DOWN_STATE_START",elapsed,0,coreHardCreateRequestsV21.Count,null,null,"No native parameter/stat-bound spawn consumer; do not reopen from the absence caused by this HOLD");return true;}
+    // DOWN has a condition edge as well as a 20 s fallback. Once the replacement
+    // extractors are live, arm WAIT_DOWN immediately so the next clear opens the core.
+    if(state.id=="EL_POWER_PLANT_DOWN"&&CoreHardConditionV21("CF_EL_POWER_PLANT_DOWN")){
+     CoreHardEnterV21(e,"EL_POWER_PLANT_WAIT_DOWN","CF_EL_POWER_PLANT_DOWN");return true;
+    }
    }
    if(CoreHardCallbackTransitionV21(e,state,from,to))return true;foreach(var transition in source.transitions){bool ready=transition.kind=="SCT_MOTION_END"&&!source.loop&&to>=source.duration||transition.kind=="SCT_CONDITION_TABLE"&&transition.after>=0&&to>transition.after;if(!ready)continue;if(CoreHardExtractorV21(e.sourceNPC)&&state.id.EndsWith("_START",StringComparison.Ordinal)&&(e.sourceNPC=="NUI_EL_EXTRACTOR_ICE"||e.sourceNPC=="NUI_EL_EXTRACTOR_NOVA"))CoreHardEventV21("source-extractor-SetFlag0-false-SetInt0",e,e.sourceNPC.Substring(4)+"_START_STATE_END",elapsed,0,(int)elapsed);CoreHardEnterV21(e,transition.target,"source-"+transition.kind+"-"+transition.condition);return true;}
    if(e.sourceNPC=="NUI_NASOD_KING"&&!CoreHardCallbacksConfiguredV21&&CoreHardOnceV21(e,"combat-hold"))CoreHardEventV21("HOLD-source-King-brain-exclusive-callbacks",e,"King-source-contract-phase-boundary",elapsed,0,0,null,null,"This phase executes original controller coupling, not unimplemented King combat AI/casters");

@@ -406,7 +406,7 @@ namespace ElswordPixel
         public int ApplyHitToPlayer(int damage,float fromX,HitReaction reaction=HitReaction.Hurt,float launchVelocity=270)
         {return HitPlayer(damage,fromX,reaction,launchVelocity,false);}
         private int HitPlayer(int damage,float fromX,HitReaction reaction,float launchVelocity,bool critical)
-        {if(TryCounterPlayerHit(damage,fromX,reaction))return 0;int dealt=ApplyHit(player,damage,reaction,fromX,launchVelocity,true,0,critical);if(dealt>0){regionLastPlayerDamage=dealt;PlayerImpactSerial++;OnCoreHardPlayerDamageV21();OnPlainOriginalFxPlayerDamageR1304();LastPlayerGuard=PlayerHasSuperArmor;AddAwakeningCharge(2);}return dealt;}
+        {if(CoreKingDefeated()||TryCounterPlayerHit(damage,fromX,reaction))return 0;int dealt=ApplyHit(player,damage,reaction,fromX,launchVelocity,true,0,critical);if(dealt>0){regionLastPlayerDamage=dealt;PlayerImpactSerial++;OnCoreHardPlayerDamageV21();OnPlainOriginalFxPlayerDamageR1304();LastPlayerGuard=PlayerHasSuperArmor;AddAwakeningCharge(2);}return dealt;}
         private int ApplyHit(Fighter f,int damage,HitReaction reaction,float fromX,float launchVelocity,bool isPlayer,int rawReaction=0,bool critical=false)
         {
             if(damage<=0||f.hp<=0||f.invincible>0||isPlayer&&AwakeningCasting)return 0;if(!isPlayer)reaction=Mine2RailReactionV21(f as Enemy,reaction);if(!isPlayer)ReleaseInitialNpcPoseForHitV25(f as Enemy);bool fixedPosition=!isPlayer&&EnemyPositionFixedV25(f as Enemy);if(fixedPosition&&reaction!=HitReaction.None)reaction=HitReaction.Hurt;bool down=f.state==CombatState.Knockdown;
@@ -697,7 +697,7 @@ namespace ElswordPixel
                 {
                     takeoffDirection=dashDirection;airborneDash=dashDirection!=0;dashJumpStarted=elapsed;
                     if(airborneDash)takeoffGravity=DashGravityAtTakeoff(dashDirection);
-                    player.vy=airborneDash?DashJumpSpeed:420;player.state=CombatState.Airborne;player.knockdownOnLanding=false;
+                    player.vy=FortLedgeTakeoff(airborneDash?DashJumpSpeed:420);player.state=CombatState.Airborne;player.knockdownOnLanding=false;
                     // Keep the existing run cycle through a short Up/Down roll. A held jump
                     // changes to its dash-air pose once the quick input window has passed.
                     if(!airborneDash || player.clip!="run"){player.clip="jump-start";player.clock=0;}

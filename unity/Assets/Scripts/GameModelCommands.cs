@@ -152,7 +152,7 @@ namespace ElswordPixel
                 landing=0;landingTiming=null;jumpTakeoff=.1f;
                 if(onFloor){
                     airborneDash=input.dash&&Math.Abs(input.move)>.01f;
-                    player.vy=airborneDash?DashJumpSpeed:420;
+                    player.vy=FortLedgeTakeoff(airborneDash?DashJumpSpeed:420);
                     if(airborneDash)takeoffGravity=DashGravityAtTakeoff(player.facing);
                     takeoffDirection=airborneDash?player.facing:0;dashJumpStarted=elapsed;
                     player.groundLine=-1;SpawnEffect("dust",player.x,player.y);

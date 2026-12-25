@@ -138,7 +138,13 @@ namespace ElswordPixel {
                     var shell=AlteraBossById("NUI_WALLY_9TH_ARMOR","BREAK WALLY'S ARMOR",out instruction);
                     return shell??AlteraBossById("NUI_WALLY_9TH","DEFEAT WALLY",out instruction);
                 case "Dungeon_Altera_Battle_Air_Ship_Normal-3":return AlteraBossById("NUI_RAVEN","DEFEAT RAVEN",out instruction);
-                case "Dungeon_Altera_Nasod_Factory_Normal-2":return AlteraBossById("NUI_RAVEN_CLONE","DEFEAT THE RAVEN CLONE",out instruction);
+                case "Dungeon_Altera_Nasod_Factory_Normal-2":
+                    var clone=AlteraBossById(FactoryRavenCloneBossV21,"DEFEAT THE RAVEN CLONE",out instruction);
+                    if(!AlteraPhaseSealedR27(clone))return clone;
+                    var prototype=NearestAlteraTarget(AlteraTarget.Prototype);
+                    instruction=prototype!=null?"DEFEAT THE PROTOTYPES":
+                        clone.npcState==FactoryRavenDisabledV21?"WATCH FOR RAVEN":"WATCH FOR CLONES";
+                    return prototype;
                 case "Dungeon_Altera_Plain_Recycle_Normal-2":return AlteraBossById("NUI_NASOD_DRILLER_CANNON","STOP THE DRILLER",out instruction);
                 default:return null;
             }
@@ -151,12 +157,13 @@ namespace ElswordPixel {
             instruction=null;return null;
         }
 
-        enum AlteraTarget { Extractor, Generator, Boss }
+        enum AlteraTarget { Extractor, Generator, Boss, Prototype }
 
         Enemy NearestAlteraTarget(AlteraTarget type) {
             Enemy best=null;float minimum=float.PositiveInfinity;
             foreach(var e in enemies) {
                 if(!e.active||e.dormant||e.hp<=0||e.encounterIndex!=EncounterIndex)continue;
+                if(type==AlteraTarget.Prototype && e.sourceNPC!=FactoryRavenProtoV21)continue;
                 if(type==AlteraTarget.Boss && !IsDungeonBoss(e))continue;
                 if(type==AlteraTarget.Extractor && (!CoreHardExtractorV21(e.sourceNPC)||!CoreHardActorShownV21(e)))continue;
                 if(type==AlteraTarget.Generator && (!PlainPairMachineIDR1258(e.sourceNPC)||e.hp<=e.maxHp*.31f))continue;

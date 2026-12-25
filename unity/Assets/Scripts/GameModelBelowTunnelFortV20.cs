@@ -85,6 +85,19 @@ namespace ElswordPixel {
   internal bool FortFixedPart(Enemy e){
    return belowFortV20!=null&&e!=null&&e.sourceNPC!=null&&e.sourceNPC.StartsWith("NUI_CANNON_FORT_PARASITE_",StringComparison.Ordinal);
   }
+  float FortLedgeTakeoff(float speed){
+   // A direct return from the lower launcher to the first shelf needs 84
+   // units. Both normal arcs peak just below the lip after discrete gravity.
+   // Only assist this overlap, never a jump across the shaft or to the roof.
+   if(belowFortV20==null||player.groundLine!=7||CurrentRoom.id!="Dungeon_Altera_Below_Tunnel_Normal-2")return speed;
+   var shelf=Surface(1);
+   if(shelf==null||!shelf.platform||shelf.npcOnly||player.x<shelf.x1||player.x>shelf.x2)return speed;
+   float rise=shelf.Y(player.x)-player.y;
+   if(Math.Abs(rise-84)>.1f)return speed;
+   // Include a small clearance and half the gravity step at 30 Hz.
+   float gravity=airborneDash?FreeDashGravity:1120f;
+   return Math.Max(speed,(float)Math.Sqrt(2*gravity*(rise+3))+gravity/60f);
+  }
   internal bool FortGuardActive(){
    return belowFortV20!=null&&(FortKeyV20(2)!=null||FortKeyV20(4)!=null);
   }

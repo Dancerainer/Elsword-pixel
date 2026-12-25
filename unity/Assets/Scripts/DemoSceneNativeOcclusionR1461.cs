@@ -119,11 +119,15 @@ namespace ElswordPixel {
    switch(name){
     // Mixed meshes include vertical walls, pillars and gate returns. The
     // walkable triangles within them are excluded by ProtectWalkingFaces.
+    case "Ruben_El_Tree_Stage2_Tree04.Y":
+    case "Ruben_El_Tree_Stage2_Stem07.Y":
     case "Ruben_El_Tree_Stage2_Stem08.Y":
+    case "Ruben_El_Tree_Stage2_Stem09.Y":
     case "Ruben_Ruin_Of_Elf_S1_ground4.Y":
     case "Ruben_Ruin_Of_Elf_S2_Gra3.Y":
     case "Ruben_Ruin_Of_Elf_S2_tree7.Y":
     case "Elder_Darkforest_Stage1_G03_Frap.Y":
+    case "Elder_Darkforest_Stage2_G02_Frap.Y":
     case "Elder_Below_Passage_stage4_group3.Y":
     case "Wally_Castle_Center_Stage4_Floor01.Y":
     case "Wally_Castle_Center_Stage4_Floor03.Y":
@@ -370,8 +374,17 @@ namespace ElswordPixel {
    }
    nativePlayerRevealFrameR1478=Time.frameCount;
    if(nativePlayerRevealHeldSeconds<=RevealConfirmSeconds)blockingGroups.Clear();
+   // The foliage at the base of each trunk follows its own opening.
+   // These meshes must never contribute to the 80% test.
+   bool trunk=blockingGroups.Contains("Ruben_El_Tree_Stage2_Tree04.Y");
+   bool leftStem=blockingGroups.Contains("Ruben_El_Tree_Stage2_Stem07.Y");
+   bool rightStem=blockingGroups.Contains("Ruben_El_Tree_Stage2_Stem09.Y");
    foreach(var part in nativeSceneOccludersR1461){
-    bool reveal=blockingGroups.Contains(part.group);
+    bool reveal=blockingGroups.Contains(part.group) ||
+     (trunk && (part.group=="Ruben_El_Tree_Stage2_Bush04.Y" || part.group=="Ruben_El_Tree_Stage2_Stem06.Y")) ||
+     ((trunk || leftStem) && part.group=="Ruben_El_Tree_Stage2_Grass02_3.Y") ||
+     (leftStem && part.group=="Ruben_El_Tree_Stage2_Grass01_3.Y") ||
+     (rightStem && (part.group=="Ruben_El_Tree_Stage2_Grass02_4.Y" || part.group=="Ruben_El_Tree_Stage2_Grass03_4.Y"));
     if(part.revealsActors==reveal)continue;
     part.revealsActors=reveal;
     var mat=part.renderer.sharedMaterial;

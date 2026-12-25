@@ -102,7 +102,7 @@ namespace ElswordPixel {
    fighter.y-=.1f;
   }
   float NativeFloor(Fighter f){var s=SurfaceBelow(f.x,f.y+.05f,f.dropThrough>0,UsesNpcRoad(f));return s==null?-1000:s.Y(f.x);}
-  bool NativeGrounded(Fighter f){var s=SurfaceBelow(f.x,f.y+.05f,f.dropThrough>0,UsesNpcRoad(f));return s!=null&&Math.Abs(f.y-s.Y(f.x))<.06f&&f.vy<=0;}
+  bool NativeGrounded(Fighter f){var s=CoreHardInitialFloorV21(f)??SurfaceBelow(f.x,f.y+.05f,f.dropThrough>0,UsesNpcRoad(f));return s!=null&&Math.Abs(f.y-s.Y(f.x))<.06f&&f.vy<=0;}
   void ResolveNativeJoinContactV17(Fighter fighter){
    bool npcRoads=UsesNpcRoad(fighter);
    if(fighter.dropThrough>0||SurfaceBelow(fighter.x,fighter.y+.05f,false,npcRoads)!=null)return;
@@ -263,7 +263,7 @@ namespace ElswordPixel {
     // Ignore a joined tread only until we clear its step tolerance. A timer
     // alone skips close platforms, especially the two staggered cave shelves.
     if(f.dropThrough>0 && f.y<f.dropOriginY-7 && f.vy<0)f.dropThrough=0;
-    if(f.vy<=0){var landingSurface=SurfaceBelow(f.x,before+.05f,f.dropThrough>0,UsesNpcRoad(f));if(landingSurface!=null&&f.y<=landingSurface.Y(f.x)){f.y=landingSurface.Y(f.x);f.vy=0;f.groundLine=landingSurface.id;if(!isPlayer||springDirection==0)SpawnEffect("dust",f.x,f.y);if(f.hp>0&&f.knockdownOnLanding)BeginKnockdown(f,isPlayer);else if(f.hp>0){f.state=CombatState.Normal;if(isPlayer)LandPlayer();}}}
+    if(f.vy<=0){var landingSurface=CoreHardInitialFloorV21(f)??SurfaceBelow(f.x,before+.05f,f.dropThrough>0,UsesNpcRoad(f));if(landingSurface!=null&&f.y<=landingSurface.Y(f.x)){f.y=landingSurface.Y(f.x);f.vy=0;f.groundLine=landingSurface.id;if(!isPlayer||springDirection==0)SpawnEffect("dust",f.x,f.y);if(f.hp>0&&f.knockdownOnLanding)BeginKnockdown(f,isPlayer);else if(f.hp>0){f.state=CombatState.Normal;if(isPlayer)LandPlayer();}}}
    }
    if(isPlayer&&cargoChartBeforeR1479==cargoProjectionChartSerialR1479)BlockPlayerBodies(oldX,oldY);f.x=ConstrainEncounterX(f,NativeClampX(f.x,UsesNpcRoad(f)));
    // Resolve the portal after body contact. A distant landing has no swept

@@ -109,8 +109,17 @@ namespace ElswordPixel {
   // It is not AnimEventTimer crossing and has no invented world cooldown.
   bool AdvanceAlteraRepairmanHealV18(Enemy owner,NpcStateDefinition state,float to,float at){
    AlteraRepairmanRuleV18 rule;if(owner==null||state==null||!alteraRepairmanRulesV18.TryGetValue(owner.sourceNPC??"",out rule)||state.id!=rule.healState)return false;
-   if(ApplyAlteraRepairmanPredicateV18(owner,to+1e-6f>=rule.animationThreshold,at))TryEnterNpcState(owner,npcStates[rule.npc+"/"+rule.restState]);
-   else if(to+1e-6f>=state.duration)owner.npcTime=0; // Original Repair is XAP_LOOP, not a held final pose.
+   // The source predicate completes only on overflow. Exact heals and
+   // lost targets must also release the looping animation. A missing
+   // target must not generate a fresh repair sound every frame.
+   if(to+1e-6f>=rule.animationThreshold){
+    var target=AlteraRepairmanTargetV18(owner,rule,false);
+    if(target==null||ApplyAlteraRepairmanPredicateV18(owner,true,at)||target.hp>=target.maxHp){
+     TryEnterNpcState(owner,npcStates[rule.npc+"/"+rule.restState]);
+     return true;
+    }
+   }
+   if(to+1e-6f>=state.duration)owner.npcTime=0;
    return true;
   }
  }

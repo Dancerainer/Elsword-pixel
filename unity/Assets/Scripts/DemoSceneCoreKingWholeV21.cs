@@ -35,13 +35,13 @@ namespace ElswordPixel {
    var directory=CoreProductResourcesActiveR1147?CoreProductDirectoryR1147(animationsPath):Path.GetDirectoryName(Path.GetFullPath(animationsPath));
    // Verify every encoded PNG hash without decoding/eager texture allocation.
    foreach(var key in d.keys){var p=CoreKingWholePathV21(directory,key.file);if(CoreKingWholeShaV21(ReadCoreProductOrEditorFileR1147(p,key.png.sha256))!=key.png.sha256)throw new ArgumentException("King whole PNG pin changed: "+key.key);}
-   ClearCoreKingWholeLibraryV21();coreKingWholeDirectoryV21=directory;coreKingWholeLookupV21=lookup;
+   ClearCoreKingWholeLibraryV21();coreKingWholeDirectoryV21=directory;coreKingWholeLookupV21=lookup;coreKingProfile=profile;
    CoreKingWholeTextureLoadsV21=CoreKingWholeDrawFramesV21=0;CoreKingWholeLastKeyV21="";CoreKingWholeLastFrameIndexV21=-1;CoreKingWholeLastStateV21=CoreKingWholeLastDisplayClipV21="";CoreKingWholeLastNpcClockV21=0;
   }
   static string CoreKingWholePathV21(string root,string relative){if(CoreProductResourcesActiveR1147)return CoreProductRelativeFileR1147(root,relative);var path=Path.GetFullPath(Path.Combine(root,relative));if(!path.StartsWith(root+Path.DirectorySeparatorChar,StringComparison.OrdinalIgnoreCase))throw new ArgumentException("King whole path escaped package");return path;}
   static void CoreKingWholeDestroyV21(UnityEngine.Object value){if(Application.isPlaying)Destroy(value);else DestroyImmediate(value);}
   void ReleaseCoreKingWholeV21(CoreKingCachedWholeV21 value){spriteOffsets.Remove(value.sprite);CoreKingWholeTextureRetireRequestsV21++;CoreKingWholeDestroyV21(value.sprite);CoreKingWholeDestroyV21(value.texture);}
-  public void ClearCoreKingWholeLibraryV21(){ClearCoreInkV45("nasod-king");foreach(var value in coreKingWholeCacheV21.Values)ReleaseCoreKingWholeV21(value);coreKingWholeCacheV21.Clear();coreKingWholeLookupV21=null;coreKingWholeDirectoryV21=null;}
+  public void ClearCoreKingWholeLibraryV21(){ReleaseCoreKingSignals();ClearCoreInkV45("nasod-king");foreach(var value in coreKingWholeCacheV21.Values)ReleaseCoreKingWholeV21(value);coreKingWholeCacheV21.Clear();coreKingWholeLookupV21=null;coreKingWholeDirectoryV21=null;}
   Sprite CoreKingWholeSpriteV21(string id){
    CoreKingCachedWholeV21 old;if(coreKingWholeCacheV21.TryGetValue(id,out old)){old.used=++coreKingWholeUseV21;return old.sprite;}
    if(coreKingWholeCacheV21.Count==2){string victim=null;long oldest=long.MaxValue;foreach(var entry in coreKingWholeCacheV21)if(entry.Value.used<oldest){victim=entry.Key;oldest=entry.Value.used;}ReleaseCoreKingWholeV21(coreKingWholeCacheV21[victim]);coreKingWholeCacheV21.Remove(victim);}

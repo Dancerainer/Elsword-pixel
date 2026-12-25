@@ -551,6 +551,7 @@ namespace ElswordPixel
             // attack pipeline: no combo, knockdown reduction, armor, stun-hit
             // finalizer or invincibility test is involved in this tick.
             int delta=Math.Min((int)Math.Ceiling(e.hp),(int)Math.Round(power*SkillAttackPower));
+            if(AlteraPhaseSealedR27(e)||ArmedPlainMine(e))return;
             delta=FortDamage(e,delta);
             if(delta<=0)return;e.hp=Math.Max(0,e.hp-delta);SpawnDamageNumber(e,delta,false);SkillTrace(trace,e,delta);PlainPairAfterBurnResourceDeltaR1258(e,delta);
             if(e.hp<=0){

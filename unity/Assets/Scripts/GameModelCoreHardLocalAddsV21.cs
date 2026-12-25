@@ -39,7 +39,7 @@ namespace ElswordPixel {
      float dx=target.x-x,dy=target.y-y,dz=target.nativeDepth*.28f-z;if(dx*dx+dy*dy+dz*dz>=d.range*d.range)continue;
      foreach(string effect in d.targetEffects)CoreHardLocalAddEventV21("source-particle-request-HOLD",owner,target,effect,at,target.x,target.y,target.nativeDepth*.28f);
      float amount=Math.Min(target.maxHp-target.hp,target.maxHp*d.healFraction);
-     if(NpcMechanismIsHost){float beforeR1417=target.hp;RecoverEnemyHealth(target,amount,d.healFraction*100);CoreHardRecordProductHealR1417(owner,target,beforeR1417,target.hp);CoreHardLocalAddEventV21("source-real-heal",owner,target,null,at,target.x,target.y,target.nativeDepth*.28f,amount,true);}
+     if(NpcMechanismIsHost){float beforeR1417=target.hp;RecoverEnemyHealth(target,amount,100*amount/target.maxHp);CoreHardRecordProductHealR1417(owner,target,beforeR1417,target.hp);CoreHardLocalAddEventV21("source-real-heal",owner,target,null,at,target.x,target.y,target.nativeDepth*.28f,amount,true);}
      else CoreHardLocalAddEventV21("local-nonhost-hp-write-rejected",owner,target,null,at,target.x,target.y,target.nativeDepth*.28f,0,false);
     }
    }

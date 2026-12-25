@@ -326,6 +326,11 @@ namespace ElswordPixel {
                 reflected=parent!=null&&parent.reflected};
             if(parent==null){NpcAttachment(owner,emission,bornAt,out effect.x,out effect.y,out effect.z);effect.scaleX=emission.scaleX;effect.scaleY=emission.scaleY;effect.scaleZ=emission.scaleZ;}
             else{effect.x=parent.x;effect.y=parent.y;effect.z=parent.z;}
+            // The Elder's straight fireball was authored at +70. Even its
+            // lower edge cleared a standing hero (+42) on the same floor.
+            // Keep the release and collision on one horizontal path.
+            if(parent==null && owner.sourceNPC=="NUI_LIZARDMAN_OLDER" && effect.id=="DamageEffect_LIZARDMAN_OLDER_ATTACK_A")
+                effect.y=Math.Min(effect.y,owner.y+PlayerHurtboxHeight*.85f);
             if(effect.id==CactusThorn){
                 // Sample the surface at each root, without snapping across a ledge.
                 var support=SurfaceBelow(effect.x,effect.y+24,true);

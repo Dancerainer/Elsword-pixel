@@ -116,7 +116,13 @@ namespace ElswordPixel {
                     if(PassagePopulation(e,r)<actor.initialPopulation)EnterNpcPassageState(e,p,actor,r.activeState);
                     else if(actor.age+1e-6f>=state.duration)EnterNpcPassageState(e,p,actor,r.restState);
                 }else if(state.id==r.activeState){
-                    if(!actor.emitted&&from<r.emitAt&&r.emitAt<=actor.age+1e-6f){actor.emitted=true;EmitHouseMouse(e,r,at+Math.Max(0,r.emitAt-from));}
+                    if(!actor.emitted&&from<r.emitAt&&r.emitAt<=actor.age+1e-6f){
+                        actor.emitted=true;
+                        // Two houses can start a birth for the same missing mouse.
+                        // Count earlier reservations again before spending HP.
+                        if(PassagePopulation(e,r)<actor.initialPopulation)
+                            EmitHouseMouse(e,r,at+Math.Max(0,r.emitAt-from));
+                    }
                     if(e.hp<=0){EnterNpcPassageState(e,p,actor,r.deathState);break;}
                     if(actor.age+1e-6f>=state.duration)EnterNpcPassageState(e,p,actor,r.restState);
                 }else if(actor.age+1e-6f>=state.duration)EnterNpcPassageState(e,p,actor,r.restState);

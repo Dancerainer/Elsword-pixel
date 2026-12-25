@@ -31,23 +31,83 @@ namespace ElswordPixel {
   public void SetCoreHardCallbacksV21(CoreHardCallbackDocumentV21 d){if(d!=null){if(coreHardV21==null||!CoreHardProtectionConfiguredV21||!CoreHardBattlePlaneConfiguredV21||d.schema!="core-hard-source-callbacks-v21"||d.sourceDifficulty!="Hard"||d.dungeonId!="DI_ALTERA_CORE_HARD"||d.npcLevel!=37||d.difficultyValue!=1||d.runtimeAdmitted||d.nativeExecuted||d.nativeEquivalent||d.productionBalanceApproved||!d.enabled||d.programs==null||d.programs.Length!=25||d.melee==null||d.melee.Length!=6||CoreHardCallbacksReceiptV21(d)!=CoreHardCallbacksReceiptExpectedV21)throw new ArgumentException("Changed exact Core Hard callback/IR/adapter contract");foreach(var m in d.melee){NpcStateDefinition state;if(!npcStates.TryGetValue("NUI_NASOD_KING/"+m.source.state,out state)||CoreHardBattlePlaneHelperReceiptV21(state)!=m.source.sourceHelperReceipt||m.sourceScaleNumericBound||m.source.nativeParity)throw new ArgumentException("Changed source additional melee helpers/unproven PRESS scale");var a=new List<string>();var b=new List<string>();var s=m.source;CoreHardBattlePlaneStateFieldsV21(a,s.state,s.sourceAnimation,s.duration,s.sourceAnimSpeed,s.sourceHitWindows,s.sourceDamageChanges);CoreHardBattlePlaneStateFieldsV21(b,state.id,state.sourceAnimation,state.duration,state.sourceAnimSpeed,state.hits,state.damageChanges);if(CoreHardBattlePlaneHashV21(a)!=CoreHardBattlePlaneHashV21(b))throw new ArgumentException("Changed source extra melee clock/window");}}
    coreHardCallbacksV21=d;ClearCoreHardCallbackRoomV21();coreHardCallbackEventsV21.Clear();ResetCoreHardIrRequestsV21();coreHardCallbackSequenceV21=0;CoreHardCallbackRandomDrawsV21=0;if(d!=null&&!CoreHardCallbackCooldownsReadyV21()){coreHardCallbacksV21=null;throw new ArgumentException("Missing exact original25King cooldown states");}}
   void ClearCoreHardCallbacksV21(){coreHardCallbacksV21=null;ClearCoreHardCallbackRoomV21();coreHardCallbackEventsV21.Clear();ResetCoreHardIrRequestsV21();coreHardCallbackSequenceV21=0;CoreHardCallbackRandomDrawsV21=0;}
-  void ClearCoreHardCallbackRoomV21(){coreHardCallbackActorsV21.Clear();coreHardPressUntilV21=0;ClearCoreHardIrGlobalsV21();}
-  void OnCoreHardCallbackEnteredV21(Enemy e,NpcStateDefinition s){if(coreHardCallbacksV21==null||e.sourceNPC!="NUI_NASOD_KING")return;var a=CoreHardCallbackActorDataV21(e);a.damageIssued.Clear();a.decision=0;}
+  void ClearCoreHardCallbackRoomV21(){ClearCoreKingSpell();coreHardCallbackActorsV21.Clear();coreHardPressUntilV21=0;ClearCoreHardIrGlobalsV21();}
+  void OnCoreHardCallbackEnteredV21(Enemy e,NpcStateDefinition s){if(coreHardCallbacksV21==null||e.sourceNPC!="NUI_NASOD_KING")return;var a=CoreHardCallbackActorDataV21(e);a.damageIssued.Clear();a.decision=0;
+   // The last extractor can force KNOCKDOWN before SPELLATTACK_STATE_END.
+   // Never carry a selected element or a partial volley into a new phase.
+   a.ints[2]=a.ints[3]=0;
+   ClearCoreKingSpell();
+  }
   bool CoreHardCallbackScopeV21(Enemy e){if(coreHardCallbacksV21==null||!CoreHardBattlePlaneActorV21(e))return false;if(CoreHardCallbackCooldownsReadyV21())return true;if(CoreHardOnceV21(e,"callback-cooldown-binding-HOLD"))CoreHardCallbackEventV21("HOLD-missing-exact25cooldowns",e,"source-state-queue",e.npcTime,null,null,"Removed/changed source cooldown sidecar: callback controller stays inactive; no fallback direct state entry");return false;}
   public bool TryGetCoreHardCallbackBattlePlaneV21(Enemy e,out float rx,out float ry,out float ux,out float uy,out float depth){if(TryGetCoreHardBattlePlaneV21(e,out rx,out ry,out ux,out uy,out depth))return true;return CoreHardCallbackScopeV21(e)&&(Array.Find(coreHardCallbacksV21.melee,m=>m.source.state==e.npcState)!=null||Array.Find(coreHardCallbacksV21.frames,b=>b.state==e.npcState)!=null||e.npcState=="NASOD_KING_COMBOREADY");}
   void CoreHardCallbackEventV21(string kind,Enemy e,string callback,float at,string target=null,string args=null,string hold=null,int pc=-1,float value=0,bool accepted=false){if(coreHardCallbackEventsV21.Count>=4096)coreHardCallbackEventsV21.RemoveAt(0);coreHardCallbackEventsV21.Add(new CoreHardCallbackEventV21{sequence=++coreHardCallbackSequenceV21,room=room,actorSerial=NpcSoundActorId(e),state=e.npcState,kind=kind,callback=callback,sourceTime=at,time=elapsed,target=target,arguments=args,hold=hold,instruction=pc,value=value,accepted=accepted});}
   bool CoreHardCallbackEnterV21(Enemy e,string target){NpcStateDefinition s;if(!CoreHardCallbackScopeV21(e)||!npcStates.TryGetValue(e.sourceNPC+"/"+target,out s))return false;return TryEnterNpcState(e,s);}
   int CoreHardCallbackRandomV21(){int value;if(CoreHardCallbackRandomOverrideV21!=null)value=CoreHardCallbackRandomOverrideV21();else{NpcRoll();value=(int)(npcRandom&0x7fffffffu);}if(value<0)throw new InvalidOperationException("Explicit2D GetRandVal adapter requires nonnegative int31");CoreHardCallbackRandomDrawsV21++;return value;}
-  void AdvanceCoreHardCallbacksV21(Enemy e,NpcStateDefinition s,float from,float to,float packetStart){if(!CoreHardCallbackScopeV21(e)||e.hp<=0)return;var binding=Array.Find(coreHardCallbacksV21.frames,b=>b.state==s.id);if(binding!=null)RunCoreHardIrV21(binding.callback,e,from,to);AdvanceCoreHardAdditionalMeleeV21(e,s,from,to,packetStart);}
+  void AdvanceCoreHardCallbacksV21(Enemy e,NpcStateDefinition s,float from,float to,float packetStart){if(!CoreHardCallbackScopeV21(e)||e.hp<=0)return;
+   if(s.id==CoreKingSpell)PrepareCoreKingWave(e,from,to);
+   var binding=Array.Find(coreHardCallbacksV21.frames,b=>b.state==s.id);if(binding!=null)RunCoreHardIrV21(binding.callback,e,from,to);AdvanceCoreHardAdditionalMeleeV21(e,s,from,to,packetStart);}
   bool CoreHardCallbackTransitionV21(Enemy e,NpcStateDefinition s,float from,float to){if(!CoreHardCallbackScopeV21(e)||e.hp<=0)return false;
    if(!s.loop&&from<s.duration&&to>=s.duration){var b=Array.Find(coreHardCallbacksV21.ends,q=>q.state==s.id);if(b!=null){RunCoreHardIrV21(b.callback,e,from,to);if(e.npcState!=s.id)return true;}}
    if(!CoreHardActorShownV21(e)||player.hp<=0)return false;var actor=CoreHardCallbackActorDataV21(e);actor.decision+=Math.Max(0,to-from);if(actor.decision+1e-7f<s.interval)return false;actor.decision%=s.interval;foreach(var c in coreHardCallbacksV21.choices){if(c.state!=s.id||c.kind=="SCT_MOTION_END")continue;bool condition;if(c.kind=="SCT_CONDITION_FUNCTION")condition=Convert.ToBoolean(RunCoreHardIrV21(c.condition,e,from,to));else{float dx=(player.x-e.x)/.28f,dy=(player.y-e.y)/.28f;condition=dx*dx+dy*dy<=c.sourceNear*c.sourceNear&&(c.rate>=100||NpcRoll()<c.rate);}if(!condition)continue;bool accepted=CoreHardCallbackEnterV21(e,c.target);CoreHardCallbackEventV21("source-choice-request",e,c.condition,to,c.target,null,null,-1,0,accepted);if(accepted)return true;}return false;
   }
   void CoreHardApplyPressV21(Enemy e,float duration,float at){coreHardPressUntilV21=Math.Max(coreHardPressUntilV21,elapsed+duration);CoreHardCallbackEventV21("source-PRESS-attack-lock",e,"DAMAGE_DATA.BUFF_FACTOR",at,"BTI_DEBUFF_PRESS","RATE=1;BFT_TIME=4;BBT_ATTACK_IMPOSSIBLE;BBT_CHANGE_UNIT_SCALE={} remains unknown numerical scale","Native scale defaults/registration resistance/material remain unproven; explicit2D new-input attack lock only",-1,duration,true);}
   Input CoreHardFilterPressInputV21(Input input){if(CoreHardPressRemainingV21<=0)return input;presses.Clear();skillBuffered=-1;skillBufferTime=0;return new Input{move=input.move,drop=input.drop,dash=input.dash,dashPressed=input.dashPressed,jump=input.jump,potion=input.potion,potionPressedMask=input.potionPressedMask,awaken=input.awaken};}
-  void AdvanceCoreHardAdditionalMeleeV21(Enemy e,NpcStateDefinition s,float from,float to,float packetStart){var rule=Array.Find(coreHardCallbacksV21.melee,m=>m.source.state==s.id);if(rule==null)return;var issued=CoreHardCallbackActorDataV21(e).damageIssued;var points=new SortedSet<float>{from,to};foreach(var c in s.damageChanges)if(c.time>=from&&c.time<=to)points.Add(c.time);foreach(var h in s.hits){if(h.start>=from&&h.start<=to)points.Add(h.start);if(h.end>=from&&h.end<=to)points.Add(h.end);}var times=new List<float>(points);var profile=NpcProfile(e);
-   for(int segment=0;segment<times.Count;segment++){float lo=times[segment],hi=segment+1<times.Count?times[segment+1]:lo;for(int i=0;i<s.damageChanges.Length;i++){var c=s.damageChanges[i];if(c.time!=lo||!(from<c.time&&c.time<=to)||!issued.Add(i))continue;if(c.clearHitList){for(int j=0;j<e.npcNextHits.Length;j++)e.npcNextHits[j]=float.NegativeInfinity;RecordCoreHardBattlePlaneV21("source-clear-hit-list",e,null,-1,packetStart+c.time-from,c.time,0,0,0,0,c.damageProfile);}RecordCoreHardBattlePlaneV21("source-damage-phase",e,null,-1,packetStart+c.time-from,c.time,0,0,0,0,c.damageProfile);}
-    float at=lo;while(true){for(int i=0;i<s.hits.Length;i++){var h=s.hits[i];if(h.nextDamageCallbackPending||at<h.start||at>h.end||at<e.npcNextHits[i])continue;float x,y,z;if(!CoreHardBattlePlaneContactV21(e,s,at,out x,out y,out z))continue;int damage=(int)Math.Round(profile.physicalAttack*h.physical+profile.magicAttack*h.magic);int dealt=ApplyEnemyAttackToPlayer(damage,e.x,h.reaction,h.launch);if(dealt<=0)continue;float next=h.repeat?at+h.repeatGap:float.PositiveInfinity;for(int j=0;j<e.npcNextHits.Length;j++)e.npcNextHits[j]=next;if(!PlayerHasSuperArmor&&player.state!=CombatState.Knockdown&&player.state!=CombatState.GettingUp)player.vx=h.push;e.hitPause=Math.Max(e.hitPause,h.stopAttacker);hitstop=Math.Max(hitstop,h.stopDefender);RecordCoreHardBattlePlaneV21("source-melee-hit",e,h,i,packetStart+at-from,at,dealt,x,y,z);if(rule.sourcePress)CoreHardApplyPressV21(e,rule.sourcePressDuration,at);}if(at>=hi)break;at=Math.Min(hi,at+1f/120);}
+  void AdvanceCoreHardAdditionalMeleeV21(Enemy e,NpcStateDefinition s,float from,float to,float packetStart){
+   var rule=Array.Find(coreHardCallbacksV21.melee,m=>m.source.state==s.id);
+   if(rule==null||s.hits.Length==0||to<s.hits[0].start||from>s.hits[s.hits.Length-1].end)return;
+   // Only the double slam changes from HT_NASOD_KING to HT_GROUND_HIT.
+   // The single-hand sweeps and the pressing combo keep their local hit volumes.
+   int quake=s.id=="NASOD_KING_ATTACK2"?Array.FindIndex(s.hits,h=>h.damageProfile=="DAMAGE_DATA_LAST"):-1;
+   var issued=CoreHardCallbackActorDataV21(e).damageIssued;
+   var points=new SortedSet<float>{from,to};
+   foreach(var c in s.damageChanges)if(c.time>=from&&c.time<=to)points.Add(c.time);
+   foreach(var h in s.hits){
+    if(h.start>=from&&h.start<=to)points.Add(h.start);
+    if(h.end>=from&&h.end<=to)points.Add(h.end);
+   }
+   var times=new List<float>(points);
+   var profile=NpcProfile(e);
+   void Strike(int index,float at,float x,float y,float z){
+    var hit=s.hits[index];
+    int damage=(int)Math.Round(profile.physicalAttack*hit.physical+profile.magicAttack*hit.magic);
+    int dealt=ApplyEnemyAttackToPlayer(damage,e.x,hit.reaction,hit.launch);
+    if(dealt<=0)return;
+    float next=hit.repeat?at+hit.repeatGap:float.PositiveInfinity;
+    for(int j=0;j<e.npcNextHits.Length;j++)e.npcNextHits[j]=next;
+    if(!PlayerHasSuperArmor&&player.state!=CombatState.Knockdown&&player.state!=CombatState.GettingUp)player.vx=hit.push;
+    e.hitPause=Math.Max(e.hitPause,hit.stopAttacker);
+    hitstop=Math.Max(hitstop,hit.stopDefender);
+    RecordCoreHardBattlePlaneV21("source-melee-hit",e,hit,index,packetStart+at-from,at,dealt,x,y,z);
+    if(rule.sourcePress)CoreHardApplyPressV21(e,rule.sourcePressDuration,at);
+   }
+   for(int segment=0;segment<times.Count;segment++){
+    float lo=times[segment],hi=segment+1<times.Count?times[segment+1]:lo;
+    for(int i=0;i<s.damageChanges.Length;i++){
+     var c=s.damageChanges[i];
+     if(c.time!=lo||!(from<c.time&&c.time<=to)||!issued.Add(i))continue;
+     // A successful non-repeating fist hit already consumed this slam, even
+     // under super armor. Read the hit list before the source callback clears it.
+     bool struckByFist=quake>=0&&float.IsPositiveInfinity(e.npcNextHits[0]);
+     if(c.clearHitList){
+      for(int j=0;j<e.npcNextHits.Length;j++)e.npcNextHits[j]=float.NegativeInfinity;
+      RecordCoreHardBattlePlaneV21("source-clear-hit-list",e,null,-1,packetStart+c.time-from,c.time,0,0,0,0,c.damageProfile);
+     }
+     RecordCoreHardBattlePlaneV21("source-damage-phase",e,null,-1,packetStart+c.time-from,c.time,0,0,0,0,c.damageProfile);
+     // Test footing once at the 3.0s impact. Landing or losing immunity in
+     // the remaining 0.1s of the animation cannot cause a delayed quake hit.
+     if(quake>=0&&c.damageProfile==s.hits[quake].damageProfile&&!struckByFist&&Grounded(player))
+      Strike(quake,c.time,player.x,player.y,0);
+    }
+    float at=lo;
+    while(true){
+     for(int i=0;i<s.hits.Length;i++){
+      var h=s.hits[i];
+      if(i==quake||h.nextDamageCallbackPending||at<h.start||at>h.end||at<e.npcNextHits[i])continue;
+      if(CoreHardBattlePlaneContactV21(e,s,at,out float x,out float y,out float z))Strike(i,at,x,y,z);
+     }
+     if(at>=hi)break;
+     at=Math.Min(hi,at+1f/120);
+    }
    }
   }
  }

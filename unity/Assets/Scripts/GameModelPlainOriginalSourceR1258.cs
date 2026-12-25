@@ -157,7 +157,7 @@ namespace ElswordPixel {
   }
   sealed class PlainPairMachineR1258 {
    public Enemy actor;public NpcDefinition profile;public string prefix,ownNPC,otherNPC;
-   public bool flag1,flag2,flag3,rebootEdge,transitioning;public int int0,entrySerial,queuedEntry=-1;
+   public bool flag1,flag3,rebootEdge,transitioning;public int int0,entrySerial,queuedEntry=-1;
   }
   sealed class PlainPairStatusR1258 {
    public bool flag0;public float physicalRemaining,magicRemaining;
@@ -233,7 +233,7 @@ namespace ElswordPixel {
   }
   void PlainPairOnStateExitedR1258(Enemy e,NpcStateDefinition state){
    var m=PlainPairMachineActorR1258(e);if(m==null||state==null)return;
-   if(state.id==m.prefix+"START"){e.hp=e.maxHp;m.flag1=false;m.flag2=false;m.int0=0;m.flag3=true;TraceNpc(e,"plain-pair-start-end");}
+   if(state.id==m.prefix+"START"){e.hp=e.maxHp;m.flag1=false;m.int0=0;m.flag3=true;TraceNpc(e,"plain-pair-start-end");}
   }
   void PlainPairOnStateEnteredR1258(Enemy e,NpcStateDefinition state){
    var m=PlainPairMachineActorR1258(e);if(m==null)return;
@@ -253,7 +253,6 @@ namespace ElswordPixel {
   void PlainPairDefenceUpR1258(PlainPairMachineR1258 m){
    var e=PlainPairUniqueLiveElementR1258(m.ownNPC);if(e==null)return;var s=PlainPairStatusR1258For(e);
    if(!s.flag0){s.physicalRemaining=s.magicRemaining=PlainPairOriginalNormalTimeR1258;s.flag0=true;TraceNpc(e,"plain-pair-factor4+6-template10+12");}
-   if(m.flag2){e.hp=e.maxHp*(m.int0==0?.3f:.15f);if(m.int0==0)m.int0=1;m.flag2=false;TraceNpc(e,"plain-pair-rebirth-hp");}
   }
   void PlainPairDefenceDownR1258(PlainPairMachineR1258 m){
    var e=PlainPairUniqueLiveElementR1258(m.ownNPC);if(e==null)return;PlainPairStatusR1258 s;
@@ -272,7 +271,7 @@ namespace ElswordPixel {
    result=Math.Max(1,(int)Math.Round(damage*200.0/(100.0+normalizedDefence)));return true;
   }
   static bool PlainPairFrameHasDamageClampR1258(PlainPairMachineR1258 m){
-   string s=m.actor.npcState;return s==m.prefix+"START"||s==m.prefix+"WAIT"||s==m.prefix+"DAMAGE_SMALL"||s==m.prefix+"REBOOT"||s==m.prefix+"RESPAWN";
+   string s=m.actor.npcState;return s==m.prefix+"START"||s==m.prefix+"DEFENCE_UP"||s==m.prefix+"WAIT"||s==m.prefix+"DAMAGE_SMALL"||s==m.prefix+"REBOOT"||s==m.prefix+"RESPAWN";
   }
   void PlainPairDamageFloorR1258(PlainPairMachineR1258 m){if(m.actor.hp*100<=m.actor.maxHp*30)m.actor.hp=m.actor.maxHp*.3f;}
   bool PlainPairAfterAttackDamageR1258(Enemy e,int actual,bool reaction){
@@ -355,7 +354,13 @@ namespace ElswordPixel {
      var t=q.template;if(!ReferenceEquals(t,PlainPairPublishedTemplateR1258(q.ownNPC))||t.groundLine!=q.line||!t.aiEnabled||!t.countsForClear||q.originalOpaqueArgument!=.1)throw new InvalidOperationException("Changed published original pair recreation template");
      float hp=t.hp;
      var created=new Enemy{kind=t.kind,x=q.x,spawnX=q.x,y=q.y,facing=t.facing,groundLine=t.groundLine,nativeDepth=t.nativeDepth,visualScale=t.visualScale,aiEnabled=t.aiEnabled,spawnAfterDeath=t.spawnAfterDeath,spawnDelay=t.spawnDelay,hp=hp,maxHp=hp,active=true,aggroRange=t.aggroRange,passive=t.passive,dormant=t.dormant,cooldown=1,state=q.y>BelowNpcOwnFloorV21(t.sourceNPC,q.x,q.y,false)+.01f?CombatState.Airborne:CombatState.Normal,sourceNPC=t.sourceNPC,sourceKeyCode=t.sourceKeyCode,encounterIndex=t.encounterIndex,countsForClear=t.countsForClear,isGate=t.isGate};
-     ApplyDungeonBossHealth(created);enemies.Add(created);InitializeNpcBirthStateV26(created);q.machine.flag2=true;plainPairSpawnCountR1258++;TraceNpc(created,"plain-pair-recreated");
+     // The original defence callback sets the first resurrection to 30%, later ones to 15%.
+     // Our spawn becomes visible before that callback. Set HP once, before the first hittable frame.
+     ApplyDungeonBossHealth(created);
+     created.hp=created.maxHp*(q.machine.int0==0?.3f:.15f);
+     q.machine.int0=1;
+     enemies.Add(created);InitializeNpcBirthStateV26(created);
+     plainPairSpawnCountR1258++;TraceNpc(created,"plain-pair-recreated");TraceNpc(created,"plain-pair-rebirth-hp");
     }
    }finally{plainPairFlushingR1258=false;}
   }

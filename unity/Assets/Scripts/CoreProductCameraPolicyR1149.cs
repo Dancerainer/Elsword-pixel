@@ -37,13 +37,16 @@ namespace ElswordPixel {
             float used=Math.Max(requested,high-height*.5f+bottom*height+padding);
             float width=height*(value.aspect>0?value.aspect:CameraFramingPolicyV25.Aspect);
             float left=width*.5f-CameraFramingPolicyV25.RoomOverscan,right=value.roomWidth-width*.5f+CameraFramingPolicyV25.RoomOverscan;
+            // In the throne room the outer extractors sit at the playable
+            // limits. Keep melee contact clear of touch controls on either edge.
+            if(value.followToEnds){left=0;right=value.roomWidth;}
             return new CameraFramingPolicyV25.Frame{x=left<=right?ClampR1266(value.playerX,left,right):value.roomWidth*.5f,y=high,width=width,height=height,safeMinY=low,safeMaxY=high,
                 lowerUsed=used,padding=padding,contextLimited=used>requested+.1f,geometryLimited=geometryLimited,geometryConflict=geometryConflict};
         }
         public struct Input {
             public float aspect,playerX,roomWidth,heroBottom,heroTop,lowerContext;
             public float pixelBottom,pixelHeight,hudLowerTop,hudUpperBottom;
-            public bool hasGeometry,hasLocalActor;
+            public bool hasGeometry,hasLocalActor,followToEnds;
             public float geometryBottom,actorBottom,actorTop,minimumHeight;
         }
         public struct Result {

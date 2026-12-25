@@ -159,7 +159,13 @@ namespace ElswordPixel {
                 else if(state.id==rule.restState){if(actor.age+1e-6f>=rule.waitSeconds)EnterRailHouseStateV17(owner,actor,rule.readyState);}
                 else if(state.id==rule.readyState){if(RailHousePopulationV17(rule.spawnNpc)<actor.initialPopulation)EnterRailHouseStateV17(owner,actor,rule.spawnState);else if(actor.age+1e-6f>=state.duration)EnterRailHouseStateV17(owner,actor,rule.restState);}
                 else if(state.id==rule.spawnState){
-                    if(!actor.emitted&&from<rule.emitAt&&rule.emitAt<=actor.age+1e-6f){actor.emitted=true;EmitRailHouseV17(owner,rule,at+Math.Max(0,rule.emitAt-from));}
+                    if(!actor.emitted&&from<rule.emitAt&&rule.emitAt<=actor.age+1e-6f){
+                        actor.emitted=true;
+                        // The two mine houses may have entered the same windup.
+                        // An earlier emission already reserves the missing cart.
+                        if(RailHousePopulationV17(rule.spawnNpc)<actor.initialPopulation)
+                            EmitRailHouseV17(owner,rule,at+Math.Max(0,rule.emitAt-from));
+                    }
                     if(owner.hp<=0){EnterRailHouseStateV17(owner,actor,rule.deathState);break;}
                     if(actor.age+1e-6f>=state.duration)EnterRailHouseStateV17(owner,actor,rule.restState);
                 }else if(actor.age+1e-6f>=state.duration)EnterRailHouseStateV17(owner,actor,rule.restState);

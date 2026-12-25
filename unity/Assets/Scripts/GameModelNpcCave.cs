@@ -16,6 +16,9 @@ namespace ElswordPixel {
         readonly Dictionary<Enemy,CaveEnvironmentActor> caveEnvironmentActors=new Dictionary<Enemy,CaveEnvironmentActor>();
         public bool EnemyShowsHealthBar(Enemy enemy){
             if(enemy==null||!enemy.active||enemy.dormant||enemy.hp<=0)return false;
+            // The background King resets his own HP while the Powertrain lives.
+            // That separate pool is not the boss objective or a melee target.
+            if(enemy.sourceNPC=="NUI_NASOD_KING"||AlteraPhaseSealedR27(enemy))return false;
             if(enemy.passive){
                 // Normal extractors buff their encounter and can be broken with ordinary attacks.
                 if(enemy.sourceNPC!="NUI_EL_EXTRACTOR_NORMAL_A"&&enemy.sourceNPC!="NUI_EL_EXTRACTOR_NORMAL_B")return false;
@@ -49,11 +52,10 @@ namespace ElswordPixel {
             }
         }
         public bool EnemyHasNpcInvincibility(Enemy enemy){
-            if(FortSealed(enemy))return true;
+            if(FortSealed(enemy)||AlteraPhaseSealedR27(enemy))return true;
             if(IsBelowFortBodyV20(enemy)&&enemy.npcState=="CANNONFORT_PARASITE_BODY_WAIT_GUARDED")return false;
             // The countdown commits on state entry, before the next animation sample.
-            if(enemy!=null&&enemy.sourceNPC=="NUI_ALTERA_MINE"&&
-                (enemy.npcState=="ALTERA_MINE_READY_EXPLODE"||enemy.npcState=="ALTERA_MINE_EXPLODE"))return true;
+            if(ArmedPlainMine(enemy))return true;
             // Both factory presses run a permanent hazard cycle and have no damage or death state.
             if(enemy!=null&&FactoryPressIdV569(enemy.sourceNPC))return true;
             if(PeitaRageStoneProtected(enemy)||PeitaManaEaterProtected(enemy)||PeitaSpecialProtected(enemy)||ExitGateProtected(enemy)||SwampActorHiddenV39(enemy)||FactoryEventSourceInvincibleV21(enemy))return true;
