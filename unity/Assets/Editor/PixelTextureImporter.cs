@@ -4,10 +4,37 @@ namespace ElswordPixel.Editor
 {
     public sealed class PixelTextureImporter : AssetPostprocessor
     {
+        const string BladeMasterRoot = "Assets/Resources/Pixel/characters/blade-master/";
+
+        // Some imported PNGs have only a GUID in their initial metadata.
+        // Check the actual asset type before building from an existing Library.
+        internal static void VerifyBladeMasterPages()
+        {
+            int count = 0;
+            foreach (string file in System.IO.Directory.EnumerateFiles(BladeMasterRoot, "*.png", System.IO.SearchOption.AllDirectories))
+            {
+                string path = file.Replace('\\', '/');
+                var importer = AssetImporter.GetAtPath(path) as TextureImporter;
+                if (importer != null && importer.textureShape != TextureImporterShape.Texture2D)
+                {
+                    importer.textureShape = TextureImporterShape.Texture2D;
+                    importer.SaveAndReimport();
+                }
+                if (AssetDatabase.GetMainAssetTypeAtPath(path) != typeof(Texture2D))
+                    throw new UnityEditor.Build.BuildFailedException("Expected a 2D Blade Master image at " + path);
+                count++;
+            }
+            if (count == 0)
+                throw new UnityEditor.Build.BuildFailedException("Missing Blade Master images.");
+            Debug.Log("Verified Blade Master 2D images: " + count);
+        }
+
         private void OnPreprocessTexture()
         {
             if (!assetPath.StartsWith("Assets/Resources/") && !assetPath.StartsWith("Assets/Art/")) return;
             var texture = (TextureImporter)assetImporter;
+            if (assetPath.StartsWith(BladeMasterRoot, System.StringComparison.Ordinal))
+                texture.textureShape = TextureImporterShape.Texture2D;
             bool exactCore24 = assetPath == "Assets/Resources/Pixel/feedback-v28/first3-core24-v28-r1/tree-knight/core-atlas.png"
                 || assetPath == "Assets/Resources/Pixel/feedback-v28/first3-core24-v28-r1/bat-a/core-atlas.png"
                 || assetPath == "Assets/Resources/Pixel/feedback-v28/first3-core24-v28-r1/bat-b/core-atlas.png";

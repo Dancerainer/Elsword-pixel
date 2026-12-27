@@ -14,6 +14,7 @@ namespace ElswordPixel.Editor
         [MenuItem("Elsword Pixel/Build Android APK")]
         public static void BuildAndroid()
         {
+            PixelTextureImporter.VerifyBladeMasterPages();
             if (!File.Exists(ScenePath) || !AssetDatabase.LoadAssetAtPath<TextAsset>("Assets/Resources/Pixel/runtime-catalog.json"))
                 throw new BuildFailedException("The release scene and catalog are required.");
 
