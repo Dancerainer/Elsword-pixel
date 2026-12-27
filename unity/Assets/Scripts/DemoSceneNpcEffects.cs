@@ -28,6 +28,7 @@ namespace ElswordPixel {
                 npcEffectDepths[sprite.transform]=(effect.owner==null?0:effect.owner.nativeDepth)+position.z/(NativeWorldActive?nativeScene.unit:.28f);
             }
             RenderNasodSprayBallsV35();
+            RenderAlteraAttacks();
             for(int i=visible;i<npcEffectViews.Count;i++)npcEffectViews[i].gameObject.SetActive(false);
             if(CoreHardProductSessionActiveR1147){CoreHardClosureVisualRequireV21(coreHardClosureVisualDocumentV21!=null&&coreHardClosureVisualEnabledV21&&worldRoot&&effectsRoot,"Active Core product closure visual ownership/configuration missing");RenderCoreHardClosureVisualV21();}
             if(BattleProductSessionActiveR1325){RenderBattleProductPresentationR1325();}

@@ -69,6 +69,10 @@ namespace ElswordPixel {
     var profile=NpcProfile(e);
     if(profile==null||e.npcState==prefix+"SUMMON"||e.npcState==prefix+"DYING")continue;
     if(!coreHardAlarmRuntimeR1417.TryGetValue(e,out var run)){
+     // The alarm clock runs during a skill freeze, even when the actor's
+     // first movement tick is still pending. Register the original spawn
+     // before START writes to its state and clock.
+     TickCoreHardEntryActivationV21(e);
      run=new CoreHardAlarmRuntimeR1417{bornAt=elapsed,originX=e.spawnX};coreHardAlarmRuntimeR1417.Add(e,run);
     }
     bool bob=e.sourceNPC=="NUI_ALARM_SYSTEM_A";

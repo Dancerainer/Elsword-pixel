@@ -44,7 +44,7 @@ namespace ElswordPixel {
   }
   void PlainOriginalCallbackOriginR1315(Enemy owner,float at,out float x,out float y,out float z){NpcAttachment(owner,new NpcEffectEmission(),at,out x,out y,out z);}
   NpcEffectInstance SpawnPlainOriginalEffectAtR1315(Enemy owner,string id,float x,float y,float z,float at,float rotationZ=0){
-   NpcEffectDefinition d;if(!PlainElementCallbackScopeR1315()||owner==null||!plainElementEffectsR1315.TryGetValue(id,out d)||!Finite(x)||!Finite(y)||!Finite(z)||!Finite(at)||!Finite(rotationZ)||!Finite(owner.visualScale)||owner.visualScale<=0||owner.facing!=1&&owner.facing!=-1)throw new ArgumentException("Unbound/nonfinite original element callback spawn");
+   NpcEffectDefinition d;if((!PlainElementCallbackScopeR1315()&&!HasCoreAlteraEffects())||owner==null||!plainElementEffectsR1315.TryGetValue(id,out d)||!Finite(x)||!Finite(y)||!Finite(z)||!Finite(at)||!Finite(rotationZ)||!Finite(owner.visualScale)||owner.visualScale<=0||owner.facing!=1&&owner.facing!=-1)throw new ArgumentException("Unbound/nonfinite original element callback spawn");
    float ox,oy,oz;PlainOriginalCallbackOriginR1315(owner,at,out ox,out oy,out oz);
    // The callback-created instance has its own original lifetime. ownerState
    // is the generic DELETE_EFFECT_SET cancellation key and stays null here.
@@ -73,13 +73,28 @@ namespace ElswordPixel {
     float center=x+owner.facing*(offsets[i]+(mode2?step:0))*.28f;
     PlainOriginalRandomSurfaceR1315(center,radius[i]*.28f,landY,out run.x[i],out run.y[i]);run.y[i]+=1200*.28f;run.z[i]=z;run.slot[i]=(int)(PlainElementRandomValueR1315()%3)+1;
    }
+   // The first marker follows the player's lane at cast time. The other
+   // three use the randomized spread. No homing after a warning is shown.
+   var lane=SurfaceBelow(player.x,player.y+.05f);
+   if(lane!=null){
+    run.x[0]=player.x;run.y[0]=lane.Y(player.x)+1200*.28f;
+   }
    return run;
   }
   void AdvancePlainOriginalElementCallbacksR1315(Enemy enemy,NpcStateDefinition state,float from,float to,float packetStart){
-   if(!PlainElementCallbackScopeR1315()||enemy==null||state==null||enemy.hp<=0||to<=from)return;
+   if(enemy==null||state==null||enemy.hp<=0||to<=from)return;
+   AdvanceAlteraAttacks(enemy,state,from,to,packetStart);
+   if(HasCoreAlteraEffects()&&enemy.sourceNPC=="NUI_NASOD_ELEMENT_FIRE_B"&&state.id=="NASOD_ELEMENT_FIRE_SOLO_B_SPECIAL_ATTACK"){
+    AdvanceAlteraMeteor(enemy,state,from,to,packetStart);
+    return;
+   }
+   if(!PlainElementCallbackScopeR1315())return;
    var profile=NpcProfile(enemy);if(profile==null||!Array.Exists(plainElementProfilesR1315,p=>ReferenceEquals(p,profile))||!Array.Exists(profile.states,s=>ReferenceEquals(s,state)))return;
    AdvancePlainOriginalHellCallbacksR1315(enemy,state,from,to,packetStart);
    if(enemy.sourceNPC!="NUI_NASOD_ELEMENT_FIRE"&&enemy.sourceNPC!="NUI_NASOD_ELEMENT_FIRE_SOLO"||state.id!=enemy.sourceNPC.Substring(4)+"_SPECIAL_ATTACK")return;
+   AdvanceAlteraMeteor(enemy,state,from,to,packetStart);
+  }
+  void AdvanceAlteraMeteor(Enemy enemy,NpcStateDefinition state,float from,float to,float packetStart){
    PlainMeteorRunR1315 run;if(!plainMeteorRunsR1315.TryGetValue(enemy,out run)||!ReferenceEquals(run.state,state)||from==0&&run.lastTo>0){
     if(from!=0)throw new InvalidOperationException("Original Fire callback consumer must bind before state entry");run=BeginPlainOriginalMeteorR1315(enemy,state,packetStart);plainMeteorRunsR1315[enemy]=run;
    }

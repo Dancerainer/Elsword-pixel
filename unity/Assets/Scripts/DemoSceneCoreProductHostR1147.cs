@@ -67,7 +67,7 @@ namespace ElswordPixel {
   IEnumerator LoadCoreHardProductR1147(){
    coreProductPlanR1147=CoreProductDataPlanR1143.Build(coreProductReadIndexR1147);var p=coreProductPlanR1147;var b=coreEntryScopeV21=CoreProductScopeR1147();CoreMergedRulePinsR215.Validate(b.rules.sha256,b.originalDisplayRules.sha256);
    // Original definition order and exact deterministic data guards are retained before room construction.
-   game.SetNpcDefinitions(p.rules);game.SetNpcEffectDefinitions(CoreCombatEffectDocumentV35(p.effects));game.SetNpcSoundDefinitions(p.sounds);game.SetNpcMechanismDefinitions(p.npcMechanisms);
+   game.SetNpcDefinitions(p.rules);InstallAlteraAttacks(game,CoreCombatEffectDocumentV35(p.effects),true);game.SetNpcSoundDefinitions(p.sounds);game.SetNpcMechanismDefinitions(p.npcMechanisms);
    game.SetCoreHardMechanismsV21(p.mechanisms);game.SetCoreHardProtectionV21(p.protection);game.SetCoreHardBattlePlaneV21(p.battlePlane);game.SetCoreHardCallbacksV21(p.callbacks);game.SetCoreHardLocalBalanceV21(p.balance);game.SetCoreHardClosureV21(p.closure);game.SetCoreHardLocalAddsV21(p.localAdds);game.SetCoreHardEntryActivationV21(p.activation);
    forestPreviewStages=new StageArt[5];forestPreviewScenes=new NativeScene[5];forestPreviewGeometry=new byte[5][];
    forestPreviewDungeon.id="altera-core-hard";forestPreviewDungeon.title="ALTERA CORE / HARD";forestPreviewDungeon.region="altera";forestPreviewDungeon.count=5;forestPreviewDungeon.boss="EL POWER PLANT";

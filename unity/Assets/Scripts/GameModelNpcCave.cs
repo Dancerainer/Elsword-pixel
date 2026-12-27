@@ -99,7 +99,7 @@ namespace ElswordPixel {
                 enemy.x=player.x;enemy.y=player.y;enemy.groundLine=player.groundLine;enemy.vx=enemy.vy=0;enemy.clock+=dt;
                 TickNpcRule(enemy,dt);return true;
             }
-            if(state.allowAirborne&&!Grounded(enemy)){
+            if((state.allowAirborne||IsCloneJumpSlash(enemy,state))&&!Grounded(enemy)){
                 // The Dragon Road patrols can start these same air states from
                 // a planned step jump. Let that owner keep steering to its
                 // landing; ordinary airborne attacks still use the source rule.

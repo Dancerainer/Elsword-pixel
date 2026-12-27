@@ -45,7 +45,7 @@ namespace ElswordPixel {
                 player.vy = -FastFallSpeedLimit * (NativeTerrain ? HamelGravityScale : 1);
             } else if (input.drop && grounded && NativeTerrain) {
                 var floor = SurfaceBelow(player.x, player.y + .1f);
-                if (floor != null && floor.platform) {
+                if (floor != null && floor.platform && CanDropThroughNativePlatform(player)) {
                     BeginPlatformDrop(player);
                     player.vy = -20;
                     player.state = CombatState.Airborne;

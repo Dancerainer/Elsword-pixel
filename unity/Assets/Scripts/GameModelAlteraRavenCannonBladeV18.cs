@@ -30,7 +30,7 @@ namespace ElswordPixel {
   }
   AlteraRavenCannonBladeStateV18 CannonBladeStateV18(NpcEffectInstance e){
    AlteraRavenCannonBladeStateV18 s;if(ravenCannonBladesV18.TryGetValue(e,out s))return s;
-   if(e.owner==null||e.owner.sourceNPC!="NUI_RAVEN"||e.reflected)throw new InvalidOperationException("Invalid exact CannonBlade source owner or reflection");
+   if(e.owner==null||(e.owner.sourceNPC!="NUI_RAVEN"&&!CloneCaster(e.owner))||e.reflected)throw new InvalidOperationException("Invalid exact CannonBlade source owner or reflection");
    s=new AlteraRavenCannonBladeStateV18{birthFacing=e.facing,lineId=-1,initialY=e.y};ravenCannonBladesV18.Add(e,s);FollowRavenCannonBladeV18(e,true);return ravenCannonBladesV18[e];
   }
   void FollowRavenCannonBladeV18(NpcEffectInstance e,bool initial){

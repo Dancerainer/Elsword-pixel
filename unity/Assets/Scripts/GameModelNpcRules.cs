@@ -357,6 +357,15 @@ namespace ElswordPixel {
             if(state.followTarget)enemy.facing=dx>=0?1:-1;
             bool timedRush=OriginalRushTimerV45.Active(state);
             float from=enemy.npcTime,to=Mine2RailLoopV21(state)||timedRush?from+dt:NpcLakeNightStepEndV19(state,from,dt);
+            // The airship boss's last rain cue is at 1.5s, after the 38-frame
+            // clip ends. Hold the finishing pose through that cue. Keeping the
+            // release on the state clock also cancels it on death/interruption.
+            float actionEnd=state.duration;
+            var rain=ravenMissileRainRuleV18;
+            if(rain!=null&&state.id==rain.state&&enemy.sourceNPC==rain.npc){
+                actionEnd=Math.Max(actionEnd,rain.secondAt/state.sourceAnimSpeed);
+                to=Math.Min(actionEnd,from+dt);
+            }
             AttachNpcEffectSets(enemy,state,from,to,elapsed-dt);
             AdvanceNpcDamageCallbacks(enemy,state,from,to);AdvanceAlteraRavenMaximumReleaseV18(enemy,state,from,to,elapsed-dt);AdvanceAlteraRavenMissileRainV18(enemy,state,from,to,elapsed-dt);
             AdvanceNpcStateSounds(enemy,state,from,to,elapsed-dt);AdvanceCargoSourceCallbacksV21(enemy,state,from,to,elapsed-dt);
@@ -421,8 +430,9 @@ namespace ElswordPixel {
             if(CompleteSoloEscapeV45(enemy,state,to))return true;
             if(TryCloneSpecialFollowUpV45(enemy,state,from,to))return true;
             if(TryGuardianHitChainV36(enemy,state,from,to)||AdvanceMine2RailTransitionV21(enemy,state,to)||AdvanceNpcLakeNightTransitionV19(enemy,state,from,to)||AdvanceDragonTimerV20(enemy,state,from,to))return true;
+            if(state.clip=="defence"&&AdvanceBethmaGuard(enemy,state,from,to,distance))return true;
             if(AdvanceAlteraRepairmanHealV18(enemy,state,to,elapsed))return true;
-            if(!Mine2RailLoopV21(state)&&!state.holdForSourceEvent&&to+1e-6f>=state.duration){TraceNpc(enemy,"motion-end");if(TryEnterNpcState(enemy,npcStates[profile.id+"/"+state.nextState])&&state.flipFacingOnEnd)enemy.facing=-enemy.facing;enemy.npcDecisionElapsed=0;}
+            if(!Mine2RailLoopV21(state)&&!state.holdForSourceEvent&&to+1e-6f>=actionEnd){TraceNpc(enemy,"motion-end");if(TryEnterNpcState(enemy,npcStates[profile.id+"/"+state.nextState])&&state.flipFacingOnEnd)enemy.facing=-enemy.facing;enemy.npcDecisionElapsed=0;}
             return true;
         }
     }

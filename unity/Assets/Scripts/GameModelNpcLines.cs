@@ -48,6 +48,7 @@ namespace ElswordPixel {
             return EnemySegmentIntersects(enemy,ax+(bx-ax)*start,ay+(by-ay)*start,ax+(bx-ax)*end,ay+(by-ay)*end,0);
         }
         bool NpcStateLinesTouchPlayer(Enemy enemy,NpcStateDefinition state,float at){
+            if(AlteraCounterProjection(enemy,state,at))return true;
             float sample=Clamp(NpcLakeNightMotionFrameV19(state,at),0,state.samples.Length-1);int i=(int)sample;float u=sample-i;
             var a=state.samples[i].attackLines;var b=state.samples[Math.Min(i+1,state.samples.Length-1)].attackLines;
             if(a==null||a.Length==0)return false;

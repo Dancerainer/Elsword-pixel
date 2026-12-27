@@ -1,10 +1,10 @@
-# Elsword Pixel 1.1.2
+# Elsword Pixel 1.1.3
 
 An independently developed, noncommercial fan project for a single-player pixel action RPG. This English-language build covers Ruben, Elder, Bethma and Altera. Select Lord Knight or Blade Master before entering. Choose a dungeon from the map and fight through its rooms to the final boss.
 
 ## Install the APK
 
-1. Copy the 1.1.2 APK to an Android 6.0 (API 23) or newer device.
+1. Copy the 1.1.3 APK to an Android 6.0 (API 23) or newer device.
 2. Open the APK in the device's file manager. If prompted, allow installation from that source and confirm **Install**.
 3. Open **Elsword Pixel** and choose a dungeon from the map.
 
@@ -20,6 +20,8 @@ Download the APK asset from the [latest release](https://github.com/Dancerainer/
 | Altera | Battle Airship, Below Tunnel, Altera Plain, Altera Plain Recycle, Nasod Factory, Altera Core (Hard) |
 
 Clear the current objective or break the exit gate to advance. After a dungeon clear, the results show your clear time, highest combo, hits taken, and rank. You can return to the map immediately or wait for the 30-second countdown. Best results, equipped skills, and settings save locally on the device.
+
+In Richie Mine, break fallen rocks to clear the path. On the Cargo Airship, watch the missile spread and move away from the impact points.
 
 In Below Tunnel, destroy the central cover and both missile launchers. The exposed core takes only one point of damage per hit while either launcher is active. Watch for lasers on the lower, upper and middle platforms before the launchers return.
 

@@ -324,6 +324,11 @@ namespace ElswordPixel {
                 facing=parent==null?owner.facing:parent.facing,ownerScale=parent==null?(binding==null?1:binding.unitScale)*owner.visualScale:parent.ownerScale,
                 physicalAttack=parent==null?(profile==null?0:profile.physicalAttack):parent.physicalAttack,magicAttack=parent==null?(profile==null?0:profile.magicAttack):parent.magicAttack,
                 reflected=parent!=null&&parent.reflected};
+            // The Core ice sprayer only has physical power. Its timed explosion
+            // uses a magic coefficient, unlike the harmless travelling pellet.
+            if(parent!=null&&definition.id=="DamageEffect_NASOD_SPRAY_ATTACK_B_EXPLOSION"&&
+                owner.sourceNPC=="NUI_NASOD_SPRAY_ICE"&&effect.magicAttack==0&&HasCoreAlteraEffects())
+                effect.magicAttack=effect.physicalAttack;
             if(parent==null){NpcAttachment(owner,emission,bornAt,out effect.x,out effect.y,out effect.z);effect.scaleX=emission.scaleX;effect.scaleY=emission.scaleY;effect.scaleZ=emission.scaleZ;}
             else{effect.x=parent.x;effect.y=parent.y;effect.z=parent.z;}
             // The Elder's straight fireball was authored at +70. Even its
@@ -448,10 +453,11 @@ namespace ElswordPixel {
             return true;
         }
         void NpcEffectSphere(NpcEffectInstance effect,EffectPose pose,int index,out float x,out float y,out float z,out float radius){
+            if(effect.id==NightBoomerang){NightBoomerangSphere(effect,index,out x,out y,out z,out radius);return;}
             float sx=pose.x*effect.scaleX,sy=pose.y*effect.scaleY,sz=pose.z*effect.scaleZ;
             float a=NpcEffectGeometryValue(effect,false,index)*sx,b=NpcEffectGeometryValue(effect,false,index+2)*sz,cs=(float)Math.Cos(effect.yaw),sn=(float)Math.Sin(effect.yaw);
             float relativeX=effect.facing*(a*cs+b*sn)*effect.ownerScale,relativeY=NpcEffectGeometryValue(effect,false,index+1)*sy*effect.ownerScale;
-            if(IsCastleGuidedMissile(effect)){
+            if(IsCastleGuidedMissile(effect)||IsMine2SalvoMissile(effect)){
                 // The check follows the nose even when the missile has turned around.
                 relativeX=a*effect.dirX*effect.ownerScale;
                 relativeY=a*effect.dirY*effect.ownerScale;
@@ -463,6 +469,9 @@ namespace ElswordPixel {
         public float[] NpcEffectSpheres(NpcEffectInstance effect){var result=new float[effect.definition.baseSpheres.Length];var p=EffectAt(effect.definition,effect.age);for(int i=0;i<result.Length;i+=4)NpcEffectSphere(effect,p,i,out result[i],out result[i+1],out result[i+2],out result[i+3]);return result;}
         public bool NpcEffectCanDamage(NpcEffectInstance effect){
             var d=effect.definition;
+            if(IsMine2SalvoMissile(effect))return EffectAt(d,effect.age).move>0;
+            if(IsCargoSalvoMissile(effect))return effect.age>=d.damageFrom&&effect.age<=effect.lifetime;
+            if(effect.id==NightBoomerang&&!NightBoomerangVisible(effect.age))return false;
             return (effect.id!=CactusThorn||ThornExposed(effect))&&effect.age>=d.damageFrom&&
                 (d.damageUntil<=0||effect.age<=d.damageUntil)&&(d.physical>0||d.magic>0||!string.IsNullOrEmpty(d.contactChild));
         }

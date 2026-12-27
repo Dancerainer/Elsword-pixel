@@ -398,6 +398,7 @@ namespace ElswordPixel
             bool shieldContact=IsBelowFortBodyV20(enemy)&&FortGuardActive();
             damage=GuardPeitaShield(enemy,damage,attackerX,ref reaction,ref shieldContact);
             damage=GuardDurahan(enemy,damage,attackerX,ref reaction,ref shieldContact);
+            damage=GuardBethmaActor(enemy,damage,attackerX,ref reaction,ref shieldContact);
             damage=GuardRegionActor(enemy,damage,attackerX,ref reaction,ref shieldContact);            damage=GuardVelderSwitch(enemy,damage,ref reaction);            string coreHardHitPriorStateV39=enemy.npcState;CoreHardHitWitnessR642 coreHardHitWitnessR642=CaptureCoreHardHitDisplayWitnessR642(enemy,coreHardHitPriorStateV39);int dealt=ApplyHit(enemy,damage,reaction,attackerX,launchVelocity,false,rawReaction,critical);
             if(dealt>0){RecordCannonWreckImpactV39(enemy);RecordCoreHardHitDisplayPendingV39(enemy,dealt,coreHardHitPriorStateV39);ContinueCoreHardHitDisplayPendingR642(enemy,dealt,coreHardHitWitnessR642);NoteCoreHardHitPacketR642(enemy);EnemyImpactSerial++;LastImpactHeavy=reaction==HitReaction.Launch||reaction==HitReaction.Knockdown;RecordEnemyImpact(enemy,reaction,shieldContact,rawReaction);hits++;combo++;runMaxCombo=Math.Max(runMaxCombo,combo);comboTimeout=2.2f;mana=Math.Min(MaxMana,mana+mpGain);AddAwakeningCharge(1);if(enemy.hp<=0&&!enemy.isGate&&!IsRecoveryContainer(enemy)){kills++;stageKills++;}}            if(dealt>0){ApplyBladeMasterHitReward(enemy,dealt);ApplyVelderSquadImpact(enemy,reaction,rawReaction);}
             if(dealt>0&&enemy.hp<=0)TrySpawnRecoveryDrop(enemy);            if(dealt>0&&enemy.hp>0)ReactDurahanToDamage(enemy,reaction);
@@ -644,7 +645,7 @@ namespace ElswordPixel
                 if(Grounded(player))
                 {
                     var platform=NativeTerrain ? SurfaceBelow(player.x,player.y+.1f) : null;
-                    if(platform!=null && platform.platform)
+                    if(platform!=null && platform.platform && CanDropThroughNativePlatform(player))
                     {
                         BeginPlatformDrop(player);
                         player.vy=-20;player.state=CombatState.Airborne;

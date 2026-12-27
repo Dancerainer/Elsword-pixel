@@ -25,6 +25,31 @@ namespace ElswordPixel {
   void OnMine2SourceStateExitV20(Enemy owner,NpcStateDefinition state){if(owner!=null)mine2CursorsV20.Remove(owner);}
   void OnMine2SourceEffectEndV20(NpcEffectInstance effect){if(effect!=null)mine2FixedTargetsV20.Remove(effect);}
   bool TryMine2SourceFixedTargetV20(NpcEffectInstance effect,out float x,out float y){float[] p;if(!effect.reflected&&mine2FixedTargetsV20.TryGetValue(effect,out p)){x=p[0];y=p[1];return true;}x=y=0;return false;}
+  bool IsMine2SalvoMissile(NpcEffectInstance effect){
+   return effect.id=="DamageEffect_WALLY_8TH_MK2_ATTACK_B"&&!effect.reflected&&mine2FixedTargetsV20.ContainsKey(effect);
+  }
+  bool TryContactMine2Salvo(NpcEffectInstance effect,EffectPose pose,float at){
+   if(!IsMine2SalvoMissile(effect))return false;
+   // The generic damage window closes while this missile is still at the
+   // hand. Arm at the first displacement, following the authored motion.
+   if(pose.move<=0)return true;
+   var target=mine2FixedTargetsV20[effect];
+   NpcEffectSphere(effect,pose,0,out float x,out float y,out float z,out float radius);
+   float dx=effect.x-target[0],dy=effect.y-target[1];
+   if(dx*dx+dy*dy<=radius*radius){
+    effect.x=target[0];effect.y=target[1];
+   }else{
+    dx=x-Clamp(x,player.x-PlayerHurtboxHalfWidth,player.x+PlayerHurtboxHalfWidth);
+    dy=y-Clamp(y,player.y,player.y+PlayerHurtboxHeight);
+    float dz=z-Clamp(z,-PlayerHurtboxHalfWidth,PlayerHurtboxHalfWidth);
+    if(player.hp<=0||dx*dx+dy*dy+dz*dz>radius*radius)return true;
+    effect.x=x;effect.y=y;effect.z=z;
+   }
+   // Both the recorded death and hit children are the same explosion.
+   // Retiring the missile once also removes its fixed-target entry.
+   EndNpcEffect(effect,"impact",at);
+   return true;
+  }
   void AdvanceMine2SourceV20(Enemy owner,NpcStateDefinition state,float from,float to,float packetStart){
    var doc=mine2SourceV20;if(doc==null||owner.sourceNPC!=doc.wally.npc||state.id!=doc.wally.state)return;Mine2CursorV20 cursor;if(!mine2CursorsV20.TryGetValue(owner,out cursor)||cursor.state!=state.id){cursor=new Mine2CursorV20{state=state.id};mine2CursorsV20[owner]=cursor;}
    for(int i=0;i<4;i++){var wave=doc.wally.waves[i];float threshold=wave.at/state.sourceAnimSpeed;if((cursor.mask&(1<<i))!=0||from>=threshold||to+1e-6f<threshold)continue;cursor.mask|=1<<i;float at=packetStart+threshold-from;

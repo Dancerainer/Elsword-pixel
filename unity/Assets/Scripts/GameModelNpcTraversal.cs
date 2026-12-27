@@ -125,7 +125,7 @@ namespace ElswordPixel {
             if(enemy.hitPause>0){float frozen=Math.Min(enemy.hitPause,dt);enemy.hitPause-=frozen;dt-=frozen;if(dt<=.000001f)return;}
             enemy.alerted=true;enemy.clock+=dt;IntegrateBody(enemy,dt,false);
             if(!Grounded(enemy)){SetNpcTraversalPhase(enemy,travel,2);return;}
-            if(drop){
+            if(drop&&CanDropThroughNativePlatform(enemy)){
                 BeginPlatformDrop(enemy);enemy.vy=-20;enemy.vx=0;
                 SetNpcTraversalPhase(enemy,travel,2);return;
             }

@@ -142,9 +142,21 @@ namespace ElswordPixel {
   void MoveNativeGroundCoreV17(Fighter f,float target){
    if(ReferenceEquals(f,player))ResolveNativeJoinContactV17(f);
    target=Mine2RailNativeMoveV21(f,ConstrainEncounterX(f,NativeClampX(target,UsesNpcRoad(f))));
-   if(ReferenceEquals(f,player))target=ConstrainVoidCrossing(target);
    bool grounded=NativeGrounded(f);float old=f.x;var standing=Surface(f.groundLine);
    if(grounded&&(standing==null||standing.hamelDisabled||standing.npcOnly&&!UsesNpcRoad(f)||old<standing.x1-.03f||old>standing.x2+.03f||Math.Abs(standing.Y(old)-f.y)>.1f))standing=SurfaceBelow(old,f.y+.05f,f.dropThrough>0,UsesNpcRoad(f));
+   bool leavingDeck=grounded&&standing!=null&&(target<standing.x1||target>standing.x2);
+   if(ReferenceEquals(f,player)||leavingDeck&&!UsesNpcRoad(f)&&GuardMonsterFooting(CurrentRoom.id))
+    target=ConstrainVoidCrossing(f,target);
+   if(!grounded&&(f.state==CombatState.Hurt||f.knockdownOnLanding||
+      f.vy<=0&&CurrentRoom.id=="Dungeon_Altera_Plain_Normal-1"))
+    target=ConstrainFallOverVoid(f,target);
+   // The two high bridges in the middle of Altera Plain cover real voids.
+   // The lower deck is within jumping distance, but walking off either lip
+   // drops the actor beneath it. Keep the takeoff point on solid ground.
+   if(leavingDeck&&CurrentRoom.id=="Dungeon_Altera_Plain_Normal-1"){
+    if(standing.id==11&&target>standing.x2)target=Math.Max(old,standing.x2-.025f);
+    if(standing.id==17&&target<standing.x1)target=Math.Min(old,standing.x1+.025f);
+   }
    // Native tall risers are walls until the player's feet clear the top.
    int direction=Math.Sign(target-old);float stepClearance=grounded?NativeWalkStepHeight:.02f;
    bool followPeitaSlope=grounded&&standing!=null&&IsRegionalDungeonRoom(CurrentRoom.id);

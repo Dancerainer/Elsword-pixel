@@ -38,6 +38,8 @@ namespace ElswordPixel {
             RemoveNpcSourceEffectRotationV18(effect);
         }
         void ContactNpcEffect(NpcEffectInstance effect,EffectPose pose,float at){if(TryContactDragonFireShamanV20(effect,pose,at))return;if(TryContactAlteraRavenMissileRainV18(effect,pose,at))return;if(TryContactAlteraRavenCannonBladeV18(effect,pose,at))return;if(TryContactAlteraRavenMaximumCombatV18(effect,pose,at))return;
+            if(TryContactMine2Salvo(effect,pose,at))return;
+            if(TryContactCargoSalvo(effect,pose,at))return;
             var d=effect.definition;var damage=NpcEffectDamageViewBelowLaserV20(effect);if(damage.physical<=0&&damage.magic<=0&&string.IsNullOrEmpty(damage.contactChild))
 #if UNITY_EDITOR
             { BelowCannonContactDiagnosticR786(effect,"no-damage-definition",at,damage.physical,damage.magic);
@@ -120,14 +122,6 @@ namespace ElswordPixel {
                             if(fractional.appliedHpLoss>0){effect.nextPlayerHit=damage.repeat?at+damage.repeatGap:float.PositiveInfinity;if(!PlayerHasSuperArmor&&player.state!=CombatState.Knockdown&&player.state!=CombatState.GettingUp)player.vx=effect.facing*damage.push;hitstop=Math.Max(hitstop,damage.stopDefender);if(effect.owner!=null&&effect.owner.hp>0)effect.owner.hitPause=Math.Max(effect.owner.hitPause,damage.stopAttacker);TraceNpcFractionalHitR901(effect,fractional,at);EmitNpcHitChild(effect,at,px,py,pz);ApplyNpcPlayerStatus(d,at);}return;
                         }
                     }
-                    if(CargoMissileFractionalScopeR1473(effect)){
-                        float raw=effect.physicalAttack*damage.physical+effect.magicAttack*damage.magic;
-                        if(!Finite(raw))throw new InvalidOperationException("Nonfinite original Cargo missile damage");
-                        if(raw>0&&raw<1){
-                            var fractional=ApplyBelowCannonFractionalHitR901(raw,effect.x-effect.facing,damage.reaction,damage.launch);
-                            if(fractional.appliedHpLoss>0){OnCoreHardPlayerDamageV21();OnPlainOriginalFxPlayerDamageR1304();effect.nextPlayerHit=damage.repeat?at+damage.repeatGap:float.PositiveInfinity;if(!PlayerHasSuperArmor&&player.state!=CombatState.Knockdown&&player.state!=CombatState.GettingUp)player.vx=effect.facing*damage.push;hitstop=Math.Max(hitstop,damage.stopDefender);if(effect.owner!=null&&effect.owner.hp>0)effect.owner.hitPause=Math.Max(effect.owner.hitPause,damage.stopAttacker);TraceNpcFractionalHitR901(effect,fractional,at);EmitNpcHitChild(effect,at,px,py,pz);ApplyNpcPlayerStatus(d,at);ApplyPlainOriginalFxPlayerStatusR1304(effect,at);}return;
-                        }
-                    }
                     int dealt=ApplyEnemyAttackToPlayer(CoreHardOutgoingAttackDamageR1417(effect.owner,(int)Math.Round(effect.physicalAttack*damage.physical+effect.magicAttack*damage.magic)),effect.x-effect.facing,damage.reaction,damage.launch);
 #if UNITY_EDITOR
             BelowCannonContactDiagnosticR786(effect,"actual-ApplyHitToPlayer-return",at,damage.physical,damage.magic,i,x,y,z,r,true,px,py,pz,true,dealt);
@@ -178,6 +172,7 @@ namespace ElswordPixel {
                 while(!effect.ended&&effect.age<targetAge-1e-7f){
                     float step=Math.Min(1f/120,targetAge-effect.age),fromAge=effect.age;var from=EffectAt(effect.definition,effect.age);TurnNpcEffect(effect,step);effect.age+=step;var to=EffectAt(effect.definition,effect.age);
                     if(effect.emission!=null&&effect.emission.follow){NpcAttachment(effect.owner,effect.emission,effect.bornAt+effect.age,out effect.x,out effect.y,out effect.z);effect.facing=effect.owner.facing;}
+                    else if(TryMoveElementMeteor(effect,fromAge,effect.age)){}
                     else if(TryMoveAlteraRavenCannonBladeV18(effect,fromAge,effect.age)){}else if(TryMoveAlteraRavenMissileRainV18(effect,fromAge,effect.age)){}else if(effect.definition.projectilePhysics)MoveNpcProjectile(effect,fromAge,effect.age);
                     else{float distance=to.move-from.move;if(!MoveBelowCannonPortGuidanceR863(effect,distance)&&!MoveCastleGuidedMissile(effect,distance,step)){effect.x+=effect.dirX*distance;effect.y+=effect.dirY*distance;}}
                     if(effect.ended)break;

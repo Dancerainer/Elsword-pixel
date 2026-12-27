@@ -34,6 +34,7 @@ namespace ElswordPixel {
     float at=packetStart+bone.at-from,x=owner.x+owner.facing*bone.x*owner.visualScale,y=owner.y+bone.y*owner.visualScale,z=owner.nativeDepth*.28f+bone.z*owner.visualScale;
     if(i==0){CoreHardLocalAddEventV21("source-particle-request-HOLD",owner,null,d.preEffect,at,x,y,z);continue;}
     CoreHardLocalAddEventV21("source-heal-query",owner,null,null,at,x,y,z);
+    RepairExposedCore(owner,at,x,y,z);
     foreach(var target in enemies){
      if(!CoreHardHealerTargetEligibleR1417(owner,target)||target.hp>=target.maxHp)continue;
      float dx=target.x-x,dy=target.y-y,dz=target.nativeDepth*.28f-z;if(dx*dx+dy*dy+dz*dz>=d.range*d.range)continue;
@@ -43,6 +44,24 @@ namespace ElswordPixel {
      else CoreHardLocalAddEventV21("local-nonhost-hp-write-rejected",owner,target,null,at,target.x,target.y,target.nativeDepth*.28f,0,false);
     }
    }
+  }
+
+  // Reinforcements can repair the open objective. Keep this separate from
+  // the 50% ally heal so the machinery stays excluded from that calculation.
+  void RepairExposedCore(Enemy healer,float at,float x,float y,float z){
+   if(!NpcMechanismIsHost||!IsCoreHardLocalBirthV21(healer)||player.hp<=0||victory)return;
+   var plant=CoreHardNearV21("NUI_EL_POWER_PLANT");
+   if(!CoreHardSupportActorR1417(plant)||plant.hp>=plant.maxHp||AlteraPhaseSealedR27(plant)||
+      !CoreHardConditionV21("CF_EL_POWER_PLANT_UP")||
+      (plant.npcState!="EL_POWER_PLANT_WAIT_UP"&&plant.npcState!="EL_POWER_PLANT_DAMAGE"))return;
+   float dx=plant.x-x,dy=plant.y-y,dz=plant.nativeDepth*.28f-z,range=coreHardLocalAddsV21.range;
+   if(dx*dx+dy*dy+dz*dz>=range*range)return;
+   float before=plant.hp;
+   RecoverEnemyHealth(plant,plant.maxHp*.01f);
+   foreach(string effect in coreHardLocalAddsV21.targetEffects)
+    CoreHardLocalAddEventV21("source-particle-request-HOLD",healer,plant,effect,at,plant.x,plant.y,plant.nativeDepth*.28f);
+   CoreHardLocalAddEventV21("exposed-core-repair",healer,plant,null,at,plant.x,plant.y,plant.nativeDepth*.28f,plant.hp-before,true);
+   CoreHardSupportEventR1417("exposed-core-repair",healer,plant,before,plant.hp,targetOverride:true);
   }
  }
 }

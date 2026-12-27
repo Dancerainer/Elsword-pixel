@@ -73,7 +73,7 @@ namespace ElswordPixel {
   IEnumerator LoadFactoryProductR1179(){
    factoryProductPlanR1179=FactoryProductDataPlanR1168.Build(factoryProductIndexR1179);var p=factoryProductPlanR1179;
    FactoryProductNeedR1179(factoryProductComponentR1179==null,"component already constructed");factoryProductComponentR1179=p.CreateOriginalComponent(factoryProductSavedR1179.game.ProfessionId);var component=factoryProductComponentR1179;
-   component.Model.SetNpcEffectDefinitions(p.effects);component.Model.SetNpcSoundDefinitions(p.sounds);
+   InstallAlteraAttacks(component.Model,p.effects,false);component.Model.SetNpcSoundDefinitions(p.sounds);
    ConfigureFactoryProductBanksR1179();ConfigureFactoryReactionDisplayR1467(p.rules.definitions);PrepareFactoryProtoOverlayR1466();yield return null;
    factoryProductStagesR1179=new StageArt[3];factoryProductScenesR1179=new NativeScene[3];factoryProductGeometryR1179=new byte[3][];
    for(int i=0;i<3;i++){

@@ -114,7 +114,7 @@ namespace ElswordPixel {
    float push=watch||meteo||d.id==PlainWallR1304?28:hell?0:140;
    if(d.physical!=physical||d.magic!=magic||d.push!=push||d.launch!=(hell?224:0)||d.stopAttacker!=0||d.stopDefender!=0||d.reaction!=(d.id==PlainWallR1304?HitReaction.Knockdown:HitReaction.Hurt)||d.repeat!=cold||d.repeatGap!=(hell?.15f:.1f)||d.onHitBurnDuration!=0||d.onHitBurnPerSecond!=0||d.onHitManaDrainDuration!=0||d.onHitManaDrainPerSecond!=0)throw new ArgumentException("Changed first original Plain DAMAGE_DATA projection or duplicate legacy status");
   }
-  bool PlainOriginalFxScopeR1304(){return plainFxProfilesR1304!=null&&ReferenceEquals(plainFxProfilesR1304,plainDefinitionsR1258)&&plainFxRouteR1304==plainRouteR1258&&PlainOriginalRoomScopeR1258(plainFxRouteR1304);}
+  bool PlainOriginalFxScopeR1304(){return HasCoreAlteraEffects()||plainFxProfilesR1304!=null&&ReferenceEquals(plainFxProfilesR1304,plainDefinitionsR1258)&&plainFxRouteR1304==plainRouteR1258&&PlainOriginalRoomScopeR1258(plainFxRouteR1304);}
   // Call after original Plain NPC definitions and the effect document have
   // been installed. Available exact contracts may be bound while unresolved
   // source geometry/clock entries remain explicitly absent; count reports this.
@@ -133,7 +133,7 @@ namespace ElswordPixel {
    if(!PlainOriginalFxScopeR1304()||e==null||e.definition==null||e.owner==null||!plainFxBindingsR1304.TryGetValue(e.id,out b)||!ReferenceEquals(b.definition,e.definition)||!npcEffectDefinitions.TryGetValue(e.id,out registered)||!ReferenceEquals(registered,b.definition))return null;
    var p=NpcProfile(e.owner);if(p==null||!Array.Exists(plainFxProfilesR1304,x=>ReferenceEquals(x,p)))return null;
    string owner=e.owner.sourceNPC;
-   bool allowed=e.id==PlainWatchR1304?owner=="NUI_NASOD_WATCH":e.id==PlainMeteoR1304?owner=="NUI_NASOD_ELEMENT_FIRE"||owner=="NUI_NASOD_ELEMENT_FIRE_SOLO":e.id==PlainHellR1304?owner=="NUI_NASOD_ELEMENT_ICE"||owner=="NUI_NASOD_ELEMENT_ICE_SOLO":e.id==PlainWallR1304?owner=="NUI_NASOD_ELEMENT_ICE_SOLO":owner=="NUI_NASOD_DRILLER_CANNON";
+   bool allowed=e.id==PlainWatchR1304?owner=="NUI_NASOD_WATCH":e.id==PlainMeteoR1304?owner=="NUI_NASOD_ELEMENT_FIRE"||owner=="NUI_NASOD_ELEMENT_FIRE_SOLO"||owner=="NUI_NASOD_ELEMENT_FIRE_B":e.id==PlainHellR1304?owner=="NUI_NASOD_ELEMENT_ICE"||owner=="NUI_NASOD_ELEMENT_ICE_SOLO"||owner=="NUI_NASOD_ELEMENT_ICE_B":e.id==PlainWallR1304?owner=="NUI_NASOD_ELEMENT_ICE_SOLO":owner=="NUI_NASOD_DRILLER_CANNON";
    return allowed?b:null;
   }
   bool TryPlainOriginalFxDamageViewR1304(NpcEffectInstance e,out BelowEffectDamageViewV20 value){

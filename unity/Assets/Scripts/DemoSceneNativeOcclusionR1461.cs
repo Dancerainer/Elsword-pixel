@@ -27,12 +27,12 @@ namespace ElswordPixel {
   struct RevealContact {public int frame;public float seconds;}
   readonly Dictionary<string,RevealContact> revealContacts=new Dictionary<string,RevealContact>(StringComparer.Ordinal);
   readonly List<string> unconfirmedRevealGroups=new List<string>();
-  const int RevealSamplesPerAxis=4,RevealSampleCount=RevealSamplesPerAxis*RevealSamplesPerAxis;
+  const int RevealSamplesPerAxis=4,CargoRevealColumns=5;
   const int RevealCoveragePercent=80;
   const float RevealConfirmSeconds=.075f,RevealFadeSeconds=.125f;
   struct SightLine {public Ray ray; public float length;public Vector2Int rasterSample;}
-  readonly bool[] coveredRevealSamples=new bool[RevealSampleCount];
-  readonly List<SightLine> actorSightLines=new List<SightLine>();
+  readonly bool[] coveredRevealSamples=new bool[RevealSamplesPerAxis*CargoRevealColumns];
+  readonly List<SightLine> actorSightLines=new List<SightLine>(RevealSamplesPerAxis*CargoRevealColumns);
   static readonly int RevealPart=Shader.PropertyToID("_NativePlayerRevealScenePartR1478");
   readonly Plane[] depthPlanes=new Plane[6];
   Matrix4x4 lastDepthView,lastDepthProjection;
@@ -76,6 +76,11 @@ namespace ElswordPixel {
   // Only BuildNativeWorld original scene.parts register here. Native-root
   // Female geometry, directors and source FX retain their separate ownership.
   static string NativeRevealGroup(NativeWorldPart part){
+   // The cargo hold's gate trim is exported with the engine. Count its
+   // shared silhouette with the door without fading the rest of the engine.
+   if(part.name=="Besma_Air_Ship_S2A_engine.Y"&&part.texture!=null&&
+      part.texture.EndsWith("Besma_Air_Ship_in_gate.png",StringComparison.OrdinalIgnoreCase))
+    return "Besma_Air_Ship_S2A_gatesub.Y";
    // The factory exports the metal doorposts with the floor meshes. Only
    // the door material belongs to the adjacent foreground panel.
    if(part.texture!=null&&part.texture.EndsWith("Nasod_Factory_door.png",StringComparison.OrdinalIgnoreCase)){
@@ -330,11 +335,14 @@ namespace ElswordPixel {
    var feet=NativePlayerRevealSourcePointR1478(RenderPlayerPosition);
    var across=nativeCamera.transform.right*(GameModel.PlayerHurtboxHalfWidth*2/nativeScene.unit);
    var up=Vector3.up*(GameModel.PlayerHurtboxHeight/nativeScene.unit);
-   for(int row=0;row<RevealSamplesPerAxis;row++)for(int column=0;column<RevealSamplesPerAxis;column++){
-    float x=(column+.5f)/RevealSamplesPerAxis-.5f,y=(row+.5f)/RevealSamplesPerAxis;
+   // A vertical doorpost can cover four fifths of the hurtbox and still
+   // miss an entire column in a four-column grid. Sample fifths in the hold.
+   int columns=nativeScene.id=="WI_BESMA_AIRSHIP_STAGE2A"?CargoRevealColumns:RevealSamplesPerAxis;
+   for(int row=0;row<RevealSamplesPerAxis;row++)for(int column=0;column<columns;column++){
+    float x=(column+.5f)/columns-.5f,y=(row+.5f)/RevealSamplesPerAxis;
     AddSightLine(feet+across*x+up*y,area);
    }
-   Array.Clear(coveredRevealSamples,0,RevealSampleCount);
+   Array.Clear(coveredRevealSamples,0,coveredRevealSamples.Length);
    int coveredCount=0;
    var worldToClip=nativeCamera.projectionMatrix*nativeCamera.worldToCameraMatrix;
    var rasterSize=new Vector2Int(nativeTarget.width,nativeTarget.height);
@@ -362,7 +370,7 @@ namespace ElswordPixel {
    float step=newFrame?Mathf.Min(Time.unscaledDeltaTime,1f/30):0;
    // Confirm an opening at 80 percent. When walking back out, close only
    // that opening over the same fade interval. An adjacent prop starts fresh.
-   if(coveredCount*100>=RevealSampleCount*RevealCoveragePercent){
+   if(coveredCount*100>=columns*RevealSamplesPerAxis*RevealCoveragePercent){
     ConfirmBlockingGroups(Time.frameCount,step);
    }else{
     revealContacts.Clear();

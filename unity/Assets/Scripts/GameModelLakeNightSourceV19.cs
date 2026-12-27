@@ -23,6 +23,36 @@ namespace ElswordPixel {
  }
  public sealed partial class GameModel {
   const string NightDashStateV19="LIZARDMAN_HIGH_DARK_NEW_ATTACK_C";
+  const string NightBoomerang="DamageEffect_LIZARDMAN_HIGH_DARK_NEW_SPECIAL_ATTACK_A";
+  // dark-high-boomerang stores its travel and spin in the sprite frames.
+  // The effect root stays at the hand. The exported three spheres sample
+  // the collapsed first pose, with a radius of 0.024 each.
+  // X centers in atlas pixels, sampled at every even frame, including the
+  // far turn and the return to the hand. Y stays within two pixels of 41.
+  static readonly float[] NightBoomerangCenters={
+   34.5f,33.7f,37.8f,48.2f,62.4f,78.6f,95.8f,113,132.6f,150.3f,165.1f,
+   175.1f,177.8f,176.7f,176,176.3f,178.1f,180.4f,181.7f,182.5f,182.2f,
+   181.3f,180.7f,177.4f,167.4f,152.7f,131.9f,109.3f,86.1f,65.5f,49.1f,38.8f,34.9f,35.9f
+  };
+  static readonly float[] NightBoomerangCatch={79,52.8f,26.5f,2.8f,-20.9f,-42.8f,-64.6f,-84.2f,-104,-112.4f,-121,-121};
+  static bool NightBoomerangVisible(float age){return age>=1f/60&&age<66f/60;}
+  static void NightBoomerangSphere(NpcEffectInstance effect,int index,out float x,out float y,out float z,out float radius){
+   x=effect.x;y=effect.y;z=effect.z;radius=0;
+   if(!NightBoomerangVisible(effect.age))return;
+   int frame=(int)(effect.age*60),key=frame/2;
+   float center=NightBoomerangCenters[key];
+   if((frame&1)!=0)center=(center+NightBoomerangCenters[key+1])*.5f;
+   float degrees=frame<3?-61:frame<=4?-61-18.7f*(frame-2):
+    frame==5?50.3f:frame<54?19-25*(frame-6):NightBoomerangCatch[frame-54];
+   float scale=.28f*effect.ownerScale/.2317783f;
+   float size=frame==1||frame==65?.5f:1;
+   // Keep the three contacts just inside the tips of the 102 px blade.
+   float along=(index/4-1)*32*size;
+   double angle=degrees*Math.PI/180;
+   x+=(center+along*(float)Math.Cos(angle))*effect.facing*effect.scaleX*scale;
+   y+=(41+along*(float)Math.Sin(angle))*effect.scaleY*scale;
+   radius=15*size*scale*Math.Min(effect.scaleX,effect.scaleY);
+  }
   NpcLakeNightDocumentV19 npcLakeNightV19;
   static bool EmptyNightV19<T>(T[] a){return a==null||a.Length==0;}
   static bool NearNightV19(float a,float b){return Finite(a)&&Math.Abs(a-b)<.00001f;}

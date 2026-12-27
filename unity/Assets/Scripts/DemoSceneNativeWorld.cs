@@ -154,6 +154,48 @@ namespace ElswordPixel {
    }
    return false;
   }
+  // Some risers and overhangs project over the lane at the ends of their
+  // collision lines. Keep the artwork opaque, but let actors draw in front.
+  // Mixed objects use the affected material only, so doors still occlude.
+  static bool DrawActorsOverLedge(NativeWorldPart part,Bounds bounds){
+   var texture=part.texture;
+   switch(part.name){
+    case "Besma_Besma_Lake_Stage1_Herb1.Y":
+    case "Besma_Besma_Lake_Stage3A_Road1.Y":
+    case "Besma_besma_Mine_s1_rail1.Y":
+    case "Besma_besma_Mine_s1_train.Y":
+     return true;
+    // These local-space landmarks select the paired bridge supports at
+    // the lake turn. Other posts using the same timber remain in front.
+    case "Besma_Besma_Lake_Stage1_Column1.Y":
+     return bounds.Contains(new Vector3(14088,131,-267));
+    case "Besma_Besma_Lake_Stage1_Road4.Y":
+     return bounds.Contains(new Vector3(14277,1058,-113));
+    case "Besma_Besma_Lake_Stage3A_Column2.Y":
+     return bounds.Contains(new Vector3(-1908,534,-1164))||
+            bounds.Contains(new Vector3(-5321,285,-1147));
+    case "Besma_Besma_Mine2_S2A_Road1.Y":
+     return texture!=null&&(texture.EndsWith("Besma_besma_mine_rail_start.png",StringComparison.OrdinalIgnoreCase)||
+                            texture.EndsWith("Besma_besma_mine_rail.png",StringComparison.OrdinalIgnoreCase)||
+                            texture.EndsWith("Besma_besma_mine_pipe.png",StringComparison.OrdinalIgnoreCase));
+    case "Besma_Air_Ship_S2A_engine.Y":
+     // Only the two cross braces below the walkway. The gate still uses the reveal threshold.
+     return texture!=null&&texture.EndsWith("Besma_Air_in_cross.png",StringComparison.OrdinalIgnoreCase)&&
+            ((part.offset==152520&&part.count==24)||(part.offset==246720&&part.count==12));
+    case "Altera_Below_Tunnel_Stage2_Road01.Y":
+     return texture!=null&&texture.EndsWith("Field_Altera_mine_bottom1_ABT.png",StringComparison.OrdinalIgnoreCase);
+    case "Altera_Nasod_Factory_S1_G02.Y":
+     return texture!=null&&(texture.EndsWith("Nasod_Factory_cross.png",StringComparison.OrdinalIgnoreCase)||
+                            texture.EndsWith("Nasod_Factory_wallnormal.png",StringComparison.OrdinalIgnoreCase));
+    case "Altera_Plain_stage Boss_F01.Y":
+    case "Altera_Plain_Recycle_Boss_F01.Y":
+     return texture!=null&&texture.EndsWith("Altera_Dungeon_Gate_Herb.png",StringComparison.OrdinalIgnoreCase);
+    case "Altera_Plain_stage Boss_G01.Y":
+    case "Altera_Plain_Recycle_Boss_G01.Y":
+     return texture!=null&&texture.EndsWith("Field_Altera_water_ground.png",StringComparison.OrdinalIgnoreCase);
+    default:return false;
+   }
+  }
   void BuildNativeWorld(NativeScene scene,byte[] bytes,Func<string,Texture2D> textureLoader,string id,MobileRoomWarmup warm=null){
    nativeScene=scene;var shader=Resources.Load<Shader>("Pixel/Shaders/NativeWorld");if(!shader)throw new InvalidOperationException("Missing NativeWorld shader");
    nativeRoot=new GameObject("2016 NA original world / "+id).transform;
@@ -179,7 +221,7 @@ namespace ElswordPixel {
      sceneRenderer=CreateNativeRoomRenderer(scene,p,nativePartIndex,mesh,shader,texture,nativeRoot);
     }
     var go=sceneRenderer.gameObject;var mat=sceneRenderer.sharedMaterial;nativeObjects.Add(mat);
-    bool passThrough=false;
+    bool passThrough=DrawActorsOverLedge(p,mesh.bounds);
     if(tunnel&&!string.IsNullOrEmpty(p.texture)){
      if(p.texture.EndsWith("Field_Altera_mine_footing.png",StringComparison.OrdinalIgnoreCase)){
       if(!tunnelFooting)tunnelFooting=SolidTunnelFooting((Texture2D)mat.mainTexture);
@@ -187,7 +229,7 @@ namespace ElswordPixel {
       // Lift the mossy rim out of the dark mine backdrop.
       mat.SetColor("_Color",NativeColor(p.color)*new Color(1.48f,1.45f,1.3f,1));
       passThrough=true;
-     }else passThrough=TunnelShaftLedge(scene,p,mesh.bounds);
+     }else passThrough|=TunnelShaftLedge(scene,p,mesh.bounds);
     }
     RegisterNativeSceneOccluderR1461(sceneRenderer,NativeRevealGroup(p),v,warm?.walkingFaces?[nativePartIndex],passThrough);nativePartIndex++;
     // This closed tunnel shell surrounds the playable lane. Its exterior

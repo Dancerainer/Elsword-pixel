@@ -47,8 +47,44 @@ namespace ElswordPixel {
             nativeVoidEdges.Add(new VoidEdge{x=edge,direction=direction,passHeight=passHeight});
         }
 
-        float ConstrainVoidCrossing(float target) {
-            if(target==player.x)return target;
+        // Protect walking actors on the same exposed decks as the player.
+        // The mine owns pit kills, and airborne actors and NPC-only roads
+        // must still follow their authored routes.
+        static bool GuardMonsterFooting(string room) {
+            switch(room){
+                case "dragon-road-2":
+                case "Dungeon_Besma_Air_Ship_Normal-0":
+                case "Dungeon_Altera_Battle_Air_Ship_Normal-0":
+                case "Dungeon_Altera_Below_Tunnel_Normal-1":
+                case "Dungeon_Altera_Plain_Normal-0":
+                case "Dungeon_Altera_Plain_Normal-1":return true;
+                default:return false;
+            }
+        }
+
+        // Only the overhanging ends of the two Plain bridges and the Battle
+        // Airship deck have no landing below a one-way platform. The same
+        // platform can still be descended above its lower deck.
+        bool CanDropThroughNativePlatform(Fighter actor) {
+            if(CurrentRoom.id!="Dungeon_Altera_Plain_Normal-1"&&CurrentRoom.id!="Dungeon_Altera_Battle_Air_Ship_Normal-0")return true;
+            return SurfaceBelow(actor.x,actor.y-NativeWalkStepHeight,false,UsesNpcRoad(actor))!=null;
+        }
+
+        // A hit can push a fighter under the lip of a raised bridge. In the
+        // Plain, steering while dropping can do the same after the one-way
+        // ignore timer clears. A higher jump still finds support on the bridge.
+        float ConstrainFallOverVoid(Fighter actor,float target) {
+            if(actor.x==target||UsesNpcRoad(actor)||!GuardMonsterFooting(CurrentRoom.id))return target;
+            if(SurfaceBelow(target,actor.y+.05f,actor.dropThrough>0)!=null)return target;
+            var lower=SurfaceBelow(actor.x,actor.y+.05f,actor.dropThrough>0);
+            if(lower==null)return target;
+            if(target>actor.x&&target>lower.x2)return Math.Max(actor.x,lower.x2-.025f);
+            if(target<actor.x&&target<lower.x1)return Math.Min(actor.x,lower.x1+.025f);
+            return target;
+        }
+
+        float ConstrainVoidCrossing(Fighter actor,float target) {
+            if(target==actor.x)return target;
             if(!ReferenceEquals(voidSurfaces,CurrentRoom.surfaces)){
                 voidSurfaces=CurrentRoom.surfaces;nativeVoidEdges.Clear();
                 foreach(var s in voidSurfaces){
@@ -56,16 +92,16 @@ namespace ElswordPixel {
                     FindVoidEdge(s,-1);FindVoidEdge(s,1);
                 }
             }
-            int direction=Math.Sign(target-player.x);
+            int direction=Math.Sign(target-actor.x);
             for(int i=0;i<nativeVoidEdges.Count;i++){
                 var edge=nativeVoidEdges[i];
-                if(direction!=edge.direction||direction*(edge.x-player.x)<0||direction*(target-edge.x)<=0)continue;
-                if(player.y>=edge.passHeight-.02f)continue;
+                if(direction!=edge.direction||direction*(edge.x-actor.x)<0||direction*(target-edge.x)<=0)continue;
+                if(actor.y>=edge.passHeight-.02f)continue;
                 // A lower parallel deck at the same X, if present, has its own
                 // contact and remains usable. The Cargo chart handoff runs
                 // before ordinary movement and uses its linked endpoint.
-                if(SurfaceBelow(edge.x+direction*.06f,player.y+.05f,player.dropThrough>0)!=null)continue;
-                target=edge.x-direction*.025f;
+                if(SurfaceBelow(edge.x+direction*.06f,actor.y+.05f,actor.dropThrough>0)!=null)continue;
+                target=direction>0?Math.Max(actor.x,edge.x-.025f):Math.Min(actor.x,edge.x+.025f);
             }
             return target;
         }

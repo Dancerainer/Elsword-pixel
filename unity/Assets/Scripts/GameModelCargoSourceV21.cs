@@ -36,16 +36,38 @@ namespace ElswordPixel {
   void ClearCargoSourceRoomV21(){ClearCargoBeeReactionR1484();ClearCargoProjectionChartsR1479();ClearCargoCommittedParticlesV21();ClearCargoDirectorRoomV21();cargoCursorsV21.Clear();cargoInitializedV21.Clear();cargoSourceEventsV21.Clear();}
   void CargoEventV21(Enemy e,string type,string source,float at,float x,float y,float z=0,string bone=null,int lane=-1,float rotation=0,int serial=0,float landY=0,float amount=0){if(cargoSourceEventsV21.Count>=4096)cargoSourceEventsV21.RemoveAt(0);cargoSourceEventsV21.Add(new CargoSourceEventV21{type=type,npc=e.sourceNPC,state=e.npcState,source=source,time=at,x=x,y=y,z=z,bone=bone,lane=lane,rotationZ=rotation,serial=serial,landY=landY,amount=amount});}
   bool CargoWallyBoundV21(Enemy e){return cargoSourceV21!=null&&e!=null&&e.sourceNPC==cargoSourceV21.wallyNpc;}
-  // Retain fractional HP loss only for a genuine original Cargo six-lane missile.
-  // Do not require a living owner: an already-emitted missile keeps its source lifetime.
-  bool CargoMissileFractionalScopeR1473(NpcEffectInstance effect){
-   if(cargoSourceV21==null||!NativeTerrain||room!=2||CurrentRoom.id!="Dungeon_Besma_Air_Ship_Normal-2"||EncounterIndex!=0||effect==null||effect.ended||effect.reflected||!npcEffects.Contains(effect))return false;
+  // Identify the six original angled shots. A shell can outlive its launcher.
+  bool IsCargoSalvoMissile(NpcEffectInstance effect){
+   if(cargoSourceV21==null||effect==null||effect.id!=cargoSourceV21.missileEffect)return false;
+   if(!NativeTerrain||room!=2||CurrentRoom.id!="Dungeon_Besma_Air_Ship_Normal-2"||EncounterIndex!=0||effect.ended||effect.reflected||!npcEffects.Contains(effect))return false;
    var owner=effect.owner;var emission=effect.emission;NpcEffectDefinition registered;
-   if(owner==null||!enemies.Contains(owner)||owner.encounterIndex!=EncounterIndex||!CargoWallyBoundV21(owner)||!cargoInitializedV21.Contains(owner)||effect.id!=cargoSourceV21.missileEffect||!npcEffectDefinitions.TryGetValue(effect.id,out registered)||!object.ReferenceEquals(effect.definition,registered))return false;
+   if(owner==null||!enemies.Contains(owner)||owner.encounterIndex!=EncounterIndex||!CargoWallyBoundV21(owner)||!cargoInitializedV21.Contains(owner)||!npcEffectDefinitions.TryGetValue(effect.id,out registered)||!object.ReferenceEquals(effect.definition,registered))return false;
    var profile=NpcProfile(owner);if(profile==null||profile.id!=cargoSourceV21.wallyNpc)return false;
    if(emission==null||emission.effect!=effect.id||!emission.sourceLandPositionYArgument||!effect.hasSourceLandY||!string.IsNullOrEmpty(emission.ownerState))return false;
-   foreach(var lane in cargoSourceV21.missileLanes)if(emission.rotationZ==lane.rotationZ&&emission.offsetX==lane.originOffset[0]&&emission.offsetY==lane.originOffset[1]&&emission.offsetZ==lane.originOffset[2])return true;
+   foreach(var lane in cargoSourceV21.missileLanes)if(emission.rotationZ==effect.facing*lane.rotationZ&&emission.offsetX==lane.originOffset[0]&&emission.offsetY==lane.originOffset[1]&&emission.offsetZ==lane.originOffset[2])return true;
    return false;
+  }
+  bool TryContactCargoSalvo(NpcEffectInstance effect,EffectPose pose,float at){
+   if(!IsCargoSalvoMissile(effect))return false;
+   if(effect.age<effect.definition.damageFrom)return true;
+   // The three pairs of launcher bones have different model depths. The
+   // visible shots cross the same 2D lane, with fixed angles and speed curves.
+   NpcEffectSphere(effect,pose,0,out float x,out float y,out _,out float radius);
+   float dx=x-Clamp(x,player.x-PlayerHurtboxHalfWidth,player.x+PlayerHurtboxHalfWidth);
+   float dy=y-Clamp(y,player.y,player.y+PlayerHurtboxHeight);
+   bool contact=player.hp>0&&dx*dx+dy*dy<=radius*radius;
+   if(!contact){
+    if(effect.dirY>=0||y-radius>effect.sourceLandY)return true;
+    var floor=SurfaceBelow(x,effect.sourceLandY+.05f,true);
+    if(floor==null||y-radius>floor.Y(x))return true;
+    y=floor.Y(x);
+   }
+   // The hit and expiry children point to the same blast. A separate
+   // fractional body hit would make the hero invulnerable to that blast.
+   effect.x=x;effect.y=y;effect.z=0;
+   if(contact)RecordNpcPresentationHit(effect,at,x,y,0);
+   EndNpcEffect(effect,"impact",at);
+   return true;
   }
   void OnCargoSourceStateExitedV21(Enemy e){if(e!=null)cargoCursorsV21.Remove(e);}
   void OnCargoSourceStateEnteredV21(Enemy e,NpcStateDefinition s){
@@ -60,7 +82,8 @@ namespace ElswordPixel {
   void AdvanceCargoSourceCallbacksV21(Enemy e,NpcStateDefinition s,float from,float to,float packetStart){
    if(!CargoWallyBoundV21(e))return;CargoCursorV21 cursor;if(!cargoCursorsV21.TryGetValue(e,out cursor)||cursor.state!=s.id){cursor=new CargoCursorV21{state=s.id};cargoCursorsV21[e]=cursor;}
    if(s.id=="WALLY_9TH_ARMOR_ATTACK_C"&&(cursor.emitted&1)==0&&from<cargoSourceV21.missileAt&&to+1e-6f>=cargoSourceV21.missileAt){cursor.emitted|=1;float at=packetStart+cargoSourceV21.missileAt-from;CargoCallbackSoundV21(e,"Wally9Armor_MissileFly.ogg",at,2.1f);
-    for(int i=0;i<6;i++){var q=cargoSourceV21.missileLanes[i];var emission=new NpcEffectEmission{effect=cargoSourceV21.missileEffect,offsetX=q.originOffset[0],offsetY=q.originOffset[1],offsetZ=q.originOffset[2],rotationZ=q.rotationZ,sourceLandPositionYArgument=true};var fx=SpawnNpcEffect(e,npcEffectDefinitions[emission.effect],emission,at);CargoEventV21(e,"source-six-missile",emission.effect,at,fx.x,fx.y,fx.z,q.bone,i,q.rotationZ,fx.serial,fx.sourceLandY);CargoEventV21(e,"source-particle-request","Wally9th_MissileAttack02",at,fx.x+e.facing*2.8f,fx.y,fx.z-14,q.bone,i,q.rotationZ);CommitCargoParticleV21(e,0,at,fx.x+e.facing*2.8f,fx.y,fx.z-14,fx.serial,q.bone,i,fx.hasSourceLandY,fx.sourceLandY);}
+    // Mirror the fan horizontally. Emission rotation also multiplies its sine by facing.
+    for(int i=0;i<6;i++){var q=cargoSourceV21.missileLanes[i];var emission=new NpcEffectEmission{effect=cargoSourceV21.missileEffect,offsetX=q.originOffset[0],offsetY=q.originOffset[1],offsetZ=q.originOffset[2],rotationZ=e.facing*q.rotationZ,sourceLandPositionYArgument=true};var fx=SpawnNpcEffect(e,npcEffectDefinitions[emission.effect],emission,at);CargoEventV21(e,"source-six-missile",emission.effect,at,fx.x,fx.y,fx.z,q.bone,i,q.rotationZ,fx.serial,fx.sourceLandY);CargoEventV21(e,"source-particle-request","Wally9th_MissileAttack02",at,fx.x+e.facing*2.8f,fx.y,fx.z-14,q.bone,i,q.rotationZ);CommitCargoParticleV21(e,0,at,fx.x+e.facing*2.8f,fx.y,fx.z-14,fx.serial,q.bone,i,fx.hasSourceLandY,fx.sourceLandY);}
     var eye=cargoSourceV21.eyeOriginOffset;CargoEventV21(e,"source-particle-request","LED_Wally9th_Armor_MissileAttack_EyeLed01",at,e.x+e.facing*eye[0],e.y+eye[1],e.nativeDepth+eye[2]-2.8f,"Dummy1_Eye");CommitCargoParticleV21(e,1,at,e.x+e.facing*eye[0],e.y+eye[1],eye[2]-2.8f,0,"Dummy1_Eye");
    }
    if(s.id=="WALLY_9TH_ARMOR_SPECIAL_ATTACK_A"&&(cursor.emitted&2)==0&&from<cargoSourceV21.specialAt&&to+1e-6f>=cargoSourceV21.specialAt){cursor.emitted|=2;float at=packetStart+cargoSourceV21.specialAt-from;var ground=new NpcEffectInstance{owner=e};CaptureNpcSourceLandArgumentV18(ground,null,new NpcEffectEmission{sourceLandPositionYArgument=true});float land=ground.sourceLandY+50*.28f;
