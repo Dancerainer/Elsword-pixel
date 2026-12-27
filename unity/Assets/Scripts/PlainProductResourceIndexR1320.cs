@@ -18,13 +18,13 @@ namespace ElswordPixel {
  public sealed class PlainProductResourceIndexR1320 {
   public const string Normal="Dungeon_Altera_Plain_Normal",Recycle="Dungeon_Altera_Plain_Recycle_Normal";
   public const string RulesSHA="159ef67868b5c07a977afbf5d25ac497274d727c0c4fad5bd8f4325c20f63035";
-  public const string CatalogSHA="05a8b62aaa462f4e57de18c6bbeee89a62190dab7caf79e6d2f62203877b97b3";
+  public const string CatalogSHA="c38df824e6bb6fb362b59fb13d4f7cb349836856e9f910f862be2b8b780d1e55";
   readonly Dictionary<string,Mine2ProductResourceR1211> files=new Dictionary<string,Mine2ProductResourceR1211>(StringComparer.OrdinalIgnoreCase);
   readonly Dictionary<string,Mine2ProductRootR1211> roots=new Dictionary<string,Mine2ProductRootR1211>(StringComparer.Ordinal);
   public PlainProductMapR1320 Document {get;private set;}
   public Mine2ProductMapR1211 Map {get{return Document.content;}}
   public static void Need(bool ok,string why){if(!ok)throw new InvalidOperationException("Plain product: "+why);}
-  static string Identity(string path){return(path??"").Replace('\\','/');}
+  static string Identity(string path){return ProductInputPath.Key(path??"");}
   public static string RouteId(string route){return route==Normal?"altera-plain":route==Recycle?"altera-plain-recycle":null;}
   public static PlainProductMapR1320 ReadMap(string route){
    string id=RouteId(route);Need(id!=null,"unknown original route");var raw=Resources.Load<TextAsset>("Pixel/dungeons/"+id+"/route-r1320");if(!raw)return null;
@@ -47,7 +47,7 @@ namespace ElswordPixel {
    Need(doc!=null&&doc.schema=="plain-normal-product-resources-r1320"&&m!=null&&RouteId(route)!=null&&m.sourceDungeon==route&&m.routeId==RouteId(route)&&m.routeRegion=="altera","exact original Plain map required");
    Need(doc.callbackPoints!=null&&doc.callbackPoints.sha256=="0bf015c997394a9645375a719d196482cbb4de8121c934779c35afb22c6ec4f1","exact original callback point resource required");
    Need(m.dataOnly&&!m.runtimeReleaseAccepted&&!m.pixelArtAccepted&&!m.naturalRouteAccepted&&!m.nativeEquivalent&&!m.normalEntryActuallyVerified,"content metadata cannot grant route/art/native acceptance");
-   Need(m.currentCatalogSha256==CatalogSHA&&m.currentCatalogBytes==41191929&&m.roomsCount==3&&m.births==(normal?92:95)&&m.profiles==(normal?15:10)&&m.states==(normal?284:187)&&m.zones==6,"original route/Main cohort changed");
+   Need(m.currentCatalogSha256==CatalogSHA&&m.currentCatalogBytes==41191442&&m.roomsCount==3&&m.births==(normal?92:95)&&m.profiles==(normal?15:10)&&m.states==(normal?284:187)&&m.zones==6,"original route/Main cohort changed");
    Need(m.roots!=null&&m.roots.Length==5&&m.worlds!=null&&m.worlds.Length==3&&m.stages!=null&&m.stages.Length==3&&m.libraries!=null&&m.libraries.Length+(doc.pagedLibraryRows==null?0:doc.pagedLibraryRows.Length)==m.profiles-1-PlainVariablePhaseDataR1330.RouteCount(route)&&m.audio!=null&&m.music!=null&&m.music.Length==3&&m.files!=null,"typed content arrays missing");
    int paged=doc.pagedLibraryRows==null?0:doc.pagedLibraryRows.Length;Need(paged==0||(!normal&&paged==1&&doc.pagedLibraryRows[0]!=null&&doc.pagedLibraryRows[0].id==PlainPagedLibraryDataR1330.Kind&&doc.pagedLibraryRows[0].npc==PlainPagedLibraryDataR1330.Npc&&doc.pagedLibraryRows[0].document!=null&&BelowPlayerResourceIndexV21.IsHash(doc.pagedLibraryRows[0].document.sha256)&&!Array.Exists(m.libraries,l=>l!=null&&l.npc==PlainPagedLibraryDataR1330.Npc)),"paged library is zero-or-one exact Recycle Driller, without duplicate generic profile");
    var paths=new HashSet<string>(StringComparer.OrdinalIgnoreCase);var keys=new Dictionary<string,Mine2ProductResourceR1211>(StringComparer.Ordinal);string prefix="Pixel/dungeons/"+m.routeId+"/";

@@ -21,13 +21,13 @@ namespace ElswordPixel {
  // Original source-path strings are lookup identities only. This class has no filesystem path reader.
  public sealed class CoreProductResourceIndexR1143 {
   public const string MapResource="Pixel/dungeons/altera-core-hard/route-v1147";
-  public const string MapSha256="6b3321325d465280253843056beb4c80b4c2a1335acec774fe6d60dc26caf79a";
-  public const string CatalogSha256="05a8b62aaa462f4e57de18c6bbeee89a62190dab7caf79e6d2f62203877b97b3";
+  public const string MapSha256="84001caa29a401101e432532e452b2fef15baad159aca51e95e9fa6801c0b8f9";
+  public const string CatalogSha256="c38df824e6bb6fb362b59fb13d4f7cb349836856e9f910f862be2b8b780d1e55";
   readonly Dictionary<string,CoreProductResourceRowR1143> files=new Dictionary<string,CoreProductResourceRowR1143>(StringComparer.OrdinalIgnoreCase);
   readonly Dictionary<string,CoreProductRootR1143> roots=new Dictionary<string,CoreProductRootR1143>(StringComparer.Ordinal);
   readonly Func<string,byte[]> readText;
   public CoreProductMapR1143 Map {get;private set;}
-  static string Key(string path){var value=(path??"").Replace('\\','/');while(value.Contains("//"))value=value.Replace("//","/");return value;}
+  static string Key(string path){return ProductInputPath.Key(path??"");}
   internal static void Need(bool valid,string why){if(!valid)throw new InvalidOperationException("Core Hard product data: "+why);}
   static byte[] ResourceBytes(string resource){var a=Resources.Load<TextAsset>(resource);return a?a.bytes:null;}
   public static CoreProductMapR1143 ReadMap(){
@@ -44,7 +44,7 @@ namespace ElswordPixel {
   }
   public static void ValidateMap(CoreProductMapR1143 m){
    Need(m!=null&&m.schema=="core-hard-normal-product-runtime-data-v1147"&&m.dataOnly&&m.sourceDungeon=="Dungeon_Altera_Core_Hard"&&m.sourceDifficulty=="Hard"&&m.difficultyValue==1&&m.npcLevel==37,"wrong source route/difficulty");
-   Need(m.sourceBundleSha256=="4371cb78a67bbbd10d729ba9899cd5937c81a8349e1e929ce8b86de2a3de27b0"&&m.currentCatalogSha256==CatalogSha256&&m.currentCatalogBytes==41191929,"source/current-catalog identity changed");
+   Need(m.sourceBundleSha256=="4371cb78a67bbbd10d729ba9899cd5937c81a8349e1e929ce8b86de2a3de27b0"&&m.currentCatalogSha256==CatalogSha256&&m.currentCatalogBytes==41191442,"source/current-catalog identity changed");
    Need(m.roomsCount==5&&m.births==85&&m.states==372&&m.nodes==8&&m.masterApprovedWholeIdentities==13&&m.masterSourceDiagnosticIdentities==9&&!m.masterPromoted,"original source scope changed");
    Need(!m.runtimeReleaseAccepted&&!m.pixelActorApproval&&!m.pixelSceneryApproval&&!m.naturalRouteAccepted&&!m.nativeEquivalent&&!m.viewBindingsComplete,"data projection cannot invent view or release qualification");
    Need(m.routeId=="altera-core-hard"&&m.routeRegion=="altera"&&m.routeTitle=="ALTERA CORE / HARD"&&m.worlds!=null&&m.worlds.Length==5&&m.actors!=null&&m.actors.Length==23&&m.music!=null&&m.music.Length==5&&m.audio!=null&&m.audio.Length==93,"incomplete route records");

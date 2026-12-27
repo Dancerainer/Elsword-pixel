@@ -9,9 +9,9 @@ namespace ElswordPixel {
   readonly HashSet<string> plainProductInstalledR1320=new HashSet<string>(StringComparer.Ordinal);
   string plainProductMenuMessageR1320="";
   void CapturePlainProductMainBaselineR1320(CatalogDigest digest,ArtCatalog original){
-   plainProductMainBaselineR1320=digest.Matches(41191929,PlainProductResourceIndexR1320.CatalogSHA)&&original!=null&&original.dungeons!=null&&original.dungeons.Length==12&&original.stages!=null&&original.stages.Length==35&&original.npcContentSets!=null&&original.npcContentSets.Length==8;
+   plainProductMainBaselineR1320=digest.Matches(41191442,PlainProductResourceIndexR1320.CatalogSHA)&&original!=null&&original.dungeons!=null&&original.dungeons.Length==12&&original.stages!=null&&original.stages.Length==35&&original.npcContentSets!=null&&original.npcContentSets.Length==8;
   }
-  void RequirePlainProductMainBaselineR1320(PlainProductResourceIndexR1320 index){PlainProductNeedR1320(index!=null&&plainProductMainBaselineR1320&&CurrentCatalogDigest().Matches(41191929,PlainProductResourceIndexR1320.CatalogSHA),"original Main Resources baseline unavailable");}
+  void RequirePlainProductMainBaselineR1320(PlainProductResourceIndexR1320 index){PlainProductNeedR1320(index!=null&&plainProductMainBaselineR1320&&CurrentCatalogDigest().Matches(41191442,PlainProductResourceIndexR1320.CatalogSHA),"original Main Resources baseline unavailable");}
   bool IsPlainProductMapRowR1320(CandidateDungeonArt row){CandidateDungeonArt original;return row!=null&&!string.IsNullOrEmpty(row.sourceGraph)&&plainProductRowsR1320.TryGetValue(row.sourceGraph,out original)&&ReferenceEquals(row,original)&&row.id==PlainProductResourceIndexR1320.RouteId(row.sourceGraph)&&row.region=="altera";}
   void ValidatePlainProductInstalledR1320(PlainProductResourceIndexR1320 index){
    PlainProductNeedR1320(Resources.Load<Shader>("Pixel/Shaders/NativeWorld")&&Resources.Load<Shader>("Pixel/Shaders/NativeScreenBackdropV25")&&Shader.Find("Sprites/Default"),"original Main native/screen/sprite shader absent");

@@ -188,7 +188,7 @@ namespace ElswordPixel {
  // Tiny reader of the new artist display asset, not a Motion/rig binary reader.
  // Parsing has no clock and returns only the externally selected frame origin.
  public sealed class FemaleRoot17A1TrajectoryV29 {
-  const string ApprovedJsonSha256="beb64ff6364ddc0a6c72f75751857cad0d66c0da117ad430fdee0a36e7261fae";
+  const string ApprovedJsonSha256="e78a2cf8265c86401360013e5c5c394b0f7b89414b6b30898747906a7a2b9515";
   [Serializable] sealed class XYZ {public double x=0,y=0,z=0;}
   [Serializable] sealed class XY {public double x=0,y=0;}
   [Serializable] sealed class Frame {public int frame=0;public double time=0,x=0,y=0,z=0;}
@@ -207,7 +207,7 @@ namespace ElswordPixel {
   static bool Finite(double v){return !double.IsNaN(v)&&!double.IsInfinity(v);}
   static float ToFloat(double v){Need(Finite(v),"Finite double");float f=(float)v;Need(!float.IsNaN(f)&&!float.IsInfinity(f),"Finite Unity float");return f;}
   public static FemaleRoot17A1TrajectoryV29 FromApprovedBytes(byte[] approvedJson){
-   Need(approvedJson!=null&&approvedJson.Length==42698,"Exact Root artist JSON bytes");var bytes=(byte[])approvedJson.Clone();
+   Need(approvedJson!=null&&approvedJson.Length==42682,"Exact Root artist JSON bytes");var bytes=(byte[])approvedJson.Clone();
    string hash;using(var sha=SHA256.Create())hash=BitConverter.ToString(sha.ComputeHash(bytes)).Replace("-","").ToLowerInvariant();
    Need(hash==ApprovedJsonSha256,"Root trajectory JSON identity");
    var d=JsonUtility.FromJson<Data>(new UTF8Encoding(false,true).GetString(bytes));

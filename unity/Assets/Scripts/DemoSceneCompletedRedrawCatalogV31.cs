@@ -9,9 +9,9 @@ namespace ElswordPixel {
   // Keep Pixel/runtime-catalog unchanged. Optional product routes continue to
   // inspect its original bytes and the Mine2 capture keeps its original DTO.
   const string CompletedRedrawCatalogResourceV31="Pixel/feedback-v29/completed-started7/catalog-delta";
-  const string CompletedRedrawCatalogBaseHashV31="05a8b62aaa462f4e57de18c6bbeee89a62190dab7caf79e6d2f62203877b97b3";
-  const string CompletedRedrawCatalogDeltaHashV31="5a29824d85b8dff23d629af511596f1d89ca41da3f747ac84e11806e9f0eef0c";
-  const int CompletedRedrawCatalogBaseBytesV31=41191929;
+  const string CompletedRedrawCatalogBaseHashV31="c38df824e6bb6fb362b59fb13d4f7cb349836856e9f910f862be2b8b780d1e55";
+  const string CompletedRedrawCatalogDeltaHashV31="bbf2054fac0686f0ceb8bfdc2e9c4b2fb8424982ed6f0700f9166dfadf848303";
+  const int CompletedRedrawCatalogBaseBytesV31=41191442;
   const int CompletedRedrawCatalogDeltaBytesV31=6075678;
   bool completedRedrawCatalogAppliedV31;
 

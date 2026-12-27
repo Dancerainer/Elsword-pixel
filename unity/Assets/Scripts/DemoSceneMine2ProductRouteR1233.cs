@@ -8,7 +8,7 @@ namespace ElswordPixel {
   void CaptureMine2ProductMainBaselineR1233(CatalogDigest digest,ArtCatalog original){
    // Android keeps the verified shape instead of retaining the entire original DTO graph.
    // An unavailable/different baseline only disables this optional product route.
-   mine2ProductOriginalShape=digest.Matches(41191929,Mine2ProductResourceIndexR1211.CatalogSha256)&&Mine2ProductResourceIndexR1211.OriginalShape(original);
+   mine2ProductOriginalShape=digest.Matches(41191442,Mine2ProductResourceIndexR1211.CatalogSha256)&&Mine2ProductResourceIndexR1211.OriginalShape(original);
    mine2ProductMainBaselineR1233=mine2ProductOriginalShape&&!StreamMobileArt?original:null;
   }
   void RequireMine2ProductMainBaselineR1233(Mine2ProductResourceIndexR1211 index){

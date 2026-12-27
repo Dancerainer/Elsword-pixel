@@ -4,6 +4,7 @@ param(
 )
 $ErrorActionPreference = 'Stop'
 $project = Split-Path -Parent $PSScriptRoot
+& (Join-Path $PSScriptRoot 'Test-ReleaseResources.ps1') -Project $project
 $editor = (Resolve-Path -LiteralPath $EditorPath).Path
 $reports = Join-Path $project 'Reports'
 New-Item -ItemType Directory -Force -Path $reports | Out-Null

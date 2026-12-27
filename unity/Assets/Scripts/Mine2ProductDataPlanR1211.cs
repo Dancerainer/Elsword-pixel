@@ -44,7 +44,7 @@ namespace ElswordPixel {
     var sceneBytes=index.Read(w.scene);var scene=FactoryTypedJsonR581.ReadMine2ProductRootR1226<Mine2ProductSceneR1211>(sceneBytes);var projection=index.Json<Mine2ProductProjectionR1211>(w.projection);var geometry=index.Read(w.binary);
     Mine2ProductResourceIndexR1211.Need(scene!=null&&scene.id==w.id&&scene.parts!=null&&projection!=null&&projection.id==w.id&&projection.unit==.28f&&projection.width==r.width&&projection.height==stage.height&&projection.path!=null&&projection.path.Length>0,"original world/projection binding changed");
     foreach(var q in projection.path)Mine2ProductResourceIndexR1211.Need(q!=null&&q.start!=null&&q.start.Length==3&&q.end!=null&&q.end.Length==3,"original 3-value source path endpoint changed");
-    foreach(var q in scene.parts){Mine2ProductResourceIndexR1211.Need(q!=null&&q.offset>=0&&q.count>0&&(long)q.offset+(long)q.count*20<=geometry.LongLength&&(string.IsNullOrEmpty(q.texture)||Array.Exists(w.textures,t=>t.sourcePath==q.texture)),"original mesh/texture range changed");parts++;}
+    foreach(var q in scene.parts){Mine2ProductResourceIndexR1211.Need(q!=null&&q.offset>=0&&q.count>0&&(long)q.offset+(long)q.count*20<=geometry.LongLength&&(string.IsNullOrEmpty(q.texture)||Array.Exists(w.textures,t=>ProductInputPath.Key(t.sourcePath)==ProductInputPath.Key(q.texture))),"original mesh/texture range changed");parts++;}
     p.worlds[i]=new Mine2ProductWorldPayloadR1211{id=w.id,originalSceneJson=sceneBytes,originalGeometry=geometry,projection=projection,textures=w.textures};
    }
    Mine2ProductResourceIndexR1211.Need(births==68&&active==45&&supports==54&&zones==5&&parts==631,"original population/support/mesh totals changed");

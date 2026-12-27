@@ -55,7 +55,7 @@ namespace ElswordPixel {
     var sceneBytes=index.Read(w.scene);var scene=index.Json<Mine2ProductSceneR1211>(w.scene);var projection=index.Json<Mine2ProductProjectionR1211>(w.projection);var geometry=index.Read(w.binary);
     PlainProductResourceIndexR1320.Need(scene!=null&&scene.id==w.id&&scene.parts!=null&&projection!=null&&projection.id==w.id&&projection.unit==.28f&&projection.width==room.width&&projection.path!=null&&projection.path.Length>0,"original source projection changed");
     foreach(var q in projection.path)PlainProductResourceIndexR1320.Need(q!=null&&q.start!=null&&q.start.Length==3&&q.end!=null&&q.end.Length==3,"original source XYZ path changed");
-    foreach(var q in scene.parts)PlainProductResourceIndexR1320.Need(q!=null&&q.offset>=0&&q.count>0&&(long)q.offset+(long)q.count*20<=geometry.LongLength&&(string.IsNullOrEmpty(q.texture)||Array.Exists(w.textures,t=>t.sourcePath==q.texture)),"original mesh/texture range absent");
+    foreach(var q in scene.parts)PlainProductResourceIndexR1320.Need(q!=null&&q.offset>=0&&q.count>0&&(long)q.offset+(long)q.count*20<=geometry.LongLength&&(string.IsNullOrEmpty(q.texture)||Array.Exists(w.textures,t=>ProductInputPath.Key(t.sourcePath)==ProductInputPath.Key(q.texture))),"original mesh/texture range absent");
     p.worlds[i]=new Mine2ProductWorldPayloadR1211{id=w.id,originalSceneJson=sceneBytes,originalGeometry=geometry,projection=projection,textures=w.textures};
    }
    PlainProductResourceIndexR1320.Need(births==(normal?92:95)&&zones==6&&states==(normal?284:187)&&sourceActive==(normal?67:66)&&p.ordinaryAICount==(normal?62:66)&&p.managedPopulationCount==(normal?5:0)&&p.managedMineCount==(normal?0:20),"original per-role activation cohort changed");

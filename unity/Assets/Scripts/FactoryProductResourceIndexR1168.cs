@@ -24,25 +24,25 @@ namespace ElswordPixel {
  // This finite Factory adapter has no File/Directory/URI, Editor or acceptance-receipt read.
  public sealed class FactoryProductResourceIndexR1168 {
   public const string MapResource="Pixel/dungeons/altera-nasod-factory/route-v1168";
-  public const string MapSha256="39f7b64ef9ad66abf92cff5950191b49c160b2bcf564ebd3860ae8556e69e644";
+  public const string MapSha256="d876e08e9647ea322437c0ee82ee34e1710a83b4ca337299916fde8f27604fbb";
   public const string MakerPixelIdR1223="nasod-maker-pixel-finite-r1222";
   public const string MakerPixelDocumentSha256R1223="6c575178ce38ab43255c14521cfba71fac7024e8a0d53282b9487d6b8ef8fbdf";
   public const string GuardPixelIdR1264="nasod-guard-pixel-finite-r1264";
   public const string GuardPixelDocumentSha256R1264="da98215d4c3d35c83e4a30f81efdded11ed54d60a77f2c518f000535bac0c721";
-  public const string CatalogSha256="05a8b62aaa462f4e57de18c6bbeee89a62190dab7caf79e6d2f62203877b97b3";
+  public const string CatalogSha256="c38df824e6bb6fb362b59fb13d4f7cb349836856e9f910f862be2b8b780d1e55";
   public const string Route="Dungeon_Altera_Nasod_Factory_Normal";
   readonly Dictionary<string,FactoryProductResourceR1168> files=new Dictionary<string,FactoryProductResourceR1168>(StringComparer.OrdinalIgnoreCase);
   readonly Dictionary<string,FactoryProductRootR1168> roots=new Dictionary<string,FactoryProductRootR1168>(StringComparer.Ordinal);
   readonly Func<string,byte[]> readText;public FactoryProductMapR1168 Map {get;private set;}
   internal static void Need(bool valid,string why){if(!valid)throw new InvalidOperationException("Factory product data: "+why);}
-  internal static string Identity(string path){string s=(path??"").Replace('\\','/');while(s.Contains("//"))s=s.Replace("//","/");return s;}
+  internal static string Identity(string path){return ProductInputPath.Key(path??"");}
   static byte[] ResourceBytes(string key){var a=Resources.Load<TextAsset>(key);return a?a.bytes:null;}
   public static FactoryProductMapR1168 ReadMap(){var raw=ResourceBytes(MapResource);if(raw==null)return null;Need(raw.Length<=1024*1024&&BelowPlayerResourceIndexV21.Hash(raw)==MapSha256,"map identity changed");var m=JsonUtility.FromJson<FactoryProductMapR1168>(new UTF8Encoding(false,true).GetString(raw));ValidateMap(m);return m;}
   public FactoryProductResourceIndexR1168(FactoryProductMapR1168 map):this(map,ResourceBytes){}
   internal FactoryProductResourceIndexR1168(FactoryProductMapR1168 map,Func<string,byte[]> loader){ValidateMap(map);Need(loader!=null,"raw Resources reader absent");Map=map;readText=loader;foreach(var r in map.files)files.Add(Identity(r.sourcePath),r);foreach(var r in map.roots)roots.Add(r.id,r);}
   public static void ValidateMap(FactoryProductMapR1168 m){
    Need(m!=null&&m.schema=="factory-normal-product-runtime-data-v1168"&&m.dataOnly&&m.sourceDungeon==Route&&m.routeId=="altera-nasod-factory"&&m.routeRegion=="altera"&&m.routeTitle=="NASOD FACTORY","wrong product route");
-   Need(m.sourceDescriptorSha256=="cf8d2dc70d7923a16225172631d712423a05b831bba6cbf00b165326af2ad6e1"&&m.currentCatalogSha256==CatalogSha256&&m.currentCatalogBytes==41191929,"original data/current Main identity changed");
+   Need(m.sourceDescriptorSha256=="cf8d2dc70d7923a16225172631d712423a05b831bba6cbf00b165326af2ad6e1"&&m.currentCatalogSha256==CatalogSha256&&m.currentCatalogBytes==41191442,"original data/current Main identity changed");
    Need(m.roomsCount==3&&m.births==64&&m.profiles==11&&m.states==185&&m.sourceActiveDeclarations==52&&m.sourceInactiveDeclarations==12&&m.pixelBanks==4&&m.originalReferenceBanks==7&&m.keys==418&&m.sourceNoBrainPreserved,"source roles/births/banks changed");
    Need(!m.runtimeReleaseAccepted&&!m.pixelArtAccepted&&!m.naturalRouteAccepted&&!m.nativeEquivalent&&!m.normalEntryActuallyVerified,"data map cannot invent runtime/art/native acceptance");
    Need(m.roots!=null&&m.roots.Length==10&&m.worlds!=null&&m.worlds.Length==3&&m.stages!=null&&m.stages.Length==3&&m.banks!=null&&m.banks.Length==11&&m.twoBankVisualStates!=null&&m.twoBankVisualStates.Length==53&&m.audio!=null&&m.audio.Length==59&&m.music!=null&&m.music.Length==3,"incomplete typed data");
@@ -63,6 +63,6 @@ namespace ElswordPixel {
   public T RootJson<T>(string id){return FactoryTypedJsonR581.ReadProductRootR1213<T>(RootBytes(id));}
   public AudioClip Audio(FactoryProductAudioR1168 a){Need(a!=null&&a.file!=null,"audio record absent");var r=Resolve(a.file.path,a.file.sha256,"AudioClip");var clip=Resources.Load<AudioClip>(r.resource);Need(clip&&clip.loadState!=AudioDataLoadState.Failed,"imported original OGG absent "+a.id);return clip;}
   public void RequireCurrentCatalog(byte[] bytes,ArtCatalog current){RequireCurrentCatalog(new CatalogDigest(bytes),current);}
-  internal void RequireCurrentCatalog(CatalogDigest digest,ArtCatalog current){Need(digest.Matches(41191929,CatalogSha256),"Main catalog changed");Need(current!=null&&current.dungeons!=null&&current.dungeons.Length==12&&current.stages!=null&&current.stages.Length==35&&current.npcContentSets!=null&&current.npcContentSets.Length==8,"Main baseline counts changed");}
+  internal void RequireCurrentCatalog(CatalogDigest digest,ArtCatalog current){Need(digest.Matches(41191442,CatalogSha256),"Main catalog changed");Need(current!=null&&current.dungeons!=null&&current.dungeons.Length==12&&current.stages!=null&&current.stages.Length==35&&current.npcContentSets!=null&&current.npcContentSets.Length==8,"Main baseline counts changed");}
  }
 }

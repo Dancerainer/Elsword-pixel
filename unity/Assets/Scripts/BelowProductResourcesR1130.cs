@@ -18,10 +18,10 @@ namespace ElswordPixel {
  public static class BelowProductResourcesR1130 {
   public const string Resource="Pixel/dungeons/altera-below-tunnel/route-v1130";
   public const string Prefix="Pixel/dungeons/altera-below-tunnel/data/";
-  public const string MappingSha256="e706bc9f8c1b897c65f70dee1f6b55fb7e530471e224210613090779ee79e4a1";
+  public const string MappingSha256="aeb6e9037aa8a71312907aa3e0184d71255a8b6e87613895b7f04c41d5aa5f8b";
   // The historical source bundle remains pinned separately from restored runtime geometry.
   public const string CurrentBundleSha256="c10a149153b4e32e6b67b9a8431a449e2b6306893de62278f7a22328896eabbd";
-  public const string CurrentCatalogSha256="05a8b62aaa462f4e57de18c6bbeee89a62190dab7caf79e6d2f62203877b97b3";
+  public const string CurrentCatalogSha256="c38df824e6bb6fb362b59fb13d4f7cb349836856e9f910f862be2b8b780d1e55";
   static readonly HashSet<string> RuntimeRoles=new HashSet<string>(StringComparer.Ordinal){"exact-whole-atlas","exact-whole-atlas;physical-display-policy-atlas","exact-whole-library","exact-whole-library;physical-display-policy-animations","original-decoded-BGM-PCM16","original-decoded-NPC-PCM16","root-bundle","root-effectPresentationBinding","root-effects","root-mechanisms","root-model;source-preservation-activationModel","root-recoveryLookupPolicy","root-rules","root-soundMap","root-sounds","root-unboundPhysicalReactionPolicy","typed-FX-Point-texture","typed-FX-document","typed-FX-meshManifest","typed-FX-sourceEffects","typed-FX-sourceRules","world-Point-texture","world-binary","world-projection","world-scene"};
   static readonly string[] Worlds={"WI_ALTERA_BELOW_TUNNEL_STAGE1","WI_ALTERA_BELOW_TUNNEL_STAGE2A","WI_ALTERA_BELOW_TUNNEL_STAGE4"};
   static void Need(bool ok,string why){BelowPlayerResourceIndexV21.Need(ok,"Below route data: "+why);}
@@ -34,7 +34,7 @@ namespace ElswordPixel {
   internal static void Validate(BelowProductResourceMapR1130 m){
    Need(m!=null&&m.schema=="below-normal-product-resource-data-v1130"&&m.sourceDungeon==BelowPlayerResourceIndexV21.SourceDungeon,"wrong mapping scope");
    Need(m.dataOnly&&!m.runtimeReleaseAccepted&&!m.pixelArtAccepted&&!m.naturalRouteAccepted&&!m.nativeEquivalent,"data binding cannot promote historical qualifications");
-   Need(m.currentCatalogSha256==CurrentCatalogSha256&&m.currentCatalogBytes==41191929&&m.sourceManifestSha256==BelowPlayerBootstrapV21.ManifestSha256&&m.historicalCatalogSha256==BelowPlayerResourceIndexV21.BaselineCatalog&&m.sourceBundleSha256==BelowPlayerResourceIndexV21.ApprovedBundle,"current baseline or historical data identity changed");
+   Need(m.currentCatalogSha256==CurrentCatalogSha256&&m.currentCatalogBytes==41191442&&m.sourceManifestSha256==BelowPlayerBootstrapV21.ManifestSha256&&m.historicalCatalogSha256==BelowPlayerResourceIndexV21.BaselineCatalog&&m.sourceBundleSha256==BelowPlayerResourceIndexV21.ApprovedBundle,"current baseline or historical data identity changed");
    Need(m.baselineRoutes==12&&m.baselineStages==35&&m.baselineContentSets==8&&m.appendStart==35&&m.roomCount==3&&m.births==78&&m.profiles==24&&m.states==279&&m.effectCount==11&&m.audioCount==67&&m.visibleLibraries==21,"original source data scope changed");
    Need(m.routeId=="altera-below-tunnel"&&m.routeRegion=="altera"&&!string.IsNullOrEmpty(m.routeTitle)&&m.rooms!=null&&m.rooms.Length==3,"route identity changed");
    for(int i=0;i<3;i++)Need(m.rooms[i]!=null&&m.rooms[i].id==m.sourceDungeon+"-"+i&&m.rooms[i].world==Worlds[i]&&m.rooms[i].zones==new[]{2,3,1}[i]&&m.rooms[i].spawns==new[]{35,36,7}[i]&&m.rooms[i].bgm==(i==2?"music015_boss":"music023_stage"),"room identity/order changed");
@@ -42,12 +42,12 @@ namespace ElswordPixel {
    Need(m.roots!=null&&IsAbsentFile(m.roots.artClockProof)&&IsAbsentFile(m.roots.sourcePreservation)&&IsAbsentFile(m.roots.visibility),"audit-only documents cannot become product assets");
    var paths=new HashSet<string>(StringComparer.Ordinal);var unique=new Dictionary<string,int>(StringComparer.Ordinal);long total=0;
    foreach(var r in m.files){
-    Need(r!=null&&!string.IsNullOrEmpty(r.path)&&paths.Add(r.path)&&BelowPlayerResourceIndexV21.IsHash(r.sha256)&&r.resource==Prefix+r.sha256&&r.bytes>=0&&r.bytes<=64*1024*1024&&RuntimeRoles.Contains(r.role),"invalid runtime resource row");
+    Need(r!=null&&!string.IsNullOrEmpty(r.path)&&paths.Add(ProductInputPath.Key(r.path))&&BelowPlayerResourceIndexV21.IsHash(r.sha256)&&r.resource==Prefix+r.sha256&&r.bytes>=0&&r.bytes<=64*1024*1024&&RuntimeRoles.Contains(r.role),"invalid runtime resource row");
     int size;if(unique.TryGetValue(r.resource,out size))Need(size==r.bytes,"conflicting duplicate resource");else{unique.Add(r.resource,r.bytes);total+=r.bytes;}
    }
    Need(unique.Count==194&&total==m.uniqueResourceBytes,"runtime resource deduplication changed");
    foreach(var p in new[]{m.roots.bundle,m.roots.model,m.roots.rules,m.roots.effects,m.roots.sounds,m.roots.mechanisms,m.roots.soundMap,m.roots.unboundPhysicalReactionPolicy,m.roots.recoveryLookupPolicy,m.roots.effectPresentationBinding}){
-    Need(p!=null&&Array.Exists(m.files,r=>r.path==p.path&&r.sha256==p.sha256),"unmapped runtime root");
+    Need(p!=null&&Array.Exists(m.files,r=>ProductInputPath.Key(r.path)==ProductInputPath.Key(p.path)&&r.sha256==p.sha256),"unmapped runtime root");
    }
    Need(m.roots.bundle.sha256==CurrentBundleSha256,"current runtime bundle identity changed");
   }

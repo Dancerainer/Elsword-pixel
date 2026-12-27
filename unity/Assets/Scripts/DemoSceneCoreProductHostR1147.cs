@@ -22,7 +22,7 @@ namespace ElswordPixel {
    throw new InvalidOperationException("Core filesystem loading is Editor-only");
 #endif
   }
-  static string CoreProductCanonicalPathR1147(string value){value=(value??"").Replace('\\','/');while(value.Contains("//"))value=value.Replace("//","/");return value;}
+  static string CoreProductCanonicalPathR1147(string value){return ProductInputPath.Key(value??"");}
   static string CoreProductDirectoryR1147(string value){value=CoreProductCanonicalPathR1147(value);int last=value.LastIndexOf('/');PreviewRequire(last>0,"Original resource package identity has no directory");return value.Substring(0,last);}
   static string CoreProductRelativeFileR1147(string root,string relative){
    root=CoreProductCanonicalPathR1147(root);relative=CoreProductCanonicalPathR1147(relative);PreviewRequire(!string.IsNullOrEmpty(relative)&&!relative.StartsWith("/",StringComparison.Ordinal)&&relative.IndexOf(':')<0,"Original whole key must be relative");
@@ -72,8 +72,8 @@ namespace ElswordPixel {
    forestPreviewStages=new StageArt[5];forestPreviewScenes=new NativeScene[5];forestPreviewGeometry=new byte[5][];
    forestPreviewDungeon.id="altera-core-hard";forestPreviewDungeon.title="ALTERA CORE / HARD";forestPreviewDungeon.region="altera";forestPreviewDungeon.count=5;forestPreviewDungeon.boss="EL POWER PLANT";
    for(int i=0;i<5;i++){
-    var w=p.worlds[i];var room=p.rooms[i];var scene=JsonUtility.FromJson<NativeScene>(System.Text.Encoding.UTF8.GetString(w.originalSceneJson));var projection=w.projection;scene.unit=projection.unit;scene.offsetX=projection.offsetX;scene.offsetY=projection.offsetY;scene.path=new NativePath[projection.path.Length];for(int j=0;j<scene.path.Length;j++){var q=projection.path[j];scene.path[j]=new NativePath{s=q.s,length=q.length,start=q.start,end=q.end};}
-    forestPreviewScenes[i]=scene;forestPreviewGeometry[i]=w.originalGeometry;foreach(var t in w.textures)if(!forestPreviewTextureBindings.ContainsKey(t.sourcePath))forestPreviewTextureBindings[t.sourcePath]=PreviewTextureFile(new PreviewFile{path=t.source.path,sha256=t.source.sha256});
+    var w=p.worlds[i];var room=p.rooms[i];var scene=JsonUtility.FromJson<NativeScene>(System.Text.Encoding.UTF8.GetString(w.originalSceneJson));foreach(var part in scene.parts)part.texture=ProductInputPath.Key(part.texture);var projection=w.projection;scene.unit=projection.unit;scene.offsetX=projection.offsetX;scene.offsetY=projection.offsetY;scene.path=new NativePath[projection.path.Length];for(int j=0;j<scene.path.Length;j++){var q=projection.path[j];scene.path[j]=new NativePath{s=q.s,length=q.length,start=q.start,end=q.end};}
+    forestPreviewScenes[i]=scene;forestPreviewGeometry[i]=w.originalGeometry;foreach(var t in w.textures)if(!forestPreviewTextureBindings.ContainsKey(ProductInputPath.Key(t.sourcePath)))forestPreviewTextureBindings[ProductInputPath.Key(t.sourcePath)]=PreviewTextureFile(new PreviewFile{path=t.source.path,sha256=t.source.sha256});
     forestPreviewStages[i]=new StageArt{id=room.id,sourceWorldId=w.id,title=room.title,width=projection.width,height=projection.height,spawnX=room.spawnX,spawnY=room.spawnY,hasSpawnY=room.hasSpawnY,exitX=room.exitX,entryEncounter=room.entryEncounter,encounters=room.encounters,groundNodes=room.groundNodes,surfaces=room.surfaces,nativeScene=w.id,bgm=w.bgm};yield return null;
    }
    coreEntrySourceViewV21=new CoreHardOriginalSourceViewV21(actorsRoot,coreProductReadIndexR1147.SourceShader(),npcEffectDepths);

@@ -25,20 +25,20 @@ namespace ElswordPixel {
  // Absolute source strings are data identities only. Runtime reads use typed
  // Resources keys; this adapter has no filesystem, Editor or QA receipt loader.
  public sealed class Mine2ProductResourceIndexR1211 {
-  public const string MapResource="Pixel/dungeons/bethma-richie-mine/route-v1211",MapSha256="df2fd482f5fa85987db602c0fa112610e351bfc0625ff9b857120a6573b512f2";
-  public const string CatalogSha256="05a8b62aaa462f4e57de18c6bbeee89a62190dab7caf79e6d2f62203877b97b3",Route="Dungeon_Besma_MINE2_Normal";
+  public const string MapResource="Pixel/dungeons/bethma-richie-mine/route-v1211",MapSha256="eba275125a3007202cb3b0b6224bca50f282cf3e0257bc691eb4fe41302b8788";
+  public const string CatalogSha256="c38df824e6bb6fb362b59fb13d4f7cb349836856e9f910f862be2b8b780d1e55",Route="Dungeon_Besma_MINE2_Normal";
   readonly Dictionary<string,Mine2ProductResourceR1211> files=new Dictionary<string,Mine2ProductResourceR1211>(StringComparer.OrdinalIgnoreCase);
   readonly Dictionary<string,Mine2ProductRootR1211> roots=new Dictionary<string,Mine2ProductRootR1211>(StringComparer.Ordinal);
   readonly Func<string,byte[]> textReader;public Mine2ProductMapR1211 Map {get;private set;}
   internal static void Need(bool value,string why){if(!value)throw new InvalidOperationException("Mine2 product data: "+why);}
-  internal static string Identity(string path){return(path??"").Replace('\\','/');}
+  internal static string Identity(string path){return ProductInputPath.Key(path??"");}
   static byte[] ResourceBytes(string key){var a=Resources.Load<TextAsset>(key);return a?a.bytes:null;}
   public static Mine2ProductMapR1211 ReadMap(){var bytes=ResourceBytes(MapResource);if(bytes==null)return null;Need(bytes.Length<=512*1024&&BelowPlayerResourceIndexV21.Hash(bytes)==MapSha256,"map bytes changed");var map=JsonUtility.FromJson<Mine2ProductMapR1211>(new UTF8Encoding(false,true).GetString(bytes));ValidateMap(map);return map;}
   public Mine2ProductResourceIndexR1211(Mine2ProductMapR1211 map):this(map,ResourceBytes){}
   internal Mine2ProductResourceIndexR1211(Mine2ProductMapR1211 map,Func<string,byte[]> reader){ValidateMap(map);Need(reader!=null,"typed reader absent");Map=map;textReader=reader;foreach(var f in map.files)files.Add(Identity(f.sourcePath),f);foreach(var r in map.roots)roots.Add(r.id,r);}
   public static void ValidateMap(Mine2ProductMapR1211 m){
    Need(m!=null&&m.schema=="mine2-normal-product-runtime-data-v1211"&&m.dataOnly&&m.sourceDungeon==Route&&m.routeId=="bethma-richie-mine"&&m.routeTitle=="RICHIE MINE"&&m.routeRegion=="bethma","route identity changed");
-   Need(m.sourceDescriptorSha256=="77c45bff3e719f980a0fc0231141d58bf7787b55623df1ee2aa9b53359f1d88c"&&m.currentCatalogSha256==CatalogSha256&&m.currentCatalogBytes==41191929,"current source/Main binding changed");
+   Need(m.sourceDescriptorSha256=="77c45bff3e719f980a0fc0231141d58bf7787b55623df1ee2aa9b53359f1d88c"&&m.currentCatalogSha256==CatalogSha256&&m.currentCatalogBytes==41191442,"current source/Main binding changed");
    Need(m.roomsCount==3&&m.births==68&&m.profiles==13&&m.states==178&&m.sourceActiveDeclarations==47&&m.sourceCombatDeclarations==47&&m.sourceActiveCombatDeclarations==45&&m.sourceInactiveDeclarations==21&&m.supports==54&&m.zones==5&&m.displayAliasCount==7&&m.sourceMissingTransitionRows==5&&m.sourceAITargetPolicy=="sourceActive-and-exact-six-combat-IDs-only-after-real-model-gate-v20","original data scope changed");
    Need(!m.runtimeReleaseAccepted&&!m.pixelArtAccepted&&!m.naturalRouteAccepted&&!m.nativeEquivalent&&!m.normalEntryActuallyVerified,"data map cannot grant runtime/art/native acceptance");
    Need(m.roots!=null&&m.roots.Length==5&&m.worlds!=null&&m.worlds.Length==3&&m.stages!=null&&m.stages.Length==3&&m.libraries!=null&&m.libraries.Length==13&&m.audio!=null&&m.audio.Length==56&&m.music!=null&&m.music.Length==3&&m.displayAliases!=null&&m.displayAliases.Length==7&&m.visual!=null&&m.visual.textures!=null&&m.visual.textures.Length==26&&m.worldLayer!=null,"typed data incomplete");
@@ -71,6 +71,6 @@ namespace ElswordPixel {
   public void RequireCurrentCatalog(byte[] bytes,ArtCatalog current){RequireCurrentCatalog(new CatalogDigest(bytes),current);}
   internal static bool OriginalShape(ArtCatalog current){return current!=null&&current.dungeons!=null&&current.dungeons.Length==12&&current.stages!=null&&current.stages.Length==35&&current.npcContentSets!=null&&current.npcContentSets.Length==8;}
   internal void RequireCurrentCatalog(CatalogDigest digest,ArtCatalog current){RequireCurrentCatalog(digest,OriginalShape(current));}
-  internal void RequireCurrentCatalog(CatalogDigest digest,bool originalShape){Need(digest.Matches(41191929,CatalogSha256),"current Main catalog changed");Need(originalShape,"current Main route counts changed");}
+  internal void RequireCurrentCatalog(CatalogDigest digest,bool originalShape){Need(digest.Matches(41191442,CatalogSha256),"current Main catalog changed");Need(originalShape,"current Main route counts changed");}
  }
 }

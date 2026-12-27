@@ -77,10 +77,10 @@ namespace ElswordPixel {
    var phases=LoadPlainProductVariablePhasesR1330(p);try{while(phases.MoveNext())yield return phases.Current;}finally{(phases as IDisposable)?.Dispose();}
    plainProductStagesR1320=new StageArt[3];plainProductScenesR1320=new NativeScene[3];plainProductGeometryR1320=new byte[3][];
    for(int i=0;i<3;i++){
-    var payload=p.worlds[i];var room=p.model.rooms[i];var stage=p.index.Map.stages[i];var scene=JsonUtility.FromJson<NativeScene>(new UTF8Encoding(false,true).GetString(payload.originalSceneJson));var projection=payload.projection;
+    var payload=p.worlds[i];var room=p.model.rooms[i];var stage=p.index.Map.stages[i];var scene=JsonUtility.FromJson<NativeScene>(new UTF8Encoding(false,true).GetString(payload.originalSceneJson));foreach(var part in scene.parts)part.texture=ProductInputPath.Key(part.texture);var projection=payload.projection;
     scene.unit=projection.unit;scene.offsetX=projection.offsetX;scene.offsetY=projection.offsetY;scene.path=new NativePath[projection.path.Length];for(int j=0;j<scene.path.Length;j++){var q=projection.path[j];scene.path[j]=new NativePath{s=q.s,length=q.length,start=q.start,end=q.end};}
     plainProductScenesR1320[i]=scene;plainProductGeometryR1320[i]=payload.originalGeometry;
-    foreach(var t in payload.textures)if(!plainProductWorldTexturesR1320.ContainsKey(t.sourcePath))plainProductWorldTexturesR1320.Add(t.sourcePath,LoadPlainProductTextureR1320(t.selected,0,0,"Plain world / "+payload.id));
+    foreach(var t in payload.textures)if(!plainProductWorldTexturesR1320.ContainsKey(ProductInputPath.Key(t.sourcePath)))plainProductWorldTexturesR1320.Add(ProductInputPath.Key(t.sourcePath),LoadPlainProductTextureR1320(t.selected,0,0,"Plain world / "+payload.id));
     plainProductStagesR1320[i]=new StageArt{id=room.id,sourceWorldId=payload.id,title=stage.title,width=projection.width,height=projection.height,spawnX=room.spawnX,spawnY=room.spawnY,hasSpawnY=room.hasSpawnY,exitX=room.exitX,entryEncounter=room.entryEncounter,groundNodes=room.groundNodes,surfaces=room.surfaces,encounters=room.encounters,nativeScene=payload.id,bgm=stage.bgm};yield return null;
    }
    var clips=new Dictionary<string,AudioClip>(StringComparer.Ordinal);var checkedPCM=new HashSet<AudioClip>();

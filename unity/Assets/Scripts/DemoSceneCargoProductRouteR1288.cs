@@ -5,8 +5,8 @@ namespace ElswordPixel {
  public sealed partial class DemoScene {
   const string CargoProductRouteR1288="Dungeon_Besma_Air_Ship_Normal";
   bool cargoProductMainBaselineR1288,cargoProductAssetsPresentR1288;CandidateDungeonArt cargoProductMapRowR1288;string cargoProductMenuMessageR1288="";
-  void CaptureCargoProductMainBaselineR1288(CatalogDigest digest,ArtCatalog original){cargoProductMainBaselineR1288=digest.Matches(41191929,Mine2ProductResourceIndexR1211.CatalogSha256)&&original!=null&&original.dungeons!=null&&original.dungeons.Length==12&&original.stages!=null&&original.stages.Length==35&&original.npcContentSets!=null&&original.npcContentSets.Length==8;}
-  void RequireCargoProductMainBaselineR1288(){CargoProductNeedR1288(cargoProductMainBaselineR1288&&CurrentCatalogDigest().Matches(41191929,Mine2ProductResourceIndexR1211.CatalogSha256),"original Main raw catalog baseline unavailable");}
+  void CaptureCargoProductMainBaselineR1288(CatalogDigest digest,ArtCatalog original){cargoProductMainBaselineR1288=digest.Matches(41191442,Mine2ProductResourceIndexR1211.CatalogSha256)&&original!=null&&original.dungeons!=null&&original.dungeons.Length==12&&original.stages!=null&&original.stages.Length==35&&original.npcContentSets!=null&&original.npcContentSets.Length==8;}
+  void RequireCargoProductMainBaselineR1288(){CargoProductNeedR1288(cargoProductMainBaselineR1288&&CurrentCatalogDigest().Matches(41191442,Mine2ProductResourceIndexR1211.CatalogSha256),"original Main raw catalog baseline unavailable");}
   static CargoProductResourceIndexR1261 CreateCargoProductIndexR1288(){return new CargoProductResourceIndexR1261(key=>{var asset=Resources.Load<TextAsset>(key);return asset?asset.bytes:null;});}
   void RequireCargoProductMusicBindingsR1288(){for(int i=0;i<3;i++){SceneMusicAsset binding;string id=CargoProductInputBindingsR1261.RoomMusicIds[i];CargoProductNeedR1288(sceneMusicAssets.TryGetValue(id,out binding)&&binding.resource==CargoProductInputBindingsR1261.RoomMusicResources[i]&&Resources.Load<AudioClip>(binding.resource),"original borrowed Main BGM unavailable "+id);}}
   void ValidateCargoProductInstalledR1288(CargoProductResourceIndexR1261 index){

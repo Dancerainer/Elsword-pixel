@@ -15,6 +15,26 @@ namespace ElswordPixel {
   public int baselineRoutes,baselineStages,baselineContentSets,appendStart,rooms,births,profiles,states,effects,audio,visibleLibraries;
   public BelowPlayerRootsV21 roots;public BelowPlayerResourceRowV21[] files;
  }
+ internal static class ProductInputPath {
+  // Signed payloads use source-machine roots. The public manifests use
+  // ProjectInputs. Match only anchored roots and retain every path component.
+  internal static string Key(string path) {
+   if(string.IsNullOrEmpty(path))return path;
+   string s=path.Replace('\\','/');
+   while(s.Contains("//"))s=s.Replace("//","/");
+   if(s.Length<4||s[1]!=':'||s[2]!='/')return s;
+   const string project="/elsword_pixel/";
+   if(s.IndexOf(project,2,StringComparison.Ordinal)==2)
+    return "ProjectInputs/"+s.Substring(2+project.Length);
+   const string users="/Users/", store="/.codex/";
+   if(s.IndexOf(users,2,StringComparison.Ordinal)==2){
+    int end=s.IndexOf('/',2+users.Length);
+    if(end>2+users.Length&&s.IndexOf(store,end,StringComparison.Ordinal)==end)
+     return "ProjectInputs/"+s.Substring(end+store.Length);
+   }
+   return s;
+  }
+ }
  public sealed class BelowPlayerResourceIndexV21 {
   public const string Prefix="Pixel/below-player-candidate-v21/r1/";
   public const string SourceDungeon="Dungeon_Altera_Below_Tunnel_Normal";
@@ -32,24 +52,24 @@ namespace ElswordPixel {
    Need(manifest.roots!=null&&manifest.files!=null&&manifest.files.Length>0,"Empty runtime resource closure");
    foreach(var row in manifest.files){
     Need(row!=null&&!string.IsNullOrEmpty(row.path)&&IsHash(row.sha256)&&row.resource==Prefix+row.sha256&&row.bytes>=0&&row.bytes<=64*1024*1024&&!string.IsNullOrEmpty(row.role),"Invalid content-addressed resource row");
-    Need(!rows.ContainsKey(row.path),"Duplicate original reference key");
+    Need(!rows.ContainsKey(ProductInputPath.Key(row.path)),"Duplicate original reference key");
     // Keep a private copy: caller mutation must not change the trusted index.
-    rows.Add(row.path,new BelowPlayerResourceRowV21{path=row.path,sha256=row.sha256,resource=row.resource,bytes=row.bytes,role=row.role});
+    rows.Add(ProductInputPath.Key(row.path),new BelowPlayerResourceRowV21{path=row.path,sha256=row.sha256,resource=row.resource,bytes=row.bytes,role=row.role});
    }
    resourceBytes=loadResource;
    CheckReference(manifest.roots.bundle);Need(manifest.roots.bundle.sha256==ApprovedBundle,"Root is not approved ready-r2");
   }
   internal BelowPlayerResourceIndexV21(BelowProductResourceMapR1130 map,Func<string,byte[]> loadResource){
    BelowProductResourcesR1130.Validate(map);Need(loadResource!=null,"Missing product resource reader");
-   foreach(var row in map.files)rows.Add(row.path,new BelowPlayerResourceRowV21{path=row.path,sha256=row.sha256,resource=row.resource,bytes=row.bytes,role=row.role});
+   foreach(var row in map.files)rows.Add(ProductInputPath.Key(row.path),new BelowPlayerResourceRowV21{path=row.path,sha256=row.sha256,resource=row.resource,bytes=row.bytes,role=row.role});
    resourceBytes=loadResource;CheckReference(map.roots.bundle);
   }
   public static void Need(bool ok,string message){if(!ok)throw new InvalidOperationException("Below Player candidate: "+message);}
   public static bool IsHash(string value){if(value==null||value.Length!=64)return false;foreach(char c in value)if(!(c>='0'&&c<='9'||c>='a'&&c<='f'))return false;return true;}
   public static string Hash(byte[] data){using(var hash=SHA256.Create())return BitConverter.ToString(hash.ComputeHash(data)).Replace("-","").ToLowerInvariant();}
-  public void CheckReference(BelowPlayerFileV21 file){BelowPlayerResourceRowV21 row;Need(file!=null&&!string.IsNullOrEmpty(file.path)&&rows.TryGetValue(file.path,out row)&&row.sha256==file.sha256,"Unmapped or changed original reference");}
+  public void CheckReference(BelowPlayerFileV21 file){BelowPlayerResourceRowV21 row;Need(file!=null&&!string.IsNullOrEmpty(file.path)&&rows.TryGetValue(ProductInputPath.Key(file.path),out row)&&row.sha256==file.sha256,"Unmapped or changed original reference");}
   public byte[] Read(BelowPlayerFileV21 file){
-   CheckReference(file);var row=rows[file.path];var bytes=resourceBytes(row.resource);
+   CheckReference(file);var row=rows[ProductInputPath.Key(file.path)];var bytes=resourceBytes(row.resource);
    Need(bytes!=null&&bytes.Length==row.bytes&&Hash(bytes)==row.sha256,"Missing or changed embedded bytes "+row.resource);
    return (byte[])bytes.Clone();
   }

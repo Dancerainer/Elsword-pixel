@@ -5,8 +5,8 @@ namespace ElswordPixel {
  public sealed partial class DemoScene {
   const string BattleProductRouteR1325="Dungeon_Altera_Battle_Air_Ship_Normal";
   bool battleProductMainBaselineR1325,battleProductAssetsPresentR1325;CandidateDungeonArt battleProductMapRowR1325;string battleProductMenuMessageR1325="";
-  void CaptureBattleProductMainBaselineR1325(CatalogDigest digest,ArtCatalog original){battleProductMainBaselineR1325=digest.Matches(41191929,"05a8b62aaa462f4e57de18c6bbeee89a62190dab7caf79e6d2f62203877b97b3")&&original!=null&&original.dungeons!=null&&original.dungeons.Length==12&&original.stages!=null&&original.stages.Length==35&&original.npcContentSets!=null&&original.npcContentSets.Length==8;}
-  void RequireBattleProductMainBaselineR1325(){BattleProductNeedR1325(battleProductMainBaselineR1325&&CurrentCatalogDigest().Matches(41191929,"05a8b62aaa462f4e57de18c6bbeee89a62190dab7caf79e6d2f62203877b97b3"),"original Main raw catalog baseline unavailable");}
+  void CaptureBattleProductMainBaselineR1325(CatalogDigest digest,ArtCatalog original){battleProductMainBaselineR1325=digest.Matches(41191442,"c38df824e6bb6fb362b59fb13d4f7cb349836856e9f910f862be2b8b780d1e55")&&original!=null&&original.dungeons!=null&&original.dungeons.Length==12&&original.stages!=null&&original.stages.Length==35&&original.npcContentSets!=null&&original.npcContentSets.Length==8;}
+  void RequireBattleProductMainBaselineR1325(){BattleProductNeedR1325(battleProductMainBaselineR1325&&CurrentCatalogDigest().Matches(41191442,"c38df824e6bb6fb362b59fb13d4f7cb349836856e9f910f862be2b8b780d1e55"),"original Main raw catalog baseline unavailable");}
   static BattleProductResourceIndexR1282 CreateBattleProductIndexR1325(){return new BattleProductResourceIndexR1282(key=>{var asset=Resources.Load<TextAsset>(key);return asset?asset.bytes:null;});}
   static readonly string[] BattleProductRoomMusicR1325={"music021_stage","music020_stage","music021_stage","music009_boss"};
   static readonly string[] BattleProductMusicIdsR1325={"music021_stage","music020_stage","music009_boss"};
